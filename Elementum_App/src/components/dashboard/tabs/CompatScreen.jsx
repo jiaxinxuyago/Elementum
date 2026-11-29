@@ -19,6 +19,7 @@ import { ElementMark, Icon } from '../../shared/icons';
 import { MoodboardArt } from '../VisualTile.jsx';
 import StemSeal, { stemSealSrc } from '../../shared/StemSeal.jsx';
 import { stemArt, elementArt } from '../../../styles/backgrounds.js';
+import { SectionArt, compatArt } from '../../journey/inkArt.jsx';
 import {
   ink, inkSoft, inkLight, bronzeDark, gold, silk, cream,
   paperHair, cardstockBg, pigments, withAlpha,
@@ -105,6 +106,8 @@ export default function CompatScreen({ onStartCompare, onCompareAgain }) {
         <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 29, fontWeight: 400, color: ink, lineHeight: 1.05 }}>"{r.archetype}"</div>
         {r.headline && <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 16, color: inkSoft, marginTop: 6 }}>{r.headline}</div>}
       </div>
+      {/* Pre-Beta design pass (owner DP-ART1 A): when one sign's energy feeds the other's, the painting of that step */}
+      <SectionArt src={compatArt(r.user.element, r.other.element)} shape="band" />
 
       {isSeeker ? (
         <>

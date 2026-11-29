@@ -105,3 +105,12 @@ Withdrawn: five of the six flow rulings in §2. The energy sub-pages, the Almana
 Not done yet: the 43 remaining paintings and their slots (wait on DP-ART1); the run page's figure; the album tiles' paintings; the Blueprint's plain meaning and painting; Stars, Domains, Guidance and compatibility illustration; the 390×667 pass and the paid-state captures; the rescore on three charts.
 
 Tooling note: this container's pre-installed Chromium no longer matches the project's pinned Playwright, so the sweeps are run with a preload that sets the browser path.
+
+**2026-11-29, after the owner's rulings DP-ART1 A, DP-OB1 A, DP-OB2 B, DP-AL1 A (given in the design director's session).**
+- Welcome: the ten plates show one at a time as a cross-fade (not a grid, not a ring); the line is now "Ten signs. Five energies. Which one are you?" (the owner rejected "Find your Day Master" and asked for a more compelling line; alternates were offered).
+- Album: the wheel follows the type line; the four chips sit under it.
+- All 43 remaining paintings painted. Masters: `Design/Assets/Energy/` (10 heroes), `Design/Assets/DesignPass/` (40 section paintings), `Design/Assets/DayMaster/dm-geng-d3.jpg` (the Blade's edge, repainted; the first one kept in `retired/`). Prompts in `Ink_Painting_Prompts.json`. App copies via `tools/build-ink-art.mjs` into `public/concept-arts/energy/` and `public/concept-arts/sections/`.
+- Wired through one component, `SectionArt` in `inkArt.jsx` (ink only: multiply and masked edges): energy page and sheet (heroes), function page, Domains grid and Domain pages, each Life Chapter card, the first Stars card of each guest family, the Almanac year page, and the compatibility result when one sign feeds the other.
+- **Not wired: the five Guidance paintings.** Each Guidance screen already has its own header painting (`/art/fhdr-*.png`), and the owner's law forbids changing existing background art. The five are kept as masters (`guide_*.jpg`) for a slot that is bare today, to be chosen in Beta 1.
+- Compatibility paints only the five feeding steps. A pair that controls or matches shows no painting yet (five control paintings and one same-element painting would complete the set).
+
