@@ -21,7 +21,7 @@ const UNITS = { ...DEPTH_UNITS, ...STAR_UNITS };
 import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { GATES } from '../../content/positions.js';
-import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2 } from './domainsResolve.js';
+import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, childhoodDecade } from './domainsResolve.js';
 import { pairingContext, pairingHolds, STATE_PAIRING, ruleStrength } from '../../engine/depth/pairings.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf, STRUCTURE_NAME } from '../../engine/depth/index.js';
 import { relationOf } from '../../engine/index.js';
@@ -255,6 +255,10 @@ export function resolveBlueprint(chart, positions, opts = {}) {
     return { god: g.god, label: tag, ...unit(`GOD ${GOD_ID[g.god]} · missing`, `No ${persona(g.god)} sits in your chart, and its ${GLOSS[g.god]} reaches you only from outside.`) };
   });
   const seasonReading = season ? unit(`SEASON ${PINYIN[dm]}.${PINYIN[season.month]} · reading`, `You were born in ${SEASON_PHRASE[season.month]}, and your season asks for ${season.asks.filter((a) => a.rank === 'primary').map((a) => STEM_EL[a.stem]).filter((x, i, arr) => arr.indexOf(x) === i).join(' first and ')}${season.asks.filter((a) => a.rank === 'primary').length > 1 ? ' second' : ''}.`) : null;
+  // AU-14 A (owner 2026-11-29, under I1 A): when the season warns against the very character the structure is built on,
+  // one line joins the two statements on the page
+  const warned = season ? season.avoid.find((a) => a.god === sGod) : null;
+  const bridge = warned ? fill('TEMPLATED tpl_depth · bridge.season_structure', { element: STEM_EL[warned.stem] }, `Your chart is built on ${STEM_EL[warned.stem]}, and your season asks for less of it.`) : null;
   const STATE_WORD = { shown: 'on show', rooted: 'inside a branch, not on show', hidden: 'hidden deep' };
   const primaryOrder = (season?.asks || []).filter((a) => a.rank === 'primary').map((a) => a.stem);
   const needs = (season?.asks || []).filter((a) => a.state !== 'absent').map((a) => ({
@@ -294,7 +298,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   return {
     title: `${an(en).replace(/^a/, 'A')} ${en} · ${zh}`, zh, en,
     structure: { reading, rule: fill(`TEMPLATED tpl_depth · structure_rule.${w.how}`, { element: w.element, count: NUM_LOWER[w.shown] || w.shown, god: P, holder }, ruleText), statusLabel, status: statusUnit, rescue },
-    runs: { strongest, missing, season: seasonReading, needs, seasonCell },
+    runs: { strongest, missing, season: seasonReading, bridge, needs, seasonCell },
     seen: { plain, inside, close: seenClose },
     pairs: { pairs, bonds, noneHard },
   };
@@ -314,7 +318,20 @@ export function resolveDomainView(page, chart, content, opts = {}) {
     const usePast = !useAhead && t === 'lived' && (p.gateKey === 'month' || p.gateKey === 'day') && u.lived_past;
     const text = useAhead ? u.ahead : usePast ? u.lived_past : u.lived || u.ahead || null;
     const meta = [CHAPTER[p.gateKey], t === 'coming' ? `from ${GATE_START[p.gateKey]}${birthYear == null ? '' : ` · ${birthYear + GATE_START[p.gateKey]}`}` : GATE_SPAN[p.gateKey], p.kind === 'stem' ? 'in plain view' : null, t === 'now' ? 'now' : t].filter(Boolean).join(' · ');
-    blocks.push({ kind: 'seat', gate: p.gateKey, seat: p, name: p.term, meta, text, src: `POSITION ${p.id} · domain_climb.${d}.${useAhead ? 'ahead' : usePast ? 'lived_past' : 'lived'}` });
+    // AU-11 A (owner 2026-11-29): a forward beat gives way to the same character's heavy decade in the same years
+    const heavy = useAhead && luck.some((l) => l.god === p.god && l.pole === 'heavy' && l.startAge <= GATE_END[p.gateKey] && l.endAge >= GATE_START[p.gateKey]);
+    const bow = heavy ? UNITS['TEMPLATED tpl_depth · seat.heavy_decade'] : null;
+    blocks.push({ kind: 'seat', gate: p.gateKey, seat: p, name: p.term, meta, text: bow && text ? `${text} ${bow}` : text, src: `POSITION ${p.id} · domain_climb.${d}.${useAhead ? 'ahead' : usePast ? 'lived_past' : 'lived'}`, count: 1 });
+  }
+  // AU-11 A: two seats in one gate are one paragraph, the first seat's beat with both named (each writing its own past
+  // for the same years repeated or contradicted the other, re-audit DB-003)
+  for (let i = blocks.length - 1; i > 0; i--) {
+    const j = blocks.findIndex((x) => x.kind === 'seat' && x.gate === blocks[i].gate);
+    if (j < i && blocks[i].kind === 'seat') {
+      const lead = blocks[j]; const other = blocks[i];
+      lead.name = `${lead.seat.persona} and ${other.seat.persona.replace(/^The /, 'the ')} in your ${GATES[lead.gate]}`;
+      lead.count += other.count; blocks.splice(i, 1);
+    }
   }
   // the gap row: the reader's own gate holds no seat for this domain. A decade that rules this domain may run in that
   // gate; its line shows only on the Advisor tab, so the row is kept and flagged, and the page hides it only for a reader
@@ -332,7 +349,7 @@ export function resolveDomainView(page, chart, content, opts = {}) {
     : `${per.map(([g, k], i) => `${i === 0 ? NUMW[k] : NUMW[k].toLowerCase()} ${i === 0 ? pl(k, 'sits', 'sit') + ' ' : ''}in your ${CHAPTER[g]}`).join(', ').replace(/, ([^,]*)$/, ' and $1')}.`;
   const intro = n ? `${NUMW[n]} ${pl(n, 'seat rules', 'seats rule')} ${d} in your chart. ${where}` : `No seat rules ${d} in your chart, and your decades set its course.`;
   // the Advisor tabs: By decade (the decade lines already written) and By year (drafts)
-  const byDecade = luck.filter((l) => RULING[l.god]?.includes(d) && l.startAge >= DEC_MIN && l.startAge <= DEC_MAX).map((l) => {
+  const byDecade = luck.filter((l) => RULING[l.god]?.includes(d) && l.startAge >= DEC_MIN && l.startAge <= DEC_MAX && !childhoodDecade(l, d)).map((l) => {
     const t = l.endAge < age ? 'lived' : 'ahead';
     return { label: `${decLabel(l)}${l === cur ? ' · now' : ''}`, text: D[l.god]?.[d]?.[l.pole]?.[t] || null, src: `GOD ${GOD_ID[l.god]} · decade_lines.${d}.${l.pole}.${t}` };
   }).filter((x) => x.text);

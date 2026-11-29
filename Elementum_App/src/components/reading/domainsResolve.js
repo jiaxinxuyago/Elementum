@@ -32,6 +32,9 @@ import { IS_DEV_TOOLS } from '../../devtools.js';
 export const DEPTH_RULES_V2 = BLUEPRINT_RULES_LIVE || IS_DEV_TOOLS;
 
 export const DEC_MIN = 10; export const DEC_MAX = 75;
+// AU-5 A (owner 2026-11-29): a decade lived mostly before 16 (its midpoint before 16) is not shown on Career, Wealth
+// and Love, whose decade lines read adult work, money and partners.
+export const childhoodDecade = (l, d) => ['Career', 'Wealth', 'Love'].includes(d) && (l.startAge + (l.endAge ?? l.startAge + 9)) / 2 < 16;
 export const GATE_ORDER = ['year', 'month', 'day', 'hour'];
 export const GATE_START = { year: 0, month: 16, day: 35, hour: 48 };
 export const GATE_SPAN = { year: 'birth to 15', month: '16 to 34', day: '35 to 47', hour: '48 on' };
@@ -119,7 +122,7 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     const howSrc = lead ? `POSITION ${lead.id} · domain_climb.${d}.recognition` : `TEMPLATED tpl_domains · ${waiting ? 'domain_waiting' : 'domain_unruled'}.${d}`;
 
     // decades that rule this domain
-    const ruling = luck.filter((l) => RULING[l.god]?.includes(d)).map((l) => ({ ...l, pole: decadePole(l.el, roles, condition) }));
+    const ruling = luck.filter((l) => RULING[l.god]?.includes(d) && !childhoodDecade(l, d)).map((l) => ({ ...l, pole: decadePole(l.el, roles, condition) }));
     // decades read only inside the life window their lines are written for (audit round 1, M3)
     const lastPast = ruling.filter((l) => l.endAge < age && l.startAge >= DEC_MIN).slice(-1)[0] || null;
     const nowDec = ruling.find((l) => l.startAge <= age && age <= l.endAge) || null;

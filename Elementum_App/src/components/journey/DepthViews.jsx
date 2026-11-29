@@ -146,7 +146,7 @@ export function DomainsHubPage({ dm, Use, DOM, onOpen }) {
 export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgrade, onChapters, Use, DOM }) {
   const [tab, setTab] = useState(0);
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
-  const seatBlocks = v.blocks.filter((b) => b.kind === 'seat');
+  const seatBlocks = v.blocks.filter((b) => b.kind === 'seat'); const seatCount = seatBlocks.reduce((n, b) => n + (b.count || 1), 0);
   return (
     <>
       <div className="cardstock dp-head"><SectionArt kind="dom" name={v.domain} shape="band" /><span className="laylab"><Use id={DOM[v.domain]} className="dp-labic" />THE DOMAINS · {v.domain.toUpperCase()}</span>
@@ -162,7 +162,7 @@ export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgr
         <div className="dp-step"><span className="dp-stepey">How you are</span>
           {v.how ? <p className="elpos-domread dp-text">{v.how}</p> : null}
           {v.pattern ? <p className="elpos-domread dp-text">{v.pattern.text}</p> : null}</div>
-        {seatBlocks.length > 0 && <span className="dp-stepey dp-stephead">The {seatBlocks.length === 1 ? 'seat that rules' : `${NUMW[seatBlocks.length].toLowerCase()} seats that rule`} your {v.domain}</span>}
+        {seatBlocks.length > 0 && <span className="dp-stepey dp-stephead">The {seatCount === 1 ? 'seat that rules' : `${NUMW[seatCount].toLowerCase()} seats that rule`} your {v.domain}</span>}
         {v.blocks.length > 0 && (
           <div className="cardstock dp-seats">
             {v.blocks.filter((b) => !(b.kind === 'gap' && b.decInGate && adv)).map((b, i) => (b.kind === 'gap'
@@ -277,7 +277,7 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use }) {
         <p className="elpos-domread dp-text"><Lab>Strongest.</Lab> {r.strongest.text}{r.strongest.draft ? <span className="dp-draft">draft</span> : null}</p>
         {r.missing.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Missing.</Lab></p>}
         {r.missing.map((x) => <div key={x.god}><Meta>{x.label}</Meta><U u={x} /></div>)}
-        {r.season && <><p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Your season · 调候.</Lab></p><Meta>{r.seasonCell.name} · 穷通宝鉴</Meta><U u={r.season} /></>}
+        {r.season && <><p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Your season · 调候.</Lab></p><Meta>{r.seasonCell.name} · 穷通宝鉴</Meta><U u={r.season} />{r.bridge && <U u={r.bridge} />}</>}
         {r.needs.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
         <div className="dp-seekease">
           <span className="role-pill cat"><Use id="ar-up" />Seek</span>{seek.map((e) => <span key={e} className={`node n-${e} dp-mini`} />)}
