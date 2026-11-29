@@ -11,14 +11,14 @@
     "name": "The Oak",
     "band": "balanced",
     "current": "You grow the way the old tree grows, upward without hurry and without doubt. The reach comes when called and rests when it isn't needed, so what you start, you tend to finish. People join your climb because the pace leaves them able to. Rings get added either way. That is the part most people miss about you.",
-    "draft": "You grow the way an old tree grows, upward without hurry. You hold about as much Wood as your days ask for, so the push to begin arrives when something is worth beginning. Because it rests between efforts, you finish most of what you start and still have a plan for what comes next. People join you because your pace is one they keep up with, and the price is that faster starters get there first."
+    "draft": "You grow the way an old tree grows, upward without hurry. You hold about as much Wood as your days ask for, so the push to begin arrives when something is worth beginning. Because it rests between efforts, you finish most of what you start and still have a plan for what comes next. People keep up with your pace and stay, and the price is that faster starters get there first."
   },
   "jia_open": {
     "stem": "甲",
     "name": "The Oak",
     "band": "open",
     "current": "You hold the tall tree's patience more than its hunger. The push comes in seasons now, and between them the vision just sits in you, waiting for weather. When the growing starts it runs slower than you'd like and truer than you expect. Spring has never once missed a year. Yours simply keeps its own calendar.",
-    "draft": "You are the tall tree waiting on its own spring. You hold less Wood than your days ask of you, so the push to begin comes in bursts with long quiet weeks between them. Because of that, you carry a clear plan for months before you make the first move, and you feel behind while you wait. What you do start grows slowly and holds up well, and you pay for it in restless stretches of doubt."
+    "draft": "You are the tall tree waiting on its own spring. You hold less Wood than your days ask of you, so the push to begin comes in bursts with long quiet weeks between them. Because of that, you carry a clear plan for months before you make the first move, and you feel behind while waiting. What you do start grows slowly and holds up well, and you pay for it in restless stretches of doubt."
   },
   "yi_concentrated": {
     "stem": "乙",
@@ -53,7 +53,7 @@
     "name": "The Sun",
     "band": "balanced",
     "current": "You shine the way the sky's fire was meant to work, generously and with a night to every day. The warmth goes out real and comes home rested. People trust your light because it doesn't perform, and the mornings you keep for yourself are exactly what makes the afternoons believable.",
-    "draft": "You shine the way the sun does, with a night after each day. You hold about as much Fire as your days call for, so your warmth goes out freely and comes back rested. Because of that, you light up the dinner on Friday and keep Saturday morning for yourself without guilt. People trust your warmth because it is not a performance, and the cost is that some of them want more of you than you hand out."
+    "draft": "You shine the way the sun does, with a night after each day. You hold about as much Fire as your days call for, so your warmth goes out freely and comes back rested. Because of that, you light up the dinner on Friday and keep Saturday morning for yourself without guilt. People trust your warmth because it is not a performance, and the cost is that some want more of you than you give."
   },
   "bing_open": {
     "stem": "丙",
@@ -67,14 +67,14 @@
     "name": "The Candle",
     "band": "concentrated",
     "current": "You are the candle burning with a bonfire's ambition, one thing at a time, all of it. Whatever holds your focus holds everything you have, and the rest of the world politely stops existing. The ones inside your light call it unforgettable. The ones just outside it could file a different report. The flame does not do halves. Neither do you.",
-    "draft": "You are a candle burning with a bonfire's ambition. You hold more Fire than any day spends, and the surplus pours into the one thing that has your attention. Because it does not split, you give a person or a project your whole week and forget to answer the rest of your messages. The ones inside your focus feel deeply seen, and you pay for it with the people left waiting just outside it."
+    "draft": "You are a candle burning with a bonfire's ambition. You hold more Fire than any day spends, and the surplus pours into the one thing that has your attention. Because it does not split, you give a person or a project your whole week and forget to answer the rest of your messages. The ones inside your focus feel deeply seen, and you pay for it with the people left waiting outside it."
   },
   "ding_balanced": {
     "stem": "丁",
     "name": "The Candle",
     "band": "balanced",
     "current": "You hold the small flame the way it works best, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully.",
-    "draft": "You are a small flame kept trimmed and pointed at what deserves it. You hold about as much Fire as your days need, so your full attention lands on one thing and lifts when the job is done. Because of that, you give each person and each task a proper turn, and you sleep without checking on them. What you care for stays cared for, and the cost is that you take on fewer things than you are asked to."
+    "draft": "You are a small flame kept trimmed and pointed at what deserves it. You hold about as much Fire as your days need, so your full attention lands on one thing and lifts when the job is done. Because of that, you give each person and each task a proper turn, and you sleep without checking on them. What you care for stays cared for, and the cost is that you take on less than you are asked to."
   },
   "ding_open": {
     "stem": "丁",
@@ -95,7 +95,7 @@
     "name": "The Mountain",
     "band": "balanced",
     "current": "You stand the way high ground stands, solid where it matters and breathing everywhere else. What's yours to carry gets carried. What isn't gets a place to rest and a fair farewell. Things still reach you, weather still writes on you, and none of it knocks you over. Steadiness that admits the wind is the kind that lasts.",
-    "draft": "You stand the way high ground stands, solid where it counts and open to the weather. You hold about as much Earth as a day asks for, so you carry what is yours and hand back what is not. Because of that, you stay calm in a bad week and still tell a friend when something has hit you. People lean on you without wearing you down, and the cost is that you disappoint the ones who wanted you to carry it all."
+    "draft": "You stand the way high ground stands, solid and open to the weather. You hold about as much Earth as a day asks for, so you carry what is yours and hand back what is not. Because of that, you stay calm in a bad week and still tell a friend when something has hit you. People lean on you without wearing you down, and the cost is disappointing the ones who wanted it all carried."
   },
   "wu_open": {
     "stem": "戊",
@@ -130,7 +130,7 @@
     "name": "The Blade",
     "band": "balanced",
     "current": "You carry that same blade, and you carry it sheathed. The true thing gets said when it needs saying and held when it doesn't, and knowing the difference is half your worth. People trust your judgment because they've watched you choose not to cut. An edge that picks its moments stays believed, and stays welcome at the table.",
-    "draft": "You carry the sword in its sheath and draw it on purpose. You hold about as much Metal as a day calls for, so the true thing gets said when it helps and held when it does not. Because of that, you spot the flaw in the plan on Monday and wait until Wednesday to raise it. People trust your judgment because they have seen you hold back, and the cost is the honest remark you swallow now and then."
+    "draft": "You carry the sword in its sheath and draw it on purpose. You hold about as much Metal as a day calls for, so the true thing gets said when it helps and held when it does not. Because of that, you spot the flaw in the plan on Monday and wait until Wednesday to raise it. People trust your judgment because they have seen you hold back, and the cost is the honest remark you sometimes swallow."
   },
   "geng_open": {
     "stem": "庚",
@@ -144,7 +144,7 @@
     "name": "The Jewel",
     "band": "concentrated",
     "current": "You are the gem still under the wheel, and the hand that holds it, and the eye that isn't satisfied. The standard grades everything all day, itself included. Releasing is the hard part. You still see the flaw after the work is ready to leave. The polish never really stops. It just changes what it's working on when the desk finally clears.",
-    "draft": "You are the gem still under the wheel, and the hand that keeps polishing it. You hold more Metal than any day spends, and the surplus turns into a standard that grades all you touch, yourself included. Because it does not switch off, you go back to fix the detail after the work was ready to send. What you finish is the best in the building, and you pay for it in how hard it is to call a thing done."
+    "draft": "You are the gem still under the wheel, and the hand that keeps polishing it. You hold more Metal than any day spends, and the surplus turns into a standard that grades all you touch, you included. Because it does not switch off, you go back to fix the detail after the work was ready to send. What you finish is the best in the building, and you pay for it in how hard it is to call a thing done."
   },
   "xin_balanced": {
     "stem": "辛",
@@ -158,7 +158,7 @@
     "name": "The Jewel",
     "band": "open",
     "current": "You keep the cutting eye. What softened is the belief that anyone is waiting to see the work shine, so some of your best sits in drawers, catching light for no one. The eye never dulled. The hands just ration it now, and what they still finish holds more care per inch than the busy years ever managed.",
-    "draft": "You are the cut stone kept in a drawer, still catching the light. You hold less Metal than your days ask for, so your eye stays sharp while your belief that people want to see the work runs thin. Because of that, you finish fewer things and show even fewer of them. What you do complete holds more care than most people give a year of work, and you pay for it in good work that stays unseen."
+    "draft": "You are the cut stone kept in a drawer, still catching the light. You hold less Metal than your days ask for, so your eye stays sharp while your belief that people want to see the work runs thin. Because of that, you finish fewer things and show even fewer of them. What you do complete holds more care than most people's busiest year, and you pay for it in good work that stays unseen."
   },
   "ren_concentrated": {
     "stem": "壬",
