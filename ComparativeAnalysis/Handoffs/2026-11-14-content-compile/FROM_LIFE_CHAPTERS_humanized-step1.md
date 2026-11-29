@@ -11,3 +11,13 @@
 - **Next:**
   - The sample (step 3) waits on the open content rulings (page https://claude.ai/artifact/W7bquTC5UEmboefxFd3sdF) and on F.
   - The re-audit's N1, N4 and N6 are the same lines this pass rewrites (option POL A on that page).
+
+## Update, 2026-11-29: the sample has gone to the owner
+
+- **The owner ruled F A**, and N1 A and POL A, which this pass writes to.
+- **Sample:** 21 lines across every field and all five functions, on https://claude.ai/artifact/2PCCQdSJHH8bw1K51oyxgB. The lines are in `ComparativeAnalysis/Evaluations/humanized-2026-11-29/life-chapters/sample.json`.
+- **Questions on the sample page:**
+  - S1: batch on this model.
+  - S2: whether the year and landing lines shared with Your Almanac are rewritten here, with a note to the Almanac session.
+  - S3: whether the gate checks the energy and the reader in the first sentence instead of a fixed opening.
+- **The batch has not started.**
