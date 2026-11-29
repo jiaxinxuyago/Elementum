@@ -65,20 +65,20 @@ Style law and templates: `Design/Library/Design_Pass_2026-10/Ink_Painting_System
 | Function vignette | 5 | Energy page function section (P3) | T-D square. Body: a single standing stone on open ground. Mind: a lamp and an open book by a window. Expression: a bird leaving a branch. Action: a cart on a road toward a gate. Order: a bridge with a gate house |
 | Domain vignette | 8 | Domains grid and page (P6) | T-D square. Wealth: a granary with full jars. Family: a courtyard house with smoke rising. Career: a gate tower on a road. Social: a tea table set for four. Health: a spring under pines. Love: two cranes on a bank. Mind: a study with a scroll. Growth: a sapling staked beside an old tree |
 | Chapter painting | 4 | Life Chapters (P7) | T-STAGE. Early: a spring slope at dawn. Rising: a summer road climbing. Home: an autumn courtyard at dusk. Late: a winter lake, one boat |
-| Star guest painting | one per guest family (count from the Stars session) | Stars (P8) | T-D square, the guest as an object at a threshold: a lantern at a gate, a horse at a post, a flower at a wall |
+| Star guest painting | 8 (one per guest family; `ComparativeAnalysis/Handoffs/2026-10-19-stars-content/GUEST_FAMILIES.md`) | Stars (P8) | T-D square, the family's object at a threshold, no figures, no character or Day Master imagery, no omen imagery. The protectors: a lantern hung at a gate. The learned: an open book on a temple step. The providers: a rice bowl on a lacquered threshold. The heart: a peach branch over a wall, with a red thread. The movers: a horse tied at a post-house door, a banner above it. The fierce: a blade laid across a doorway. The solitary: an opera mask on a closed screen door. The Empty Seat: an empty chair at a laid table |
 | Compatibility logic | 5 | Compatibility (P9) | T-PAIR 3:2. One per cycle step, two elements meeting: rain on roots, wood on a fire, ash into soil, ore in the ground, dew on metal |
 | Guidance headers | 5 | Guidance (P10) | T-STAGE band. Draw: a table with three face-down cards. Manual: a bound book on a desk. Self-Report: a still pond and its reflection. Consultant: two seats and a tea set. Codex: a shelf of scrolls |
 | Year hero | 5 (one per element) | Almanac year page (P5) | T-STAGE. The element as a season across a whole landscape |
 | The Blade's edge painting, repaint | 1 | Day Master page, the run page | T-D. The branch bows against the blade's edge |
 
-Not needed after all: the 50 pair paintings in the old queue. The fifty scroll strips (approved 2026-11-14) take that slot on the energy sheet (P3), which removes them from the store-build condition if the owner agrees.
+Not needed: the 50 pair paintings in the old queue. The fifty scroll strips (approved 2026-11-14) take that slot on the energy sheet (P3). Ruled by the owner, PB-A1 A, 2026-11-29. The Blueprint keeps its rows locked with the plain meaning and a painting above them (PB-A2 A).
 
-**Total new paintings:** about 43 plus the star guests.
+**Total new paintings:** about 51 (43 plus the 8 star families).
 
 ## 4 · What I need from the coordinator
 
 1. The note that Gate 1 has passed.
-2. From the Stars session: the list of guest families, so the star paintings can be counted and prompted.
+2. Received 2026-11-29: the Stars guest families (eight), now in §3.
 3. From each section's session: which lines changed length in the humanized pass, so layouts are checked against the final words and not last week's.
 
 ## 5 · For `BETA_1_KICKOFF.md`
