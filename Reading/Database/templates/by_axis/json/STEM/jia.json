@@ -149,7 +149,7 @@
    "action": "Earth",
    "order": "Metal"
   },
-  "yourNature_desc": "You see where things could go before most people see that they could go anywhere, and you're moving while they're still deciding. What you build tends to outlast you. You're just rarely there to see it, because halfway through every ending you've already started the next thing.",
+  "yourNature_desc": "You see where things could go before most people see they could go anywhere, and you start moving while they are still deciding. What you build lasts longer than your attention on it. Halfway through finishing one thing you have already started the next, so you are rarely there to see it done.",
   "dm_overview": "The Oak is Yang Wood, the first sign in the count of days, the oldest picture of beginning itself. It is the seed that argues with the ground and wins, the trunk that spends a hundred years walking toward the sky. Spring belongs to it, and so does every road that is still mostly promise. Whatever refuses to stay small grows under this sign.",
   "who": null,
   "energy_faces": null,
@@ -512,5 +512,18 @@
   "shadows": "REVIVED 2026-10-27 from __ore (the Day Master page, one face per energy: a gift through a catalyst, a shadow through a friction)",
   "energy_faces": "RETIRED 2026-11-14 (owner EF1 A): replaced on screen by the ladder (STEM.ladder, TEMPLATED tpl_ladder)",
   "ladder": "RULED 2026-11-13 (owner P-甲 A; the Blade from V0–V9 A): the revelation's stem lines on the explanation ladder"
- }
+ },
+ "__ore": {
+  "retired_2026-11-29_yn1": {
+   "yourNature_desc": "You see where things could go before most people see that they could go anywhere, and you're moving while they're still deciding. What you build tends to outlast you. You're just rarely there to see it, because halfway through every ending you've already started the next thing."
+  }
+ },
+ "$provenance": [
+  {
+   "field": "yourNature_desc",
+   "date": "2026-11-29",
+   "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+   "replaced": "1 line(s), see __ore.retired_2026-11-29_yn1"
+  }
+ ]
 }

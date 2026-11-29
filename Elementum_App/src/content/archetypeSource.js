@@ -70,7 +70,7 @@ export const STEM_CARD_DATA = {
     chips: ["Visionary", "Initiating", "Growth-driven", "Integrity-bound", "Consolidation-resistant"],
     yourNature: {
       phrase: `The Vanguard General`,  // [INTERNAL — not rendered in UI]
-      desc: `You see where things could go before most people see that they could go anywhere, and you're moving while they're still deciding. What you build tends to outlast you. You're just rarely there to see it, because halfway through every ending you've already started the next thing.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You see where things could go before most people see they could go anywhere, and you start moving while they are still deciding. What you build lasts longer than your attention on it. Halfway through finishing one thing you have already started the next, so you are rarely there to see it done.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -172,7 +172,7 @@ There's also a specific interpersonal cost: people who care about you often feel
     chips: ["Adaptive", "Strategically perceptive", "Resilient", "Destination-fixed", "Coiling intelligence"],
     yourNature: {
       phrase: `The Shadow Diplomat`,  // [INTERNAL — not rendered in UI]
-      desc: `You get where you were going, one way or another, and you make it look easy enough that people miss how hard it was. The route changes constantly. The destination never has. Being flexible gets read as being soft, and you stopped correcting that a long time ago. It's useful.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You get where you were going, one way or another, and you make it look easy enough that people miss how hard it was. Your route changes all the time and your goal stays put. People read your flexibility as softness, and you stopped correcting them a long time ago because it helps you.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -272,7 +272,7 @@ There's also a specific interpersonal cost: people who care about you often feel
     chips: ["Radiant", "Generative", "Involuntarily warm", "Invisibly depleting", "Trust-creating"],
     yourNature: {
       phrase: `The Court Herald`,  // [INTERNAL — not rendered in UI]
-      desc: `You brighten the day of whoever's near you, and none of it is on purpose. The light just runs, morning to night, on you as fuel. People plan around your warmth the way they plan around daylight, and asking what it costs occurs to no one. You included.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You brighten the day of whoever is near you, and you don't do it on purpose. Your warmth runs from morning to night, and you are the fuel for it. People plan around it the way they plan around daylight, and you forget to ask what it costs you, just as they do.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -372,7 +372,7 @@ There's also a specific interpersonal cost: people who care about you often feel
     chips: ["Precise", "Intimate", "Selectively warm", "Detail-sensitive", "Flickering under depletion"],
     yourNature: {
       phrase: `The Imperial Examiner`,  // [INTERNAL — not rendered in UI]
-      desc: `You give whatever you turn toward all of you, and people who've felt that never quite forget it. It's the closest thing to being truly seen most of them get. One flame, one circle, and a lot of patient darkness just outside it.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You give whatever you turn toward your whole attention, and people who have felt that remember it for years. For many of them it is the closest they come to being truly seen. You keep that attention for a small circle, and you leave a lot of people waiting just outside it.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -474,7 +474,7 @@ There's also an investment asymmetry that accumulates: you give the full quality
     chips: ["Grounding", "Load-bearing", "Change-resistant", "Silently accumulating", "Orientation-providing"],
     yourNature: {
       phrase: `The Mountain Warden`,  // [INTERNAL — not rendered in UI]
-      desc: `You're the one everyone builds their plans on, the way people build on ground they trust without thinking about the ground. Things shake, and you don't. What that takes stays out of sight, because you keep it there, and because nobody ever asks a mountain how much it's carrying.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You are the one people build their plans on, the way they build on ground they trust without thinking about it. When things shake, you stay steady. You keep what that takes out of sight, so the people leaning on you rarely think to ask how much you are carrying.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -576,7 +576,7 @@ There's also a slow accumulation of unspoken costs. You absorb a great deal with
     chips: ["Nurturing", "Developmentally attuned", "Invisibly depleting", "Overcultivating", "Responsive"],
     yourNature: {
       phrase: `The Palace Gardener`,  // [INTERNAL — not rendered in UI]
-      desc: `You make the people around you better, mostly by giving them somewhere good to grow. Nobody performs it less than you do. Season after season the same trade repeats, your ground for their growing, and you notice what it's costing you about a season too late.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You make the people around you better, mostly by giving them somewhere good to grow. You do it quietly and take little credit. Season after season you give your ground for their growing, and you notice what it has cost you about a season too late.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -688,7 +688,7 @@ There's also a slow accumulation of unspoken costs. You absorb a great deal with
     // PSYCHCORE — phrase = archetype identity; desc = 2nd person portrait (2–3 sentences, displayed FREE)
     yourNature: {
       phrase: `The Imperial Executioner`,  // [INTERNAL — not rendered in UI]
-      desc: `You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. The cost never comes up. You've never once shown anyone the bill.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. You carry the cost of that yourself, and you have not shown anyone what it comes to.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — door-tagged pools ×7 (REA_02 §5h): phrase · door (the §5f function) · desc. Station truth: by_axis/json/STEM/*.json
@@ -886,7 +886,7 @@ The conclusion also becomes load-bearing: once formed, it requires new informati
     chips: ["Discerning", "Aesthetically precise", "Perfectionist", "Exacting", "Distance through refinement"],
     yourNature: {
       phrase: `The Jade Appraiser`,  // [INTERNAL — not rendered in UI]
-      desc: `You can tell real quality from almost, instantly, the way some people can tell a note is flat. It makes everything you finish worth keeping. It also means the standard follows you home, runs all night, and files its one report every time: not quite done. No audience required.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You tell real quality from almost-right at once, the way some people hear that a note is flat. It makes what you finish worth keeping. Your standard also follows you home and keeps running at night, and it tells you each time that the work is not quite done.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -986,7 +986,7 @@ The conclusion also becomes load-bearing: once formed, it requires new informati
     chips: ["Expansive", "Systemic", "Depth-witholding", "Untranslatable", "Ambition without edges"],
     yourNature: {
       phrase: `The River Cartographer`,  // [INTERNAL — not rendered in UI]
-      desc: `You think in fathoms while most conversation happens at the shoreline. What you show is a fraction of what's moving, and most of it simply doesn't travel well in words. The distance isn't loneliness exactly. It's just how far down you actually live.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You think far below the surface while most conversation stays near the shore. What you show is a fraction of what is moving in you, and most of it is hard to put into words. You are not exactly lonely, but you live a long way down from where people usually meet you.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3
@@ -1088,7 +1088,7 @@ Most exchanges happen at a shallower level than where you operate. This produces
     chips: ["Attuned", "Psychically permeable", "Absorbing", "Specifically nourishing", "Lost in own fog"],
     yourNature: {
       phrase: `The Court Oracle`,  // [INTERNAL — not rendered in UI]
-      desc: `You feel what a day is carrying before anyone says so, and you take it in the way ground takes rain. Most of it grows something. Some of it was never yours to hold, and telling the difference is the quiet work of your life.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
+      desc: `You feel what a day is carrying before anyone says so, and you take it in the way ground takes rain. Most of it grows something in you. Some of it was not yours to hold, and you spend a lot of quiet effort working out which is which.`,  // [FREE · Your Nature block — Archetype Variants: varies by STEM_Band_tgPattern]
     },
 
     // GIFTS & SHADOWS — band-tagged pools ×5 (REA_16 §3 pool laws); resolveArchetype selects the chart's ×3

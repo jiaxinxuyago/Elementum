@@ -461,3 +461,9 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 - **HS2 A:** the 50 nature stories and the ten "The sign" paragraphs stay.
 - **HS3 A:** the ten `STEM.yourNature_desc` paragraphs are drafted (`batch/g7_your_nature.out.json`) and go to the owner before they ship.
 
+**Ruled 2026-11-29 · YN1 A, PB-A1 A, PB-A2 A, ST1 A.**
+- **YN1 A:** the ten `STEM.yourNature_desc` paragraphs are rewritten (clipped endings and absolutes gone; image and cost kept). Old text in each stem's `__ore.retired_2026-11-29_yn1`. The Day Master section's language pass is complete.
+- **PB-A1 A:** the fifty scroll strips take the energy sheet slot the 50 pair paintings were meant for; the pair paintings are no longer needed. Relayed to the design director.
+- **PB-A2 A:** the Blueprint's locked rows stay locked, with the structure's plain meaning and a painting above them. Relayed to the design director.
+- **ST1 A:** every reader-facing line written inside screens is listed (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/SCREEN_TEXT_INVENTORY.md`), and the reading-type ones move into the station before the design pass.
+

@@ -149,7 +149,7 @@
    "action": "Metal",
    "order": "Water"
   },
-  "yourNature_desc": "You brighten the day of whoever's near you, and none of it is on purpose. The light just runs, morning to night, on you as fuel. People plan around your warmth the way they plan around daylight, and asking what it costs occurs to no one. You included.",
+  "yourNature_desc": "You brighten the day of whoever is near you, and you don't do it on purpose. Your warmth runs from morning to night, and you are the fuel for it. People plan around it the way they plan around daylight, and you forget to ask what it costs you, just as they do.",
   "dm_overview": "The Sun is Yang Fire, the fire that no one lit and no one owns. It keeps high summer and full noon, opening every market and warming every back without asking a single name. The sky itself is its lantern. Everything that grows turns toward it, and on the day it slips behind clouds, the whole village looks up and wonders.",
   "who": null,
   "energy_faces": null,
@@ -558,5 +558,18 @@
   "shadows": "REVIVED 2026-10-27 from __ore (the Day Master page, one face per energy: a gift through a catalyst, a shadow through a friction)",
   "energy_faces": "RETIRED 2026-11-14 (owner EF1 A): replaced on screen by the ladder (STEM.ladder, TEMPLATED tpl_ladder)",
   "ladder": "RULED 2026-11-13 (owner P-丙 A; the Blade from V0–V9 A): the revelation's stem lines on the explanation ladder"
- }
+ },
+ "__ore": {
+  "retired_2026-11-29_yn1": {
+   "yourNature_desc": "You brighten the day of whoever's near you, and none of it is on purpose. The light just runs, morning to night, on you as fuel. People plan around your warmth the way they plan around daylight, and asking what it costs occurs to no one. You included."
+  }
+ },
+ "$provenance": [
+  {
+   "field": "yourNature_desc",
+   "date": "2026-11-29",
+   "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+   "replaced": "1 line(s), see __ore.retired_2026-11-29_yn1"
+  }
+ ]
 }

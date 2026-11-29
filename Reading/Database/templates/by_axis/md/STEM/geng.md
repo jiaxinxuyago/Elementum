@@ -113,7 +113,7 @@
 | `door_note.expression` | Water |
 | `door_note.action` | Wood |
 | `door_note.order` | Fire |
-| `yourNature_desc` | You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. The cost never comes up. You've never once shown anyone the bill. |
+| `yourNature_desc` | You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. You carry the cost of that yourself, and you have not shown anyone what it comes to. |
 | `dm_overview` | The Blade is Yang Metal, the metal that has already been through fire. It arrives with autumn, the season that ends what summer started, and it does the harvest's honest arithmetic, deciding what was worth growing. Kept plain and kept sharp, it is drawn once, only for the true thing. Between wars it hangs on the wall and says nothing, which is its own kind of speech. |
 | `who` | *(unauthored)* |
 | `energy_faces` | *(unauthored)* |

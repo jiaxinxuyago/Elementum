@@ -113,7 +113,7 @@
 | `door_note.expression` | Fire |
 | `door_note.action` | Earth |
 | `door_note.order` | Metal |
-| `yourNature_desc` | You see where things could go before most people see that they could go anywhere, and you're moving while they're still deciding. What you build tends to outlast you. You're just rarely there to see it, because halfway through every ending you've already started the next thing. |
+| `yourNature_desc` | You see where things could go before most people see they could go anywhere, and you start moving while they are still deciding. What you build lasts longer than your attention on it. Halfway through finishing one thing you have already started the next, so you are rarely there to see it done. |
 | `dm_overview` | The Oak is Yang Wood, the first sign in the count of days, the oldest picture of beginning itself. It is the seed that argues with the ground and wins, the trunk that spends a hundred years walking toward the sky. Spring belongs to it, and so does every road that is still mostly promise. Whatever refuses to stay small grows under this sign. |
 | `who` | *(unauthored)* |
 | `energy_faces` | *(unauthored)* |

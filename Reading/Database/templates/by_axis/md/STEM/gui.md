@@ -113,7 +113,7 @@
 | `door_note.expression` | Wood |
 | `door_note.action` | Fire |
 | `door_note.order` | Earth |
-| `yourNature_desc` | You feel what a day is carrying before anyone says so, and you take it in the way ground takes rain. Most of it grows something. Some of it was never yours to hold, and telling the difference is the quiet work of your life. |
+| `yourNature_desc` | You feel what a day is carrying before anyone says so, and you take it in the way ground takes rain. Most of it grows something in you. Some of it was not yours to hold, and you spend a lot of quiet effort working out which is which. |
 | `dm_overview` | The Rain is Yin Water, the last sign in the count, the water that closes the circle so it can begin again. It is rain, dew, and mist, the moisture that arrives everywhere and forces nothing. At winter's end it falls softly on planted fields through the night. By morning it is gone, and everything it touched has quietly agreed to grow. |
 | `who` | *(unauthored)* |
 | `energy_faces` | *(unauthored)* |

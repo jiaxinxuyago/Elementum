@@ -113,7 +113,7 @@
 | `door_note.expression` | Metal |
 | `door_note.action` | Water |
 | `door_note.order` | Wood |
-| `yourNature_desc` | You make the people around you better, mostly by giving them somewhere good to grow. Nobody performs it less than you do. Season after season the same trade repeats, your ground for their growing, and you notice what it's costing you about a season too late. |
+| `yourNature_desc` | You make the people around you better, mostly by giving them somewhere good to grow. You do it quietly and take little credit. Season after season you give your ground for their growing, and you notice what it has cost you about a season too late. |
 | `dm_overview` | The Field is Yin Earth, the ground that lets itself be opened. It keeps late summer, when the year's work ripens and the soil shows what it has been quietly doing all along. It is the tilled dark earth of the family plot, taking seed, rain, even ash, and answering with harvest. All things return to it, and it turns none of them away. |
 | `who` | *(unauthored)* |
 | `energy_faces` | *(unauthored)* |

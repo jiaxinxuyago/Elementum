@@ -53,7 +53,7 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 
 | Section | Shown lines | Pass | Flagged | Locked | Sample to the owner | Batch |
 |---|---|---|---|---|---|---|
-| Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A (2026-11-29) | 495 lines landed 2026-11-29. Ten "Your nature" paragraphs with the owner |
+| Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A, YN1 A (2026-11-29) | Landed: 495 lines and the ten "Your nature" paragraphs. Left: ST1, the text inside screens |
 | Domains | 803 | 772 | 31 | 0 | After DOM-P2 and DOM-FW2 land | |
 | Seat readings | 790 | 89 | 561 | 140 | After DOM-P2 and DOM-FW2 land | Not started. Its `domain_readings` (160 lines, `positions.js`) are Domains' and are not the `k2_domain_readings` this session rewrote |
 | Energy Blueprint | 429 | 284 | 145 | | same | |

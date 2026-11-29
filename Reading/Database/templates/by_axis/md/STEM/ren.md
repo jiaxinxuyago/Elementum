@@ -113,7 +113,7 @@
 | `door_note.expression` | Wood |
 | `door_note.action` | Fire |
 | `door_note.order` | Earth |
-| `yourNature_desc` | You think in fathoms while most conversation happens at the shoreline. What you show is a fraction of what's moving, and most of it simply doesn't travel well in words. The distance isn't loneliness exactly. It's just how far down you actually live. |
+| `yourNature_desc` | You think far below the surface while most conversation stays near the shore. What you show is a fraction of what is moving in you, and most of it is hard to put into words. You are not exactly lonely, but you live a long way down from where people usually meet you. |
 | `dm_overview` | The Ocean is Yang Water, the water that never learned the meaning of far. Early winter is its season, pulling everything down into depth and moving on under a still surface. It is the open sea and the long river, the current that crosses what the eye gives up on. Past the harbor mouth it keeps its own maps. |
 | `who` | *(unauthored)* |
 | `energy_faces` | *(unauthored)* |

@@ -149,7 +149,7 @@
    "action": "Fire",
    "order": "Earth"
   },
-  "yourNature_desc": "You think in fathoms while most conversation happens at the shoreline. What you show is a fraction of what's moving, and most of it simply doesn't travel well in words. The distance isn't loneliness exactly. It's just how far down you actually live.",
+  "yourNature_desc": "You think far below the surface while most conversation stays near the shore. What you show is a fraction of what is moving in you, and most of it is hard to put into words. You are not exactly lonely, but you live a long way down from where people usually meet you.",
   "dm_overview": "The Ocean is Yang Water, the water that never learned the meaning of far. Early winter is its season, pulling everything down into depth and moving on under a still surface. It is the open sea and the long river, the current that crosses what the eye gives up on. Past the harbor mouth it keeps its own maps.",
   "who": null,
   "energy_faces": null,
@@ -566,5 +566,18 @@
   "shadows": "REVIVED 2026-10-27 from __ore (the Day Master page, one face per energy: a gift through a catalyst, a shadow through a friction)",
   "energy_faces": "RETIRED 2026-11-14 (owner EF1 A): replaced on screen by the ladder (STEM.ladder, TEMPLATED tpl_ladder)",
   "ladder": "RULED 2026-11-13 (owner P-壬 A; the Blade from V0–V9 A): the revelation's stem lines on the explanation ladder"
- }
+ },
+ "__ore": {
+  "retired_2026-11-29_yn1": {
+   "yourNature_desc": "You think in fathoms while most conversation happens at the shoreline. What you show is a fraction of what's moving, and most of it simply doesn't travel well in words. The distance isn't loneliness exactly. It's just how far down you actually live."
+  }
+ },
+ "$provenance": [
+  {
+   "field": "yourNature_desc",
+   "date": "2026-11-29",
+   "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+   "replaced": "1 line(s), see __ore.retired_2026-11-29_yn1"
+  }
+ ]
 }
