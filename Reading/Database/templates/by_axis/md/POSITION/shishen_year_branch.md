@@ -28,7 +28,7 @@
 | `teaser` | Somewhere early, someone fed you well, in every sense. That ease still lives underneath you, and providing for others will keep quietly providing for you. |
 | `domain_readings.Family` | Your family carries sweetness, because someone in its early generations cared for others generously, and that care still reaches you as an instinct for kinship and comfort. You gather relatives the way a hearth gathers chairs. Keep the recipes and the rituals going, since they are the real inheritance and you are their keeper. |
 | `domain_readings.Health` | You have a friendly constitution, and you digest food and life well, bouncing back with rest and a proper meal. Your risks come from indulgence more than from fragility. Keep your pleasures rhythmic, alternating feasts with lighter days, and your body carries you a long way. |
-| `life_chapter` | The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You draw on your grandparents and the older cooks in your family, and their blessing reaches you through whoever kept the family fed. Keep their recipes and their names alive. The care you inherited is meant to be passed on, and it grows each time you host. |
 | `turn_catalyst` | If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first. |
 | `turn_friction` | You slide from ease into indulgence when this side runs high, eating comfort long past what nourishes you. Keep the feasts and add a few fasts. |
@@ -58,3 +58,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, this root drifts: sweetness used as sedative, the couch quietly winning years. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, ease becomes indulgence here: comfort eaten past nourishment. Keep the feasts, add the fasts. |
+| `retired_2026-11-29_unshown.life_chapter` | The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since. |

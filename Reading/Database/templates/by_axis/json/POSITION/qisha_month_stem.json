@@ -26,7 +26,7 @@
       "Career": "You look like the one in charge before you say anything, and you are at your best in high-stakes work like operations, crises and leading under strain. You climb fastest exactly where other people crack. Pick the battles worth your strength and hand the skirmishes to others. Either way, you grow into real authority in your Home Chapter.",
       "Social": "You earn respect from colleagues first and warmth second, in that order, and you build your working circle from proven people. You scare off casual people with your intensity and draw in the serious ones. Keep one irreverent friend on your team, because when you lead you need a court jester you trust."
     },
-    "life_chapter": "Your rising chapter is a campaign: the prime decades hand you pressure and watch you convert it, promotion by crisis, rank by weather survived. Expect your reputation to be forged in the storms others avoided. The era pays commanders, and it is paying you.",
+    "life_chapter": null,
     "relations": "You trust the colleagues who shared hard projects with you, and they stay loyal precisely because that loyalty was earned under fire. If your parents worry about your workload in these years, show them your rank now and then, because it reads better to them than your schedule.",
     "turn_catalyst": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter.",
     "turn_friction": "When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week.",
@@ -70,6 +70,9 @@
         "shadow_line": "Overloaded, the commander cannot be off duty: relaxation experienced as dereliction.",
         "turn_catalyst": "Run thin, the command waits in reserve: capability visible, stakes unclaimed. Take point on one hard thing this quarter. The era notices.",
         "turn_friction": "Run heavy, everything becomes an operation: meetings run, people managed, evenings scheduled. Stand down one day a week, fully."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your rising chapter is a campaign: the prime decades hand you pressure and watch you convert it, promotion by crisis, rank by weather survived. Expect your reputation to be forged in the storms others avoided. The era pays commanders, and it is paying you."
       }
     }
   },
@@ -212,6 +215,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

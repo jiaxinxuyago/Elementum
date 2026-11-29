@@ -28,7 +28,7 @@
       "Mind": "You have fed your own mind since you were small, teaching yourself in the corners and staying curious past every curriculum. Your early years gave you a self-reliant mind that most people do not develop. Trust it, because what you teach yourself stays taught, and the syllabus has been yours from the start.",
       "Growth": "In each stage of your life you grow through the unusual door, whether an odd mentor, a sideways opportunity or a path few people recommended. Keep walking through those doors. The conventional ones were open to you all along, but empty for someone built like you."
     },
-    "life_chapter": "Your early chapter grew in the margins: nourishment found sideways, wisdom gathered from unassigned shelves. Those quiet roots feed everything unusual and valuable about you now. Expect your beginnings to make sense only in retrospect, and gloriously.",
+    "life_chapter": null,
     "relations": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honor it by giving care in your own strange way too.",
     "turn_catalyst": "If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment.",
     "turn_friction": "If you lean on this side too hard, you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week.",
@@ -83,6 +83,9 @@
         "teaser": "Your roots hold an unusual nurture: care that came sideways, through books, silence, or an unconventional guardian. Solitude restores you, and always will.",
         "turn_catalyst": "Run thin, the margins go unread: the self-feeding mind on rations. Claim your hour of strange study daily. It is nourishment, literally.",
         "turn_friction": "Run heavy, the sideways becomes the only direction: help refused unless unusual. Accept one ordinary kindness plainly."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter grew in the margins: nourishment found sideways, wisdom gathered from unassigned shelves. Those quiet roots feed everything unusual and valuable about you now. Expect your beginnings to make sense only in retrospect, and gloriously."
       }
     }
   },
@@ -258,6 +261,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

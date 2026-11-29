@@ -28,7 +28,7 @@
       "Family": "You keep your family inside your protection in later life, and they feel your walls more than your embrace, though both are love. Show them the doors in those walls, so they know how to reach you. You make your later years your best when your household knows it is both guarded and cherished.",
       "Growth": "Your discipline stays on duty in later life, and you grow by putting it to work through new practices, standards you keep and one campaign more than you planned. You stay strong at your core by keeping that discipline in use. Leave time open for rest and for visitors too, because a fortress ages best with a garden inside."
     },
-    "life_chapter": "Your late chapter holds the garrison: routines kept, standards held, protection running silently under everything. Expect stronger last decades than most, carried by discipline that forgot how to stop. Add the garden to the fortress. It is the one structure still missing.",
+    "life_chapter": null,
     "relations": "Your family and the people who depend on you live safely inside arrangements they rarely see. You build your care into their lives like an architect. Show them the plans now and then so their thanks finds its way to you, and put your guarded love into words too.",
     "turn_catalyst": "If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine.",
     "turn_friction": "When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned.",
@@ -103,6 +103,9 @@
         "teaser": "The root of your late years is discipline that never quite retires. Standing and respect build, and so does the urge for one more campaign. Keep a gate for rest.",
         "turn_catalyst": "Run thin, the garrison understaffs: discipline available, structure unbuilt. Set the daily drill this month. The root grows on routine.",
         "turn_friction": "Run heavy, the fortress admits no weather: spontaneity processed at the gate. Leave one day a week unplanned."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter holds the garrison: routines kept, standards held, protection running silently under everything. Expect stronger last decades than most, carried by discipline that forgot how to stop. Add the garden to the fortress. It is the one structure still missing."
       }
     }
   },
@@ -331,6 +334,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

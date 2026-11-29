@@ -26,7 +26,7 @@
       "Career": "At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model.",
       "Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one."
     },
-    "life_chapter": "Your rising chapter builds on bedrock: the prime decades stack earned things, skills, savings, standing, layer by unspectacular layer. Expect to be underestimated at thirty and unbudgeable at fifty. The era’s whole trick is refusing to interrupt yourself. Keep laying courses.",
+    "life_chapter": null,
     "relations": "The colleagues you keep for the long haul are your people at work, with ties that last decades and references that speak warmly of you. You keep your work promises the way other people keep photographs. Your network does not dazzle or fail, so check in with each of them once a year.",
     "turn_catalyst": "When you delay the slow work, your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient.",
     "turn_friction": "When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar.",
@@ -72,6 +72,9 @@
         "teaser": "Your prime is built on earned ground: income you can explain, assets you maintain. It grows slower than you would like, so give it the years it needs.",
         "turn_catalyst": "Run thin, the bedrock waits unbuilt: patience present, first courses unlaid. Start the boring valuable thing now. Time is the other ingredient.",
         "turn_friction": "Run heavy, the building never pauses: maintenance as compulsion, rest as risk. Schedule the fallow season deliberately."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your rising chapter builds on bedrock: the prime decades stack earned things, skills, savings, standing, layer by unspectacular layer. Expect to be underestimated at thirty and unbudgeable at fifty. The era’s whole trick is refusing to interrupt yourself. Keep laying courses."
       }
     }
   },
@@ -220,6 +223,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

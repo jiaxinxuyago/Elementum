@@ -28,7 +28,7 @@
 | `teaser` | You do your best work as nobody’s junior. Midlife rewards your independence, though shared money with friends will need clearer lines than friendship likes. |
 | `domain_readings.Career` | You work like a soloist playing in public, rising when people see your skill, owning whole tasks and stalling where credit gets blurred. Choose roles where it is clear who did what. You get promoted when your workmanship is on view, so work where your work can be seen and signed. |
 | `domain_readings.Social` | You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. Let two or three of them all the way in. You keep your crowd small on purpose, and it holds when you choose well. |
-| `life_chapter` | Your rising chapter is the proving decades: from your late teens through your thirties, life keeps handing you solo assignments, and each one carried alone becomes reputation. The era rewards independence and punishes waiting for rescue. Build the name early. It compounds. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you, sharpen you and now and then send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life. |
 | `turn_catalyst` | When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot. |
 | `turn_friction` | At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose. |
@@ -59,3 +59,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the equal becomes the rival everywhere: every meeting a quiet arm-wrestle. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the seat wants spine practice: take one task wholly yours this season and decline the co-pilot. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, self-reliance walls you in at work: delegation feels like defeat. Hand one wheel over on purpose. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter is the proving decades: from your late teens through your thirties, life keeps handing you solo assignments, and each one carried alone becomes reputation. The era rewards independence and punishes waiting for rescue. Build the name early. It compounds. |

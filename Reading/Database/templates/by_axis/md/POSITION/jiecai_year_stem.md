@@ -28,7 +28,7 @@
 | `teaser` | Daring runs in your bloodline and shows early. Money moves fast around you, in and out, so back your nerve with a ledger someone honest keeps. |
 | `domain_readings.Wealth` | You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts. |
 | `domain_readings.Social` | You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes. |
-| `life_chapter` | Your early chapter ran on nerve: a family line of risk and generosity, fortunes in motion, a child who learned that boldness gets fed first. The daring you inherited opens doors patience never finds. The bookkeeping you did not inherit is the one skill worth adding. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty. |
 | `turn_catalyst` | When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use. |
 | `turn_friction` | When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, daring becomes performance: risks taken for the audience, paid for alone. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the nerve idles: chances watched instead of taken. Bet something small and social this month. The inheritance activates on use. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, all of this runs louder: charm spending faster than it earns. Appoint one boring account no charm can reach. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter ran on nerve: a family line of risk and generosity, fortunes in motion, a child who learned that boldness gets fed first. The daring you inherited opens doors patience never finds. The bookkeeping you did not inherit is the one skill worth adding. |

@@ -28,7 +28,7 @@
 | `teaser` | You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary. |
 | `domain_readings.Career` | At work people see the officer in you, reliable, correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself. |
 | `domain_readings.Social` | Your circle makes you the responsible one, the emergency contact for whole departments, the keeper of the calendars, the colleague the grown-ups trust. That is how they show you respect. Accept the role and put a price on it, and keep one hobby with no rules, because even a judge needs a garden. |
-| `life_chapter` | Your rising chapter climbs by record: the prime decades stack titles, references, and a name that opens doors before you knock. Expect promotion by trust rather than campaign. The era rewards your correctness with rank, and rank with more correctness. Schedule some mischief. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your bosses trusted you early, your mentors wrote the letters and your seniors said your name in the right meetings. Repay them by becoming that person for someone coming up behind you. The ladder you climbed stays standing only while you hold it for the next one up. |
 | `turn_catalyst` | You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think. |
 | `turn_friction` | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Leave your title at the door with your shoes. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.teaser` | The working world sees the officer in you: reliable, correct, promotable. Your career climbs by rank and record, and your name will matter more than your salary. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the record goes unread: correctness kept, candidacy never filed. Apply upward this quarter. The name is stronger than you price it. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the office follows you home: rank worn at dinner. Leave the title at the door with the shoes. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter climbs by record: the prime decades stack titles, references, and a name that opens doors before you knock. Expect promotion by trust rather than campaign. The era rewards your correctness with rank, and rank with more correctness. Schedule some mischief. |

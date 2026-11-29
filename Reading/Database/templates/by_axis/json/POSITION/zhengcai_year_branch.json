@@ -26,7 +26,7 @@
       "Family": "Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you.",
       "Wealth": "You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge."
     },
-    "life_chapter": "Your early chapter was quietly provisioned: a childhood of counted carefully and enough, where money had manners and promises held. The solvency you absorbed before understanding it remains your deepest asset. Expect stability to follow you the way it furnished those first years.",
+    "life_chapter": null,
     "relations": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them.",
     "turn_catalyst": "If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake.",
     "turn_friction": "When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight.",
@@ -74,6 +74,9 @@
         "teaser": "Thrift is in your roots: a home that counted carefully and wasted little. Your savings compound the same way, quietly, and earlier than anyone notices.",
         "turn_catalyst": "Run thin, the root underclaims: stability inherited, never quite trusted. Start the smallest steady account this month and watch the temperament wake.",
         "turn_friction": "Run heavy, the counting tightens: every joy invoiced against the future. Spend one planned sum on pure delight."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter was quietly provisioned: a childhood of counted carefully and enough, where money had manners and promises held. The solvency you absorbed before understanding it remains your deepest asset. Expect stability to follow you the way it furnished those first years."
       }
     }
   },
@@ -211,6 +214,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

@@ -26,7 +26,7 @@
       "Love": "You want a love that is anything but mild, with a partner who has force of their own. Your marriage thrives when you two aim that pressure outward, at shared missions, shared projects and shared rivals. If you turn it on each other, the same charge becomes an argument without end, so keep it aimed outward.",
       "Health": "Your body keeps score of every round at home, and a season of fighting lands in your sleep, your shoulders and your appetite. You stay well by keeping your house at peace. Make up before midnight as a health habit, and your strength holds."
     },
-    "life_chapter": "Your home chapter has weather: the adult decades build a household with force in it, passion, campaigns, renovation in every sense. Expect a marriage that could run a company. The era’s discipline is keeping the war outside the walls, and it is learnable.",
+    "life_chapter": null,
     "relations": "Your partner brings this force into your life, someone with their own authority who is unimpressed by yours, and that is exactly why you were drawn in. You chose a co-commander, so share the lead. Divide the work at home clearly, keep your loyalty whole, and your household runs beautifully.",
     "turn_catalyst": "If you hold your intensity in at home, the passion between you and your partner fades into politeness. Start a shared project this season, because your marriage runs on missions.",
     "turn_friction": "When your intensity turns inward, you put the partner you love under siege. Give way on one small thing each day, because that is your strongest move.",
@@ -77,6 +77,9 @@
         "teaser": "You are drawn to intensity at close range: a partner with force, a home with weather. Love holds when the two of you aim the pressure outward together.",
         "turn_catalyst": "Run thin, the intensity banks itself: passion rationed into politeness. Start a shared campaign this season. The marriage runs on missions.",
         "turn_friction": "Run heavy, the voltage arcs inward: love as siege. Surrender something small daily. It is the strongest move available."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your home chapter has weather: the adult decades build a household with force in it, passion, campaigns, renovation in every sense. Expect a marriage that could run a company. The era’s discipline is keeping the war outside the walls, and it is learnable."
       }
     }
   },
@@ -237,6 +240,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

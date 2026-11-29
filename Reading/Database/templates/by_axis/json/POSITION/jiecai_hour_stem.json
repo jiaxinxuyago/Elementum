@@ -26,7 +26,7 @@
       "Wealth": "You keep your signature money habits in later life, backing bold ventures, giving generously and hearing requests that sound like opportunity. You hold your estate together with one discipline, a yearly limit on how much your yes costs. Set it, give freely inside it, and your generosity ends as a legacy instead of a leak.",
       "Growth": "In your Late Chapter you grow through young, daring people, their ventures and their nerve, with your experienced judgment on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely."
     },
-    "life_chapter": "Your late chapter stays in the game: backing ventures, funding nerve, refusing the spectator seat. The last decades run warmer and more generous than most, and the only threat is unbounded yes. Fence the giving, keep the fire, and the ending reads like a patron’s, not a lesson.",
+    "life_chapter": null,
     "relations": "Your children and the people you mentor are young and bold, and they look to you for backing. They copy your nerve before your caution, which is the right order and an expensive one. Teach them the bookkeeping alongside the daring, and you leave them the real inheritance.",
     "turn_catalyst": "When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter.",
     "turn_friction": "Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door.",
@@ -83,6 +83,9 @@
         "teaser": "You will show the future your nerve: heirs and juniors copy your boldness first. Budget for late generosity, because people will ask, and you will want to say yes.",
         "turn_catalyst": "Run thin, the patron stays retired: nerve intact, checkbook shy. Back one small bold thing this year. The chapter wants you in it.",
         "turn_friction": "Run heavy, the yes outruns the ledger: every knock answered with funding. Publish your annual number and let it answer the door."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter stays in the game: backing ventures, funding nerve, refusing the spectator seat. The last decades run warmer and more generous than most, and the only threat is unbounded yes. Fence the giving, keep the fire, and the ending reads like a patron’s, not a lesson."
       }
     }
   },
@@ -255,6 +258,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

@@ -28,7 +28,7 @@
 | `teaser` | As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still. |
 | `domain_readings.Wealth` | You learned early that money moves, in a household that spent on people and chances and found its money through open doors rather than vaults. You picked up their eye for openings and their loose grip on cash. Keep one account fixed and out of charm’s reach, and leave the rest in play where it belongs. |
 | `domain_readings.Family` | You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honor that generosity by adding the one thing they skipped, a floor of savings beneath it. |
-| `life_chapter` | Your early chapter watched money move: generosity visible, fortunes fluid, opportunity treated as a family member. It gave you ease around risk that vault-raised people never learn. Expect openings to find you lifelong, and expect to need the anchor you were never handed. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately. |
 | `turn_catalyst` | When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move. |
 | `turn_friction` | When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_humanized.teaser` | Generosity was visible in your beginnings: a family that spent on people and chances. Money finds you through motion and strangers, rarely through sitting still. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, everything circulates: money, favors, attention, none of it settling. Anchor one asset this year and let it bore you. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter watched money move: generosity visible, fortunes fluid, opportunity treated as a family member. It gave you ease around risk that vault-raised people never learn. Expect openings to find you lifelong, and expect to need the anchor you were never handed. |

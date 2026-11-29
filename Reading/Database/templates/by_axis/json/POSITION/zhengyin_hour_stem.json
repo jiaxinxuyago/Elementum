@@ -28,7 +28,7 @@
       "Growth": "In your later years you grow by giving your learning a form, in classes, letters and notes that last after you. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
       "Mind": "Your mind ages like a well-kept library, warm, in order and visited more each year. You stay clear because you keep lending what you know. Stay in circulation by answering questions and returning letters promptly, because a mind people keep consulting stays well preserved."
     },
-    "life_chapter": "Your late chapter is the teaching one: the last decades give away what the earlier ones gathered, and the giving is the glory. Expect to be consulted, quoted, and quietly beloved. Protect the young deliberately, the way someone once protected you. That is the estate.",
+    "life_chapter": null,
     "relations": "In later life you shelter the young, your children, your students and strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Protect them on purpose, because someone once did that for you and it made all the difference.",
     "turn_catalyst": "When you teach only out loud, people hear your wisdom but have no record to keep. Write the notes this year, since a shelf of them is your succession plan.",
     "turn_friction": "When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering.",
@@ -103,6 +103,9 @@
         "teaser": "You will end as the elder people consult: knowledge kept warm and given away. Teach deliberately, because your protection of others is what history keeps.",
         "turn_catalyst": "Run thin, the teaching stays oral: wisdom given, form ungiven. Write the notes this year. The shelf is the succession plan.",
         "turn_friction": "Run heavy, the giving empties the giver: everyone sheltered except you. Accept protection from the protected. They have been offering."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter is the teaching one: the last decades give away what the earlier ones gathered, and the giving is the glory. Expect to be consulted, quoted, and quietly beloved. Protect the young deliberately, the way someone once protected you. That is the estate."
       }
     }
   },
@@ -326,6 +329,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

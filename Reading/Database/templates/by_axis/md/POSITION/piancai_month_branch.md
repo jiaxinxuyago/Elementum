@@ -28,7 +28,7 @@
 | `teaser` | In your prime you work on a trader’s instinct, sensing value moving before it moves. Trust it out in the field, and let someone patient keep the vault. |
 | `domain_readings.Career` | You have a trader’s instinct, and you sense where value is heading before it moves. Work in markets, sourcing or scouting suits you outright. In any other field, make yourself the one who sees around corners, because that is the job under your job. |
 | `domain_readings.Wealth` | Through your working years you earn in cycles of surge, harvest, quiet and surge again. Your skill is to stay disciplined in the middle of a hot streak, skimming part of every peak into something slow and patient. Let a steady partner mind the savings, and your cycles build on each other instead of just repeating. |
-| `life_chapter` | Your rising chapter reads the weather: the prime decades reward your feel for movement, in markets, in crowds, in moments. Expect income shaped like seasons and instincts that improve with use. The era’s fortune goes to the harvester you choose to become at every peak. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You do best with partners of the opposite temper, at work and at home, people patient enough to hold what you catch. Choose them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth. |
 | `turn_catalyst` | When a steady salary lets your instincts idle, you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use. |
 | `turn_friction` | When you treat every season as hunting season, you count rest as a loss. Sit out one obvious opening on purpose, and notice that you came through fine. |
@@ -64,3 +64,4 @@
 | `retired_2026-11-29_humanized.teaser` | Under your prime runs a trader’s instinct: you sense value moving before it moves. Trust it in the field, and let someone patient mind the vault. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the weather goes unread: instincts idling in a salaried calm. Paper-trade something this season. The eye stays sharp only in use. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, every season is hunting season: rest read as loss. Sit out one obvious opening on purpose, and notice you survived. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter reads the weather: the prime decades reward your feel for movement, in markets, in crowds, in moments. Expect income shaped like seasons and instincts that improve with use. The era’s fortune goes to the harvester you choose to become at every peak. |

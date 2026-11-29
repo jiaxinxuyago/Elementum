@@ -28,7 +28,7 @@
 | `teaser` | You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage. |
 | `domain_readings.Social` | You arrived brightly at every gathering as a child and people remembered you, the quick one with the sharp tongue that adults quoted. Around you, people still split into the delighted and the offended, and both camps stay full. Spend your time on the delighted, since they were your real audience from the start. |
 | `domain_readings.Mind` | Your mind has run ahead of the crowd since childhood. You spotted patterns early, outgrew scripts fast and got bored before anyone gave you permission. Feed it stages and hard problems in equal measure. When you starve it, it critiques, and when you feed it well, it creates, so the whole difference is diet. |
-| `life_chapter` | Your early chapter sparkled and chafed: brilliance noticed young, authority questioned younger. The friction of those years was voltage finding a circuit. Expect your luck to improve every year you choose your own stage, and it started improving the day you left the assigned one. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not follow a script. Forgive the ones who tried to write one for you, because giving direction was how they showed love, even when it missed. |
 | `turn_catalyst` | If you dim your brightness, you ration your wit and turn down stages. Say the clever, true thing out loud this week, because people were waiting. |
 | `turn_friction` | When your sparkle starts to cut, you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, brilliance demands witnesses: unwatched excellence feeling like waste. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the brightness banks itself: wit rationed, stages declined. Say the clever true thing out loud this week. The world was waiting. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the sparkle cuts: every audience a jury, every silence a review. Perform for joy one night, scoreless. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter sparkled and chafed: brilliance noticed young, authority questioned younger. The friction of those years was voltage finding a circuit. Expect your luck to improve every year you choose your own stage, and it started improving the day you left the assigned one. |

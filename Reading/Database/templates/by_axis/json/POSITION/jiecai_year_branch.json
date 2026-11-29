@@ -26,7 +26,7 @@
       "Family": "As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive.",
       "Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow your money best with the limits your first home lacked. Keep one private account and one giving budget, and your generosity becomes a joy again."
     },
-    "life_chapter": "Your early chapter blurred mine and yours: a household of pooled resources and open hands, where sharing was survival and boundaries were rude. It made you brave about money and loose about ownership. Expect both to echo lifelong. Keep the bravery. Upgrade the paperwork.",
+    "life_chapter": null,
     "relations": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing.",
     "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty.",
     "turn_friction": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly.",
@@ -70,6 +70,9 @@
         "teaser": "You grew up where mine and yours blurred, and it made you generous and watchful at once. Keep sharing on purpose: looseness with money costs you relationships first.",
         "turn_catalyst": "Run thin, the shared root underfeeds you: giving continues, receiving rusted shut. Ask the pack for one favor this season. They owe you plenty.",
         "turn_friction": "Run heavy, the pool floods: every relative a stakeholder in your wallet. Post the boundaries kindly and hold them plainly."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter blurred mine and yours: a household of pooled resources and open hands, where sharing was survival and boundaries were rude. It made you brave about money and loose about ownership. Expect both to echo lifelong. Keep the bravery. Upgrade the paperwork."
       }
     }
   },
@@ -207,6 +210,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

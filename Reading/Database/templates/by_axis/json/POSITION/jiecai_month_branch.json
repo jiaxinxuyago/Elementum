@@ -28,7 +28,7 @@
       "Wealth": "Through your working years your money comes in surges and leaves with the people around you, through the win, the celebration, a friend’s venture and then a lighter wallet. You fix this at the vault, not at the table. Set up an automatic skim from every surge, then live richly on the rest.",
       "Social": "At work your friends double as the people you share your bets with. You turn friends into partners and partners into costs, and your warmth stays real throughout. People trust your nerve with their hopes, so earn that trust with clear terms. You keep your friends through bold ventures by putting every deal in writing."
     },
-    "life_chapter": "Your rising chapter runs on wagers: the prime decades keep offering stakes, and your instinct to take them is usually right and occasionally expensive. Expect surges, droughts, and a net curve that rewards the brave-with-bookkeeping. The era’s best bet is backing yourself, properly papered.",
+    "life_chapter": null,
     "relations": "Your business partners and backers are in your bets with you, whether they joined by choice or by marrying you. They share your good years and absorb your lean ones, so tell them the odds honestly. Keep family money and venture money at separate tables.",
     "turn_catalyst": "When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive.",
     "turn_friction": "When risk takes over, you spend each win before it lands and share out each venture in advance. Put your savings aside first and celebrate second, in that order.",
@@ -85,6 +85,9 @@
         "teaser": "Under your working life runs a gambler’s pulse: bold moves feel safer to you than waiting. Midlife pays your courage well once partners stop holding your purse.",
         "turn_catalyst": "Run thin, the pulse mutes: safe years that itch. Take one measured stake this year, sized to lose gracefully. The engine needs live current.",
         "turn_friction": "Run heavy, every surge finds an exit: winnings pre-spent, ventures pre-shared. Skim first, celebrate second, always in that order."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your rising chapter runs on wagers: the prime decades keep offering stakes, and your instinct to take them is usually right and occasionally expensive. Expect surges, droughts, and a net curve that rewards the brave-with-bookkeeping. The era’s best bet is backing yourself, properly papered."
       }
     }
   },
@@ -271,6 +274,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

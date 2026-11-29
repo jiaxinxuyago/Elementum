@@ -28,7 +28,7 @@
 | `teaser` | Through your working years you run on performance, outdoing, outshining and now and then overstepping. You earn best from your gift where the format is loose and the spotlight honest. |
 | `domain_readings.Career` | Whatever your title says, you work as an improver, because you see the better version at once and cannot unsee it. Work where revision is the job, like editing, design, strategy or reform, pays you for what others put up with in you. Aim your critique at systems, since systems thank you and people vary. |
 | `domain_readings.Mind` | You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. Give your mind one worthy revision at a time and you build mastery. Hand it every revision at once and you lose sleep. |
-| `life_chapter` | Your rising chapter revises: the prime decades hand you flawed systems and the compulsion to fix them, and your reputation builds on the upgrades. Expect restlessness as the era’s tax and mastery as its payout. One deep specialty calms what ten shallow ones inflame. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You see every colleague as improvable, and that is your lesson. Colleagues who welcome your notes become allies for life, while the rest need your silence more than your insight. Learn to tell them apart before your Home Chapter, because that is your whole social curriculum. |
 | `turn_catalyst` | When you see improvements and keep them to yourself, they compost into frustration. Make one fix public this month, however small. |
 | `turn_friction` | If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure. |
@@ -61,3 +61,4 @@
 | `retired_2026-11-29_humanized.teaser` | Your prime runs on performance: you outdo, outshine, and occasionally overstep. The money follows your gift wherever the format is loose and the spotlight honest. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the critique swallows itself: improvements seen, unsaid, composting into frustration. Publish one fix this month, however small. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the red pen never caps: everything marked up, nothing enjoyed. Read one thing this week purely for pleasure. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter revises: the prime decades hand you flawed systems and the compulsion to fix them, and your reputation builds on the upgrades. Expect restlessness as the era’s tax and mastery as its payout. One deep specialty calms what ten shallow ones inflame. |

@@ -28,7 +28,7 @@
 | `teaser` | You pick hard arenas on purpose, because easy work bores you. In your Home Chapter you turn the campaigns others refused into real power. |
 | `domain_readings.Career` | At heart you run on pressure, choosing the hardest fields because comfort bores you and gaining power in your Home Chapter from jobs others would not touch. You are wired like a fine machine, built to perform and costly to run. Keep it serviced with sleep, training and real decompression, and you stay in charge for a long time. |
 | `domain_readings.Health` | You spend your body like a salary, drawing on adrenaline daily and putting off the bills. If you skip paying in your Rising Chapter, you pay in your Home Chapter. Train hard, rest harder and treat winding down as a professional skill. Look after yourself and you lead for years, or let it slide and your run ends early. |
-| `life_chapter` | Your rising chapter runs under chosen pressure: the prime decades seek out the hard arenas and are built by them. Expect power to arrive through what you survived on purpose. The era’s only real enemy is the maintenance you skip. Skip none of it. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Among colleagues you keep a few deep, lasting friendships with the ones who held the line beside you through hard stretches that people in calmer jobs do not understand. Meet up with them regularly, because with them you speak a shorthand that outsiders miss. |
 | `turn_catalyst` | If you fill your calendar with ease, you leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
 | `turn_friction` | When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.teaser` | Your prime runs under pressure by design: you choose hard arenas because ease bores you. Power arrives midlife, through the campaigns nobody else would take. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the arena stands empty: capacity for pressure, calendar of ease. Enter one worthy fight this year. Boredom is your only real burnout. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the pressure has no off-season: every quarter a campaign. Declare an armistice month and hold it. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter runs under chosen pressure: the prime decades seek out the hard arenas and are built by them. Expect power to arrive through what you survived on purpose. The era’s only real enemy is the maintenance you skip. Skip none of it. |

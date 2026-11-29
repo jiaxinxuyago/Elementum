@@ -28,7 +28,7 @@
       "Health": "As you grow older you stay well through maintenance rather than heroics, keeping checkups like appointments with yourself and eating in moderation without misery. The patience you bring to your accounts pays off in your body too. Tend your health the way you tend the books, regularly, and you keep the energy to enjoy your retirement.",
       "Wealth": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort, on purpose, because you have earned it twice over."
     },
-    "life_chapter": "Your late chapter is provisioned ground: the last decades run on reserves built early and kept honestly, a household that never feels the weather. Expect calm where others meet turbulence. The era’s one assignment is learning to enjoy what you secured.",
+    "life_chapter": null,
     "relations": "Later in life you provide for your children and grandchildren and for the household that rests on your quiet arrangements. They feel the warmth and miss the work behind it. Show them a little of the ledger, so they know what to thank you for.",
     "turn_catalyst": "If you start your later-life saving late, you stand on a thinner floor than you planned. Set up a standing transfer today, since late savings still compound.",
     "turn_friction": "When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your estate can spare it.",
@@ -100,6 +100,9 @@
         "teaser": "Security deepens with age: the root of your late years is provision done right. Children learn thrift from you, and your estate lands where you intend it.",
         "turn_catalyst": "Run thin, the provisioning starts late: floors thinner than the plan. Begin the standing transfer today. Late compounding still compounds.",
         "turn_friction": "Run heavy, the reserves outrank the living: comfort deferred in its own decade. Book the trip. The estate approves."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter is provisioned ground: the last decades run on reserves built early and kept honestly, a household that never feels the weather. Expect calm where others meet turbulence. The era’s one assignment is learning to enjoy what you secured."
       }
     }
   },
@@ -317,6 +320,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

@@ -28,7 +28,7 @@
 | `teaser` | You carry the restlessness of a wanderer somewhere back in your family. You find more of your openings far from home, farther than feels comfortable. |
 | `domain_readings.Family` | There is a wanderer in your family’s past, the relative who left and the move that made the family, and you inherited that restlessness. Your ties stretch across distances and hold. Keep up with the relatives who live far away through visits and calls, because travel built your family and travel keeps it going. |
 | `domain_readings.Wealth` | Your money carries a passport, because you find your openings away from home, in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time. |
-| `life_chapter` | Your early chapter planted the itch: somewhere in the roots, movement was survival or salvation, and it lives in you as a quiet pull toward elsewhere. Expect your best luck at a distance and your best rest at home. The design wants both. Alternate deliberately. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your relatives live scattered across cities or seas, and your ties to them survive the distance because distance is what made them. You are the one who links the far ends of the family. Make the calls the others leave unmade, because the family web holds while you hold it. |
 | `turn_catalyst` | When you leave your itch to travel unscratched, you hear the call and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance. |
 | `turn_friction` | When you wander too long, you lose the map home and keep moving to avoid what you would rather not face. Return on purpose, and bring the stories with you. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.teaser` | Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the itch goes unscratched: elsewhere calling, tickets unbought. Go somewhere this quarter. The root feeds on horizon. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the wandering forgets the map home: motion as avoidance. Return deliberately, and bring the stories. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter planted the itch: somewhere in the roots, movement was survival or salvation, and it lives in you as a quiet pull toward elsewhere. Expect your best luck at a distance and your best rest at home. The design wants both. Alternate deliberately. |

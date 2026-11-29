@@ -28,7 +28,7 @@
 | `teaser` | Up close you want intensity, a partner with force and a home with some weather in it. Your love holds when you both turn that pressure outward together. |
 | `domain_readings.Love` | You want a love that is anything but mild, with a partner who has force of their own. Your marriage thrives when you two aim that pressure outward, at shared missions, shared projects and shared rivals. If you turn it on each other, the same charge becomes an argument without end, so keep it aimed outward. |
 | `domain_readings.Health` | Your body keeps score of every round at home, and a season of fighting lands in your sleep, your shoulders and your appetite. You stay well by keeping your house at peace. Make up before midnight as a health habit, and your strength holds. |
-| `life_chapter` | Your home chapter has weather: the adult decades build a household with force in it, passion, campaigns, renovation in every sense. Expect a marriage that could run a company. The era’s discipline is keeping the war outside the walls, and it is learnable. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your partner brings this force into your life, someone with their own authority who is unimpressed by yours, and that is exactly why you were drawn in. You chose a co-commander, so share the lead. Divide the work at home clearly, keep your loyalty whole, and your household runs beautifully. |
 | `turn_catalyst` | If you hold your intensity in at home, the passion between you and your partner fades into politeness. Start a shared project this season, because your marriage runs on missions. |
 | `turn_friction` | When your intensity turns inward, you put the partner you love under siege. Give way on one small thing each day, because that is your strongest move. |
@@ -72,3 +72,4 @@
 | `retired_2026-11-29_humanized.teaser` | You are drawn to intensity at close range: a partner with force, a home with weather. Love holds when the two of you aim the pressure outward together. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the intensity banks itself: passion rationed into politeness. Start a shared campaign this season. The marriage runs on missions. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the voltage arcs inward: love as siege. Surrender something small daily. It is the strongest move available. |
+| `retired_2026-11-29_unshown.life_chapter` | Your home chapter has weather: the adult decades build a household with force in it, passion, campaigns, renovation in every sense. Expect a marriage that could run a company. The era’s discipline is keeping the war outside the walls, and it is learnable. |

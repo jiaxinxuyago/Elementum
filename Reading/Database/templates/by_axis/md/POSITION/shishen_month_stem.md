@@ -28,7 +28,7 @@
 | `teaser` | The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best. |
 | `domain_readings.Career` | Your career grows on appetite, so the jobs you love visibly outshine the ones you push yourself through, and people can tell which is which. Build your living around what you would half-do for free. Enjoyment is how you get things done, and it does not carry over into joyless work. |
 | `domain_readings.Social` | Colleagues relax around you, and that ease is a real career asset. Tension leaves a meeting when you walk in, and deals close over meals you suggested. Use that gift on purpose, because as the one who hosts at work you quietly end up holding the address book. |
-| `life_chapter` | Your rising chapter flows rather than climbs: the prime decades reward your ease with steady output and pleasant company, and the only tax is drift. Pick one craft to deepen deliberately through your thirties. Ease plus chosen depth is the whole formula for your era. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your colleagues and creative peers gather around you, collaborators drawn by your ease and students drawn by your generosity. If your parents read your easy flow as a lack of ambition in these years, show them the finished work now and then and let it answer for you. |
 | `turn_catalyst` | When you ration your enjoyment, your flow narrows and your output follows it down. Feed your appetite first and your career eats second, as it has from the start. |
 | `turn_friction` | When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, pleasantness replaces progress: beloved in every meeting, absent from every decision. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the flow narrows: enjoyment rationed, output following it down. Feed the appetite first, the career eats second. It always worked that way. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the ease coasts: flowing everywhere, arriving nowhere. Choose one current and ride it to the sea. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter flows rather than climbs: the prime decades reward your ease with steady output and pleasant company, and the only tax is drift. Pick one craft to deepen deliberately through your thirties. Ease plus chosen depth is the whole formula for your era. |

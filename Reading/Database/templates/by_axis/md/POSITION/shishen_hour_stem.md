@@ -28,7 +28,7 @@
 | `teaser` | What you make late in life may outshine everything before it. Children and students take after your gifts, and your last chapters read sweeter than your first. |
 | `domain_readings.Family` | You carry the family’s sweetness as an elder, the one who hosts, gives and marks birthdays with actual presents. Your children and grandchildren take after your gifts more than your advice. Cook with them, because your recipes are the will they will actually read. |
 | `domain_readings.Career` | Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people, at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story. |
-| `life_chapter` | Your late chapter reads like dessert: the sweetness of the whole life concentrates at the end, projects finished, tables full, gifts landing in the right hands. Expect your last productive decades to be your most beloved ones. Schedule them like the harvest they are. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your students and your grandchildren carry this side of you forward, inheriting your ease and your recipes. They come to you hungry for exactly what you have. Feed them without a lesson plan, because the best of you passes on over meals rather than lectures. |
 | `turn_catalyst` | When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year, because someday is a place setting, not a date. |
 | `turn_friction` | If hosting takes over, you keep the kitchen open until you are worn out. Let your visitors wash up, because they have been waiting to help. |
@@ -75,3 +75,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the giver retires into the giving: presence replaced by presents. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the late gift waits politely: projects postponed into someday. Finish one beautiful thing this year. Someday is a place setting, not a date. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the hosting never closes: generous to depletion. Let the guests wash up. They have been waiting to. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter reads like dessert: the sweetness of the whole life concentrates at the end, projects finished, tables full, gifts landing in the right hands. Expect your last productive decades to be your most beloved ones. Schedule them like the harvest they are. |

@@ -26,7 +26,7 @@
       "Social": "You open with warmth, and it has served you well from the start, because people relax when they meet you and remember how it felt. Your social credit grows each time you host, feed people or put them at ease. Spend it generously, since the circles you warm give the warmth back with interest.",
       "Health": "You started life with a friendly constitution, and rhythm keeps it that way, with regular meals, honest sleep and pleasure taken without guilt. What puts you at risk is excess, not fragility. Alternate the feasts with quiet days, and your body carries you smiling into your Late Chapter."
     },
-    "life_chapter": "Your early chapter was visibly sweet: charm noticed young, ease worn openly, doors that opened because you were pleasant to have around. The generosity you learned in those years remains your best economics. Expect life to keep feeding whoever keeps feeding others. That was always the deal.",
+    "life_chapter": null,
     "relations": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When the family table passes to you, host it gladly, because that is how it should go.",
     "turn_catalyst": "When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them.",
     "turn_friction": "When sweetness overflows, you please all comers and fade into the furniture. Save your real warmth for those who deserve it, and lukewarm is fine for the rest.",
@@ -69,6 +69,9 @@
         "shadow_line": "Overloaded, charm becomes the whole job: liked everywhere, known nowhere.",
         "turn_catalyst": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Openings reach you only when you go out to meet them.",
         "turn_friction": "Run heavy, the sweetness overpours: pleasing everyone, becoming furniture. Warm the deserving. Lukewarm is fine for the rest."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter was visibly sweet: charm noticed young, ease worn openly, doors that opened because you were pleasant to have around. The generosity you learned in those years remains your best economics. Expect life to keep feeding whoever keeps feeding others. That was always the deal."
       }
     }
   },
@@ -199,6 +202,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

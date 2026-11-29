@@ -26,7 +26,7 @@
       "Social": "You sort the people in your life by respect, and they either match your intensity or orbit around it, and both suit you. You walked into each group as a force and learned diplomacy later, if you learned it at all. Keep two peers who push back, because without friction you forget how heavy your authority is.",
       "Career": "You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armor for, since you wear it either way."
     },
-    "life_chapter": "Your early chapter carried visible weight: a demanding house, a hard start, a name that needed defending, and everyone could see you carrying it. The carrying built you in public. Expect tests to keep arriving early in every new arena, and promotions to follow them.",
+    "life_chapter": null,
     "relations": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and, in their own way, shaped you most. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was.",
     "turn_catalyst": "When you have earned authority but dodge the arenas that need it, you leave your command idle. Take the demanding role this season and use your early training.",
     "turn_friction": "When your armor stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose.",
@@ -72,6 +72,9 @@
         "teaser": "Your beginnings carried real pressure, and everyone could see you carrying it. It forged you early. Authority found you young and still tests you, so plan for it.",
         "turn_catalyst": "Run thin, the command idles: authority earned, arenas avoided. Take the demanding seat this season. The early training wants using.",
         "turn_friction": "Run heavy, the armor stays on at home: every dinner a debriefing. Disarm at the door, nightly, on purpose."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter carried visible weight: a demanding house, a hard start, a name that needed defending, and everyone could see you carrying it. The carrying built you in public. Expect tests to keep arriving early in every new arena, and promotions to follow them."
       }
     }
   },
@@ -209,6 +212,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

@@ -26,7 +26,7 @@
       "Career": "Whatever your title says, you work as an improver, because you see the better version at once and cannot unsee it. Work where revision is the job, like editing, design, strategy or reform, pays you for what others put up with in you. Aim your critique at systems, since systems thank you and people vary.",
       "Mind": "You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. Give your mind one worthy revision at a time and you build mastery. Hand it every revision at once and you lose sleep."
     },
-    "life_chapter": "Your rising chapter revises: the prime decades hand you flawed systems and the compulsion to fix them, and your reputation builds on the upgrades. Expect restlessness as the era’s tax and mastery as its payout. One deep specialty calms what ten shallow ones inflame.",
+    "life_chapter": null,
     "relations": "You see every colleague as improvable, and that is your lesson. Colleagues who welcome your notes become allies for life, while the rest need your silence more than your insight. Learn to tell them apart before your Home Chapter, because that is your whole social curriculum.",
     "turn_catalyst": "When you see improvements and keep them to yourself, they compost into frustration. Make one fix public this month, however small.",
     "turn_friction": "If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure.",
@@ -66,6 +66,9 @@
         "teaser": "Your prime runs on performance: you outdo, outshine, and occasionally overstep. The money follows your gift wherever the format is loose and the spotlight honest.",
         "turn_catalyst": "Run thin, the critique swallows itself: improvements seen, unsaid, composting into frustration. Publish one fix this month, however small.",
         "turn_friction": "Run heavy, the red pen never caps: everything marked up, nothing enjoyed. Read one thing this week purely for pleasure."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your rising chapter revises: the prime decades hand you flawed systems and the compulsion to fix them, and your reputation builds on the upgrades. Expect restlessness as the era’s tax and mastery as its payout. One deep specialty calms what ten shallow ones inflame."
       }
     }
   },
@@ -190,6 +193,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

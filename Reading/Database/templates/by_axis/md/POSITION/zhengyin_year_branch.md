@@ -29,7 +29,7 @@
 | `domain_readings.Family` | You were nurtured for real early on, by a mother’s warmth that sank in or by a caretaker whose steadiness became your own nervous system. You trust first because trust proved itself to you early. Guard that habit, because it is rarer than any talent and worth more. |
 | `domain_readings.Growth` | You grow from safety, so you try hardest from a sheltered place and learn best when you feel held. Build a secure base on purpose before each leap. Needing that base is simply how you are made, and what you build from it succeeds sooner. |
 | `domain_readings.Health` | Your constitution is kind and forgiving, so you bounce back well and age gently. It asks one thing of you, that you accept care instead of only giving it. Each time you are run down, let yourself be looked after, because your body remembers who let it be loved. |
-| `life_chapter` | Your early chapter was held: nurture deep enough to become your nervous system, warmth that still steadies your pulse in hard seasons. Those roots are your lifelong advantage. Expect to trust first and be right about it more often than the guarded ever are. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your mother, or whoever mothered you, gave you the care that became your baseline. What runs between you goes deeper than words. Look after that tie while there is time, grieve it fully when it ends, and either way become what it taught you. |
 | `turn_catalyst` | When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you. |
 | `turn_friction` | When the comfort you grew up with holds you too tight, you struggle to step away from it. Leave the nest once a month by choice, and come back proud. |
@@ -72,3 +72,4 @@
 | `retired_2026-11-29_humanized.teaser` | Deep in your roots is real nurture, a mother-warmth that took. You default to trust, and life keeps rewarding it with protectors you did not request. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the roots feel far: nurture remembered, not drawn on. Visit the sources, people or places, this season. The root refills by contact. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the holding never loosens: comfort as gravity. Leave the nest monthly, voluntarily, and return proud. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter was held: nurture deep enough to become your nervous system, warmth that still steadies your pulse in hard seasons. Those roots are your lifelong advantage. Expect to trust first and be right about it more often than the guarded ever are. |

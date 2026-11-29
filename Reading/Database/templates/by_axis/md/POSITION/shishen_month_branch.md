@@ -28,7 +28,7 @@
 | `teaser` | You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them. |
 | `domain_readings.Career` | You run on craft at work, producing steadily through the decades, without drama and better than louder people manage. You are suited to making, feeding, teaching or tending, or any field where your hands know things. Guard your routine like the machinery it is, because your career runs exactly as well as your habits do. |
 | `domain_readings.Health` | Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better toward its end. |
-| `life_chapter` | Your rising chapter is a workshop: the prime decades accumulate skill the way kilns accumulate heat, slowly, evenly, until everything you touch comes out finished. Expect mastery around forty that looks sudden to others. It was daily. Keep the bench hours sacred. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You work best among fellow makers, colleagues who respect craft, mentors who taught you by hand and, in time, apprentices who watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along. |
 | `turn_catalyst` | If your bench sits idle, you put off practice even though the skill is still in your hands. Return to a little making each day, since routine restarts you. |
 | `turn_friction` | When craft takes over, you make the workshop your whole world and perfect the work while your life outside it goes untended. Close the bench at a fixed hour. |
@@ -64,3 +64,4 @@
 | `retired_2026-11-29_humanized.teaser` | Craft sits in your bones: your prime years produce steadily, without drama, and better than louder people. Guard your health and routine, they are your production line. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the bench sits idle: skill present, practice postponed. Return to daily making, however small. The engine restarts on routine. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the workshop becomes the world: craft perfect, life unattended. Close the bench at a fixed hour. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter is a workshop: the prime decades accumulate skill the way kilns accumulate heat, slowly, evenly, until everything you touch comes out finished. Expect mastery around forty that looks sudden to others. It was daily. Keep the bench hours sacred. |

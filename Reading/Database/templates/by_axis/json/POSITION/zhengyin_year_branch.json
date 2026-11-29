@@ -28,7 +28,7 @@
       "Growth": "You grow from safety, so you try hardest from a sheltered place and learn best when you feel held. Build a secure base on purpose before each leap. Needing that base is simply how you are made, and what you build from it succeeds sooner.",
       "Health": "Your constitution is kind and forgiving, so you bounce back well and age gently. It asks one thing of you, that you accept care instead of only giving it. Each time you are run down, let yourself be looked after, because your body remembers who let it be loved."
     },
-    "life_chapter": "Your early chapter was held: nurture deep enough to become your nervous system, warmth that still steadies your pulse in hard seasons. Those roots are your lifelong advantage. Expect to trust first and be right about it more often than the guarded ever are.",
+    "life_chapter": null,
     "relations": "Your mother, or whoever mothered you, gave you the care that became your baseline. What runs between you goes deeper than words. Look after that tie while there is time, grieve it fully when it ends, and either way become what it taught you.",
     "turn_catalyst": "When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you.",
     "turn_friction": "When the comfort you grew up with holds you too tight, you struggle to step away from it. Leave the nest once a month by choice, and come back proud.",
@@ -82,6 +82,9 @@
         "teaser": "Deep in your roots is real nurture, a mother-warmth that took. You default to trust, and life keeps rewarding it with protectors you did not request.",
         "turn_catalyst": "Run thin, the roots feel far: nurture remembered, not drawn on. Visit the sources, people or places, this season. The root refills by contact.",
         "turn_friction": "Run heavy, the holding never loosens: comfort as gravity. Leave the nest monthly, voluntarily, and return proud."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter was held: nurture deep enough to become your nervous system, warmth that still steadies your pulse in hard seasons. Those roots are your lifelong advantage. Expect to trust first and be right about it more often than the guarded ever are."
       }
     }
   },
@@ -245,6 +248,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

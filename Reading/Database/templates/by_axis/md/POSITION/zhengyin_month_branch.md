@@ -29,7 +29,7 @@
 | `domain_readings.Mind` | You build your working life on learning, and the deeper you study, the steadier you rise. Your name settles on what you know, and it ages the way a good reference outlasts a headline. Publish, apply and teach before you feel ready, because your readiness has trailed your ability by years. |
 | `domain_readings.Career` | As your working years go on, you turn what you know into quiet authority, your students into allies and your reading into rank. You rise through depth, not noise. Trust that process, because what you studied out of sight is what gets you promoted in daylight, on its own steady schedule. |
 | `domain_readings.Growth` | You face a gentle risk as you grow, because shelter can turn into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence. |
-| `life_chapter` | Your rising chapter studies its way upward: the prime decades bank knowledge and midlife pays it out as authority. Expect the slow compounding to look like luck by fifty. It was homework. Set deadlines through these years, because your depth never volunteers its own. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your teachers and your students take turns in your working life, first the mentors who deepened you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. Count both as part of your inheritance. |
 | `turn_catalyst` | If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it. |
 | `turn_friction` | When study turns into shelter, you use learning as a way to put off the leap. Book that leap with a date on it. |
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_humanized.teaser` | Your prime is carried by learning: the deeper the study, the steadier the rise. Let your name rest on what you know, and it ages well. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the depth defers: knowledge banked, application postponed. Teach or apply one thing this quarter. Depth pays only when drawn. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the study shelters too well: learning as delay. Book the leap with a date on it. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter studies its way upward: the prime decades bank knowledge and midlife pays it out as authority. Expect the slow compounding to look like luck by fifty. It was homework. Set deadlines through these years, because your depth never volunteers its own. |

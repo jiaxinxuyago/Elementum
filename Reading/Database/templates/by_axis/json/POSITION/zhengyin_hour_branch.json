@@ -28,7 +28,7 @@
       "Health": "In later years you get back the kindness you gave early, as easy sleep and as care from people glad to give it. Your health then becomes something you share, in the best sense. Keep up your gentle routines and your gentle company, and treat both as what the doctor ordered.",
       "Mind": "You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering."
     },
-    "life_chapter": "Your late chapter is quietly banked: decades of kindness paying out as shelter, sleep, and company that arrives unbidden. Expect the gentlest old age your line has seen. You built it deposit by deposit. Draw it down without guilt.",
+    "life_chapter": null,
     "relations": "Later on you are looked after by your children, your old students and the neighbors you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
     "turn_catalyst": "When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money.",
     "turn_friction": "Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours.",
@@ -98,6 +98,9 @@
         "teaser": "The root of your late years is quiet backing: pensions of goodwill, children who shelter you, sleep that comes easily. Kindness banked early pays your old age.",
         "turn_catalyst": "Run thin, the bank goes undrawn: care accrued, withdrawals refused. Accept the next three offers of help outright. It is your money.",
         "turn_friction": "Run heavy, the gentleness settles too deep: tended into passivity. Keep one responsibility that is genuinely yours."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter is quietly banked: decades of kindness paying out as shelter, sleep, and company that arrives unbidden. Expect the gentlest old age your line has seen. You built it deposit by deposit. Draw it down without guilt."
       }
     }
   },
@@ -308,6 +311,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

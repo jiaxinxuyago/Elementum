@@ -28,7 +28,7 @@
 | `teaser` | You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first. |
 | `domain_readings.Family` | As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive. |
 | `domain_readings.Wealth` | Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow your money best with the limits your first home lacked. Keep one private account and one giving budget, and your generosity becomes a joy again. |
-| `life_chapter` | Your early chapter blurred mine and yours: a household of pooled resources and open hands, where sharing was survival and boundaries were rude. It made you brave about money and loose about ownership. Expect both to echo lifelong. Keep the bravery. Upgrade the paperwork. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing. |
 | `turn_catalyst` | You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty. |
 | `turn_friction` | You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.teaser` | You grew up where mine and yours blurred, and it made you generous and watchful at once. Keep sharing on purpose: looseness with money costs you relationships first. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the shared root underfeeds you: giving continues, receiving rusted shut. Ask the pack for one favor this season. They owe you plenty. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the pool floods: every relative a stakeholder in your wallet. Post the boundaries kindly and hold them plainly. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter blurred mine and yours: a household of pooled resources and open hands, where sharing was survival and boundaries were rude. It made you brave about money and loose about ownership. Expect both to echo lifelong. Keep the bravery. Upgrade the paperwork. |

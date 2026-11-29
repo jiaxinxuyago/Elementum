@@ -28,7 +28,7 @@
 | `teaser` | Independence was the family lesson, and you took it early. You still manage before you ask, so learn to say yes when help does come. |
 | `domain_readings.Social` | You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly deters the needy. Choose friends on purpose, since your circle is small by design and each place in it counts. |
 | `domain_readings.Family` | Your family taught you to stand, and you honor it by standing, meeting duties unasked and giving help you do not owe. You are the relative who does not call needing something. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency. |
-| `life_chapter` | Your early chapter made you sturdy in public: a childhood where capability was noticed and rewarded, and softness kept private. The self you built before sixteen is load-bearing still. Expect the themes of those years, earning your place, carrying your share, to keep returning as strengths. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | On your father’s side you had a self-made elder whose example said more than his words, and the friends you grew up with competed you into shape. Go back to the level friendships from that time, because those are the ones that last and they still hold. |
 | `turn_catalyst` | You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show. |
 | `turn_friction` | You lean so hard on self-sufficiency that it turns into a wall with your family on the other side. Open one door you keep guarded. |
@@ -61,3 +61,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, early pride calcifies: help refused on principle, even the help you wanted. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, all of this arrives quieter: the standing is real but underclaimed. Take one visible stand this season and let the early training show. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the same ground hardens: self-sufficiency becomes a wall with a family on the other side. Open one door you usually guard. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter made you sturdy in public: a childhood where capability was noticed and rewarded, and softness kept private. The self you built before sixteen is load-bearing still. Expect the themes of those years, earning your place, carrying your share, to keep returning as strengths. |

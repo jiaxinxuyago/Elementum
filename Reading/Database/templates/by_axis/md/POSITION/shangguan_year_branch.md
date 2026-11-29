@@ -28,7 +28,7 @@
 | `teaser` | You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience. |
 | `domain_readings.Family` | You knew young that some rule at home did not fit you, and that old refusal under your story is an honest one. As an adult you get on best with family wherever honesty is allowed. Keep telling the truth kindly, and the relatives who can hear it become your real family. |
 | `domain_readings.Growth` | You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material, like systems, drafts and broken things, and it turns from rebellion into engineering. |
-| `life_chapter` | Your early chapter carried a quiet refusal: something in the first house never fit, and the misfit became your engine. Expect the themes of those years, seeing through, speaking up, paying for it, to mature into your finest professional instincts. The friction was the curriculum. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You outgrew the family you grew up with, and you love them fiercely and argue with them honestly, at times in the same sentence. What keeps you close is truth with warmth, so give them both at once. Truth alone was your childhood, and warmth alone would be a surrender. |
 | `turn_catalyst` | When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work. |
 | `turn_friction` | When every exchange feels like the old house rule, you treat bosses as parents and hear feedback as control. Sort the past from the present before you reply. |
@@ -61,3 +61,4 @@
 | `retired_2026-11-29_humanized.teaser` | Underneath your story runs an early refusal: some rule at home never fit, and you knew it young. That edge becomes brilliance once it stops needing an audience. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the refusal rusts inward: dissatisfaction without revision. Fix one thing you complain about this month. The engine wants work. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, everything reads as the old rule: bosses become parents, feedback becomes control. Sort the past from the present before replying. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter carried a quiet refusal: something in the first house never fit, and the misfit became your engine. Expect the themes of those years, seeing through, speaking up, paying for it, to mature into your finest professional instincts. The friction was the curriculum. |

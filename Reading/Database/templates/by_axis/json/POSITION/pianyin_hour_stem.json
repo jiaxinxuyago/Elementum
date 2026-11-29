@@ -28,7 +28,7 @@
       "Growth": "As you get older you grow toward the arcane, studying deeper, gathering rarer knowledge and mastering subjects few people pursue. Your appetite for what others overlook serves you best in these later decades. Publish your method in any form, because what you refined alone deserves witnesses in the end.",
       "Career": "In your Late Chapter you move into advisory work, as the mind people consult, the unusual mentor and the expert still called in on hard cases. Gifted and unusual young people find you whatever door you hide behind, so leave it ajar on purpose. They are your true heirs, whatever your family tree says."
     },
-    "life_chapter": "Your late chapter is the sage’s study: insight compounding past every retirement, the strange knowledge finally fully priced. Expect your last decades to be your most consulted. Lend the library generously. Wisdom unread is just weight.",
+    "life_chapter": null,
     "relations": "Later in life you attract odd, gifted young seekers who find you late and learn from you what universities could not teach them. They are the ones who inherit your method. Choose them slowly and teach them completely, because one true apprentice outweighs a hundred readers.",
     "turn_catalyst": "Once you shut your study door, you sit on a store of wisdom and lend none of it out. Take on one apprentice or one publication this year.",
     "turn_friction": "When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose.",
@@ -105,6 +105,9 @@
         "shadow_line": "Overloaded, the sage disappears into the method: consulted, never accompanied.",
         "turn_catalyst": "Run thin, the study door stays shut: wisdom stocked, lending suspended. Take one apprentice or one publication this year. The library wants circulation.",
         "turn_friction": "Run heavy, the arcane crowds out the ordinary: depth without daylight. Surface weekly, among people, on purpose."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter is the sage’s study: insight compounding past every retirement, the strange knowledge finally fully priced. Expect your last decades to be your most consulted. Lend the library generously. Wisdom unread is just weight."
       }
     }
   },
@@ -340,6 +343,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

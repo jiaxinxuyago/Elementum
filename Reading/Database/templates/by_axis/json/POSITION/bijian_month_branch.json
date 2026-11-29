@@ -26,7 +26,7 @@
       "Career": "You drive your own career, owning the work whole, setting your own standards and putting your name on the results. You flourish where your freedom is real and suffocate where it is only for show. Ask employers about freedom before you ask about salary. You get twice as much done alone, with no one else on the other handle.",
       "Growth": "You grow by owning your mastery outright, with skills no one can reassign and a name no one can water down. You stop improving when you go it alone past the point where you are still learning. Hire teachers the way you hire tools, on purpose, and you keep raising your ceiling."
     },
-    "life_chapter": "Your rising chapter runs on your own fuel: the prime decades reward every skill you own outright and tax every dependency. Expect the pattern to sharpen through your thirties, autonomy paying, waiting costing. Build the engine early and service it always. The era belongs to the self-propelled.",
+    "life_chapter": null,
     "relations": "Some of your colleagues became your equals, and those working partnerships lasted because neither of you was junior. If your parents take your independence as distance during these years, explain it to them now and then, since your drive was not a rejection of them.",
     "turn_catalyst": "You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month.",
     "turn_friction": "You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair.",
@@ -67,6 +67,9 @@
         "teaser": "Your prime runs on your own engine: careers built alone hold, careers built on rescue stall. Equity and credit stay cleanest when they are written down early.",
         "turn_catalyst": "Run thin, the engine idles below its power: capable years spent waiting for permission nobody needs to give. Start the thing this month.",
         "turn_friction": "Run heavy, the engine overruns: every collaboration renegotiated into solo work, speed bought with isolation. Keep one true partnership serviced."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your rising chapter runs on your own fuel: the prime decades reward every skill you own outright and tax every dependency. Expect the pattern to sharpen through your thirties, autonomy paying, waiting costing. Build the engine early and service it always. The era belongs to the self-propelled."
       }
     }
   },
@@ -197,6 +200,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

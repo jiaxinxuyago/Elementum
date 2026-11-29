@@ -28,7 +28,7 @@
 | `teaser` | The working world sees your talent before your discipline, and both are real. Careers with a stage suit you, and bosses who need obedience will not keep you. |
 | `domain_readings.Career` | People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it, like pitching, teaching, creating or leading from the front. Close supervision drains you and a spotlight feeds you. |
 | `domain_readings.Social` | You split your professional circle on contact into champions and detractors, with few people in between. Your champions carry you further than any consensus would. Collect them on purpose, thank them loudly and let the detractors keep each other company. Being polarizing works as a strategy when you choose the sides. |
-| `life_chapter` | Your rising chapter performs: the prime decades run on visible wins, quotable work, and the occasional bridge burned with flair. Expect reputation to be your currency and finish to be your challenge. The era pays completed brilliance triple. Ship the encore, not just the opening night. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You remember champions and rivals among your bosses, the ones who bet on you and the ones who tried to leash you, and they are all stories now. You are fiercely loyal at work, as long as you are respected. State that condition up front, and you save both sides a wasted season. |
 | `turn_catalyst` | If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses. |
 | `turn_friction` | When you turn every gathering into a stage, your colleagues become an audience and your meetings become reviews. Do one thing anonymously this month. |
@@ -66,3 +66,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the performance never ends: applause required for breakfast. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the stage stays dark: talent rehearsing privately for no announced show. Book the venue. Any venue. The gift needs witnesses to grow. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, every gathering becomes a stage: colleagues as audience, meetings as reviews. Do one thing anonymously this month. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter performs: the prime decades run on visible wins, quotable work, and the occasional bridge burned with flair. Expect reputation to be your currency and finish to be your challenge. The era pays completed brilliance triple. Ship the encore, not just the opening night. |

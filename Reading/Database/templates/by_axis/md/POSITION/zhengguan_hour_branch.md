@@ -28,7 +28,7 @@
 | `teaser` | You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed. |
 | `domain_readings.Family` | You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family. |
 | `domain_readings.Growth` | You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a craftsman finishes wood, patiently, until it glows. |
-| `life_chapter` | Your late chapter closes its books properly: affairs settled early, duties completed fully, a name kept in good repair to the end. Expect the calm that correctness purchases. Then spend some of it, unscheduled evenings, unplanned laughter, sunsets without agenda. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | In your Late Chapter your family organizes itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home. |
 | `turn_catalyst` | You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love. |
 | `turn_friction` | When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_humanized.teaser` | Order is the root of your late years: affairs settled, duties completed, a name in good repair. Your legacy will be trusted, which is rarer than being missed. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the settling gets postponed: order intended, papers unfiled. Do the estate work this season. It is your love language anyway. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the completing never completes: perfection as the last deadline. Declare the ledger finished and go outside. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter closes its books properly: affairs settled early, duties completed fully, a name kept in good repair to the end. Expect the calm that correctness purchases. Then spend some of it, unscheduled evenings, unplanned laughter, sunsets without agenda. |

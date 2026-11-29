@@ -29,7 +29,7 @@
 | `domain_readings.Family` | In your Late Chapter you draw on quiet backing from your family, with children who look out for you and decades of goodwill coming back as care. You taught them how by your own example. Accept their help when it arrives, because they learned it by watching you, and turning it down undoes the lesson. |
 | `domain_readings.Health` | In later years you get back the kindness you gave early, as easy sleep and as care from people glad to give it. Your health then becomes something you share, in the best sense. Keep up your gentle routines and your gentle company, and treat both as what the doctor ordered. |
 | `domain_readings.Mind` | You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering. |
-| `life_chapter` | Your late chapter is quietly banked: decades of kindness paying out as shelter, sleep, and company that arrives unbidden. Expect the gentlest old age your line has seen. You built it deposit by deposit. Draw it down without guilt. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Later on you are looked after by your children, your old students and the neighbors you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work. |
 | `turn_catalyst` | When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money. |
 | `turn_friction` | Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours. |
@@ -86,3 +86,4 @@
 | `retired_2026-11-29_humanized.teaser` | The root of your late years is quiet backing: pensions of goodwill, children who shelter you, sleep that comes easily. Kindness banked early pays your old age. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the bank goes undrawn: care accrued, withdrawals refused. Accept the next three offers of help outright. It is your money. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the gentleness settles too deep: tended into passivity. Keep one responsibility that is genuinely yours. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter is quietly banked: decades of kindness paying out as shelter, sleep, and company that arrives unbidden. Expect the gentlest old age your line has seen. You built it deposit by deposit. Draw it down without guilt. |

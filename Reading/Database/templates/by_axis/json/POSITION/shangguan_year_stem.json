@@ -26,7 +26,7 @@
       "Social": "You arrived brightly at every gathering as a child and people remembered you, the quick one with the sharp tongue that adults quoted. Around you, people still split into the delighted and the offended, and both camps stay full. Spend your time on the delighted, since they were your real audience from the start.",
       "Mind": "Your mind has run ahead of the crowd since childhood. You spotted patterns early, outgrew scripts fast and got bored before anyone gave you permission. Feed it stages and hard problems in equal measure. When you starve it, it critiques, and when you feed it well, it creates, so the whole difference is diet."
     },
-    "life_chapter": "Your early chapter sparkled and chafed: brilliance noticed young, authority questioned younger. The friction of those years was voltage finding a circuit. Expect your luck to improve every year you choose your own stage, and it started improving the day you left the assigned one.",
+    "life_chapter": null,
     "relations": "Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not follow a script. Forgive the ones who tried to write one for you, because giving direction was how they showed love, even when it missed.",
     "turn_catalyst": "If you dim your brightness, you ration your wit and turn down stages. Say the clever, true thing out loud this week, because people were waiting.",
     "turn_friction": "When your sparkle starts to cut, you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept.",
@@ -72,6 +72,9 @@
         "shadow_line": "Overloaded, brilliance demands witnesses: unwatched excellence feeling like waste.",
         "turn_catalyst": "Run thin, the brightness banks itself: wit rationed, stages declined. Say the clever true thing out loud this week. The world was waiting.",
         "turn_friction": "Run heavy, the sparkle cuts: every audience a jury, every silence a review. Perform for joy one night, scoreless."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter sparkled and chafed: brilliance noticed young, authority questioned younger. The friction of those years was voltage finding a circuit. Expect your luck to improve every year you choose your own stage, and it started improving the day you left the assigned one."
       }
     }
   },
@@ -209,6 +212,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

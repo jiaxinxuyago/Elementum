@@ -26,7 +26,7 @@
       "Mind": "Your mind stood out from the start, reading sideways, learning at strange angles and reaching answers by unmarked roads. People still know you by that odd lens, and it is what they end up paying you for. Feed your mind something strange on a schedule, because ordinary input starves it.",
       "Social": "You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You were a watchful child, and you grew into the adult people confide in, precisely because you are not everywhere. Keep that ratio, and treat your friendships as savings you hold rather than cash you spend."
     },
-    "life_chapter": "Your early chapter watched from the doorway: visibly different, quietly cataloguing, gathering the strange skills nobody assigned. Those years built the unusual instrument you became. Expect the oddness of your beginnings to keep converting into the authority of your middles.",
+    "life_chapter": null,
     "relations": "Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them. Be the one who sees clearly for another strange child, and you repay the debt that way.",
     "turn_catalyst": "Whenever you hide your oddness, you cap your own lens and ration what you notice. Show your strange skill openly this month, because it has been your asset all along.",
     "turn_friction": "When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off.",
@@ -70,6 +70,9 @@
         "teaser": "You were the watchful child, visibly different in how you learned. Your path stays unconventional: the strange skills gathered early become the livelihood nobody predicted.",
         "turn_catalyst": "Run thin, the lens caps itself: perception rationed, oddness disguised. Show the strange skill openly this month. It was always the asset.",
         "turn_friction": "Run heavy, the watching replaces the joining: life observed from the doorway. Enter one gathering fully, coat off."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter watched from the doorway: visibly different, quietly cataloguing, gathering the strange skills nobody assigned. Those years built the unusual instrument you became. Expect the oddness of your beginnings to keep converting into the authority of your middles."
       }
     }
   },
@@ -207,6 +210,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

@@ -28,7 +28,7 @@
 | `teaser` | You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door. |
 | `domain_readings.Love` | You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times. |
 | `domain_readings.Mind` | Even with the person you love, you think things through alone and speak only once you have reached a conclusion. Your partner needs to learn that your silences mean you are working, not pulling away, so explain the difference early. For you, closeness is a practice with its own rhythm, and you both learn that rhythm over time. |
-| `life_chapter` | Your home chapter keeps a shut door and a shared one: the adult decades build a household with solitude in the floor plan. Expect love that deepens through respected space. The marriage that lasts will know when to knock, and you will love it for knocking. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your partner guards your solitude as something the two of you share, because it is. They explain you to bewildered relatives week after week, and that translating is an act of devotion. Thank your partner for it in specific words. |
 | `turn_catalyst` | When your private side runs low, you put off closeness and let the shared door stick. This week, leave your study at a set hour with something to show. |
 | `turn_friction` | Once privacy wins out, you and your partner stay shut in separate studies, living side by side but apart. Open your own door first, because they are waiting. |
@@ -70,3 +70,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the shared door sticks: closeness deferred to the study. Emerge on schedule this week, carrying something to show. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the studies never open: parallel lives, adjacent solitudes. Breach your own door first. They are waiting. |
 | `retired_2026-11-29_humanized.domain_climb.Love.ahead` | The bond you make from your mid-thirties takes your private hours as part of love and not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it. |
+| `retired_2026-11-29_unshown.life_chapter` | Your home chapter keeps a shut door and a shared one: the adult decades build a household with solitude in the floor plan. Expect love that deepens through respected space. The marriage that lasts will know when to knock, and you will love it for knocking. |

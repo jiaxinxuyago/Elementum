@@ -26,7 +26,7 @@
       "Love": "You need applause and honesty from the same person, a partner who spars with you and then claps warmly. You show love through banter, and your critique slips out by accident. Praise your partner first and polish second, in that order. Each evening you decide whether your marriage feels like a writers’ table or a courtroom.",
       "Mind": "You keep your mind lit at close range, and your partner gets your best material along with your roughest drafts. For you, closeness means thinking aloud with someone who is unafraid. Protect the play in it. Once you treat home as one more place to win, your brilliance starts to cost you."
     },
-    "life_chapter": "Your home chapter crackles: the adult decades build a household with wit in the walls, debate at dinner, and affection dressed as teasing. Expect a marriage that thinks. The era’s single discipline is aiming the sharpness outward, at the world, never across the table.",
+    "life_chapter": null,
     "relations": "You married a sparring partner, someone quick, hard to intimidate and secretly your favorite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage.",
     "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim.",
     "turn_friction": "Once your wit takes over at home, you cross-examine your partner every night. Call off the questioning, because your affection needs no proof.",
@@ -76,6 +76,9 @@
         "shadow_line": "Overloaded, the beloved becomes the reviewed: home as a stage with one harsh critic.",
         "turn_catalyst": "Run thin, the table goes quiet: banter rationed, brilliance saved for strangers. Bring your best material home this week. They had first claim.",
         "turn_friction": "Run heavy, the wit turns forensic: love cross-examined nightly. Adjourn. Affection needs no exhibits."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your home chapter crackles: the adult decades build a household with wit in the walls, debate at dinner, and affection dressed as teasing. Expect a marriage that thinks. The era’s single discipline is aiming the sharpness outward, at the world, never across the table."
       }
     }
   },
@@ -239,6 +242,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

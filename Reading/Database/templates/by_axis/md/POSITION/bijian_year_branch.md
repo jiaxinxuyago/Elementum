@@ -28,7 +28,7 @@
 | `teaser` | Some part of you grew up fast and private, learning to need very little. That toughness holds, though letting people in will always take deliberate effort. |
 | `domain_readings.Family` | You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, so let it show before an occasion forces it out. |
 | `domain_readings.Growth` | You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. Choose your teachers on purpose, because you grow fastest once you let someone work alongside you. |
-| `life_chapter` | Your early chapter built the keel: somewhere before the world was watching, you learned to hold your own, and it set the hull for everything after. The strengths of those hidden years surface all your life as steadiness others cannot explain. Expect to be the calm one in every storm. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honoring it keeps you whole. Reach back to them now and then, because the support runs both ways. |
 | `turn_catalyst` | Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you. |
 | `turn_friction` | You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the root refuses replanting: growth declined because it required asking. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the root holds but the trunk doubts: self-trust flickers at exactly the wrong moments. Practice one small self-kept promise weekly. The keel remembers. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the sturdiness seals: needing no one becomes knowing no one deeply. Let the oldest bond back in first. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter built the keel: somewhere before the world was watching, you learned to hold your own, and it set the hull for everything after. The strengths of those hidden years surface all your life as steadiness others cannot explain. Expect to be the calm one in every storm. |

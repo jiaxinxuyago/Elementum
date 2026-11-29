@@ -28,7 +28,7 @@
 | `teaser` | Discipline was the air of your early home, felt more than announced. It gave you a straight spine. Institutions will trust you early and promote you steadily. |
 | `domain_readings.Family` | Your early home ran on discipline that you felt more than heard, and it straightened your spine before you knew you had one. Your family runs on expectations that each of you keeps. Keep them out of love and not out of fear, because that choice decides how the order ages in you. |
 | `domain_readings.Growth` | You grow within clear frameworks, finishing your courses and earning your ranks, and you have kept raising the standards you took in young. You climb frameworks the way a vine climbs a trellis. Choose ones worth your discipline and check them regularly, because your effort deserves a framework that deserves it back. |
-| `life_chapter` | Your early chapter internalized the frame: discipline absorbed so young it feels like temperament. Those years installed a conscience that files reports and a spine that never slouches. Expect structure to remain your native climate. Renovate it whenever it stops fitting. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your parents set the standards that shaped you at home, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Keep their values and retire the guilt, because order you hold out of love ages into dignity. |
 | `turn_catalyst` | You have discipline to spare and no chosen framework, so it sits idle. Enroll in one worthy program this year, because your discipline wants a ladder. |
 | `turn_friction` | If you audit yourself all day, you keep filing reports on your own conduct until you are exhausted. Approve of yourself once a day, without asking for evidence. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the frame waits empty: discipline available, structure unchosen. Enroll in one worthy framework this year. The spine wants a ladder. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the reports never stop filing: self-audited into exhaustion. Approve yourself once daily, without evidence. |
 | `retired_2026-11-29_humanized.domain_climb.Growth.headline` | You grow best inside a clear structure. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter internalized the frame: discipline absorbed so young it feels like temperament. Those years installed a conscience that files reports and a spine that never slouches. Expect structure to remain your native climate. Renovate it whenever it stops fitting. |

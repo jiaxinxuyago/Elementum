@@ -26,7 +26,7 @@
       "Wealth": "Money came into your life with rules attached, and the rules stuck. You save younger than most, spend from a list and quietly compound while louder people show off their wealth. Your progress stays boring and keeps rising. Trust it, because you build your wealth like a wall, one considered brick at a time.",
       "Family": "You treat family as a well-run estate more than a stage, meeting obligations, honoring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honor rather than a tax."
     },
-    "life_chapter": "Your early chapter ran on order: money named, chores real, promises kept in front of you. Whatever else childhood held, it taught account-keeping early, and the habits you formed before sixteen remain the quiet architecture of every budget you have balanced since.",
+    "life_chapter": null,
     "relations": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honor into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe.",
     "turn_catalyst": "When order comes hard to you, you build it the way you build savings, one deposit at a time. Pick one small thing to budget each month as practice.",
     "turn_friction": "When you count too closely, you make your generosity wait on a spreadsheet. Loosen one ledger and let someone treat you.",
@@ -68,6 +68,9 @@
         "shadow_line": "Overloaded, prudence turns miserly here: joy postponed for a rainy day that never gets invited.",
         "turn_catalyst": "Run thin, the seat asks for practice: budget something small monthly. Order grows the way savings do, by deposit.",
         "turn_friction": "Run heavy, the seat over-counts: generosity waits on spreadsheets. Loosen one ledger and let someone treat you."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter ran on order: money named, chores real, promises kept in front of you. Whatever else childhood held, it taught account-keeping early, and the habits you formed before sixteen remain the quiet architecture of every budget you have balanced since."
       }
     }
   },
@@ -197,6 +200,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

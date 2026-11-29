@@ -28,7 +28,7 @@
 | `teaser` | You keep your later years wide open, with travel, new ventures and younger company. Money reaches you more easily while part of your life stays on the move. |
 | `domain_readings.Family` | In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologizing. They are what your family really inherits from you, and you are the natural one to sponsor them. |
 | `domain_readings.Wealth` | Your money keeps moving in later life, into ventures, trips and your family’s growth, and all of it draws on your reach. You need one discipline, a floor of savings that stays put while you travel. Set that floor, then leave it alone, and let the rest circulate the way your money likes to. |
-| `life_chapter` | Your late chapter keeps a wide root: the last decades hold travel, ventures, scattered kin gathered in bursts, and a fortune that prefers motion to rest. Expect old age with a suitcase half-packed. The design suits you. Keep one journey always in planning. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by traveling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving. |
 | `turn_catalyst` | When you stop pulling people together, the gatherings thin out and distance wins by default. Book the reunion, since a close family is kept up and not inherited. |
 | `turn_friction` | With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there. |
@@ -75,3 +75,4 @@
 | `retired_2026-11-29_humanized.teaser` | Your late years keep a wide horizon: travel, ventures, younger company. Money comes more easily to you while something in your life stays in motion. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the gatherings thin too: distances winning by default. Book the reunion. This root is maintained, never inherited. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the motion scatters the center: everywhere visited, nowhere kept. Name a home base and defend its calendar. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter keeps a wide root: the last decades hold travel, ventures, scattered kin gathered in bursts, and a fortune that prefers motion to rest. Expect old age with a suitcase half-packed. The design suits you. Keep one journey always in planning. |

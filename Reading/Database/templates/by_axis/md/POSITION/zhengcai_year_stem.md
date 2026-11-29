@@ -28,7 +28,7 @@
 | `teaser` | You learned early what things cost, and it shows in how carefully you build. Money grows for you the slow way, and it starts close to home. |
 | `domain_readings.Wealth` | Money came into your life with rules attached, and the rules stuck. You save younger than most, spend from a list and quietly compound while louder people show off their wealth. Your progress stays boring and keeps rising. Trust it, because you build your wealth like a wall, one considered brick at a time. |
 | `domain_readings.Family` | You treat family as a well-run estate more than a stage, meeting obligations, honoring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honor rather than a tax. |
-| `life_chapter` | Your early chapter ran on order: money named, chores real, promises kept in front of you. Whatever else childhood held, it taught account-keeping early, and the habits you formed before sixteen remain the quiet architecture of every budget you have balanced since. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honor into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe. |
 | `turn_catalyst` | When order comes hard to you, you build it the way you build savings, one deposit at a time. Pick one small thing to budget each month as practice. |
 | `turn_friction` | When you count too closely, you make your generosity wait on a spreadsheet. Loosen one ledger and let someone treat you. |
@@ -61,3 +61,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, prudence turns miserly here: joy postponed for a rainy day that never gets invited. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the seat asks for practice: budget something small monthly. Order grows the way savings do, by deposit. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the seat over-counts: generosity waits on spreadsheets. Loosen one ledger and let someone treat you. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter ran on order: money named, chores real, promises kept in front of you. Whatever else childhood held, it taught account-keeping early, and the habits you formed before sixteen remain the quiet architecture of every budget you have balanced since. |

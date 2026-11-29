@@ -28,7 +28,7 @@
 | `teaser` | At work you compete the way others breathe, and people feel it. Your career rises fastest in open contests, and slowest wherever the prize must be split. |
 | `domain_readings.Career` | You come alive in work run as an open contest, with rankings, commissions and posted results. You go dull in vague group efforts and sharpen when the stakes are clear. Choose fields where your wins are measurable and your own. Your nerve unsettles quiet offices, and it is exactly what the podium pays for. |
 | `domain_readings.Social` | You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth. |
-| `life_chapter` | Your rising chapter is a tournament: the prime decades hand you contests, and you convert them into rank while steadier people convert hours. Expect wins that arrive in public and losses that arrive through partners. Compete openly, split prizes beforehand, and the era pays your nerve well. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Through your Rising Chapter you measure yourself against your peers and share bets with your partners, while your parents watch with held breath. You keep these relationships strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness. |
 | `turn_catalyst` | You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you. |
 | `turn_friction` | You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay. |
@@ -62,3 +62,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the colleague becomes the mark: wins counted in someone else’s losses. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the contests pass unentered: nerve present, number never taken. Sign up for one scored thing this quarter and let the era see you. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, everything becomes a heat: meetings, friendships, lunch. Save the competing for arenas that pay. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter is a tournament: the prime decades hand you contests, and you convert them into rank while steadier people convert hours. Expect wins that arrive in public and losses that arrive through partners. Compete openly, split prizes beforehand, and the era pays your nerve well. |

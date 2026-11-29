@@ -28,7 +28,7 @@
 | `teaser` | Your self-expression does not retire in your later years. You keep making, correcting and dazzling right to the end, and that is how you stay young. |
 | `domain_readings.Family` | You keep your family loud with ideas in your Late Chapter. You trained these minds around the table, where debate is the house language and affection comes as banter. The young people in your family come back for the conversation, so keep hosting it. A family that thinks together stays entertained together, and you have built one. |
 | `domain_readings.Mind` | You refuse the rocking chair and keep speaking up, putting things right and dazzling people to the end. That keeps you young more reliably than any routine. Give your mind projects and arguments worth having. If you starve a mind like yours of work, it makes trouble instead of resting. |
-| `life_chapter` | Your late chapter never stops making: the root of your last decades is expression that refuses retirement, projects multiplying, opinions sharpening pleasantly. Expect your old age to be your most honest era and, genuinely, your funniest. The house lights stay on late here. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You trained your children and students to argue like you, and they turn it on you, which was the point. Let yourself enjoy losing to them now and then. Each loss is the diploma you were handing out all along. |
 | `turn_catalyst` | If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age. |
 | `turn_friction` | When correcting gets ahead of connecting, you edit your family more than you embrace them. Give the hug first and save your revisions for later. |
@@ -75,3 +75,4 @@
 | `retired_2026-11-29_humanized.teaser` | The root of your late years is expression that never retires. You will be making, correcting, and dazzling to the end, and it will keep you young. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the workshop dims early: wit intact, output shelved. Start the late project now. The root feeds on making, at every age. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the correcting outpaces the connecting: family edited more than embraced. Hug first, revise later. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter never stops making: the root of your last decades is expression that refuses retirement, projects multiplying, opinions sharpening pleasantly. Expect your old age to be your most honest era and, genuinely, your funniest. The house lights stay on late here. |

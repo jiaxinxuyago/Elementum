@@ -28,7 +28,7 @@
       "Mind": "Your later years center on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive.",
       "Growth": "Your growth in later years works like a still, boiling down what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that reduction, because what stays at the bottom of the still is what you leave to others."
     },
-    "life_chapter": "Your late chapter deepens in place: the last decades live in the inner library, distilling a lifetime’s strange learning into essence. Expect old age to suit you better than youth did. Become the family’s deep well, and let them draw from it.",
+    "life_chapter": null,
     "relations": "Your quiet heirs are one of your children or a student who understands your silences, someone you would trust with your notebooks. You need one or two of them, no more, and that number suits you. Pick them early and teach them all you know, because your depth passes on only through apprenticeship.",
     "turn_catalyst": "If you keep your depth sealed like a covered well, you discourage anyone from drawing on it. Invite one person into your thinking this season.",
     "turn_friction": "If this side of you grows too strong, you lock your inner library and hoard what you know past lending hours. Leave your notebooks out where others see them.",
@@ -100,6 +100,9 @@
         "teaser": "The root of your late years is the inner library: study, intuition, chosen quiet. Age will suit you, because depth is the one asset that only accrues.",
         "turn_catalyst": "Run thin, the well seals over: depth present, drawing discouraged. Invite one person down this season. Wells exist to be drawn.",
         "turn_friction": "Run heavy, the library locks: wisdom hoarded past lending hours. Leave the notebooks visible."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter deepens in place: the last decades live in the inner library, distilling a lifetime’s strange learning into essence. Expect old age to suit you better than youth did. Become the family’s deep well, and let them draw from it."
       }
     }
   },
@@ -322,6 +325,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

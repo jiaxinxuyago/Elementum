@@ -29,7 +29,7 @@
 | `domain_readings.Career` | At work people find you credible, the colleague with the knowledge and the calm, and you get promoted on your reputation and your study rather than by pushing. Older colleagues open doors for you. Keep learning where people can see it, because each course and each kindness builds the name that drives your pay. |
 | `domain_readings.Mind` | You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You keep learning and forget to claim it, so claim it. Credentials are the currency you trade in best, and the mint stays open to you. |
 | `domain_readings.Social` | Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the calm one in every storm. The more senior you get, the bigger that role grows. Set hours for it, because even a counsel table needs a closing time, and you have yet to give yours one. |
-| `life_chapter` | Your rising chapter earns its reputation reading: the prime decades convert study into standing, references into rank, calm into authority. Expect elders to sponsor you and juniors to consult you, often in the same season. The era trusts you early. Deserve it on schedule. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | At work you were helped along by elders who opened doors, mentors who sponsored you and seniors who vouched for you. You are the next link in that line, so sponsor someone before you feel senior enough. |
 | `turn_catalyst` | If you study steadily but put off claiming it, your credentials sit unfinished. Finish one public qualification this year, because your name grows on paper. |
 | `turn_friction` | When you counsel around the clock, you are the calm for your whole circle and lose your own evenings. Post your hours and keep to them. |
@@ -71,3 +71,4 @@
 | `retired_2026-11-29_humanized.teaser` | The working world reads you as credible: the one with the knowledge and the calm. Your career advances through reputation and study, and elders open the doors. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the credential waits unfinished: learning continuous, claiming postponed. Complete one public qualification this year. The name compounds on paper. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the counselor never closes: everyone’s calm, nobody’s evening. Post the hours and keep them. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter earns its reputation reading: the prime decades convert study into standing, references into rank, calm into authority. Expect elders to sponsor you and juniors to consult you, often in the same season. The era trusts you early. Deserve it on schedule. |

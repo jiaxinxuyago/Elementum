@@ -26,7 +26,7 @@
       "Family": "You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family.",
       "Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a craftsman finishes wood, patiently, until it glows."
     },
-    "life_chapter": "Your late chapter closes its books properly: affairs settled early, duties completed fully, a name kept in good repair to the end. Expect the calm that correctness purchases. Then spend some of it, unscheduled evenings, unplanned laughter, sunsets without agenda.",
+    "life_chapter": null,
     "relations": "In your Late Chapter your family organizes itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
     "turn_catalyst": "You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love.",
     "turn_friction": "When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside.",
@@ -84,6 +84,9 @@
         "teaser": "Order is the root of your late years: affairs settled, duties completed, a name in good repair. Your legacy will be trusted, which is rarer than being missed.",
         "turn_catalyst": "Run thin, the settling gets postponed: order intended, papers unfiled. Do the estate work this season. It is your love language anyway.",
         "turn_friction": "Run heavy, the completing never completes: perfection as the last deadline. Declare the ledger finished and go outside."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter closes its books properly: affairs settled early, duties completed fully, a name kept in good repair to the end. Expect the calm that correctness purchases. Then spend some of it, unscheduled evenings, unplanned laughter, sunsets without agenda."
       }
     }
   },
@@ -251,6 +254,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

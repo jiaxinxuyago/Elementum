@@ -28,7 +28,7 @@
 | `teaser` | You come from a respectable name, early rules and standards met in public. Your reputation is your inheritance, and it keeps paying as long as you keep it clean. |
 | `domain_readings.Social` | People trust you on sight, because the respectable name you came from still walks ahead of you. Your standing is capital you inherited, and it grows while you keep it clean. Spend it opening doors for other people, since your reputation grows fastest when you hold it on their behalf. |
 | `domain_readings.Family` | You were raised in a family that wore its order openly and met its standards where the neighbors could see. The family name brings you expectations and privileges in equal weight. Carry it lightly, break its pointless rules in private, and hand it on in better shape than you got it, because that is the whole job. |
-| `life_chapter` | Your early chapter wore a pressed collar: rules early, standards visible, a name that behaved in public. The order of those years gave you a bearing people still trust on sight. Expect doors to keep opening on reputation. Keep the hinges honest. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honor the standing and renegotiate the expectations, because both are ways of being a good child to them. |
 | `turn_catalyst` | You inherited standing and leave it unused, with doors you have not knocked on. Use the family reputation once this season, since it was left to you to be used. |
 | `turn_friction` | When you let propriety rule you, your collar tightens and you police every appearance you make. Go somewhere once a week on purpose to be unremarkable. |
@@ -60,3 +60,4 @@
 | `retired_2026-11-29_humanized.teaser` | You come from order worn openly: a respectable name, early rules, standards met. Reputation is your inheritance, and it keeps paying as long as you keep it clean. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the name goes unused: standing inherited, doors unknocked. Trade on the reputation once this season. It was left to you for using. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the collar tightens: propriety policing your every appearance. Be unremarkable somewhere weekly, deliberately. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter wore a pressed collar: rules early, standards visible, a name that behaved in public. The order of those years gave you a bearing people still trust on sight. Expect doors to keep opening on reputation. Keep the hinges honest. |

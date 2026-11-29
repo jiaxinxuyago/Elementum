@@ -28,7 +28,7 @@
 | `teaser` | Whatever the middle years scatter, you end well provided for. What you save builds toward an old age that pays its own way, with something left to hand on. |
 | `domain_readings.Wealth` | Your money does better at the end than in the middle. Later in life you sort your finances, clear your debts and shape your estate while other people’s come apart. Compounding pays you back because you stuck with it first. Keep the discipline light by then, and lean on the savings you built like a wall. |
 | `domain_readings.Family` | Your children and heirs see in you what provision looks like, and your planning becomes their safety. They take their money habits from watching you, so talk them through it a little, show them the ledger and explain your choices. The lesson goes deeper than the inheritance, and they cannot spend it. |
-| `life_chapter` | Your late chapter is the well-kept one: the years past your prime organize instead of unravel, and what the busy decades scattered gets gathered, labeled, and funded. Expect your sixties onward to feel like harvest bookkeeping, calm, provisioned, and quietly generous. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your children and the younger people you mentor learn about money by watching your hands. Providing for them is how you say the important things, so say a few out loud as well. The ledger teaches them, and your words are what they keep. |
 | `turn_catalyst` | If you hold off on saving for later life, you leave your late-life ledger blank. Start it now with one standing transfer, however small, and build your ending early. |
 | `turn_friction` | When providing turns into control in your later years, you hold the purse like a leash on your family. Give freely, and untie the strings. |
@@ -67,3 +67,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the estate outranks the evenings: comfort deferred in the very years built for it. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, start the late-life ledger now: one standing transfer, however small, builds the ending early. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, provision becomes control near the end: the purse as leash. Fund freely, untie the strings. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter is the well-kept one: the years past your prime organize instead of unravel, and what the busy decades scattered gets gathered, labeled, and funded. Expect your sixties onward to feel like harvest bookkeeping, calm, provisioned, and quietly generous. |

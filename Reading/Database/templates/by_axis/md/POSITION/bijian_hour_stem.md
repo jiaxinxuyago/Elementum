@@ -28,7 +28,7 @@
 | `teaser` | You will age on your own terms and make it look easy. The young learn self-reliance from watching you, so leave the door open while you stand alone. |
 | `domain_readings.Growth` | You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use your last decades to finish becoming who you are. |
 | `domain_readings.Family` | In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both after you are gone. |
-| `life_chapter` | Your late chapter keeps its own keys: the last decades run on self-command, health self-managed, affairs self-kept, dignity non-negotiable. Expect to be the oldest capable person at every table and quietly proud of it. Plan the interdependence early, because your default plans none. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your children, your juniors and the young people who watch you inherit your independence, and you pass it on by example. You grow closer to them when you let yourself need them now and then. Book that vulnerability like an appointment, because it is the one gift your strength holds back. |
 | `turn_catalyst` | You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed now, because starting pays at any age. |
 | `turn_friction` | You keep such tight command of yourself that you refuse help at the exact age when accepting it is wise. Accept one standing offer of help. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the example hardens into distance: admired from across a gap nobody chose. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the late engine starts cold: capability intact, initiative deferred. Begin the postponed project now. The chapter rewards starters at any age. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, self-command becomes sealed command: help refused at the exact age it becomes wisdom. Accept one standing offer. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter keeps its own keys: the last decades run on self-command, health self-managed, affairs self-kept, dignity non-negotiable. Expect to be the oldest capable person at every table and quietly proud of it. Plan the interdependence early, because your default plans none. |

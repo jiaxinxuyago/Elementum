@@ -54,11 +54,7 @@ On reading, the lines it still flags pass. The net does not count an imperative 
      - the bans scoped to shown fields;
      - the forecast ban must catch "Expect" said to the reader, not "expected".
 2. **Hidden `life_chapter` lines.** 62 of the 70 in `src/content/positions.js` still carry "Expect" or "fortune". No screen shows them, because Life Chapters reads its own station. Retire them to `__ore`, or rewrite them if a screen ever shows them.
-3. **Absolutes (never, always, nothing, nobody).**
-   - The humanized checklist lists them as banned. The voice audit does not enforce them.
-   - 271 shown lines still carry them, all ruled in earlier rounds: Domains 93, seat readings 126, Blueprint 52.
-   - The batch's new text has none.
-   - **Owner decision:** if the ban is law, this needs a batch. If it is the checklist's shorthand, nothing to do.
+3. **Absolutes (never, always, nothing, nobody): closed.** The owner ruled on 2026-11-29: "Absolutes are checklist shorthand, not law." The 271 earlier lines stay, and no batch is needed. The coordinator is asked to correct CHECKLIST.md §4.
 4. **No sealed re-audit since 2026-10-21** (mean B 3.01). The rulings round, DOM-P1/P2/FW2 and the humanized batch are not re-scored. Brief: `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/BRIEF.md`.
 5. **A Stars unit still dates the reader.** `STAR yangren · reading.hour.coming` opens "From your late forties". It is Stars' unit, in `TEMPLATED/tpl_depth.json`.
 6. **The R4 doubtful cases.** Six season conditions read from the classical sources are open to another reading (`research/qiongtong-conditions.md`, "Doubtful cases"). This is an engine question for the owner.

@@ -26,7 +26,7 @@
       "Family": "There is a wanderer in your family’s past, the relative who left and the move that made the family, and you inherited that restlessness. Your ties stretch across distances and hold. Keep up with the relatives who live far away through visits and calls, because travel built your family and travel keeps it going.",
       "Wealth": "Your money carries a passport, because you find your openings away from home, in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time."
     },
-    "life_chapter": "Your early chapter planted the itch: somewhere in the roots, movement was survival or salvation, and it lives in you as a quiet pull toward elsewhere. Expect your best luck at a distance and your best rest at home. The design wants both. Alternate deliberately.",
+    "life_chapter": null,
     "relations": "Your relatives live scattered across cities or seas, and your ties to them survive the distance because distance is what made them. You are the one who links the far ends of the family. Make the calls the others leave unmade, because the family web holds while you hold it.",
     "turn_catalyst": "When you leave your itch to travel unscratched, you hear the call and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance.",
     "turn_friction": "When you wander too long, you lose the map home and keep moving to avoid what you would rather not face. Return on purpose, and bring the stories with you.",
@@ -74,6 +74,9 @@
         "teaser": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes.",
         "turn_catalyst": "Run thin, the itch goes unscratched: elsewhere calling, tickets unbought. Go somewhere this quarter. The root feeds on horizon.",
         "turn_friction": "Run heavy, the wandering forgets the map home: motion as avoidance. Return deliberately, and bring the stories."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter planted the itch: somewhere in the roots, movement was survival or salvation, and it lives in you as a quiet pull toward elsewhere. Expect your best luck at a distance and your best rest at home. The design wants both. Alternate deliberately."
       }
     }
   },
@@ -211,6 +214,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

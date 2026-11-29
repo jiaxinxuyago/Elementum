@@ -26,7 +26,7 @@
       "Family": "You grew up under the shelter of a principled person, and people still see it in how you carry yourself. That early protection gave you a baseline of trust that most people have to build for themselves, and your family stays your first idea of safety. Pay the shelter forward to someone else, because it was meant to travel.",
       "Mind": "You inherited learning, with credentials, teachers and timely knowledge arriving just before you needed it. You were raised expecting to be taught, and your mind has kept that posture. Stay a student in every decade, because that inheritance pays out only while you are enrolled."
     },
-    "life_chapter": "Your early chapter was gently guarded: a principled protector, a house with books, safety arriving before you knew to want it. Those years installed your deep settings, trust, learning, decency. Expect protectors to keep appearing lifelong. You were trained to deserve them.",
+    "life_chapter": null,
     "relations": "Growing up you were sheltered by someone principled, your mother, a mentor or an elder whose steadiness was the first floor you stood on. Their protection shaped your bearing. Shelter someone the same way, without being asked and without expecting anything back, because that finishes what they started.",
     "turn_catalyst": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you inherited starts working once you ask.",
     "turn_friction": "When you shelter under others too long, their protection turns into a ceiling and you stop growing. Step out from under it on purpose.",
@@ -70,6 +70,9 @@
         "teaser": "You were sheltered by someone principled, and it shows in your bearing. Learning is your inheritance: credentials, teachers, and timely protection keep appearing across your life.",
         "turn_catalyst": "Run thin, the shelter goes unclaimed: help nearby, requests unfiled. Ask a mentor for one thing this month. The inheritance activates on asking.",
         "turn_friction": "Run heavy, the shelter becomes the ceiling: protected past the point of growing. Step outside the umbrella deliberately."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your early chapter was gently guarded: a principled protector, a house with books, safety arriving before you knew to want it. Those years installed your deep settings, trust, learning, decency. Expect protectors to keep appearing lifelong. You were trained to deserve them."
       }
     }
   },
@@ -213,6 +216,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

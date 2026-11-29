@@ -28,7 +28,7 @@
 | `teaser` | You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request. |
 | `domain_readings.Family` | In your Late Chapter you live in a lively family of children and younger relatives who have your boldness and their own sense of direction. Your household argues because it cares. Do not mistake their independence for distance, because they show love by pushing back. Set the table anyway, referee lightly, and you find the noise is the warmth. |
 | `domain_readings.Wealth` | In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted. |
-| `life_chapter` | Your late chapter stays loud: heirs with opinions, ventures that refuse retirement, a household that debates at dinner. The last decades run warmer and riskier than most people’s, and they suit you. Keep the fire. Fence the fuel. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your children are strong-willed, and in later life you collect proteges with nerve and friends among the young and bold. They argue with you and stand up for you. Love them by matching their spirit, and keep your own keys, with your home and your money still in your hands. |
 | `turn_catalyst` | You go without bold young company in later life when this side of you stays quiet. Back one bold young venture each year, with a fixed sum on it. |
 | `turn_friction` | When sharing takes over in later life, your purse leaks because you treat each request as family. Set a yearly figure for giving, then relax inside it. |
@@ -71,3 +71,4 @@
 | `retired_2026-11-29_humanized.teaser` | The people who come after you will have your fire and their own ideas. Late in life, generosity is your grace and your leak: give on purpose, not on request. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the seat wants company late: back one young bold thing a year, with a number on it. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the shared purse leaks late: every request lands as family. Fix the yearly figure, then relax inside it. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter stays loud: heirs with opinions, ventures that refuse retirement, a household that debates at dinner. The last decades run warmer and riskier than most people’s, and they suit you. Keep the fire. Fence the fuel. |

@@ -28,7 +28,7 @@
       "Family": "You turn your home into the family’s hearth, the good table where children and stray friends gather and the place they remember. Build that comfort on purpose, because it is what holds your household up. Tend it, and your house becomes the family’s fixed meeting point, warm enough to outlast any argument held under its roof.",
       "Health": "You stay healthiest when home life goes well, when you are fed properly and loved plainly. Your kitchen is your pharmacy, and the meals you share at your table keep you steady. Guard your household routines through busy months, because they carry more of your wellbeing than your calendar shows."
     },
-    "life_chapter": "Your home chapter is the sweet one: the adult decades center on a household that feeds everyone who enters, you included. Expect marriage to soften you, home to anchor you, and comfort to be the era’s real project. Build the nest thoroughly. Everything else roosts in it.",
+    "life_chapter": null,
     "relations": "You do best with a gentle partner, someone who makes ordinary days delicious and accepts your care without auditing it. If children come, they will remember your kitchen. Feed your marriage first, though, since your table works best with two hosts.",
     "turn_catalyst": "When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too.",
     "turn_friction": "When comfort takes over your home, you heap on sweetness and ease until life there feels cozy but not quite alive. Add one shared challenge to the household diet.",
@@ -92,6 +92,9 @@
         "shadow_line": "Overloaded, the feeder disappears into the feeding: everyone full, host unfed.",
         "turn_catalyst": "Run thin, the hearth burns low: care given on schedule, warmth running on reserve. Let someone cook for you this week. Receiving is also hosting.",
         "turn_friction": "Run heavy, comfort overfills: sweetness past nourishment, ease past aliveness. Add one shared challenge to the household diet."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your home chapter is the sweet one: the adult decades center on a household that feeds everyone who enters, you included. Expect marriage to soften you, home to anchor you, and comfort to be the era’s real project. Build the nest thoroughly. Everything else roosts in it."
       }
     }
   },
@@ -291,6 +294,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

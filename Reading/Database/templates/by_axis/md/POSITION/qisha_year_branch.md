@@ -29,7 +29,7 @@
 | `domain_readings.Family` | You were forged early and in private, under a weight that pressed on you where no one watched. As an adult you give your household the protection you went without. Let them see your softness now and then, because protection that comes with warmth lands twice as deep. |
 | `domain_readings.Growth` | You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now, through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a scar. |
 | `domain_readings.Health` | Your body kept the records of every early campaign, and you inherited the tension along with the strength. Train under load on purpose and treat rest as a discipline, because for you it is one. Keep to this and your stamina outlasts the people around you, or skip it and the strain shows in your Home Chapter. |
-| `life_chapter` | Your early chapter forged in private: weight carried where no one watched, strength built without witnesses. Those hidden years made you the person crises trust. Expect your resilience to seem inexplicable to others. It has a history, even if you rarely tell it. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honor what held you, forgive what pressed you and keep your strength either way. |
 | `turn_catalyst` | If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested. |
 | `turn_friction` | If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_humanized.teaser` | Some early weight pressed on you where no one watched, and you turned it into spine. Crisis will always promote you: it is your native ladder. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the spine goes unused: resilience banked, challenges declined. Volunteer for one hard thing this season. The forge misses you. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the vigilance never stands down: peace read as prelude. Tell the troops the war ended. Repeat nightly. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter forged in private: weight carried where no one watched, strength built without witnesses. Those hidden years made you the person crises trust. Expect your resilience to seem inexplicable to others. It has a history, even if you rarely tell it. |

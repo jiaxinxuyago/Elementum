@@ -28,7 +28,7 @@
 | `teaser` | You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension. |
 | `domain_readings.Family` | You choose your later family as much as you are given it, from friends who became kin to children raised to stand level with you. At your table you put respect ahead of ceremony. You need peers, so become a peer to your own descendants. A household that debates you as an equal keeps you young. |
 | `domain_readings.Growth` | You keep growing in your Late Chapter through two or three equals who did not need you to be weak and who sharpen you to the end. Treat those friendships as your pension and pay into them now. On your own strength you age fine, and with company you age well. |
-| `life_chapter` | Your late chapter roots in chosen company: the harvest decades run on a few level bonds, tended long, trusted completely. Expect the final era to be sturdier than most people’s and smaller than most people’s, by design. The circle you build by fifty is the one that carries you after. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You share your later years with the equals you chose, old friends with a key to your house, children who grew into your peers, and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width. |
 | `turn_catalyst` | You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late. |
 | `turn_friction` | You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down. |
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_humanized.teaser` | Your later years run on a few chosen equals, friends who became family. Invest in that small circle now: it is the pension no market touches. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the circle thins with it: harvest years spent respected and unaccompanied. Recruit one equal this year. It is not too late, and never was. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the small circle seals: newcomers vetted into oblivion. Leave one chair deliberately empty and see who sits. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter roots in chosen company: the harvest decades run on a few level bonds, tended long, trusted completely. Expect the final era to be sturdier than most people’s and smaller than most people’s, by design. The circle you build by fifty is the one that carries you after. |

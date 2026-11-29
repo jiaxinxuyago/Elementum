@@ -26,7 +26,7 @@
       "Career": "People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it, like pitching, teaching, creating or leading from the front. Close supervision drains you and a spotlight feeds you.",
       "Social": "You split your professional circle on contact into champions and detractors, with few people in between. Your champions carry you further than any consensus would. Collect them on purpose, thank them loudly and let the detractors keep each other company. Being polarizing works as a strategy when you choose the sides."
     },
-    "life_chapter": "Your rising chapter performs: the prime decades run on visible wins, quotable work, and the occasional bridge burned with flair. Expect reputation to be your currency and finish to be your challenge. The era pays completed brilliance triple. Ship the encore, not just the opening night.",
+    "life_chapter": null,
     "relations": "You remember champions and rivals among your bosses, the ones who bet on you and the ones who tried to leash you, and they are all stories now. You are fiercely loyal at work, as long as you are respected. State that condition up front, and you save both sides a wasted season.",
     "turn_catalyst": "If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses.",
     "turn_friction": "When you turn every gathering into a stage, your colleagues become an audience and your meetings become reviews. Do one thing anonymously this month.",
@@ -73,6 +73,9 @@
         "shadow_line": "Overloaded, the performance never ends: applause required for breakfast.",
         "turn_catalyst": "Run thin, the stage stays dark: talent rehearsing privately for no announced show. Book the venue. Any venue. The gift needs witnesses to grow.",
         "turn_friction": "Run heavy, every gathering becomes a stage: colleagues as audience, meetings as reviews. Do one thing anonymously this month."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your rising chapter performs: the prime decades run on visible wins, quotable work, and the occasional bridge burned with flair. Expect reputation to be your currency and finish to be your challenge. The era pays completed brilliance triple. Ship the encore, not just the opening night."
       }
     }
   },
@@ -211,6 +214,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

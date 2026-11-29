@@ -28,7 +28,7 @@
 | `teaser` | People watched you carry real pressure from the start, and it forged you early. Authority found you young and still tests you, so plan for it. |
 | `domain_readings.Social` | You sort the people in your life by respect, and they either match your intensity or orbit around it, and both suit you. You walked into each group as a force and learned diplomacy later, if you learned it at all. Keep two peers who push back, because without friction you forget how heavy your authority is. |
 | `domain_readings.Career` | You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armor for, since you wear it either way. |
-| `life_chapter` | Your early chapter carried visible weight: a demanding house, a hard start, a name that needed defending, and everyone could see you carrying it. The carrying built you in public. Expect tests to keep arriving early in every new arena, and promotions to follow them. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and, in their own way, shaped you most. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was. |
 | `turn_catalyst` | When you have earned authority but dodge the arenas that need it, you leave your command idle. Take the demanding role this season and use your early training. |
 | `turn_friction` | When your armor stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_humanized.teaser` | Your beginnings carried real pressure, and everyone could see you carrying it. It forged you early. Authority found you young and still tests you, so plan for it. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the command idles: authority earned, arenas avoided. Take the demanding seat this season. The early training wants using. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the armor stays on at home: every dinner a debriefing. Disarm at the door, nightly, on purpose. |
+| `retired_2026-11-29_unshown.life_chapter` | Your early chapter carried visible weight: a demanding house, a hard start, a name that needed defending, and everyone could see you carrying it. The carrying built you in public. Expect tests to keep arriving early in every new arena, and promotions to follow them. |

@@ -26,7 +26,7 @@
       "Love": "You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win.",
       "Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
     },
-    "life_chapter": "Your home chapter is a lively one: the adult decades build a household with weather in it, passion, debate, shared bets, real warmth. Expect the era to test ownership more than affection. The couples version of you thrives on declared terms and honest fire. Arrange both.",
+    "life_chapter": null,
     "relations": "Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. The two of you also answer to in-laws and friends with claims of their own. Give the household one treasurer at a time, and take turns in the job.",
     "turn_catalyst": "When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week.",
     "turn_friction": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house.",
@@ -78,6 +78,9 @@
         "shadow_line": "Overloaded, passion becomes rivalry at home: winning arguments, losing evenings.",
         "turn_catalyst": "Run thin, the vividness dims to politeness: a fire tended down to embers. Argue about something honest this week. The marriage runs on live current.",
         "turn_friction": "Run heavy, the contest moves into the kitchen: love scored, money weaponized. Return the scoreboard to the garage."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your home chapter is a lively one: the adult decades build a household with weather in it, passion, debate, shared bets, real warmth. Expect the era to test ownership more than affection. The couples version of you thrives on declared terms and honest fire. Arrange both."
       }
     }
   },
@@ -240,6 +243,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

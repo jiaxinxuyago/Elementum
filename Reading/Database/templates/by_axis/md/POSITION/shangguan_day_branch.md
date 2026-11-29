@@ -28,7 +28,7 @@
 | `teaser` | You need a partner who applauds, and you notice when they do not. Marriage thrives once the two of you compete with the world instead of each other. |
 | `domain_readings.Love` | You need applause and honesty from the same person, a partner who spars with you and then claps warmly. You show love through banter, and your critique slips out by accident. Praise your partner first and polish second, in that order. Each evening you decide whether your marriage feels like a writers’ table or a courtroom. |
 | `domain_readings.Mind` | You keep your mind lit at close range, and your partner gets your best material along with your roughest drafts. For you, closeness means thinking aloud with someone who is unafraid. Protect the play in it. Once you treat home as one more place to win, your brilliance starts to cost you. |
-| `life_chapter` | Your home chapter crackles: the adult decades build a household with wit in the walls, debate at dinner, and affection dressed as teasing. Expect a marriage that thinks. The era’s single discipline is aiming the sharpness outward, at the world, never across the table. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You married a sparring partner, someone quick, hard to intimidate and secretly your favorite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage. |
 | `turn_catalyst` | If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim. |
 | `turn_friction` | Once your wit takes over at home, you cross-examine your partner every night. Call off the questioning, because your affection needs no proof. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the beloved becomes the reviewed: home as a stage with one harsh critic. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the table goes quiet: banter rationed, brilliance saved for strangers. Bring your best material home this week. They had first claim. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the wit turns forensic: love cross-examined nightly. Adjourn. Affection needs no exhibits. |
+| `retired_2026-11-29_unshown.life_chapter` | Your home chapter crackles: the adult decades build a household with wit in the walls, debate at dinner, and affection dressed as teasing. Expect a marriage that thinks. The era’s single discipline is aiming the sharpness outward, at the world, never across the table. |

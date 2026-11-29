@@ -26,7 +26,7 @@
       "Family": "Your family carries sweetness, because someone in its early generations cared for others generously, and that care still reaches you as an instinct for kinship and comfort. You gather relatives the way a hearth gathers chairs. Keep the recipes and the rituals going, since they are the real inheritance and you are their keeper.",
       "Health": "You have a friendly constitution, and you digest food and life well, bouncing back with rest and a proper meal. Your risks come from indulgence more than from fragility. Keep your pleasures rhythmic, alternating feasts with lighter days, and your body carries you a long way."
     },
-    "life_chapter": "The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since.",
+    "life_chapter": null,
     "relations": "You draw on your grandparents and the older cooks in your family, and their blessing reaches you through whoever kept the family fed. Keep their recipes and their names alive. The care you inherited is meant to be passed on, and it grows each time you host.",
     "turn_catalyst": "If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first.",
     "turn_friction": "You slide from ease into indulgence when this side runs high, eating comfort long past what nourishes you. Keep the feasts and add a few fasts.",
@@ -67,6 +67,9 @@
         "shadow_line": "Overloaded, this root drifts: sweetness used as sedative, the couch quietly winning years.",
         "turn_catalyst": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first.",
         "turn_friction": "Run heavy, ease becomes indulgence here: comfort eaten past nourishment. Keep the feasts, add the fasts."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since."
       }
     }
   },
@@ -186,6 +189,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

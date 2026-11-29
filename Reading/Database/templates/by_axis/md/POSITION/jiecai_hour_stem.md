@@ -28,7 +28,7 @@
 | `teaser` | Your heirs and the juniors after you copy your boldness first. Set a budget for giving in later life, because people will ask and you will want to say yes. |
 | `domain_readings.Wealth` | You keep your signature money habits in later life, backing bold ventures, giving generously and hearing requests that sound like opportunity. You hold your estate together with one discipline, a yearly limit on how much your yes costs. Set it, give freely inside it, and your generosity ends as a legacy instead of a leak. |
 | `domain_readings.Growth` | In your Late Chapter you grow through young, daring people, their ventures and their nerve, with your experienced judgment on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely. |
-| `life_chapter` | Your late chapter stays in the game: backing ventures, funding nerve, refusing the spectator seat. The last decades run warmer and more generous than most, and the only threat is unbounded yes. Fence the giving, keep the fire, and the ending reads like a patron’s, not a lesson. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your children and the people you mentor are young and bold, and they look to you for backing. They copy your nerve before your caution, which is the right order and an expensive one. Teach them the bookkeeping alongside the daring, and you leave them the real inheritance. |
 | `turn_catalyst` | When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter. |
 | `turn_friction` | Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door. |
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_humanized.teaser` | You will show the future your nerve: heirs and juniors copy your boldness first. Budget for late generosity, because people will ask, and you will want to say yes. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the patron stays retired: nerve intact, checkbook shy. Back one small bold thing this year. The chapter wants you in it. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the yes outruns the ledger: every knock answered with funding. Publish your annual number and let it answer the door. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter stays in the game: backing ventures, funding nerve, refusing the spectator seat. The last decades run warmer and more generous than most, and the only threat is unbounded yes. Fence the giving, keep the fire, and the ending reads like a patron’s, not a lesson. |

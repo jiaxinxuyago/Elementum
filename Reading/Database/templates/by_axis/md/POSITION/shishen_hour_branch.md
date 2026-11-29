@@ -28,7 +28,7 @@
 | `teaser` | Your ease deepens with age, and your later years stand on comfort earned, kept and shared. Keep a warm table and steady sleep, and company stays with you. |
 | `domain_readings.Family` | As you grow older, whoever you feed becomes kin, and chosen family counts as fully as blood. Your kitchen stays the family’s true address. Keep hosting past the point that seems sensible, because the people you feed are the ones who look after you in turn, and they repay you many times over. |
 | `domain_readings.Health` | Let yourself settle into ease as you age, with better sleep, steadier appetite and comfort taken at last without guilt. In your Late Chapter your health asks mainly for rhythm and company. Eat with other people as much as you are able, because meals alone age you faster than birthdays do. |
-| `life_chapter` | Your late chapter roots in earned comfort: the last decades keep a good table, deep sleep, and company that stays. The blessing is real and it is maintained, by hosting, by rhythm, by refusing to hurry. Expect old age to suit you unusually well. It was built for you. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in. |
 | `turn_catalyst` | You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday. |
 | `turn_friction` | When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_humanized.teaser` | Ease deepens as you age: the root of your late years is comfort earned, kept, and shared. Keep a warm table and steady sleep, and company stays. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the comfort waits unclaimed: ease deferred as if unearned. Take the nap, book the trip, set the nice table on a Tuesday. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, comfort settles too deep: the couch winning quiet years. Keep one standing engagement that requires shoes. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter roots in earned comfort: the last decades keep a good table, deep sleep, and company that stays. The blessing is real and it is maintained, by hosting, by rhythm, by refusing to hurry. Expect old age to suit you unusually well. It was built for you. |

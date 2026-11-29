@@ -28,7 +28,7 @@
 | `teaser` | You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork. |
 | `domain_readings.Wealth` | Your money stays lively to the end of your life, with late ventures, late windfalls and a door to new chances that stays ajar. Put your estate in writing early, because your giving runs years ahead of your paperwork. Do it while it is easy, then keep playing, since a wide finish suits you. |
 | `domain_readings.Growth` | You keep growing in later life by moving into new fields, starting ventures when people your age are meant to settle and keeping younger friends who hold your range honest. Take up one unfamiliar field in each stage of your Late Chapter, since curiosity is the muscle that keeps you young, and yours stays strong with use. |
-| `life_chapter` | Your late chapter keeps the door open: opportunity stays your friend past every retirement age, and the last decades run wide, peopled, and in motion. Expect to be the elder with the newest stories. Map the estate early, then spend the rest of the era collecting more. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger, and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts. |
 | `turn_catalyst` | When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy. |
 | `turn_friction` | If you fund every prospect and take every trip, your openness starts to leak money. Sort out your estate first, then wander as freely as you like. |
@@ -72,3 +72,4 @@
 | `retired_2026-11-29_humanized.teaser` | You will stay opportunity’s friend to the end: late ventures, late windfalls, a wide door. Leave the estate mapped, because your generosity will outrun your paperwork. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the door drifts shut: range intact, ventures postponed. Open one this year, sized kindly. The chapter stays wide only in use. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the openness leaks: every prospect funded, every trip taken. Map the estate first. Then wander freely. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter keeps the door open: opportunity stays your friend past every retirement age, and the last decades run wide, peopled, and in motion. Expect to be the elder with the newest stories. Map the estate early, then spend the rest of the era collecting more. |

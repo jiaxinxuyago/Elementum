@@ -28,7 +28,7 @@
       "Growth": "You grow inside frameworks and outgrow them on schedule, as each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
       "Social": "When you join a team or a committee, it settles down and starts to work, because people organize themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands."
     },
-    "life_chapter": "Your rising chapter builds inside great structures: the prime decades build inside structures, and the structures build you back, title by title. Expect your steadiness to become the department’s foundation. Review the building every few years. Foundations deserve architects, not just tenants.",
+    "life_chapter": null,
     "relations": "At work you stand inside a scaffolding of people, with reports who trust you and seniors who rely on you. These colleagues shape your friendships through these decades. Take two of them beyond the office, because colleagues you invite in age into brothers and sisters.",
     "turn_catalyst": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
     "turn_friction": "When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title.",
@@ -88,6 +88,9 @@
         "domain_climb.Growth.recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving one structure for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
         "domain_climb.Growth.lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure.",
         "domain_climb.Growth.lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your rising chapter builds inside great structures: the prime decades build inside structures, and the structures build you back, title by title. Expect your steadiness to become the department’s foundation. Review the building every few years. Foundations deserve architects, not just tenants."
       }
     }
   },
@@ -301,6 +304,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
       "date": "2026-11-29",
       "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

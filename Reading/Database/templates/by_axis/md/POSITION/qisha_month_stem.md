@@ -28,7 +28,7 @@
 | `teaser` | The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack. |
 | `domain_readings.Career` | You look like the one in charge before you say anything, and you are at your best in high-stakes work like operations, crises and leading under strain. You climb fastest exactly where other people crack. Pick the battles worth your strength and hand the skirmishes to others. Either way, you grow into real authority in your Home Chapter. |
 | `domain_readings.Social` | You earn respect from colleagues first and warmth second, in that order, and you build your working circle from proven people. You scare off casual people with your intensity and draw in the serious ones. Keep one irreverent friend on your team, because when you lead you need a court jester you trust. |
-| `life_chapter` | Your rising chapter is a campaign: the prime decades hand you pressure and watch you convert it, promotion by crisis, rank by weather survived. Expect your reputation to be forged in the storms others avoided. The era pays commanders, and it is paying you. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You trust the colleagues who shared hard projects with you, and they stay loyal precisely because that loyalty was earned under fire. If your parents worry about your workload in these years, show them your rank now and then, because it reads better to them than your schedule. |
 | `turn_catalyst` | When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter. |
 | `turn_friction` | When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the commander cannot be off duty: relaxation experienced as dereliction. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the command waits in reserve: capability visible, stakes unclaimed. Take point on one hard thing this quarter. The era notices. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, everything becomes an operation: meetings run, people managed, evenings scheduled. Stand down one day a week, fully. |
+| `retired_2026-11-29_unshown.life_chapter` | Your rising chapter is a campaign: the prime decades hand you pressure and watch you convert it, promotion by crisis, rank by weather survived. Expect your reputation to be forged in the storms others avoided. The era pays commanders, and it is paying you. |

@@ -26,7 +26,7 @@
       "Career": "Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember.",
       "Growth": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule."
     },
-    "life_chapter": "Your late chapter takes the mic: the last decades say the true things earlier eras only drafted, and the young write them down. Expect your influence to peak after the titles stop mattering. Legacy for you is quotation. Give them the material.",
+    "life_chapter": null,
     "relations": "You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too.",
     "turn_catalyst": "If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think.",
     "turn_friction": "When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further.",
@@ -85,6 +85,9 @@
         "shadow_line": "Overloaded, the last word becomes the only goal: right, ringing, and alone.",
         "turn_catalyst": "Run thin, the late act waits in the wings: material ready, curtain unpulled. Speak the true thing at the next opportunity. It is riper than you think.",
         "turn_friction": "Run heavy, the candor scorches: truth delivered at full wattage to dimming audiences. Add warmth to the spotlight. The message lands further."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your late chapter takes the mic: the last decades say the true things earlier eras only drafted, and the young write them down. Expect your influence to peak after the titles stop mattering. Legacy for you is quotation. Give them the material."
       }
     }
   },
@@ -257,6 +260,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

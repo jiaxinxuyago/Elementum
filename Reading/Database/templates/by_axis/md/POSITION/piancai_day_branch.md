@@ -29,7 +29,7 @@
 | `domain_readings.Love` | You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips, and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting. |
 | `domain_readings.Social` | You build your social life through your home. Your partner’s people become yours, the friends you have to dinner turn into collaborators, and your address book grows through marriage. Set the dates and host on purpose, because your home works for you as a quiet engine that runs on invitations. |
 | `domain_readings.Wealth` | Your money moves through your private life. Chances reach you through your partner, you share ventures with the person you live with, and windfalls arrive with two names on them. You do best with shared goals, separate accounts and written agreements, even in love. Let romance do the dreaming and the paperwork keep the dream funded. |
-| `life_chapter` | Your home chapter, the marriage-and-household decades, is where range enters your life: the partner’s world widens yours, and adulthood keeps offering side doors. This era rewards saying yes to shared ventures, and the middle of your life will be its widest part. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You find this energy in your partner and in your father’s side of the family. You chose a partner with reach, and a parent’s generosity or absence taught you to keep your hands open. Welcome your in-laws’ contacts gladly and check them kindly. |
 | `turn_catalyst` | If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill. |
 | `turn_friction` | When you keep open house, each visitor turns into a venture and each venture into a visitor, and you run dry. Close your doors one night a week. |
@@ -79,3 +79,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, charm at close range turns transactional: affection priced without anyone naming it. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the seat wants circulation: accept the invitations for one season and let the household fill. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the open house drains: every guest a venture, every venture a guest. Close the doors one night a week. |
+| `retired_2026-11-29_unshown.life_chapter` | Your home chapter, the marriage-and-household decades, is where range enters your life: the partner’s world widens yours, and adulthood keeps offering side doors. This era rewards saying yes to shared ventures, and the middle of your life will be its widest part. |

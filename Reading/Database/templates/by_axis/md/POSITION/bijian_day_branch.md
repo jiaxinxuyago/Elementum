@@ -28,7 +28,7 @@
 | `teaser` | In love you need an equal, someone with a spine that matches yours. Marriage will feel like a partnership of captains, and it works when neither keeps score. |
 | `domain_readings.Love` | You want a partner whose will matches yours, because romance built on leaning does not hold you and admiration draws you in. In marriage you do best as one of two captains sharing a single map. Let your partner carry you now and then. It is the hardest move you make, and the one that brings you closest. |
 | `domain_readings.Social` | You earn friends through respect, as equals, and keep them like family instead of collecting them. You get on with other couples as allies of your household rather than an audience for it. Keep your circle small and let people see your standards. Some people rise to them and others drift away, and both suit you. |
-| `life_chapter` | Your home chapter runs as a partnership of equals: the adult decades organize around a marriage or bond where neither leads by default. Expect the era’s lessons to be about yielding, not standing, you arrived already knowing how to stand. The households you build will be sturdy and frank. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your partner is your match, strong-willed, capable and unmoved by any show you put on. Your in-laws and close friends treat the two of you as one household. As an equal you keep a ledger by instinct, so watch for score-keeping at close range and let love make you lose count. |
 | `turn_catalyst` | If you play down your equal footing at home, you keep love at arm’s length to feel safe. Close the distance first this season, on purpose. |
 | `turn_friction` | When your marriage turns into a contest, you and your partner become two captains at one wheel, voting daily on who steers. Hand over the wheel on alternating days. |
@@ -71,3 +71,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, intimacy becomes negotiation: affection with terms, warmth with a scoreboard. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the equal bond underclaims: love held at arm’s length for safety. Close the distance first this season, on purpose. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the partnership turns contest: two captains, one wheel, daily elections. Hand over the wheel on alternating days. |
+| `retired_2026-11-29_unshown.life_chapter` | Your home chapter runs as a partnership of equals: the adult decades organize around a marriage or bond where neither leads by default. Expect the era’s lessons to be about yielding, not standing, you arrived already knowing how to stand. The households you build will be sturdy and frank. |

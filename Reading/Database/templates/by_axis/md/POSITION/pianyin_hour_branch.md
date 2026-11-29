@@ -29,7 +29,7 @@
 | `domain_readings.Family` | Your family in later life includes the minds you shaped, so apprentices become kin and kin become your students. You keep a home where a shut door is respected, and these ties stay quiet and lasting. Come out for meals, because your family knows you by your returns, and those returns are what they keep. |
 | `domain_readings.Mind` | Your later years center on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive. |
 | `domain_readings.Growth` | Your growth in later years works like a still, boiling down what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that reduction, because what stays at the bottom of the still is what you leave to others. |
-| `life_chapter` | Your late chapter deepens in place: the last decades live in the inner library, distilling a lifetime’s strange learning into essence. Expect old age to suit you better than youth did. Become the family’s deep well, and let them draw from it. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | Your quiet heirs are one of your children or a student who understands your silences, someone you would trust with your notebooks. You need one or two of them, no more, and that number suits you. Pick them early and teach them all you know, because your depth passes on only through apprenticeship. |
 | `turn_catalyst` | If you keep your depth sealed like a covered well, you discourage anyone from drawing on it. Invite one person into your thinking this season. |
 | `turn_friction` | If this side of you grows too strong, you lock your inner library and hoard what you know past lending hours. Leave your notebooks out where others see them. |
@@ -88,3 +88,4 @@
 | `retired_2026-11-29_humanized.teaser` | The root of your late years is the inner library: study, intuition, chosen quiet. Age will suit you, because depth is the one asset that only accrues. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the well seals over: depth present, drawing discouraged. Invite one person down this season. Wells exist to be drawn. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the library locks: wisdom hoarded past lending hours. Leave the notebooks visible. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter deepens in place: the last decades live in the inner library, distilling a lifetime’s strange learning into essence. Expect old age to suit you better than youth did. Become the family’s deep well, and let them draw from it. |

@@ -28,7 +28,7 @@
       "Family": "You run your household on everyday kindness, with gentleness as the house rule rather than a special occasion. In time your home becomes the place where the whole family comes to recover, and you recover there first. Guard its softness fiercely, because in a hard world a gentle house gives you a real advantage.",
       "Health": "Your health follows the mood of your home, and a peaceful dinner table shows up in how well you sleep and how much energy you have. Keep the peace at home as part of looking after yourself. It does more for you than any supplement you will ever buy."
     },
-    "life_chapter": "Your home chapter is the sheltered one: the adult decades build a marriage that tends, a house that heals, safety as the family business. Expect love to steady everything it touches in these years. Receive it without auditing. That is your era’s single assignment.",
+    "life_chapter": null,
     "relations": "Your partner is your steady nurturer, someone who cares by being reliable and who calms you the moment they walk in. You come to lean on them heavily. Look after them back on purpose, because people used to receiving forget to give back, and treat your thanks as the rent on your shared home.",
     "turn_catalyst": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let your partner or family take over.",
     "turn_friction": "When care at home grows too thick, you feel managed instead of loved. Ask your partner kindly for breathing space, because even a shelter needs windows.",
@@ -91,6 +91,9 @@
         "teaser": "You are built to be cared for at close range, and to trust it. Marriage brings shelter: a partner whose steadiness becomes your second spine.",
         "turn_catalyst": "Run thin, the shelter stands half-built: care available, receiving rusty. Let yourself be tended fully through the next small illness. Practice.",
         "turn_friction": "Run heavy, the tending smothers: care as management. Request breathing space kindly. Shelter should have windows."
+      },
+      "retired_2026-11-29_unshown": {
+        "life_chapter": "Your home chapter is the sheltered one: the adult decades build a marriage that tends, a house that heals, safety as the family business. Expect love to steady everything it touches in these years. Receive it without auditing. That is your era’s single assignment."
       }
     }
   },
@@ -295,6 +298,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
       "date": "2026-11-29",
       "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "life_chapter",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
     }
   ]
 }

@@ -28,7 +28,7 @@
 | `teaser` | Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example. |
 | `domain_readings.Career` | Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember. |
 | `domain_readings.Growth` | You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule. |
-| `life_chapter` | Your late chapter takes the mic: the last decades say the true things earlier eras only drafted, and the young write them down. Expect your influence to peak after the titles stop mattering. Legacy for you is quotation. Give them the material. |
+| `life_chapter` | *(unauthored)* |
 | `relations` | You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too. |
 | `turn_catalyst` | If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
 | `turn_friction` | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the last word becomes the only goal: right, ringing, and alone. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the late act waits in the wings: material ready, curtain unpulled. Speak the true thing at the next opportunity. It is riper than you think. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the candor scorches: truth delivered at full wattage to dimming audiences. Add warmth to the spotlight. The message lands further. |
+| `retired_2026-11-29_unshown.life_chapter` | Your late chapter takes the mic: the last decades say the true things earlier eras only drafted, and the young write them down. Expect your influence to peak after the titles stop mattering. Legacy for you is quotation. Give them the material. |
