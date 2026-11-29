@@ -1,0 +1,605 @@
+[
+ {
+  "group": "ahead",
+  "label": "The Twin inside the Hour Gate · Family",
+  "key": "POSITION bijian_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/bijian_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you grow into equals who stand side by side with you rather than behind you. You keep a smaller family than most, and its independence makes you prouder than anything you own.",
+  "after": "Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own."
+ },
+ {
+  "group": "ahead",
+  "label": "The Twin inside the Hour Gate · Growth",
+  "key": "POSITION bijian_hour_branch · domain_climb.Growth.ahead",
+  "file": "POSITION/bijian_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "From your late forties you find your peers among younger people as well as old friends, and they treat you as one of them rather than as an elder. Kept level by that company, you stay sharp long past the point where others slow down.",
+  "after": "Through your Late Chapter you look for your peers among younger people as well as old friends, and you ask to be met as one of them. Kept level by that company, you stay sharp long past the point where others slow down."
+ },
+ {
+  "group": "ahead",
+  "label": "The Twin at the Hour Gate · Growth",
+  "key": "POSITION bijian_hour_stem · domain_climb.Growth.ahead",
+  "file": "POSITION/bijian_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "From your late forties the opinions that once steered you lose their hold, and you stand on your own feet in every choice that matters. You grow more independent with each decade, quick to change course without asking anyone first.",
+  "after": "Once your Late Chapter opens, you let go of the opinions that once steered you and make every choice that matters on your own. You grow more independent with each decade, quick to change course without asking anyone first."
+ },
+ {
+  "group": "ahead",
+  "label": "The Twin at the Hour Gate · Family",
+  "key": "POSITION bijian_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/bijian_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "Past your late forties the people after you need you less, and what grows between you is a bond between equals. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have.",
+  "after": "Once your Late Chapter opens, you step back from the people after you and build a bond between equals instead. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have."
+ },
+ {
+  "group": "ahead",
+  "label": "The Rival inside the Hour Gate · Family",
+  "key": "POSITION jiecai_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/jiecai_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you compete for your attention, and each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's.",
+  "after": "Through your Late Chapter you share your attention among the people after you as fairly as you can, though each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's."
+ },
+ {
+  "group": "ahead",
+  "label": "The Rival inside the Hour Gate · Wealth",
+  "key": "POSITION jiecai_hour_branch · domain_climb.Wealth.ahead",
+  "file": "POSITION/jiecai_hour_branch.json",
+  "path": "domain_climb.Wealth.ahead",
+  "before": "From your late forties your money turns into common ground, pooled with friends and split among the people after you. You divide it fairly enough that nobody needs to keep score.",
+  "after": "Through your Late Chapter you turn your money into common ground, pooling it with friends and splitting it among the people after you. You divide it fairly enough that nobody needs to keep score."
+ },
+ {
+  "group": "ahead",
+  "label": "The Rival at the Hour Gate · Wealth",
+  "key": "POSITION jiecai_hour_stem · domain_climb.Wealth.ahead",
+  "file": "POSITION/jiecai_hour_stem.json",
+  "path": "domain_climb.Wealth.ahead",
+  "before": "From your late forties the people after you bring you their boldest plans, and you back them as if the race were your own. You divide more of what you have among them than you keep for yourself, glad to see them win.",
+  "after": "Once your Late Chapter opens, you back the boldest plans of the people after you as if the race were your own. You divide more of what you have among them than you keep for yourself, glad to see them win."
+ },
+ {
+  "group": "ahead",
+  "label": "The Rival at the Hour Gate · Growth",
+  "key": "POSITION jiecai_hour_stem · domain_climb.Growth.ahead",
+  "file": "POSITION/jiecai_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "Past your late forties your rivals get younger, and you grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing.",
+  "after": "Once your Late Chapter opens, you pick younger rivals and grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing."
+ },
+ {
+  "group": "ahead",
+  "label": "The Horizon inside the Hour Gate · Family",
+  "key": "POSITION piancai_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you open new places to you, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them.",
+  "after": "Through your Late Chapter you travel to the new places the people after you have opened, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them."
+ },
+ {
+  "group": "ahead",
+  "label": "The Horizon inside the Hour Gate · Wealth",
+  "key": "POSITION piancai_hour_branch · domain_climb.Wealth.ahead",
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "domain_climb.Wealth.ahead",
+  "before": "From your late forties a windfall or an offer from far away reaches you, and a move sets your money going again. You keep most of it in motion from then on, sleeping best while one part stays untouched.",
+  "after": "Through your Late Chapter you do best with money in motion, saying yes to offers from far away and to the move that sets it going again. You keep most of it travelling, sleeping best while one part stays untouched."
+ },
+ {
+  "group": "ahead",
+  "label": "The Horizon at the Hour Gate · Wealth",
+  "key": "POSITION piancai_hour_stem · domain_climb.Wealth.ahead",
+  "file": "POSITION/piancai_hour_stem.json",
+  "path": "domain_climb.Wealth.ahead",
+  "before": "From your late forties chances to earn keep arriving from far outside your usual circle, through new projects and through the people after you. You say yes to more of them than anyone your age, happiest when the offer comes from furthest away.",
+  "after": "Once your Late Chapter opens, you look for chances to earn far outside your usual circle, through new projects and through the people after you. You say yes to more of them than anyone your age, happiest when the offer comes from furthest away."
+ },
+ {
+  "group": "ahead",
+  "label": "The Horizon at the Hour Gate · Growth",
+  "key": "POSITION piancai_hour_stem · domain_climb.Growth.ahead",
+  "file": "POSITION/piancai_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "Your world gets wider from your late forties, through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change.",
+  "after": "Once your Late Chapter opens, you widen your world through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change."
+ },
+ {
+  "group": "ahead",
+  "label": "The Alchemist inside the Hour Gate · Family",
+  "key": "POSITION pianyin_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you come to you for what you understand, more than for company. You draw one or two of them close with your unusual method, and they carry it further than you could.",
+  "after": "Through your Late Chapter you offer the people after you what you understand more than your company, and you let the curious ones find you. You draw one or two of them close with your unusual method, and they carry it further than you could."
+ },
+ {
+  "group": "ahead",
+  "label": "The Alchemist inside the Hour Gate · Mind",
+  "key": "POSITION pianyin_hour_branch · domain_climb.Mind.ahead",
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "domain_climb.Mind.ahead",
+  "before": "From your late forties private study of your own choosing fills your days, and you take each question as far as it goes. You give the answers to one or two of the people after you and keep the rest for yourself.",
+  "after": "Through your Late Chapter you fill your days with private study of your own choosing, taking each question as far as it goes. You give the answers to one or two of the people after you and keep the rest for yourself."
+ },
+ {
+  "group": "ahead",
+  "label": "The Alchemist inside the Hour Gate · Growth",
+  "key": "POSITION pianyin_hour_branch · domain_climb.Growth.ahead",
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "Your growth from your late forties lies in distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out.",
+  "after": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out."
+ },
+ {
+  "group": "ahead",
+  "label": "The Alchemist at the Hour Gate · Mind",
+  "key": "POSITION pianyin_hour_stem · domain_climb.Mind.ahead",
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "domain_climb.Mind.ahead",
+  "before": "From your late forties your mind keeps sharpening, and you return to the obscure subjects you once put aside. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words.",
+  "after": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
+ },
+ {
+  "group": "ahead",
+  "label": "The Alchemist at the Hour Gate · Growth",
+  "key": "POSITION pianyin_hour_stem · domain_climb.Growth.ahead",
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "You grow from your late forties by mastering one rare thing completely. You go further into it than anyone around you, keeping your method in your head long after others ask you to write it down.",
+  "after": "Once your Late Chapter opens, you grow by mastering one rare subject completely. You go further into it than anyone around you, keeping your method in your head long after others ask you to write it down."
+ },
+ {
+  "group": "ahead",
+  "label": "The Alchemist at the Hour Gate · Career",
+  "key": "POSITION pianyin_hour_stem · domain_climb.Career.ahead",
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "before": "The people after you seek out what you know from your late forties, bringing you the puzzles their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself.",
+  "after": "Once your Late Chapter opens, you take on the puzzles the people after you bring, the ones their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself."
+ },
+ {
+  "group": "ahead",
+  "label": "The General inside the Hour Gate · Health",
+  "key": "POSITION qisha_hour_branch · domain_climb.Health.ahead",
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "before": "From your late forties you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you.",
+  "after": "Through your Late Chapter you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you."
+ },
+ {
+  "group": "ahead",
+  "label": "The General inside the Hour Gate · Family",
+  "key": "POSITION qisha_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "Past your late forties the people after you turn to you first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there.",
+  "after": "Through your Late Chapter you are the one the people after you turn to first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there."
+ },
+ {
+  "group": "ahead",
+  "label": "The General inside the Hour Gate · Growth",
+  "key": "POSITION qisha_hour_branch · domain_climb.Growth.ahead",
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "From your late forties you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do.",
+  "after": "Through your Late Chapter you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do."
+ },
+ {
+  "group": "ahead",
+  "label": "The General at the Hour Gate · Career",
+  "key": "POSITION qisha_hour_stem · domain_climb.Career.ahead",
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "before": "From your late forties the work people bring you is the hardest they have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked.",
+  "after": "Once your Late Chapter opens, you take the hardest work people have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked."
+ },
+ {
+  "group": "ahead",
+  "label": "The General at the Hour Gate · Growth",
+  "key": "POSITION qisha_hour_stem · domain_climb.Growth.ahead",
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "In the years after your late forties the tests you face are tests of nerve more than strength, and you meet them with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it.",
+  "after": "Once your Late Chapter opens, you meet tests of nerve more than of strength, with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it."
+ },
+ {
+  "group": "ahead",
+  "label": "The General at the Hour Gate · Family",
+  "key": "POSITION qisha_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "Past your late forties the people after you take on fights of their own, and they borrow the nerve you showed them. You soften with them as they toughen, the one they want beside them when the stakes are real.",
+  "after": "Once your Late Chapter opens, you lend the people after you the nerve you showed them as they take on fights of their own. You soften with them as they toughen, the one they want beside them when the stakes are real."
+ },
+ {
+  "group": "ahead",
+  "label": "The Virtuoso inside the Hour Gate · Family",
+  "key": "POSITION shangguan_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/shangguan_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you seek you out for talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had.",
+  "after": "Through your Late Chapter you give the people after you talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
+ },
+ {
+  "group": "ahead",
+  "label": "The Virtuoso inside the Hour Gate · Mind",
+  "key": "POSITION shangguan_hour_branch · domain_climb.Mind.ahead",
+  "file": "POSITION/shangguan_hour_branch.json",
+  "path": "domain_climb.Mind.ahead",
+  "before": "From your late forties your thinking turns bolder, and you question ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud.",
+  "after": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud."
+ },
+ {
+  "group": "ahead",
+  "label": "The Virtuoso at the Hour Gate · Career",
+  "key": "POSITION shangguan_hour_stem · domain_climb.Career.ahead",
+  "file": "POSITION/shangguan_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "before": "From your late forties your influence grows as rank starts to matter less, and people begin to repeat what you say. You hear your own voice in the way the people after you argue with you, sharp lines and all.",
+  "after": "Once your Late Chapter opens, you put your influence into what you say rather than into rank, and people begin to repeat it. You hear your own voice in the way the people after you argue with you, sharp lines and all."
+ },
+ {
+  "group": "ahead",
+  "label": "The Virtuoso at the Hour Gate · Growth",
+  "key": "POSITION shangguan_hour_stem · domain_climb.Growth.ahead",
+  "file": "POSITION/shangguan_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "Past your late forties the people who once called you difficult start calling you wise, and your arguments get a hearing they never had. You keep your edge in these years by finding one settled idea after another to question.",
+  "after": "Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question."
+ },
+ {
+  "group": "ahead",
+  "label": "The Artisan inside the Hour Gate · Family",
+  "key": "POSITION shishen_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/shishen_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "Your table fills up from your late forties, and the people after you stay longer each year for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away.",
+  "after": "Through your Late Chapter you keep a table the people after you stay at longer each year, for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away."
+ },
+ {
+  "group": "ahead",
+  "label": "The Artisan inside the Hour Gate · Health",
+  "key": "POSITION shishen_hour_branch · domain_climb.Health.ahead",
+  "file": "POSITION/shishen_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "before": "From your late forties your body settles into an easy rhythm, with long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did.",
+  "after": "Through your Late Chapter you settle your body into an easy rhythm of long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did."
+ },
+ {
+  "group": "ahead",
+  "label": "The Artisan at the Hour Gate · Family",
+  "key": "POSITION shishen_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/shishen_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties you become the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed.",
+  "after": "Once your Late Chapter opens, you make yourself the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed."
+ },
+ {
+  "group": "ahead",
+  "label": "The Artisan at the Hour Gate · Career",
+  "key": "POSITION shishen_hour_stem · domain_climb.Career.ahead",
+  "file": "POSITION/shishen_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "before": "Your working life slows to the pace that suits you from your late forties, and the work you make for others becomes the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year.",
+  "after": "Once your Late Chapter opens, you slow your working life to the pace that suits you and make for others the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year."
+ },
+ {
+  "group": "ahead",
+  "label": "The Steward inside the Hour Gate · Family",
+  "key": "POSITION zhengcai_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you build their own lives on what you have saved and set aside for them. You are the steady keeper behind them, and they learn only later how much of their footing you paid for.",
+  "after": "Through your Late Chapter you save and set aside what the people after you build their own lives on. You are the steady keeper behind them, and they learn only later how much of their footing you paid for."
+ },
+ {
+  "group": "ahead",
+  "label": "The Steward inside the Hour Gate · Health",
+  "key": "POSITION zhengcai_hour_branch · domain_climb.Health.ahead",
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "before": "From your late forties your body repays the care you keep giving it, with steady energy and regular sleep. You outlast people who run themselves down, and every ordinary habit turns out to have been worth its cost.",
+  "after": "Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You outlast people who run themselves down, and every ordinary habit turns out to have been worth its cost."
+ },
+ {
+  "group": "ahead",
+  "label": "The Steward inside the Hour Gate · Wealth",
+  "key": "POSITION zhengcai_hour_branch · domain_climb.Wealth.ahead",
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_climb.Wealth.ahead",
+  "before": "From your late forties your money stays steady while others worry, and your plans for it land where you intend. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss.",
+  "after": "Through your Late Chapter you keep your money steady while others worry, and your plans for it land where you intend. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss."
+ },
+ {
+  "group": "ahead",
+  "label": "The Steward at the Hour Gate · Wealth",
+  "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.ahead",
+  "file": "POSITION/zhengcai_hour_stem.json",
+  "path": "domain_climb.Wealth.ahead",
+  "before": "The slow years of saving start paying you back in your late forties, and money stops being something you check every week. You spend on the people you love without a second look at the budget, because the budget has held for decades.",
+  "after": "Once your Late Chapter opens, you let the slow years of saving pay you back and stop checking your money every week. You spend on the people you love without a second look at the budget, because the budget has held for decades."
+ },
+ {
+  "group": "ahead",
+  "label": "The Steward at the Hour Gate · Family",
+  "key": "POSITION zhengcai_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/zhengcai_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties your family leans on what you have saved, and you give it calmly. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says.",
+  "after": "Once your Late Chapter opens, you give what you have saved to the family that leans on it, calmly and without counting. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says."
+ },
+ {
+  "group": "ahead",
+  "label": "The Magistrate inside the Hour Gate · Family",
+  "key": "POSITION zhengguan_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/zhengguan_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you take their sense of what is proper from you, and they hold one another to the rules you kept. You see your own standards in how they keep faith with each other, and that is worth more to you than any honour.",
+  "after": "Through your Late Chapter you show the people after you what is proper by keeping the rules yourself, and they hold one another to them. You see your own standards in how they keep faith with each other, and that is worth more to you than any honour."
+ },
+ {
+  "group": "ahead",
+  "label": "The Magistrate inside the Hour Gate · Growth",
+  "key": "POSITION zhengguan_hour_branch · domain_climb.Growth.ahead",
+  "file": "POSITION/zhengguan_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "Past your late forties you keep improving at what you know well, and each year adds polish more than novelty. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly.",
+  "after": "Through your Late Chapter you keep improving at what you know well, adding polish more than novelty with each year. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly."
+ },
+ {
+  "group": "ahead",
+  "label": "The Magistrate at the Hour Gate · Family",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties your word becomes the one that settles family questions, and the family's formal jobs pass to you one by one. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by.",
+  "after": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by."
+ },
+ {
+  "group": "ahead",
+  "label": "The Magistrate at the Hour Gate · Social",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Social.ahead",
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Social.ahead",
+  "before": "Past your late forties your community keeps giving you positions of trust, the committee to chair or the fund to oversee. You are honoured more in these years than in your busiest working ones, lending your name only to causes you would answer for.",
+  "after": "Once your Late Chapter opens, you take the roles of trust your community offers, the committee to chair or the fund to oversee. You are honoured more in these years than in your busiest working ones, lending your name only to causes you would answer for."
+ },
+ {
+  "group": "ahead",
+  "label": "The Magistrate at the Hour Gate · Career",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Career.ahead",
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "before": "In the years after your late forties you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold.",
+  "after": "Once your Late Chapter opens, you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold."
+ },
+ {
+  "group": "ahead",
+  "label": "The Sage inside the Hour Gate · Family",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "The people after you gather around you from your late forties as a home base, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours.",
+  "after": "Through your Late Chapter you make yourself a home base for the people after you, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours."
+ },
+ {
+  "group": "ahead",
+  "label": "The Sage inside the Hour Gate · Health",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Health.ahead",
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "before": "From your late forties your body does well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout.",
+  "after": "Through your Late Chapter you keep your body well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout."
+ },
+ {
+  "group": "ahead",
+  "label": "The Sage inside the Hour Gate · Mind",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Mind.ahead",
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Mind.ahead",
+  "before": "From your late forties reading fills more of your days, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it.",
+  "after": "Through your Late Chapter you fill more of your days with reading, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it."
+ },
+ {
+  "group": "ahead",
+  "label": "The Sage at the Hour Gate · Family",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "before": "From your late forties the people after you look to you for guidance, and for cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives.",
+  "after": "Once your Late Chapter opens, you offer the people after you guidance, and cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
+ },
+ {
+  "group": "ahead",
+  "label": "The Sage at the Hour Gate · Growth",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Growth.ahead",
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "before": "Your knowledge takes a lasting form from your late forties, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it.",
+  "after": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it."
+ },
+ {
+  "group": "ahead",
+  "label": "The Sage at the Hour Gate · Mind",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Mind.ahead",
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Mind.ahead",
+  "before": "Past your late forties the people after you bring you their questions, and you take care to teach them properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with.",
+  "after": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with."
+ },
+ {
+  "group": "gap",
+  "label": "No Late Chapter seat · Wealth",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.hour",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Wealth.hour",
+  "before": "From your late forties, you measure money by what it lets you give the people after you, with each decade setting how much comes in.",
+  "after": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
+ },
+ {
+  "group": "gap",
+  "label": "No Late Chapter seat · Family",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Family.hour",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Family.hour",
+  "before": "From your late forties, you meet your family through the people after you, with each decade deciding who gathers close.",
+  "after": "In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close."
+ },
+ {
+  "group": "gap",
+  "label": "No Late Chapter seat · Health",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Health.hour",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Health.hour",
+  "before": "From your late forties, you take your energy from the decade you are in, and the people after you give your days their shape.",
+  "after": "In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape."
+ },
+ {
+  "group": "gap",
+  "label": "No Late Chapter seat · Career",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Career.hour",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Career.hour",
+  "before": "From your late forties, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you.",
+  "after": "In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you."
+ },
+ {
+  "group": "gap",
+  "label": "No Late Chapter seat · Social",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Social.hour",
+  "before": "From your late forties, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.",
+  "after": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
+ },
+ {
+  "group": "gap",
+  "label": "No Late Chapter seat · Mind",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Mind.hour",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Mind.hour",
+  "before": "From your late forties, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention.",
+  "after": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention."
+ },
+ {
+  "group": "gap",
+  "label": "No Late Chapter seat · Growth",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Growth.hour",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Growth.hour",
+  "before": "From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns.",
+  "after": "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns."
+ },
+ {
+  "group": "depth",
+  "label": "Steward at the Hour Gate · chapter line",
+  "key": "POSITION zhengcai_hour_stem · chapter.coming",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.POSITION zhengcai_hour_stem · chapter.coming",
+  "before": "Your Late Chapter is the well-kept one, when the care of every earlier decade finally shows. From your late forties your days run on order and calm, and you are the person others call when something needs sorting out.",
+  "after": "Your Late Chapter is the well-kept one, when the care of every earlier decade finally shows. In it your days run on order and calm, and you are the person others call when something needs sorting out."
+ },
+ {
+  "group": "depth",
+  "label": "Blueprint bond · Year and Hour Gates",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_hour.coming",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.frame.year_hour.coming",
+  "before": "From your late forties, you will add to something your first home started, with the people after you working beside you.",
+  "after": "In your Late Chapter, you add to something your first home started, with the people after you working beside you."
+ },
+ {
+  "group": "reading",
+  "label": "The Steward at the Hour Gate · position reading",
+  "key": "POSITION zhengcai_hour_stem · reading",
+  "file": "POSITION/zhengcai_hour_stem.json",
+  "path": "reading",
+  "before": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts after your late forties. You teach the people after you about money mostly by example, and you leave your family more than numbers.",
+  "after": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts in your Late Chapter. You teach the people after you about money mostly by example, and you leave your family more than numbers."
+ },
+ {
+  "group": "reading",
+  "label": "The Alchemist at the Hour Gate · position reading",
+  "key": "POSITION pianyin_hour_stem · reading",
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "reading",
+  "before": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, your strongest ideas and your most valued work come after your late forties. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
+  "after": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should."
+ },
+ {
+  "group": "reading",
+  "label": "The Alchemist inside the Hour Gate · position reading",
+  "key": "POSITION pianyin_hour_branch · reading",
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "reading",
+  "before": "Past your late forties your days gather around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it.",
+  "after": "In your Late Chapter you gather your days around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it."
+ },
+ {
+  "group": "luck",
+  "label": "The Artisan at the Year Gate · catalyst line",
+  "key": "POSITION shishen_year_stem · turn_catalyst",
+  "file": "POSITION/shishen_year_stem.json",
+  "path": "turn_catalyst",
+  "before": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Your luck circulates only when you do.",
+  "after": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Openings reach you only when you go out to meet them."
+ },
+ {
+  "group": "luck",
+  "label": "The Artisan inside the Year Gate · catalyst line",
+  "key": "POSITION shishen_year_branch · turn_catalyst",
+  "file": "POSITION/shishen_year_branch.json",
+  "path": "turn_catalyst",
+  "before": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your luck refills through the body first.",
+  "after": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first."
+ },
+ {
+  "group": "luck",
+  "label": "The Virtuoso at the Year Gate · teaser",
+  "key": "POSITION shangguan_year_stem · teaser",
+  "file": "POSITION/shangguan_year_stem.json",
+  "path": "teaser",
+  "before": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and your luck improves every year you pick your own stage.",
+  "after": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage."
+ },
+ {
+  "group": "luck",
+  "label": "The Horizon at the Year Gate · catalyst line",
+  "key": "POSITION piancai_year_stem · turn_catalyst",
+  "file": "POSITION/piancai_year_stem.json",
+  "path": "turn_catalyst",
+  "before": "Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your luck commutes.",
+  "after": "Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move."
+ },
+ {
+  "group": "luck",
+  "label": "The Horizon inside the Year Gate · teaser",
+  "key": "POSITION piancai_year_branch · teaser",
+  "file": "POSITION/piancai_year_branch.json",
+  "path": "teaser",
+  "before": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your luck travels: opportunity favors you farther from home than comfort likes.",
+  "after": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes."
+ },
+ {
+  "group": "luck",
+  "label": "The Alchemist at the Month Gate · teaser",
+  "key": "POSITION pianyin_month_stem · teaser",
+  "file": "POSITION/pianyin_month_stem.json",
+  "path": "teaser",
+  "before": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Career luck favors your niche over any ladder.",
+  "after": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder."
+ },
+ {
+  "group": "luck",
+  "label": "The Alchemist inside the Month Gate · teaser",
+  "key": "POSITION pianyin_month_branch · teaser",
+  "file": "POSITION/pianyin_month_branch.json",
+  "path": "teaser",
+  "before": "Your mind works in private, on things most people find strange, and that is exactly where your career luck lives. The niche will pay what the mainstream never will.",
+  "after": "Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will."
+ }
+]

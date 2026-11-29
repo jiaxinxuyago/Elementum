@@ -1,0 +1,350 @@
+[
+ {
+  "file": "POSITION/bijian_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION bijian_hour_branch · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you grow into equals who stand side by side with you rather than behind you. You keep a smaller family than most, and its independence makes you prouder than anything you own."
+ },
+ {
+  "file": "POSITION/bijian_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION bijian_hour_branch · domain_climb.Growth.ahead",
+  "text": "From your late forties you find your peers among younger people as well as old friends, and they treat you as one of them rather than as an elder. Kept level by that company, you stay sharp long past the point where others slow down."
+ },
+ {
+  "file": "POSITION/bijian_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION bijian_hour_stem · domain_climb.Growth.ahead",
+  "text": "From your late forties the opinions that once steered you lose their hold, and you stand on your own feet in every choice that matters. You grow more independent with each decade, quick to change course without asking anyone first."
+ },
+ {
+  "file": "POSITION/bijian_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION bijian_hour_stem · domain_climb.Family.ahead",
+  "text": "Past your late forties the people after you need you less, and what grows between you is a bond between equals. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have."
+ },
+ {
+  "file": "POSITION/jiecai_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION jiecai_hour_branch · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you compete for your attention, and each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's."
+ },
+ {
+  "file": "POSITION/jiecai_hour_branch.json",
+  "path": "domain_climb.Wealth.ahead",
+  "key": "POSITION jiecai_hour_branch · domain_climb.Wealth.ahead",
+  "text": "From your late forties your money turns into common ground, pooled with friends and split among the people after you. You divide it fairly enough that nobody needs to keep score."
+ },
+ {
+  "file": "POSITION/jiecai_hour_stem.json",
+  "path": "domain_climb.Wealth.ahead",
+  "key": "POSITION jiecai_hour_stem · domain_climb.Wealth.ahead",
+  "text": "From your late forties the people after you bring you their boldest plans, and you back them as if the race were your own. You divide more of what you have among them than you keep for yourself, glad to see them win."
+ },
+ {
+  "file": "POSITION/jiecai_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION jiecai_hour_stem · domain_climb.Growth.ahead",
+  "text": "Past your late forties your rivals get younger, and you grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing."
+ },
+ {
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION piancai_hour_branch · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you open new places to you, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them."
+ },
+ {
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "domain_climb.Wealth.ahead",
+  "key": "POSITION piancai_hour_branch · domain_climb.Wealth.ahead",
+  "text": "From your late forties a windfall or an offer from far away reaches you, and a move sets your money going again. You keep most of it in motion from then on, sleeping best while one part stays untouched."
+ },
+ {
+  "file": "POSITION/piancai_hour_stem.json",
+  "path": "domain_climb.Wealth.ahead",
+  "key": "POSITION piancai_hour_stem · domain_climb.Wealth.ahead",
+  "text": "From your late forties chances to earn keep arriving from far outside your usual circle, through new projects and through the people after you. You say yes to more of them than anyone your age, happiest when the offer comes from furthest away."
+ },
+ {
+  "file": "POSITION/piancai_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION piancai_hour_stem · domain_climb.Growth.ahead",
+  "text": "Your world gets wider from your late forties, through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change."
+ },
+ {
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION pianyin_hour_branch · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you come to you for what you understand, more than for company. You draw one or two of them close with your unusual method, and they carry it further than you could."
+ },
+ {
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "domain_climb.Mind.ahead",
+  "key": "POSITION pianyin_hour_branch · domain_climb.Mind.ahead",
+  "text": "From your late forties private study of your own choosing fills your days, and you take each question as far as it goes. You give the answers to one or two of the people after you and keep the rest for yourself."
+ },
+ {
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION pianyin_hour_branch · domain_climb.Growth.ahead",
+  "text": "Your growth from your late forties lies in distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out."
+ },
+ {
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "domain_climb.Mind.ahead",
+  "key": "POSITION pianyin_hour_stem · domain_climb.Mind.ahead",
+  "text": "From your late forties your mind keeps sharpening, and you return to the obscure subjects you once put aside. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
+ },
+ {
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION pianyin_hour_stem · domain_climb.Growth.ahead",
+  "text": "You grow from your late forties by mastering one rare thing completely. You go further into it than anyone around you, keeping your method in your head long after others ask you to write it down."
+ },
+ {
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "key": "POSITION pianyin_hour_stem · domain_climb.Career.ahead",
+  "text": "The people after you seek out what you know from your late forties, bringing you the puzzles their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself."
+ },
+ {
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "key": "POSITION qisha_hour_branch · domain_climb.Health.ahead",
+  "text": "From your late forties you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you."
+ },
+ {
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION qisha_hour_branch · domain_climb.Family.ahead",
+  "text": "Past your late forties the people after you turn to you first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there."
+ },
+ {
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION qisha_hour_branch · domain_climb.Growth.ahead",
+  "text": "From your late forties you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do."
+ },
+ {
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "key": "POSITION qisha_hour_stem · domain_climb.Career.ahead",
+  "text": "From your late forties the work people bring you is the hardest they have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked."
+ },
+ {
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION qisha_hour_stem · domain_climb.Growth.ahead",
+  "text": "In the years after your late forties the tests you face are tests of nerve more than strength, and you meet them with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it."
+ },
+ {
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION qisha_hour_stem · domain_climb.Family.ahead",
+  "text": "Past your late forties the people after you take on fights of their own, and they borrow the nerve you showed them. You soften with them as they toughen, the one they want beside them when the stakes are real."
+ },
+ {
+  "file": "POSITION/shangguan_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION shangguan_hour_branch · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you seek you out for talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
+ },
+ {
+  "file": "POSITION/shangguan_hour_branch.json",
+  "path": "domain_climb.Mind.ahead",
+  "key": "POSITION shangguan_hour_branch · domain_climb.Mind.ahead",
+  "text": "From your late forties your thinking turns bolder, and you question ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud."
+ },
+ {
+  "file": "POSITION/shangguan_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "key": "POSITION shangguan_hour_stem · domain_climb.Career.ahead",
+  "text": "From your late forties your influence grows as rank starts to matter less, and people begin to repeat what you say. You hear your own voice in the way the people after you argue with you, sharp lines and all."
+ },
+ {
+  "file": "POSITION/shangguan_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION shangguan_hour_stem · domain_climb.Growth.ahead",
+  "text": "Past your late forties the people who once called you difficult start calling you wise, and your arguments get a hearing they never had. You keep your edge in these years by finding one settled idea after another to question."
+ },
+ {
+  "file": "POSITION/shishen_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION shishen_hour_branch · domain_climb.Family.ahead",
+  "text": "Your table fills up from your late forties, and the people after you stay longer each year for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away."
+ },
+ {
+  "file": "POSITION/shishen_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "key": "POSITION shishen_hour_branch · domain_climb.Health.ahead",
+  "text": "From your late forties your body settles into an easy rhythm, with long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did."
+ },
+ {
+  "file": "POSITION/shishen_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION shishen_hour_stem · domain_climb.Family.ahead",
+  "text": "From your late forties you become the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed."
+ },
+ {
+  "file": "POSITION/shishen_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "key": "POSITION shishen_hour_stem · domain_climb.Career.ahead",
+  "text": "Your working life slows to the pace that suits you from your late forties, and the work you make for others becomes the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year."
+ },
+ {
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION zhengcai_hour_branch · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you build their own lives on what you have saved and set aside for them. You are the steady keeper behind them, and they learn only later how much of their footing you paid for."
+ },
+ {
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "key": "POSITION zhengcai_hour_branch · domain_climb.Health.ahead",
+  "text": "From your late forties your body repays the care you keep giving it, with steady energy and regular sleep. You outlast people who run themselves down, and every ordinary habit turns out to have been worth its cost."
+ },
+ {
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_climb.Wealth.ahead",
+  "key": "POSITION zhengcai_hour_branch · domain_climb.Wealth.ahead",
+  "text": "From your late forties your money stays steady while others worry, and your plans for it land where you intend. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss."
+ },
+ {
+  "file": "POSITION/zhengcai_hour_stem.json",
+  "path": "domain_climb.Wealth.ahead",
+  "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.ahead",
+  "text": "The slow years of saving start paying you back in your late forties, and money stops being something you check every week. You spend on the people you love without a second look at the budget, because the budget has held for decades."
+ },
+ {
+  "file": "POSITION/zhengcai_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION zhengcai_hour_stem · domain_climb.Family.ahead",
+  "text": "From your late forties your family leans on what you have saved, and you give it calmly. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says."
+ },
+ {
+  "file": "POSITION/zhengguan_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION zhengguan_hour_branch · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you take their sense of what is proper from you, and they hold one another to the rules you kept. You see your own standards in how they keep faith with each other, and that is worth more to you than any honour."
+ },
+ {
+  "file": "POSITION/zhengguan_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION zhengguan_hour_branch · domain_climb.Growth.ahead",
+  "text": "Past your late forties you keep improving at what you know well, and each year adds polish more than novelty. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly."
+ },
+ {
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Family.ahead",
+  "text": "From your late forties your word becomes the one that settles family questions, and the family's formal jobs pass to you one by one. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by."
+ },
+ {
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Social.ahead",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Social.ahead",
+  "text": "Past your late forties your community keeps giving you positions of trust, the committee to chair or the fund to oversee. You are honoured more in these years than in your busiest working ones, lending your name only to causes you would answer for."
+ },
+ {
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Career.ahead",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Career.ahead",
+  "text": "In the years after your late forties you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold."
+ },
+ {
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Family.ahead",
+  "text": "The people after you gather around you from your late forties as a home base, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours."
+ },
+ {
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Health.ahead",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Health.ahead",
+  "text": "From your late forties your body does well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout."
+ },
+ {
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Mind.ahead",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Mind.ahead",
+  "text": "From your late forties reading fills more of your days, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it."
+ },
+ {
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Family.ahead",
+  "text": "From your late forties the people after you look to you for guidance, and for cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
+ },
+ {
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Growth.ahead",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Growth.ahead",
+  "text": "Your knowledge takes a lasting form from your late forties, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it."
+ },
+ {
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Mind.ahead",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Mind.ahead",
+  "text": "Past your late forties the people after you bring you their questions, and you take care to teach them properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with."
+ },
+ {
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Wealth.hour",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.hour",
+  "text": "From your late forties, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
+ },
+ {
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Family.hour",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Family.hour",
+  "text": "From your late forties, you meet your family through the people after you, with each decade deciding who gathers close."
+ },
+ {
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Health.hour",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Health.hour",
+  "text": "From your late forties, you take your energy from the decade you are in, and the people after you give your days their shape."
+ },
+ {
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Career.hour",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Career.hour",
+  "text": "From your late forties, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you."
+ },
+ {
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Social.hour",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
+  "text": "From your late forties, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
+ },
+ {
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Mind.hour",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Mind.hour",
+  "text": "From your late forties, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention."
+ },
+ {
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_gaps.Growth.hour",
+  "key": "TEMPLATED tpl_domains · domain_gaps.Growth.hour",
+  "text": "From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns."
+ },
+ {
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.POSITION zhengcai_hour_stem · chapter.coming",
+  "key": "POSITION zhengcai_hour_stem · chapter.coming",
+  "text": "Your Late Chapter is the well-kept one, when the care of every earlier decade finally shows. From your late forties your days run on order and calm, and you are the person others call when something needs sorting out."
+ },
+ {
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STAR yangren · reading.hour.coming",
+  "key": "STAR yangren · reading.hour.coming",
+  "text": "From your late forties a will rises in you that does not bend, and you keep it for the moments that matter. You defend what you have built firmly enough that people step back, and you keep the peace by choosing which fights are worth having."
+ },
+ {
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.frame.year_hour.coming",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_hour.coming",
+  "text": "From your late forties, you will add to something your first home started, with the people after you working beside you."
+ }
+]
