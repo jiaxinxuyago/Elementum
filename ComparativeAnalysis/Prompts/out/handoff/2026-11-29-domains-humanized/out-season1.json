@@ -1,0 +1,136 @@
+{
+ "units": [
+  {
+   "key": "SEASON bing.chou · reading",
+   "text": "You arrived in late winter, when your sun gets its nerve back, strong enough to laugh at the snow and melt the frost. You need Water to carry that new strength, and with so much frozen Earth about, you need Wood to break the ground. You outshine the last of the cold once your soil loosens."
+  },
+  {
+   "key": "SEASON bing.hai · reading",
+   "text": "You are a sun born out of season in early winter, with short days and cold water rising under you. You need Wood to keep your fire fed, Earth to hold back the water, and Metal to trim the Wood when it grows thick. You stay bright through the dark months by drawing on each of these as the weather changes."
+  },
+  {
+   "key": "SEASON bing.mao · reading",
+   "text": "Your warmth stretches out with ease in mid-spring, the month of your birth, as your sun rides higher over green fields. For you it all comes down to Water, a river under your light kept full by Metal of every kind. You blaze at your fullest when no smaller fire draws that river away from you."
+  },
+  {
+   "key": "SEASON bing.wei · reading",
+   "text": "You came into the world in late summer, as your heat starts to ebb, fierce on the surface with the first coolness waiting beneath. Water is the main thing you need, a river steadied by Metal that keeps your light strong as it begins to soften. You stay brilliant into the turning weeks when no bank of Earth chokes that river."
+  },
+  {
+   "key": "SEASON bing.wu · reading",
+   "text": "You hit your peak in midsummer, the month you were born in, a sun at full height with heat pouring off you in every direction. You meet your match only in a high and open river of Water, with Metal behind it to keep that river from shrinking. You rise above ordinary days while that water stays clear and close to you."
+  },
+  {
+   "key": "SEASON bing.xu · reading",
+   "text": "Your fire burns lower still in late autumn, your birth month, while heavy Earth piles up and dims what light remains. You reach first for Wood to break up that Earth and feed you, and second for Water, a river to restore your shine. You light up again when no blade cuts the Wood and no Earth buries the water."
+  },
+  {
+   "key": "SEASON bing.zi · reading",
+   "text": "Your midwinter birth puts you at the turn of the light, as the shortest day passes and your sun grows stronger from its lowest point. You need Water first, a river that gives the returning light a surface, with Earth beside it to hold the water in its banks. You gather strength through the cold months and come back brighter every week after the solstice."
+  },
+  {
+   "key": "SEASON ding.chen · reading",
+   "text": "You came along in late spring, with heavy Earth settled over your flame, damp soil that soaks up your warmth as fast as you make it. You lean first on Wood to feed you and push that Earth back, then on Metal to split the Wood into usable pieces. You find your light again once your fire has something dry to hold."
+  },
+  {
+   "key": "SEASON ding.chou · reading",
+   "text": "You start life at the end of winter, a candle burning low under frozen ground in the last of the cold. You prize Wood most for fuel and Metal next to split it, and you use Earth and Water sparingly. You find your warmth again in the closing weeks of winter, once your wood is cut and dry."
+  },
+  {
+   "key": "SEASON ding.hai · reading",
+   "text": "You took your first breath in early winter, when a slight chill settles on your flame as the nights draw in. You honour Wood above all for keeping you burning, with Metal as its partner to split the logs, and you bring in Earth or Water as the weather demands. You burn warmest through the cold when no soft Earth clings to the wood."
+  },
+  {
+   "key": "SEASON ding.mao · reading",
+   "text": "You entered the world in mid-spring with damp vines crowding your flame, green growth that smokes more than it burns. You need Metal before all else to clear that wet growth away, and then Wood from a solid tree to give you dry fuel. You glow clean and clear once the smoke has gone and real timber is in reach."
+  },
+  {
+   "key": "SEASON ding.wei · reading",
+   "text": "Your flame grows weaker in late summer than the heat suggests, with the first cool hiding inside the warm air of the month you were born in. You turn first to Wood to keep burning and then to Water to steady you, with Metal on hand to split the fuel. You hold your light through the season's close when dry wood lies near."
+  },
+  {
+   "key": "SEASON ding.wu · reading",
+   "text": "Your flame is at home in midsummer, its strongest month and the one you were born in, and more fuel only makes the heat harder to bear. You look instead to a river's Water to temper that fire and to Metal to keep the river fed, though a single clear rain does the job as well. You rise above the crowd when no Earth dams that water."
+  },
+  {
+   "key": "SEASON ding.xu · reading",
+   "text": "You started out in late autumn, your flame surrounded by dry Earth that drinks your warmth and gives little back. You need Wood to keep you lit, and wherever there is Wood you want Metal close by to split it. You turn sharp and articulate in this month, and you do your finest work once the fuel is cut and ready."
+  },
+  {
+   "key": "SEASON ding.yin · reading",
+   "text": "Your season is early spring, with fresh green Wood piled around your flame, more fuel than a small fire can catch. You need Metal first to split that Wood into kindling, with a measure of Water to keep the blaze in check. You burn steady and bright when the fuel reaches you already cut."
+  },
+  {
+   "key": "SEASON ding.you · reading",
+   "text": "You are a lamp burning in mid-autumn, a small flame against a cooling sky while Metal fills the month you were born in. You need Wood and Metal together, fuel and the blade that splits it, while the sun's Fire dries whatever you burn. Even dry grass lights you here, and you burn longest when the sun has warmed your fuel first."
+  },
+  {
+   "key": "SEASON geng.mao · reading",
+   "text": "Your mid-spring birth sets you among green boughs as a blade, at your softest of the year. You need the Fire of a steady flame first to forge you and Wood second to feed it, with Metal of your own kind splitting that Wood. You take shape under patient heat more than under force."
+  },
+  {
+   "key": "SEASON geng.shen · reading",
+   "text": "You came in with the opening of autumn, in your own element, and the season leaves you harder and keener than at any other time. What you need is a forge, Fire to work you into shape and Wood behind it to keep the heat going. You do your finest work under that heat, and Water only dulls you here."
+  },
+  {
+   "key": "SEASON geng.si · reading",
+   "text": "Your Metal first comes alive in early summer, your birth month, and the heat around you warms more than it melts. You need a river's Water first to keep you cool and even, and solid Earth second to steady you, with the sun beside it. You meet each problem with the answer it calls for, not with a fixed order."
+  },
+  {
+   "key": "SEASON geng.wei · reading",
+   "text": "You turn blunt and stubborn in late summer, when the first coolness of the year hides under the heat. You need a working flame first, Fire to bring your edge back, and Wood second to keep that flame alive. You turn sharp again under steady heat, and people notice the change."
+  },
+  {
+   "key": "SEASON geng.wu · reading",
+   "text": "You are a blade born in midsummer, the hardest month for a blade, with the year's fiercest Fire working on you until you soften. You need only Water, a river first and rain second, and you keep your edge through the heat once that cooling reaches you."
+  },
+  {
+   "key": "SEASON geng.yin · reading",
+   "text": "Your birth falls in early spring, a month that belongs to Wood, and winter's chill still clings to you while the Earth that feeds you sits too weak to help. You need the sun's Fire first to warm you, then Wood to stop Earth from piling over you, and you take your edge from heat more than from shelter."
+  },
+  {
+   "key": "SEASON geng.you · reading",
+   "text": "You hold your keenest edge in the middle of autumn, and no part of you has softened yet. You need Fire first as a forging flame with Wood to feed it, and then the sun's wider warmth as well. You become useful rather than merely sharp once heat of both kinds surrounds you."
+  },
+  {
+   "key": "SEASON gui.chou · reading",
+   "text": "You meet the coldest point of your year in late winter, the month of your birth, and the whole of you sets hard as ice. You need the sun's Fire to break that freeze, with a small flame to help keep the thaw going, and you loosen into your gentler self once the warmth arrives."
+  },
+  {
+   "key": "SEASON gui.hai · reading",
+   "text": "You look strongest in early winter, the month you were born in, yet the first stirrings of new Wood drain you quietly from inside. You need heavy and fine Metal together to refill what that hidden growth takes from you. You stay strong all winter once your source is kept full."
+  },
+  {
+   "key": "SEASON gui.shen · reading",
+   "text": "Your birth comes in early autumn as hard Metal takes command, and it feeds you more than you have use for. You need Fire first as a steady flame to soften that Metal, and Wood second to keep the flame burning. Then you turn all that support into something warm and usable."
+  },
+  {
+   "key": "SEASON gui.wei · reading",
+   "text": "You dry out slowly in late summer, the heat easing while the ground stays thirsty for all you carry. Metal is the whole of what you need, coarse and fine together, to keep your source from running dry. You stay generous through the late heat once that source is secure."
+  },
+  {
+   "key": "SEASON gui.zi · reading",
+   "text": "You come close to freezing in midwinter, your birth month, like rain turning to ice before it can fall. Your first need is the sun's Fire to thaw you and keep you moving, and your second is fine Metal to hold your source open under the ice. You warm into yourself slowly, and you are worth the wait."
+  },
+  {
+   "key": "SEASON ji.chen · reading",
+   "text": "Your birthday lands at planting time in late spring, with your field ready to take seed. You need Fire first to warm the ground and Water next to keep it moist, with Wood to break up the clods. You yield a full crop once all three are close."
+  },
+  {
+   "key": "SEASON ji.wei · reading",
+   "text": "Your ground lies under Earth piled on Earth in late summer, with the heat sitting heavy on it. Your first call is for Water to keep your soil soft enough to work, and your second is for Fire from the sun, with Metal standing behind the rain. You carry the most for others when you are kept both damp and warm."
+  },
+  {
+   "key": "SEASON ji.you · reading",
+   "text": "You arrive at the peak of the Metal season, in the middle of autumn, and this month takes more out of your ground than any other. You need Water first, as rain to refill you, and Fire next to warm your strength back, with fine Metal feeding the rain. You hold firm against the season with all three at your side."
+  },
+  {
+   "key": "SEASON jia.chen · reading",
+   "text": "Your growth has spent most of its push by late spring, when you were born, and your ground turns heavy as Earth takes over. You need Metal first to carve you into something useful, then a river's Water to refill what spring used up. You stand tall again once blade and river both reach you."
+  },
+  {
+   "key": "SEASON jia.chou · reading",
+   "text": "You begin in winter's last month, the coldest stretch of your year, with your Wood frozen and no sign of growth. You need Metal first to split you open and then Fire to catch in the opened grain, and Fire is the one you must have. You shine in the deep cold the moment that flame takes hold."
+  }
+ ]
+}
