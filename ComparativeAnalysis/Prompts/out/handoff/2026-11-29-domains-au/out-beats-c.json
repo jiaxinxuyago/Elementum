@@ -1,0 +1,240 @@
+{
+ "units": [
+  {
+   "key": "POSITION bijian_hour_branch · domain_climb.Family.lived",
+   "text": "In your Late Chapter you have made a family of your own choosing, old friends with a key and younger ones who meet you as a match. You have built that small circle yourself, and it has seen you through every bad patch without anyone taking charge of you."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have taught yourself one new skill after another, without a class or a coach to keep you at it. You have become more fully your own person than at any age before, and less willing to be judged by others."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_climb.Family.lived",
+   "text": "Through your Late Chapter you have handled your own affairs, the paperwork and the repairs and the lean months alike. You turned down so much help that the people after you stopped offering it and started copying you instead."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_climb.Family.ahead",
+   "text": "Through your Late Chapter you divide your attention among the people after you, though each of them is sure their claim comes first. You enjoy those warm and risky years most while your home and your money stay in your own hands."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_climb.Wealth.lived",
+   "text": "In your Late Chapter you have split what you had with friends in a bad year and with younger people starting out. You have been repaid in trust more than cash, and that trust has built a circle that would stand by you in a lean season."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_climb.Wealth.lived",
+   "text": "In your Late Chapter money has moved between you and the people after you in both directions, your share going into their plans and their help coming back when you needed it. You have kept a quiet score of who backed whom, without losing anyone over it."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have raced people half your age at whatever they tried, and learned their skills along the way. You have won more of those races than anyone expected, and lost the rest with good grace."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Family.lived",
+   "text": "In your Late Chapter you have watched the people after you settle in new places, each in a different city from you and the others. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Wealth.recognition",
+   "text": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you spend on the next offer before you think of reserves. You always have money on its way somewhere, and it comes back to you by routes nobody planned."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Wealth.lived",
+   "text": "In your Late Chapter you have earned much of your income sideways, from projects and offers picked up while travelling. You have spent most of it as fast as it arrived, and that pace has kept fresh chances reaching you from far off."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Wealth.ahead",
+   "text": "Through your Late Chapter you do best when your money is on the move, and you say yes to offers from far away. You keep most of it working and one part untouched, and that untouched part is what lets you sleep."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have moved into fresh work and unfamiliar towns, and made friends much younger than you. You have gathered a skill from almost every move, and stayed less settled than anyone expected."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_climb.Family.lived",
+   "text": "In your Late Chapter you have given more of your afternoons to an unusual subject of your own, and welcomed only the quietest visits. You have built a home life with more silence in it than most, and the few who share it understand you best."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_climb.Mind.lived",
+   "text": "By your Late Chapter you have narrowed your questions to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, though you have shared less of what you found than people would like."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_climb.Growth.lived",
+   "text": "By your Late Chapter you have dropped the commitments you took on from habit, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_climb.Mind.lived",
+   "text": "By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have made a subject your own that most people your age would never touch. You have grown harder to place and more at ease with it, the strange one by choice now."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Health.lived",
+   "text": "In your Late Chapter you have passed every test you set yourself in training, and you have come back fitter from each new round. Once too proud to rest, you have learned to plan your easy weeks as carefully as your hardest ones."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Family.recognition",
+   "text": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Because pressure steadies you, you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Family.lived",
+   "text": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have carried the heaviest part of each one yourself. You have kept your own worries out of sight, and that calm has made you the person they reach for first."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have taken up one demanding discipline after another, a sport or a skill or a trade, and stayed with each longer than people expected. You are steadier for every one of them, with a courage that holds where it once shook."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_climb.Career.lived",
+   "text": "In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the team already under strain. You have built a name on those rescues as the person to call."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have met each hard test with sharper timing and a cooler head than in your younger fights. You have picked the battles that mattered and let the rest pass, and made far fewer enemies than you once did."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_climb.Family.lived",
+   "text": "Through your Late Chapter you have been the one the people after you bring their hardest weeks to, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next."
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_climb.Family.lived",
+   "text": "In your Late Chapter you have taught the young around you to answer you back, and your gatherings have grown funnier and quicker for it. You have been proudest when one of them beat you in an argument, though you have rarely said so."
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_climb.Mind.lived",
+   "text": "In your Late Chapter you have taken up a new cause each time an old one ran out. You have argued your way through every one of them, and the habit has left you quicker than most people your age."
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_climb.Mind.ahead",
+   "text": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You stay with an idea that grips you until you have argued it out with someone."
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · domain_climb.Career.lived",
+   "text": "In your Late Chapter you have said in public what you once kept back, and your work has turned bolder each year. You have moved on from the posts that wanted a quieter voice, and each one that followed has had the finest work you have done."
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have voiced out loud what the people near you kept quiet about, and rebuilt your way of working around it. You have grown more from each fresh start than in the calmer years before, though every one looked risky to everyone watching."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Family.lived",
+   "text": "Through your Late Chapter you have filled your table with the generation after you, and with friends who come for the food. You have hosted more in this stretch than in any earlier decade, and lately the ones you once fed have started to cook for you."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Family.ahead",
+   "text": "Through your Late Chapter you cook for the pleasure of it, and the people after you stay at your table longer each year. Your kitchen becomes the thing they miss most when they are away, because you make no fuss over any of it."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Health.recognition",
+   "text": "You keep your body well on appetite and company, a meal you enjoy and an easy hour with people nearby. Since rest comes easily to you, a good week of it stretches into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Health.lived",
+   "text": "In your Late Chapter your sleep has deepened and your appetite has steadied, and you have enjoyed your food more than ever. Because time alone leaves you flat, you have made a habit of filling the house with guests."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_climb.Family.lived",
+   "text": "Through your Late Chapter you have become the relative who hosts, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_climb.Career.lived",
+   "text": "In your Late Chapter you have turned your work toward craft and hosting, and finished the projects you had put off for years. You have made some of your finest pieces in this stretch, better received than anything from your busier decades."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_climb.Health.recognition",
+   "text": "You keep your strength the way you keep your savings, a little put by each day and none of it used up in one go. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You notice the first sign of tiredness and stop before your stores run down."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_climb.Health.ahead",
+   "text": "Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You hold your pace long after people who run themselves down have slowed, and every ordinary habit proves worth its cost."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.lived",
+   "text": "In your Late Chapter you have settled your accounts, with the debts cleared and the savings finally in view. You have become the one in your family with enough, quietly paying for more than you mention."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.ahead",
+   "text": "Once your Late Chapter opens, you let a plain budget pay you back and stop checking your money every week. You spend on the people you love without a second look, because you know the numbers hold."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Family.lived",
+   "text": "Through your Late Chapter you have covered the gaps in your family, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Family.ahead",
+   "text": "Once your Late Chapter opens, you put what you have saved to work for the family that leans on it, calmly and to a plan you made years before. You become the relative everyone trusts to organise things, saying in words at last what your money has long said."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have grown through commitments you kept, a practice deepened or a standard raised year by year. You have gained standing with it, until people bring you the work that has to be done right."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_climb.Family.lived",
+   "text": "In your Late Chapter you have carried the family's public duties, answering for its name and seeing that its agreements are kept. You have watched the people after you learn to keep a promise the way you keep yours."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_climb.Social.lived",
+   "text": "In your Late Chapter you have come to carry weight in your circle, and groups you once simply belonged to have put you in charge. You have earned a respect that goes beyond any title, with your view sought on matters well outside your old work."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_climb.Career.lived",
+   "text": "In your Late Chapter your work has shifted toward oversight, a senior post or a place on a board or a role answering for the people below you. You have been handed the running of things you once only served, a charge you have carried with care."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Family.lived",
+   "text": "In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Family.ahead",
+   "text": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Health.recognition",
+   "text": "You stay well on the care of people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Health.lived",
+   "text": "In your Late Chapter you have settled into a gentler daily rhythm, one shaped by the relatives and friends who look in on you. With that support behind you, you have bounced back from each tired spell sooner than you once did."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Mind.lived",
+   "text": "In your Late Chapter you have grown surer in your judgement season by season, guided by a few wise teachers. You now take a hard problem slowly and trust the conclusion you reach."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_climb.Family.lived",
+   "text": "Through your Late Chapter your door has stood open to the people after you, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_climb.Growth.lived",
+   "text": "In your Late Chapter you have found yourself putting into words things you once took for granted, and learned as much from it as those you helped. You have gained patience and certainty along the way, and become the guide others seek out by choice."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_climb.Mind.lived",
+   "text": "In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of learning wide enough that few questions catch you out."
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
+   "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever work you take on."
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
+   "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Social.month",
+   "text": "Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free."
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Mind.month",
+   "text": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions."
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Growth.month",
+   "text": "Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you."
+  }
+ ]
+}
