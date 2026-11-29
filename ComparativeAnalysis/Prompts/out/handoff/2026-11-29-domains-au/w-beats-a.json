@@ -1,0 +1,1078 @@
+{
+ "writer": "beats-a",
+ "kind": "domains",
+ "lines": [
+  {
+   "key": "POSITION bijian_month_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "bijian_month_branch",
+   "domain": "Growth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You grow by mastering things fully, until the skill belongs to you and nobody else. Because you trust only what you have built yourself, you keep going alone long after a second pair of eyes would have helped. Your progress is fastest the moment an equal works beside you, and that is the moment you keep putting off.",
+   "now": "Your learning since your late teens has come in long plateaus, each one broken when you worked beside an equal as stubborn as you. You owe more thanks than you have given to the few peers who got you moving again.",
+   "gate_problems": [
+    "POSITION bijian_month_branch · domain_climb.Growth.lived [lived]: retells How you are (long, beside, equal); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_month_branch · domain_climb.Growth.lived_past",
+   "kind": "lived_past",
+   "seat": "bijian_month_branch",
+   "domain": "Growth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You grow by mastering things fully, until the skill belongs to you and nobody else. Because you trust only what you have built yourself, you keep going alone long after a second pair of eyes would have helped. Your progress is fastest the moment an equal works beside you, and that is the moment you keep putting off.",
+   "now": "Through your Rising Chapter your learning came in long plateaus, each one broken when you worked beside an equal as stubborn as you. You came out of those years owing more thanks than you ever gave to the few peers who got you moving again.",
+   "gate_problems": [
+    "POSITION bijian_month_branch · domain_climb.Growth.lived_past [lived_past]: retells How you are (long, beside, equal); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "bijian_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Because your own effort is how you measure yourself, you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself.",
+   "now": "Since your late teens you have been the one handed the job nobody else would finish alone. Your moves between teams and roles have come each time someone else took the credit for your work.",
+   "gate_problems": [
+    "POSITION bijian_month_stem · domain_climb.Career.lived [lived]: retells How you are (job, finish, alone, work); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_climb.Career.lived_past",
+   "kind": "lived_past",
+   "seat": "bijian_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Because your own effort is how you measure yourself, you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself.",
+   "now": "From sixteen to your mid-thirties you were the one handed the job nobody else would finish alone. Your moves between teams and roles came each time someone else took the credit for your work.",
+   "gate_problems": [
+    "POSITION bijian_month_stem · domain_climb.Career.lived_past [lived_past]: retells How you are (job, finish, alone, work); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_climb.Family.recognition",
+   "kind": "recognition",
+   "seat": "bijian_year_stem",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You do your part in the family before anyone thinks to ask, and you expect nothing back. Because your first home rewarded self-reliance, you call your relatives when there is something to offer, rarely when there is something to ask. Your relatives hear from you less than they want, though you mean the quiet as a kindness.",
+   "now": "You do your part in the family before anyone thinks to ask, and you expect nothing back. Because your first home rewarded self-reliance, you call your relatives when there is something to offer, rarely when there is something to ask. Your relatives hear from you less than they want, though you mean the quiet as a kindness.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-032",
+     "severity": "MINOR",
+     "what": "In four unreached units the reader is not the subject of the last sentence.",
+     "fix": "Change the last sentence only. bijian: \"You stay quieter with them than they want, and you mean the quiet as a kindness.\" · shangguan: \"You win the meeting with your sharpest ideas, and you go only as far as the work you finish.\" · pianyin: \"You earn a name that travels further than your rank, and it travels slowly.\" · zhengcai: \"You have carried relatives through lean weeks with your careful keeping, and you have always had something put by for whoever needed it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "bijian_year_stem",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You do your part in the family before anyone thinks to ask, and you expect nothing back. Because your first home rewarded self-reliance, you call your relatives when there is something to offer, rarely when there is something to ask. Your relatives hear from you less than they want, though you mean the quiet as a kindness.",
+   "now": "An older relative in your first home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-032",
+     "severity": "MINOR",
+     "what": "Nine Year-gate Family beats are built on \"first home\" plus \"an older relative\", so a page with two Year seats says both phrases twice.",
+     "fix": "zhengguan_year_stem: \"Rules at home were spoken aloud when you were small, and someone older made sure everyone kept them. By your teens you knew exactly what the family expected of you, and you met most of it while keeping a few doubts to yourself.\" zhengyin_year_stem: \"Gentle care and help with your schooling came to you early, from someone at home who watched over you. By your teens you had their manners and their love of learning, and people outside the family noticed it in you.\" bijian_year_stem: \"Someone you looked up to at home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Career.recognition",
+   "kind": "recognition",
+   "seat": "jiecai_month_branch",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You come alive when the score is public, a sales board or a ranking or a race for one target. Because beating the people beside you is how you know you are good, you push hardest in the weeks a colleague pulls level. Your bold moves pay best beside someone who checks the details, the part you leave to others.",
+   "now": "You come alive when the score is public, a sales board or a ranking or a race for one target. Because beating the people beside you is how you know you are good, you push hardest in the weeks a colleague pulls level. Your bold moves pay best beside someone who checks the details, the part you leave to others.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-013",
+     "severity": "MINOR",
+     "what": "The Steward sits at the Month stem beside it (\"a budget or a set of keys or a team's accounts\"), so the page says the reader both keeps the accounts and leaves the details to others. The Rival's own force is shared risk (子平真诠 论财: 劫财 shares and takes what the wealth holds), not handing off detail.",
+     "fix": "\"You come alive when the score is public, a sales board or a ranking or a race for one target. Because beating the people beside you is how you know you are good, you push hardest in the weeks a colleague pulls level. You make your boldest moves with a partner who shares the risk, and you lose most when you go it alone.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Wealth.recognition",
+   "kind": "recognition",
+   "seat": "jiecai_month_branch",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, and a win is when you feel it most.",
+   "now": "You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, and a win is when you feel it most.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-014",
+     "severity": "MINOR",
+     "what": "The close's \"it\" has no clear referent: the belonging, the shortfall or the spending. The line has to be read twice.",
+     "fix": "\"You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, because each win goes on keeping pace.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "jiecai_month_branch",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, and a win is when you feel it most.",
+   "now": "Your income since your late teens has moved with your circle, climbing in the years your friends climbed and dipping when they did. You have spent most wins keeping pace with them, which has kept your place in the race secure and your reserve thin.",
+   "gate_problems": [
+    "POSITION jiecai_month_branch · domain_climb.Wealth.lived [lived]: retells How you are (years, friends, keeping); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Wealth.lived_past",
+   "kind": "lived_past",
+   "seat": "jiecai_month_branch",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, and a win is when you feel it most.",
+   "now": "From your late teens to your mid-thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin.",
+   "gate_problems": [
+    "POSITION jiecai_month_branch · domain_climb.Wealth.lived_past [lived_past]: retells How you are (years, friends, keeping); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Social.lived",
+   "kind": "lived",
+   "seat": "jiecai_month_branch",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your friends and colleagues are mostly the same people, and you go into business with the ones you like. Because you trust the people you enjoy, you agree to shared plans before the terms are clear. You mix friendship and money without a line between them, slow to ask which one a deal is really about.",
+   "now": "Since your late teens your friendships have run through shared ventures and pooled money, and each deal has tested which friends were really yours. You value the friends who came through a bad deal with you far above anything the deals paid.",
+   "gate_problems": [
+    "POSITION jiecai_month_branch · domain_climb.Social.lived [lived]: retells How you are (shared, money, deal, friends, really); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Social.lived_past",
+   "kind": "lived_past",
+   "seat": "jiecai_month_branch",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your friends and colleagues are mostly the same people, and you go into business with the ones you like. Because you trust the people you enjoy, you agree to shared plans before the terms are clear. You mix friendship and money without a line between them, slow to ask which one a deal is really about.",
+   "now": "Your friendships ran through shared ventures and pooled money from sixteen to your mid-thirties, and each deal tested which friends were really yours. You left those years valuing the friends who came through a bad deal with you far above anything the deals paid.",
+   "gate_problems": [
+    "POSITION jiecai_month_branch · domain_climb.Social.lived_past [lived_past]: retells How you are (shared, money, deal, friends, really); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "jiecai_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. Because you need proof that you are winning, a vague team goal leaves you flat. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race.",
+   "now": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you have learned to agree who gets what before any work starts.",
+   "gate_problems": [
+    "POSITION jiecai_month_stem · domain_climb.Career.lived [lived]: retells How you are (colleagues, ones, vague, work); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Career.lived_past",
+   "kind": "lived_past",
+   "seat": "jiecai_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. Because you need proof that you are winning, a vague team goal leaves you flat. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race.",
+   "now": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you learned to agree who got what before any work started.",
+   "gate_problems": [
+    "POSITION jiecai_month_stem · domain_climb.Career.lived_past [lived_past]: retells How you are (colleagues, ones, vague, work); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Social.lived",
+   "kind": "lived",
+   "seat": "jiecai_month_stem",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you admire anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+   "now": "From your late teens you have made friends through competition, in teams and courses and workplaces where everyone was ranked. You have shared each win with the people you beat, and those are the friendships that have lasted.",
+   "gate_problems": [
+    "POSITION jiecai_month_stem · domain_climb.Social.lived [lived]: retells How you are (friends, win, people, beat); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Social.lived_past",
+   "kind": "lived_past",
+   "seat": "jiecai_month_stem",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you admire anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+   "now": "Across your Rising Chapter you made friends through competition, in teams and courses and workplaces where everyone was ranked. You shared each win with the people you beat, and those were the friendships that lasted.",
+   "gate_problems": [
+    "POSITION jiecai_month_stem · domain_climb.Social.lived_past [lived_past]: retells How you are (friends, win, people, beat); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "jiecai_year_branch",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You treat family as people with a natural claim on your time, your space and your money. Because sharing was how your first home held together, refusing a relative feels like disloyalty to you. You give without fuss, though privately you keep score of who takes the most.",
+   "now": "Your first home shared out its clothes, its space and its attention among several children, and you learned early to claim your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more.",
+   "gate_problems": [
+    "POSITION jiecai_year_branch · domain_climb.Family.lived [lived]: retells How you are (home, space, claim); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_climb.Wealth.recognition",
+   "kind": "recognition",
+   "seat": "jiecai_year_branch",
+   "domain": "Wealth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. Your own money grows slowly while the family's claims stay open, leaving you generous and short at once.",
+   "now": "You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. Your own money grows slowly while the family's claims stay open, leaving you generous and short at once.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-021",
+     "severity": "MINOR",
+     "what": "The close's subject is \"Your own money\", and it ends on a participle tail.",
+     "fix": "\"You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. You grow your own money slowly while the family's claims stay open, and you end up generous and short at once.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "jiecai_year_branch",
+   "domain": "Wealth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. Your own money grows slowly while the family's claims stay open, leaving you generous and short at once.",
+   "now": "Growing up you watched money shared from hand to hand around the family, and little of it was written down. By fifteen you had given away more than you could spare and learned which relatives paid back.",
+   "gate_problems": [
+    "POSITION jiecai_year_branch · domain_climb.Wealth.lived [lived]: retells How you are (money, family, back); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_climb.Career.lived_past",
+   "kind": "lived_past",
+   "seat": "piancai_month_branch",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You are drawn to work where timing matters, buying and selling or finding things before others notice them. Because you read change early, a job where nothing moves bores you, and you leave it sooner than you planned. In any role you end up as the person who sees what is coming next.",
+   "now": "From your late teens to your mid-thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them.",
+   "gate_problems": [
+    "POSITION piancai_month_branch · domain_climb.Career.lived_past [lived_past]: retells How you are (early, finding, them); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "piancai_month_branch",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn in bursts, a run of good months and a quiet stretch after. Because each good season makes you sure of the next, you spend the winnings on a new chance before you have kept any. You are richer in the middle of each good stretch than after it.",
+   "now": "What you have earned since your late teens has followed your instinct, with good runs and lean months in turn. By now you know how your own streaks run, a lesson paid for with the gains of good years spent chasing better ones.",
+   "gate_problems": [
+    "POSITION piancai_month_branch · domain_climb.Wealth.lived [lived]: retells How you are (good, months, run); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_climb.Wealth.recognition",
+   "kind": "recognition",
+   "seat": "piancai_month_stem",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into the next venture or the next move. Your money moves as fast as your eye for the next deal, and a quiet season finds you rich in plans.",
+   "now": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into the next venture or the next move. Your money moves as fast as your eye for the next deal, and a quiet season finds you rich in plans.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-019",
+     "severity": "MINOR",
+     "what": "\"Next\" appears three times in the unit (four with the headline), and the close's subjects are \"Your money\" and \"a quiet season\".",
+     "fix": "\"You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into a new venture or a move. You spend as fast as your eye finds a deal, and in a quiet season you are rich in plans.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "piancai_month_stem",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into the next venture or the next move. Your money moves as fast as your eye for the next deal, and a quiet season finds you rich in plans.",
+   "now": "Good years and thin ones have followed each other since your late teens, with money arriving in lumps. You have put each windfall into a move or a venture before setting any of it aside, and those ventures have widened your range more than your balance.",
+   "gate_problems": [
+    "POSITION piancai_month_stem · domain_climb.Wealth.lived [lived]: retells How you are (good, money, move, venture); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_climb.Wealth.lived_past",
+   "kind": "lived_past",
+   "seat": "piancai_month_stem",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into the next venture or the next move. Your money moves as fast as your eye for the next deal, and a quiet season finds you rich in plans.",
+   "now": "From your late teens to your mid-thirties good years and thin ones followed each other, with money arriving in lumps. You put each windfall into a move or a venture before setting any of it aside, and those ventures widened your range more than your balance.",
+   "gate_problems": [
+    "POSITION piancai_month_stem · domain_climb.Wealth.lived_past [lived_past]: retells How you are (good, money, move, venture); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "piancai_year_branch",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You keep close ties with relatives who live far away, and you are the one who calls first. Because distance was ordinary when you were growing up, a long absence never feels to you like a break in love. You are the link between relatives who would otherwise lose touch.",
+   "now": "Through your first years your family lived far apart, and visits and calls did the work of living close. You grew up able to go months without seeing a relative and come back as close as before.",
+   "gate_problems": [
+    "POSITION piancai_year_branch · domain_climb.Family.lived [lived]: retells How you are (far, calls, close); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "piancai_year_branch",
+   "domain": "Wealth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You find your best chances away from home, in a new city or an unfamiliar market or among people you have just met. Because familiar places feel small to you, you look outward for money before you look nearby. You earn far from home and feel safe only once the money is back in one place.",
+   "now": "When you were young the family's money came from moving, from work taken far off and trade that travelled. You looked past your own streets for every chance to earn, and a coin from a distance pleased you more than any from next door.",
+   "gate_problems": [
+    "POSITION piancai_year_branch · domain_climb.Wealth.lived [lived]: retells How you are (money, far, earn); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DB-027",
+     "severity": "MINOR",
+     "what": "A family history of migrant work and trade is a claim the chart cannot know (the Horizon in the Year branch reads the father's side and money from outside, 三命通会 论六亲 · 偏财). It is also an adult story set in a child's beat.",
+     "fix": "\"When you were young, the things that excited you came from somewhere else, a visitor from far off or news of work in another town. You looked past your own streets for every chance, and a coin from a distance pleased you more than any from next door.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "pianyin_month_branch",
+   "domain": "Growth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You grow in long quiet stretches that look like standing still, and then you change all at once. Because you change on the inside first, the people around you underrate where you are, and you let them. You are further along than anyone watching would guess.",
+   "now": "Since your late teens your growth has looked slow from the outside, years spent studying or testing or changing direction while friends settled. Most of what you can do now, you taught yourself in those years.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_month_stem · domain_climb.Career.recognition",
+   "kind": "recognition",
+   "seat": "pianyin_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. Because your value lies in unusual knowledge, you choose a narrow speciality over a broad ladder, and you lose interest in work anyone could do. Your reputation travels further than your rank, and it travels slowly.",
+   "now": "Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. Because your value lies in unusual knowledge, you choose a narrow speciality over a broad ladder, and you lose interest in work anyone could do. Your reputation travels further than your rank, and it travels slowly.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-032",
+     "severity": "MINOR",
+     "what": "In four unreached units the reader is not the subject of the last sentence.",
+     "fix": "Change the last sentence only. bijian: \"You stay quieter with them than they want, and you mean the quiet as a kindness.\" · shangguan: \"You win the meeting with your sharpest ideas, and you go only as far as the work you finish.\" · pianyin: \"You earn a name that travels further than your rank, and it travels slowly.\" · zhengcai: \"You have carried relatives through lean weeks with your careful keeping, and you have always had something put by for whoever needed it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_climb.Family.headline",
+   "kind": "headline",
+   "seat": "pianyin_year_branch",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You show love to your family through ideas and help with problems more than through surface warmth. Because the care you got early was quiet and odd, you trust a relative who understands you over one who fusses, and you feel lonely at noisy gatherings. You come home as the quiet one, a part your relatives have long stopped trying to change.",
+   "now": "You love your family in an unusual way.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-04",
+     "severity": "MINOR",
+     "what": "The headline makes no claim a reader could check against their own life (R10), and \"unusual\" is the vaguest word on the page.",
+     "fix": "\"You love your family through ideas more than fuss.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "pianyin_year_branch",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You show love to your family through ideas and help with problems more than through surface warmth. Because the care you got early was quiet and odd, you trust a relative who understands you over one who fusses, and you feel lonely at noisy gatherings. You come home as the quiet one, a part your relatives have long stopped trying to change.",
+   "now": "Instead of the usual fuss you got books, questions and long silences from an adult in your first home who lived in their own head. What you took from it was the habit of answering your own odd questions before you thought to ask anyone else.",
+   "gate_problems": [
+    "POSITION pianyin_year_branch · domain_climb.Family.lived [lived]: retells How you are (long, home, odd); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "pianyin_year_branch",
+   "domain": "Growth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You grow fastest through unusual people and unplanned turns, the odd expert or the subject you stumble on. Because the standard routes never fitted how you learn, you find them dull and leave them early. You grow in your own order, and others notice only when it is done.",
+   "now": "The people who taught you most as a child stood outside the usual line, the neighbour or relative with odd interests who took you seriously. You grew in directions your family could not follow, and stopped expecting them to before you were fifteen.",
+   "gate_problems": [
+    "POSITION pianyin_year_branch · domain_climb.Growth.lived [lived]: retells How you are (people, odd, them); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "qisha_month_branch",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You pick the job with the highest stakes and the tightest deadlines, and you are at your sharpest when it is going badly for everyone else. Because pressure is how you prove yourself to yourself, calm work leaves you flat and restless. What you build fastest is respect, and what you lose first is rest.",
+   "now": "You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have come out of each crisis more trusted, until the hardest work reaches you first.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-003",
+     "severity": "MAJOR",
+     "what": "One close frame (\"come out of X more Y than you went in\") carries the General, the Rival, the Twin and the 殺印 pairing, so the units printed together on one page end the same way.",
+     "fix": "**Rule:** add \"come out of / came out of … (more, with, tougher)\" to the R16 page check, at most once a page. **Rewrites:** · sha_yin: \"Underneath, every hard stretch at work ends in a step up for you, and the pattern grows stronger with age.\" · qisha helping ahead: \"You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through.\" · qisha_month_branch lived: \"You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have won more trust with each crisis, until the hardest work reaches you first.\" · its lived_past: \"From your late teens to your mid-thirties you asked for the hard assignment, the failing project or the client nobody else could handle. You won more trust with each crisis, until the hardest work reached you first.\" · qisha_hour_stem lived: \"In y"
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "qisha_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You are given the urgent problem, the team in trouble or the deadline that cannot slip. Because you stay steady when others panic, your managers hand you more than your position covers, and the load keeps growing. You are at your calmest when the stakes are highest, and a quiet week makes you restless.",
+   "now": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the deal rescued. You have been promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-006",
+     "severity": "MINOR",
+     "what": "\"Nerve\" is in 17 Rival units (from the locked deflines outward) and 15 General units, so the two characters read as one quality. 劫财 is daring with what is shared; 七杀 is steadiness under outside pressure (子平真诠 论偏官).",
+     "fix": "Keep \"nerve\" for the Rival, whose deflines are locked. Give the General its own word (\"grit\", \"steadiness\", \"a cool head\") in its 15 units. Worked swaps: CR-014 and CR-035."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_climb.Social.recognition",
+   "kind": "recognition",
+   "seat": "qisha_month_stem",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You size up new people by how they act when something goes wrong, and you warm to anyone who keeps their nerve. Because you trust only what has been tested, light talk at a party feels like a waste of your evening. Your friendships are few and serious, and loyalty under strain is the one test you set.",
+   "now": "You size up new people by how they act when something goes wrong, and you warm to anyone who keeps their nerve. Because you trust only what has been tested, light talk at a party feels like a waste of your evening. Your friendships are few and serious, and loyalty under strain is the one test you set.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-009",
+     "severity": "MINOR",
+     "what": "How you are restates the headline almost word for word (\"test\" three times on the page), and two of its three sentences have a subject other than the reader.",
+     "fix": "\"You size up new people by how they act when something goes wrong, and you warm to anyone who keeps their nerve. Because you rely only on what has held under pressure, you find light talk at a party a waste of your evening. You keep a few serious friends, and loyalty under strain is all you ask of them.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "qisha_year_branch",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "At home you fight your family's battles, and you take on their problems before they ask. Because you learned early to carry weight without help, you find it hard to let anyone see you struggle. You are the strength your family leans on, though you have told few of them what it took to build.",
+   "now": "Through your first years at home you carried a weight few people saw, hard stretches and heavy demands and worries beyond your age. By your teens you were the one your family turned to in a hard week, holding firm without being asked.",
+   "gate_problems": [
+    "POSITION qisha_year_branch · domain_climb.Family.lived [lived]: retells How you are (home, weight, few, hard, family, without); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DA-25",
+     "severity": "MINOR",
+     "what": "The same stock phrase sits beside \"before they ask\" and \"helped without being asked\" on D037.",
+     "fix": "\"Through your first years at home you carried a weight few people saw, hard stretches and heavy demands and worries beyond your age. By your teens you were the one your family turned to in a hard week, holding firm when others gave way.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "qisha_year_branch",
+   "domain": "Growth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You grow when life is hard, and you lose direction when it gets too easy. Because difficulty was where you first found your strength, you sign up for the harder option by choice, and a year with nothing hard in it leaves you restless. You have done your best learning in stretches other people would call their worst.",
+   "now": "Each hard year of your childhood left you more capable than the one before, at school or at home or in a sport. You came to trust difficulty more than ease, and by your teens you went looking for it.",
+   "gate_problems": [
+    "POSITION qisha_year_branch · domain_climb.Growth.lived [lived]: retells How you are (hard, year, difficulty); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_climb.Health.recognition",
+   "kind": "recognition",
+   "seat": "qisha_year_branch",
+   "domain": "Health",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "Your body keeps pushing under strain, long after most people would stop. Because you learned as a child to hide how tired you were, you notice exhaustion late, and it shows in short sleep and a short temper. You recover well once you finally stop, and the stop comes late every time.",
+   "now": "Your body keeps pushing under strain, long after most people would stop. Because you learned as a child to hide how tired you were, you notice exhaustion late, and it shows in short sleep and a short temper. You recover well once you finally stop, and the stop comes late every time.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-025",
+     "severity": "MINOR",
+     "what": "Medical and symptom words in the Health register.",
+     "fix": "S003: \"Book the rest days it will not ask for.\" S052: \"You carry on with your duties and file your body's tiredness under later. Open that file once a season and give it a full day off.\" S042 Health: \"keeping your rest like appointments with yourself\". S070 Health: \"treat both as part of the plan\". S068 Health: \"It does more for you than any plan you will ever make.\" S044 and D056: \"exhaustion\" becomes \"tiredness\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Social.lived",
+   "kind": "lived",
+   "seat": "qisha_year_stem",
+   "domain": "Social",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because being taken seriously is what you learned to earn early, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
+   "now": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. By your teens your friends were as tough as you, everyone else stayed at a distance, and you learned diplomacy slowly.",
+   "gate_problems": [
+    "POSITION qisha_year_stem · domain_climb.Social.lived [lived]: retells How you are (others, friends, learned); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Career.headline",
+   "kind": "headline",
+   "seat": "qisha_year_stem",
+   "domain": "Career",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You end up in charge in most places you work, before you have asked for it. Because hard tests feel familiar to you, you take on serious work that makes others nervous. You rise through the hardest jobs and find easy ones dull within months.",
+   "now": "Authority keeps finding you, and the hard tests with it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-030",
+     "severity": "MINOR",
+     "what": "The headline and the first sentence read as the Magistrate (a role given, rank). The General is pressure that forges and is used under control (子平真诠 论偏官, against 论正官). The unit's second and third sentences already read as the General.",
+     "fix": "Headline: \"Hard tests keep finding you, and you rise through them.\" Recognition: \"You are handed the difficult cases in most places you work, before you have asked for them. Because hard tests feel familiar to you, you take on serious work that makes others nervous. You rise through the toughest jobs and find easy ones dull within months.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "qisha_year_stem",
+   "domain": "Career",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You end up in charge in most places you work, before you have asked for it. Because hard tests feel familiar to you, you take on serious work that makes others nervous. You rise through the hardest jobs and find easy ones dull within months.",
+   "now": "Pressure beyond your age reached you in your first years, a job at home or a team to lead or younger children to mind. The weight felt heavy at the time, but you came out of it tougher than most of your friends.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-003",
+     "severity": "MAJOR",
+     "what": "One close frame (\"come out of X more Y than you went in\") carries the General, the Rival, the Twin and the 殺印 pairing, so the units printed together on one page end the same way.",
+     "fix": "**Rule:** add \"come out of / came out of … (more, with, tougher)\" to the R16 page check, at most once a page. **Rewrites:** · sha_yin: \"Underneath, every hard stretch at work ends in a step up for you, and the pattern grows stronger with age.\" · qisha helping ahead: \"You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through.\" · qisha_month_branch lived: \"You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have won more trust with each crisis, until the hardest work reaches you first.\" · its lived_past: \"From your late teens to your mid-thirties you asked for the hard assignment, the failing project or the client nobody else could handle. You won more trust with each crisis, until the hardest work reached you first.\" · qisha_hour_stem lived: \"In y"
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_month_stem · domain_climb.Career.recognition",
+   "kind": "recognition",
+   "seat": "shangguan_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You do your strongest work where you can be seen doing it, pitching or performing or leading from the front. Because you need honest credit to stay interested, a desk job under close supervision drains you within months. Your sharpest ideas win the meeting, and how far they carry you depends on what you finish.",
+   "now": "You do your strongest work where you can be seen doing it, pitching or performing or leading from the front. Because you need honest credit to stay interested, a desk job under close supervision drains you within months. Your sharpest ideas win the meeting, and how far they carry you depends on what you finish.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-032",
+     "severity": "MINOR",
+     "what": "In four unreached units the reader is not the subject of the last sentence.",
+     "fix": "Change the last sentence only. bijian: \"You stay quieter with them than they want, and you mean the quiet as a kindness.\" · shangguan: \"You win the meeting with your sharpest ideas, and you go only as far as the work you finish.\" · pianyin: \"You earn a name that travels further than your rank, and it travels slowly.\" · zhengcai: \"You have carried relatives through lean weeks with your careful keeping, and you have always had something put by for whoever needed it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_year_stem · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "shangguan_year_stem",
+   "domain": "Mind",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You spot the weak step in an argument at once, and you say so before the speaker has finished. Since your thinking was praised early for speed, you are careless with the slower parts of a problem. Your mind does its best work on hard problems with someone watching, and it drifts when it has neither.",
+   "now": "You finished the work early at school and went looking for something harder, or for trouble when nothing harder came. By your teens you were teaching yourself subjects well beyond your class and hiding how bored you were.",
+   "gate_problems": [
+    "POSITION shangguan_year_stem · domain_climb.Mind.lived [lived]: retells How you are (finished, work, early); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "shishen_month_branch",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your best work comes from a skill you enjoy, in fields where the hands or the senses know things. Because the work itself is the pleasure, you stay with what you already do well, and you let harder chances pass. You are seldom the loudest on a team, though your work is the work that holds up.",
+   "now": "You have built your skill quietly since your late teens, through practice more than ambition, in work that let you make or tend something. In time the people around you came to call your skill a gift, and you knew it had come one day at a time.",
+   "gate_problems": [
+    "POSITION shishen_month_branch · domain_climb.Career.lived [lived]: retells How you are (skill, work, let); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Career.lived_past",
+   "kind": "lived_past",
+   "seat": "shishen_month_branch",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your best work comes from a skill you enjoy, in fields where the hands or the senses know things. Because the work itself is the pleasure, you stay with what you already do well, and you let harder chances pass. You are seldom the loudest on a team, though your work is the work that holds up.",
+   "now": "From sixteen to your mid-thirties you built your skill quietly, by practice more than ambition, in work that let you make or tend something. You knew it had come one day at a time, even when the people around you called it a gift.",
+   "gate_problems": [
+    "POSITION shishen_month_branch · domain_climb.Career.lived_past [lived_past]: retells How you are (skill, work, let); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "shishen_month_branch",
+   "domain": "Health",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your body and your work move together, and both run best on regular meals and real rest. Because you enjoy your work as much as your food and sleep, busy months push your meals late and your nights short, and your energy drops. You notice tiredness in your work before you feel it, and a few good nights set you right.",
+   "now": "Your energy has followed your routine closely since your late teens, high in the months you slept and ate well and flat when either slipped. You have come back from every hard stretch through good meals and long sleep, never through willpower.",
+   "gate_problems": [
+    "POSITION shishen_month_branch · domain_climb.Health.lived [lived]: retells How you are (energy, late, months, good, meals, sleep); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DC-004",
+     "severity": "MAJOR",
+     "what": "On Health, the lead seat's lived beat repeats the recognition's dip-and-recovery loop. R10 asks it to say what that gate's years built, so the page says one thing twice.",
+     "fix": "**Rule for Health:** How you are owns the loop (what drains you, what restores you). The lived beat names what the gate's years left: a habit kept, a reserve, a lesson, a change. **Page check:** a seat's recognition and its lived beat share no two of meal, sleep, rest, night and care. **Scope:** rewrite 6 keys (9 versions). **Sample** (shishen_month_branch lived): \"Since your late teens you have built a routine around your work, the meal you never skip and the early night before a big day. You have leaned on that routine through busy months more than on willpower.\" **Sample** (qisha_hour_branch lived): \"In your Late Chapter your body has answered every hard test you set it, and your strength has come back with each new round of training. You have learned to plan your rest days the way you once planned your hardest ones.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Health.lived_past",
+   "kind": "lived_past",
+   "seat": "shishen_month_branch",
+   "domain": "Health",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your body and your work move together, and both run best on regular meals and real rest. Because you enjoy your work as much as your food and sleep, busy months push your meals late and your nights short, and your energy drops. You notice tiredness in your work before you feel it, and a few good nights set you right.",
+   "now": "Your energy followed your routine closely across your Rising Chapter, high in the months you slept and ate well and flat when either slipped. You came back from every hard stretch through good meals and long sleep, never through willpower.",
+   "gate_problems": [
+    "POSITION shishen_month_branch · domain_climb.Health.lived_past [lived_past]: retells How you are (energy, months, good, meals, sleep); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "shishen_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your best work comes when you like it, and everyone around you can tell the difference within a week. Since pleasure is what keeps you going, a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between.",
+   "now": "Since your late teens the older people around you, a parent or a first boss, have taken your ease for a lack of drive. You have answered with finished work each time, and a craft of your own has grown out of the jobs you enjoyed.",
+   "gate_problems": [
+    "POSITION shishen_month_stem · domain_climb.Career.lived [lived]: retells How you are (since, around, work, time); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Career.lived_past",
+   "kind": "lived_past",
+   "seat": "shishen_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Your best work comes when you like it, and everyone around you can tell the difference within a week. Since pleasure is what keeps you going, a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between.",
+   "now": "From sixteen to your mid-thirties the older people around you, a parent or a first boss, took your ease for a lack of drive. You answered with finished work each time, and a craft of your own grew out of the jobs you enjoyed.",
+   "gate_problems": [
+    "POSITION shishen_month_stem · domain_climb.Career.lived_past [lived_past]: retells How you are (around, work, time); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Social.lived",
+   "kind": "lived",
+   "seat": "shishen_month_stem",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You put people at ease without trying, and a tense meeting turns friendly once you join it. Because food and good company are how you connect, you are the one who suggests lunch and turns up with something good on a long day. You know more people than you realise and rarely ask any of them for a favour.",
+   "now": "Your closest friends at work since your late teens have come out of shared breaks and long evenings, the colleagues you ate with. Your jobs have come through those friends, each one offered over a meal before you started looking.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-007",
+     "severity": "MINOR",
+     "what": "The second sentence is Career, and \"each one\" claims every job came this way. The Artisan's Social reading is ease and company (三命通会 · 论食神: 衣食、宽和、人缘), and the work it brings belongs to the Career page.",
+     "fix": "lived: \"Your closest friends at work since your late teens have come out of shared breaks and long evenings, the colleagues you ate with. You have kept many of them after the job ended, and you still see them over a meal more than anywhere else.\" lived_past: \"Through your Rising Chapter your closest friends at work came out of shared breaks and long evenings, the colleagues you ate with. You kept many of them after each job ended, and you went on seeing them over a meal more than anywhere else.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_year_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "shishen_year_branch",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You hold your family together through comfort, the visit kept and the favour done and the table set. Because care reached you first as warmth, you give it back the same way, and you feel useless in a family crisis that kindness cannot touch. What you want from your family is ease, and you work hard to make it.",
+   "now": "In your first home an older relative made comfort a daily thing, giving food and warmth before anyone thought to ask. You still judge a home by how it feels to walk into, a measure those first years set in you for good.",
+   "gate_problems": [
+    "POSITION shishen_year_branch · domain_climb.Family.lived [lived]: retells How you are (comfort, warmth, set); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DA-11",
+     "severity": "MINOR",
+     "what": "A lived Early beat ends in the present tense, so it speaks for How you are.",
+     "fix": "\"Comfort was a daily thing in your first home, with food and warmth always on hand. You came out of those years judging every home by how it felt to walk into.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_year_stem · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "shishen_year_stem",
+   "domain": "Health",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You recover quickly from big meals and short nights, and your body has rarely let you down. Because pleasure has never felt dangerous to you, you let the treats and the late evenings pile up until your energy drops. You come back to yourself within a week of steady food and rest.",
+   "now": "You ate well and slept soundly in your first years, and food at home was a pleasure more than a rule. By your teens you loved a good meal more than most of your friends, and pleasure at the table felt like health to you.",
+   "gate_problems": [
+    "POSITION shishen_year_stem · domain_climb.Health.lived [lived]: retells How you are (food, pleasure, felt); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_climb.Wealth.recognition",
+   "kind": "recognition",
+   "seat": "zhengcai_month_branch",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. Your caution keeps you safe, and a good year feels to you like relief more than joy.",
+   "now": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. Your caution keeps you safe, and a good year feels to you like relief more than joy.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-015",
+     "severity": "MINOR",
+     "what": "The reader is not the subject of the last sentence.",
+     "fix": "\"You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. You stay safe through caution, and a good year feels to you like relief more than joy.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_climb.Wealth.recognition",
+   "kind": "recognition",
+   "seat": "zhengcai_month_stem",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn a regular income and build on it month by month, with raises won through steady work. Because predictability makes you feel safe, you distrust any money that comes too easily. Your wealth grows in a straight line, the shape you like best.",
+   "now": "You earn a regular income and build on it month by month, with raises won through steady work. Because predictability makes you feel safe, you distrust any money that comes too easily. Your wealth grows in a straight line, the shape you like best.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-020",
+     "severity": "MINOR",
+     "what": "\"Your wealth\" is the subject of the close.",
+     "fix": "\"You earn a regular income and build on it month by month, with raises won through steady work. Because predictability makes you feel safe, you distrust any money that comes too easily. You grow your money in a straight line, the shape you like best.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "zhengcai_month_stem",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You earn a regular income and build on it month by month, with raises won through steady work. Because predictability makes you feel safe, you distrust any money that comes too easily. Your wealth grows in a straight line, the shape you like best.",
+   "now": "The money you have counted on since your late teens has been the salary, raised a step at a time and planned for well in advance. You have kept to your plan through lean months and good ones, building savings that have grown every year.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-003",
+     "severity": "MAJOR",
+     "what": "Each seat writes its own definite past for the same years and the same money. When two seats share a gate, the page either says the same thing twice (with \"since your late teens\" or \"In your Late Chapter\" opening both beats) or tells the reader two opposite things about the same stretch of savings. Sources: the classics read a pillar's stem and branch together (天干透出, 地支藏用), and a Rival beside a Steward in one pillar is 劫财夺财, the Rival taking what the Steward keeps (子平真诠 论财; 三命通会 论劫财).",
+     "fix": "**Rule in domainsResolve:** when two seats of one domain share a gate, show one composed beat keyed by the pair (stem character × branch character), or show the branch beat only under its own frame (\"Underneath, …\"), which the page check keeps from restating the stem beat. When the same character sits on stem and branch, show one beat. Sample joint line (Steward stem with Rival branch, Month, lived): \"Since your late teens you have earned a steady salary and spent much of it keeping pace with your friends, so your income has grown faster than your reserve.\" Evidence: 8 of 33 Wealth pages here."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "zhengcai_year_branch",
+   "domain": "Wealth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You save without thinking about it, a little from everything, and spending without a reason feels wrong to you. Because careful habits were normal in your first home, you build wealth slowly and steadily, and few people notice until it is large. You enjoy keeping money more than spending it, and a big purchase stays on your mind for weeks.",
+   "now": "You kept coins and small earnings longer than your friends did as a child, and nobody had to tell you to. You learned early that money kept quietly was money that stayed, a habit you have never lost.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-003",
+     "severity": "MAJOR",
+     "what": "Each seat writes its own definite past for the same years and the same money. When two seats share a gate, the page either says the same thing twice (with \"since your late teens\" or \"In your Late Chapter\" opening both beats) or tells the reader two opposite things about the same stretch of savings. Sources: the classics read a pillar's stem and branch together (天干透出, 地支藏用), and a Rival beside a Steward in one pillar is 劫财夺财, the Rival taking what the Steward keeps (子平真诠 论财; 三命通会 论劫财).",
+     "fix": "**Rule in domainsResolve:** when two seats of one domain share a gate, show one composed beat keyed by the pair (stem character × branch character), or show the branch beat only under its own frame (\"Underneath, …\"), which the page check keeps from restating the stem beat. When the same character sits on stem and branch, show one beat. Sample joint line (Steward stem with Rival branch, Month, lived): \"Since your late teens you have earned a steady salary and spent much of it keeping pace with your friends, so your income has grown faster than your reserve.\" Evidence: 8 of 33 Wealth pages here."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "zhengcai_year_stem",
+   "domain": "Wealth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You spend with a list and save before anyone asks you to, and money that sits unplanned makes you uneasy. Because order around money felt like safety from your first years, you lose more sleep over a careless purchase than it ever cost you. You are slower to enjoy what you have than to keep it.",
+   "now": "Money at home was counted and spent with care, and you learned what things cost before most children do. By your teens you were already saving what your friends spent.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-003",
+     "severity": "MAJOR",
+     "what": "Each seat writes its own definite past for the same years and the same money. When two seats share a gate, the page either says the same thing twice (with \"since your late teens\" or \"In your Late Chapter\" opening both beats) or tells the reader two opposite things about the same stretch of savings. Sources: the classics read a pillar's stem and branch together (天干透出, 地支藏用), and a Rival beside a Steward in one pillar is 劫财夺财, the Rival taking what the Steward keeps (子平真诠 论财; 三命通会 论劫财).",
+     "fix": "**Rule in domainsResolve:** when two seats of one domain share a gate, show one composed beat keyed by the pair (stem character × branch character), or show the branch beat only under its own frame (\"Underneath, …\"), which the page check keeps from restating the stem beat. When the same character sits on stem and branch, show one beat. Sample joint line (Steward stem with Rival branch, Month, lived): \"Since your late teens you have earned a steady salary and spent much of it keeping pace with your friends, so your income has grown faster than your reserve.\" Evidence: 8 of 33 Wealth pages here."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "zhengguan_month_branch",
+   "domain": "Growth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+   "now": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    },
+    {
+     "id": "DD-13",
+     "severity": "MINOR",
+     "what": "With the recognition's \"a course or a firm or a discipline\" and the General year's \"a deadline or a rival or a role\", these pages carry the \"a X or a Y or a Z\" tail three times, and \"role\" twice.",
+     "fix": "lived_past: \"From sixteen to your mid-thirties you grew through formal steps, each qualification finished and each rank reached. You did best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.\" lived: \"Since your late teens you have grown through formal steps, each qualification finished and each rank reached. You have done best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengguan_month_branch",
+   "domain": "Growth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+   "now": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-13",
+     "severity": "MINOR",
+     "what": "With the recognition's \"a course or a firm or a discipline\" and the General year's \"a deadline or a rival or a role\", these pages carry the \"a X or a Y or a Z\" tail three times, and \"role\" twice.",
+     "fix": "lived_past: \"From sixteen to your mid-thirties you grew through formal steps, each qualification finished and each rank reached. You did best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.\" lived: \"Since your late teens you have grown through formal steps, each qualification finished and each rank reached. You have done best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Social.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengguan_month_branch",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
+   "now": "Your friendships in your Rising Chapter grew out of work and shared duties, the colleagues you trusted and the seniors who trusted you. You kept the friends bound to you by a duty for years after the job ended, while the ones with no shared task drifted away.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-012",
+     "severity": "MINOR",
+     "what": "When two seats share the Month Gate, both beats open on the same chapter phrase and the same \"your friendships\" subject, under two labels that already say \"Rising Chapter · 16 to 34\".",
+     "fix": "Rewrite the unit that is always the second seat: \"You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away.\" (For a later round: a page check for a repeated time opener between seats at one gate.)"
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "zhengguan_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You climb at work through trust and the job done the proper way, whoever is watching. Because order matters to you, you hold to the rules others bend, and senior people notice. You rise steadily and step back from any risk that could put a mark against your name.",
+   "now": "Your record has spoken for you at work since your late teens, each role done by the rules and each title kept clean. You have been promoted on schedule and have rarely had to ask for a step up.",
+   "gate_problems": [
+    "POSITION zhengguan_month_stem · domain_climb.Career.lived [lived]: retells How you are (work, done, rules, step); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_climb.Career.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengguan_month_stem",
+   "domain": "Career",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "You climb at work through trust and the job done the proper way, whoever is watching. Because order matters to you, you hold to the rules others bend, and senior people notice. You rise steadily and step back from any risk that could put a mark against your name.",
+   "now": "Through your Rising Chapter your record spoke for you at work, each role done by the rules and each title kept clean. You were promoted on schedule and rarely had to ask for a step up.",
+   "gate_problems": [
+    "POSITION zhengguan_month_stem · domain_climb.Career.lived_past [lived_past]: retells How you are (through, work, done, rules, step); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "zhengguan_year_branch",
+   "domain": "Growth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You grow by finishing what you start, the course completed and the level passed and the standard met. Because order is where you first felt secure, you do well wherever the steps are clear and lose heart when they are not. You climb steadily, further in the end than people who started faster.",
+   "now": "Through your first school years you built a record of steady progress, each year finished well and responsibilities taken on early. By fifteen you were the one the adults in charge trusted with a role, measuring your growth by the steps you had completed.",
+   "gate_problems": [
+    "POSITION zhengguan_year_branch · domain_climb.Growth.lived [lived]: retells How you are (well, steps, completed); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengguan_year_stem",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You hold your family's name with pride and some strain, and its standards still shape what you allow yourself. Because what the family stood for was visible to others, you feel its expectations most in public. You honour the values you were given and quietly drop the rules that never made sense.",
+   "now": "In your first home there were clear rules and an older relative who held everyone to them. By your teens you knew exactly what the family expected of you, and you met most of it while keeping a few doubts to yourself.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-032",
+     "severity": "MINOR",
+     "what": "Nine Year-gate Family beats are built on \"first home\" plus \"an older relative\", so a page with two Year seats says both phrases twice.",
+     "fix": "zhengguan_year_stem: \"Rules at home were spoken aloud when you were small, and someone older made sure everyone kept them. By your teens you knew exactly what the family expected of you, and you met most of it while keeping a few doubts to yourself.\" zhengyin_year_stem: \"Gentle care and help with your schooling came to you early, from someone at home who watched over you. By your teens you had their manners and their love of learning, and people outside the family noticed it in you.\" bijian_year_stem: \"Someone you looked up to at home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "zhengyin_month_branch",
+   "domain": "Mind",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Week by week you add to what you know, studying in a steady and patient way. Because understanding a thing fully is what makes you feel secure, you read the extra chapter and take the extra course, and you speak on a subject only once you are sure of it. You know far more than you claim to.",
+   "now": "Learning has carried you since your late teens, through courses and qualifications and the teachers who took an interest. You have stayed a student in some form ever since, and it has kept you steadier than most people around you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "zhengyin_month_branch",
+   "domain": "Growth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "how_you_are": "Each step you take comes after the training is done and the support is in place. Because shelter feels like the right place to prepare, you stay in safe roles past the point they teach you anything, and you wait for one more sign that you are ready. You are readier than you feel, and have been for a long time.",
+   "now": "From your late teens you have grown in sheltered steps, under teachers and seniors who prepared you well. You have done better than you feared each time you moved, standing on the base they gave you.",
+   "gate_problems": [
+    "POSITION zhengyin_month_branch · domain_climb.Growth.lived [lived]: retells How you are (done, time, they); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "zhengyin_year_branch",
+   "domain": "Growth",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You take your biggest steps from a secure position, with people behind you and a home to return to. Because safety came first in your life, you learn faster when you feel held, and you stall when people you do not trust try to hurry you. You put off a change until the support is in place.",
+   "now": "As a child you tried new things when someone you trusted stood close by, and you held back when nobody did. By your teens you were slower than your friends to try things away from home, because home felt so safe.",
+   "gate_problems": [
+    "POSITION zhengyin_year_branch · domain_climb.Growth.lived [lived]: retells How you are (held, try, home); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "zhengyin_year_branch",
+   "domain": "Health",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "You get your energy back quickly after tiring weeks and bad nights, and faster still when someone close is fussing over you. Because care was what restored you from the start, you let yourself rest properly only when another person insists. Your body does well on trust, rest and good company.",
+   "now": "Whenever you were run down as a child, an older relative was there with an early night and a watchful eye. Growing up, you learned that being looked after was part of getting your strength back, and letting others do it came easily.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-004",
+     "severity": "MAJOR",
+     "what": "On Health, the lead seat's lived beat repeats the recognition's dip-and-recovery loop. R10 asks it to say what that gate's years built, so the page says one thing twice.",
+     "fix": "**Rule for Health:** How you are owns the loop (what drains you, what restores you). The lived beat names what the gate's years left: a habit kept, a reserve, a lesson, a change. **Page check:** a seat's recognition and its lived beat share no two of meal, sleep, rest, night and care. **Scope:** rewrite 6 keys (9 versions). **Sample** (shishen_month_branch lived): \"Since your late teens you have built a routine around your work, the meal you never skip and the early night before a big day. You have leaned on that routine through busy months more than on willpower.\" **Sample** (qisha_hour_branch lived): \"In your Late Chapter your body has answered every hard test you set it, and your strength has come back with each new round of training. You have learned to plan your rest days the way you once planned your hardest ones.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengyin_year_stem",
+   "domain": "Family",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "how_you_are": "The steady, patient care you had early is the measure you hold family to, and you notice quickly when it is missing. Because your first home gave you shelter and someone to learn from, you go to a relative for support before you go to a friend. In return you look after your family the way it looked after you.",
+   "now": "Your first home ran on gentle care and help with your schooling, given by an older relative who watched over you. By your teens you had their manners and their love of learning, and people outside the family noticed it in you.",
+   "gate_problems": [
+    "POSITION zhengyin_year_stem · domain_climb.Family.lived [lived]: retells How you are (home, care, relative, family); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "CR-032",
+     "severity": "MINOR",
+     "what": "Nine Year-gate Family beats are built on \"first home\" plus \"an older relative\", so a page with two Year seats says both phrases twice.",
+     "fix": "zhengguan_year_stem: \"Rules at home were spoken aloud when you were small, and someone older made sure everyone kept them. By your teens you knew exactly what the family expected of you, and you met most of it while keeping a few doubts to yourself.\" zhengyin_year_stem: \"Gentle care and help with your schooling came to you early, from someone at home who watched over you. By your teens you had their manners and their love of learning, and people outside the family noticed it in you.\" bijian_year_stem: \"Someone you looked up to at home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it.\""
+    }
+   ]
+  }
+ ]
+}

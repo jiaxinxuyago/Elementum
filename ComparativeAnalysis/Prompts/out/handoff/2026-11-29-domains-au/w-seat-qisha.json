@@ -1,0 +1,1101 @@
+{
+ "writer": "seat-qisha",
+ "character": "the General (pressure that forges, hard tests)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION qisha_day_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Up close you want intensity, a partner with force and a home with some weather in it. Your love holds when you both turn that pressure outward together.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · reading",
+   "field": "reading",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You are drawn to a partner whose will is as strong as yours, and a calm match has not held you for long. Because pressure is what makes you feel alive, your home life runs hot, and a fight that runs for days shows first in how badly you sleep. You stay longest with a partner who pushes in the same direction as you, toward the work and the home you are building together.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · relations",
+   "field": "relations",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your partner brings this force into your life, someone with their own authority who is unimpressed by yours, and that is exactly why you were drawn in. You chose a co-commander, so share the lead. Divide the work at home clearly, keep your loyalty whole, and your household runs beautifully.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you hold your intensity in at home, the passion between you and your partner fades into politeness. Start a shared project this season, because your marriage runs on missions.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your intensity turns inward, you put the partner you love under siege. Give way on one small thing each day, because that is your strongest move.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your appetite for a fight goes too far, you make home your last battlefield, counting the arguments you win while your marriage loses.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy rises and falls with whether your home is at war or at peace, and peace restores you twice as fast. Tend it as you would your sleep.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You want a love that is anything but mild, with a partner who has force of their own. Your marriage thrives when you two aim that pressure outward, at shared missions, shared projects and shared rivals. If you turn it on each other, the same charge becomes an argument without end, so keep it aimed outward.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": [
+    {
+     "id": "SB-41",
+     "severity": "MINOR",
+     "what": "It re-says the teaser ('turn that pressure outward together') and says 'outward' three times.",
+     "fix": "You want a love that is anything but mild, with a partner who has force of their own. You respect a partner who says no to you, and you lose interest in one who gives way every time. When the two of you argue, you argue to win, and you stay restless until it is settled."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your body keeps score of every round at home, and a season of fighting lands in your sleep, your shoulders and your appetite. You stay well by keeping your house at peace. Make up before midnight as a health habit, and your strength holds.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry a discipline into later life that does not quite retire. You gain standing and respect, and the urge for one more campaign grows, so guard your rest.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · reading",
+   "field": "reading",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you keep habits others let slip, the early start and the standard kept. Because being strong is how you feel safe, you push on past the point where others would ease off, and rest comes hard to you. The younger ones in your life, children or younger relatives or someone you train, feel protected by you more than held. You grow each time you take on something hard, and your strength holds because you use it.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · relations",
+   "field": "relations",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your family and the people who depend on you live safely inside arrangements they rarely see. You build your care into their lives like an architect. Show them the plans now and then so their thanks finds its way to you, and put your guarded love into words too.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-45",
+     "severity": "MINOR",
+     "what": "It reads as the Steward's quiet provision (S042 'quiet arrangements … what to thank you for'), not the General's guarding.",
+     "fix": "Your family and the people who depend on you live inside your protection, and they rarely see how much of their safety is your work. You guard them the way you guard yourself, with rules and early warnings. Say the soft words out loud too, because they hear the rules first."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you protect your family too hard, you hem them in, and the people you love end up safe but short of air.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "In later life you stay strongest on a fixed routine, and shapeless days wear you down. Protect your morning habit, whatever it is.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your body answers training in later life like an old soldier, gratefully and fast. You get your strength back on demand, and you stiffen up when pride gets in the way. Walk every day, stretch every night and rest as if ordered to. Look after yourself this way and you stay stronger than anyone predicted.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-44",
+     "severity": "MINOR",
+     "what": "A forecast against unnamed predictions, and an image that does not fit 'gratefully'.",
+     "fix": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. Walk every day, stretch every night and rest as if ordered to."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep your family inside your protection in later life, and they feel your walls more than your embrace, though both are love. Show them the doors in those walls, so they know how to reach you. You make your later years your best when your household knows it is both guarded and cherished.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "qisha_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your discipline stays on duty in later life, and you grow by putting it to work through new practices, standards you keep and one campaign more than you planned. You stay strong at your core by keeping that discipline in use. Leave time open for rest and for visitors too, because a fortress ages best with a garden inside.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep command to the end, and younger people both fear you and follow you. Your later authority is real, so soften your orders and their loyalty doubles.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · reading",
+   "field": "reading",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You keep working under pressure in later life, and people go on bringing you the hard problems because you still take them. Because demanding work is how you know you matter, stopping feels like losing your place, and you keep growing in how calmly you carry the load. You set the standard for the people who come after you, children or younger relatives or someone you train, and they respect you more than they relax around you.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · relations",
+   "field": "relations",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You shape your children and the juniors you train with your standards, and your delivery leaves its mark on them. They carry your words to their own teams. Give them one tender word for every ten instructions, because that ratio is what they remember.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once the battles are over, you keep giving orders and run your home like a garrison. Drop one house rule every season.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your strength in later life is real, and you hoard tension in your body as well. Take your armour off every night, with a small ritual if that helps.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You lead to the very end, on boards and councils, and you still get the midnight call because you still pick up. Your authority in later life deepens instead of fading. Keep one campaign running past any retirement age, because purpose is your pension and it pays you in rank.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-007",
+     "severity": "MINOR",
+     "what": "The same phrase \"on boards and councils\" appears in both characters' Hour stem Career paragraphs, and the General is paid \"in rank\". Rank and seats of office are 正官's 贵. 七杀's authority comes from pressure that has been mastered (子平真诠 论正官 · 论偏官).",
+     "fix": "`qisha_hour_stem · domain_readings.Career`: \"In your Late Chapter you still take the hard calls, the rescue job and the crisis others step back from, and you still pick up the midnight call. Your authority deepens instead of fading. Keep one demanding project running past any retirement age, because hard work is what keeps you sharp.\""
+    },
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    },
+    {
+     "id": "SB-42",
+     "severity": "MINOR",
+     "what": "Boards, councils and rank are the Magistrate's (S055 Career has the same boards and councils), not the General's pressure and hard tests.",
+     "fix": "You keep taking the hard cases in later life, and you still get the midnight call because you still pick up. Your authority deepens under pressure instead of fading. Keep one demanding project running past any retirement age, because a hard test is what keeps you sharp."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your Late Chapter you grow by refining how you lead, with the same force aimed better, used more sparingly and steered more wisely. You learn to win without spending soldiers. Mentor the fierce young people around you, because teaching them restraint is your final promotion.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "qisha_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You pass your standards down to your children, and they wince at the way you deliver them. Your family feels your protection more than your softness, and leans on both. Give your orders more gently and you win twice the loyalty. Praise them before you correct them each time, because they have measured themselves against you for decades.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "medical or pain word \"wince\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-43",
+     "severity": "MINOR",
+     "what": "It re-says the teaser's 'soften your orders and their loyalty doubles', copies the Magistrate's praise-before-correction (S055) and uses a pain word.",
+     "fix": "You pass your standards down to your children and the young people you train, and they bristle at the way you deliver them. Your family feels your protection more than your softness, and leans on both. When a crisis comes they call you first, because you stay calm under fire."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You pick hard arenas on purpose, because easy work bores you. In your Home Chapter you turn the campaigns others refused into real power.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-027",
+     "severity": "MINOR",
+     "what": "Month (16–34) and Year seats place their payoff, or their cost, in the Home Chapter. The Domains beats for these seats stay inside their own chapter.",
+     "fix": "Replace each \"Home Chapter\" or \"Midlife\" clause with the seat's own span: \"Through your working years you turn the campaigns others refused into real power.\" · \"The titles you earn in your working years stay with you.\" · \"Through your Rising Chapter you earn titles and keep them.\" · \"early in your working years\" · \"or skip it and the strain shows in your sleep\" · \"Your working years reward your independence\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_branch · reading",
+   "field": "reading",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Easy work has bored you since your late teens, and you went looking for the demanding course or the tough job or the role others turned down. The strain you took on built your ability faster than comfort could have, and your standing grew through it. You have rarely rested before a job was finished, and your sleep and your energy are what that pace has cost you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · relations",
+   "field": "relations",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Among colleagues you keep a few deep, lasting friendships with the ones who held the line beside you through hard stretches that people in calmer jobs do not understand. Meet up with them regularly, because with them you speak a shorthand that outsiders miss.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you fill your calendar with ease, you leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If difficulty becomes your drug, you walk away from peace to get back the weight you know.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run at the red line without a word, pushing through strain and noticing the cost late. Book regular checks on your energy, the ones your pride would cancel.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At heart you run on pressure, choosing the hardest fields because comfort bores you and gaining power in your Home Chapter from jobs others would not touch. You are wired like a fine machine, built to perform and costly to run. Keep it serviced with sleep, training and real decompression, and you stay in charge for a long time.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You spend your body like a salary, drawing on adrenaline daily and putting off the bills. If you skip paying in your Rising Chapter, you pay in your Home Chapter. Train hard, rest harder and treat winding down as a professional skill. Look after yourself and you lead for years, or let it slide and your run ends early.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-001",
+     "severity": "MAJOR",
+     "what": "The seat readings frame the Late Chapter as an ending, with estates, heirs, wills, succession, \"to the end\", \"last / final\" and grief, plus four Health claims on lifespan. The Domains climb lines for the same seats (DOM-P2) never do this, so the seat card contradicts the page register.",
+     "fix": "**Rule:** a Late Chapter seat unit says what the reader does from 48 on and with whom. Banned: estate, heirs, inheritance as a bequest, legacy, will, succession, \"to the end / the very end\", \"last / final\" for life stages, \"after you are gone\", \"being missed\", grief, and any line on how long the reader lives or how they age. \"Took after\" or \"inherited\" for a family trait stays. Rewrite the 49 units under that rule. Six worked rewrites are in App. A."
+    },
+    {
+     "id": "SA-016",
+     "severity": "MINOR",
+     "what": "A Health paragraph closes on \"your run ends early\", which reads as a claim about how long the reader lives, and it forecasts the Home Chapter from a Month seat.",
+     "fix": "\"You spend your energy like a salary, drawing on adrenaline daily and putting off the bills. When you put off sleep in your Rising Chapter, you carry the tiredness for years. Train hard, rest harder and treat winding down as a professional skill. When recovery is part of the job, you keep your strength and your lead.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_stem · teaser",
+   "field": "teaser",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world reads command on you before you speak. Careers with stakes suit you, and you rise fastest where others crack.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_stem · reading",
+   "field": "reading",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Authority shows on you before you say a word, and you are handed the hard jobs early. Because you meet pressure head on, you rise fastest in work with real stakes, and the crises that break others build your name. The friends you keep are mostly people who went through a hard stretch beside you, and colleagues respect you before they warm to you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_stem · relations",
+   "field": "relations",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You trust the colleagues who shared hard projects with you, and they stay loyal precisely because that loyalty was earned under fire. If your parents worry about your workload in these years, show them your rank now and then, because it reads better to them than your schedule.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At your most driven you cannot go off duty, and resting feels to you like deserting your post.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_stem · health_line",
+   "field": "health_line",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run on adrenaline at work, and it taxes you as it fuels you. Wind down as professionally as you perform, and your body repays the discipline you show it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You look like the one in charge before you say anything, and you are at your best in high-stakes work like operations, crises and leading under strain. You climb fastest exactly where other people crack. Pick the battles worth your strength and hand the skirmishes to others. Either way, you grow into real authority in your Home Chapter.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-027",
+     "severity": "MINOR",
+     "what": "Month (16–34) and Year seats place their payoff, or their cost, in the Home Chapter. The Domains beats for these seats stay inside their own chapter.",
+     "fix": "Replace each \"Home Chapter\" or \"Midlife\" clause with the seat's own span: \"Through your working years you turn the campaigns others refused into real power.\" · \"The titles you earn in your working years stay with you.\" · \"Through your Rising Chapter you earn titles and keep them.\" · \"early in your working years\" · \"or skip it and the strain shows in your sleep\" · \"Your working years reward your independence\"."
+    },
+    {
+     "id": "SA-033",
+     "severity": "MINOR",
+     "what": "The paragraph repeats the teaser and the reading for the third time (command before you speak, rising where others crack), \"Either way\" has no antecedent, and it forecasts the Home Chapter from a Month seat.",
+     "fix": "\"You are at your best in high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Pick the battles worth your strength and hand the skirmishes to others. You build real authority one finished crisis at a time.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "qisha_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You earn respect from colleagues first and warmth second, in that order, and you build your working circle from proven people. You scare off casual people with your intensity and draw in the serious ones. Keep one irreverent friend on your team, because when you lead you need a court jester you trust.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carried a weight as a child that no one saw, and you turned it into spine. You rise in a crisis, because hard times are what you know best.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · reading",
+   "field": "reading",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your first home asked a lot of you as a child, and you gave it more strength than anyone thought to ask about. Because you had to be strong early, you learned to stay calm in a crisis and uneasy when life goes easy. The same strength left a habit of carrying everything alone, and you still keep your tiredness to yourself. Each hard stretch since has added to what you can carry, and you are steadier for it.",
+   "gate_problems": [
+    "\"you can\" \"you can\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · relations",
+   "field": "relations",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honour what held you, forgive what pressed you and keep your strength either way.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-022",
+     "severity": "MINOR",
+     "what": "\"Survived under their roof\" and \"forgive what pressed you\" cast the family as wrongdoers, a claim the chart cannot make, and \"Honor\" is American spelling.",
+     "fix": "\"Your first household pressed on you, and you are tied to your family by the hard stretches you came through, together or on your own. Your ties to them are complicated and load-bearing. Honour what held you, let go of what pressed you and keep your strength either way.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis because crisis is what you know.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You have deep reserves and spend them in private, so exhaustion reaches you before any signal does. Set up your own warning signs and then heed them.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-025",
+     "severity": "MINOR",
+     "what": "Medical and symptom words in the Health register.",
+     "fix": "S003: \"Book the rest days it will not ask for.\" S052: \"You carry on with your duties and file your body's tiredness under later. Open that file once a season and give it a full day off.\" S042 Health: \"keeping your rest like appointments with yourself\". S070 Health: \"treat both as part of the plan\". S068 Health: \"It does more for you than any plan you will ever make.\" S044 and D056: \"exhaustion\" becomes \"tiredness\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You were forged early and in private, under a weight that pressed on you where no one watched. As an adult you give your household the protection you went without. Let them see your softness now and then, because protection that comes with warmth lands twice as deep.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a weight.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your body kept the records of every early campaign, and you inherited the tension along with the strength. Train under load on purpose and treat rest as a discipline, because for you it is one. Keep to this and your stamina outlasts the people around you, or skip it and the strain shows in your Home Chapter.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-027",
+     "severity": "MINOR",
+     "what": "Month (16–34) and Year seats place their payoff, or their cost, in the Home Chapter. The Domains beats for these seats stay inside their own chapter.",
+     "fix": "Replace each \"Home Chapter\" or \"Midlife\" clause with the seat's own span: \"Through your working years you turn the campaigns others refused into real power.\" · \"The titles you earn in your working years stay with you.\" · \"Through your Rising Chapter you earn titles and keep them.\" · \"early in your working years\" · \"or skip it and the strain shows in your sleep\" · \"Your working years reward your independence\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_stem · teaser",
+   "field": "teaser",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "People watched you carry real pressure from the start, and it forged you early. Authority found you young and still tests you, so plan for it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · reading",
+   "field": "reading",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your early life carried pressure that others could see, a demanding home or a tough school or a name you had to defend. Because you were tested young and in public, people learned to respect you early, and authority came to you sooner than to your friends. That start made you hard to push around, and you still take the measure of every new group or job before you settle into it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · relations",
+   "field": "relations",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you have earned authority but dodge the arenas that need it, you leave your command idle. Take the demanding role this season and use your early training.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your armour stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you demand respect above all, you make it the only currency you deal in and price warmth out of every exchange.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · health_line",
+   "field": "health_line",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You were trained by pressure early, and your body still wears that tension loyally, like an old uniform. Take it off with real exercise, then real rest.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You sort the people in your life by respect, and they either match your intensity or orbit around it, and both suit you. You walked into each group as a force and learned diplomacy later, if you learned it at all. Keep two peers who push back, because without friction you forget how heavy your authority is.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armour for, since you wear it either way.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  }
+ ]
+}

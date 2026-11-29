@@ -1,0 +1,1127 @@
+{
+ "writer": "seat-pianyin",
+ "character": "the Alchemist (strange knowledge, private study)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION pianyin_day_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_day_branch · reading",
+   "field": "reading",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You want someone near and a door you can shut, and you work out what you feel on your own before you say it. Because your thinking runs in private, you bring a partner conclusions more than first reactions, and anyone who reads your quiet as coldness wears you down. You have learned to explain early that the silence is about the problem in front of you. From your mid-thirties you share your home with someone who values how you think.",
+   "gate_problems": [
+    "\"you can\" \"you can\""
+   ],
+   "findings": [
+    {
+     "id": "SB-50",
+     "severity": "MINOR",
+     "what": "A shared home stated as fact, and the reading's 'explain early' is said again in Mind.",
+     "fix": "You want someone near and a door you can shut, and you work out what you feel on your own before you say it. Because your thinking runs in private, you bring a partner conclusions more than first reactions, and anyone who reads your quiet as coldness wears you down. From your mid-thirties you look for a partner who values how you think and leaves your silences alone."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_day_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your partner guards your solitude as something the two of you share, because it is. They explain you to bewildered relatives week after week, and that translating is an act of devotion. Thank your partner for it in specific words.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your private side runs low, you put off closeness and let the shared door stick. This week, leave your study at a set hour with something to show.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-026",
+     "severity": "MINOR",
+     "what": "In six seats the LOW line describes what the HIGH side does (distance, sealing, over-giving), so the two states read the same.",
+     "fix": "S005: \"When this side of you runs low, you let a partner decide for both of you and resent it later. Make one shared decision this week as an equal.\" S007: \"When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.\" S009: \"When this side of you runs low, you let relatives take the bigger share and say nothing. Ask for your part plainly once this season.\" S061: \"When your private side runs low, you give away every quiet hour at home and feel crowded by the people you love. Keep one evening this week for yourself.\" S063: \"When this side of you runs low, you fill your later years with errands and lose the study that steadies you. Give one hour a day back to it.\" S062: \"When this side of you runs low, you answer the easy questions and leave the strange ones to others. Take on one hard problem nobody else wants this year.\""
+    },
+    {
+     "id": "SB-51",
+     "severity": "MINOR",
+     "what": "With the Alchemist wanted and held back, the line describes too much withdrawal and sends the reader out of the study, the runs-high direction.",
+     "fix": "When your private side runs low, you give every hour to other people and lose the quiet you think in. Keep one hour a day behind a closed door."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once privacy wins out, you and your partner stay shut in separate studies, living side by side but apart. Open your own door first, because they are waiting.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you let your moods take over, you set the weather for the whole marriage and your partner has to live under it.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_day_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You recharge alone and run down in crowds, even crowds you love. Put your time alone on the shared calendar, because it keeps your time together warm.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-49",
+     "severity": "MINOR",
+     "what": "Studies and a door appear four times on the page (teaser, Love, both turns), and 'protects it' twice in two sentences.",
+     "fix": "You need a partner who gives you closeness with breathing space built in. Someone who treats your time alone as a problem wears you out, and someone who guards it keeps you. You love most freely when you know the door can close."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_day_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Even with the person you love, you think things through alone and speak only once you have reached a conclusion. Your partner needs to learn that your silences mean you are working, not pulling away, so explain the difference early. For you, closeness is a practice with its own rhythm, and you both learn that rhythm over time.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · reading",
+   "field": "reading",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In your Late Chapter you gather your days around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your quiet heirs are one of your children or a student who understands your silences, someone you would trust with your notebooks. You need one or two of them, no more, and that number suits you. Pick them early and teach them all you know, because your depth passes on only through apprenticeship.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"heirs\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-57",
+     "severity": "MINOR",
+     "what": "A plural subject with a singular complement, and children assumed.",
+     "fix": "Your quiet heirs are one or two people, a child or a student, who understand your silences and whom you would trust with your notebooks. You need no more than that, and the number suits you. Teach them all you know, because your depth passes on only through apprenticeship."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you keep your depth sealed like a covered well, you discourage anyone from drawing on it. Invite one person into your thinking this season.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-026",
+     "severity": "MINOR",
+     "what": "In six seats the LOW line describes what the HIGH side does (distance, sealing, over-giving), so the two states read the same.",
+     "fix": "S005: \"When this side of you runs low, you let a partner decide for both of you and resent it later. Make one shared decision this week as an equal.\" S007: \"When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.\" S009: \"When this side of you runs low, you let relatives take the bigger share and say nothing. Ask for your part plainly once this season.\" S061: \"When your private side runs low, you give away every quiet hour at home and feel crowded by the people you love. Keep one evening this week for yourself.\" S063: \"When this side of you runs low, you fill your later years with errands and lose the study that steadies you. Give one hour a day back to it.\" S062: \"When this side of you runs low, you answer the easy questions and leave the strange ones to others. Take on one hard problem nobody else wants this year.\""
+    },
+    {
+     "id": "SB-58",
+     "severity": "MINOR",
+     "what": "The runs-low line says what the runs-high line says ('you lock your inner library').",
+     "fix": "When your depth runs low, you fill your days with small tasks and stop thinking anything through. Give one question a whole quiet morning this week."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If this side of you grows too strong, you lock your inner library and hoard what you know past lending hours. Leave your notebooks out where others see them.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you go too deep into your own quiet, you become a well with no bucket, out of reach exactly when someone needs you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "As you age, your health follows your practice of stillness, and a calm routine keeps you steady. Keep your quiet hours and your gentle walks, because they are your regimen.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family in later life includes the minds you shaped, so apprentices become kin and kin become your students. You keep a home where a shut door is respected, and these ties stay quiet and lasting. Come out for meals, because your family knows you by your returns, and those returns are what they keep.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your later years centre on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive.",
+   "gate_problems": [
+    "more than two commas in a sentence",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-56",
+     "severity": "MINOR",
+     "what": "Five three-word runs shared with the teaser, two three-comma sentences, 'center' and 'accruing'.",
+     "fix": "Your mind works best on one hard question at a time, turned over in private for months. In your later years you see patterns that faster thinkers miss. Keep one habit that takes your thinking outward, through letters or one younger listener, so it stays alive."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your growth in later years works like a still, boiling down what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that reduction, because what stays at the bottom of the still is what you leave to others.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-55",
+     "severity": "MINOR",
+     "what": "A still draws off its spirit and leaves the dregs at the bottom, so the image says the reader leaves others the waste.",
+     "fix": "Your growth in later years works like a still, drawing off what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that process, because what comes out of the still is what you leave to others."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Late life sharpens your insight instead of dulling it. You mentor the strange and gifted, and your best ideas arrive later than anyone expects them.",
+   "gate_problems": [
+    "POSITION pianyin_hour_stem · teaser and POSITION pianyin_hour_stem · domain_readings.Mind: one claim twice, shared run \"your best ideas arrive later\" (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-53",
+     "severity": "MINOR",
+     "what": "A hedge on a forecast, re-said by the Mind paragraph (teaser corpus marked LOCKED).",
+     "fix": "Your insight gets sharper with age, because you keep studying what others skip. Gifted and unusual people will seek you out, so leave your door open to them."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · reading",
+   "field": "reading",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · relations",
+   "field": "relations",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Later in life you attract odd, gifted young seekers who find you late and learn from you what universities could not teach them. They are the ones who inherit your method. Choose them slowly and teach them completely, because one true apprentice outweighs a hundred readers.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherit\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once you shut your study door, you sit on a store of wisdom and lend none of it out. Take on one apprentice or one publication this year.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-026",
+     "severity": "MINOR",
+     "what": "In six seats the LOW line describes what the HIGH side does (distance, sealing, over-giving), so the two states read the same.",
+     "fix": "S005: \"When this side of you runs low, you let a partner decide for both of you and resent it later. Make one shared decision this week as an equal.\" S007: \"When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.\" S009: \"When this side of you runs low, you let relatives take the bigger share and say nothing. Ask for your part plainly once this season.\" S061: \"When your private side runs low, you give away every quiet hour at home and feel crowded by the people you love. Keep one evening this week for yourself.\" S063: \"When this side of you runs low, you fill your later years with errands and lose the study that steadies you. Give one hour a day back to it.\" S062: \"When this side of you runs low, you answer the easy questions and leave the strange ones to others. Take on one hard problem nobody else wants this year.\""
+    },
+    {
+     "id": "SB-54",
+     "severity": "MINOR",
+     "what": "The runs-low line describes the Alchemist overdone, the same act as the runs-high line.",
+     "fix": "When you starve your odd interests, you settle for ordinary work and your insight goes dull. Study one strange subject for an hour each week this year."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you lose yourself in your method, people consult you but almost none of them keep you company.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy in later years burns like a candle, steady and quiet, and it needs shelter from strain. Keep your routines gentle and your sleep deep.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Age makes your insight sharper rather than duller, and your mind grows stranger and more precise together. Your best ideas arrive later than people expect. Put your mind to work every day, because a mind like yours is a library, and libraries exist to lend.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)",
+    "POSITION pianyin_hour_stem · teaser and POSITION pianyin_hour_stem · domain_readings.Mind: one claim twice, shared run \"your best ideas arrive later\" (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-52",
+     "severity": "MINOR",
+     "what": "The Sage's image (S069 'a well-kept library … you keep lending what you know'), so the Alchemist reads as the Sage, after two sentences that re-say the teaser.",
+     "fix": "Age makes your thinking stranger and more precise at once, because you follow questions other people drop. You see the odd connection first and explain it later. Give your mind one unusual problem every season, because ordinary puzzles bore it."
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "As you get older you grow toward the arcane, studying deeper, gathering rarer knowledge and mastering subjects few people pursue. Your appetite for what others overlook serves you best in these later decades. Publish your method in any form, because what you refined alone deserves witnesses in the end.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your Late Chapter you move into advisory work, as the mind people consult, the unusual mentor and the expert still called in on hard cases. Gifted and unusual young people find you whatever door you hide behind, so leave it ajar on purpose. They are your true heirs, whatever your family tree says.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"heirs\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · reading",
+   "field": "reading",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You do your real thinking alone, on questions most people find strange, and your work is built on it. Because you trust what you have worked out yourself more than what you were taught, you look quiet from outside while the real work happens inside. You found your important teachers off the usual path, and you are slowly becoming the odd teacher someone else needs.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. You seek them out, and in time you become one yourself.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When this side of you runs low, you go hungry for real study. Set aside one hour of deep reading every day and guard it like income.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When thinking takes over, you keep researching instead of acting, and the errand has no end. Finish one thing and hand it over before you open the next book.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you trust your insight too far, it sours into suspicion and you see motives in what is only a passing mood.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you are deep in a stretch of thinking, your appetite and sleep thin as your mind runs long. Hold both steady with routine, and step outside between projects.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You think in a private laboratory, taking ideas in from the side, letting them develop in silence and then reaching conclusions that look sudden to anyone who missed the years of work underneath. Trust that slow incubation. Feed your thinking instead of rushing it, and it repays each strange book and quiet hour with interest.",
+   "gate_problems": [
+    "American spelling \"laboratory\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-024",
+     "severity": "MINOR",
+     "what": "This is the checklist's own \"before\" line half-rewritten: it keeps two images in a row (laboratory, incubation) and closes on a figure, not on a thing the reader does.",
+     "fix": "\"You think things through privately and for a long time, taking ideas in from the side. When you share a conclusion it looks sudden to other people, because they did not see the years behind it. You feed your thinking with strange books and quiet hours, and you lose the thread when someone rushes you.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow in sudden leaps after long quiet spells of gathering, and the jump surprises people who did not see it building. Stop comparing yourself with people who climb at a steady pace. Your progress goes up like a staircase, and the landings are where the real work gets done, so keep faith on the flat stretches.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "pianyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your speciality in public and let the strange work find you, because it is already looking for you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · teaser",
+   "field": "teaser",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You come across at work as the specialist with an odd angle, the one who reads between the lines. Build your career inside your niche instead of climbing a ladder.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)",
+    "POSITION pianyin_month_stem · teaser and POSITION pianyin_month_stem · domain_readings.Career: one claim twice, shared run \"who reads between the lines\" (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · reading",
+   "field": "reading",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Colleagues have seen your odd angle since your first jobs, and they bring you the problems that have beaten everyone else. Because your thinking catches what training does not teach, you are paid for insight more than for hours, and you do your best work with quiet and freedom. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved, and you are left out of the meeting after it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · relations",
+   "field": "relations",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your closest colleagues are the ones who consult you, bringing you the unsolvable and remembering you for it. You make your work friendships over hard problems, not small talk. Keep in touch with them between crises, because gratitude at work has a short memory.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you play this side down, you have real expertise but no sign on your door saying so. Announce your niche publicly this quarter, by name.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You overdo it when you keep reading people even at dinner and diagnosing their motives. Take some evenings at face value.",
+   "gate_problems": [
+    "medical or pain word \"diagnosing\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · health_line",
+   "field": "health_line",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Set up quiet for yourself and your stamina follows.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Colleagues spot your odd angle first and see you as the specialist who reads between the lines. Your niche pays better than the ladder, and your name grows with every unsolvable problem you crack. Name your speciality in public, because staying unknown is the only price you pay here.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)",
+    "POSITION pianyin_month_stem · teaser and POSITION pianyin_month_stem · domain_readings.Career: one claim twice, shared run \"who reads between the lines\" (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_month_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your insight is the tool of your trade, since you are paid for what you notice and you notice what training cannot teach. Protect what it needs, which is quiet, independence and strange new inputs. You read between the lines best when you are not in company all day.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · reading",
+   "field": "reading",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "As a child you were loved through books or silence or an adult who cared for you in ideas more than in hugs. Because you learned early to feed your own mind, you have depended on yourself for understanding ever since. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. Time alone still restores you in a way company never quite does, and you are used to being slightly apart.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honour it by giving care in your own strange way too.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-031",
+     "severity": "MINOR",
+     "what": "\"An absent parent\" slips a hard family fact in as an example, \"unusual guardian\" is said for the third time on the card, and \"Honor\" is American spelling.",
+     "fix": "\"In your Early Chapter someone unusual fed your mind when the usual channels missed you, a grandparent with odd wisdom or a shelf of books nobody else read. The care you got was real and strangely shaped. Honour it by giving care in your own strange way too.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you lean on this side too hard, you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are quietly particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. Trust your own sense of enough.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You were nurtured in roundabout ways, through books and silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You have fed your own mind since you were small, teaching yourself in the corners and staying curious past every curriculum. Your early years gave you a self-reliant mind that most people do not develop. Trust it, because what you teach yourself stays taught, and the syllabus has been yours from the start.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In each stage of your life you grow through the unusual door, whether an odd mentor, a sideways opportunity or a path few people recommended. Keep walking through those doors. The conventional ones were open to you all along, but empty for someone built like you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · teaser",
+   "field": "teaser",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You were the watchful child who learned differently, and your path stays unusual. Your living comes from the strange skills you gathered early, in a way few people predicted.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · reading",
+   "field": "reading",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Adults noticed early that you learned differently from other children, and some of them were unsure what to make of it. Because you took in the world on your own terms, teachers found you older than your years and other children found you hard to read. That early difference still shapes how people see you, thoughtful and selective and slow to open up. You let a few friends close in place of a crowd, and you have not regretted the trade.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · relations",
+   "field": "relations",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them. Be the one who sees clearly for another strange child, and you repay the debt that way.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Whenever you hide your oddness, you cap your own lens and ration what you notice. Show your strange skill openly this month, because it has been your asset all along.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you make your difference into a fortress, few people understand you and even fewer try to come near.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · health_line",
+   "field": "health_line",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run sensitive and private, picking up what others miss and tiring from what others enjoy. Leave gatherings early without guilt, because that is how you look after yourself.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind stood out from the start, reading sideways, learning at strange angles and reaching answers by unmarked roads. People still know you by that odd lens, and it is what they end up paying you for. Feed your mind something strange on a schedule, because ordinary input starves it.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "pianyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You were a watchful child, and you grew into the adult people confide in, precisely because you are not everywhere. Keep that ratio, and treat your friendships as savings you hold rather than cash you spend.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  }
+ ]
+}

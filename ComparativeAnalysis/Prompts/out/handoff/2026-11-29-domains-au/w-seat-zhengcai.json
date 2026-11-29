@@ -1,0 +1,1080 @@
+{
+ "writer": "seat-zhengcai",
+ "character": "the Steward (careful keeping, earned value)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION zhengcai_day_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You want a steady partner who keeps what you build and builds what you keep. Treat your marriage as your most reliable asset and tend it like one.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · reading",
+   "field": "reading",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You love by providing, with the bills paid and food in the house on ordinary days. Because steadiness is how you feel safe, you want a partner who values upkeep as much as you do. The cost comes when care turns into chores and the warmth goes quiet. The people you love come to rely on the calm home you keep, and you are proudest of that.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your partner is a steady person who finds upkeep romantic and gives it back in kind. Together you become the couple other people quietly rely on. Keep courting each other inside the partnership, because reliability carries you through the years and romance keeps them warm.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-32",
+     "severity": "MINOR",
+     "what": "A near copy of the Magistrate's People line (S054 'Keep courting your partner inside the commitment … romance keeps the house warm').",
+     "fix": "The partner who suits you is a steady person who finds upkeep romantic and gives it back in kind. Together you become the couple other people quietly rely on. Keep a little of your money and time for the two of you alone, because you spend the rest on everyone else."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you show love only through chores and paid bills, the people at home stop hearing it. Say one warm thing out loud this week, without being asked.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-33",
+     "severity": "MINOR",
+     "what": "The runs-low line describes the Steward overdone, the same act as the shadow line ('it turns into plain upkeep').",
+     "fix": "When you hold back on looking after money and the house, home starts to feel unsteady and you worry in silence. Sort one shared account with your partner this week."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When order takes over at home, you run the household by procedure and let the spark between you go out. Pick one routine and break it together, somewhere unscheduled.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your caring goes too far, it turns into plain upkeep, and you keep a perfect house and a well-furnished marriage that neither of you really lives in.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy settles when your household settles, and a peaceful home is what keeps you well day to day. Protect the shared meals and the early nights.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are made for steady love, with a partner who looks after what you build and adds to what you keep. For you romance is reliability with warmth in it, like promises kept on an ordinary Tuesday. Plan the treats alongside the chores. Upkeep is how you show love, and the delight is what lets your partner feel it.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-31",
+     "severity": "MINOR",
+     "what": "It re-says the teaser's chiasmus and borrows the Magistrate's kept promises (S054 'promises kept on ordinary days').",
+     "fix": "You are made for steady love, with a partner who looks after money and time as carefully as you do. For you romance is reliability with warmth in it, like the bills paid and the evening kept free. Plan the treats alongside the chores. Upkeep is how you show love, and the delight is what lets your partner feel it."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep your household well stocked, with bills paid and the pantry full, and your children feel safe without knowing why. You make your home the family’s steady point, and its calm outlasts each storm of trouble that comes through. Build it thoroughly, so the people you love have a place to shelter when they need one.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You feel more secure as you age, because you build your late years on provision done right. Your children learn thrift from you, and your estate lands as you intend.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": [
+    {
+     "id": "SB-40",
+     "severity": "MINOR",
+     "what": "An estate forecast and children as fact, and thrift is then said twice more on the page (teaser corpus marked LOCKED).",
+     "fix": "You feel safer with age because you plan ahead for everyone, yourself last. The people after you learn thrift from you, so let them see you enjoy it."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · reading",
+   "field": "reading",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you want things settled, with savings kept, care arranged and nothing left to chance. Because providing is how you love, you make arrangements for others long before they are needed, and you keep your own sleep and meals in the same good order. Those who come after you, children or younger relatives or someone you train, learn thrift by watching you. Your hardest task in these years is enjoying what you have secured, and you come to it slowly.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Later in life you provide for your children and grandchildren and for the household that rests on your quiet arrangements. They feel the warmth and miss the work behind it. Show them a little of the ledger, so they know what to thank you for.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you start your later-life saving late, you stand on a thinner floor than you planned. Set up a standing transfer today, since late savings still compound.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your estate can spare it.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When providing goes too far, you let the arrangements have the last word and say your love only through what you have set up.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body holds on to what you maintain, the steady walks, kept appointments and honest portions, into later life. You age like a well-serviced engine, gradually and without drama.",
+   "gate_problems": [
+    "more than two commas in a sentence"
+   ],
+   "findings": [
+    {
+     "id": "SB-39",
+     "severity": "MINOR",
+     "what": "A claim about how the reader ages, after a three-comma first sentence.",
+     "fix": "You keep your strength into later life through steady walks, kept appointments and honest portions. Small upkeep every week does more for you than any big effort."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your Late Chapter you hold your family up with what you provide, a household squared away and care paid for before anyone needs it. Your heirs pick up thrift by seeing how you live. Talk them through your choices now and then, because the lesson outlasts the money and they cannot misspend it.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"heirs\""
+   ],
+   "findings": [
+    {
+     "id": "SB-38",
+     "severity": "MINOR",
+     "what": "It copies the Steward at the Hour stem's close (S041 'explain your choices … they cannot spend it') and says thrift a third time.",
+     "fix": "In your Late Chapter you hold your family up with what you provide, a household squared away and care paid for before anyone needs it. Most of that work happens out of sight. You are proudest of the problems they never had to know about."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "As you grow older you stay well through maintenance rather than heroics, keeping checkups like appointments with yourself and eating in moderation without misery. The patience you bring to your accounts pays off in your body too. Tend your health the way you tend the books, regularly, and you keep the energy to enjoy your retirement.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-025",
+     "severity": "MINOR",
+     "what": "Medical and symptom words in the Health register.",
+     "fix": "S003: \"Book the rest days it will not ask for.\" S052: \"You carry on with your duties and file your body's tiredness under later. Open that file once a season and give it a full day off.\" S042 Health: \"keeping your rest like appointments with yourself\". S070 Health: \"treat both as part of the plan\". S068 Health: \"It does more for you than any plan you will ever make.\" S044 and D056: \"exhaustion\" becomes \"tiredness\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort on purpose, because you have earned it twice over.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Whatever the middle years scatter, you end well provided for. What you save builds toward an old age that pays its own way, with something left to hand on.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-36",
+     "severity": "MINOR",
+     "what": "A guaranteed money outcome left as a forecast (teaser corpus marked LOCKED: list for the owner if so).",
+     "fix": "You trust slow saving over quick wins, and it shows most in later life. Keep paying in when the middle years scatter your plans."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · reading",
+   "field": "reading",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts in your Late Chapter. You teach the people after you about money mostly by example, and you leave your family more than numbers.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-35",
+     "severity": "MINOR",
+     "what": "It names no cost and re-says the teaser.",
+     "fix": "In later life you pay your own way, and the habits you kept through scattered middle years turn into calm accounts and settled debts. Because keeping things in order is how you show care, you teach the people after you about money by example more than by talk. You find it hard to ask for help with money, even from the people you taught, and you leave your family more than numbers."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · relations",
+   "field": "relations",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your children and the younger people you mentor learn about money by watching your hands. Providing for them is how you say the important things, so say a few out loud as well. The ledger teaches them, and your words are what they keep.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you hold off on saving for later life, you leave your late-life ledger blank. Start it now with one standing transfer, however small, and build your ending early.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When providing turns into control in your later years, you hold the purse like a leash on your family. Give freely, and untie the strings.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-37",
+     "severity": "MINOR",
+     "what": "Two images in a row (a leash, purse strings) that do not join.",
+     "fix": "When providing turns into control in your later years, you use the purse to keep your family close. Give one gift this year with no conditions attached."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you rank the estate above your evenings, you put off comfort in the very years you were saving for.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy in later years follows your upkeep, from steady walks and kept appointments to moderation without misery. Choose upkeep over repair, with the patience you give your accounts.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money does better at the end than in the middle. Later in life you sort your finances, clear your debts and shape your estate while other people’s come apart. Compounding pays you back because you stuck with it first. Keep the discipline light by then, and lean on the savings you built like a wall.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-34",
+     "severity": "MINOR",
+     "what": "Money is the subject, 'compounding' is above B2, 'you built like a wall' reads two ways, and others' money 'coming apart' gloats.",
+     "fix": "You handle money better in later life than in your middle years. In those years you sort your finances and clear your debts while people around you are still catching up. Your slow saving pays you back because you stayed with it. By then you keep the discipline light and lean on the savings behind you."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your children and heirs see in you what provision looks like, and your planning becomes their safety. They take their money habits from watching you, so talk them through it a little, show them the ledger and explain your choices. The lesson goes deeper than the inheritance, and they cannot spend it.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "death, estate or lifespan framing (AU-4) \"inheritance\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · reading",
+   "field": "reading",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The colleagues you keep for the long haul are your people at work, with ties that last decades and references that speak warmly of you. You keep your work promises the way other people keep photographs. Your network does not dazzle or fail, so check in with each of them once a year.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you delay the slow work, your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body runs on routine the way machinery runs on oil. Keep up the small daily habits so little strains do not grow into big ones.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Employers trust you with money, and rightly. Your career rewards you for keeping value safe in steady roles with real budgets, and your money grows on schedule, not by surprise.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · reading",
+   "field": "reading",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You are handed the budget, the accounts and the jobs that need order in every place you work. Because being relied on is how you prove your worth, you take on other people's messes and sort them without fuss. Your income rises on a steady schedule, and your standing rises with it. You are needed everywhere at work, and you are thanked less than you are used.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · relations",
+   "field": "relations",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "At work your people are the bosses who hand you the books and the colleagues whose messes you quietly sort out. Being trusted is your standing with them. Ask to be paid for it in raises, titles and first pick. Trust you leave unpriced turns into furniture people stop noticing.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you leave the trust you have earned unclaimed, your reliable work stays invisible. Ask for the raise this quarter, because the ledger of your work supports the request.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When keeping order swallows you, you balance other people’s books and leave your own evenings out. Give two hours back to yourself each night.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you let being dependable become your whole identity, people need you in every corner and celebrate you in none.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Keep your sleep regular and your energy stays solvent.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At work people rightly trust you with the money, because budgets balance, chaos gets sorted and value stays put when you are near. Roles that look after money pay you in rank and in reputation, and the reputation keeps paying for longer. Charge properly for your reliability, because it is a premium service dressed in modest clothes.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You build wealth on schedule, banking your salary and earning each raise, on a smooth line while other people spike and crash. The pattern rewards your patience and punishes borrowed excitement. Stay in your own lane, with steady work and steady saving. That lane keeps rising, because for you predictability is what pays.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · reading",
+   "field": "reading",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You took in your family's habits with money before you could name them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, you save quietly and early, and your money grows in ways other people mistake for a windfall. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherit\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact.",
+   "gate_problems": [
+    "more than two commas in a sentence",
+    "death, estate or lifespan framing (AU-4) \"inherited\""
+   ],
+   "findings": [
+    {
+     "id": "SA-027",
+     "severity": "MINOR",
+     "what": "The line has three commas, a third person as its picture, and a charge that the reader passes fear down to others.",
+     "fix": "\"When thrift turns into the worry you inherited, you save out of fear instead of for a plan, and the money stops feeling like safety.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You come from steady stock, keeping well on routine and wearing down only through neglect that slips past you. Check on your sleep and energy at set times.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-036",
+     "severity": "MINOR",
+     "what": "The Family paragraph reads as Wealth (solvent, ledgers, funding), and three of its four sentences have no reader as the subject.",
+     "fix": "\"You grew up in a home that kept its word, about money and about everything else, and you keep yours the same way. You show your love for relatives in practical help that arrives on time. You and they rely on each other more than either side says aloud.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You learned early what things cost, and it shows in how carefully you build. Money grows for you the slow way, and it starts close to home.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · reading",
+   "field": "reading",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. You run every budget on habits you formed as a child, and they are why your savings grow when others stall.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-012",
+     "severity": "MINOR",
+     "what": "The card's present-tense claim contradicts How you are beside it on both pages: \"you spend the winnings on a new chance before you have kept any\" (D017), and \"each gain goes straight into the next venture\" (D095).",
+     "fix": "\"You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · relations",
+   "field": "relations",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honour into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When order comes hard to you, you build it the way you build savings, one deposit at a time. Pick one small thing to budget each month as practice.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you count too closely, you make your generosity wait on a spreadsheet. Loosen one ledger and let someone treat you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you let prudence turn miserly, you save your joy for a rainy day and then leave that day off the calendar.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Keep your routines honest and your energy stays even.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money came into your life with rules attached, and the rules stuck. You save younger than most, spend from a list and quietly compound while louder people show off their wealth. Your progress stays boring and keeps rising. Trust it, because you build your wealth like a wall, one considered brick at a time.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-040",
+     "severity": "MINOR",
+     "what": "\"Save younger than most\" is ungrammatical, \"quietly compound\" uses a finance verb without an object, \"considered brick\" is an odd word choice, and the last sentence's subject is not the reader.",
+     "fix": "\"Money came into your life with rules attached, and the rules stuck. You started saving younger than most, you spend from a list, and your savings grow quietly while louder people show off. You keep rising on boring progress, one careful choice at a time.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You treat family as a well-run estate more than a stage, meeting obligations, honouring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honour and not a tax.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": []
+  }
+ ]
+}

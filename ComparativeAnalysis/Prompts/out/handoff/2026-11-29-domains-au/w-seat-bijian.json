@@ -1,0 +1,1075 @@
+{
+ "writer": "seat-bijian",
+ "character": "the Twin (self-reliance, equals)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION bijian_day_branch · teaser",
+   "field": "teaser",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "In love you need an equal, someone with a spine that matches yours. Marriage will feel like a partnership of captains, and it works when neither keeps score.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"Marriage\""
+   ],
+   "findings": [
+    {
+     "id": "CR-002",
+     "severity": "MAJOR",
+     "what": "This is the old spouse-palace reading (夫妻宫 as marriage). The Domains corpus says \"a partner\" everywhere and never \"marriage\", but every Day seat card asserts a marriage, vows, a ring or in-laws, often as a forecast and once in the past tense. Unpartnered readers, and readers who never marry, are told otherwise.",
+     "fix": "**Rule:** Day seat units name \"a partner\" and describe the kind of bond. Marriage, wedding, ring, vows and in-laws appear only in a conditional (\"if you marry\"), never as fact or forecast. A shared home is described as the kind the reader keeps, never as a stated fact. Rewrite the 30 units plus the 5 readings. Five worked rewrites are in App. B."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_day_branch · reading",
+   "field": "reading",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you track who conceded the last argument, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-005",
+     "severity": "MINOR",
+     "what": "Score-keeping is the Rival's signature: its locked chip \"Keeps score\", its seen.inside line \"You keep score with the people closest to you\", and 10 Rival units with count, tally or ledger. The Twin at the Day Gate takes it over three times on one seat page. Classically 比肩 is the peer who stands level, and 劫财 is the one who contests the share (子平真诠 论建禄月劫; 渊海子平 六亲: 比劫为兄弟, with 劫财 the share-taker).",
+     "fix": "reading, sentence 2: \"Because equality is how you feel respected, you notice at once when a partner starts deciding for you, and you rarely say so.\" relations: \"Your partner is your match, strong-willed, capable and unmoved by any show you put on. Your close friends treat the two of you as one unit. As an equal you guard your half of every decision, so hand a few of them over and let love make you less careful.\" Teaser in App. B."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_day_branch · relations",
+   "field": "relations",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your partner is your match, strong-willed, capable and unmoved by any show you put on. Your in-laws and close friends treat the two of you as one household. As an equal you keep a ledger by instinct, so watch for score-keeping at close range and let love make you lose count.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"in-laws\""
+   ],
+   "findings": [
+    {
+     "id": "SB-07",
+     "severity": "MINOR",
+     "what": "Score-keeping comes a third time on the page, the last sentence is about the reader's habit rather than the people, and in-laws assume a marriage.",
+     "fix": "The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. Your close friends treat the two of you as one household and come to you as a pair. You are most at ease with people who expect nothing from you except a straight answer."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you play down your equal footing at home, you keep love at arm’s length to feel safe. Close the distance first this season, on purpose.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-026",
+     "severity": "MINOR",
+     "what": "In six seats the LOW line describes what the HIGH side does (distance, sealing, over-giving), so the two states read the same.",
+     "fix": "S005: \"When this side of you runs low, you let a partner decide for both of you and resent it later. Make one shared decision this week as an equal.\" S007: \"When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.\" S009: \"When this side of you runs low, you let relatives take the bigger share and say nothing. Ask for your part plainly once this season.\" S061: \"When your private side runs low, you give away every quiet hour at home and feel crowded by the people you love. Keep one evening this week for yourself.\" S063: \"When this side of you runs low, you fill your later years with errands and lose the study that steadies you. Give one hour a day back to it.\" S062: \"When this side of you runs low, you answer the easy questions and leave the strange ones to others. Take on one hard problem nobody else wants this year.\""
+    },
+    {
+     "id": "SB-08",
+     "severity": "MINOR",
+     "what": "With the Twin held back, the line describes guarded distance, which is the Twin running high.",
+     "fix": "When you play down your need to stand level, you give in on choices that matter and resent it. Say what you want first this week."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your marriage turns into a contest, you and your partner become two captains at one wheel, voting daily on who steers. Hand over the wheel on alternating days.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_day_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body settles when home is calm and knots with stress when home becomes a contest. Keeping the peace at your table is how you look after your body.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You want a partner whose will matches yours, because romance built on leaning does not hold you and admiration draws you in. In marriage you do best as one of two captains sharing a single map. Let your partner carry you now and then. It is the hardest move you make, and the one that brings you closest.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-06",
+     "severity": "MINOR",
+     "what": "The cause gives two reasons that do not fit together, the captains image is the page's second of three, and marriage is assumed.",
+     "fix": "You want a partner whose will matches yours, because a love built on leaning does not hold you. You do best when the two of you decide together and neither one steers alone. Let your partner carry you now and then. It is the hardest move you make, and the one that brings you closest."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "bijian_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You get on with other couples as allies of your household rather than an audience for it. Keep your circle small and let people see your standards. Some people rise to them and others drift away, and both suit you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_hour_branch · reading",
+   "field": "reading",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you keep company only where you are met level, with old friends who became family and with children or younger relatives or someone you train who speak to you as equals. Because dignity matters more to you than comfort, you turn down help that comes with pity. You keep learning through the few people who still argue with you. The circle gets smaller as the decades pass, and you lean on the ones who remain more than you admit.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · relations",
+   "field": "relations",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You share your later years with the equals you chose. They are old friends with a key to your house, children who grew into your peers and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-026",
+     "severity": "MINOR",
+     "what": "In six seats the LOW line describes what the HIGH side does (distance, sealing, over-giving), so the two states read the same.",
+     "fix": "S005: \"When this side of you runs low, you let a partner decide for both of you and resent it later. Make one shared decision this week as an equal.\" S007: \"When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.\" S009: \"When this side of you runs low, you let relatives take the bigger share and say nothing. Ask for your part plainly once this season.\" S061: \"When your private side runs low, you give away every quiet hour at home and feel crowded by the people you love. Keep one evening this week for yourself.\" S063: \"When this side of you runs low, you fill your later years with errands and lose the study that steadies you. Give one hour a day back to it.\" S062: \"When this side of you runs low, you answer the easy questions and leave the strange ones to others. Take on one hard problem nobody else wants this year.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You stay well in later life through company, and caring for your friendships is caring for your body. Walk with a friend, and you look after both.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You choose your later family as much as you are given it, from friends who became kin to children raised to stand level with you. At your table you put respect ahead of ceremony. You need peers, so become a peer to your own descendants. A household that debates you as an equal keeps you young.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep growing in your Late Chapter through two or three equals who did not need you to be weak and who sharpen you to the end. Treat those friendships as your pension and pay into them now. On your own strength you age fine, and with company you age well.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-09",
+     "severity": "MINOR",
+     "what": "The pension image repeats the teaser, and 'did not need you to be weak' has to be read twice.",
+     "fix": "You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own strength you age fine, and with company you age well."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You grow older on your own terms and make it look easy. Younger people learn your independence by watching, so keep a door open while you stand alone.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · reading",
+   "field": "reading",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you run your own affairs and turn down help politely, and the people around you notice. Because standing on your own is how you show who you are, children or younger relatives or someone you train learn self-reliance from watching you. You go on learning new skills long after most people stop. You pay for that independence with a distance the young find hard to cross.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · relations",
+   "field": "relations",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your children, your juniors and the young people who watch you inherit your independence, and you pass it on by example. You grow closer to them when you let yourself need them now and then. Book that vulnerability like an appointment, because it is the one gift your strength holds back.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "death, estate or lifespan framing (AU-4) \"inherit\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed now, because starting pays at any age.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep such tight command of yourself that you refuse help at the exact age when accepting it is wise. Accept one standing offer of help.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you hold yourself up as the example too rigidly, you harden into a distant figure, admired from across a gap that no one chose.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep your strength in later life by training, and you stiffen up when pride takes over. Keep lifting lightly and ask for help now and then.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use those decades to finish becoming who you are.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both from you.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\""
+   ],
+   "findings": [
+    {
+     "id": "CR-001",
+     "severity": "MAJOR",
+     "what": "The seat readings frame the Late Chapter as an ending, with estates, heirs, wills, succession, \"to the end\", \"last / final\" and grief, plus four Health claims on lifespan. The Domains climb lines for the same seats (DOM-P2) never do this, so the seat card contradicts the page register.",
+     "fix": "**Rule:** a Late Chapter seat unit says what the reader does from 48 on and with whom. Banned: estate, heirs, inheritance as a bequest, legacy, will, succession, \"to the end / the very end\", \"last / final\" for life stages, \"after you are gone\", \"being missed\", grief, and any line on how long the reader lives or how they age. \"Took after\" or \"inherited\" for a family trait stays. Rewrite the 49 units under that rule. Six worked rewrites are in App. A."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_month_branch · teaser",
+   "field": "teaser",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "In your prime you run on your own engine, and careers built alone hold while those built on rescue stall. Write equity and credit down early to keep them clean.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_branch · reading",
+   "field": "reading",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Under everything you do at work sits a need to own it, the skill and the result and the name on it. Because depending on anyone feels like losing yourself, you have built your working life on effort nobody else can claim. You learn the same way, slowly and in full, until a skill is yours to the last detail. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_branch · relations",
+   "field": "relations",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Some of your colleagues became your equals, and those working partnerships lasted because neither of you was junior. If your parents take your independence as distance during these years, explain it to them now and then, since your drive was not a rejection of them.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You let self-reliance turn your prime into a fortress, stacking up wins behind walls you invite no one past.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run hot and quiet at work, and you push on until your body forces a pause. Schedule rest as a task, because your body will not ask for it.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You drive your own career, owning the work whole, setting your own standards and putting your name on the results. You flourish where your freedom is real and suffocate where it is only for show. Ask employers about freedom before you ask about salary. You get twice as much done alone, with no one else on the other handle.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-010",
+     "severity": "MINOR",
+     "what": "The paragraph contradicts the reading beside it (\"You finish later than you would beside one trusted colleague\"), and \"the other handle\" is an idiom a B1 reader cannot decode.",
+     "fix": "\"You drive your career and set your own standards, and you want the whole job, not a share of it. You flourish where your freedom is real and stall where it is only for show. Ask employers about freedom before you ask about salary. You work fastest with one trusted colleague, as long as the result stays yours.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow by owning your mastery outright, with skills no one can reassign and a name no one can water down. You stop improving when you go it alone past the point where you are still learning. Hire teachers the way you hire tools, on purpose, and you keep raising your ceiling.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_stem · teaser",
+   "field": "teaser",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You do your best work as nobody’s junior. Midlife rewards your independence, though shared money with friends will need clearer lines than friendship likes.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-027",
+     "severity": "MINOR",
+     "what": "Month (16–34) and Year seats place their payoff, or their cost, in the Home Chapter. The Domains beats for these seats stay inside their own chapter.",
+     "fix": "Replace each \"Home Chapter\" or \"Midlife\" clause with the seat's own span: \"Through your working years you turn the campaigns others refused into real power.\" · \"The titles you earn in your working years stay with you.\" · \"Through your Rising Chapter you earn titles and keep them.\" · \"early in your working years\" · \"or skip it and the strain shows in your sleep\" · \"Your working years reward your independence\"."
+    },
+    {
+     "id": "SA-005",
+     "severity": "MAJOR",
+     "what": "Seven teasers keep an event forecast with the world as its subject, where the brief asks that any forecast be turned into how the reader uses it. Two of them promise Career on seats that do not rule Career (S051 rules Family and Growth, S057 rules Mind and Social).",
+     "fix": "Rule: the teaser's second beat says what the reader does, never what institutions, protectors or bosses will do, and it stays inside the seat's ruled domains and chapter (DOM-P2 for the seat card). Drafts, all at most 30 words: S003 \"You do your best work as nobody's junior. You stay independent by agreeing clear terms before you share money with friends.\" S024 \"The working world sees your talent before your discipline, and both are real. You pick careers with a stage, and you leave bosses who want obedience.\" S051 \"Discipline was the air of your early home, and it gave you a straight spine. You grow best inside rules you chose, and you outgrow the ones you only obey.\" S053 \"In your prime you carry responsibility well and build your working life on duty done properly. You hold each title the way you earned it, one task at a time.\" S057 \"You were the watchful child who learned differently"
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_month_stem · reading",
+   "field": "reading",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You built your working life on your own effort, and the people around you have always seen it. Because doing it yourself is how you stay sure of your worth, you take whole tasks and sign your name to them, and you stall wherever credit is shared loosely. You keep your equals close at work, and you have quietly let go of everyone who treated you as junior.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_stem · relations",
+   "field": "relations",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you and sharpen you, and when money is shared they send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you measure yourself against your equals too hard, you turn each one into a rival and every meeting into a quiet arm-wrestle.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-005",
+     "severity": "MINOR",
+     "what": "Score-keeping is the Rival's signature: its locked chip \"Keeps score\", its seen.inside line \"You keep score with the people closest to you\", and 10 Rival units with count, tally or ledger. The Twin at the Day Gate takes it over three times on one seat page. Classically 比肩 is the peer who stands level, and 劫财 is the one who contests the share (子平真诠 论建禄月劫; 渊海子平 六亲: 比劫为兄弟, with 劫财 the share-taker).",
+     "fix": "reading, sentence 2: \"Because equality is how you feel respected, you notice at once when a partner starts deciding for you, and you rarely say so.\" relations: \"Your partner is your match, strong-willed, capable and unmoved by any show you put on. Your close friends treat the two of you as one unit. As an equal you guard your half of every decision, so hand a few of them over and let love make you less careful.\" Teaser in App. B."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_month_stem · health_line",
+   "field": "health_line",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the check-ups it will not ask for.",
+   "gate_problems": [
+    "31 words (10-30)",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-025",
+     "severity": "MINOR",
+     "what": "Medical and symptom words in the Health register.",
+     "fix": "S003: \"Book the rest days it will not ask for.\" S052: \"You carry on with your duties and file your body's tiredness under later. Open that file once a season and give it a full day off.\" S042 Health: \"keeping your rest like appointments with yourself\". S070 Health: \"treat both as part of the plan\". S068 Health: \"It does more for you than any plan you will ever make.\" S044 and D056: \"exhaustion\" becomes \"tiredness\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You work like a soloist playing in public, rising when people see your skill, owning whole tasks and stalling where credit gets blurred. Choose roles where it is clear who did what. You get promoted when your workmanship is on view, so work where your work can be seen and signed.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-030",
+     "severity": "MINOR",
+     "what": "The Career paragraph repeats the reading (whole tasks, credit shared loosely), gives the same advice twice, and clashes \"work where your work\".",
+     "fix": "\"You work like a soloist playing in public, and you rise when people can see your skill. You do your best in roles where everyone’s part is clear. You get promoted when your workmanship is on view, and you choose jobs that let it show.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "bijian_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. Let two or three of them all the way in. You keep your crowd small on purpose, and it holds when you choose well.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · teaser",
+   "field": "teaser",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Some part of you grew up fast and private, learning to need very little. That toughness holds, though letting people in will always take deliberate effort.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-032",
+     "severity": "MINOR",
+     "what": "A capacity close (\"will always take\"), a fixed verdict on who the reader is, with no reader as the subject.",
+     "fix": "\"Some part of you grew up fast and private, learning to need very little. That toughness still holds, and you let people in only when you decide to.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_year_branch · reading",
+   "field": "reading",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Because you were trusted young, you came to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes it hard for you to let people in, at home or anywhere, and you accept help only after you have tried it alone.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · relations",
+   "field": "relations",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are quietly durable and carry more strain than you should before your body signals. Build a habit of early rest, because your body will not insist on it.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, so let it show before an occasion forces it out.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. Choose your teachers on purpose, because you grow fastest once you let someone work alongside you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · teaser",
+   "field": "teaser",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Independence was the family lesson, and you took it early. You still manage before you ask, so learn to say yes when help does come.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · reading",
+   "field": "reading",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. Asking your family or anyone else for something has stayed the hardest thing you do, and you go without more than the people around you guess.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · relations",
+   "field": "relations",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "On your father’s side you had a self-made elder whose example said more than their words, and the friends you grew up with competed you into shape. Go back to the level friendships from that time, because those are the ones that last and they still hold.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-038",
+     "severity": "MINOR",
+     "what": "Competing belongs to the Rival, the Twin's peers are equals, and \"his\" breaks the gender-neutral law.",
+     "fix": "\"On your father’s side you had a self-made elder whose example said more than their words, and the friends you grew up with met you as equals. Go back to the level friendships from that time, because those are the ones that last and they still hold.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You lean so hard on self-sufficiency that it turns into a wall with your family on the other side. Open one door you keep guarded.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If the pride you learned early sets too hard, you refuse help on principle, even the help you wanted.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · health_line",
+   "field": "health_line",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry your loads without mentioning them, and your strong frame hides a quiet strain. Check what you are carrying before it catches up with you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly deters the needy. Choose friends on purpose, since your circle is small by design and each place in it counts.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family taught you to stand, and you honour it by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  }
+ ]
+}

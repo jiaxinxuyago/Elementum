@@ -1,0 +1,1065 @@
+{
+ "writer": "seat-shishen",
+ "character": "the Artisan (ease, appetite, making things)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION shishen_day_branch · teaser",
+   "field": "teaser",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are built for a warm table and a gentle partner. Marriage feeds you, literally and otherwise, so put your best effort into the home you two keep.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"Marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · reading",
+   "field": "reading",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You are happiest where food, rest and easy company are part of every day, and you choose a partner who enjoys them with you. Because ease makes you feel safe, you look after the people you live with through meals and small favours more than through words. Your relatives and friends end up at your table, and you give so much to the household that your own rest comes last.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · relations",
+   "field": "relations",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You do best with a gentle partner, someone who makes ordinary days delicious and accepts your care without auditing it. If children come, they will remember your kitchen. Feed your marriage first, though, since your table works best with two hosts.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When comfort takes over your home, you heap on sweetness and ease until life there feels cosy but not quite alive. Add one shared challenge to the household diet.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You take in the mood at home along with the food, and tension there hits your appetite first. Keep mealtimes peaceful and your portions honest.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You show love by feeding people in every sense, with meals, comfort and small daily ease. The partner who suits you accepts that care gently and gives warmth back without keeping score. Watch only for someone who treats your table like a service counter, and make sure the one you love cooks for you too.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You turn your home into the family’s hearth, the good table where children and stray friends gather and the place they remember. Build that comfort on purpose, because it is what holds your household up. Tend it, and your house becomes the family’s fixed meeting point, warm enough to outlast any argument held under its roof.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You stay healthiest when home life goes well, when you are fed properly and loved plainly. Your kitchen is your pharmacy, and the meals you share at your table keep you steady. Guard your household routines through busy months, because they carry more of your wellbeing than your calendar shows.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-009",
+     "severity": "MINOR",
+     "what": "The Artisan is \"ease, appetite, making things\". 57% of its units reduce it to food, so a seat page or a Health page reads one image throughout. \"Pharmacy\" also breaks the Health register.",
+     "fix": "**Rule:** at most half of an Artisan seat's fields use food; the others carry ease, pleasure and making. `shishen_day_branch · domain_readings.Health`: \"You stay healthiest when home life goes well, when you are fed properly and loved plainly. Ease is what restores you, a slow evening or an unhurried weekend more than any effort. Guard your household routines through busy months, because they carry more of your wellbeing than your calendar shows.\""
+    },
+    {
+     "id": "SB-15",
+     "severity": "MINOR",
+     "what": "Food as medicine is a health claim outside wellness words, and 'table' is the page's sixth.",
+     "fix": "You stay healthiest when home life goes well, when you are fed properly and loved plainly. Shared meals steady you more than anything else in your week. Guard your household routines through busy months, because they carry more of your wellbeing than your calendar shows."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your ease deepens with age, and your later years stand on comfort earned, kept and shared. Keep a warm table and steady sleep, and company stays with you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · reading",
+   "field": "reading",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you get to enjoy the comfort you have worked for, and your home fills with younger people and long friendships. Because care has always meant a good meal and a warm bed to you, you keep feeding whoever comes, whether they are children or younger relatives or someone you train. Ease is both the reward of those years and their one risk, and you stay well for as long as your days keep a rhythm.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\"",
+    "the reader is the subject of under half the sentences"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · relations",
+   "field": "relations",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your people in later life are the regulars at your table, your children, your old friends and the neighbour who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy and sweet stillness.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run on warmth and routine in later life, with regular meals, gentle movement and people nearby. Guard against loneliness above all, because it wears you down fastest.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "As you grow older, whoever you feed becomes kin, and chosen family counts as fully as blood. Your kitchen stays the family’s true address. Keep hosting past the point that seems sensible, because the people you feed are the ones who look after you in turn, and they repay you many times over.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-21",
+     "severity": "MINOR",
+     "what": "The close says the same return twice and turns the hosting into a payout.",
+     "fix": "As you grow older, whoever you feed becomes kin, and chosen family counts as fully as blood. Your kitchen stays the family’s true address. Keep hosting past the point that seems sensible, because the people you feed are the ones who look after you in turn."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Let yourself settle into ease as you age, with better sleep, steadier appetite and comfort taken at last without guilt. In your Late Chapter your health asks mainly for rhythm and company. Eat with other people as much as you are able, because meals alone age you faster than birthdays do.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-22",
+     "severity": "MINOR",
+     "what": "A claim about how fast the reader ages, and the same point as the Health line's loneliness close.",
+     "fix": "Let yourself settle into ease as you age, with better sleep, steadier appetite and comfort taken at last without guilt. In your Late Chapter your health asks mainly for rhythm and company. Share most of your meals with other people, because company keeps you steady and in good spirits."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "What you make late in life outshines much of what came before it. Children and students take after your gifts, and your later chapters read sweeter than your first.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-19",
+     "severity": "MINOR",
+     "what": "A hedged forecast left as a forecast, with the reader the subject of none of its clauses (teaser corpus marked LOCKED in REA_16 §2c: list for the owner if it still is).",
+     "fix": "You make things to give them away, and you get better at it with age. Children and students pick up your gifts, so keep making with them in the room."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · reading",
+   "field": "reading",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life people see you cooking, mending or teaching for others, and children or younger relatives or someone you train pick up your skills along with your generosity. Because being useful puts you at ease, you keep making things for the pleasure of it and passing on what your hands know. Comfort that asks nothing of you is the one thing that slows your work, and you notice it in the weeks with no one to make anything for.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": [
+    {
+     "id": "SB-18",
+     "severity": "MINOR",
+     "what": "The cost clause's 'it' has no clear referent, so the cost has to be read twice.",
+     "fix": "In later life people see you cooking, mending or teaching for others, and children or younger relatives or someone you train pick up your skills along with your generosity. Because being useful puts you at ease, you keep making things for the pleasure of it and passing on what your hands know. In the weeks with no one to make anything for, you sink into easy comfort and your work stalls."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · relations",
+   "field": "relations",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your students and your grandchildren carry this side of you forward, inheriting your ease and your recipes. They come to you hungry for exactly what you have. Feed them without a lesson plan, because the best of you passes on over meals rather than lectures.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your grandchildren\"",
+    "death, estate or lifespan framing (AU-4) \"inheriting\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year, because someday is a place setting, not a date.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-20",
+     "severity": "MINOR",
+     "what": "The image does not decode into anything the reader does.",
+     "fix": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year and give it to someone at your table."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If hosting takes over, you keep the kitchen open until you are worn out. Let your visitors wash up, because they have been waiting to help.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you overdo the giving, you hide behind it and hand people presents in place of your presence.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "As you age, you stay well when you eat kindly, and appetite is your gauge. When it dims, rest before you worry, since your body wants sleep first.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-17",
+     "severity": "MINOR",
+     "what": "Telling an older reader to rest rather than attend to a fading appetite is a symptom instruction, outside wellness words.",
+     "fix": "As you age, you stay well when you eat kindly, and your appetite tells you how you are. Keep mealtimes regular and sleep early, since your body wants rhythm first."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You carry the family’s sweetness as an elder, the one who hosts, gives and marks birthdays with actual presents. Your children and grandchildren take after your gifts more than your advice. Cook with them, because your recipes are the will they will actually read.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-16",
+     "severity": "MINOR",
+     "what": "A last-will image, a will/will word clash, the teaser re-said, and children and grandchildren stated as fact.",
+     "fix": "You carry the family’s sweetness as an elder, the one who hosts, gives and marks birthdays with actual presents. The people after you learn more from your kitchen than from your advice. You teach them by cooking with them, and your recipes are the lessons they keep."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shishen_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Artisan stands at your Hour Gate, in plain view. Your later years are known for what you make and give.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · teaser",
+   "field": "teaser",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · reading",
+   "field": "reading",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You do your work quietly and without fuss, and over the years you produce more than people who make more noise. Because your energy comes from sleep, food and routine, your work rises and falls with how well you are living. You do your best in making, feeding or teaching, and you keep improving at it long after others have peaked.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · relations",
+   "field": "relations",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You work best among fellow makers and colleagues who respect craft. Mentors taught you by hand, and in time apprentices watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your bench sits idle, you put off practice even though the skill is still in your hands. Return to a little making each day, since routine restarts you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When craft takes over, you make the workshop your whole world and perfect the work while your life outside it goes untended. Close the bench at a fixed hour.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You start hiding in your making when it goes too far, turning out beautiful work while you yourself go unvisited.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practise.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You run on craft at work, producing steadily through the decades, without drama and better than louder people manage. You are suited to making, feeding, teaching or tending. You also do well in any field where your hands know things. Guard your routine like the machinery it is, because your career runs exactly as well as your habits do.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better towards its end.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · teaser",
+   "field": "teaser",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · reading",
+   "field": "reading",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Because enjoyment is what drives you, the jobs you like go well for you and the ones you only endure stall. Colleagues and friends find you easy company, and that ease has brought you more openings than ambition has. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · relations",
+   "field": "relations",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your colleagues and creative peers gather around you, collaborators drawn by your ease and students drawn by your generosity. If your parents read your easy flow as a lack of ambition in these years, show them the finished work now and then and let it answer for you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you ration your enjoyment, your flow narrows and your output follows it down. Feed your appetite first and your career eats second, as it has from the start.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-029",
+     "severity": "MINOR",
+     "what": "The paragraph restates the teaser (\"Your career grows by appetite\") and the reading (jobs you like go well, endured ones stall), and \"half-do for free\" is not an idiom. The friction turn beside it (\"ride it all the way to the sea\") is an image with no meaning attached.",
+     "fix": "domain_readings.Career: \"At work you make your best things when you are hungry for them, and colleagues can see the difference in what you hand in. You earn most from the work you would do even unpaid. You run on enjoyment, and a joyless job empties you fast.\" · turn_friction: \"When work comes too easily, you drift between pleasant projects and finish few. Pick one project this month and see it through to the end.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If pleasantness becomes your whole method, you stop making progress and end up loved in every meeting but absent from every decision.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · health_line",
+   "field": "health_line",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You work at the pace of your appetite, so output and hunger rise and fall together. Protect your meals and breaks, because your work runs on them.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your career grows on appetite, so the jobs you love visibly outshine the ones you push yourself through, and people can tell which is which. Build your living around what you would half-do for free. Enjoyment is how you get things done, and it does not carry over into joyless work.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-029",
+     "severity": "MINOR",
+     "what": "The paragraph restates the teaser (\"Your career grows by appetite\") and the reading (jobs you like go well, endured ones stall), and \"half-do for free\" is not an idiom. The friction turn beside it (\"ride it all the way to the sea\") is an image with no meaning attached.",
+     "fix": "domain_readings.Career: \"At work you make your best things when you are hungry for them, and colleagues can see the difference in what you hand in. You earn most from the work you would do even unpaid. You run on enjoyment, and a joyless job empties you fast.\" · turn_friction: \"When work comes too easily, you drift between pleasant projects and finish few. Pick one project this month and see it through to the end.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "shishen_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Colleagues relax around you, and that ease is a real career asset. Tension leaves a meeting when you walk in, and deals close over meals you suggested. Use that gift on purpose, because as the one who hosts at work you quietly end up holding the address book.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · teaser",
+   "field": "teaser",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Somewhere early, someone fed you well, in every sense. That ease still lives underneath you, and providing for others will keep quietly providing for you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · reading",
+   "field": "reading",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "As a child you were fed well, in more than one sense, and that early comfort still sits under the way you live. Because ease was given to you before you had to earn it, you recover through simple things, food and a full night's sleep and the company of people you love. Whatever else your first home held, you took from it a store of warmth you have drawn on in every hard season since.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · relations",
+   "field": "relations",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You draw on your grandparents and the older cooks in your family, and their blessing reaches you through whoever kept the family fed. Keep their recipes and their names alive. The care you inherited is meant to be passed on, and it grows each time you host.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You slide from ease into indulgence when this side runs high, eating comfort long past what nourishes you. Keep the feasts and add a few fasts.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-018",
+     "severity": "MINOR",
+     "what": "Fasting advice is diet advice, not a wellness word, and it is a risky line for a young, mostly female audience.",
+     "fix": "\"When this side runs high, you slide from ease into indulgence and reach for comfort past what nourishes you. Keep the feasts, and spend the days between them making something.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You drift when ease runs too strong, using sweetness to dull yourself while the couch quietly wins years from you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You stay well on comfort honestly taken, with regular meals, real rest and pleasure without guilt. Eat on schedule, and your body lets most other slips go.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family carries sweetness, because someone in its early generations cared for others generously, and that care still reaches you as an instinct for kinship and comfort. You gather relatives the way a hearth gathers chairs. Keep the recipes and the rituals going, since they are the real inheritance and you are their keeper.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inheritance\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You have a friendly constitution, and you digest food and life well, bouncing back with rest and a proper meal. Your risks come from indulgence more than from fragility. Keep your pleasures rhythmic, alternating feasts with lighter days, and your body carries you a long way.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · teaser",
+   "field": "teaser",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Warmth was your first language, learned young and worn openly. Doors open for you through charm and good taste, and they keep opening as long as you keep giving.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · reading",
+   "field": "reading",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Affection reached you early and without effort, from the older relatives around you and from children you had only just met. Because being liked came so easily, you expect a welcome wherever you go, and you usually get one. Your body has run well on regular meals and sleep, and you feel the cost of too many late nights later than your friends do.",
+   "gate_problems": [
+    "hedge \"usually\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · relations",
+   "field": "relations",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When the family table passes to you, host it gladly, because that is how it should go.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When sweetness overflows, you please all comers and fade into the furniture. Save your real warmth for those who deserve it, and lukewarm is fine for the rest.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you let charm do all your work, people like you everywhere you go but few of them really know you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · health_line",
+   "field": "health_line",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body forgives you generously but remembers, so your indulgences add up quietly. Keep your pleasures rhythmic and it stays your friend.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You open with warmth, and it has served you well from the start, because people relax when they meet you and remember how it felt. Your social credit grows each time you host, feed people or put them at ease. Spend it generously, since the circles you warm give the warmth back with interest.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_year_stem · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You started life with a friendly constitution, and rhythm keeps it that way, with regular meals, honest sleep and pleasure taken without guilt. What puts you at risk is excess, not fragility. Alternate the feasts with quiet days, and your body carries you smiling into your Late Chapter.",
+   "gate_problems": [
+    "more than two commas in a sentence"
+   ],
+   "findings": [
+    {
+     "id": "SA-019",
+     "severity": "MINOR",
+     "what": "The close promises the reader a long life, the paragraph copies S016's Health paragraph almost line for line (\"friendly constitution\", \"excess, not fragility\", \"feasts\"), and its first sentence has three commas.",
+     "fix": "\"You started life with an easy constitution, and you keep it by enjoying things at a steady pace. What wears you down is excess, not fragility, and too much hosting tires you before you notice it. You stay well when the feasts and the quiet days take turns.\""
+    }
+   ]
+  }
+ ]
+}

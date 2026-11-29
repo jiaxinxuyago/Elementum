@@ -1,0 +1,704 @@
+{
+ "writer": "decades-a",
+ "kind": "domains",
+ "lines": [
+  {
+   "key": "GOD bijian · decade_lines.Family.helping.lived",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Standing level with your relatives made you an equal at home, with a voice that counted as much as anyone's. You stood on your own feet, and nobody in the family spoke over you.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Family.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD bijian · decade_lines.Family.helping.ahead",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Your household runs on shared effort, with each person carrying a fair part of the load. You pull your weight before anyone asks and meet every relative as one equal meets another.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Family.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DA-24",
+     "severity": "MINOR",
+     "what": "The same stock phrase repeats the recognition's \"before anyone asks\" on D114.",
+     "fix": "\"Your household runs on shared effort, with each person carrying a fair part of the load. You pull your weight as a matter of course and meet every relative as one equal meets another.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD bijian · decade_lines.Family.heavy.ahead",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Family",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Pride runs through your family, each person insisting on their own way and quarrelling over it. You come through by doing your part well and leaving others to theirs.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Family.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Wealth.helping.ahead",
+   "kind": "decade",
+   "character": "the Rival (competition, sharing what you have)",
+   "domain": "Wealth",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Shared money works for you, because the contest with others keeps you sharp. You do better with people at your side than alone and keep a fair cut of what you win together.",
+   "gate_problems": [
+    "GOD jiecai · decade_lines.Wealth.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Wealth.heavy.lived",
+   "kind": "decade",
+   "character": "the Rival (competition, sharing what you have)",
+   "domain": "Wealth",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Money went out on friends, lent to them or spent keeping up with them. You learned what generosity costs and got through on work you could do on your own.",
+   "gate_problems": [
+    "GOD jiecai · decade_lines.Wealth.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Wealth.heavy.ahead",
+   "kind": "decade",
+   "character": "the Rival (competition, sharing what you have)",
+   "domain": "Wealth",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Other people reach for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself.",
+   "gate_problems": [
+    "GOD jiecai · decade_lines.Wealth.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Career.heavy.lived",
+   "kind": "decade",
+   "character": "the Rival (competition, sharing what you have)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Others claimed credit for your work, and the reward kept going to people who pushed harder. You came out of the contest with a skill nobody could claim, built on your own effort.",
+   "gate_problems": [
+    "GOD jiecai · decade_lines.Career.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DC-003",
+     "severity": "MAJOR",
+     "what": "One close frame (\"come out of X more Y than you went in\") carries the General, the Rival, the Twin and the 殺印 pairing, so the units printed together on one page end the same way.",
+     "fix": "**Rule:** add \"come out of / came out of … (more, with, tougher)\" to the R16 page check, at most once a page. **Rewrites:** · sha_yin: \"Underneath, every hard stretch at work ends in a step up for you, and the pattern grows stronger with age.\" · qisha helping ahead: \"You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through.\" · qisha_month_branch lived: \"You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have won more trust with each crisis, until the hardest work reaches you first.\" · its lived_past: \"From your late teens to your mid-thirties you asked for the hard assignment, the failing project or the client nobody else could handle. You won more trust with each crisis, until the hardest work reached you first.\" · qisha_hour_stem lived: \"In y"
+    }
+   ]
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Career.heavy.ahead",
+   "kind": "decade",
+   "character": "the Rival (competition, sharing what you have)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Rivalry over shared work drains your energy, and a joint effort takes more from you than it pays. You get through on work that is plainly yours, done where the people who matter can see it.",
+   "gate_problems": [
+    "GOD jiecai · decade_lines.Career.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Family.helping.lived",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Home was warm, full of meals and unhurried evenings with the people you lived with. You were the comfort everyone at home gathered around.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Family.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Family.helping.ahead",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Your household softens around shared meals and slow weekends. You make the home a place of comfort where relatives drop by because it feels good to be there.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Family.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Family.heavy.ahead",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Family",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Indulgence runs the household, with treats, late meals and little order. You get through on the warmth itself, tiring less once the family learns to fend for itself.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Family.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.helping.lived",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Work came easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Career.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.helping.ahead",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "A craft you enjoy is what pays, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-020",
+     "severity": "MINOR",
+     "what": "03_RULINGS says a decade helps when its element is a catalyst and is \"heavy otherwise\". `decadePole` instead returns helping for any element that is not a friction, so on a Balanced chart a neutral Earth decade reads as helping.",
+     "fix": "Owner's choice: amend the rulings text to \"helping unless its element is a friction\" (as coded), or make `decadePole` read a neutral element as heavy. Either way, add a Balanced golden case."
+    }
+   ]
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.heavy.lived",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Comfort dulled your drive, and easy work held you longer than it served you. Well liked and under-stretched, you kept going on a skill you practised for pleasure.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Career.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.heavy.ahead",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Ambition softens, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Career.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.helping.lived",
+   "kind": "decade",
+   "character": "the Virtuoso (a sharp voice, talent that rebels)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Talent made your name, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that.",
+   "gate_problems": [
+    "GOD shangguan · decade_lines.Career.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.helping.ahead",
+   "kind": "decade",
+   "character": "the Virtuoso (a sharp voice, talent that rebels)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Original work brings you recognition, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-020",
+     "severity": "MINOR",
+     "what": "03_RULINGS says a decade helps when its element is a catalyst and is \"heavy otherwise\". `decadePole` instead returns helping for any element that is not a friction, so on a Balanced chart a neutral Earth decade reads as helping.",
+     "fix": "Owner's choice: amend the rulings text to \"helping unless its element is a friction\" (as coded), or make `decadePole` read a neutral element as heavy. Either way, add a Balanced golden case."
+    }
+   ]
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.heavy.lived",
+   "kind": "decade",
+   "character": "the Virtuoso (a sharp voice, talent that rebels)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Clashes with the people in charge ran through your work, because you said aloud what others kept quiet. You lost favour with every blunt word and found the next post on the strength of your skill.",
+   "gate_problems": [
+    "GOD shangguan · decade_lines.Career.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DC-015",
+     "severity": "MINOR",
+     "what": "It repeats the Virtuoso seat beat (\"said out loud what could be better\") and the Virtuoso year line (\"you say out loud this year what colleagues only grumble about\") on seven pages, three times on D094.",
+     "fix": "\"Clashes with the people in charge ran through your work, and every frank remark cost you favour. You found each next post on the strength of your skill rather than on anyone's goodwill.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.heavy.ahead",
+   "kind": "decade",
+   "character": "the Virtuoso (a sharp voice, talent that rebels)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice carries you through.",
+   "gate_problems": [
+    "GOD shangguan · decade_lines.Career.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "CR-035",
+     "severity": "MINOR",
+     "what": "Q11's \"what carries the reader through\" has become a literal verb: \"carry\", \"carried through\" and \"get through on\" close most heavy decades, and a Career page with three heavy decades says it three times.",
+     "fix": "qisha Career.heavy.lived: \"Pressure in your work came without pause, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference.\" zhengguan Career.heavy.lived: \"Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you reached better posts later on the strength of your record.\" shangguan Career.heavy.ahead: \"Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.helping.ahead",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Wealth",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Money comes through openings, an offer or a sale or a well-timed move, more than through regular pay. You take more chances with it than you are used to, and most of them pay.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Wealth.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.helping.lived",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Wealth",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Openings came your way, through a timely move, a chance offer or someone who knew someone. You grew bolder with money that reached you by routes regular pay never took.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Wealth.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.heavy.lived",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Wealth",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Easy money came and went, and each windfall left as fast as it arrived. You chased too many openings at once and held on through the one steady source you kept.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Wealth.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.heavy.ahead",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Wealth",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Chances multiply and spread you thin, with more offers and requests than you can follow. You come through by letting most of them pass and backing the few that already pay.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Wealth.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.helping.ahead",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Your family widens through new relatives, friends who become kin and a door kept open to visitors. You spend more on the people around you than you used to and mind it less than you thought.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Family.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.helping.lived",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Your household opened outward through travel, new relatives and friends who became family. You kept the door wide and gave generously to everyone who came through it.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Family.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DA-12",
+     "severity": "MINOR",
+     "what": "On D183 it repeats the Horizon Early beat above it (\"kept an open door and spent widely on whoever came through it\").",
+     "fix": "\"Your household opened outward through travel, new relatives and friends who became family. You gave generously and made room for every new face at your table.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.heavy.lived",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Family",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Plans and people far from home pulled you away, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Family.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.heavy.ahead",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Family",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Family.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Wealth.helping.ahead",
+   "kind": "decade",
+   "character": "the Steward (careful keeping, earned value)",
+   "domain": "Wealth",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "You turn steady work into something you own, a home or savings or a share in something lasting. You keep more of what you earn than in any decade before.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-010",
+     "severity": "MINOR",
+     "what": "Ranking this decade above every earlier one is a claim the chart cannot know: on D083 and D066 a helping Horizon decade comes just before it. The classics read a decade against the chart, not against other decades (子平真诠 论行运). \"Steady work\" also reads oddly when the decade falls in the reader's sixties or seventies (D121 2071 to 2080, D133, D182, D236).",
+     "fix": "\"You turn steady effort into something you own, a home or savings or a share in something lasting. You keep more of what comes in, and you watch it add up.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Wealth.heavy.ahead",
+   "kind": "decade",
+   "character": "the Steward (careful keeping, earned value)",
+   "domain": "Wealth",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Caution about money tightens, and spending on yourself feels wrong even when you can afford it. Each time you check, you find more put by than you thought and relax a little.",
+   "gate_problems": [
+    "GOD zhengcai · decade_lines.Wealth.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Family.helping.ahead",
+   "kind": "decade",
+   "character": "the Steward (careful keeping, earned value)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Family life settles around the order you keep, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it.",
+   "gate_problems": [
+    "GOD zhengcai · decade_lines.Family.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Career.helping.ahead",
+   "kind": "decade",
+   "character": "the Steward (careful keeping, earned value)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Your work pays properly, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well.",
+   "gate_problems": [
+    "GOD zhengcai · decade_lines.Career.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Career.heavy.ahead",
+   "kind": "decade",
+   "character": "the Steward (careful keeping, earned value)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Routine tightens around your work, and caution keeps you from moves that would pay more. You find a better fit once someone else sees what your reliability is worth.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-019",
+     "severity": "MINOR",
+     "what": "The heavy decade's way through depends on another person noticing. The reader does nothing.",
+     "fix": "\"Routine tightens around your work, and caution keeps you from moves that would pay more. You find a better fit when you take your steadiness to a place that values it.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD qisha · decade_lines.Career.helping.ahead",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "You take on hard assignments and real pressure, and you rise because of them. You come out with more authority than you went in with.",
+   "gate_problems": [
+    "GOD qisha · decade_lines.Career.helping.ahead [decade]: the \"come out of … than you went in\" frame (AU-9)"
+   ],
+   "findings": [
+    {
+     "id": "DC-003",
+     "severity": "MAJOR",
+     "what": "One close frame (\"come out of X more Y than you went in\") carries the General, the Rival, the Twin and the 殺印 pairing, so the units printed together on one page end the same way.",
+     "fix": "**Rule:** add \"come out of / came out of … (more, with, tougher)\" to the R16 page check, at most once a page. **Rewrites:** · sha_yin: \"Underneath, every hard stretch at work ends in a step up for you, and the pattern grows stronger with age.\" · qisha helping ahead: \"You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through.\" · qisha_month_branch lived: \"You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have won more trust with each crisis, until the hardest work reaches you first.\" · its lived_past: \"From your late teens to your mid-thirties you asked for the hard assignment, the failing project or the client nobody else could handle. You won more trust with each crisis, until the hardest work reached you first.\" · qisha_hour_stem lived: \"In y"
+    }
+   ]
+  },
+  {
+   "key": "GOD qisha · decade_lines.Career.heavy.lived",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Pressure in your work came without pause, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer nerve, carried through by the few people who stood by you.",
+   "gate_problems": [
+    "GOD qisha · decade_lines.Career.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "CR-006",
+     "severity": "MINOR",
+     "what": "\"Nerve\" is in 17 Rival units (from the locked deflines outward) and 15 General units, so the two characters read as one quality. 劫财 is daring with what is shared; 七杀 is steadiness under outside pressure (子平真诠 论偏官).",
+     "fix": "Keep \"nerve\" for the Rival, whose deflines are locked. Give the General its own word (\"grit\", \"steadiness\", \"a cool head\") in its 15 units. Worked swaps: CR-014 and CR-035."
+    },
+    {
+     "id": "CR-035",
+     "severity": "MINOR",
+     "what": "Q11's \"what carries the reader through\" has become a literal verb: \"carry\", \"carried through\" and \"get through on\" close most heavy decades, and a Career page with three heavy decades says it three times.",
+     "fix": "qisha Career.heavy.lived: \"Pressure in your work came without pause, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference.\" zhengguan Career.heavy.lived: \"Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you reached better posts later on the strength of your record.\" shangguan Career.heavy.ahead: \"Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD qisha · decade_lines.Career.heavy.ahead",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Demands pile up in your work faster than you can meet them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go.",
+   "gate_problems": [
+    "GOD qisha · decade_lines.Career.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.helping.ahead",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "A proper place in the family comes to you, as the reliable one with a role and a duty. You earn a standing among your relatives that holds for years to come.",
+   "gate_problems": [
+    "GOD zhengguan · decade_lines.Family.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.helping.lived",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Order and good manners shaped your home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them.",
+   "gate_problems": [
+    "GOD zhengguan · decade_lines.Family.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.heavy.lived",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Family",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Family duty weighed on you, with expectations that left you little say in your own life. You did what was asked of you well and came out of it with a respect you had earned.",
+   "gate_problems": [
+    "GOD zhengguan · decade_lines.Family.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.heavy.ahead",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Family",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Obligations at home pile up, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone.",
+   "gate_problems": [
+    "GOD zhengguan · decade_lines.Family.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Career.helping.lived",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well.",
+   "gate_problems": [
+    "GOD zhengguan · decade_lines.Career.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Career.heavy.lived",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you were carried to better posts later by your record.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-035",
+     "severity": "MINOR",
+     "what": "Q11's \"what carries the reader through\" has become a literal verb: \"carry\", \"carried through\" and \"get through on\" close most heavy decades, and a Career page with three heavy decades says it three times.",
+     "fix": "qisha Career.heavy.lived: \"Pressure in your work came without pause, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference.\" zhengguan Career.heavy.lived: \"Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you reached better posts later on the strength of your record.\" shangguan Career.heavy.ahead: \"Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Career.heavy.ahead",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Hierarchy presses on your work, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself.",
+   "gate_problems": [
+    "GOD zhengguan · decade_lines.Career.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Career.heavy.lived",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Study and odd side paths pulled you away from steady work. You learned a great deal that did not pay at the time and got through on the one skill people kept asking you for.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Career.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Career.heavy.ahead",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Career",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Your work wanders between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Career.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Career.helping.ahead",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Career",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Unusual knowledge brings you work, through research, consulting or technical skill. Your name grows inside a small field, where you are the one people ask about what others do not know.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Career.helping.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Family.heavy.ahead",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Family",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Family care comes with conditions, and help arrives with a say in your choices. You hold steady by keeping a way of your own without a quarrel, and the bond survives the distance you need.",
+   "gate_problems": [
+    "GOD zhengyin · decade_lines.Family.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Family.helping.lived",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Family",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Care and support surrounded you, from family who put your needs first and helped without being asked. Feeling protected, you found the nerve to take on more than before.",
+   "gate_problems": [
+    "GOD zhengyin · decade_lines.Family.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DA-23",
+     "severity": "MINOR",
+     "what": "This is one of 11 units that lean on \"without being asked\" or \"before anyone asks\", and on D037, D144, D173, D212 and D239 it is the second or third use on the screen.",
+     "fix": "\"Care and support surrounded you, from family who put your needs first and stepped in at the earliest sign of trouble. Feeling protected, you found the nerve to take on more than before.\""
+    }
+   ]
+  }
+ ]
+}

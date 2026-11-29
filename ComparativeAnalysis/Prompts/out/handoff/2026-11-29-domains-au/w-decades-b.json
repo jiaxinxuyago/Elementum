@@ -1,0 +1,628 @@
+{
+ "writer": "decades-b",
+ "kind": "domains",
+ "lines": [
+  {
+   "key": "GOD bijian · decade_lines.Growth.helping.lived",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Growth",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Your progress came from peers who matched you, people you learned beside rather than beneath. By setting your own standard and meeting it, you built a confidence that held.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Growth.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD bijian · decade_lines.Growth.helping.ahead",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Growth",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Self-reliance starts to pay. You teach yourself what you need, train beside equals who keep your pace, and end up more capable on your own terms.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Growth.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    },
+    {
+     "id": "DD-12",
+     "severity": "MINOR",
+     "what": "Beside the Alchemist decade (\"Private study pays, and the things you taught yourself start to count\") the Twin reads as the Alchemist, with the same act and the same \"pay\" frame, on three pages. On D115 it repeats the Twin beat's \"on your own terms\".",
+     "fix": "\"You get further on your own effort than before. You work out what you need without waiting to be shown, train beside equals who keep your pace, and come out more capable by your own measure.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD bijian · decade_lines.Growth.heavy.ahead",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Growth",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own best so far.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD bijian · decade_lines.Social.helping.lived",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Social",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Your friendships ran between equals, people who matched your pace and asked nothing extra. Level with every friend, you never had to shrink to be liked.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Social.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD bijian · decade_lines.Social.helping.ahead",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Social",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Friendship settles into a circle of equals, people with lives and strength of their own. You trust that small, solid circle more than any crowd.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Social.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD bijian · decade_lines.Social.heavy.ahead",
+   "kind": "decade",
+   "character": "the Twin (self-reliance, equals)",
+   "domain": "Social",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Company that truly matches you is scarce, and crowded groups wear you out quickly. You get through on your own strength, and prize a quiet evening over a full calendar.",
+   "gate_problems": [
+    "GOD bijian · decade_lines.Social.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Social.helping.lived",
+   "kind": "decade",
+   "character": "the Rival (competition, sharing what you have)",
+   "domain": "Social",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Lively company filled your life, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square.",
+   "gate_problems": [
+    "GOD jiecai · decade_lines.Social.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Social.helping.ahead",
+   "kind": "decade",
+   "character": "the Rival (competition, sharing what you have)",
+   "domain": "Social",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Rivalry turns friendly, and the people who compete with you end up on your side. Your friendships stay busy and fair, with every win shared and every loss taken well.",
+   "gate_problems": [
+    "GOD jiecai · decade_lines.Social.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)",
+    "GOD jiecai · decade_lines.Social.helping.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DE-004",
+     "severity": "MINOR",
+     "what": "The reader is never the subject, and the last sentence belongs to \"Your friendships\".",
+     "fix": "\"You turn rivalry into friendship, and the people who compete with you end up on your side. You keep your friendships busy and fair, sharing every win and taking every loss well.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD shishen · decade_lines.Health.helping.lived",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Health",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Your appetite and sleep were good, and ordinary pleasures kept you well. Eating well and moving without strain, you felt at home in your own body.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Health.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Health.heavy.lived",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Health",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Rich food, late nights and easy evenings piled up, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Health.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · decade_lines.Health.heavy.ahead",
+   "kind": "decade",
+   "character": "the Artisan (ease, appetite, making things)",
+   "domain": "Health",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep.",
+   "gate_problems": [
+    "GOD shishen · decade_lines.Health.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)",
+    "GOD shishen · decade_lines.Health.heavy.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Social.heavy.lived",
+   "kind": "decade",
+   "character": "the Virtuoso (a sharp voice, talent that rebels)",
+   "domain": "Social",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence.",
+   "gate_problems": [
+    "GOD shangguan · decade_lines.Social.heavy.lived [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DE-006",
+     "severity": "MINOR",
+     "what": "The last sentence's subject is \"Your people\", not the reader. The image is good, so only the subject needs to change.",
+     "fix": "\"Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. You found your people among the ones who wanted the sharp voice, who laughed where others took offence.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Social.heavy.ahead",
+   "kind": "decade",
+   "character": "the Virtuoso (a sharp voice, talent that rebels)",
+   "domain": "Social",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point.",
+   "gate_problems": [
+    "GOD shangguan · decade_lines.Social.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Mind.heavy.lived",
+   "kind": "decade",
+   "character": "the Virtuoso (a sharp voice, talent that rebels)",
+   "domain": "Mind",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go.",
+   "gate_problems": [
+    "GOD shangguan · decade_lines.Mind.heavy.lived [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD piancai · decade_lines.Social.helping.ahead",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Social",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Social.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Social.helping.lived",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Social",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them.",
+   "gate_problems": [
+    "GOD piancai · decade_lines.Social.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · decade_lines.Social.heavy.ahead",
+   "kind": "decade",
+   "character": "the Horizon (range, side doors, windfalls)",
+   "domain": "Social",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-005",
+     "severity": "MINOR",
+     "what": "What carries the reader through is a passive, single, promised event, and \"worth more\" has nothing to attach to.",
+     "fix": "\"You meet more people than you have time for, and old friends see less of you. You come through by giving your time to the few new contacts who open a real door, and you let the busy evenings go.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD qisha · decade_lines.Growth.helping.lived",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Growth",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Challenges shaped you, and each hard test you passed raised the bar for the next. Facing pressure head on, you built a courage that has stayed with you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD qisha · decade_lines.Growth.heavy.lived",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Growth",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "The tests outran the lessons, with one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected.",
+   "gate_problems": [
+    "GOD qisha · decade_lines.Growth.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD qisha · decade_lines.Growth.heavy.ahead",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Growth",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Setbacks arrive without warning, and you are pushed before you feel ready. You get through on the discipline you already have, coming out tougher in ways that show later.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD qisha · decade_lines.Health.helping.lived",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Health",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Your body answered strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them.",
+   "gate_problems": [
+    "GOD qisha · decade_lines.Health.helping.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD qisha · decade_lines.Health.heavy.lived",
+   "kind": "decade",
+   "character": "the General (pressure that forges, hard tests)",
+   "domain": "Health",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "Strain gathered in your body, and you ran on less rest than you needed. You pushed through on nerve, and learned in the end that stopping takes courage too.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-006",
+     "severity": "MINOR",
+     "what": "\"Nerve\" is in 17 Rival units (from the locked deflines outward) and 15 General units, so the two characters read as one quality. 劫财 is daring with what is shared; 七杀 is steadiness under outside pressure (子平真诠 论偏官).",
+     "fix": "Keep \"nerve\" for the Rival, whose deflines are locked. Give the General its own word (\"grit\", \"steadiness\", \"a cool head\") in its 15 units. Worked swaps: CR-014 and CR-035."
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Social.heavy.ahead",
+   "kind": "decade",
+   "character": "the Magistrate (rules, duty, a role)",
+   "domain": "Social",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Duty presses on your friendships, and social life feels more like obligation than pleasure. Your good name holds, and each promise kept steadies you a little more.",
+   "gate_problems": [
+    "GOD zhengguan · decade_lines.Social.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)",
+    "GOD zhengguan · decade_lines.Social.heavy.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DE-003",
+     "severity": "MINOR",
+     "what": "The reader is never the subject. Duty, social life, the good name and the promise all act instead. It is the current decade on D011 and D039.",
+     "fix": "\"You feel duty pressing on your friendships, and you go out more from obligation than for pleasure. You hold on to your good name, and each promise you keep steadies you a little more.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Mind.heavy.ahead",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Mind",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Your mind turns inward, and long stretches of solitary thought leave work half done. You finish more once a single person understands your odd way of thinking and waits to see the result.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Mind.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Mind.helping.lived",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Mind",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Strange subjects drew you in, and you learned through instinct and odd sources more than set courses. Your thinking grew original, built on hunches that later proved right.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Mind.helping.lived [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Mind.helping.ahead",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Mind",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Your intuition grows keen, and unusual ideas start to find a use. You become the person people bring a puzzle to, for the angle nobody else saw.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Mind.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Growth.heavy.ahead",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Growth",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Solitary searching slows you, with many interests started and few carried through. Your progress stays hidden until one obscure project is finished, and on that day you will see how far you have come.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Growth.heavy.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Growth.helping.lived",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Growth",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Unconventional paths taught you most, a strange course, a self-taught skill or an expert nobody else had heard of. You developed in your own direction, and the difference became your strength.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Growth.helping.ahead",
+   "kind": "decade",
+   "character": "the Alchemist (strange knowledge, private study)",
+   "domain": "Growth",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Private study pays, and the things you taught yourself start to count. Your growth runs in directions nobody planned for you, toward work only you could do.",
+   "gate_problems": [
+    "GOD pianyin · decade_lines.Growth.helping.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Health.heavy.ahead",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Health",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Too much rest dulls you, and sheltered days leave you flat. Your energy returns whenever someone needs looking after, because it gets you up early and moving.",
+   "gate_problems": [
+    "GOD zhengyin · decade_lines.Health.heavy.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)",
+    "GOD zhengyin · decade_lines.Health.heavy.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Health.helping.lived",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Health",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Good care kept you well, with early nights, a steady routine and someone who noticed when you were tired. You recovered quickly from strain and felt safe in your body.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-008",
+     "severity": "MINOR",
+     "what": "In Health, the Steward, Sage, Artisan and Magistrate converge on one list (walks, meals, early nights). On D213, \"early night(s)\" appears in three units for two characters. Each should stay its own force: the Steward budgets energy, the Sage is restored by care, the Artisan by appetite and pleasure, the Magistrate by schedule.",
+     "fix": "`zhengcai_hour_branch · domain_climb.Health.recognition`: \"You keep your energy the way you keep your savings, a little put by each day and none of it spent in one go. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You notice the first sign of tiredness early and stop before the reserve runs down.\" Same principle for the seat health lines."
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Health.helping.ahead",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Health",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Support and good rest restore you, and strain lifts quickly. You sleep soundly, with an energy that holds because you let yourself be looked after.",
+   "gate_problems": [
+    "GOD zhengyin · decade_lines.Health.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.helping.lived",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Mind",
+   "pole": "helping",
+   "tense": "lived",
+   "now": "Steady study suited you, and people who knew more than you gave your learning firm ground. You absorbed knowledge patiently, laying down much of what you know best.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.helping.ahead",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Mind",
+   "pole": "helping",
+   "tense": "ahead",
+   "now": "Learning comes easily, through books, good guides or a course taken at your own pace. Your thinking grows calmer and deeper, until you understand things you once rushed past.",
+   "gate_problems": [
+    "GOD zhengyin · decade_lines.Mind.helping.ahead [decade]: decade sentence 1 without the reader as its subject (AU-5)",
+    "GOD zhengyin · decade_lines.Mind.helping.ahead [decade]: decade sentence 2 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.heavy.lived",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Mind",
+   "pole": "heavy",
+   "tense": "lived",
+   "now": "The shelter of what you already knew held you, and new ideas felt like a threat to it. You read and studied more than you acted, kept going by the depth of what you had learned.",
+   "gate_problems": [
+    "GOD zhengyin · decade_lines.Mind.heavy.lived [decade]: decade sentence 1 without the reader as its subject (AU-5)"
+   ],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.heavy.ahead",
+   "kind": "decade",
+   "character": "the Sage (shelter, learning, being looked after)",
+   "domain": "Mind",
+   "pole": "heavy",
+   "tense": "ahead",
+   "now": "Caution settles over your thinking, and you read about things far more than you try them. You trust your own ideas again once teaching puts them to work in someone else.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-01",
+     "severity": "MAJOR",
+     "what": "The decade lines open on the decade's theme noun. Six of them, and the Virtuoso year line, close on \"your thinking\", \"your mind\", \"your growth\" or \"your progress\", so the reader acts only in a side clause.",
+     "fix": "**Rule:** in `decade_lines.*` and `year_domain.*`, the first sentence and the last each have \"you\" as the subject, directly or after a time phrase. The theme becomes the object or the verb. **Gate:** check the subject of each sentence. The humanized scan's test-1 net (the reader is the subject of at least half the sentences) passed these lines, because \"you\" is a clause subject in half of them. **Evidence:** 17 of 23 decade units on these pages. 100 of 117 decade units across all eight domains (`groups/catalogue-domains-blueprint.md`). The Virtuoso year line on 16 pages. The humanized batch did not reach these lines (it rewrote seat readings and season lines). **Samples:** (1) zhengyin Mind.helping.ahead: \"You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past.\" (2) qisha Growth"
+    }
+   ]
+  }
+ ]
+}

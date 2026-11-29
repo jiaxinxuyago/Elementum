@@ -1,0 +1,1162 @@
+{
+ "writer": "seat-zhengyin",
+ "character": "the Sage (shelter, learning, being looked after)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION zhengyin_day_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You thrive when someone cares for you up close and you trust it. You find shelter in marriage, with a partner steady enough to be your second spine.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · reading",
+   "field": "reading",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You want a home that feels safe before it feels exciting, and you are drawn to partners who are steady more than dazzling. Because being cared for close up settles your sleep and your mood, you do your best everywhere else when home is calm. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you keep a gentle household, and you start returning the care you are given.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your partner is your steady nurturer, someone who cares by being reliable and who calms you the moment they walk in. You come to lean on them heavily. Look after them back on purpose, because people used to receiving forget to give back, and treat your thanks as the rent on your shared home.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let your partner or family take over.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When care at home grows too thick, you feel managed instead of loved. Ask your partner kindly for breathing space, because even a shelter needs windows.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When being cared for gets too comfortable, you stop carrying your share, take your partner’s love as a service and simply assume it will keep coming.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body is a homebody and thrives on home cooking, a shared bed and a peaceful house. Guard that calm, and you will need little else to stay well.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-61",
+     "severity": "MINOR",
+     "what": "It overclaims, and it assumes a shared bed.",
+     "fix": "Your body thrives on home cooking, early nights and a peaceful house. Guard that calm, because your energy comes back fastest at home."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are made to be cared for up close and to trust it. Marriage gives you shelter, with a partner whose steadiness holds you up like a second spine. Your chart is clear here, so choose the one who nurtures you over the one who dazzles you. Then take their care without second-guessing it, which is the whole lesson.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"Marriage\""
+   ],
+   "findings": [
+    {
+     "id": "SB-60",
+     "severity": "MINOR",
+     "what": "It copies the teaser, assumes marriage, and claims a certainty a seat-keyed unit cannot know.",
+     "fix": "You do best with a partner who is steady on the days you are not. You choose the one who nurtures you over the one who dazzles you. The hard part is taking their care without second-guessing it, and learning that is the whole lesson."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You run your household on everyday kindness, with gentleness as the house rule rather than a special occasion. In time your home becomes the place where the whole family comes to recover, and you recover there first. Guard its softness fiercely, because in a hard world a gentle house gives you a real advantage.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengyin_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your health follows the mood of your home, and a peaceful dinner table shows up in how well you sleep and how much energy you have. Keep the peace at home as part of looking after yourself. It does more for you than any supplement you will ever buy.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-025",
+     "severity": "MINOR",
+     "what": "Medical and symptom words in the Health register.",
+     "fix": "S003: \"Book the rest days it will not ask for.\" S052: \"You carry on with your duties and file your body's tiredness under later. Open that file once a season and give it a full day off.\" S042 Health: \"keeping your rest like appointments with yourself\". S070 Health: \"treat both as part of the plan\". S068 Health: \"It does more for you than any plan you will ever make.\" S044 and D056: \"exhaustion\" becomes \"tiredness\"."
+    },
+    {
+     "id": "SB-59",
+     "severity": "MINOR",
+     "what": "A comparison with supplements is a health claim outside wellness words.",
+     "fix": "Your health follows the mood of your home, and a peaceful dinner table shows up in how well you sleep and how much energy you have. Keep the peace at home as part of looking after yourself. It does more for your sleep than any routine you could add."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You lean on quiet backing in later years, goodwill returned like a pension, children who shelter you and easy sleep. You draw on the kindness you bank early.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · reading",
+   "field": "reading",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Accepting help feels strange to you, because for most of your life you have done the looking after. In later life help reaches you anyway, as care from children or younger relatives or someone you trained, and you learn to take it slowly. Your days settle into steady routines of reading, rest and good company, and your mind stays clear on them. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Later on you are looked after by your children, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you let others shelter you too completely, you stop facing the weather and end up protected from life itself.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "As you age you run best on gentleness and rhythm, with soft exercise, regular company and unhurried meals. Keep that rhythm and your energy stays with you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your Late Chapter you draw on quiet backing from your family, with children who look out for you and decades of goodwill coming back as care. You taught them how by your own example. Accept their help when it arrives, because they learned it by watching you, and turning it down undoes the lesson.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-64",
+     "severity": "MINOR",
+     "what": "It re-says the teaser, states children and a past act as fact, and 'they learned it by watching you' says it again.",
+     "fix": "In your Late Chapter your family looks out for you in small, steady ways. You keep wanting to pay each favour back at once. Accept their help when it arrives, because turning it down tells them their care is not wanted."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In later years you get back the kindness you gave early, as easy sleep and as care from people glad to give it. Your health then becomes something you share, in the best sense. Keep up your gentle routines and your gentle company, and treat both as what the doctor ordered.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-025",
+     "severity": "MINOR",
+     "what": "Medical and symptom words in the Health register.",
+     "fix": "S003: \"Book the rest days it will not ask for.\" S052: \"You carry on with your duties and file your body's tiredness under later. Open that file once a season and give it a full day off.\" S042 Health: \"keeping your rest like appointments with yourself\". S070 Health: \"treat both as part of the plan\". S068 Health: \"It does more for you than any plan you will ever make.\" S044 and D056: \"exhaustion\" becomes \"tiredness\"."
+    },
+    {
+     "id": "SB-65",
+     "severity": "MINOR",
+     "what": "A medical idiom in a Health paragraph, after a promise of easy sleep.",
+     "fix": "In later years the kindness you gave comes back as care from people glad to give it, and you sleep more easily for it. Keep up your gentle routines and your gentle company. You stay well on both, and you feel it most on the days you have neither."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-66",
+     "severity": "MINOR",
+     "what": "The fence was never in the garden image, so the reader cannot tell which habit is which.",
+     "fix": "You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking in later years comes from that upkeep. You notice it in the weeks you skip it, when your thoughts go slow and repeat."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Later on you become the elder people consult, keeping your knowledge warm by giving it away. Teach on purpose, because history keeps the protection you give.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · reading",
+   "field": "reading",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone’s. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · relations",
+   "field": "relations",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "In later life you shelter the young, your children, your students and strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Protect them on purpose, because someone once did that for you and it made all the difference.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-63",
+     "severity": "MINOR",
+     "what": "A single past event the chart cannot know, closed on a stock phrase.",
+     "fix": "In later life you shelter the young, your children, your students and strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Protect them on purpose, because sheltering the young keeps your own learning alive."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you teach only out loud, people hear your wisdom but have no record to keep. Write the notes this year, since a shelf of them is your succession plan.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you let yourself become the family archive, people come to you for answers and rarely for a hug.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "In later life your energy comes from being useful and from rest in equal parts. Teach or help in the mornings and nap in the afternoons.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "By your Late Chapter you are the elder your family turns to for advice, keeping what you know warm and giving it away, and your protection reaches your grandchildren. Your children and students carry your teaching further than your name will go. Teach on purpose in these years, because the shelter you build is what lasts.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your grandchildren\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-62",
+     "severity": "MINOR",
+     "what": "It re-says the teaser in nearly its own words, with grandchildren as fact.",
+     "fix": "By your Late Chapter your family turns to you for advice, and your protection reaches the youngest of them. You keep the family’s stories, recipes and rules, and you hand them on without being asked."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your later years you grow by giving your learning a form, in classes, letters and notes that others keep. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inheritance\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind ages like a well-kept library, warm, in order and visited more each year. You stay clear because you keep lending what you know. Stay in circulation by answering questions and returning letters promptly, because a mind people keep consulting stays well preserved.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "In your prime you rise on learning, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)",
+    "POSITION zhengyin_month_branch · teaser and POSITION zhengyin_month_branch · domain_readings.Mind: one claim twice, shared run \"on learning and the deeper\" (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · reading",
+   "field": "reading",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You keep studying long after the people around you have stopped, and what you know sits under everything you do. Because learning is how you feel safe, you prepare thoroughly for every step, and you wait to feel ready before you put yourself forward at work. Your ability has outrun your confidence for years, and the people who taught you saw it before you did. You grow at your own careful pace, and you are usually the last to see how far you have come.",
+   "gate_problems": [
+    "hedge \"usually\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your teachers and your students take turns in your working life, first the mentors who deepened you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. Count both as part of your inheritance.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inheritance\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When study turns into shelter, you use learning as a way to put off the leap. Book that leap with a date on it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When preparation takes over, you make it your profession and stay forever nearly ready.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You thrive on a scholar’s rhythm of reading, walking and steady sleep, and chaos costs you double. Keep your days shaped, and your mind keeps your body well.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You build your working life on learning, and the deeper you study, the steadier you rise. Your name settles on what you know, and it ages the way a good reference outlasts a headline. Publish, apply and teach before you feel ready, because your readiness has trailed your ability by years.",
+   "gate_problems": [
+    "POSITION zhengyin_month_branch · teaser and POSITION zhengyin_month_branch · domain_readings.Mind: one claim twice, shared run \"on learning and the deeper\" (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-028",
+     "severity": "MINOR",
+     "what": "The Mind paragraph is a Career paragraph, and it repeats the teaser almost word for word (\"the deeper your study goes, the steadier your climb … that ages well\").",
+     "fix": "\"You think best once you have studied a subject from the ground up, and a half-learned idea makes you uneasy. Because depth is what makes you feel safe, you read the extra chapter before you speak, and you trust a source more than a hunch. Share what you know before you feel ready, because your readiness has trailed your ability by years.\""
+    },
+    {
+     "id": "SA-034",
+     "severity": "MINOR",
+     "what": "The Mind paragraph reads as Career (rise, name, publish, apply), and it copies the teaser (\"the deeper your study goes, the steadier your climb\").",
+     "fix": "\"You learn by going deep, one subject at a time, and you understand a thing only when you could teach it. You check your thinking against the books before you trust it. You hold back an idea long after it is ready, and you share it once someone asks.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "As your working years go on, you turn what you know into quiet authority, your students into allies and your reading into rank. You rise through depth, not noise. Trust that process, because what you studied out of sight is what gets you promoted in daylight, on its own steady schedule.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You face a gentle risk as you grow, because shelter turns into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You come across at work as credible, someone with real knowledge and a calm manner. You move up on your name and your study, with elders opening the way.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · reading",
+   "field": "reading",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. Your friends come to you with their problems for the same reason. You give a great deal of calm away, and you are rarely the one anyone thinks to look after.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · relations",
+   "field": "relations",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "At work you were helped along by elders who opened doors, mentors who sponsored you and seniors who vouched for you. You are the next link in that line, so sponsor someone before you feel senior enough.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you study steadily but put off claiming it, your credentials sit unfinished. Finish one public qualification this year, because your name grows on paper.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you counsel around the clock, you are the calm for your whole circle and lose your own evenings. Post your hours and keep to them.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your credibility tips into caretaking, you end up trusted by all and looked after by none.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You spend real energy holding the calm for others, and it draws down your reserves. Refill them with time alone and quiet study, your oldest ways to recharge.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At work people find you credible, the colleague with the knowledge and the calm, and you get promoted on your reputation and your study rather than by pushing. Older colleagues open doors for you. Keep learning where people can see it, because each course and each kindness builds the name that drives your pay.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You keep learning and forget to claim it, so claim it. Credentials are the currency you trade in best, and the mint stays open to you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-025",
+     "severity": "MINOR",
+     "what": "Two money images in a row, with credentials as the subject, say nothing the reader could check.",
+     "fix": "\"You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You keep learning and forget to claim it, so claim it. You do best when what you know has a certificate behind it, and you earn the next one easily.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the calm one in every storm. The more senior you get, the bigger that role grows. Set hours for it, because even a counsel table needs a closing time, and you have yet to give yours one.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry real nurture from your first years, a mother’s warmth that took. You trust people by default, and protectors you did not ask for keep turning up.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · reading",
+   "field": "reading",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Someone in your first home gave you decent, patient care, and the ease it gave you became the way you meet the world. Because care reached you early, you trust people first, and you find the protective ones quickly. The same safety made leaving it hard, and you have stayed in comfortable places longer than they helped you grow. You still sleep and eat better after a hard season once you are back with the people who love you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your mother, or whoever mothered you, gave you the care that became your baseline. What runs between you goes deeper than words. Look after that tie while there is time, grieve it fully when it ends, and either way become what it taught you.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"grieve\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-001",
+     "severity": "MAJOR",
+     "what": "The seat readings frame the Late Chapter as an ending, with estates, heirs, wills, succession, \"to the end\", \"last / final\" and grief, plus four Health claims on lifespan. The Domains climb lines for the same seats (DOM-P2) never do this, so the seat card contradicts the page register.",
+     "fix": "**Rule:** a Late Chapter seat unit says what the reader does from 48 on and with whom. Banned: estate, heirs, inheritance as a bequest, legacy, will, succession, \"to the end / the very end\", \"last / final\" for life stages, \"after you are gone\", \"being missed\", grief, and any line on how long the reader lives or how they age. \"Took after\" or \"inherited\" for a family trait stays. Rewrite the 49 units under that rule. Six worked rewrites are in App. A."
+    },
+    {
+     "id": "SA-017",
+     "severity": "MINOR",
+     "what": "The line forecasts the death of the reader's mother, which Q11 forbids on every surface.",
+     "fix": "\"Your mother, or whoever mothered you, gave you the care that became your baseline. What runs between you goes deeper than words. Tend that tie in person, and pass on what it taught you to the people who rely on you.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When the comfort you grew up with holds you too tight, you struggle to step away from it. Leave the nest once a month by choice, and come back proud.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you cling to being held, it turns into being kept, and you give up growing in exchange for feeling safe.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You recover on trust and rest, and you get your strength back faster near people who love you. Rest up in company instead of alone whenever life allows.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You were nurtured for real early on, by a mother’s warmth that sank in or by a caretaker whose steadiness became your own. You trust first because trust proved itself to you early. Guard that habit, because it is rarer than any talent and worth more.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow from safety, so you try hardest from a sheltered place and learn best when you feel held. Build a secure base on purpose before each leap. Needing that base is simply how you are made, and what you build from it succeeds sooner.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your constitution is kind and forgiving, so you bounce back well and age gently. It asks one thing of you, that you accept care instead of only giving it. Each time you are run down, let yourself be looked after, because your body remembers who let it be loved.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · reading",
+   "field": "reading",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Someone with clear principles raised you, and it showed early in your manners and in the way you spoke to adults. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · relations",
+   "field": "relations",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Growing up you were sheltered by someone principled, your mother, a mentor or an elder whose steadiness was the first floor you stood on. Their protection shaped your bearing. Shelter someone the same way, without being asked and without expecting anything back, because that finishes what they started.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you inherited starts working once you ask.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you shelter under others too long, their protection turns into a ceiling and you stop growing. Step out from under it on purpose.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You respond to care the way a garden responds to rain, and you flourish visibly when someone tends you. Accept it, since going it alone is not your job here.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grew up under the shelter of a principled person, and people still see it in how you carry yourself. That early protection gave you a baseline of trust that most people have to build for themselves, and your family stays your first idea of safety. Pay the shelter forward to someone else, because it was meant to travel.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You inherited learning, with credentials, teachers and timely knowledge arriving just before you needed it. You were raised expecting to be taught, and your mind has kept that posture. Stay a student in every decade, because that inheritance pays out only while you are enrolled.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  }
+ ]
+}

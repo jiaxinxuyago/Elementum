@@ -1,0 +1,885 @@
+{
+ "writer": "beats-b",
+ "kind": "domains",
+ "lines": [
+  {
+   "key": "POSITION bijian_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "bijian_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself.",
+   "now": "Your longest relationships so far have been with people who needed no rescuing, and the partners who leaned on you faded within a season. What you have built from them is a way of loving side by side, with neither of you walking behind.",
+   "gate_problems": [
+    "POSITION bijian_day_branch · domain_climb.Love.lived [lived]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "bijian_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself.",
+   "now": "From your mid-thirties to your late forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind.",
+   "gate_problems": [
+    "POSITION bijian_day_branch · domain_climb.Love.lived_past [lived_past]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_climb.Social.ahead",
+   "kind": "ahead",
+   "seat": "bijian_day_branch",
+   "domain": "Social",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
+   "now": "From your mid-thirties your circle narrows to a few people who meet you and a partner as equals and run lives of their own. By your forties you see fewer people than ever and trust each of them more.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-002",
+     "severity": "MAJOR",
+     "what": "Three Day Gate units state that a partner and a shared home exist, or will exist, for every reader from thirty-five. R12 keeps that out of the Love ahead beats. 子平真诠 · 论妻子 (and 渊海子平, 日支为妻宫) read the Day branch for the kind of bond, together with the spouse star and the decades, so the palace alone does not settle whether a bond exists.",
+     "fix": "**Rule:** outside Love, a Day Gate unit names a partner only as a kind of bond, seen through what the reader does, and never states that a partner or a shared home exists. This extends R12 to every domain's Day Gate units. **Rewrites:** gap.day: \"From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings.\" Twin ahead: \"From your mid-thirties you narrow your circle to a few equals, people who run lives of their own and respect the life you have built. By your forties you see fewer people than ever and trust each of them more.\" Horizon ahead: \"From your mid-thirties you widen your circle through the person closest to you, through their friends and their family and their work. In your forties you know more people through that bond than through your own friends.\" **Evidence:** 3 units, 10 of 33 pages. The seat reading `POSITION pian"
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_climb.Social.lived_past",
+   "kind": "lived_past",
+   "seat": "bijian_day_branch",
+   "domain": "Social",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
+   "now": "From your mid-thirties to your late forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction.",
+   "gate_problems": [
+    "POSITION bijian_day_branch · domain_climb.Social.lived_past [lived_past]: retells How you are (closest, people, even); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "jiecai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
+   "now": "Each relationship of yours so far has pooled what you both had and turned into a race over who put in more. Your eye for an uneven split has sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
+   "gate_problems": [
+    "POSITION jiecai_day_branch · domain_climb.Love.lived [lived]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_climb.Love.ahead",
+   "kind": "ahead",
+   "seat": "jiecai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
+   "now": "Your mid-thirties turn love into a team of two, with money and plans divided fairly and every win counted as joint. In these years you stop racing a partner and start racing beside one.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-022",
+     "severity": "MINOR",
+     "what": "The time phrase is the subject, which is the chapter-as-subject trap in the checklist.",
+     "fix": "\"From your mid-thirties you turn love into a team of two, with money and plans divided fairly and every win counted as joint. In these years you stop racing a partner and start racing beside one.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "jiecai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
+   "now": "From your mid-thirties to your late forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
+   "gate_problems": [
+    "POSITION jiecai_day_branch · domain_climb.Love.lived_past [lived_past]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "jiecai_day_branch",
+   "domain": "Wealth",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
+   "now": "Each home you have shared so far has run a quiet contest over money, over who earned more and who spent it faster. Your money has swung between generous seasons and tight ones, because you won those contests by giving more than your share.",
+   "gate_problems": [
+    "POSITION jiecai_day_branch · domain_climb.Wealth.lived [lived]: retells How you are (shared, money, share); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_climb.Wealth.ahead",
+   "kind": "ahead",
+   "seat": "jiecai_day_branch",
+   "domain": "Wealth",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
+   "now": "From your mid-thirties money and love run together in your household, and you and a partner race each other to bring more in. You earn well from the contest, and the quarrels ease once the two of you agree on the split.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-008",
+     "severity": "MINOR",
+     "what": "The Rival divides and contests money. It does not make it (渊海子平 and 三命通会: 劫财 dissipates and robs wealth). The same seat's Love ahead beat on this chart says the reverse: \"In these years you stop racing a partner and start racing beside one\".",
+     "fix": "\"From your mid-thirties money and love run together in your household, and you and a partner both keep count of who brings more in. You quarrel most over the split, and the quarrels ease once each of you holds a share of your own.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_climb.Wealth.lived_past",
+   "kind": "lived_past",
+   "seat": "jiecai_day_branch",
+   "domain": "Wealth",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
+   "now": "From your mid-thirties to your late forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share.",
+   "gate_problems": [
+    "POSITION jiecai_day_branch · domain_climb.Wealth.lived_past [lived_past]: retells How you are (shared, money, share); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DB-001",
+     "severity": "MAJOR",
+     "what": "Each Home Chapter past beat is the under-48 \"so far\" text with \"In your late thirties and forties\" put in front of it. So every one of them tells a reader over 48 that ages 35 to 47 held a series of partners, and the end of some of those bonds. The chart cannot know this, and any reader who spent those years with one partner reads it as divorce. Sources: 三命通会 and 渊海子平 read the day branch as one spouse palace, and they read more than one marriage only from named signs (比劫 crowding the palace, the day branch clashed or punished), never by default.",
+     "fix": "**Rule:** a Day Gate lived_past beat names \"a partner\" (singular, Q10) or love itself. It describes how the reader loved in those years and what that built. It claims no number of partners and no ending. **Gate check:** no plural \"partners\", \"relationships\" or \"homes\", and no \"the others\", \"afterwards\", \"faded\", \"broke\" or \"stayed longest\" in a Day Gate lived_past unit. **Rebuild:** 11 units. Sample (bijian): \"In your late thirties and forties you loved as an equal, with your own friends, money and plans kept beside a partner's. From those years you built a way of loving side by side, with neither of you walking behind.\" Sample (pianyin): \"In your late thirties and forties you kept your private hours inside love, and you came closest to a partner who let them be. From those years you learned to say that your quiet was thinking and not distance.\" **Review too:** the ten \"so far\" Love.live"
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Love.recognition",
+   "kind": "recognition",
+   "seat": "piancai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
+   "now": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-016",
+     "severity": "MINOR",
+     "what": "The last clause's subject is \"anyone\", and the reader is its object.",
+     "fix": "\"In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. You want someone who brings the world home, and you grow restless with anyone who shuts it out.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Love.ahead",
+   "kind": "ahead",
+   "seat": "piancai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
+   "now": "From your mid-thirties love and money start to move together. You choose a partner in these years who brings an opening into your life, and the bond holds for as long as the two of you keep heading somewhere new.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-025",
+     "severity": "MINOR",
+     "what": "The beat forecasts an event (choosing a partner) and hints at an ending with nothing to carry the reader through it.",
+     "fix": "\"From your mid-thirties love and money start to move together. You are drawn in these years to a partner who brings an opening into your life, and you stay close while the two of you keep heading somewhere new.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "piancai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
+   "now": "From your mid-thirties to your late forties the partners you chose each came with a world attached, a circle of friends, a plan to move or a family that took you in. With each, you stayed a little longer for the life around them than for the person.",
+   "gate_problems": [
+    "POSITION piancai_day_branch · domain_climb.Love.lived_past [lived_past]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Social.ahead",
+   "kind": "ahead",
+   "seat": "piancai_day_branch",
+   "domain": "Social",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You collect friends who are going somewhere, the ones with a trip planned and a contact for everything. Because range is what draws you, you lose touch with friends whose lives stay small, and you feel guilty about it only later. You know a great many people, and you let only a few of them close.",
+   "now": "Your circle widens from your mid-thirties through a partner's world, through their friends and their family and their work. In your forties you know more people through a partner's side than through your own.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-002",
+     "severity": "MAJOR",
+     "what": "Three Day Gate units state that a partner and a shared home exist, or will exist, for every reader from thirty-five. R12 keeps that out of the Love ahead beats. 子平真诠 · 论妻子 (and 渊海子平, 日支为妻宫) read the Day branch for the kind of bond, together with the spouse star and the decades, so the palace alone does not settle whether a bond exists.",
+     "fix": "**Rule:** outside Love, a Day Gate unit names a partner only as a kind of bond, seen through what the reader does, and never states that a partner or a shared home exists. This extends R12 to every domain's Day Gate units. **Rewrites:** gap.day: \"From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings.\" Twin ahead: \"From your mid-thirties you narrow your circle to a few equals, people who run lives of their own and respect the life you have built. By your forties you see fewer people than ever and trust each of them more.\" Horizon ahead: \"From your mid-thirties you widen your circle through the person closest to you, through their friends and their family and their work. In your forties you know more people through that bond than through your own friends.\" **Evidence:** 3 units, 10 of 33 pages. The seat reading `POSITION pian"
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Social.lived_past",
+   "kind": "lived_past",
+   "seat": "piancai_day_branch",
+   "domain": "Social",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You collect friends who are going somewhere, the ones with a trip planned and a contact for everything. Because range is what draws you, you lose touch with friends whose lives stay small, and you feel guilty about it only later. You know a great many people, and you let only a few of them close.",
+   "now": "From your mid-thirties to your late forties most of your friendships began as an invitation into someone else's circle, on a trip or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-011",
+     "severity": "MINOR",
+     "what": "On D229 it repeats the Horizon Month beat just above it (\"many of your friendships began … a trip\"), and the subject is the friendships, not the reader.",
+     "fix": "\"In your late thirties and forties you made most of your new friends through an invitation into someone else's circle, on a holiday or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Wealth.recognition",
+   "kind": "recognition",
+   "seat": "piancai_day_branch",
+   "domain": "Wealth",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
+   "now": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-007",
+     "severity": "MINOR",
+     "what": "The Day Gate holds the self, a partner and the home. These beats route this seat's money through a friend, who belongs to the Twin and the Rival and to Social (三命通会 论六亲: the day branch is the partner, and 比劫 are brothers and friends). The same seat's ahead beat and seat card rightly name a partner, and \"tip\" appears three times on D185.",
+     "fix": "Recognition: \"You find money through the people closest to you, in a partner's contact or a side venture started at home. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.\" Lived: \"Your best money moments so far came through someone close, an opening from a partner's side or a plan shared at home. You lost money the same way, on ventures you joined on trust, and you still say yes to the next one.\" lived_past: \"In your late thirties and forties your best money came through someone close, an opening from a partner's side or a plan shared at home. You lost money the same way, on ventures you joined on trust, and you kept saying yes to the next one.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "piancai_day_branch",
+   "domain": "Wealth",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
+   "now": "Your best money moments so far came through someone else, a tip or a job offer or a deal brought to you by a friend. You lost money the same way, on ventures you joined on trust, yet the net of people who bring you chances has only widened.",
+   "gate_problems": [
+    "POSITION piancai_day_branch · domain_climb.Wealth.lived [lived]: retells How you are (money, through, someone, tip, friend, trust, people); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Wealth.ahead",
+   "kind": "ahead",
+   "seat": "piancai_day_branch",
+   "domain": "Wealth",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
+   "now": "From your mid-thirties your income starts to rise through the life you share with a partner, through a joint venture, a move or an opening from their side. You will earn more in these years than in all the years before, and you see the part with no clear owner slip away.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-020",
+     "severity": "MINOR",
+     "what": "One line forecasts a sum comparison, the other a partnering event. Both are claims the chart cannot know, against DOM-P2's \"what the reader does, not an event\".",
+     "fix": "Wealth.ahead: \"From your mid-thirties more of your income comes through the people closest to you, a joint venture, a move or an opening from a partner's side. You keep the money that has a clear owner and watch the part with no owner slip away.\" Love.ahead: \"From your mid-thirties love and money start to move together for you. The partner who suits you in these years brings an opening into your life, and the bond holds for as long as the two of you keep heading somewhere new.\""
+    },
+    {
+     "id": "DB-009",
+     "severity": "MINOR",
+     "what": "The beat promises a size of income, a claim the chart cannot know. It forecasts an event rather than what the reader does, and the tense slips from \"will earn\" to \"see\". The Horizon is money that comes and goes (渊海子平 论偏财), not a promise of peak earnings.",
+     "fix": "\"From your mid-thirties your income starts to rise through the life you share with a partner, through a joint venture, a move or an opening from their side. In these years you put more of your money into shared plans, and you watch the part with no clear owner slip away.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Wealth.lived_past",
+   "kind": "lived_past",
+   "seat": "piancai_day_branch",
+   "domain": "Wealth",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
+   "now": "From your mid-thirties to your late forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought chances only widened.",
+   "gate_problems": [
+    "POSITION piancai_day_branch · domain_climb.Wealth.lived_past [lived_past]: retells How you are (money, through, someone, tip, friend, trust, people); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_day_branch · domain_climb.Love.recognition",
+   "kind": "recognition",
+   "seat": "pianyin_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
+   "now": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-018",
+     "severity": "MINOR",
+     "what": "\"Your love\" is the subject of the close.",
+     "fix": "\"You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. You keep loving the one who waits for you to come back.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "pianyin_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
+   "now": "The people you have loved so far have fallen into two kinds, those who let your private hours be and those who took your silences personally. You have stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance.",
+   "gate_problems": [
+    "POSITION pianyin_day_branch · domain_climb.Love.lived [lived]: retells How you are (private, hours, quiet); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "pianyin_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
+   "now": "From your mid-thirties to your late forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance.",
+   "gate_problems": [
+    "POSITION pianyin_day_branch · domain_climb.Love.lived_past [lived_past]: retells How you are (private, hours, quiet); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Love.recognition",
+   "kind": "recognition",
+   "seat": "qisha_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. Your kind of partner has the nerve to stand beside you when it counts.",
+   "now": "You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. Your kind of partner has the nerve to stand beside you when it counts.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-017",
+     "severity": "MINOR",
+     "what": "The close is about the partner, not the reader.",
+     "fix": "\"You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. You feel safest with a partner who has the nerve to stand beside you when it counts.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "qisha_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. Your kind of partner has the nerve to stand beside you when it counts.",
+   "now": "Your relationships so far have been tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you have learned to tell a bond that bends under pressure from one that breaks.",
+   "gate_problems": [
+    "POSITION qisha_day_branch · domain_climb.Love.lived [lived]: retells How you are (hard, bond, pressure); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "qisha_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. Your kind of partner has the nerve to stand beside you when it counts.",
+   "now": "From your mid-thirties to your late forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke.",
+   "gate_problems": [
+    "POSITION qisha_day_branch · domain_climb.Love.lived_past [lived_past]: retells How you are (hard, bond, pressure); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "qisha_day_branch",
+   "domain": "Health",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over.",
+   "now": "Your strongest stretches so far have been the hard ones, when home and work both tested you and you held up on nerve and short sleep. You have come out of each test tougher and with a clear sense of how much you can carry.",
+   "gate_problems": [
+    "POSITION qisha_day_branch · domain_climb.Health.lived [lived]: retells How you are (hard, home, work, sleep); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Health.ahead",
+   "kind": "ahead",
+   "seat": "qisha_day_branch",
+   "domain": "Health",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over.",
+   "now": "From your mid-thirties a partner who pushes as hard as you do keeps you fit, and a house full of fights wears you out. You are at your strongest in these years whenever the two of you pull in the same direction.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-010",
+     "severity": "MINOR",
+     "what": "It states as fact a partner the reader lives with, and a household of fights, from 35 on. The Day branch reads the kind of bond (三命通会: 日支 as the partner's seat), not that one is present. That is why R12 keeps Love's ahead beats to the kind of bond.",
+     "fix": "\"From your mid-thirties you stay fittest beside someone whose drive matches yours, and a long quarrel close to home wears you out faster than any workload. You are at your strongest in these years when the person closest to you pulls in your direction.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Health.lived_past",
+   "kind": "lived_past",
+   "seat": "qisha_day_branch",
+   "domain": "Health",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over.",
+   "now": "From your mid-thirties to your late forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry.",
+   "gate_problems": [
+    "POSITION qisha_day_branch · domain_climb.Health.lived_past [lived_past]: retells How you are (hard, home, work, sleep); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "shangguan_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half.",
+   "now": "The partners you have chosen so far were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You have come out of them knowing which of your true words a partner can take.",
+   "gate_problems": [
+    "POSITION shangguan_day_branch · domain_climb.Love.lived [lived]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "shangguan_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half.",
+   "now": "From your mid-thirties to your late forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take.",
+   "gate_problems": [
+    "POSITION shangguan_day_branch · domain_climb.Love.lived_past [lived_past]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "shangguan_day_branch",
+   "domain": "Mind",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You think best out loud, with one person close enough to hear the rough version and sharp enough to push back. Because your ideas only feel real once they have been tested on someone, an evening of silence at home leaves you restless. You give a partner your best ideas first and your harshest opinions with them.",
+   "now": "Your best thinking so far has been done in argument, in late talks at home where every point you made was questioned. You have changed your mind only for a partner who argued better, and those talks have given you the sharpest voice in any group.",
+   "gate_problems": [
+    "POSITION shangguan_day_branch · domain_climb.Mind.lived [lived]: retells How you are (best, home, partner); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_climb.Mind.lived_past",
+   "kind": "lived_past",
+   "seat": "shangguan_day_branch",
+   "domain": "Mind",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You think best out loud, with one person close enough to hear the rough version and sharp enough to push back. Because your ideas only feel real once they have been tested on someone, an evening of silence at home leaves you restless. You give a partner your best ideas first and your harshest opinions with them.",
+   "now": "From your mid-thirties to your late forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group.",
+   "gate_problems": [
+    "POSITION shangguan_day_branch · domain_climb.Mind.lived_past [lived_past]: retells How you are (best, home, partner); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "shishen_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
+   "now": "The relationships that have lasted for you were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You have learned from the others, who ate your cooking and gave little back, that ease has to run both ways.",
+   "gate_problems": [
+    "POSITION shishen_day_branch · domain_climb.Love.lived [lived]: states \"partners\" as the reader's fact (AU-3)",
+    "POSITION shishen_day_branch · domain_climb.Love.lived [lived]: retells How you are (evening, meal, back); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Love.ahead",
+   "kind": "ahead",
+   "seat": "shishen_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
+   "now": "Past your mid-thirties love settles into an easy rhythm with a partner who makes ordinary days pleasant. Your gift for ease comes back to you in these years, as a meal cooked for you or an evening planned around your rest.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-026",
+     "severity": "MINOR",
+     "what": "The reader only receives, and no sentence has the reader as the doer. The opener also drifts from the ruled \"From your mid-thirties\".",
+     "fix": "\"From your mid-thirties you settle into an easy rhythm with a partner who makes ordinary days pleasant. In these years you let the ease come back to you, a meal cooked for you or an evening planned around your rest.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "shishen_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
+   "now": "From your mid-thirties to your late forties your lasting relationships were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You learned from the others, who ate your cooking and gave little back, that ease had to run both ways.",
+   "gate_problems": [
+    "POSITION shishen_day_branch · domain_climb.Love.lived_past [lived_past]: states \"partners\" as the reader's fact (AU-3)",
+    "POSITION shishen_day_branch · domain_climb.Love.lived_past [lived_past]: retells How you are (evening, meal, back); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "shishen_day_branch",
+   "domain": "Health",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "Your health runs on appetite and ease, and you are at your best in the seasons when meals at home are long and evenings are slow. Because pleasure is how your body recovers, a tense month with a partner shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
+   "now": "So far your energy has risen in the years your household ate well together and dipped in the years everyone ate on the run. You have come back to yourself each time through a slow week of home cooking and rest.",
+   "gate_problems": [
+    "POSITION shishen_day_branch · domain_climb.Health.lived [lived]: retells How you are (through, slow, home); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DC-004",
+     "severity": "MAJOR",
+     "what": "On Health, the lead seat's lived beat repeats the recognition's dip-and-recovery loop. R10 asks it to say what that gate's years built, so the page says one thing twice.",
+     "fix": "**Rule for Health:** How you are owns the loop (what drains you, what restores you). The lived beat names what the gate's years left: a habit kept, a reserve, a lesson, a change. **Page check:** a seat's recognition and its lived beat share no two of meal, sleep, rest, night and care. **Scope:** rewrite 6 keys (9 versions). **Sample** (shishen_month_branch lived): \"Since your late teens you have built a routine around your work, the meal you never skip and the early night before a big day. You have leaned on that routine through busy months more than on willpower.\" **Sample** (qisha_hour_branch lived): \"In your Late Chapter your body has answered every hard test you set it, and your strength has come back with each new round of training. You have learned to plan your rest days the way you once planned your hardest ones.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Health.ahead",
+   "kind": "ahead",
+   "seat": "shishen_day_branch",
+   "domain": "Health",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "Your health runs on appetite and ease, and you are at your best in the seasons when meals at home are long and evenings are slow. Because pleasure is how your body recovers, a tense month with a partner shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
+   "now": "From your mid-thirties your health settles around the table you share with a partner, around food you make and evenings with nothing planned. You stay well in the fullest of these years because you take the time to enjoy them.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-011",
+     "severity": "MINOR",
+     "what": "It states a table shared with a partner as fact.",
+     "fix": "\"From your mid-thirties your health settles around a shared table, with food you make and evenings with nothing planned. You stay well in the fullest of these years because you take the time to enjoy them.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_climb.Health.lived_past",
+   "kind": "lived_past",
+   "seat": "shishen_day_branch",
+   "domain": "Health",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "Your health runs on appetite and ease, and you are at your best in the seasons when meals at home are long and evenings are slow. Because pleasure is how your body recovers, a tense month with a partner shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
+   "now": "From your mid-thirties to your late forties your energy rose in the years your household ate well together and dipped in the years everyone ate on the run. You came back to yourself each time through a slow week of home cooking and rest.",
+   "gate_problems": [
+    "POSITION shishen_day_branch · domain_climb.Health.lived_past [lived_past]: retells How you are (through, slow, home); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "zhengcai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Because steady provision is how you feel secure, you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening.",
+   "now": "The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well with each of them that you noticed the quiet in the romance only afterwards.",
+   "gate_problems": [
+    "POSITION zhengcai_day_branch · domain_climb.Love.lived [lived]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_climb.Love.ahead",
+   "kind": "ahead",
+   "seat": "zhengcai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Because steady provision is how you feel secure, you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening.",
+   "now": "From your mid-thirties you make love the steadiest part of your life, a partnership built on joint accounts and savings set aside for you both. You keep your warmest years by giving romance its place beside the upkeep.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-024",
+     "severity": "MINOR",
+     "what": "Joint accounts state a shared household as fact (R12 reads the Home Chapter this way).",
+     "fix": "\"From your mid-thirties you make love the steadiest part of your life, a partnership you look after as carefully as your savings. You keep your warmest years by giving romance its place beside the upkeep.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengcai_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Because steady provision is how you feel secure, you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening.",
+   "now": "From your mid-thirties to your late forties the partners who lasted cared about upkeep and careful money as much as you did. You kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards.",
+   "gate_problems": [
+    "POSITION zhengcai_day_branch · domain_climb.Love.lived_past [lived_past]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengcai_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. You rarely tell your family how much you do, and they feel safe without knowing it.",
+   "now": "In every home you have shared, you have been the one who knows where the spare keys and the papers are. Your careful keeping has carried relatives through lean weeks, with something always put by for whoever needed it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-032",
+     "severity": "MINOR",
+     "what": "In four unreached units the reader is not the subject of the last sentence.",
+     "fix": "Change the last sentence only. bijian: \"You stay quieter with them than they want, and you mean the quiet as a kindness.\" · shangguan: \"You win the meeting with your sharpest ideas, and you go only as far as the work you finish.\" · pianyin: \"You earn a name that travels further than your rank, and it travels slowly.\" · zhengcai: \"You have carried relatives through lean weeks with your careful keeping, and you have always had something put by for whoever needed it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_climb.Family.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengcai_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. You rarely tell your family how much you do, and they feel safe without knowing it.",
+   "now": "From your mid-thirties to your late forties you were the one in every shared home who knew where the spare keys and the papers were. Your careful keeping carried relatives through lean weeks, with something always put by for whoever needed it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-10",
+     "severity": "MINOR",
+     "what": "\"Every shared home\" asserts several shared homes the chart cannot know, and the close's subject is \"Your careful keeping\", not the reader.",
+     "fix": "\"From your mid-thirties through your forties you were the one at home who knew where the spare keys and the papers were. You carried relatives through lean weeks on your careful keeping, with something always put by for whoever needed it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Love.recognition",
+   "kind": "recognition",
+   "seat": "zhengguan_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You are drawn to partners with clear values, people who keep their word and expect you to keep yours. Because reliability is what love means to you, you trust slowly and commit fully, and you find casual romance empty. You want a partner you can count on for life and give the same in return.",
+   "now": "You are drawn to partners with clear values, people who keep their word and expect you to keep yours. Because reliability is what love means to you, you trust slowly and commit fully, and you find casual romance empty. You want a partner you can count on for life and give the same in return.",
+   "gate_problems": [
+    "POSITION zhengguan_day_branch · domain_climb.Love.recognition [recognition]: states \"partners\" as the reader's fact (AU-3)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Love.ahead",
+   "kind": "ahead",
+   "seat": "zhengguan_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You are drawn to partners with clear values, people who keep their word and expect you to keep yours. Because reliability is what love means to you, you trust slowly and commit fully, and you find casual romance empty. You want a partner you can count on for life and give the same in return.",
+   "now": "Love settles into something formal and lasting from your mid-thirties, a public commitment and a shared name for what you are. In the small rituals you keep together, you find the warmth that duty alone never gave you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-023",
+     "severity": "MINOR",
+     "what": "The beat states a formal union as coming fact, an event rather than the kind of bond, against R12. \"Love\" is the subject.",
+     "fix": "\"From your mid-thirties you want love that is formal and lasting, a commitment other people can see and a name for what the two of you are. You find its warmth in the small rituals you keep together, more than in the duty itself.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengguan_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
+   "now": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it.",
+   "gate_problems": [
+    "POSITION zhengguan_day_branch · domain_climb.Family.lived [lived]: retells How you are (family, order, duties); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Family.ahead",
+   "kind": "ahead",
+   "seat": "zhengguan_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
+   "now": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-09",
+     "severity": "MINOR",
+     "what": "The beat adds warmth where the seat card says it fades (\"the warmth goes quiet before you notice\"), and its \"speak for your household, the one who signs\" repeats the Magistrate year line on the same page (\"the paperwork and signatures to speaking for the household\").",
+     "fix": "\"From your mid-thirties you answer for your household, the one who decides and keeps the family's word. You hold its order so firmly in these years that the warmth goes quiet before you notice, and you learn to bring it back on purpose.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Family.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengguan_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
+   "now": "From your mid-thirties to your late forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it.",
+   "gate_problems": [
+    "POSITION zhengguan_day_branch · domain_climb.Family.lived_past [lived_past]: retells How you are (family, order, duties); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Love.lived",
+   "kind": "lived",
+   "seat": "zhengyin_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You fall for steadiness, the partner who turns up on time and stays calm when you are not. Because being looked after is how you know you are loved, you relax completely with the right person, and you take their care as a given. You are slow to notice how much they carry, and slower to thank them.",
+   "now": "The partners who have mattered most to you so far were the ones who looked after you, practically and without fuss. You have handed whole parts of your life to their care, and found afterwards that you had forgotten how to run them yourself.",
+   "gate_problems": [
+    "POSITION zhengyin_day_branch · domain_climb.Love.lived [lived]: states \"partners\" as the reader's fact (AU-3)",
+    "POSITION zhengyin_day_branch · domain_climb.Love.lived [lived]: retells How you are (looked, their, care, them); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Love.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengyin_day_branch",
+   "domain": "Love",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You fall for steadiness, the partner who turns up on time and stays calm when you are not. Because being looked after is how you know you are loved, you relax completely with the right person, and you take their care as a given. You are slow to notice how much they carry, and slower to thank them.",
+   "now": "From your mid-thirties to your late forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself.",
+   "gate_problems": [
+    "POSITION zhengyin_day_branch · domain_climb.Love.lived_past [lived_past]: states \"partners\" as the reader's fact (AU-3)",
+    "POSITION zhengyin_day_branch · domain_climb.Love.lived_past [lived_past]: retells How you are (looked, their, care, them); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengyin_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
+   "now": "Your home so far has been the calm house in your family, where people come to be looked after when things go wrong elsewhere. You have kept its peace with steady care and with the things you chose not to say.",
+   "gate_problems": [
+    "POSITION zhengyin_day_branch · domain_climb.Family.lived [lived]: retells How you are (home, calm, house, looked, care); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Family.ahead",
+   "kind": "ahead",
+   "seat": "zhengyin_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
+   "now": "From your mid-thirties the shelter you give starts to work both ways, and a partner looks after you as closely as you look after them. You hold the household together in these years, and you speak up more than you used to.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-07",
+     "severity": "MINOR",
+     "what": "The ahead beat runs opposite to the seat card beside it (\"you start returning the care you are given\"), and the recognition's cost is a carer's self-neglect where the Sage's is being sheltered and staying safe.",
+     "fix": "Ahead: \"From your mid-thirties the care you have been given starts to work both ways, and you look after a partner as closely as they look after you. You hold the household together in these years, and you speak up more than you used to.\" Recognition: \"You make your household gentle, with voices kept low and nobody left out. Because being looked after is what steadies you, you protect the calm at home before anything else, and some arguments get smoothed over without ever being settled. You meet the rest of your life from the safety of home, and you guard it from whatever would shake it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Family.lived_past",
+   "kind": "lived_past",
+   "seat": "zhengyin_day_branch",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
+   "now": "From your mid-thirties to your late forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say.",
+   "gate_problems": [
+    "POSITION zhengyin_day_branch · domain_climb.Family.lived_past [lived_past]: retells How you are (home, calm, house, looked, care); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Health.ahead",
+   "kind": "ahead",
+   "seat": "zhengyin_day_branch",
+   "domain": "Health",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "how_you_are": "You sleep well and eat well when someone at home takes care of you, and both slip in the weeks you are left to cope alone. Because being cared for is how your body settles, you get over a hard stretch fastest with a partner close by. You are strongest in the seasons you feel most looked after.",
+   "now": "From your mid-thirties the care at home runs both ways, and looking after a partner steadies you as surely as being looked after. You feel better in your forties than you have in years, held up by the support you give as much as the support you get.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-012",
+     "severity": "MINOR",
+     "what": "It states a shared home and a partner as fact.",
+     "fix": "\"From your mid-thirties the care in your closest bond runs both ways, and looking after someone steadies you as surely as being looked after. You feel better in your forties than you have in years, held up by the support you give as much as the support you get.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Family.day",
+   "kind": "gap",
+   "domain": "Family",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "now": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the habits of your earlier years into each new decade.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-03",
+     "severity": "MINOR",
+     "what": "The gap row states a partner as fact for a reader whose Home Chapter holds no Family seat, which the chart cannot know (the reasoning behind R12, applied to Family).",
+     "fix": "\"From your mid-thirties you run family life on the habits your earlier years built, and you bring them into whatever home you make.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Career.day",
+   "kind": "gap",
+   "domain": "Career",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "now": "From your mid-thirties you fit work around the home and the life you have chosen, while each decade decides how far your career climbs.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-008",
+     "severity": "MINOR",
+     "what": "It repeats the NOTE below it (\"your decades set its course from here\") and hands the reader's career to the calendar.",
+     "fix": "\"From your mid-thirties you fit work around your home and the life you have chosen, and you set your ambitions at work to match.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Social.day",
+   "kind": "gap",
+   "domain": "Social",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "now": "From your mid-thirties you meet your circle by plan more than by chance, as home and a partner fill your evenings and each decade brings its own faces.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-002",
+     "severity": "MAJOR",
+     "what": "Three Day Gate units state that a partner and a shared home exist, or will exist, for every reader from thirty-five. R12 keeps that out of the Love ahead beats. 子平真诠 · 论妻子 (and 渊海子平, 日支为妻宫) read the Day branch for the kind of bond, together with the spouse star and the decades, so the palace alone does not settle whether a bond exists.",
+     "fix": "**Rule:** outside Love, a Day Gate unit names a partner only as a kind of bond, seen through what the reader does, and never states that a partner or a shared home exists. This extends R12 to every domain's Day Gate units. **Rewrites:** gap.day: \"From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings.\" Twin ahead: \"From your mid-thirties you narrow your circle to a few equals, people who run lives of their own and respect the life you have built. By your forties you see fewer people than ever and trust each of them more.\" Horizon ahead: \"From your mid-thirties you widen your circle through the person closest to you, through their friends and their family and their work. In your forties you know more people through that bond than through your own friends.\" **Evidence:** 3 units, 10 of 33 pages. The seat reading `POSITION pian"
+    }
+   ]
+  }
+ ]
+}

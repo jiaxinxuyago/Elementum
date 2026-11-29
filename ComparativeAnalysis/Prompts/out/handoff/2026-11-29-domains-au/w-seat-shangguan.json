@@ -1,0 +1,1020 @@
+{
+ "writer": "seat-shangguan",
+ "character": "the Virtuoso (a sharp voice, talent that rebels)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION shangguan_day_branch · teaser",
+   "field": "teaser",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You need a partner who applauds, and you notice when they do not. Marriage thrives once the two of you compete with the world instead of each other.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"Marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · reading",
+   "field": "reading",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You want a partner quick enough to argue with and warm enough to praise you, and you lose interest in anyone who only agrees. Because being understood is how you feel loved, you say exactly what you notice at home, and the sharpest of it lands on the person you care about most. Your best ideas get worked out in those arguments, and you think more clearly beside someone who pushes back than on your own.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · relations",
+   "field": "relations",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You married a sparring partner, someone quick, hard to intimidate and secretly your favourite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"married\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-002",
+     "severity": "MAJOR",
+     "what": "This is the old spouse-palace reading (夫妻宫 as marriage). The Domains corpus says \"a partner\" everywhere and never \"marriage\", but every Day seat card asserts a marriage, vows, a ring or in-laws, often as a forecast and once in the past tense. Unpartnered readers, and readers who never marry, are told otherwise.",
+     "fix": "**Rule:** Day seat units name \"a partner\" and describe the kind of bond. Marriage, wedding, ring, vows and in-laws appear only in a conditional (\"if you marry\"), never as fact or forecast. A shared home is described as the kind the reader keeps, never as a stated fact. Rewrite the 30 units plus the 5 readings. Five worked rewrites are in App. B."
+    },
+    {
+     "id": "SB-23",
+     "severity": "MINOR",
+     "what": "It states as past fact that the reader married, and calls a slip of tone a betrayal, which is a charge.",
+     "fix": "The partner who suits you is a sparring partner, quick, hard to intimidate and secretly your favourite audience. They choose the entertainer in you as well as the person. Give them the warm side of your wit and save the sharp side for the world outside your home."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner has first claim on it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once your wit takes over at home, you cross-examine your partner every night. Call off the questioning, because your affection needs no proof.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your critical eye takes over, you start reviewing the person you love and turn your home into a stage with one harsh critic.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · health_line",
+   "field": "health_line",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "How well you sleep depends on the last conversation of your day. Close your evenings with warmth instead of an open debate, and you sleep like you won.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You need applause and honesty from the same person, a partner who spars with you and then claps warmly. You show love through banter, and your critique slips out by accident. Praise your partner first and polish second, in that order. Each evening you decide whether your marriage feels like a writers’ table or a courtroom.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "shangguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep your mind lit at close range, and your partner gets your best material along with your roughest drafts. For you, closeness means thinking aloud with someone who is unafraid. Protect the play in it. Once you treat home as one more place to win, your brilliance starts to cost you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your self-expression does not retire in your later years. You keep making, correcting and dazzling right to the end, and that is how you stay young.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · reading",
+   "field": "reading",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you keep making things and saying what you think, and you look for younger people who will take you on. Because being heard has always kept you well, the ones who stand up to you become your favourites, whether they are children or younger relatives or someone you train. Your family gets your sharpest wit and your newest plans, and you stay closest to the ones who also get your warmth.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · relations",
+   "field": "relations",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You trained your children and students to argue like you, and they turn it on you, which was the point. Let yourself enjoy losing to them now and then. Each loss is the diploma you were handing out all along.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your children\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-26",
+     "severity": "MINOR",
+     "what": "A past act in a chapter most readers have not reached, stated as fact.",
+     "fix": "Your children and students learn to argue like you and then turn it on you, which was the point. Let yourself enjoy losing to them now and then. Each loss is the diploma you were handing out all along."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When correcting gets ahead of connecting, you edit your family more than you embrace them. Give the hug first and save your revisions for later.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your wit runs unchecked, you keep people at a distance with it and end up delivering brilliant commentary to empty chairs.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run warm into your Late Chapter on the fire of an engaged mind. Protect the sleep that fire forgets to want, and it burns steadily.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep your family loud with ideas in your Late Chapter. You trained these minds around the table, where debate is the house language and affection comes as banter. The young people in your family come back for the conversation, so keep hosting it. A family that thinks together stays entertained together, and you have built one.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "shangguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You refuse the rocking chair and keep speaking up, putting things right and dazzling people to the end. That keeps you young more reliably than any routine. Give your mind projects and arguments worth having. If you starve a mind like yours of work, it makes trouble instead of resting.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-25",
+     "severity": "MINOR",
+     "what": "A near copy of the teaser ('making, correcting and dazzling right to the end … how you stay young').",
+     "fix": "Your mind stays quick in later life because you keep finding something to question. You think best out loud, with someone younger who pushes back. Give your mind projects and arguments worth having. If you starve a mind like yours of work, it makes trouble instead of resting."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherit\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · reading",
+   "field": "reading",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you do your boldest work, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you speak more freely each year, and some who hold rank resent it. You keep changing while there is something new to learn. You pass your talent to the people after you, children or younger relatives or someone you train, along with your dislike of being told what to do.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · relations",
+   "field": "relations",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-24",
+     "severity": "MINOR",
+     "what": "It re-says the teaser's 'allergy to instruction' and 'teach by example'.",
+     "fix": "You hand your talent down to gifted, headstrong children and students. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need, which is how you learned too."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When having the last word becomes your only goal, you end up right, loud and alone.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You rally for big occasions and crash afterward, and your energy keeps that rhythm through your Late Chapter. Build rest into every encore.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "shangguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to. You look for new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candour matures into wisdom on schedule.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_branch · teaser",
+   "field": "teaser",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Through your working years you run on performance, outdoing, outshining and now and then overstepping. You earn best from your gift where the format is loose and the spotlight honest.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-014",
+     "severity": "MINOR",
+     "what": "The teaser reads as the Month-stem Virtuoso (stage, spotlight) while the defline, reading and both domains of this seat are the improver, so the card contradicts itself, and \"now and then\" hedges.",
+     "fix": "\"At work you see how everything could be better, and you cannot leave a flaw alone. You earn best where people want your notes.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_month_branch · reading",
+   "field": "reading",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You spot the better version of a plan, a process or a piece of work almost at once, and the weaker version nags at you for days. Because an unfixed flaw weighs on you more than hard work does, you keep improving things long after others call them finished, and you are still thinking about them at night. Managers find you tiring and colleagues find you useful, and you are proud of being both.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_branch · relations",
+   "field": "relations",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You see every colleague as improvable, and that is your lesson. Colleagues who welcome your notes become allies for life, while the rest need your silence more than your insight. Learn to tell them apart before your Home Chapter, because that is your whole social curriculum.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-027",
+     "severity": "MINOR",
+     "what": "Month (16–34) and Year seats place their payoff, or their cost, in the Home Chapter. The Domains beats for these seats stay inside their own chapter.",
+     "fix": "Replace each \"Home Chapter\" or \"Midlife\" clause with the seat's own span: \"Through your working years you turn the campaigns others refused into real power.\" · \"The titles you earn in your working years stay with you.\" · \"Through your Rising Chapter you earn titles and keep them.\" · \"early in your working years\" · \"or skip it and the strain shows in your sleep\" · \"Your working years reward your independence\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you see improvements and keep them to yourself, they compost into frustration. Make one fix public this month, however small.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your red pen stays uncapped, you mark up every page and enjoy none of them. Read one thing this week purely for pleasure.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your inner editor turns on you, you revise yourself endlessly and do not let yourself reach a final draft.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_branch · health_line",
+   "field": "health_line",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry the unfinished list in your body, so sleep waits until your problems are solved. Write tomorrow’s fixes down tonight and let your mind clock out.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Whatever your title says, you work as an improver, because you see the better version at once and cannot unsee it. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. Aim your critique at systems, since systems thank you and people vary.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "shangguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You file the world under drafts, with every part of it improvable and none of it finished, your own opinions included. It wears you out and it is a gift. Give your mind one worthy revision at a time and you build mastery. Hand it every revision at once and you lose sleep.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · teaser",
+   "field": "teaser",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world sees your talent before your discipline, and both are real. Careers with a stage suit you, and bosses who need obedience will not keep you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · reading",
+   "field": "reading",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your talent is the first thing colleagues see, and your patience with rules is the last. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You have walked away from at least one job that wanted you quieter.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-021",
+     "severity": "MINOR",
+     "what": "\"At least one\" is the construction R14 removed, and it asserts a job history a reader of eighteen does not have.",
+     "fix": "\"Your talent is the first thing colleagues see, and your patience with rules is the last. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_month_stem · relations",
+   "field": "relations",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You remember champions and rivals among your bosses, the ones who bet on you and the ones who tried to leash you, and they are all stories now. You are fiercely loyal at work, as long as you are respected. State that condition up front, and you save both sides a wasted season.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you turn every gathering into a stage, your colleagues become an audience and your meetings become reviews. Do one thing anonymously this month.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When performing takes over, you keep the show running all day and need applause even at breakfast.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · health_line",
+   "field": "health_line",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run on attention like sugar, with highs, crashes and cravings. Balance it with quiet work that goes unwatched, and your nerves settle.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it. Pitching, teaching, creating and leading from the front all suit you. Close supervision drains you and a spotlight feeds you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "shangguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You split your professional circle on contact into champions and detractors, with few people in between. Your champions carry you further than any consensus would. Collect them on purpose, thank them loudly and let the detractors keep each other company. Being polarising works as a strategy when you choose the sides.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_branch · teaser",
+   "field": "teaser",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_branch · reading",
+   "field": "reading",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You asked why before most children do, and the habit of doubting first has stayed with you. Because you learned early to trust your own judgement over what you were told, you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_branch · relations",
+   "field": "relations",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You outgrew the family you grew up with, and you love them fiercely and argue with them honestly, at times in the same sentence. What keeps you close is truth with warmth, so give them both at once. Truth alone was your childhood, and warmth alone would be a surrender.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-039",
+     "severity": "MINOR",
+     "what": "\"You outgrew the family\" and \"Truth alone was your childhood\" pass verdicts on the reader's family, \"at times\" is a hedge, and the last sentence has no reader as the subject.",
+     "fix": "\"You love the family you grew up in fiercely, and you argue with them honestly in the same breath. What keeps you close is truth with warmth, so give them both at once. You spent your childhood telling the truth, and now you add the warmth.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When every exchange feels like the old house rule, you treat bosses as parents and hear feedback as control. Sort the past from the present before you reply.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_branch · health_line",
+   "field": "health_line",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You knew young that some rule at home did not fit you, and that old refusal under your story is an honest one. As an adult you get on best with family wherever honesty is allowed. Keep telling the truth kindly, and the relatives who can hear it become your real family.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "shangguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material such as systems, drafts and broken things, and it turns from rebellion into engineering.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · teaser",
+   "field": "teaser",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · reading",
+   "field": "reading",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In class you spotted the flaws in lessons and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · relations",
+   "field": "relations",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not follow a script. Forgive the ones who tried to write one for you, because giving direction was how they showed love, even when it missed.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you dim your brightness, you ration your wit and turn down stages. Say the clever, true thing out loud this week, because people were waiting.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your sparkle starts to cut, you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your brilliance runs too strong, you need an audience, and good work that goes unseen feels wasted to you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · health_line",
+   "field": "health_line",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your nerves run close to the surface, and stimulation feeds you until it starts to drain you. Learn your dose and take silence like a daily vitamin.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You arrived brightly at every gathering as a child and people remembered you, the quick one with the sharp tongue that adults quoted. Around you, people still split into the delighted and the offended, and both camps stay full. Spend your time on the delighted, since they were your real audience from the start.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_year_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "shangguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind has run ahead of the crowd since childhood. You spotted patterns early, outgrew scripts fast and got bored before anyone gave you permission. Feed it stages and hard problems in equal measure. When you starve it, it critiques, and when you feed it well, it creates, so the whole difference is diet.",
+   "gate_problems": [
+    "more than two commas in a sentence",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-020",
+     "severity": "MINOR",
+     "what": "The close has four commas and \"it\" (the mind) as its subject, and \"got bored before anyone gave you permission\" does not parse on first read.",
+     "fix": "\"Your mind has run ahead of the crowd since childhood. You spotted patterns early, outgrew scripts fast and got bored while others were still starting. You need a stage and a hard problem in equal measure. Without them you pick holes in everything, and with them you make things nobody asked you for.\""
+    }
+   ]
+  }
+ ]
+}

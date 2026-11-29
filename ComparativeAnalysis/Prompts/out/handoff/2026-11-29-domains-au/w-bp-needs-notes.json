@@ -1,0 +1,1078 @@
+{
+ "writer": "bp-needs-notes",
+ "kind": "domains",
+ "lines": [
+  {
+   "key": "GOD bijian · season_need.hidden",
+   "kind": "season_need",
+   "now": "You hold the Twin only as a trace in the depths of a branch, a thin seam of your own element that keeps a heavy season from outweighing you.",
+   "gate_problems": [
+    "GOD bijian · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD bijian · season_need.rooted",
+   "kind": "season_need",
+   "now": "Your own element runs through one branch as its main stem, and the Twin there braces you against a season that gives you little of it.",
+   "gate_problems": [
+    "GOD bijian · season_need.rooted [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD bijian · season_need.shown",
+   "kind": "season_need",
+   "now": "You hold the Twin in plain view on a stem, where it adds more of your own element to a season that runs short of it.",
+   "gate_problems": [
+    "GOD bijian · season_need.shown [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · season_need.hidden",
+   "kind": "season_need",
+   "now": "Your chart buries the Rival in the lowest layer of a branch, a sliver of your element's other half that still answers a season with almost none.",
+   "gate_problems": [
+    "GOD jiecai · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · season_need.rooted",
+   "kind": "season_need",
+   "now": "You hold the Rival as the chief stem inside a branch, where it banks your element in its second form for a season that comes up short.",
+   "gate_problems": [
+    "GOD jiecai · season_need.rooted [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD jiecai · season_need.shown",
+   "kind": "season_need",
+   "now": "Your chart sets the Rival on a stem for anyone to see, bringing your own element in its other form to a season that leans against you.",
+   "gate_problems": [
+    "GOD jiecai · season_need.shown [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · season_need.hidden",
+   "kind": "season_need",
+   "now": "Your chart holds the Horizon only far down in one branch, a small field where your strength can range in a season that brings hardly any.",
+   "gate_problems": [
+    "GOD piancai · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · season_need.rooted",
+   "kind": "season_need",
+   "now": "You hold the Horizon at the heart of a branch, where its element slips in by a side door and gives a lean season something to work on.",
+   "gate_problems": [
+    "GOD piancai · season_need.rooted [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD piancai · season_need.shown",
+   "kind": "season_need",
+   "now": "You keep the Horizon in full view, where its element opens a wide field for your strength in a season that offers it little to work.",
+   "gate_problems": [
+    "GOD piancai · season_need.shown [season_need]: season need: \"offers it little\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD pianyin · season_need.hidden",
+   "kind": "season_need",
+   "now": "Far beneath the surface, you hold the Alchemist as a thin thread, a trickle of its element feeding you where the season gives nothing.",
+   "gate_problems": [
+    "GOD pianyin · season_need.hidden [season_need]: season need: \"gives nothing\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD pianyin · season_need.rooted",
+   "kind": "season_need",
+   "now": "Underneath, you carry the Alchemist as a branch's main stem, and its element feeds you by a back route your season does not offer.",
+   "gate_problems": [
+    "GOD pianyin · season_need.rooted [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD pianyin · season_need.shown",
+   "kind": "season_need",
+   "now": "On a stem in open view, you have the Alchemist feeding your element by an unusual route, the supply your season fails to give.",
+   "gate_problems": [
+    "GOD pianyin · season_need.shown [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD qisha · season_need.hidden",
+   "kind": "season_need",
+   "now": "You carry the General asleep under everything else in a branch, a thin edge of its element that still tempers a season gone slack without it.",
+   "gate_problems": [
+    "GOD qisha · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD qisha · season_need.rooted",
+   "kind": "season_need",
+   "now": "Your chart roots the General as the main stem of a branch, and its element presses your strength into a shape the season alone never gives it.",
+   "gate_problems": [
+    "GOD qisha · season_need.rooted [season_need]: season need: \"main stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD qisha · season_need.shown",
+   "kind": "season_need",
+   "now": "You have the General up front on a stem, where its element tests and hardens you in a season that would leave you raw without it.",
+   "gate_problems": [
+    "GOD qisha · season_need.shown [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": [
+    {
+     "id": "CR-014",
+     "severity": "MINOR",
+     "what": "Every General unit on the Blueprint reaches for \"hard test\", so a General-heavy page says it four or five times across parts 1–4.",
+     "fix": "Keep \"the hard test\" in the structure reading. sha_yin: \"You turn each demanding stretch into something you know, and you leave it with a qualification or a title you did not have before.\" qisha seen.inside: \"You set yourself a higher bar than anyone else does and push to clear it where nobody sees.\" qisha_ge formed.none: \"The pressure in your chart has a handle on it, and every demand turns into proof of what you can do. Your steadiness is what you lean on when the stakes climb.\" qisha season_need.shown: \"You have the General up front on a stem, where its element presses and shapes you in a season that would leave you soft without it.\""
+    }
+   ]
+  },
+  {
+   "key": "GOD shangguan · season_need.hidden",
+   "kind": "season_need",
+   "now": "You keep the Virtuoso as a minor stem at the bottom of a branch, a faint vent for force that a closed season would otherwise trap.",
+   "gate_problems": [
+    "GOD shangguan · season_need.hidden [season_need]: season need: \"minor stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shangguan · season_need.rooted",
+   "kind": "season_need",
+   "now": "You carry the Virtuoso as the ruling stem of a branch, its element venting force that builds up in a season with no such release.",
+   "gate_problems": [
+    "GOD shangguan · season_need.rooted [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shangguan · season_need.shown",
+   "kind": "season_need",
+   "now": "You carry the Virtuoso openly on a stem, and its element cuts a channel for the force your season keeps pent up in you.",
+   "gate_problems": [
+    "GOD shangguan · season_need.shown [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · season_need.hidden",
+   "kind": "season_need",
+   "now": "With the Artisan only deep in a branch, you have a narrow outlet, enough to let some stored force out into a season that would hold it in.",
+   "gate_problems": [
+    "GOD shishen · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": [
+    {
+     "id": "BC-029",
+     "severity": "MINOR",
+     "what": "穷通宝鉴 asks for 庚 in 正月戊 only when there is \"一派甲木、无丙\", but the coded gate checks only that Wood is strong, and both charts hold 丙 (rooted on B110, hidden on B154).",
+     "fix": "Gate 庚 on `el_strong:Wood` and `absent:丙`. No text change."
+    }
+   ]
+  },
+  {
+   "key": "GOD shishen · season_need.rooted",
+   "kind": "season_need",
+   "now": "Your chart keeps the Artisan as the main stem within a branch, a hidden outlet that turns stored force into something made where the season offers none.",
+   "gate_problems": [
+    "GOD shishen · season_need.rooted [season_need]: season need: \"main stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD shishen · season_need.shown",
+   "kind": "season_need",
+   "now": "With the Artisan on show, you send your strength out through its element, an outlet that a season short of it never opens for you.",
+   "gate_problems": [
+    "GOD shishen · season_need.shown [season_need]: season need: \"short of it\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengcai · season_need.hidden",
+   "kind": "season_need",
+   "now": "What you hold of the Steward lies deep in a branch, a small, solid store for your strength to work when the season supplies next to nothing.",
+   "gate_problems": [
+    "GOD zhengcai · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengcai · season_need.rooted",
+   "kind": "season_need",
+   "now": "You keep the Steward as the leading stem of a branch, out of sight, a steady store of material for a season that has little to give.",
+   "gate_problems": [
+    "GOD zhengcai · season_need.rooted [season_need]: season need: \"stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengcai · season_need.shown",
+   "kind": "season_need",
+   "now": "Your chart puts the Steward right on the surface, where its element gives your strength something solid to shape in a season with little to hold.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · season_need.hidden",
+   "kind": "season_need",
+   "now": "Your chart tucks the Magistrate into one deep corner of a branch, a slight check from its element that gives a formless season some measure.",
+   "gate_problems": [
+    "GOD zhengguan · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · season_need.rooted",
+   "kind": "season_need",
+   "now": "You have the Magistrate at the core of a branch, unseen, where its element frames and steadies a season that runs loose without it.",
+   "gate_problems": [
+    "GOD zhengguan · season_need.rooted [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengguan · season_need.shown",
+   "kind": "season_need",
+   "now": "In plain sight, you have the Magistrate giving your element form and measure, an order that a season without it never sets.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengyin · season_need.hidden",
+   "kind": "season_need",
+   "now": "Deep inside one branch, you hold a little of the Sage, a faint source that still feeds your element when the season starves it.",
+   "gate_problems": [
+    "GOD zhengyin · season_need.hidden [season_need]: season need: \"branch\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengyin · season_need.rooted",
+   "kind": "season_need",
+   "now": "Your chart seats the Sage as the main stem inside a branch, a quiet source that feeds your element in a season thin on nourishment.",
+   "gate_problems": [
+    "GOD zhengyin · season_need.rooted [season_need]: season need: \"main stem\" (AU-6)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "GOD zhengyin · season_need.shown",
+   "kind": "season_need",
+   "now": "What you get from the Sage on show is its element feeding and steadying you, the nourishment a season low in it holds back.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none",
+   "kind": "status",
+   "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-013",
+     "severity": "MINOR",
+     "what": "A self structure is formed by what spends its strength: 官, 财, 煞 or 食伤 used as 用神 (子平真诠 论建禄月劫). More equals (比劫) is its 病, as the `strained.idle` note says. The formed notes name the 病 as the support.",
+     "fix": "jianlu_ge: \"Your strength is your own, and your chart gives it real work to do, so you finish what you start without waiting for anyone. You lean on effort that pays you directly.\" yuejie_ge: \"Your will to win has a fair field and a real prize, so the contest pays you instead of draining you. You lean on clear rules for every race you enter.\" self: \"Your own strength carries you, and it has work worth doing, so you finish what you start without waiting for help. You lean on that work, and you stand firm when others wobble.\" These supersede CR-044 for these three units."
+    },
+    {
+     "id": "BA-008",
+     "severity": "MINOR",
+     "what": "A Self-made structure is formed by the officer, wealth or output it spends its strength on. Pointing the reader at equals reads the burden as the support. The line also closes on a capacity, and on B017 it contradicts the 枭神夺食 line.",
+     "fix": "**Rewrite:** \"Your strength has a place to go, a role that pays your effort or a trade that turns it into money. You put your own drive into that work and stand on what it earns you.\" **Source:** 子平真诠 论建禄月劫 (禄劫之格 uses 官, 财 or 煞; 比劫 are of no use to it)."
+    },
+    {
+     "id": "BB-07",
+     "severity": "MINOR",
+     "what": "A Self-made structure is formed by the outlet it uses (透官, 透煞而遇制, 透财, 子平真诠 论建禄月劫), not by equals, who are friction on these four Overfueled charts, and on B093 the line contradicts 比劫夺财 on the same page.",
+     "fix": "\"Your strength is your own, and you finish what you start without waiting for anyone. You put that strength into work that pays you back, and you get more out of it than you put in.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.strained.unchecked",
+   "kind": "status",
+   "now": "Hard pressure lands on you with nothing in your chart to temper it. You meet each test alone, refusing help you could have taken.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-018",
+     "severity": "MINOR",
+     "what": "On a 建禄 chart the self is the strong side (Earth 73% against a 7% General); 透煞而无制 is pressure with nothing to shape it into work (子平真诠 论建禄月劫: 用煞者，煞宜有制), not pressure heavier than you.",
+     "fix": "\"Pressure reaches you raw, with nothing in your chart to turn it into finished work. You take each test head on and alone, and you spend more force on it than it needed.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured",
+   "kind": "status",
+   "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-001",
+     "severity": "MAJOR",
+     "what": "R7 gives each structure one cured note, but the engine reaches \"cured\" by several cure paths, and on 7 of the 22 cured pages here the note names the wrong one. On weak charts the cure is 财格佩印 or 比劫帮身, where the peers carry the wealth instead of taking it. On B007 the cure is 金水伤官要见官, where the Magistrate is wanted, not answered.",
+     "fix": "**Rule:** key the cured note by its cure path. The engine already returns it as `source` in `stateV2`. **Evidence:** the Steward weak path on B004, B028 and B036; the Horizon weak path on B013, B034 and B037; the 金水 path on B007. **New units:** zhengcai_ge status.formed.cured.carried: \"Your earnings ask more of you than your own strength could carry, and your chart already seats the support that shares the load. You keep what you build because you never manage it alone.\" · piancai_ge status.formed.cured.carried: \"More deals come your way than your own strength could chase, and your chart already seats the help that shares the load. You keep your reach wide because you never work it alone.\" · shangguan_ge status.formed.cured.jinshui: \"The rules you push against bring the warmth your chart needs, so the person in charge steadies your talent rather than silencing it. You keep your edge and "
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.none",
+   "kind": "status",
+   "now": "Chances reach you from well outside your usual circle, and the deals you strike in passing pay out. You lean on your range, because a new contact turns up whenever an old one closes.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-010",
+     "severity": "MINOR",
+     "what": "stateV2 and pairingContext read `dayMaster.strength`, which is \"moderate\" on these pages while the band the reader sees is Overfueled or Underfueled, so B151 reads wealth as the breaker of a 90% seal (子平真诠 论印绶: 印多而用财, wealth is the cure) and B152, B114, B156 print 身强 pairings (身强食旺而财透) on Underfueled charts.",
+     "fix": "Engine: when strength is \"moderate\", let the STATE and pairing rules read the band (Underfueled = weak, Overfueled = strong). B151 then takes the pianyin excess path; no text change."
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.strained.peers",
+   "kind": "status",
+   "now": "The {breakers} {stand} close to your {gods}, and friends join every venture you find. You still find the chances, though each one is thinner by the time it reaches you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-11",
+     "severity": "MINOR",
+     "what": "The slot fill makes three character names the subject of a reader line with no explanation (the state itself flips under BB-02).",
+     "fix": "\"Friends and equals stand close to every deal you find, and they join each venture before it is fully yours. You still find the chances, though each one is thinner by the time it reaches you.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.strained.money",
+   "kind": "status",
+   "now": "Money tugs at your private study, and the subject only you understand gives way to whatever pays. You set the puzzle aside for paid work, and it sits untouched a little longer each time.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-010",
+     "severity": "MINOR",
+     "what": "stateV2 and pairingContext read `dayMaster.strength`, which is \"moderate\" on these pages while the band the reader sees is Overfueled or Underfueled, so B151 reads wealth as the breaker of a 90% seal (子平真诠 论印绶: 印多而用财, wealth is the cure) and B152, B114, B156 print 身强 pairings (身强食旺而财透) on Underfueled charts.",
+     "fix": "Engine: when strength is \"moderate\", let the STATE and pairing rules read the band (Underfueled = weak, Overfueled = strong). B151 then takes the pianyin excess path; no text change."
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.strained.starved",
+   "kind": "status",
+   "now": "The Alchemist eats into the part of you that finishes things and enjoys them, and second thoughts take the work before it is made. You know far more than you have ever shown.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-011",
+     "severity": "MINOR",
+     "what": "The page says your making is taken by second thoughts, then that making carries you through pressure. 子平真诠 论偏官 (paraphrase): when 七煞 is controlled by 食神, it must not meet 财 or 印, because an exposed 印 takes the 食 (印夺食) and the control fails. R2's condition table lets it through, and the STATE already names the Artisan, so R2's skip should apply.",
+     "fix": "Add the condition to R2's table: 食神制杀 is skipped when the STATE is 枭夺食 (`pianyin_ge · strained.starved`, `output · broken.alchemist`, `shishen_ge · broken.alchemist / strained.alchemist`) or when an Alchemist sits beside the Artisan. Re-run the pairing coverage."
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE qisha_ge · reading",
+   "kind": "structure",
+   "now": "Your chart answers to pressure, the hard test and the person who pushes back. You rise when the risk is real and the deadline is close. In the thick of a fight, you are at your steadiest.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-014",
+     "severity": "MINOR",
+     "what": "Every General unit on the Blueprint reaches for \"hard test\", so a General-heavy page says it four or five times across parts 1–4.",
+     "fix": "Keep \"the hard test\" in the structure reading. sha_yin: \"You turn each demanding stretch into something you know, and you leave it with a qualification or a title you did not have before.\" qisha seen.inside: \"You set yourself a higher bar than anyone else does and push to clear it where nobody sees.\" qisha_ge formed.none: \"The pressure in your chart has a handle on it, and every demand turns into proof of what you can do. Your steadiness is what you lean on when the stakes climb.\" qisha season_need.shown: \"You have the General up front on a stem, where its element presses and shapes you in a season that would leave you soft without it.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.none",
+   "kind": "status",
+   "now": "The pressure in your chart has a handle on it, and each hard test turns into proof of what you can do. Your nerve is what you lean on when the stakes climb.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-006",
+     "severity": "MINOR",
+     "what": "\"Nerve\" is in 17 Rival units (from the locked deflines outward) and 15 General units, so the two characters read as one quality. 劫财 is daring with what is shared; 七杀 is steadiness under outside pressure (子平真诠 论偏官).",
+     "fix": "Keep \"nerve\" for the Rival, whose deflines are locked. Give the General its own word (\"grit\", \"steadiness\", \"a cool head\") in its 15 units. Worked swaps: CR-014 and CR-035."
+    },
+    {
+     "id": "CR-014",
+     "severity": "MINOR",
+     "what": "Every General unit on the Blueprint reaches for \"hard test\", so a General-heavy page says it four or five times across parts 1–4.",
+     "fix": "Keep \"the hard test\" in the structure reading. sha_yin: \"You turn each demanding stretch into something you know, and you leave it with a qualification or a title you did not have before.\" qisha seen.inside: \"You set yourself a higher bar than anyone else does and push to clear it where nobody sees.\" qisha_ge formed.none: \"The pressure in your chart has a handle on it, and every demand turns into proof of what you can do. Your steadiness is what you lean on when the stakes climb.\" qisha season_need.shown: \"You have the General up front on a stem, where its element presses and shapes you in a season that would leave you soft without it.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.strained.mixed",
+   "kind": "status",
+   "now": "Polite rules and raw pressure reach you together, pulling your effort two ways at once. Your force splits between asking permission and taking ground, and neither move lands with its whole weight.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-002",
+     "severity": "MAJOR",
+     "what": "The STATE, the rescue and PAIRING_RULES read `chart.dayMaster.strength`, which is \"moderate\" on 16 of the 54 charts. Those readers are told they are Underfueled or Overfueled. So a weak-self pairing prints on an Overfueled chart, and strong-self pairings and an output cure print on Underfueled ones. On B029 the STATE also needs \"weak\" for 官杀化印 while 杀印相生 needs only \"not strong\", so the page says both that the General is uncured and that it turns into learning.",
+     "fix": "**Rule:** use one strength on every surface. Either a \"moderate\" chart takes its band's side for the STATE, the rescue and PAIRING_RULES (Underfueled reads as weak, Overfueled as strong), or the band follows the depth reading. Also align the thresholds: 官杀化印 should cure a mixed General when the self is not strong, the same test 杀印相生 already uses. B029 then reads cured, its rescue is no longer an Expression function (a friction on an Underfueled chart), and the contradiction goes. **Evidence:** 13 of 54 pages disagree, and 5 of them print differently. **Sources:** 子平真诠 论偏官 (杀重身轻，以印化杀), 论食神 (身强食旺而财透), 论财 (财旺生官，身强)."
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE self · status.formed.none",
+   "kind": "status",
+   "now": "Your own strength carries you, and you finish what you start without waiting for help. You lean on your nerve and your circle of equals, and you stand firm when others wobble.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-013",
+     "severity": "MINOR",
+     "what": "A self structure is formed by what spends its strength: 官, 财, 煞 or 食伤 used as 用神 (子平真诠 论建禄月劫). More equals (比劫) is its 病, as the `strained.idle` note says. The formed notes name the 病 as the support.",
+     "fix": "jianlu_ge: \"Your strength is your own, and your chart gives it real work to do, so you finish what you start without waiting for anyone. You lean on effort that pays you directly.\" yuejie_ge: \"Your will to win has a fair field and a real prize, so the contest pays you instead of draining you. You lean on clear rules for every race you enter.\" self: \"Your own strength carries you, and it has work worth doing, so you finish what you start without waiting for help. You lean on that work, and you stand firm when others wobble.\" These supersede CR-044 for these three units."
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured",
+   "kind": "status",
+   "now": "Something in your chart pushes back against your voice, and your chart already has the reply. You keep your edge without paying for every sharp remark.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-001",
+     "severity": "MAJOR",
+     "what": "R7 gives each structure one cured note, but the engine reaches \"cured\" by several cure paths, and on 7 of the 22 cured pages here the note names the wrong one. On weak charts the cure is 财格佩印 or 比劫帮身, where the peers carry the wealth instead of taking it. On B007 the cure is 金水伤官要见官, where the Magistrate is wanted, not answered.",
+     "fix": "**Rule:** key the cured note by its cure path. The engine already returns it as `source` in `stateV2`. **Evidence:** the Steward weak path on B004, B028 and B036; the Horizon weak path on B013, B034 and B037; the 金水 path on B007. **New units:** zhengcai_ge status.formed.cured.carried: \"Your earnings ask more of you than your own strength could carry, and your chart already seats the support that shares the load. You keep what you build because you never manage it alone.\" · piancai_ge status.formed.cured.carried: \"More deals come your way than your own strength could chase, and your chart already seats the help that shares the load. You keep your reach wide because you never work it alone.\" · shangguan_ge status.formed.cured.jinshui: \"The rules you push against bring the warmth your chart needs, so the person in charge steadies your talent rather than silencing it. You keep your edge and "
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.strained.excess",
+   "kind": "status",
+   "now": "Caution and study crowd your voice, and the sharp thing you would say turns into a note you never send. Your best lines stay in drafts, while the talent behind them waits for a stage.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-006",
+     "severity": "MINOR",
+     "what": "On a page whose Virtuoso shows twice as \"the one who says what the rest of the meeting was thinking\", the note says you never say it; 佩印而伤轻身旺 (子平真诠 论伤官) weighs on the talent's output, not on speech.",
+     "fix": "\"You say the sharp thing in the room, and the bigger work behind it stays in drafts while you study one more angle. Your talent waits for a stage it is already ready for.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.strained.magistrate",
+   "kind": "status",
+   "now": "Rules press on your voice at work, and each sharp correction you hold back costs you something. You keep your place, though you bite your tongue more than you would like.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-005",
+     "severity": "MINOR",
+     "what": "伤官见官 is the Virtuoso striking the Magistrate, so the voice costs standing (子平真诠 论伤官: 伤官见官，为祸百端), but the note makes the rules silence the voice, and it contradicts the page's seen line \"quick and outspoken\".",
+     "fix": "\"Your sharp voice keeps running into the rules at work, and each correction you make to the people above you costs you standing. You keep your place by choosing which remark is worth that price.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.cured",
+   "kind": "status",
+   "now": "Something in your chart eats into your ease, and something else in it already lays more on the table. You lose an afternoon here and there, but the making goes on.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-019",
+     "severity": "MINOR",
+     "what": "The cure here is 食逢枭而就杀以成格 (子平真诠 论用神成败救应): the General takes over the Alchemist's study, not more food; \"chart\" twice in one sentence.",
+     "fix": "\"Second thoughts eat into your ease, and your chart turns that study toward hard tests instead. You make less for pleasure, and you get through demanding work on what you know.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none",
+   "kind": "status",
+   "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-013",
+     "severity": "MINOR",
+     "what": "A self structure is formed by what spends its strength: 官, 财, 煞 or 食伤 used as 用神 (子平真诠 论建禄月劫). More equals (比劫) is its 病, as the `strained.idle` note says. The formed notes name the 病 as the support.",
+     "fix": "jianlu_ge: \"Your strength is your own, and your chart gives it real work to do, so you finish what you start without waiting for anyone. You lean on effort that pays you directly.\" yuejie_ge: \"Your will to win has a fair field and a real prize, so the contest pays you instead of draining you. You lean on clear rules for every race you enter.\" self: \"Your own strength carries you, and it has work worth doing, so you finish what you start without waiting for help. You lean on that work, and you stand firm when others wobble.\" These supersede CR-044 for these three units."
+    },
+    {
+     "id": "BA-009",
+     "severity": "MINOR",
+     "what": "A formed Rival structure stands on the officer or the wealth it uses, not on the peers, and the line closes on a capacity.",
+     "fix": "**Rewrite:** \"Your will to win has a fair field, a rule that keeps the contest clean or a prize worth sharing. You compete hard inside it, and what you share with friends comes back to you.\" **Source:** 子平真诠 论建禄月劫 (月劫用官，官透有财印; 用财须带食伤)."
+    },
+    {
+     "id": "BA-010",
+     "severity": "MINOR",
+     "what": "The structure is formed by its revealed Magistrate (透官), yet the same page shows the Virtuoso striking that Magistrate, and the STATE ignores it.",
+     "fix": "**Engine:** in the 建禄 and 月劫 case, test 伤官 against a revealed 正官, as the 正官 case already does (strained.virtuoso, cure seal). The STATE then names it, and STATE_PAIRING skips 伤官见官. **Sources:** 子平真诠 论建禄月劫 (用官 needs 财印 and fears 伤官); 论用神成败救应 (官逢伤克)."
+    },
+    {
+     "id": "BB-08",
+     "severity": "MINOR",
+     "what": "As BB-07: the Rival structure is formed by the wealth it can win (月劫用财, 子平真诠 论建禄月劫), and leaning on equals is the friction for this Overfueled reader.",
+     "fix": "\"Your will to win has a real prize in front of it, and the contest pays you instead of draining you. You race your equals for something worth having, and you come away with your share.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.strained.unchecked",
+   "kind": "status",
+   "now": "Pressure comes at you unchecked, and every rivalry becomes a test of nerve. You keep winning, but each win is bought with strength you needed elsewhere.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-10",
+     "severity": "MINOR",
+     "what": "The cost is spent strength, which both Overfueled readers have in surplus (月劫用杀 without 制 costs peace, not strength), and the line turns on \"but\".",
+     "fix": "\"Pressure comes at you unchecked, and every rivalry becomes a test of nerve. You win most of those tests, and each win costs you rest and goodwill you meant for other things.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured",
+   "kind": "status",
+   "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-001",
+     "severity": "MAJOR",
+     "what": "R7 gives each structure one cured note, but the engine reaches \"cured\" by several cure paths, and on 7 of the 22 cured pages here the note names the wrong one. On weak charts the cure is 财格佩印 or 比劫帮身, where the peers carry the wealth instead of taking it. On B007 the cure is 金水伤官要见官, where the Magistrate is wanted, not answered.",
+     "fix": "**Rule:** key the cured note by its cure path. The engine already returns it as `source` in `stateV2`. **Evidence:** the Steward weak path on B004, B028 and B036; the Horizon weak path on B013, B034 and B037; the 金水 path on B007. **New units:** zhengcai_ge status.formed.cured.carried: \"Your earnings ask more of you than your own strength could carry, and your chart already seats the support that shares the load. You keep what you build because you never manage it alone.\" · piancai_ge status.formed.cured.carried: \"More deals come your way than your own strength could chase, and your chart already seats the help that shares the load. You keep your reach wide because you never work it alone.\" · shangguan_ge status.formed.cured.jinshui: \"The rules you push against bring the warmth your chart needs, so the person in charge steadies your talent rather than silencing it. You keep your edge and "
+    },
+    {
+     "id": "BA-021",
+     "severity": "MINOR",
+     "what": "\"it\" can be the pull or the earnings, so the line has to be read twice, and the reader is not the subject of the last sentence.",
+     "fix": "**Rewrite** for the peer path, where this note belongs: \"Other people pull at what you earn, and your chart already holds what guards it. You hold on to what you have built, whoever comes asking for it.\""
+    },
+    {
+     "id": "BB-06",
+     "severity": "MINOR",
+     "what": "Both pages are cured on the weak-chart branch (B057 比劫帮身, B100 财格佩印, 子平真诠 论财), so a thief held off by a lock misreads charts whose equals or support are the help, and the line stacks two images.",
+     "fix": "\"Something in your chart strains what you earn, and something else in it already holds your money steady. What you have built stays put, and you add to it at your own pace.\""
+    },
+    {
+     "id": "BC-001",
+     "severity": "MAJOR",
+     "what": "stateV2 reaches each note by opposite classical paths and the note describes only one of them, so on all nine pages it describes the wrong one: the five Steward pages are weak Day Masters carried by seal or peers (财格佩印 / 比劫帮身, 子平真诠 论财), not robbers held off by a lock, and the four Sage pages are strong Day Masters (Overfueled, seal 41–78%) whose excess seal is formed by an outlet or by wealth (子平真诠 论印绶: 身强印旺，泄身以为秀气; 印多而用财), not support to lean on.",
+     "fix": "Rule: key formed notes by the stateV2 `source` path, not by `breakerId` alone. Split `zhengcai_ge · status.formed.cured` into `.support` (财格佩印 / 比劫帮身) and `.check` (财逢劫…生官以制之, keep the current text there), and `zhengyin_ge · status.formed.none` into `.outlet` (身强透食 / 印多用财) and `.support` (印轻逢杀 / 官印双全, keep the current text without \"can\"). Proposed `.support` (Steward): \"More money and duty reach you than your own strength could carry, and the support around you takes part of the weight. You keep what you earn because you do not carry it alone.\" Proposed `.outlet` (Sage): \"More support and learning surround you than you need, and you give them somewhere to go, in work you show or money you make. You stay well taught and in use, because what you learn keeps turning into output.\" Then check every other `cured` and `none` note against its paths (piancai cured, shishen cured, qisha formed.non"
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.strained.heavywealth",
+   "kind": "status",
+   "now": "There is more to earn and manage than your strength can carry, and keeping it all in order wears you thin. You own more than you have the strength to tend.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-012",
+     "severity": "MINOR",
+     "what": "The rescue lists only the seal, although the engine's own cured rule accepts peers (比劫帮身), so the current Twin decade is left out. \"You own more\" claims property the chart cannot know, and \"strength\" appears twice.",
+     "fix": "**Engine:** set heavywealth rescueGods to the seal and the peers, with a rescue.peer template: \"Equals protect it, a partner in the work or a friend who shares the load, and you find them in {when}.\" **Rewrite:** \"There is more to earn and manage than you can carry, and keeping it all in order wears you thin. You take on more than you have the strength to tend.\" **Source:** 滴天髓 and 渊海子平 (财多身弱，喜比劫帮身)."
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.formed.cured",
+   "kind": "status",
+   "now": "Something in your chart argues with the order you keep, and something else in it settles the matter before it costs you the role. Your standing holds through the friction.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-05",
+     "severity": "MINOR",
+     "what": "The note is written for 伤官见官 cured by a seal, but R7 keys it by structure, so it also prints for 官杀混杂 cured by 食神 or 印 (子平真诠 论正官: 杂煞而制煞以清之), and on all three pages it says something argues while MISSING says \"Arguing back is not your first reflex\".",
+     "fix": "\"Something in your chart pushes against the order you keep, and something else in it settles the matter before it costs you the role. You hold your standing through the friction.\""
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.strained.mixed",
+   "kind": "status",
+   "now": "Two kinds of authority press on you at once, a rule that wants compliance and a push that wants proof. You switch between asking for ground and taking it, and the credit goes elsewhere.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-02",
+     "severity": "MAJOR",
+     "what": "The Blueprint's STATE and pairing rules read the raw strength, which is \"moderate\" on 11 of these 54 charts, while the reader is shown the band (ec.band: Underfueled or Overfueled), so Underfueled pages print pairings 子平真诠 keeps for a strong Day Master (食伤生财 on B069, B071, B085; 财官相生 on B064, B085, B102, B107), an Overfueled page prints 官印相生 (B099), and three states and rescues flip (B064 mixed strain with an output rescue where the weak branch reads 官杀化印; B091 枭 strain with a money rescue where it reads 身弱，枭印护身; B108 peers strain with an officer rescue where it reads 比劫帮身).",
+     "fix": "Rule: the STATE and pairing conditions read the band the reader sees (Underfueled = weak, Overfueled = strong, Balanced = neither), taken from ec.band as buildJourneyModel does, and a page check fails any page whose printed pairing or state condition contradicts that band. Sources as already cited in pairings.js: 子平真诠 论食神 (身强食旺而财透), 论财 (财旺生官，身强), 论正官 (官印双全，身轻用印), 论用神成败救应 (财多身弱用比劫)."
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.none",
+   "kind": "status",
+   "now": "Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-011",
+     "severity": "MINOR",
+     "what": "B038 is an extremely strong 丁 with Wood at three quarters of the chart, so its Sage structure is overweight (印重身强). The engine counts an Artisan seated inside a branch as the 透食 that relieves it, so the page reads \"formed\".",
+     "fix": "**Engine:** in the 印 case, test the output with shows(), as the source it cites says (身强透食). B038 then reads status.strained.excess, with the wealth rescue. **Sources:** 子平真诠 论印绶 (印重身强，透食以泄，透财以抑); 滴天髓 (母慈灭子)."
+    },
+    {
+     "id": "BB-09",
+     "severity": "MINOR",
+     "what": "On both Overfueled pages the Sage structure is formed because wealth or output uses the surplus support (身强透食 / 印多用财, 子平真诠 论印绶), and B059's season reading says the Metal \"feeds you more than you have use for\", so leaning on support reads against the page.",
+     "fix": "\"Support holds steady around you, from teachers, credentials and people who speak up for you. You put what you have learned to work, and you come back from a setback by using it.\""
+    },
+    {
+     "id": "BC-001",
+     "severity": "MAJOR",
+     "what": "stateV2 reaches each note by opposite classical paths and the note describes only one of them, so on all nine pages it describes the wrong one: the five Steward pages are weak Day Masters carried by seal or peers (财格佩印 / 比劫帮身, 子平真诠 论财), not robbers held off by a lock, and the four Sage pages are strong Day Masters (Overfueled, seal 41–78%) whose excess seal is formed by an outlet or by wealth (子平真诠 论印绶: 身强印旺，泄身以为秀气; 印多而用财), not support to lean on.",
+     "fix": "Rule: key formed notes by the stateV2 `source` path, not by `breakerId` alone. Split `zhengcai_ge · status.formed.cured` into `.support` (财格佩印 / 比劫帮身) and `.check` (财逢劫…生官以制之, keep the current text there), and `zhengyin_ge · status.formed.none` into `.outlet` (身强透食 / 印多用财) and `.support` (印轻逢杀 / 官印双全, keep the current text without \"can\"). Proposed `.support` (Steward): \"More money and duty reach you than your own strength could carry, and the support around you takes part of the weight. You keep what you earn because you do not carry it alone.\" Proposed `.outlet` (Sage): \"More support and learning surround you than you need, and you give them somewhere to go, in work you show or money you make. You stay well taught and in use, because what you learn keeps turning into output.\" Then check every other `cured` and `none` note against its paths (piancai cured, shishen cured, qisha formed.non"
+    }
+   ]
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.branch",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+   "path_source": "透财而逢食伤 / 官杀在支",
+   "charts_per_6000": 62,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.general",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+   "path_source": "透煞而遇制",
+   "charts_per_6000": 74,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+   "path_source": "透官而逢财印",
+   "charts_per_6000": 185,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.wealth",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+   "path_source": "透财而逢食伤 / 官杀在支",
+   "charts_per_6000": 232,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.guarded",
+   "kind": "status",
+   "new_key": true,
+   "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+   "path_source": "财逢劫而透食以化之，生官以制之",
+   "charts_per_6000": 75,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.output",
+   "kind": "status",
+   "new_key": true,
+   "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+   "path_source": "财逢杀而食神制杀以生财 / 伤官驾杀",
+   "charts_per_6000": 2,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.peers",
+   "kind": "status",
+   "new_key": true,
+   "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+   "path_source": "财格佩印 / 比劫帮身",
+   "charts_per_6000": 133,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.seal",
+   "kind": "status",
+   "new_key": true,
+   "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+   "path_source": "财格佩印 / 比劫帮身",
+   "charts_per_6000": 430,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.none.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Chances reach you from well outside your usual circle, and the deals you strike in passing pay out. You lean on your range, because a new contact turns up whenever an old one closes.",
+   "path_source": "财旺生官 / 财逢食生而身强",
+   "charts_per_6000": 5,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.cured.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart pulls your mind off its own subject, and something else already brings your attention back. You keep the strange angle that makes your thinking yours.",
+   "path_source": "印逢财而劫财以解之 / 官以化财",
+   "charts_per_6000": 26,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.cured.peers",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart pulls your mind off its own subject, and something else already brings your attention back. You keep the strange angle that makes your thinking yours.",
+   "path_source": "印逢财而劫财以解之 / 官以化财",
+   "charts_per_6000": 61,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.none.drained",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your unusual mind has somewhere to work, and the odd angle you take on a problem keeps paying off. What you lean on is your intuition, and a method nobody handed you.",
+   "path_source": "印轻逢杀 / 官印双全 / 身强透食",
+   "charts_per_6000": 352,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.none.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your unusual mind has somewhere to work, and the odd angle you take on a problem keeps paying off. What you lean on is your intuition, and a method nobody handed you.",
+   "path_source": "印轻逢杀 / 官印双全 / 身强透食",
+   "charts_per_6000": 12,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.cured.output",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart turns the pressure up, and something else in it already carries what tempers it. You still meet hard tests, but each one arrives with its answer close by.",
+   "path_source": "去官留杀 (伤官) / 食神制杀 / 官杀化印",
+   "charts_per_6000": 227,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.cured.seal",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart turns the pressure up, and something else in it already carries what tempers it. You still meet hard tests, but each one arrives with its answer close by.",
+   "path_source": "去官留杀 (伤官) / 食神制杀 / 官杀化印",
+   "charts_per_6000": 63,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.none.output",
+   "kind": "status",
+   "new_key": true,
+   "now": "The pressure in your chart has a handle on it, and each hard test turns into proof of what you can do. Your nerve is what you lean on when the stakes climb.",
+   "path_source": "七杀逢制 / 杀印相生",
+   "charts_per_6000": 180,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.none.seal",
+   "kind": "status",
+   "new_key": true,
+   "now": "The pressure in your chart has a handle on it, and each hard test turns into proof of what you can do. Your nerve is what you lean on when the stakes climb.",
+   "path_source": "七杀逢制 / 杀印相生",
+   "charts_per_6000": 76,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured.jinshui",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart pushes back against your voice, and your chart already has the reply. You keep your edge without paying for every sharp remark.",
+   "path_source": "金水伤官要见官",
+   "charts_per_6000": 36,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured.seal",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart pushes back against your voice, and your chart already has the reply. You keep your edge without paying for every sharp remark.",
+   "path_source": "伤官佩印",
+   "charts_per_6000": 132,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured.shuimu",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart pushes back against your voice, and your chart already has the reply. You keep your edge without paying for every sharp remark.",
+   "path_source": "水木伤官，财官两见",
+   "charts_per_6000": 22,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.none.seal",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your voice carries, and your talent opens doors on its own merits. You stand on your skill, since people pay for it whatever they think of your tone.",
+   "path_source": "伤官生财 / 伤官佩印",
+   "charts_per_6000": 54,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.none.wealth",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your voice carries, and your talent opens doors on its own merits. You stand on your skill, since people pay for it whatever they think of your tone.",
+   "path_source": "伤官生财 / 伤官佩印",
+   "charts_per_6000": 200,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.none.general",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You lean on the pleasure you take in the work, and it shows in everything you hand over.",
+   "path_source": "食神生财 / 食带煞而无财",
+   "charts_per_6000": 34,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.none.shielded",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You lean on the pleasure you take in the work, and it shows in everything you hand over.",
+   "path_source": "身弱，枭印护身",
+   "charts_per_6000": 29,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.none.wealth",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You lean on the pleasure you take in the work, and it shows in everything you hand over.",
+   "path_source": "食神生财 / 食带煞而无财",
+   "charts_per_6000": 377,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.branch",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+   "path_source": "透财而逢食伤 / 官杀在支",
+   "charts_per_6000": 33,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.general",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+   "path_source": "透煞而遇制",
+   "charts_per_6000": 45,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+   "path_source": "透官而逢财印",
+   "charts_per_6000": 98,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.wealth",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+   "path_source": "透财而逢食伤 / 官杀在支",
+   "charts_per_6000": 122,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE yueren_ge · status.formed.none.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your hard edge is held in check, and your refusal to yield works for you rather than against you. You count on your nerve whenever something of yours needs guarding.",
+   "path_source": "阳刃用官杀",
+   "charts_per_6000": 169,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE yueren_ge · status.formed.none.wealth",
+   "kind": "status",
+   "new_key": true,
+   "now": "Your hard edge is held in check, and your refusal to yield works for you rather than against you. You count on your nerve whenever something of yours needs guarding.",
+   "path_source": "阳刃用财，食伤生财",
+   "charts_per_6000": 42,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.guarded",
+   "kind": "status",
+   "new_key": true,
+   "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+   "path_source": "财逢劫而透食以化之，生官以制之",
+   "charts_per_6000": 79,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.output",
+   "kind": "status",
+   "new_key": true,
+   "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+   "path_source": "财逢杀而食神制杀以生财 / 伤官驾杀",
+   "charts_per_6000": 6,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.peers",
+   "kind": "status",
+   "new_key": true,
+   "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+   "path_source": "财格佩印 / 比劫帮身",
+   "charts_per_6000": 134,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.seal",
+   "kind": "status",
+   "new_key": true,
+   "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+   "path_source": "财格佩印 / 比劫帮身",
+   "charts_per_6000": 329,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.none.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Earned money comes in on time and stays long enough to build on. You count on steady pay for steady work, and nobody reaches for it.",
+   "path_source": "财旺生官 / 财逢食生而身强",
+   "charts_per_6000": 3,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.formed.cured.output",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart argues with the order you keep, and something else in it settles the matter before it costs you the role. Your standing holds through the friction.",
+   "path_source": "杂煞而制煞以清之 / 官杀化印",
+   "charts_per_6000": 77,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.formed.cured.seal",
+   "kind": "status",
+   "new_key": true,
+   "now": "Something in your chart argues with the order you keep, and something else in it settles the matter before it costs you the role. Your standing holds through the friction.",
+   "path_source": "杂煞而制煞以清之 / 官杀化印",
+   "charts_per_6000": 248,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.cured.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "The support behind you frays at the edges, and your chart already holds what mends it. Your backing stays in place while your study goes on.",
+   "path_source": "印逢财而劫财以解之 / 官以化财",
+   "charts_per_6000": 25,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.cured.peers",
+   "kind": "status",
+   "new_key": true,
+   "now": "The support behind you frays at the edges, and your chart already holds what mends it. Your backing stays in place while your study goes on.",
+   "path_source": "印逢财而劫财以解之 / 官以化财",
+   "charts_per_6000": 68,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.none.drained",
+   "kind": "status",
+   "new_key": true,
+   "now": "Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes.",
+   "path_source": "印轻逢杀 / 官印双全 / 身强透食",
+   "charts_per_6000": 455,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.none.officer",
+   "kind": "status",
+   "new_key": true,
+   "now": "Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes.",
+   "path_source": "印轻逢杀 / 官印双全 / 身强透食",
+   "charts_per_6000": 35,
+   "gate_problems": [],
+   "findings": []
+  }
+ ]
+}

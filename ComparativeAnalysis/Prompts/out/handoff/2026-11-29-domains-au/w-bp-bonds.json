@@ -1,0 +1,900 @@
+{
+ "writer": "bp-bonds",
+ "kind": "domains",
+ "lines": [
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.month_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-21",
+     "severity": "MINOR",
+     "what": "A bind says the two gates hold together; it cannot say where the reader met a partner, and on B076 (29) and B091 (25) it tells the reader they have met one.",
+     "fix": "\"Your job and your home draw on the same circle of people, and you let the line between them stay thin.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.month_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-21",
+     "severity": "MINOR",
+     "what": "A bind says the two gates hold together; it cannot say where the reader met a partner, and on B076 (29) and B091 (25) it tells the reader they have met one.",
+     "fix": "\"Your job and your home draw on the same circle of people, and you let the line between them stay thin.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.year_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You build your own home close to the habits of the one you grew up in, and you return to them more than you expected.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.year_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You build your own home close to the habits of the one you grew up in, and you return to them more than you expected.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.day_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "The people after you pull against the life you share with a partner, but you keep both by moving house or reworking your days.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-015",
+     "severity": "MINOR",
+     "what": "It states a partner and children in the present to readers years from the Day and Hour Gates.",
+     "fix": "\"Once there are people after you to raise or train, they pull against the life you share with a partner, and you keep both by moving house or reworking your days.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.day_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "The people after you pull against the life you share with a partner, but you keep both by moving house or reworking your days.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-015",
+     "severity": "MINOR",
+     "what": "It states a partner and children in the present to readers years from the Day and Hour Gates.",
+     "fix": "\"Once there are people after you to raise or train, they pull against the life you share with a partner, and you keep both by moving house or reworking your days.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.month_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Your work and your home compete for the same hours, and a new job or a new address follows whenever the strain grows too loud.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-019",
+     "severity": "MINOR",
+     "what": "The reader is never the subject of the sentence, and the change arrives as an event that \"follows\".",
+     "fix": "**Rewrite:** \"Your work and your home compete for your hours, and you change jobs or move house when the strain grows too loud.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.month_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Your work and your home compete for the same hours, and a new job or a new address follows whenever the strain grows too loud.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-019",
+     "severity": "MINOR",
+     "what": "The reader is never the subject of the sentence, and the change arrives as an event that \"follows\".",
+     "fix": "**Rewrite:** \"Your work and your home compete for your hours, and you change jobs or move house when the strain grows too loud.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.year_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.year_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.year_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You raise or train the people after you by rules you wrote yourself, because little from the house you grew up in passes to them cleanly.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.year_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You raise or train the people after you by rules you wrote yourself, because little from the house you grew up in passes to them cleanly.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.day_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You, a partner and the young ones you raise or train pull together around one shared aim, your household growing stronger with each passing year.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-22",
+     "severity": "MINOR",
+     "what": "The line ends on a participial tail and a stock phrase, with the household, not the reader, as the last subject.",
+     "fix": "\"You, a partner and the young ones you raise or train pull together around one shared aim, and you feel the household grow stronger for it.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.day_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You, a partner and the young ones you raise or train pull together around one shared aim, your household growing stronger with each passing year.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-22",
+     "severity": "MINOR",
+     "what": "The line ends on a participial tail and a stock phrase, with the household, not the reader, as the last subject.",
+     "fix": "\"You, a partner and the young ones you raise or train pull together around one shared aim, and you feel the household grow stronger for it.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.month_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Your work feeds straight into your household, with you and a partner backing the same plan or running something together.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.month_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Your work feeds straight into your household, with you and a partner backing the same plan or running something together.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Your first family stands behind the home you make, keeping their help close at hand while you build a household with a partner.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Your first family stands behind the home you make, keeping their help close at hand while you build a household with a partner.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_day_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You bring your first family and the people who follow you together, making your own home the place where three generations meet.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-014",
+     "severity": "MINOR",
+     "what": "It tells a 19-year-old that their home already gathers three generations.",
+     "fix": "\"When you make a home of your own, it becomes the place where your first family and the people after you meet.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_day_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You bring your first family and the people who follow you together, making your own home the place where three generations meet.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-014",
+     "severity": "MINOR",
+     "what": "It tells a 19-year-old that their home already gathers three generations.",
+     "fix": "\"When you make a home of your own, it becomes the place where your first family and the people after you meet.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Your first family, your work and your own home all serve one aim, and it gathers force as you carry it from stage to stage.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Your first family, your work and your own home all serve one aim, and it gathers force as you carry it from stage to stage.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You watch one story gather weight across every part of your life, from your first home through work and partnership to the people after you.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month_day_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You watch one story gather weight across every part of your life, from your first home through work and partnership to the people after you.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You carry skills learned in your first home through your career into the people you train, becoming the link that passes them forward.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-28",
+     "severity": "MINOR",
+     "what": "The label names two gates for a three-gate frame, so it disagrees with the line beneath it (\"three generations\").",
+     "fix": "Label a frame by all its gates: \"Year, Day and Hour join · 巳酉\"."
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You carry skills learned in your first home through your career into the people you train, becoming the link that passes them forward.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-28",
+     "severity": "MINOR",
+     "what": "The label names two gates for a three-gate frame, so it disagrees with the line beneath it (\"three generations\").",
+     "fix": "Label a frame by all its gates: \"Year, Day and Hour join · 巳酉\"."
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.day_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You spend years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.day_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You spend years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.month_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Late evenings and calls on days off wear quietly at your home life, and you guard one part of every week from your work.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.month_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Late evenings and calls on days off wear quietly at your home life, and you guard one part of every week from your work.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.month_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Your work rubs at the people after you in small ways, a missed evening or a forgotten promise that you make up to them in person.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.month_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Your work rubs at the people after you in small ways, a missed evening or a forgotten promise that you make up to them in person.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.year_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You settle an old irritation from your first home one small argument at a time, after it follows you into your life with a partner.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.year_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You settle an old irritation from your first home one small argument at a time, after it follows you into your life with a partner.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.year_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You notice a tone or a rule from your childhood rubbing at how you treat the children you raise or train, and smooth it over before it grows.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-013",
+     "severity": "MINOR",
+     "what": "A present-tense claim about raising children reaches readers of 19 and 22; R3 keeps this line undated, so the wording itself has to hold at any age.",
+     "fix": "\"When you raise or train someone younger, you hear a tone or a rule from your own childhood in how you treat them, and you smooth it over before it grows.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.harm.year_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You notice a tone or a rule from your childhood rubbing at how you treat the children you raise or train, and smooth it over before it grows.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-013",
+     "severity": "MINOR",
+     "what": "A present-tense claim about raising children reaches readers of 19 and 22; R3 keeps this line undated, so the wording itself has to hold at any age.",
+     "fix": "\"When you raise or train someone younger, you hear a tone or a rule from your own childhood in how you treat them, and you smooth it over before it grows.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.day_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "The same argument returns at home between you and those who follow you, but you break the loop by changing your own rule first.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.day_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "The same argument returns at home between you and those who follow you, but you break the loop by changing your own rule first.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.month_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You bring the standards of your work home, holding a partner to the demands you make of colleagues until you draw a line where the job stops.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.month_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You bring the standards of your work home, holding a partner to the demands you make of colleagues until you draw a line where the job stops.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.month_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.month_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.year_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You hear old house rules from your childhood in your own voice with a partner, and rewrite them one at a time as they come back.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-012",
+     "severity": "MINOR",
+     "what": "The three-gate 三刑 borrows the two-gate year_day text, leaves the month (work) out, and the same page already reads year-day as a clash (\"breaks sharply from the home of your childhood\"), so that pair gets two lines pulling opposite ways; 三命通会 论刑 reads 寅巳申 as one three-way 无恩之刑.",
+     "fix": "New unit `TEMPLATED tpl_depth · bond.punish.trio.year_month_day`: \"Your first family, your work and your home rub against each other in turn, the same old friction moving from one to the next, and you settle it once you see it travel.\" Drop the pair lines the trio covers."
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.year_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You hear old house rules from your childhood in your own voice with a partner, and rewrite them one at a time as they come back.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-012",
+     "severity": "MINOR",
+     "what": "The three-gate 三刑 borrows the two-gate year_day text, leaves the month (work) out, and the same page already reads year-day as a clash (\"breaks sharply from the home of your childhood\"), so that pair gets two lines pulling opposite ways; 三命通会 论刑 reads 寅巳申 as one three-way 无恩之刑.",
+     "fix": "New unit `TEMPLATED tpl_depth · bond.punish.trio.year_month_day`: \"Your first family, your work and your home rub against each other in turn, the same old friction moving from one to the next, and you settle it once you see it travel.\" Drop the pair lines the trio covers."
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.year_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You hold the people after you to the standards you were raised on, with the same friction repeating until you decide which of those rules to keep.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-014",
+     "severity": "MINOR",
+     "what": "The full 三刑 borrows the Year–Hour key, so its label names four gates while its text reads two. The Year–Hour pair then prints twice, with opposite claims, against R3's one line per pair.",
+     "fix": "Give the full 丑戌未 its own unit, bond.punish.full, printed once, and drop the pairs it covers: \"The same friction runs from your first home through your work and your own home to the people after you. It eases each time you change your own part in it.\" **Source:** 三命通会 论刑 (丑戌未 三刑)."
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.punish.year_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You hold the people after you to the standards you were raised on, with the same friction repeating until you decide which of those rules to keep.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-014",
+     "severity": "MINOR",
+     "what": "The full 三刑 borrows the Year–Hour key, so its label names four gates while its text reads two. The Year–Hour pair then prints twice, with opposite claims, against R3's one line per pair.",
+     "fix": "Give the full 丑戌未 its own unit, bond.punish.full, printed once, and drop the pairs it covers: \"The same friction runs from your first home through your work and your own home to the people after you. It eases each time you change your own part in it.\" **Source:** 三命通会 论刑 (丑戌未 三刑)."
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "What you struggle with at home reappears in the people after you, and breaking the habit in yourself first keeps them from inheriting it.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-020",
+     "severity": "MINOR",
+     "what": "The close is counsel in descriptive dress, and its subject is a gerund, not the reader.",
+     "fix": "**Rewrite:** \"What you struggle with at home shows up again in the people after you, and you break the habit in yourself before they take it on.\""
+    },
+    {
+     "id": "BC-017",
+     "severity": "MINOR",
+     "what": "The close is a counsel line in the shape of a fact.",
+     "fix": "\"What you struggle with at home shows up again in the people after you, and you break the habit in yourself before they take it on.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "What you struggle with at home reappears in the people after you, and breaking the habit in yourself first keeps them from inheriting it.",
+   "now": null,
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BA-020",
+     "severity": "MINOR",
+     "what": "The close is counsel in descriptive dress, and its subject is a gerund, not the reader.",
+     "fix": "**Rewrite:** \"What you struggle with at home shows up again in the people after you, and you break the habit in yourself before they take it on.\""
+    },
+    {
+     "id": "BC-017",
+     "severity": "MINOR",
+     "what": "The close is a counsel line in the shape of a fact.",
+     "fix": "\"What you struggle with at home shows up again in the people after you, and you break the habit in yourself before they take it on.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "You make the same mistake at work and at home, taking on too much and resenting it later, catching it sooner each time it returns.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "You make the same mistake at work and at home, taking on too much and resenting it later, catching it sooner each time it returns.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "The quarrel you grew up around repeats in your own home with a partner, and you end it by changing your own part in it.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "The quarrel you grew up around repeats in your own home with a partner, and you end it by changing your own part in it.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.year_hour.lived",
+   "kind": "bond",
+   "new_key": true,
+   "version": "lived",
+   "base_now": "Your childhood plays out again around the young ones in your care, and the old scene gets a different ending once you recognise it early.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.year_hour.coming",
+   "kind": "bond",
+   "new_key": true,
+   "version": "coming",
+   "base_now": "Your childhood plays out again around the young ones in your care, and the old scene gets a different ending once you recognise it early.",
+   "now": null,
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.day_hour.coming",
+   "kind": "bond",
+   "now": "In your later years, you will find the household you make with a partner drawing the younger ones around you inside it.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.bind.day_hour.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": [
+    {
+     "id": "BB-17",
+     "severity": "MINOR",
+     "what": "The participle phrase does not parse on first read, the line opens \"In your later years\" instead of on the chapter, and it states a shared household as fact to a 25-year-old.",
+     "fix": "\"In your Late Chapter, you draw the younger people around you into your home, and you build your later years around that household.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.day_hour.lived",
+   "kind": "bond",
+   "now": "By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.bind.day_hour.lived and TEMPLATED tpl_depth · bond.selfpunish.year_day: shared run \"home with a partner and\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.month_hour.coming",
+   "kind": "bond",
+   "now": "Your later life will hold on to the people and crafts of your rising years, with that working circle staying beside you.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.bind.month_hour.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": [
+    {
+     "id": "BC-004",
+     "severity": "MAJOR",
+     "what": "DOM-P2 A ruled that forward Late Chapter lines open on the chapter and say what the reader does with it, not an event that will happen; DOM-P2 only reached the one coming bond line that carried an age hook (bond.frame.year_hour.coming), so the rest still forecast events with \"your later life\", \"your later years\" or \"your working momentum\" as subject, and one makes the Late Chapter the subject.",
+     "fix": "Extend DOM-P2 to every `.coming` bond line, in the shape bond.frame.year_hour.coming already has. bind.month_hour.coming: \"In your Late Chapter, you keep the people and the crafts of your rising years beside you and build your later work around that circle.\" · bind.year_hour.coming: \"In your Late Chapter, you hand the habits of your first home to the young ones you guide, until your later years echo your earliest ones.\" · clash.month_hour.coming: \"In your Late Chapter, you let the career of your rising years go and turn toward work that fits the life you have then.\" · selfpunish.month_hour.coming: \"In your Late Chapter, you meet an old working habit a second time, and you see it coming and turn it down.\" · frame.month_hour.coming: \"In your Late Chapter, you carry your working momentum on beside the people you trained, and they become your closest allies.\" · frame.year_month.coming: \"In y"
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.bind.year_hour.coming",
+   "kind": "bond",
+   "now": "Your later years will come to echo your earliest ones, as you hand the habits of your first home to the young ones you guide.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.bind.year_hour.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": [
+    {
+     "id": "BB-16",
+     "severity": "MINOR",
+     "what": "Same as BB-14: the chapter-shaped subject leads and the reader acts only in the tail.",
+     "fix": "\"In your Late Chapter, you hand the habits of your first home to the young ones you guide, and you see your earliest years again in theirs.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.month_hour.coming",
+   "kind": "bond",
+   "now": "Your later life will outgrow the career you shape in your rising years, and when the Late Chapter opens you will change course rather than cling to it.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.clash.month_hour.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": [
+    {
+     "id": "BB-14",
+     "severity": "MINOR",
+     "what": "A forward Late Chapter line left outside DOM-P2: it forecasts an event, its subjects are \"Your later life\" and \"the Late Chapter\", and it does not open on the chapter as its lived twin does.",
+     "fix": "\"In your Late Chapter, you let go of the career your rising years built and turn toward work that fits your later life.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.year_month.coming",
+   "kind": "bond",
+   "now": "In your late teens, you will leave home early to follow work your family never pictured for you.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.clash.year_month.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.year_month.lived",
+   "kind": "bond",
+   "now": "From your late teens, you made your own way early and away from home, in a trade nobody in your family had chosen.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-20",
+     "severity": "MINOR",
+     "what": "Same age hook as BB-19.",
+     "fix": "\"In your Rising Chapter, you made your own way early and away from home, in a trade nobody in your family had chosen.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.month_day_hour.coming",
+   "kind": "bond",
+   "now": "You will keep building on what you begin in your rising years, as your home and the next generation add to it through each later decade.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.frame.month_day_hour.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.month_hour.coming",
+   "kind": "bond",
+   "now": "Your working momentum will carry far into your later years, with those you train turning into your closest allies.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.frame.month_hour.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": [
+    {
+     "id": "BB-15",
+     "severity": "MINOR",
+     "what": "Same as BB-14: the subject is \"Your working momentum\", not the reader, and the line does not open on the chapter.",
+     "fix": "\"In your Late Chapter, you carry the drive of your working years forward, with the people you train standing beside you as allies.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_hour.lived",
+   "kind": "bond",
+   "now": "In your Late Chapter, you have taken up something your first family started and built on it beside the people after you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-016",
+     "severity": "MINOR",
+     "what": "Every other lived Late Chapter bond now opens \"In your Late Chapter, you have …\" (DOM-P1); this one claims a long span of \"later years\" to a reader one year into the gate.",
+     "fix": "\"In your Late Chapter, you have taken up something your first family started and built on it beside the people after you.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month.coming",
+   "kind": "bond",
+   "now": "Your working life will start at a run, with parents or siblings opening its first doors for you.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.frame.year_month.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived",
+   "kind": "bond",
+   "now": "From your late teens, you walked into openings your parents or siblings had made, the family you grew up in giving your working life a running start.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-19",
+     "severity": "MINOR",
+     "what": "The lived beat keeps the age hook DOM-P1 took out of the Late Chapter bond lines and ends on a dangling absolute phrase (scope of DOM-P1 for Rising Chapter lines to confirm with the owner).",
+     "fix": "\"In your Rising Chapter, you walked into openings your parents or siblings had made, and you started your working life at a run.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.none_hard",
+   "kind": "bond",
+   "now": "You move from one chapter of your life to the next without a sharp break, because no clash, punishment or harm sits between your gates.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BB-23",
+     "severity": "MINOR",
+     "what": "On a no-hour chart the line rules out a hard bond at a gate the chart cannot read (R5 limits MISSING to the three known pillars; the bonds should follow).",
+     "fix": "Engine prints a no-hour variant: \"You move between the chapters your birth date shows without a sharp break, because nothing in those three parts of your chart pulls hard against the rest.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.month_hour.coming",
+   "kind": "bond",
+   "now": "Your later life will bring back an old working habit, and the second time around you will see it coming and turn it down.",
+   "gate_problems": [
+    "TEMPLATED tpl_depth · bond.selfpunish.month_hour.coming [bond]: a coming bond line forecasts with \"will\" (AU-13, DOM-P2)"
+   ],
+   "findings": [
+    {
+     "id": "BB-18",
+     "severity": "MINOR",
+     "what": "Same as BB-14: an event forecast with \"Your later life\" as subject.",
+     "fix": "\"In your Late Chapter, you meet an old working habit a second time, and you see it coming and turn it down.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.year_month",
+   "kind": "bond",
+   "now": "You play the role you had in your family again at work, the peacemaker or the one who carries everything, and change it once you see it twice.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "BC-011",
+     "severity": "MINOR",
+     "what": "When one branch repeats (辰辰辰, 亥亥, 酉酉酉), R3's one-line-per-pair rule prints the same relation three times in three wordings, and \"a new address\" and \"moving house\" both land on B134.",
+     "fix": "Engine: when one relation between the same two branches repeats across several gate pairs, print it once across all its gates, as the 三刑 trio rule already does, using the earliest pair's text."
+    }
+   ]
+  }
+ ]
+}

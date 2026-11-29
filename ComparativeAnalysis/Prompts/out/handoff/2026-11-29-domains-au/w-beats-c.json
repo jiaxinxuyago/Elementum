@@ -1,0 +1,1075 @@
+{
+ "writer": "beats-c",
+ "kind": "domains",
+ "lines": [
+  {
+   "key": "POSITION bijian_hour_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "bijian_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own.",
+   "now": "In your Late Chapter your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you.",
+   "gate_problems": [
+    "POSITION bijian_hour_branch · domain_climb.Family.lived [lived]: retells How you are (family, people, equals, them, manage); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION bijian_hour_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "bijian_hour_branch",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "In later life you grow through two or three peers who expect as much of you as you expect of yourself. Because you learn only from someone who meets you on level ground, you let advice from anyone who talks down to you pass straight by. You notice within weeks whenever that small company drops away.",
+   "now": "A few equals have taught you most in your Late Chapter, friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DD-10",
+     "severity": "MINOR",
+     "what": "These Late Chapter beats put the chapter mid-sentence, where DOM-P1 opens on it, and their first sentence has a thing as subject, not the reader. Four more units of this shape are in DD-02.",
+     "fix": "pianyin_hour_stem: \"By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack.\" bijian_hour_branch: \"Through your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class.\" pianyin_hour_branch: \"By your Late Chapter you have narrowed your questions to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, and you have shared less of what you found than people would like.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "bijian_hour_stem",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You measure yourself against your own last attempt now, not against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
+   "now": "In your Late Chapter you have taken on each new thing alone, without a class or a coach to keep you at it. You have become more fully your own person than at any age before, and less willing to be judged by anyone else.",
+   "gate_problems": [
+    "POSITION bijian_hour_stem · domain_climb.Growth.lived [lived]: retells How you are (alone, anyone, else); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "bijian_hour_stem",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "In your family you manage alone and see more than you say, and your relatives know it. Because asking for help feels like losing ground, you keep your troubles to yourself until they are over. You are admired for it by the younger ones, and harder for them to reach than you know.",
+   "now": "You have handled your own affairs in your Late Chapter, the paperwork and the repairs and the lean months alike. You turned down so much help that the people after you stopped offering it and started copying you instead.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-18",
+     "severity": "MINOR",
+     "what": "The chapter sits in the middle of the sentence (the fix opens on \"Through\" so it does not repeat the Rival beat's \"In your Late Chapter\" on the same page).",
+     "fix": "\"Through your Late Chapter you have handled your own affairs, the paperwork and the repairs and the lean months alike. You turned down so much help that the people after you stopped offering it and started copying you instead.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_climb.Family.ahead",
+   "kind": "ahead",
+   "seat": "jiecai_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You are pulled toward the strong-willed people in your family, the ones who push back and want their share. Because you respect whoever stands up to you, you give most to whoever argues hardest, and the quieter ones get less of you. You love a full and noisy table more than a calm one.",
+   "now": "Through your Late Chapter you share your attention among the people after you as fairly as you can, though each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-018",
+     "severity": "MINOR",
+     "what": "\"They\" can mean the keys, the years or the people. The keys image is borrowed from the seat's relations line and does not decode.",
+     "fix": "\"Through your Late Chapter you share your attention among the people after you as fairly as you can, though each of them is sure their claim comes first. You enjoy those loud years most while your home and your money stay in your own hands.\""
+    },
+    {
+     "id": "DA-05",
+     "severity": "MINOR",
+     "what": "Two images in a row and an unclear \"they\" leave the reader decoding the close.",
+     "fix": "\"Through your Late Chapter you share your time and money among the people after you, though each of them is sure their claim comes first. You give most of it away and keep one share of your own, and those years run louder and warmer for it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "jiecai_hour_branch",
+   "domain": "Wealth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You treat money as something shared, and you find it hard to say no when someone close asks for help. Because loyalty matters more to you than a full account, you give first and count later, and the counting rarely feels good. You keep wealth best when the limit is fixed before anyone asks.",
+   "now": "In your Late Chapter your money has moved through your circle, split with friends in a bad year and shared with younger people starting out. You have had most of it back in loyalty rather than cash, and that has been the return you valued most.",
+   "gate_problems": [
+    "POSITION jiecai_hour_branch · domain_climb.Wealth.lived [lived]: retells How you are (money, shared, loyalty); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "jiecai_hour_stem",
+   "domain": "Wealth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You back the people you believe in, a friend's new start or a bold plan you wish were yours, and you give with an open hand. Because a confident request feels like a dare, you match it before you have thought it through. You know which of your gifts were really losses, though you never claim them back.",
+   "now": "In your Late Chapter money has moved through your circle in both directions, your share going into friends' plans and their help coming back when you needed it. You have kept a quiet score of who backed whom, without losing a friend over it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-011",
+     "severity": "MINOR",
+     "what": "The Late Chapter beat names only friends. The Hour Gate's people are the people after you (三命通会 论六亲: the hour pillar is the children), as the same seat's ahead beat and seat card say (\"the boldest plans of the people after you\").",
+     "fix": "\"In your Late Chapter money has moved between you and the people after you in both directions, your share going into their plans and their help coming back when you needed it. You have kept a quiet score of who backed whom, without losing anyone over it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "jiecai_hour_stem",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You grow fastest with a rival in view, a friend one step further on or a colleague who just did what you meant to do. Because a contest wakes you up, you match every move you admire and then try to beat it. Cautious company bores you, but you come alive around anyone daring enough to race you.",
+   "now": "You have kept a contest going with people half your age in your Late Chapter, matching their pace in whatever they take up. You have won more of those races than anyone expected, and lost the rest with good grace.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "piancai_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You love it best when your whole family gathers for a few full days, and you plan those days months early. Because distance has never felt like loss to you, long gaps between visits pass without worry. You travel far for a short visit, and the people you miss get many arrivals and few long stays.",
+   "now": "Your family has spread to new places in your Late Chapter, the people after you settling far from you and from each other. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own.",
+   "gate_problems": [
+    "POSITION piancai_hour_branch · domain_climb.Family.lived [lived]: retells How you are (family, people, far); say what those years built (AU-2)",
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-19",
+     "severity": "MINOR",
+     "what": "The chapter sits in the middle of the sentence.",
+     "fix": "\"In your Late Chapter your family has spread to new places, the people after you settling far from you and from each other. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Wealth.recognition",
+   "kind": "recognition",
+   "seat": "piancai_hour_branch",
+   "domain": "Wealth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you put money into movement before you think of reserves. Your money is always on its way somewhere, and it comes back to you by routes nobody planned.",
+   "now": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you put money into movement before you think of reserves. Your money is always on its way somewhere, and it comes back to you by routes nobody planned.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-031",
+     "severity": "MINOR",
+     "what": "\"Motion\" and \"movement\" sit in one unit, under a headline that says \"keeps moving\", and the close's subject is \"Your money\".",
+     "fix": "\"You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you spend on the next plan before you think of reserves. You always have money on its way somewhere, and it comes back to you by routes nobody planned.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "piancai_hour_branch",
+   "domain": "Wealth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you put money into movement before you think of reserves. Your money is always on its way somewhere, and it comes back to you by routes nobody planned.",
+   "now": "In your Late Chapter your money has come in sideways, through late ventures and deals struck while travelling. You have spent much of it as fast as it arrived, and that motion has kept new chances reaching you.",
+   "gate_problems": [
+    "POSITION piancai_hour_branch · domain_climb.Wealth.lived [lived]: retells How you are (late, money, through, motion); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DB-003",
+     "severity": "MAJOR",
+     "what": "Each seat writes its own definite past for the same years and the same money. When two seats share a gate, the page either says the same thing twice (with \"since your late teens\" or \"In your Late Chapter\" opening both beats) or tells the reader two opposite things about the same stretch of savings. Sources: the classics read a pillar's stem and branch together (天干透出, 地支藏用), and a Rival beside a Steward in one pillar is 劫财夺财, the Rival taking what the Steward keeps (子平真诠 论财; 三命通会 论劫财).",
+     "fix": "**Rule in domainsResolve:** when two seats of one domain share a gate, show one composed beat keyed by the pair (stem character × branch character), or show the branch beat only under its own frame (\"Underneath, …\"), which the page check keeps from restating the stem beat. When the same character sits on stem and branch, show one beat. Sample joint line (Steward stem with Rival branch, Month, lived): \"Since your late teens you have earned a steady salary and spent much of it keeping pace with your friends, so your income has grown faster than your reserve.\" Evidence: 8 of 33 Wealth pages here."
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_climb.Wealth.ahead",
+   "kind": "ahead",
+   "seat": "piancai_hour_branch",
+   "domain": "Wealth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you put money into movement before you think of reserves. Your money is always on its way somewhere, and it comes back to you by routes nobody planned.",
+   "now": "Through your Late Chapter you do best with money in motion, saying yes to offers from far away and to the move that sets it going again. You keep most of it travelling, sleeping best while one part stays untouched.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-028",
+     "severity": "MINOR",
+     "what": "Two participle tails and a vague \"move that sets it going again\" stack images without saying what the reader does.",
+     "fix": "\"Through your Late Chapter you do best with money in motion, and you say yes to offers from far away. You keep most of it moving and one part untouched, and that untouched part is what lets you sleep.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_hour_stem · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "piancai_hour_stem",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You widen your range whenever life allows, a new field or a new place or a crowd you know nothing about. Because being a beginner keeps you awake and curious, a life that only repeats itself bores you within months. You surprise the people around you with how many times you begin again.",
+   "now": "In your Late Chapter you have kept moving, into new work, new places and friendships with people much younger. You have come out of each move more curious than people your age, and less settled than anyone expected.",
+   "gate_problems": [
+    "POSITION piancai_hour_stem · domain_climb.Growth.lived [lived]: retells How you are (new, people, curious); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "pianyin_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep family life quiet and close, with a small number of people who know when to leave you be. Because your private life comes before a full house, you see your relatives less than they would like and love them no less. You sense trouble in one of them long before anyone mentions it, by an intuition they find odd.",
+   "now": "In your Late Chapter your private work has filled more of your afternoons, and you have welcomed only the quietest visits. You have built a family life with more silence in it than most, and the few who share it know you best.",
+   "gate_problems": [
+    "POSITION pianyin_hour_branch · domain_climb.Family.lived [lived]: retells How you are (private, family, life, know); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "pianyin_hour_branch",
+   "domain": "Mind",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You spend your best hours alone with one odd subject at a time, turning it over until it comes clear. Because understanding is the thing you value most, you guard those hours closely and resent the phone call that breaks them. You surprise people with how sharp you are, and with how little of it you show.",
+   "now": "The questions you think about have narrowed in your Late Chapter to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, and you have shared less of what you found than people would like.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DD-10",
+     "severity": "MINOR",
+     "what": "These Late Chapter beats put the chapter mid-sentence, where DOM-P1 opens on it, and their first sentence has a thing as subject, not the reader. Four more units of this shape are in DD-02.",
+     "fix": "pianyin_hour_stem: \"By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack.\" bijian_hour_branch: \"Through your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class.\" pianyin_hour_branch: \"By your Late Chapter you have narrowed your questions to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, and you have shared less of what you found than people would like.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "pianyin_hour_branch",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "Interests and habits that no longer tell you anything new fall away, and you hold on hard to the few that do. Because you grow by going deeper more than wider, you look as if you are doing less while you understand more. You care less each year about keeping up, and more about getting one obscure thing exactly right.",
+   "now": "In your Late Chapter the commitments you took on from habit have gone, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-11",
+     "severity": "MINOR",
+     "what": "Both Late beats on D195 open \"In your Late Chapter\", and this one's subject is \"the commitments\".",
+     "fix": "\"By your Late Chapter you have dropped the commitments you took on from habit, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "pianyin_hour_stem",
+   "domain": "Mind",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You see the shape of a problem before anyone has finished describing it to you. Because your judgement rests on patterns gathered from odd corners, you can name the answer long before you can show the working, and people find that hard to follow. You rarely explain how you got there, and some people stop asking.",
+   "now": "Your intuitions have hardened into a private method in your Late Chapter, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DD-10",
+     "severity": "MINOR",
+     "what": "These Late Chapter beats put the chapter mid-sentence, where DOM-P1 opens on it, and their first sentence has a thing as subject, not the reader. Four more units of this shape are in DD-02.",
+     "fix": "pianyin_hour_stem: \"By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack.\" bijian_hour_branch: \"Through your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class.\" pianyin_hour_branch: \"By your Late Chapter you have narrowed your questions to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, and you have shared less of what you found than people would like.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "pianyin_hour_stem",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "With each decade you become more of the odd one, and you stop apologising for it. Because the unusual is where you feel most yourself, you drop the roles and habits that were only for show. You buy the out-of-print book and write to the one person still working on the question.",
+   "now": "A subject most people your age would never touch has become yours in your Late Chapter, and the interests you kept for appearances have fallen away. You have grown harder to place and more at ease with it, the strange one by choice now.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "qisha_hour_branch",
+   "domain": "Health",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You treat your body as something to challenge, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+   "now": "In your Late Chapter your body has answered every hard test you set it, and your strength has returned with every new round of training. You have pushed past the point of rest in tired weeks out of pride, and felt it for days afterwards.",
+   "gate_problems": [
+    "POSITION qisha_hour_branch · domain_climb.Health.lived [lived]: retells How you are (body, hard, strength, days); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DC-004",
+     "severity": "MAJOR",
+     "what": "On Health, the lead seat's lived beat repeats the recognition's dip-and-recovery loop. R10 asks it to say what that gate's years built, so the page says one thing twice.",
+     "fix": "**Rule for Health:** How you are owns the loop (what drains you, what restores you). The lived beat names what the gate's years left: a habit kept, a reserve, a lesson, a change. **Page check:** a seat's recognition and its lived beat share no two of meal, sleep, rest, night and care. **Scope:** rewrite 6 keys (9 versions). **Sample** (shishen_month_branch lived): \"Since your late teens you have built a routine around your work, the meal you never skip and the early night before a big day. You have leaned on that routine through busy months more than on willpower.\" **Sample** (qisha_hour_branch lived): \"In your Late Chapter your body has answered every hard test you set it, and your strength has come back with each new round of training. You have learned to plan your rest days the way you once planned your hardest ones.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Family.recognition",
+   "kind": "recognition",
+   "seat": "qisha_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Because a crisis brings out your best nerve, you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
+   "now": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Because a crisis brings out your best nerve, you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-006",
+     "severity": "MINOR",
+     "what": "\"Nerve\" is in 17 Rival units (from the locked deflines outward) and 15 General units, so the two characters read as one quality. 劫财 is daring with what is shared; 七杀 is steadiness under outside pressure (子平真诠 论偏官).",
+     "fix": "Keep \"nerve\" for the Rival, whose deflines are locked. Give the General its own word (\"grit\", \"steadiness\", \"a cool head\") in its 15 units. Worked swaps: CR-014 and CR-035."
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "qisha_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Because a crisis brings out your best nerve, you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
+   "now": "The people after you have leaned on your strength in hard moments in your Late Chapter. You took on the worst of each crisis yourself and kept your own worries out of their sight.",
+   "gate_problems": [
+    "POSITION qisha_hour_branch · domain_climb.Family.lived [lived]: retells How you are (worst, crisis, their); say what those years built (AU-2)",
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-15",
+     "severity": "MINOR",
+     "what": "Two \"in\" phrases stack at the end, and on D144 the beat shares its opener (\"The people after you have\") with the General at the Hour Gate.",
+     "fix": "\"In your Late Chapter the people after you have leaned on your strength in hard moments. You took on the worst of each crisis yourself and kept your own worries out of their sight.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "qisha_hour_branch",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You grow the way you always have, by taking on something difficult and holding yourself to it. Because an easy stretch makes you uneasy, you start a new practice or project long after others have stopped, and you finish it. You find unplanned days harder than hard work, and the quiet is what tests you most.",
+   "now": "In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a demanding new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "qisha_hour_stem",
+   "domain": "Career",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You are the one handed the crisis and the deadline nobody else will carry. Because pressure is where you feel useful, you take on the hard jobs other people step away from. What you find hardest is a calendar with nothing urgent in it, which you fill fast.",
+   "now": "In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the project already failing. You came out of each one with more nerve than you took in, and with a name as the person to call.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-003",
+     "severity": "MAJOR",
+     "what": "One close frame (\"come out of X more Y than you went in\") carries the General, the Rival, the Twin and the 殺印 pairing, so the units printed together on one page end the same way.",
+     "fix": "**Rule:** add \"come out of / came out of … (more, with, tougher)\" to the R16 page check, at most once a page. **Rewrites:** · sha_yin: \"Underneath, every hard stretch at work ends in a step up for you, and the pattern grows stronger with age.\" · qisha helping ahead: \"You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through.\" · qisha_month_branch lived: \"You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have won more trust with each crisis, until the hardest work reaches you first.\" · its lived_past: \"From your late teens to your mid-thirties you asked for the hard assignment, the failing project or the client nobody else could handle. You won more trust with each crisis, until the hardest work reached you first.\" · qisha_hour_stem lived: \"In y"
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "qisha_hour_stem",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You change by getting better at pressure, using less force to get the same result. Because you have tested yourself so many times, you know your limits well, and you spend your energy where it counts. You lose your temper less than you did, winning more ground by waiting.",
+   "now": "The hard tests have kept coming in your Late Chapter, and you have met them with better timing and a cooler head. You have picked the battles that mattered and let the rest pass, making fewer enemies than in your younger fights.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "qisha_hour_stem",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You protect your family by making them strong, the hard lesson given early and the risk faced together. Because you trust pressure to build people, you push the young ones harder than outsiders and stand closest to them in a crisis. You are at your best with them in a storm, and less sure of yourself on the calm days.",
+   "now": "The people after you have brought you their hardest weeks in your Late Chapter, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-16",
+     "severity": "MINOR",
+     "what": "The chapter sits in the middle of the sentence, against DOM-P1, and on D144 the opener repeats the unit in DA-15.",
+     "fix": "\"Through your Late Chapter you have been the one the people after you bring their hardest weeks to, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "shangguan_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You love your family through talk, about ideas and plans and whatever they are getting wrong. Because saying the true thing is how you stay close, you are sharper with the people you love than with anyone else, and the gentler ones keep their distance. You want a family with plenty to say, and a quiet week with them is the one you like least.",
+   "now": "In your Late Chapter the talk in your family has got sharper and funnier, and the people after you have learned to answer you back. You have been proudest when one of them beat you in an argument, though you have rarely said so.",
+   "gate_problems": [
+    "POSITION shangguan_hour_branch · domain_climb.Family.lived [lived]: retells How you are (talk, family, sharper, people, them); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "shangguan_hour_branch",
+   "domain": "Mind",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep your mind busy with projects and opinions, and an empty week wears you down faster than a hard one. Since an idea feels finished to you only once it has been argued, you go looking for a debate when none comes to you. Your thinking stays quick while it has something to take apart, and it dulls within days when it has none.",
+   "now": "In your Late Chapter your mind has kept finding new work, a project or a cause picked up whenever an old one ran out. You have argued more with every year, and the arguing has kept your mind younger than your age.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_hour_branch · domain_climb.Mind.ahead",
+   "kind": "ahead",
+   "seat": "shangguan_hour_branch",
+   "domain": "Mind",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep your mind busy with projects and opinions, and an empty week wears you down faster than a hard one. Since an idea feels finished to you only once it has been argued, you go looking for a debate when none comes to you. Your thinking stays quick while it has something to take apart, and it dulls within days when it has none.",
+   "now": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-09",
+     "severity": "MINOR",
+     "what": "How you are on both pages says \"You sleep best in the weeks when one hard problem has all of your attention\". On D047 the pair line already says \"say out loud\".",
+     "fix": "\"Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You stay with an idea that grips you until you have argued it out with someone.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "shangguan_hour_stem",
+   "domain": "Career",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You do your best work where you can say what you think, and a job that asks for quiet manners tires you. Because your skill has grown faster than your patience for rules, you are better at the job than many who manage it. You judge yourself by the work alone, never by the rank of whoever praised it.",
+   "now": "Your work has grown bolder in your Late Chapter, and you have said in public what you once kept back. You have outlasted the jobs that wanted a quieter voice, doing better work in each one that replaced them.",
+   "gate_problems": [
+    "POSITION shangguan_hour_stem · domain_climb.Career.lived [lived]: retells How you are (work, grown, better); say what those years built (AU-2)",
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DC-016",
+     "severity": "MINOR",
+     "what": "It does not open on the chapter as DOM-P1 ruled. \"Outlasted\" is also the page's third outlast, after the Steward's How you are and the Virtuoso stem beat.",
+     "fix": "\"In your Late Chapter your work has grown bolder, and you have said in public what you once kept back. You have moved past the jobs that wanted a quieter voice and done better work in each one that followed.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shangguan_hour_stem · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "shangguan_hour_stem",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You grow where someone has said a thing cannot be done, a rule to question or a method to beat. Because being told how bores you before it tires you, you leave a settled position sooner than others think wise. You speak more plainly after every break, whatever it costs you.",
+   "now": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You have grown more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+   "gate_problems": [
+    "POSITION shangguan_hour_stem · domain_climb.Growth.lived [lived]: retells How you are (said, others, break); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "shishen_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You treat anyone who eats at your home every week as family, and a regular guest matters to you as much as a cousin. Because cooking for people is the pleasure you never tire of, you keep inviting them in years when others have given up hosting. You would feel lost in a home that no one visits, and yours stays busy because of it.",
+   "now": "Your home has filled with the people after you in your Late Chapter, and with friends who come for the food. You have hosted more in this stretch than in any earlier decade, and lately the people you once fed have started cooking for you.",
+   "gate_problems": [
+    "POSITION shishen_hour_branch · domain_climb.Family.lived [lived]: retells How you are (home, people, cooking); say what those years built (AU-2)",
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-21",
+     "severity": "MINOR",
+     "what": "The chapter sits in the middle of the sentence.",
+     "fix": "\"Through your Late Chapter your home has filled with the people after you, and with friends who come for the food. You have hosted more in this stretch than in any earlier decade, and lately the people you once fed have started cooking for you.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Family.ahead",
+   "kind": "ahead",
+   "seat": "shishen_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You treat anyone who eats at your home every week as family, and a regular guest matters to you as much as a cousin. Because cooking for people is the pleasure you never tire of, you keep inviting them in years when others have given up hosting. You would feel lost in a home that no one visits, and yours stays busy because of it.",
+   "now": "Through your Late Chapter you keep a table the people after you stay at longer each year, for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-13",
+     "severity": "MINOR",
+     "what": "Under the Artisan at the Hour Gate on D106 and D129 (\"come to rest, the slow meal … well fed\") it says rest, meals and feeding a second time, so the seat inside the gate does not read as the private side.",
+     "fix": "\"Through your Late Chapter you cook for the pleasure of it, and the people after you stay at your table longer each year. You make no fuss over any of it, and your kitchen becomes the thing they miss most when they are away.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Health.recognition",
+   "kind": "recognition",
+   "seat": "shishen_hour_branch",
+   "domain": "Health",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep your body well through good meals, gentle movement and people nearby, and it answers in kind. Since rest comes easily to you, a good week of it stretches into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week.",
+   "now": "You keep your body well through good meals, gentle movement and people nearby, and it answers in kind. Since rest comes easily to you, a good week of it stretches into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-008",
+     "severity": "MINOR",
+     "what": "In Health, the Steward, Sage, Artisan and Magistrate converge on one list (walks, meals, early nights). On D213, \"early night(s)\" appears in three units for two characters. Each should stay its own force: the Steward budgets energy, the Sage is restored by care, the Artisan by appetite and pleasure, the Magistrate by schedule.",
+     "fix": "`zhengcai_hour_branch · domain_climb.Health.recognition`: \"You keep your energy the way you keep your savings, a little put by each day and none of it spent in one go. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You notice the first sign of tiredness early and stop before the reserve runs down.\" Same principle for the seat health lines."
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "shishen_hour_branch",
+   "domain": "Health",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep your body well through good meals, gentle movement and people nearby, and it answers in kind. Since rest comes easily to you, a good week of it stretches into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week.",
+   "now": "Your sleep has deepened in your Late Chapter and your appetite has steadied, and you have enjoyed your food more than ever. Your energy has dipped in the stretches when you were on your own too much, and it has come back each time the house filled up again.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DC-018",
+     "severity": "MINOR",
+     "what": "It misses the chapter opener. On D238 the reader turned 48 this year, so a beat about repeated stretches in the Late Chapter claims years that have not happened. R13 gave the Month and Day beats an age-chosen version, and the Hour Gate has none.",
+     "fix": "**Unit:** \"In your Late Chapter your sleep has deepened and your appetite has steadied, and you have enjoyed your food more than ever. You have run low in the stretches you spent too much alone, and you have come back to yourself each time the house filled up again.\" **Rule:** an Hour \"so far\" version for readers aged 48 and 49, for example: \"Since your Late Chapter opened, your sleep has deepened and your appetite has steadied. You feel your energy dip when you spend too long alone, and you feel it return when the house fills up.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "shishen_hour_stem",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "In your family you remember the birthdays, cook for the holidays and never arrive empty-handed. Because ease is what you want for the people you love, you make an evening with you feel like time off. You are glad that your family takes after your kindness more than your opinions.",
+   "now": "You have become the relative who hosts in your Late Chapter, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-14",
+     "severity": "MINOR",
+     "what": "The chapter phrase was swapped in where the old age hook stood (\"since your late forties\"), and it now reads as a place the reader hosts in.",
+     "fix": "\"Through your Late Chapter you have become the relative who hosts, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "shishen_hour_stem",
+   "domain": "Career",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You work best on things that feed people in some way, a meal or a garden or a well-made thing. Because making something well gives you more pleasure than climbing, you turn down promotions that would take you away from the work itself. You do more in a happy month than in a pressured year.",
+   "now": "In your Late Chapter your work has turned toward making, hosting and finishing the projects you had put off for years. You have made some of your best things in this stretch, better received than anything from your busier decades.",
+   "gate_problems": [
+    "POSITION shishen_hour_stem · domain_climb.Career.lived [lived]: retells How you are (work, making, best, things); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_climb.Health.recognition",
+   "kind": "recognition",
+   "seat": "zhengcai_hour_branch",
+   "domain": "Health",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "Your body gets the same care as your accounts, with regular walks, plain food and early nights. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You catch the first sign of tiredness early and spend your energy as carefully as your money.",
+   "now": "Your body gets the same care as your accounts, with regular walks, plain food and early nights. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You catch the first sign of tiredness early and spend your energy as carefully as your money.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-008",
+     "severity": "MINOR",
+     "what": "In Health, the Steward, Sage, Artisan and Magistrate converge on one list (walks, meals, early nights). On D213, \"early night(s)\" appears in three units for two characters. Each should stay its own force: the Steward budgets energy, the Sage is restored by care, the Artisan by appetite and pleasure, the Magistrate by schedule.",
+     "fix": "`zhengcai_hour_branch · domain_climb.Health.recognition`: \"You keep your energy the way you keep your savings, a little put by each day and none of it spent in one go. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You notice the first sign of tiredness early and stop before the reserve runs down.\" Same principle for the seat health lines."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_climb.Health.ahead",
+   "kind": "ahead",
+   "seat": "zhengcai_hour_branch",
+   "domain": "Health",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "Your body gets the same care as your accounts, with regular walks, plain food and early nights. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You catch the first sign of tiredness early and spend your energy as carefully as your money.",
+   "now": "Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You outlast people who run themselves down, and every ordinary habit turns out to have been worth its cost.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-014",
+     "severity": "MINOR",
+     "what": "In a Late Chapter Health beat, \"outlast\" reads as outliving people, and \"turns out to have been\" muddles the tense of a forward beat.",
+     "fix": "\"Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You hold your pace long after people who run themselves down have slowed, and every ordinary habit proves worth its cost.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.lived",
+   "kind": "lived",
+   "seat": "zhengcai_hour_stem",
+   "domain": "Wealth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You plan for the long run even when the present is messy, and a small regular saving pleases you more than a big win. Because security matters more to you than excitement, you judge a year by what you kept rather than what you earned. You are building something slowly, and you know it.",
+   "now": "In your Late Chapter your accounts have settled, the debts cleared and the savings finally visible. You became the one in your family with enough, and you have quietly paid for more than you mention.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-003",
+     "severity": "MAJOR",
+     "what": "Each seat writes its own definite past for the same years and the same money. When two seats share a gate, the page either says the same thing twice (with \"since your late teens\" or \"In your Late Chapter\" opening both beats) or tells the reader two opposite things about the same stretch of savings. Sources: the classics read a pillar's stem and branch together (天干透出, 地支藏用), and a Rival beside a Steward in one pillar is 劫财夺财, the Rival taking what the Steward keeps (子平真诠 论财; 三命通会 论劫财).",
+     "fix": "**Rule in domainsResolve:** when two seats of one domain share a gate, show one composed beat keyed by the pair (stem character × branch character), or show the branch beat only under its own frame (\"Underneath, …\"), which the page check keeps from restating the stem beat. When the same character sits on stem and branch, show one beat. Sample joint line (Steward stem with Rival branch, Month, lived): \"Since your late teens you have earned a steady salary and spent much of it keeping pace with your friends, so your income has grown faster than your reserve.\" Evidence: 8 of 33 Wealth pages here."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.ahead",
+   "kind": "ahead",
+   "seat": "zhengcai_hour_stem",
+   "domain": "Wealth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You plan for the long run even when the present is messy, and a small regular saving pleases you more than a big win. Because security matters more to you than excitement, you judge a year by what you kept rather than what you earned. You are building something slowly, and you know it.",
+   "now": "Once your Late Chapter opens, you let the slow years of saving pay you back and stop checking your money every week. You spend on the people you love without a second look at the budget, because the budget has held for decades.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-006",
+     "severity": "MINOR",
+     "what": "The beat leans on decades of saving that the rest of the chart may not hold (chart invariance). On D041 the page says the reader's money has followed the decades \"more than any plan of your own\". \"Budget\" is also used twice.",
+     "fix": "\"Once your Late Chapter opens, you let a plain budget pay you back and stop checking your money every week. You spend on the people you love without a second look, because you know the numbers hold.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengcai_hour_stem",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You show love for the people who rely on you by making sure they are covered. Because provision is how you say what matters, you would rather pay for something than talk about it. You want everyone who comes after you to be safe, and you plan for it years early.",
+   "now": "You have covered the gaps in your family in your Late Chapter, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-17",
+     "severity": "MINOR",
+     "what": "Two \"in\" phrases sit back to back, and the chapter belongs at the front.",
+     "fix": "\"Through your Late Chapter you have covered the gaps in your family, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_climb.Family.ahead",
+   "kind": "ahead",
+   "seat": "zhengcai_hour_stem",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You show love for the people who rely on you by making sure they are covered. Because provision is how you say what matters, you would rather pay for something than talk about it. You want everyone who comes after you to be safe, and you plan for it years early.",
+   "now": "Once your Late Chapter opens, you give what you have saved to the family that leans on it, calmly and without counting. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-06",
+     "severity": "MINOR",
+     "what": "The Steward reads as the Horizon, against its own lived beat (\"one settled bill at a time\", D198) and its seat card (\"calm accounts and settled debts\").",
+     "fix": "\"Once your Late Chapter opens, you hand on what you have saved to the family that leans on it, calmly and to a plan you made years before. You become the relative everyone trusts with arrangements, and at last your words say what your money has long said.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "zhengguan_hour_branch",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You grow by doing familiar things better, holding the same values to a higher standard. Because consistency matters to you, you would rather do a thing properly than try something new, and the change in you shows up as patience. You redo a job nobody else noticed was wrong, for no reason but the standard you hold yourself to.",
+   "now": "In your Late Chapter your growth has come through commitments you kept, a practice deepened or a standard raised year by year. Your standing has grown with it, and people have started bringing you the work that has to be done right.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-14",
+     "severity": "MINOR",
+     "what": "Every clause has a thing or other people as its subject (\"your growth\", \"your standing\", \"people\"), so the reader never acts in this beat.",
+     "fix": "\"In your Late Chapter you have grown through commitments you kept, a practice deepened or a standard raised year by year. You have gained standing with it, and you now take on the work that has to be done right.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengguan_hour_stem",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You take the formal roles in your family, as the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
+   "now": "In your Late Chapter you have carried your family's formal duties, answering for its name and holding it to what it has agreed. You have watched the people after you learn to hold a promise the way you hold yours.",
+   "gate_problems": [
+    "POSITION zhengguan_hour_stem · domain_climb.Family.lived [lived]: retells How you are (family's, formal, hold); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_climb.Social.lived",
+   "kind": "lived",
+   "seat": "zhengguan_hour_stem",
+   "domain": "Social",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You are the person people ask to chair the meeting or hold the keys or settle the dispute. Because you take duty seriously, you say yes to roles others avoid, and your circle trusts you more each year. Even with friends you keep a little formality, finding it hard to let anyone see you off duty.",
+   "now": "Your name has carried weight in your circle in your Late Chapter, and groups you once simply belonged to have put you in charge. You gained respect that outlasted any title and found yourself consulted on matters well outside your old work.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DE-008",
+     "severity": "MINOR",
+     "what": "The DOM-P1 swap put the chapter mid-clause (\"in your circle in your Late Chapter\"), so the beat does not open on the chapter. The second sentence then slips into a finished past for a chapter the reader is living now.",
+     "fix": "\"In your Late Chapter your name has come to carry weight in your circle, and groups you once simply belonged to have put you in charge. You have earned respect that outlasts any title, and you find yourself consulted on matters well outside your old work.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_climb.Career.lived",
+   "kind": "lived",
+   "seat": "zhengguan_hour_stem",
+   "domain": "Career",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect order and clear rules, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
+   "now": "Your work has shifted toward oversight in your Late Chapter, a senior post or a place on a board or a role answering for the people below you. You were trusted with the running of things you once only served, a responsibility you have carried without a slip.",
+   "gate_problems": [
+    "POSITION zhengguan_hour_stem · domain_climb.Career.lived [lived]: retells How you are (work, trusted, responsibility); say what those years built (AU-2)",
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DC-017",
+     "severity": "MINOR",
+     "what": "It misses the chapter opener, mixes \"You were trusted\" with \"you have carried\", and \"without a slip\" is a flattering absolute the chart cannot know.",
+     "fix": "\"In your Late Chapter your work has shifted toward oversight, a senior post or a place on a board or a role answering for the people below you. You have been trusted with the running of things you once only served, and you have carried that trust with care.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengyin_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "Younger people look after you more than you expected, with visits and help and small kindnesses. Because being cared for is what lets you rest, you settle into their care and stop running everything yourself. What you want from your family now is company as much as help.",
+   "now": "In your Late Chapter small acts of care have come to you unasked, a lift or a call or a visit from the people after you. You have let them in, and the family has grown closer around you than it was in your busiest years.",
+   "gate_problems": [
+    "POSITION zhengyin_hour_branch · domain_climb.Family.lived [lived]: retells How you are (small, care, people, family); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Family.ahead",
+   "kind": "ahead",
+   "seat": "zhengyin_hour_branch",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "Younger people look after you more than you expected, with visits and help and small kindnesses. Because being cared for is what lets you rest, you settle into their care and stop running everything yourself. What you want from your family now is company as much as help.",
+   "now": "Through your Late Chapter you make yourself a home base for the people after you, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DA-08",
+     "severity": "MINOR",
+     "what": "The seat card beside it says the opposite (\"Accepting help feels strange to you … you learn to take it slowly\"), and so does the same seat's lived beat (\"You have let them in\").",
+     "fix": "\"Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, and you take their help a little more easily each year.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Health.recognition",
+   "kind": "recognition",
+   "seat": "zhengyin_hour_branch",
+   "domain": "Health",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+   "now": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-008",
+     "severity": "MINOR",
+     "what": "In Health, the Steward, Sage, Artisan and Magistrate converge on one list (walks, meals, early nights). On D213, \"early night(s)\" appears in three units for two characters. Each should stay its own force: the Steward budgets energy, the Sage is restored by care, the Artisan by appetite and pleasure, the Magistrate by schedule.",
+     "fix": "`zhengcai_hour_branch · domain_climb.Health.recognition`: \"You keep your energy the way you keep your savings, a little put by each day and none of it spent in one go. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You notice the first sign of tiredness early and stop before the reserve runs down.\" Same principle for the seat health lines."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Health.lived",
+   "kind": "lived",
+   "seat": "zhengyin_hour_branch",
+   "domain": "Health",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+   "now": "In your Late Chapter your sleep has come more easily, and the care of people close to you has set a gentler pace for your days. Leaning on that support through tired weeks, you have come back from each one sooner than you once did.",
+   "gate_problems": [
+    "POSITION zhengyin_hour_branch · domain_climb.Health.lived [lived]: retells How you are (sleep, people, days); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DC-004",
+     "severity": "MAJOR",
+     "what": "On Health, the lead seat's lived beat repeats the recognition's dip-and-recovery loop. R10 asks it to say what that gate's years built, so the page says one thing twice.",
+     "fix": "**Rule for Health:** How you are owns the loop (what drains you, what restores you). The lived beat names what the gate's years left: a habit kept, a reserve, a lesson, a change. **Page check:** a seat's recognition and its lived beat share no two of meal, sleep, rest, night and care. **Scope:** rewrite 6 keys (9 versions). **Sample** (shishen_month_branch lived): \"Since your late teens you have built a routine around your work, the meal you never skip and the early night before a big day. You have leaned on that routine through busy months more than on willpower.\" **Sample** (qisha_hour_branch lived): \"In your Late Chapter your body has answered every hard test you set it, and your strength has come back with each new round of training. You have learned to plan your rest days the way you once planned your hardest ones.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "zhengyin_hour_branch",
+   "domain": "Mind",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep your thinking clear with reading, routine and conversation with people who are kind to you. Because your mind learns best in calm, you avoid arguments and noise, and a year with nothing new to study leaves you restless. You think best with one good question in front of you and a patient hour to answer it.",
+   "now": "In your Late Chapter daily reading and talks with people you trust have kept your thinking calm. Guided by a few good teachers, you have grown steadier in your thinking each year.",
+   "gate_problems": [
+    "POSITION zhengyin_hour_branch · domain_climb.Mind.lived [lived]: retells How you are (reading, people, thinking, calm, good, year); say what those years built (AU-2)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_climb.Family.lived",
+   "kind": "lived",
+   "seat": "zhengyin_hour_stem",
+   "domain": "Family",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "When your family needs advice or a calm word in a bad week, you are the one they call. Because protecting the young matters to you deeply, you step in early when someone younger is struggling, and you give more than you are asked for. You are respected at family gatherings more than you are relaxed at them.",
+   "now": "Your door has stood open to the people after you in your Late Chapter, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way.",
+   "gate_problems": [
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DA-20",
+     "severity": "MINOR",
+     "what": "The chapter sits in the middle of the sentence (the fix opens on \"Through\" to stay clear of the Alchemist beat's \"In your Late Chapter\").",
+     "fix": "\"Through your Late Chapter your door has stood open to the people after you, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_climb.Growth.lived",
+   "kind": "lived",
+   "seat": "zhengyin_hour_stem",
+   "domain": "Growth",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You grow each time you pass on what you know, through lessons, letters or the patient answer to a question. Because teaching makes you put your knowledge in order, you understand your own life better each time you explain it. You find purpose in being useful to people who are just starting.",
+   "now": "In your Late Chapter you have found yourself explaining things you once took for granted, and you have learned as much from it as the people you helped. You have grown more patient and surer of what you know, the guide people seek out on purpose.",
+   "gate_problems": [
+    "POSITION zhengyin_hour_stem · domain_climb.Growth.lived [lived]: retells How you are (people, patient, know, purpose); say what those years built (AU-2)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_climb.Mind.lived",
+   "kind": "lived",
+   "seat": "zhengyin_hour_stem",
+   "domain": "Mind",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "how_you_are": "You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Because being consulted keeps you alert, you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends.",
+   "now": "Other people's questions have kept your mind active in your Late Chapter, the advice asked for and the problems brought to you. You have read and studied more in these years than since your schooling, and kept most of it.",
+   "gate_problems": [
+    "POSITION zhengyin_hour_stem · domain_climb.Mind.lived [lived]: retells How you are (questions, mind, advice); say what those years built (AU-2)",
+    "a Late Chapter lived beat opens on the chapter (DOM-P1)"
+   ],
+   "findings": [
+    {
+     "id": "DD-02",
+     "severity": "MAJOR",
+     "what": "When the lead seat sits in the reader's current gate, How you are and that seat's lived beat describe the same habit in the same nouns. The page says it twice, and the lived beat never says what those years built.",
+     "fix": "**Rule (R10 applied to the \"now\" beats):** a lived beat for the gate the reader is in names a result of those years that the reader can point to. It shares no content noun with the same seat's recognition. **Gate:** check each seat × domain pair (recognition against lived). **Evidence:** 13 units, 17 of 54 pages. **Samples:** (1) zhengyin_hour_stem Mind.lived: \"In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of knowledge wide enough that few questions catch you out.\" (2) zhengyin_hour_branch Mind.lived: \"In your Late Chapter you have grown surer in your judgement each year, guided by a few good teachers. You now take a hard problem slowly, and you trust the answer you reach.\" **In the same pass:** qisha_hour_stem, jiecai_hour_stem, pianyin_hour_stem (Growth) and zhengyin_hour_stem (Mind) carry the cha"
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
+   "kind": "gap",
+   "domain": "Wealth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "now": "Since sixteen you have put work, study and friends before money, and your income has followed your decades more than any plan of your own.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DB-005",
+     "severity": "MINOR",
+     "what": "The line denies the reader any money plan of their own, which contradicts the Steward lead beside it on D045 (\"You spend with a list and save before anyone asks you to\") and on D133 (\"you build wealth slowly and steadily\"). On D041 it repeats How you are. A Steward lead is a planner by nature (子平真诠 论正财).",
+     "fix": "\"Since sixteen your work and study have filled these years, and your income has risen and fallen with each decade more than with any one job.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
+   "kind": "gap",
+   "domain": "Health",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "now": "From sixteen you run your body on the reserve your childhood gave you, as work and study come first and each decade sets your strength.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DC-009",
+     "severity": "MINOR",
+     "what": "The decade clause repeats the NOTE on D056 and reads as fate on the body.",
+     "fix": "\"From sixteen you run your body on the reserve your childhood gave you, because work and study come first.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Social.month",
+   "kind": "gap",
+   "domain": "Social",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "now": "Since sixteen you have kept friends around the edges of a full week of study, work and family, with each decade deciding who stays close.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DE-010",
+     "severity": "MINOR",
+     "what": "The decade tail repeats the NOTE on the same page (\"your decades set its course\"), and \"edges\" clashes with the Alchemist beat's \"the edge of each group\".",
+     "fix": "\"Since sixteen you have fitted friends in around a full week of study, work and family, and you see most of them on the evenings that week leaves free.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Mind.month",
+   "kind": "gap",
+   "domain": "Mind",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "now": "Since sixteen you have learned by doing more than by study, with each decade choosing the questions your work and friendships bring you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-05",
+     "severity": "MINOR",
+     "what": "An empty chapter tells the engine nothing about how the reader learned. Both rows still assert a method and set it against study or self-improvement, which many readers in their twenties will know is false.",
+     "fix": "Mind.month: \"Since sixteen you have learned from your work and your friendships, with each decade choosing the questions they bring you.\" Growth.month: \"Since sixteen you have grown through work, friends and family, as each decade brings its own change.\""
+    }
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Growth.month",
+   "kind": "gap",
+   "domain": "Growth",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "now": "Since sixteen you have grown through work, friends and family more than through any plan to improve yourself, as each decade brings its own change.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "DD-05",
+     "severity": "MINOR",
+     "what": "An empty chapter tells the engine nothing about how the reader learned. Both rows still assert a method and set it against study or self-improvement, which many readers in their twenties will know is false.",
+     "fix": "Mind.month: \"Since sixteen you have learned from your work and your friendships, with each decade choosing the questions they bring you.\" Growth.month: \"Since sixteen you have grown through work, friends and family, as each decade brings its own change.\""
+    }
+   ]
+  }
+ ]
+}

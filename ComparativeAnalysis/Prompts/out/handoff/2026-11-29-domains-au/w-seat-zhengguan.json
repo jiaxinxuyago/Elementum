@@ -1,0 +1,1077 @@
+{
+ "writer": "seat-zhengguan",
+ "character": "the Magistrate (rules, duty, a role)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION zhengguan_day_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are made for committed love, a principled partner and a home run on kept promises. Your life steadies once you marry, and you want romance with weight that stays.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marry\""
+   ],
+   "findings": [
+    {
+     "id": "CR-002",
+     "severity": "MAJOR",
+     "what": "This is the old spouse-palace reading (夫妻宫 as marriage). The Domains corpus says \"a partner\" everywhere and never \"marriage\", but every Day seat card asserts a marriage, vows, a ring or in-laws, often as a forecast and once in the past tense. Unpartnered readers, and readers who never marry, are told otherwise.",
+     "fix": "**Rule:** Day seat units name \"a partner\" and describe the kind of bond. Marriage, wedding, ring, vows and in-laws appear only in a conditional (\"if you marry\"), never as fact or forecast. A shared home is described as the kind the reader keeps, never as a stated fact. Rewrite the 30 units plus the 5 readings. Five worked rewrites are in App. B."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · reading",
+   "field": "reading",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You want love that is committed and clear, with a partner whose word holds as firmly as yours. Because keeping promises is how you show care, you judge a partner from the start by what they do on ordinary days. Over time that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. The home you build with a partner becomes the steadiest place in your family, and you keep it that way on purpose.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your partner’s word holds as well as your own, and together you build a household where each of you relies on the other. Your in-laws respect the marriage almost from the start. Keep courting your partner inside the commitment, because the vows put up the walls and romance keeps the house warm.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"in-laws\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you hold back at home, you feel ready to commit and leave the vow unspoken. Make something official this year, because building is how you show love.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"vow\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When duty takes over your marriage, you run your love like an office and file it correctly. Leave one evening a week unplanned and see what happens.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you let your promise outweigh the person you made it to, you see to every duty at home and take your partner for granted.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At home you stay well on regular meals, shared routines and early nights. Keep to the household schedule, because it does half the work of keeping you well.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are happiest in committed love, with a principled partner, promises kept on ordinary days and a romance that lands with weight and stays put. You feel settled once the ring is on. Choose character first and chemistry a close second, and keep up the small ceremonies, because your love lives on the forms you keep.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-46",
+     "severity": "MINOR",
+     "what": "A near copy of the teaser (ten shared content words) and a ring stated as the reader's future.",
+     "fix": "With a partner you look for character first and chemistry a close second. You feel settled once a promise is made out loud, and you keep it in small daily ways. You mark anniversaries and keep up the small ceremonies, because your love lives on the forms you keep."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You run your household on kept promises, with clear standards and shared duties, and other families point to your home as an example. When you keep things in order, you are showing real affection in its work clothes. Add tenderness that is not on the schedule, because what you truly hand down is a correct home that is also warm.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · reading",
+   "field": "reading",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. Because keeping your word is how you feel at peace, you finish what you owe before you allow yourself to rest. The ones who come after you, children or younger relatives or someone you train, trust that your arrangements will hold. Your growth in later life comes from the few things you value, done a little better each year.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "In your Late Chapter your family organises itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If good repair becomes your whole later life, you keep it maintained and correct and leave it unlived.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You sleep better in your Late Chapter as each duty gets settled, because you rest once things are done. Settle your affairs and your body settles with them.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a carpenter finishes wood, patiently, until it glows.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "death, estate or lifespan framing (AU-4) \"outlives\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · reading",
+   "field": "reading",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. In your circle and at home your name is one people rely on, and you keep it in good order.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": [
+    {
+     "id": "SB-48",
+     "severity": "MINOR",
+     "what": "It names no cost, so the reading flatters.",
+     "fix": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. People bring you their duties more than their company, and you rarely turn a duty down."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · relations",
+   "field": "relations",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your children and the juniors you bring along set their measure by your standards and keep checking against them. Your approval is the quiet currency they work for, so hand it out freely in later life, because its value to them only rises.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"your grandchildren\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You stay dutiful all through later life, keeping your appointments and your posture. Add some pleasures that serve no duty, because those keep you well too.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your children and the younger people you train size themselves up against your standards, quietly and for decades. If you give praise before correction, their measuring turns into love. In later life your family keeps you as its reference point, so be a warm one, and let the standard they inherit include kindness to themselves.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "death, estate or lifespan framing (AU-4) \"inherit\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You gain standing as you age, with honours that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-47",
+     "severity": "MINOR",
+     "what": "It re-says the teaser ('late honors and respect that outlives the job'); standing is said four ways on the page.",
+     "fix": "In your circles you become the one people trust with the job nobody else will do properly. Your community keeps electing you to things, so serve only what deserves it. Friends come to you for a fair view, and you give it even when it costs you their good mood."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Later in your career you move toward governing, sitting on boards and councils and looking after institutions you once only served. You handle endings well, so make your own exit one others learn from. You are building a name people trust, which is rarer than one they miss.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-007",
+     "severity": "MINOR",
+     "what": "The same phrase \"on boards and councils\" appears in both characters' Hour stem Career paragraphs, and the General is paid \"in rank\". Rank and seats of office are 正官's 贵. 七杀's authority comes from pressure that has been mastered (子平真诠 论正官 · 论偏官).",
+     "fix": "`qisha_hour_stem · domain_readings.Career`: \"In your Late Chapter you still take the hard calls, the rescue job and the crisis others step back from, and you still pick up the midnight call. Your authority deepens instead of fading. Keep one demanding project running past any retirement age, because hard work is what keeps you sharp.\""
+    },
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-027",
+     "severity": "MINOR",
+     "what": "Month (16–34) and Year seats place their payoff, or their cost, in the Home Chapter. The Domains beats for these seats stay inside their own chapter.",
+     "fix": "Replace each \"Home Chapter\" or \"Midlife\" clause with the seat's own span: \"Through your working years you turn the campaigns others refused into real power.\" · \"The titles you earn in your working years stay with you.\" · \"Through your Rising Chapter you earn titles and keep them.\" · \"early in your working years\" · \"or skip it and the strain shows in your sleep\" · \"Your working years reward your independence\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · reading",
+   "field": "reading",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You feel most yourself with a clear role and a job done properly, and you look for that in every place you join. Because steady reliability earns trust, your responsibilities grow year by year, and each new rank teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you are relied on more than thanked.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "At work you stand inside a scaffolding of people, with reports who trust you and seniors who rely on you. These colleagues shape your friendships through these decades. Take two of them beyond the office, because colleagues you invite in age into brothers and sisters.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You stay well on a working rhythm, and regular hours suit your body. Guard your weekends from the working week, and you feel better in both.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You build your working life on duty done well, and you grow inside institutions the way interest compounds in a bank. In your Home Chapter you earn titles and keep them. The price is your flexibility, so renegotiate your role on purpose every few years and review the frame you work in.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · reading",
+   "field": "reading",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your record speaks for you, and the answer it gets is responsibility and rank. Because you are seen as correct and dependable, titles come to you in steady order, and they stay. In your circle you are the one made responsible, the person others call when something must be done properly. Your name matters more than your pay in these years, and over time it raises your pay as well.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · relations",
+   "field": "relations",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your bosses trusted you early, your mentors wrote the letters and your seniors said your name in the right meetings. Repay them by becoming that person for someone coming up behind you. The ladder you climbed stays standing only while you hold it for the next one up.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your rank follows you home, you wear it at the dinner table as if you were still at the office. Leave your title at the door with your shoes.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-025",
+     "severity": "MINOR",
+     "what": "Medical and symptom words in the Health register.",
+     "fix": "S003: \"Book the rest days it will not ask for.\" S052: \"You carry on with your duties and file your body's tiredness under later. Open that file once a season and give it a full day off.\" S042 Health: \"keeping your rest like appointments with yourself\". S070 Health: \"treat both as part of the plan\". S068 Health: \"It does more for you than any plan you will ever make.\" S044 and D056: \"exhaustion\" becomes \"tiredness\"."
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At work people see the officer in you, reliable and correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your circle makes you the responsible one, the emergency contact for whole departments, the keeper of the calendars, the colleague the grown-ups trust. That is how they show you respect. Accept the role and put a price on it, and keep one hobby with no rules, because even a judge needs a garden.",
+   "gate_problems": [
+    "more than two commas in a sentence",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-024",
+     "severity": "MINOR",
+     "what": "Three or four commas in one sentence. The Domains and Blueprint corpus has one such sentence (see CR-041). The seat batch was not gated on the rule.",
+     "fix": "Split each list sentence or drop one list member (App. E). Add the comma check to the seat gate."
+    },
+    {
+     "id": "SA-026",
+     "severity": "MINOR",
+     "what": "\"The grown-ups\" implies the reader is not one, \"judge\" brings in the courtroom register, and the first sentence has three commas.",
+     "fix": "\"Your circle makes you the responsible one, the emergency contact for whole departments and the colleague senior people trust. That is how they show you respect. You accept the role and put a price on it, and you keep one hobby with no rules at all.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Discipline was the air of your early home, felt more than announced. It gave you a straight spine. Institutions will trust you early and promote you steadily.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · reading",
+   "field": "reading",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Rules in your first home were felt more than spoken, and you took them in before you could name them. Because order meant safety to you when you were small, you formed a firm sense of right and a strong conscience early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people. You still measure yourself by the standards you learned at home, and you do best wherever the next step is written down.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your parents set the standards that shaped you at home, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Keep their values and retire the guilt, because order you hold out of love ages into dignity.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you audit yourself all day, you keep filing reports on your own conduct until you are exhausted. Approve of yourself once a day, without asking for evidence.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your conscience gets too strict, you become your own warden and police your correctness from inside a cell of your own making.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-028",
+     "severity": "MINOR",
+     "what": "Two prison images and a stock phrase (\"of your own making\") in one line.",
+     "fix": "\"When your conscience gets too strict, you guard yourself like a warden and punish each small mistake long after everyone else has forgotten it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You settle into routine gladly and quietly rebel against chaos, and irregular days drain you faster than hard work does. Keep the schedule and it keeps you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your early home ran on discipline that you felt more than heard, and it straightened your spine before you knew you had one. Your family runs on expectations that each of you keeps. Keep them out of love and not out of fear, because that choice decides how the order ages in you.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow within clear frameworks, finishing your courses and earning your ranks, and you have kept raising the standards you took in young. You climb frameworks the way a vine climbs a trellis. Choose ones worth your discipline and check them regularly, because your effort deserves a framework that deserves it back.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You come from a respectable name, early rules and standards met in public. Your reputation is your inheritance, and it keeps paying as long as you keep it clean.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inheritance\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · reading",
+   "field": "reading",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You grew up in a household known for doing things properly, and its rules were kept in public as well as at home. Because that reputation came with you, your word was believed early and responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family's standing into every group you join, and you behave in it as if the neighbours were still watching.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · relations",
+   "field": "relations",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honour the standing and renegotiate the expectations, because both are ways of being a good child to them.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You inherited standing and leave it unused, with doors you have not knocked on. Use the family reputation once this season, since it was left to you to be used.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you let propriety rule you, your collar tightens and you police every appearance you make. Go somewhere once a week on purpose to be unremarkable.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your family name starts wearing you, you arrange your whole life for an audience of ancestors.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You hold yourself correctly and pay for it in stiffness, with perfect posture and shoulders that carry the family name. Let yourself slouch somewhere safe, and do it regularly.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "People trust you on sight, because the respectable name you came from still walks ahead of you. Your standing is capital you inherited, and it grows while you keep it clean. Spend it opening doors for other people, since your reputation grows fastest when you hold it on their behalf.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You were raised in a family that wore its order openly and met its standards where the neighbours could see. The family name brings you expectations and privileges in equal weight. Carry it lightly and break its pointless rules in private. Hand it on in better shape than you got it, because that is the whole job.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  }
+ ]
+}

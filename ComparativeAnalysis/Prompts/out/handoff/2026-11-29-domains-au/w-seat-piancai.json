@@ -1,0 +1,1082 @@
+{
+ "writer": "seat-piancai",
+ "character": "the Horizon (range, side doors, windfalls)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION piancai_day_branch · teaser",
+   "field": "teaser",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are drawn to partners with range, people who open doors you would not find alone. Marriage, for you, is also where opportunity walks in.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"Marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · reading",
+   "field": "reading",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You want a home life with somewhere to go in it, and you are drawn to people whose world is wider than yours. Because your openings come through the people closest to you, love and opportunity arrive together for you more often than for most. Your home years open wider than any before them, and you share them with a person whose world is bigger than your own.",
+   "gate_problems": [
+    "hedge \"often\""
+   ],
+   "findings": [
+    {
+     "id": "SB-27",
+     "severity": "MINOR",
+     "what": "No cost, the wider world said twice, a hedge word, and a shared life with a partner stated as fact (R12).",
+     "fix": "You want a home life with somewhere to go in it, and you are drawn to people whose world is wider than yours. Because your openings come through the people closest to you, love and opportunity arrive together for you more than for most. The cost is that the two blur, and a quiet dinner with a partner turns into planning the next venture."
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · relations",
+   "field": "relations",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You find this energy in your partner and in your father’s side of the family. You chose a partner with reach, and a parent’s generosity or absence taught you to keep your hands open. Welcome your in-laws’ contacts gladly and check them kindly.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"in-laws\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-28",
+     "severity": "MINOR",
+     "what": "A childhood cause, and a parent's absence, is an Early Chapter claim the chart cannot make, and in-laws assume a marriage.",
+     "fix": "You find this energy in a partner with reach and in your father’s side of the family, the relatives who open doors for you. Welcome the contacts a partner brings, and check them kindly."
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you keep open house, each visitor turns into a venture and each venture into a visitor, and you run dry. Close your doors one night a week.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-023",
+     "severity": "MINOR",
+     "what": "This is the chiasmus the checklist quotes as its failing \"before\" example (\"every guest a venture, every venture a guest\"). The approved \"after\" was not adopted.",
+     "fix": "\"When you take on too much, your generosity wears you out, because every visitor turns into a project. Keep one evening a week with no guests and no plans.\" (the checklist's \"after\", 28 words)"
+    },
+    {
+     "id": "SB-29",
+     "severity": "MINOR",
+     "what": "The checklist's own 'before' line survives here, and its second half does not decode.",
+     "fix": "When you keep open house, every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans."
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your eye for openings comes home with you, your charm turns into a trade, and you price affection without either of you saying so.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep travelling, and you stay young in spirit.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You build your social life through your home. Your partner’s people become yours, the friends you have to dinner turn into collaborators, and your address book grows through marriage. Set the dates and host on purpose, because your home works for you as a quiet engine that runs on invitations.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money moves through your private life. Chances reach you through your partner, you share ventures with the person you live with, and windfalls arrive with two names on them. You do best with shared goals, separate accounts and written agreements, even in love. Let romance do the dreaming and the paperwork keep the dream funded.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep your later years wide open, with travel, new ventures and younger company. Money reaches you more easily while part of your life stays on the move.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · reading",
+   "field": "reading",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life you want plans on the calendar and people arriving from far away. Because new places and new company keep you lively, a quiet year weighs on you more than a busy one, and you spend on trips without much counting. Those who come after you, children or younger relatives or someone you train, pick up some of your restlessness as your family gathers in bursts. You count those gatherings as your real wealth, and you pay for most of them yourself.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · relations",
+   "field": "relations",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by travelling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"grandchildren\"",
+    "death, estate or lifespan framing (AU-4) \"inherit\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you stop pulling people together, the gatherings thin out and distance wins by default. Book the reunion, since a close family is kept up and not inherited.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You stay supple into later life while you keep moving, and you stiffen when you park yourself at home. Walk far, fly now and then, and sit less.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologising. They are what your family really inherits from you, and you are the natural one to sponsor them.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "death, estate or lifespan framing (AU-4) \"inherits\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In later life your money keeps moving into ventures, trips and your family’s growth, and all of it draws on your reach. You need one discipline, a floor of savings that stays put while you travel. Set that floor, then leave it alone, and let the rest circulate the way your money likes to.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · reading",
+   "field": "reading",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "In later life younger people seek you out, because you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new field or a new venture when others your age are winding down. The people after you, children or younger relatives or someone you train, get more of your time and money than you planned. You are remembered for what you started more than for what you kept.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · relations",
+   "field": "relations",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"heirs\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If you fund every prospect and take every trip, your openness starts to leak money. Sort out your estate first, then wander as freely as you like.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you chase the next opening too hard, you keep moving to the end and set no date for landing anywhere.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy in later life feeds on new places, young voices and plans on the calendar. The one thing you need to dodge is a long spell of sitting still.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_hour_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money stays lively to the end of your life, with late ventures, late windfalls and a door to new chances that stays ajar. Put your estate in writing early, because your giving runs years ahead of your paperwork. Do it while it is easy, then keep playing, since a wide finish suits you.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"end of your life\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-001",
+     "severity": "MAJOR",
+     "what": "The seat readings frame the Late Chapter as an ending, with estates, heirs, wills, succession, \"to the end\", \"last / final\" and grief, plus four Health claims on lifespan. The Domains climb lines for the same seats (DOM-P2) never do this, so the seat card contradicts the page register.",
+     "fix": "**Rule:** a Late Chapter seat unit says what the reader does from 48 on and with whom. Banned: estate, heirs, inheritance as a bequest, legacy, will, succession, \"to the end / the very end\", \"last / final\" for life stages, \"after you are gone\", \"being missed\", grief, and any line on how long the reader lives or how they age. \"Took after\" or \"inherited\" for a family trait stays. Rewrite the 49 units under that rule. Six worked rewrites are in App. A."
+    },
+    {
+     "id": "SB-30",
+     "severity": "MINOR",
+     "what": "A death frame, an estate, and a near copy of the teaser (nine shared content words).",
+     "fix": "In later life money reaches you through side doors, in new ventures and chances nobody else took. You let it go almost as freely as it arrives, and you count the trying as part of the return. You keep a small share fixed and let the rest move, because money that sits still bores you."
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "piancai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep growing in later life by moving into new fields, starting ventures when people your age are meant to settle and keeping younger friends who hold your range honest. Take up one unfamiliar field in each stage of your Late Chapter, since curiosity is the muscle that keeps you young, and yours stays strong with use.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · teaser",
+   "field": "teaser",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "In your prime you work on a trader’s instinct, sensing value moving before it moves. Trust it out in the field, and let someone patient keep the vault.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · reading",
+   "field": "reading",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You sense where prices and people and fashions are heading before most of the people around you, and you build your work on that instinct. Because you trust it more than any plan, you earn in waves, with strong seasons followed by flat ones. Each good run makes you want a bigger one, and the gains go back into the next chance. You keep most in the years when someone patient holds what you bring in.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · relations",
+   "field": "relations",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You do best with partners of the opposite temper, at work and at home, people patient enough to hold what you catch. Choose them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-013",
+     "severity": "MINOR",
+     "what": "\"At home\" puts a life partner at the Month Gate, which Q10 keeps for the Day Gate.",
+     "fix": "\"You do best beside work partners of the opposite temper, people patient enough to hold what you catch. Choose them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When a steady salary lets your instincts idle, you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you treat every season as hunting season, you count rest as a loss. Sit out one obvious opening on purpose, and notice that you came through fine.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your nose for the next deal runs too hot, you gamble your own harvest, staking each win again until it is gone.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy runs in cycles like your income, with brilliant sprints and flat spells of recovery. Treat the fallow weeks as part of the harvest and rest through them.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You have a trader’s instinct, and you sense where value is heading before it moves. Work in markets, sourcing or scouting suits you outright. In any other field, make yourself the one who sees around corners, because that is the job under your job.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Through your working years you earn in cycles of surge, harvest, quiet and surge again. Your skill is to stay disciplined in the middle of a hot streak, skimming part of every peak into something slow and patient. Let a steady partner mind the savings, and your cycles build on each other instead of just repeating.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · teaser",
+   "field": "teaser",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At work you notice the opening before anyone else, and your career pays in windfalls and good timing. Keep a steady hand on what each harvest brings in.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · reading",
+   "field": "reading",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You find work and money through people, the tip and the contact and the good timing. Because chances reach you that way, you spend your working years meeting people, and your circle and your income grow together. Money comes in through friends and movement, and it leaves the same way, through gifts and plans that drift. You are richest in the years when some of each windfall stays put.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · relations",
+   "field": "relations",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. Keep the warm friendships and the useful ones in separate columns, because both are real and mixing them up costs you both.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you work every angle, you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When the chase takes over, you keep hunting because no amount feels like enough, and the next opening sounds louder than what you hold.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · health_line",
+   "field": "health_line",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run on the chase, bright while you pursue something and flat between hunts. Build steady habits of meals, sleep and walks to carry you through the lulls.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At work people know you for catching the tip, the timing and the door others walked past. You earn what your instinct is worth in deals, scouting or connecting people, any work where you chase a lead. A still, salaried job dulls you, so keep at least one pursuit going on the side.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money comes in through windfalls and good timing and goes out through generosity and drift. Both flows are real, but you hold the valve on only one of them, the money going out. Put each windfall into something boring before you celebrate. Your instinct finds the money, and your discipline keeps enough to go after the next one.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "piancai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your network is one of your real assets, with contacts in every corner, favours moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you.",
+   "gate_problems": [
+    "more than two commas in a sentence",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-024",
+     "severity": "MINOR",
+     "what": "Three or four commas in one sentence. The Domains and Blueprint corpus has one such sentence (see CR-041). The seat batch was not gated on the rule.",
+     "fix": "Split each list sentence or drop one list member (App. E). Add the comma check to the seat gate."
+    },
+    {
+     "id": "SA-035",
+     "severity": "MINOR",
+     "what": "The Social paragraph reads as Wealth (assets, portfolio, wealth), has three commas in its first sentence, and spells \"favors\".",
+     "fix": "\"You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. You are the friend who connects people, so each gathering ends with you at its centre.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_year_branch · teaser",
+   "field": "teaser",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You carry the restlessness of a wanderer somewhere back in your family. You find more of your openings far from home, farther than feels comfortable.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_branch · reading",
+   "field": "reading",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Someone in your family left home to look for something better, and you grew up hearing about it. Because moving was part of how your family got by, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-015",
+     "severity": "MINOR",
+     "what": "The reading, Family and People lines rest on a family migration and scattered relatives the chart cannot know (a single event, Q9), and travel is the Post Horse star's sign (三命通会 论驿马), not the Horizon's.",
+     "fix": "reading: \"As a child you were drawn to anywhere beyond your own street, and talk of elsewhere held you longest. Because distance feels like possibility to you, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to.\" · domain_readings.Family: \"Your family carries a restlessness, and you got your share of it. You love your relatives most easily with some distance between you, and the ties hold across it. You come home for the occasions that matter, and you leave again without guilt.\" · relations: \"Your father or whoever played that part showed you how far a family’s ties can stretch, and yours stretch further than most. You are the one who links the far ends of the family. Make the calls the others leave unmade, because the family web holds while you hold it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_year_branch · relations",
+   "field": "relations",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your relatives live scattered across cities or seas, and your ties to them survive the distance because distance is what made them. You are the one who links the far ends of the family. Make the calls the others leave unmade, because the family web holds while you hold it.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-015",
+     "severity": "MINOR",
+     "what": "The reading, Family and People lines rest on a family migration and scattered relatives the chart cannot know (a single event, Q9), and travel is the Post Horse star's sign (三命通会 论驿马), not the Horizon's.",
+     "fix": "reading: \"As a child you were drawn to anywhere beyond your own street, and talk of elsewhere held you longest. Because distance feels like possibility to you, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to.\" · domain_readings.Family: \"Your family carries a restlessness, and you got your share of it. You love your relatives most easily with some distance between you, and the ties hold across it. You come home for the occasions that matter, and you leave again without guilt.\" · relations: \"Your father or whoever played that part showed you how far a family’s ties can stretch, and yours stretch further than most. You are the one who links the far ends of the family. Make the calls the others leave unmade, because the family web holds while you hold it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you leave your itch to travel unscratched, you hear the call and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you wander too long, you lose the map home and keep moving to avoid what you would rather not face. Return on purpose, and bring the stories with you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you mistake restlessness for purpose, you keep leaving and rarely let yourself arrive.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. Change your scenery before the sameness starts to wear on you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "There is a wanderer in your family’s past, the relative who left and the move that made the family, and you inherited that restlessness. Your ties stretch across distances and hold. Keep up with the relatives who live far away through visits and calls, because travel built your family and travel keeps it going.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-015",
+     "severity": "MINOR",
+     "what": "The reading, Family and People lines rest on a family migration and scattered relatives the chart cannot know (a single event, Q9), and travel is the Post Horse star's sign (三命通会 论驿马), not the Horizon's.",
+     "fix": "reading: \"As a child you were drawn to anywhere beyond your own street, and talk of elsewhere held you longest. Because distance feels like possibility to you, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to.\" · domain_readings.Family: \"Your family carries a restlessness, and you got your share of it. You love your relatives most easily with some distance between you, and the ties hold across it. You come home for the occasions that matter, and you leave again without guilt.\" · relations: \"Your father or whoever played that part showed you how far a family’s ties can stretch, and yours stretch further than most. You are the one who links the far ends of the family. Make the calls the others leave unmade, because the family web holds while you hold it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money carries a passport, because you find your openings away from home. They come in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · teaser",
+   "field": "teaser",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · reading",
+   "field": "reading",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You grew up in a family that spent on guests, gifts and new plans, and everyone who visited could see it. Because money moved freely in the house you grew up in, you learned to spot a chance quickly and to hold cash loosely. That ease with risk has served you well, and you still give faster than you keep.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · relations",
+   "field": "relations",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your generosity turns into a show, being seen to give becomes the reason you give.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · health_line",
+   "field": "health_line",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You learned early that money moves, in a household that spent on people and chances and found its money through open doors rather than vaults. You picked up their eye for openings and their loose grip on cash. Keep one account fixed and out of charm’s reach, and leave the rest in play where it belongs.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION piancai_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "piancai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honour that generosity by adding the one thing they skipped, a floor of savings beneath it.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-037",
+     "severity": "MINOR",
+     "what": "The Family paragraph is the fourth telling of the page's money story, it calls the father figure a gambler, and \"Honor\" is American spelling.",
+     "fix": "\"You grew up with an open-handed father figure or older relative whose free giving taught you what range is worth and what it costs. You still say yes to family before you check what you can spare. You honour that generosity best by adding the one thing they skipped, a floor of savings beneath it.\""
+    }
+   ]
+  }
+ ]
+}

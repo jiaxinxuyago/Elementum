@@ -71,14 +71,30 @@ add({ key: 'TEMPLATED tpl_depth · seen.close', kind: 'seen_close', page: 'bp-se
 // 6 · the Blueprint: the bonds and the pairing lines
 for (const [k, t] of Object.entries(depth)) {
   if (/^TEMPLATED tpl_depth · bond\.none_hard$/.test(k)) add({ key: k, kind: 'bond_none', page: 'bp-bonds', family: 'bond', text: t });
-  else if (/^TEMPLATED tpl_depth · bond\.\w+\.\w+$/.test(k)) add({ key: k, kind: 'bond', page: 'bp-bonds', family: 'bond', text: t });
+  else if (/^TEMPLATED tpl_depth · bond\.\w+\.\w+(\.(lived|coming))?$/.test(k)) add({ key: k, kind: 'bond', page: 'bp-bonds', family: 'bond', text: t });
   else if (/^TG_PATTERN \w+ · blueprint_line$/.test(k)) add({ key: k, kind: 'pattern_bp', page: 'bp-pairs', family: 'pattern_bp', text: t });
 }
 
+// --with out.json[,more.json]: a writer's units laid over the station (new keys take the kind of their family)
+const wi = process.argv.indexOf('--with');
+if (wi > 0) for (const f of process.argv[wi + 1].split(',')) for (const o of JSON.parse(fs.readFileSync(path.resolve(f), 'utf8')).units) {
+  const u = units.find((x) => x.key === o.key); if (u) { u.text = o.text; continue; }
+  const st = o.key.match(/^STRUCTURE (\w+_ge) · (status\.[\w.]+)$/); const bd = /^TEMPLATED tpl_depth · bond\./.test(o.key);
+  if (st) units.push({ key: o.key, kind: 'status', page: `structure:${st[1]}`, family: 'status', text: o.text });
+  else if (bd) units.push({ key: o.key, kind: 'bond', page: 'bp-bonds', family: 'bond', text: o.text });
+  else console.log(`${o.key}: not a Domains or Blueprint unit this gate knows`);
+}
 const tmp = path.join(os.tmpdir(), `qa-domains-gate-${process.pid}.json`);
 fs.writeFileSync(tmp, JSON.stringify({ units }));
+// --only: report just the problems that name a key from the --with files
+const mine = new Set(); if (wi > 0) for (const f of process.argv[wi + 1].split(',')) for (const o of JSON.parse(fs.readFileSync(path.resolve(f), 'utf8')).units) mine.add(o.key);
 try {
-  execFileSync('node', [HERE + 'domains-gate/gate.mjs', tmp], { stdio: 'inherit' });
+  if (process.argv.includes('--only')) {
+    let out = ''; try { out = execFileSync('node', [HERE + 'domains-gate/gate.mjs', tmp], { encoding: 'utf8' }); } catch (e) { out = e.stdout || ''; }
+    const lines = out.split('\n').filter((l) => [...mine].some((k) => l.includes(k)));
+    console.log(lines.length ? lines.join('\n') + `\n\n${lines.length} problem(s) on your ${mine.size} units.` : `PASS: your ${mine.size} units clean.`);
+    if (lines.length) process.exitCode = 1;
+  } else execFileSync('node', [HERE + 'domains-gate/gate.mjs', tmp], { stdio: 'inherit' });
 } catch {
   process.exitCode = 1;
 } finally {

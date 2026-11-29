@@ -1,0 +1,1051 @@
+{
+ "writer": "seat-jiecai",
+ "character": "the Rival (competition, sharing what you have)",
+ "kind": "seat",
+ "lines": [
+  {
+   "key": "POSITION jiecai_day_branch · teaser",
+   "field": "teaser",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You fall for bold ones, partners with fire and opinions. Home will never be dull, and it stays happy when the money keeps separate lanes.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · reading",
+   "field": "reading",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You are drawn to bold partners with strong opinions and their own way with money, and a mild love has rarely held you long. Because you feel most alive when someone pushes back, your home is lively and loud, full of debate and shared bets. Money is where the two of you clash most, since you both want your way. You keep the peace best where each of you holds an account of your own, and the arguments turn back to love.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. The two of you also answer to in-laws and friends with claims of their own. Give the household one treasurer at a time, and take turns in the job.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"in-laws\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-11",
+     "severity": "MINOR",
+     "what": "The bold-partner claim's fourth statement on the page and its fifth fire image.",
+     "fix": "Your partner is bold and runs their own money, and you chose that on purpose. The two of you also answer to each other’s families and friends, who have claims of their own. Give the household one treasurer at a time, and take turns in the job."
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy follows the weather at home, rising in lively spells and wearing down in tense ones. Make peace through walks, meals and sleep, and it comes back.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win.",
+   "gate_problems": [
+    "marriage stated (AU-3) \"marriage\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-10",
+     "severity": "MINOR",
+     "what": "It re-says the teaser and the reading, the bold-partner claim's third time on the page.",
+     "fix": "In love you want a partner who argues back and still chooses you at the end of the night. You get restless when the stakes go out of a relationship, and you know it. You last longest with someone who stays vivid and fully alive. Choose the one whose fire warms you without needing to win."
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_day_branch",
+   "where": "Home Chapter, 35 to 47: the self, a partner, the home",
+   "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it costs you. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · reading",
+   "field": "reading",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your later life stays loud and full, with children or younger relatives or someone you train arguing with you and for you. Because you value being matched more than being obeyed, you are drawn to the bold ones, and you give them more than you promised yourself. You share most of what you build late, and you hold on to your part only where you fixed its size early.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your children are strong-willed, and in later life you collect proteges with nerve and friends among the young and bold. They argue with you and stand up for you. Love them by matching their spirit, and keep your own keys, with your home and your money still in your hands.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You go without bold young company in later life when this side of you stays quiet. Back one bold young venture each year, with a fixed sum on it.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When sharing takes over in later life, your purse leaks because you treat each request as family. Set a yearly figure for giving, then relax inside it.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-14",
+     "severity": "MINOR",
+     "what": "It repeats the Wealth paragraph's 'Set your giving figure once a year' on the same page.",
+     "fix": "When sharing takes over in later life, your purse leaks because you treat each request as family. Ask what each request is for before you answer it."
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your generosity turns into one last contest when you overdo it, and you give as the final way to win.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SB-13",
+     "severity": "MINOR",
+     "what": "It repeats the Rival at the Hour stem's shadow (S013 'a final contest … to outgive others'), so the seat in plain view and the seat inside read as one line, with a last-act frame.",
+     "fix": "When you overdo it, you give away the part you swore to keep, and you tell no one how much it cost you."
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep real strength in later life, and real tension too, standing guard long after the watch has ended. Let your guard down each evening before sleep.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your Late Chapter you live in a lively family of children and younger relatives who have your boldness and their own sense of direction. Your household argues because it cares. Do not mistake their independence for distance, because they show love by pushing back. Set the table anyway, referee lightly, and you find the noise is the warmth.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_branch",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honour. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your heirs and the juniors after you copy your boldness first. Set a budget for giving in later life, because people will ask and you will want to say yes.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"heirs\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · reading",
+   "field": "reading",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Your later years stay bold and public, and you keep taking risks long after people your age have stopped. Because being in the contest keeps you feeling alive, you say yes to children or younger relatives or someone you train more than you planned, and their ventures keep you learning. You find real joy in some of that backing, and you lose part of what you give because you say yes before you ask what it is for.",
+   "gate_problems": [
+    "the fixed people list (AU-9) \"children or younger relatives or someone you train\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · relations",
+   "field": "relations",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your children and the people you mentor are young and bold, and they look to you for backing. They copy your nerve before your caution, which is the right order and an expensive one. Teach them the bookkeeping alongside the daring, and you leave them the real inheritance.",
+   "gate_problems": [
+    "children or heirs stated as fact (AU-3) \"Your children\"",
+    "death, estate or lifespan framing (AU-4) \"inheritance\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Back one small bold venture this year and stay a player in your Late Chapter.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You turn your support for others into a final contest when it runs too strong, giving to outgive others and to be remembered for the amounts.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You stay lively in your Late Chapter by choosing the arena over the armchair, because idle days wear you down. Keep a physical practice with stakes, however small.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You keep your signature money habits in later life, backing bold ventures, giving generously and hearing requests that sound like opportunity. You hold your estate together with one discipline, a yearly limit on how much your yes costs. Set it, give freely inside it, and your generosity ends as a legacy instead of a leak.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"estate\"",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SB-12",
+     "severity": "MINOR",
+     "what": "The giving budget is prescribed three times on the page (teaser, Wealth, turn_friction), and the close frames the money as an estate.",
+     "fix": "You keep your signature money habits in later life, backing bold ventures, giving generously and hearing requests that sound like opportunity. Your giving brings you real joy, and it also draws people who only come for it. You learn to tell the two apart by who stays when the money stops."
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_stem",
+   "where": "Late Chapter, 48 on: the people after you (children, younger relatives, someone you train)",
+   "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In your Late Chapter you grow through young and daring people, their ventures and their nerve, with your experienced judgement on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · teaser",
+   "field": "teaser",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. Your courage pays best once your money is your own to steer.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · reading",
+   "field": "reading",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "Underneath what you do for a living is a need to have something at stake, and waiting has always felt riskier than acting. Because you measure yourself against the people beside you, you do your best work where results are counted in public and shared with partners. Your colleagues and your friends end up as one circle, and your income arrives in surges that you spend on them as fast as it comes. You build more than you keep, and it rarely troubles you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your business partners and backers are in your bets with you, whether they joined by choice or by marrying you. They share your good years and absorb your lean ones, so tell them the odds honestly. Keep family money and venture money at separate tables.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "SA-012",
+     "severity": "MINOR",
+     "what": "A spouse is named at the Month Gate, which holds work, study, parents and siblings, while Q10 gives \"a partner\" to the Day Gate (渊海子平: 日支为妻宫).",
+     "fix": "\"Your business partners and backers are in your bets with you, and so are the brothers, sisters and friends who lend you a hand. They share your good years and absorb your lean ones, so tell them the odds honestly. Keep family money and venture money at separate tables.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When risk takes over, you spend each win before it lands and share out each venture in advance. Put your savings aside first and celebrate second, in that order.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "If taking risks becomes who you are, you start betting to feel real rather than to win.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You thrive on stakes and pay for them in tension, carrying each open bet into the night. Close your positions before bed, in money and otherwise.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You run your career like a gambler, and bold moves feel less risky to you than standing still. In your prime you work best with stakes on the table. You suit sales, ventures, turnarounds and any work scored in public. Work beside one patient operator and you turn your daring into a business, not a story.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Through your working years your money comes in surges and leaves with the people around you, through the win, the celebration, a friend’s venture and then a lighter wallet. You fix this at the vault, not at the table. Set up an automatic skim from every surge, then live richly on the rest.",
+   "gate_problems": [
+    "more than two commas in a sentence",
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "jiecai_month_branch",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At work your friends double as the people you share your bets with. You turn friends into partners and partners into costs, and your warmth stays real throughout. People trust your nerve with their hopes, so earn that trust with clear terms. You keep your friends through bold ventures by putting every deal in writing.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · teaser",
+   "field": "teaser",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "At work you compete the way others breathe, and people feel it. Your career rises fastest in open contests, and slowest wherever the prize must be split.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · reading",
+   "field": "reading",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "You volunteer whenever there is a contest to enter, and the colleague who ranks first is the one you watch. Because winning in the open is how you prove your worth, you climb quickest where results are ranked and stall where credit is pooled. You make friends and allies through the same contests, and you lose some of them as quickly as you made them. Your worst setbacks have come through bets you shared with someone else.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · relations",
+   "field": "relations",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Through your Rising Chapter you measure yourself against your peers and share bets with your partners, while your parents watch with held breath. You keep these relationships strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your drive to win turns a colleague into a mark once it takes over, and you count your wins in their losses.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-023",
+     "severity": "MINOR",
+     "what": "\"A mark\" is a con's victim, which implies bad faith (BIZ_04 rejects implied deceit), and the subject is the drive, not the reader.",
+     "fix": "\"Once your drive to win takes over, you treat every colleague as an opponent and count your wins in their losses.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_month_stem · health_line",
+   "field": "health_line",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You run on adrenaline at work and pay for it after, because you feel each contest in your body. Cool down as deliberately as you compete.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You come alive in work run as an open contest, with rankings, commissions and posted results. You go dull in vague group efforts and sharpen when the stakes are clear. Choose fields where your wins are measurable and your own. Your nerve unsettles quiet offices, and it is exactly what the podium pays for.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "jiecai_month_stem",
+   "where": "Rising Chapter, 16 to 34: work, study, parents and siblings, for a reader who may be 18",
+   "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honoured, because that person is the one colleague sure to tell you the truth.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · teaser",
+   "field": "teaser",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · reading",
+   "field": "reading",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Because nothing at home stayed yours for long, you learned to give quickly and to keep a quiet count. Your family reaches for your help and your money first, and you say yes before you have worked out what it costs.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": [
+    {
+     "id": "CR-030",
+     "severity": "MINOR",
+     "what": "The same figure recurs across seats that can share a chart's \"Across your chart\" card.",
+     "fix": "Keep one owner per figure (pension for S007, work clothes for S009, the war is over for S044) and rewrite the others plainly (the CR-007 rewrite removes S048's pension; CR-001 App. A removes S056's \"being missed\")."
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favour this season, since they owe you plenty.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "CR-026",
+     "severity": "MINOR",
+     "what": "In six seats the LOW line describes what the HIGH side does (distance, sealing, over-giving), so the two states read the same.",
+     "fix": "S005: \"When this side of you runs low, you let a partner decide for both of you and resent it later. Make one shared decision this week as an equal.\" S007: \"When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.\" S009: \"When this side of you runs low, you let relatives take the bigger share and say nothing. Ask for your part plainly once this season.\" S061: \"When your private side runs low, you give away every quiet hour at home and feel crowded by the people you love. Keep one evening this week for yourself.\" S063: \"When this side of you runs low, you fill your later years with errands and lose the study that steadies you. Give one hour a day back to it.\" S062: \"When this side of you runs low, you answer the easy questions and leave the strange ones to others. Take on one hard problem nobody else wants this year.\""
+    },
+    {
+     "id": "SA-041",
+     "severity": "MINOR",
+     "what": "The app takes the Rival's side in a score against the reader's family (\"they owe you plenty\"), and \"favor\" is American spelling.",
+     "fix": "\"You keep giving to your family and get little back, because you have lost the habit of receiving. Ask them for one favour this season, and let them give it.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You grow resentful when you give too much, keeping receipts for each gift and reading them aloud.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You spend your reserves on people, and family seasons drain you further than you notice. Plan some time alone to recover after each gathering.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_year_branch",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow your money best with the limits your first home lacked. Keep one private account and one giving budget, and your generosity becomes a joy again.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_stem · teaser",
+   "field": "teaser",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Daring runs in your bloodline and shows early. Money moves fast around you, in and out, so back your nerve with a ledger someone honest keeps.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_stem · reading",
+   "field": "reading",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    55,
+    85
+   ],
+   "now": "People who knew your first home remember its nerve and its charm, the way it won over a crowded table. Because boldness was praised at home, people warm to you quickly, and you act while others are still deciding. You learned to spend as fast as you earn, much of it on friends, and you feel uneasy holding on to money for long.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_stem · relations",
+   "field": "relations",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    30,
+    55
+   ],
+   "now": "An uncle or aunt set the weather at home with their daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.",
+   "gate_problems": [],
+   "findings": [
+    {
+     "id": "SA-011",
+     "severity": "MINOR",
+     "what": "The Rival's people are siblings and peers, the father is the Horizon (渊海子平 六亲: 偏财为父, 比肩劫财为兄弟), and \"his\" breaks the gender-neutral law.",
+     "fix": "\"The older siblings and cousins in your family set the weather at home with their daring, and they were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.\""
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\""
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You start performing your daring when it goes too far, taking risks for the audience and paying for them alone.",
+   "gate_problems": [],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_stem · health_line",
+   "field": "health_line",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by flat weeks. Eat and sleep at an even pace, and your nerve stays sharp.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts.",
+   "gate_problems": [
+    "death, estate or lifespan framing (AU-4) \"inherited\""
+   ],
+   "findings": [
+    {
+     "id": "SA-003",
+     "severity": "MAJOR",
+     "what": "The Rival's Wealth lines tell the Horizon's story: money arrives in surges and windfalls through people, leaves through generosity, and is saved by banking a share before the celebration. The two characters read as one force, which R15 (2026-11-14) ruled out for exactly this pair.",
+     "fix": "Rebuild the four Rival money units on the Rival's own verbs: compete, claim, split, match, keep pace. The Rival's money leaves because the reader matches a peer, backs a claim or splits a win (子平真诠 论财: wealth fears 比劫 分夺; 三命通会 on 劫财: 争夺, 破耗). Windfall, range and open-handedness stay the Horizon's (三命通会 on 偏财: 慷慨, 轻财, 外财). Add windfall, surge, vault, skim and charm's reach to R15's verb table as Horizon words. Drafts: S008 Wealth: \"You grew up where money was shared out fast, and whoever spoke first got their share. You learned to match what your friends spend round for round, and to back their plans before your own. You keep more when you agree the split before the money arrives.\" S008 turn_friction: \"When your boldness gets loud, you spend to keep pace with the people around you. Agree the split before the next night out, and keep to it.\" S011 Wealth: \"Through your working years your mo"
+    }
+   ]
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "jiecai_year_stem",
+   "where": "Early Chapter, birth to 15: the first home, the family you grew up in",
+   "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn to tell the two apart, because the crowd just watches when trouble comes.",
+   "gate_problems": [
+    "advice outside the turn lines (AU-12)"
+   ],
+   "findings": []
+  }
+ ]
+}
