@@ -118,7 +118,7 @@
   },
   {
    "key": "POSITION shangguan_hour_stem · domain_climb.Growth.lived",
-   "text": "In your Late Chapter you have voiced out loud what the people near you kept quiet about, and rebuilt your way of working around it. You have grown more from each fresh start than in the calmer years before, though every one looked risky to everyone watching."
+   "text": "In your Late Chapter you have said out loud what the people near you kept quiet about, and rebuilt your way of working around it. You have grown more from each fresh start than in the calmer years before, though every one looked risky to everyone watching."
   },
   {
    "key": "POSITION shishen_hour_branch · domain_climb.Family.lived",
@@ -170,7 +170,7 @@
   },
   {
    "key": "POSITION zhengguan_hour_branch · domain_climb.Growth.lived",
-   "text": "In your Late Chapter you have grown through commitments you kept, a practice deepened or a standard raised year by year. You have gained standing with it, until people bring you the work that has to be done right."
+   "text": "In your Late Chapter you have grown through commitments you kept, a practice deepened or a standard raised year by year. You have gained standing with it, to the point where people bring you the work that has to be done right."
   },
   {
    "key": "POSITION zhengguan_hour_stem · domain_climb.Family.lived",
@@ -194,7 +194,7 @@
   },
   {
    "key": "POSITION zhengyin_hour_branch · domain_climb.Health.recognition",
-   "text": "You stay well on the care of people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge."
+   "text": "You stay well when people check on you and take care of you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge."
   },
   {
    "key": "POSITION zhengyin_hour_branch · domain_climb.Health.lived",
@@ -218,7 +218,7 @@
   },
   {
    "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
-   "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever work you take on."
+   "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
   },
   {
    "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
