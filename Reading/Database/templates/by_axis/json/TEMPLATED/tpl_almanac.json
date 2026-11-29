@@ -381,7 +381,7 @@
     "ENERGY order · month.even.b": "humanized-language pass batch/out-1.json, gated (owner ALM-H1 A, ALM-H2 A, 2026-11-29)",
     "ENERGY order · month.grow.b": "humanized-language pass batch/out-1.json, gated (owner ALM-H1 A, ALM-H2 A, 2026-11-29)",
     "ENERGY order · month.heavy.b": "humanized-language pass batch/out-1.json, gated (owner ALM-H1 A, ALM-H2 A, 2026-11-29)",
-    "ENERGY order · month.need.b": "humanized-language pass sample.json, gated (owner ALM-H1 A, ALM-H2 A, 2026-11-29)",
+    "ENERGY order · month.need.b": "humanized pass: \"structure\" is a system word (checklist test 5), 2026-11-29",
     "TEMPLATED tpl_almanac · rule.body.grow": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
     "TEMPLATED tpl_almanac · rule.body.release": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
     "TEMPLATED tpl_almanac · rule.mind.grow": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
@@ -489,7 +489,7 @@
       "ENERGY order · month.heavy": "{el} brings Order for a whole month, a weight your chart does better without. Reports and rules fill your weeks, while your own plans wait under the pile.",
       "ENERGY order · month.heavy.b": "{el} brings Order this month, more control than your chart can use. You answer checks and demands from above until your days run to someone else's plan.",
       "ENERGY order · month.need": "{el} brings Order for a whole month, a frame your chart wants. Set hours and clear duties mark out your weeks, while you fill the space inside them.",
-      "ENERGY order · month.need.b": "{el} brings Order this month, a structure your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame.",
+      "ENERGY order · month.need.b": "{el} brings Order this month, a discipline your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame.",
       "ENERGY order · year.even": "{el} brings Order for a whole year, a balanced share of rules and duty. Obligations neither grow nor shrink, while you carry them at your usual pace.",
       "ENERGY order · year.grow": "{el} brings Order for a whole year, more of a pressure that serves your chart. Responsibility gathers around you season by season, and each new duty claims part of your evenings.",
       "ENERGY order · year.heavy": "{el} brings Order for a whole year, pressure that works against your chart. Demands come from more sides than you can answer, and they test your patience often.",
@@ -1310,6 +1310,9 @@
       "TEMPLATED tpl_almanac · mark.gate": "Around this time of year, one ten-year stretch of your life gives way to the next. A fresh part of you comes into its own, carrying the years behind you.",
       "TEMPLATED tpl_almanac · mark.year": "A new year opens today, and its energy runs until next February. The turn reaches you before you can name it.",
       "TEMPLATED tpl_almanac · pillar.return": "Today repeats your birth day in the sixty-day count, as it does six times a year. What you began two months back comes up for a second look."
+    },
+    "retired_2026-11-29_humanized_fix": {
+      "ENERGY order · month.need.b": "{el} brings Order this month, a structure your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame."
     }
   }
 }

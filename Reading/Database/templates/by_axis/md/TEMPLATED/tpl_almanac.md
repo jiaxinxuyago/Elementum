@@ -107,7 +107,7 @@
 | `units.ENERGY order · month.heavy` | {el} brings Order for a whole month, a weight your chart does better without. Reports and rules fill your weeks, while your own plans wait under the pile. |
 | `units.ENERGY order · month.heavy.b` | {el} brings Order this month, more control than your chart can use. You answer checks and demands from above until your days run to someone else's plan. |
 | `units.ENERGY order · month.need` | {el} brings Order for a whole month, a frame your chart wants. Set hours and clear duties mark out your weeks, while you fill the space inside them. |
-| `units.ENERGY order · month.need.b` | {el} brings Order this month, a structure your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame. |
+| `units.ENERGY order · month.need.b` | {el} brings Order this month, a discipline your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame. |
 | `units.ENERGY order · year.even` | {el} brings Order for a whole year, a balanced share of rules and duty. Obligations neither grow nor shrink, while you carry them at your usual pace. |
 | `units.ENERGY order · year.grow` | {el} brings Order for a whole year, more of a pressure that serves your chart. Responsibility gathers around you season by season, and each new duty claims part of your evenings. |
 | `units.ENERGY order · year.heavy` | {el} brings Order for a whole year, pressure that works against your chart. Demands come from more sides than you can answer, and they test your patience often. |
