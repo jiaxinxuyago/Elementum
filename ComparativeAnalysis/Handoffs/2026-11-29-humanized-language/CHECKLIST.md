@@ -72,3 +72,4 @@ What the "after" lines have in common: "you" does something, each sentence could
 - **Plain is not flat.** Do not swap one stock phrase for another ("you tend to", "you often find"). Hedges are banned anyway.
 - **Do not explain the system to pass test 5.** If a line needs "the Twin at your Month Gate" explained, the reader probably does not need the term in that line at all.
 - **Short fields.** Chips, labels and headlines of six words or fewer are judged on tests 2, 5 and 7 only.
+- **Decoding pages (added 2026-11-29, raised by Domains).** Some pages exist to explain the system: the Energy Blueprint, the birth chart, the run tests on "How am I running?". There, a system word passes test 5 when the same sentence explains it. Every other test applies as written. The trap above still holds everywhere else.
