@@ -81,3 +81,26 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 9. Batch judgement calls: two Action carries, the Year-Gate `.late` family wording, one trimmed sample line.
 10. `PLATE_BG.decade` is an unused asset.
 
+### Domains, the Energy Blueprint and the seat readings · detail in `ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md`
+1. The voice-audit bans (fate, fated, destiny, lucky, fortune, forecast "Expect …") are not added yet. Add them once every section is clean, scoped to shown fields; catch "Expect" said to the reader, not "expected".
+2. 62 of the 70 hidden `life_chapter` lines in `positions.js` still carry "Expect" or "fortune". No screen shows them: retire, or rewrite if ever shown.
+3. Absolutes (never, always, nothing, nobody): the checklist bans them, the voice audit does not enforce them, and 271 shown lines from earlier rounds carry them (Domains 93, seat readings 126, Blueprint 52). Owner decision: law (then a batch) or shorthand.
+4. No sealed Domains re-audit since 2026-10-21 (mean B 3.01).
+5. Six season conditions open to another classical reading (`research/qiongtong-conditions.md`): an engine question.
+6. The Domains rulings gate and the batch gate live in handoff folders, not in `npm run check`; only R16 is gated (`tools/qa-domains-shape.mjs`). Move the rulings gate into `tools/`.
+7. The main bundle is 2.21 MB (precache limit raised to 3 MiB); a code split would fix it.
+8. Three seats where two station lines share a five-word run (`piancai_month_stem`, `pianyin_month_branch`, `bijian_hour_stem`): check whether they show on one card.
+9. 14 depth units no screen reads (GOD `chapter_decade` ×7, `year_line` ×7 in `tpl_depth`): retire to `__ore`.
+10. The humanized checklist's patterns misread imperatives, "is the" with the reader as subject, and plain senses of system words.
+11. The Blueprint's 30 season-need lines are the page's most compressed text: judge them on the phone in the design pass.
+
+### Day Master, the type and the energy pages · detail in `ComparativeAnalysis/Handoffs/2026-10-17-day-master-diagnosis/04_RULINGS.md` and PM_02 DM-2
+1. `ELEMENT_GOD.k2_overview` ×50 is read by no screen and was left in the old register: retire or rewrite.
+2. `ELEMENT_PAIR.mechanism.base` (the long third-person relation text) was left as written on the owner's 2026-09-02 ruling.
+3. About 94% of `src/content/archetypeSource.js` is read by no screen (retired from the unruled inventory, file kept); the old Energy Manual screen still opens from a typed `#/app-manual` address and shows some of it.
+4. The Self-Report's element introduction and archetype label (`identity.elementIntro`, `identity.archetypeLabel`) are shown, unruled and not humanized.
+5. The voice audit's pending-tier count (592 findings) still includes retired fields: narrow its surface list.
+6. The 30 "How am I running?" paragraphs were reworded after the owner's ruling to pass the swap-gram and length laws; the owner was told and has not asked for changes.
+7. The language batch (495 lines) was written by helper agents and spot-read, not read line by line: include it in the Beta 1 content audit.
+8. Marketing's three queued rows in PM_04 (M1, M2, M3) are outside the reading sections and still open.
+
