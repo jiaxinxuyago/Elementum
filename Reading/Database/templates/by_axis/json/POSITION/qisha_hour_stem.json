@@ -39,19 +39,19 @@
         "headline": "You come alive when the work gets hard.",
         "recognition": "You are the one handed the crisis and the deadline nobody else will carry. Because pressure is where you feel useful, you take on the hard jobs other people step away from. What you find hardest is a calendar with nothing urgent in it, which you fill fast.",
         "lived": "In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the project already failing. You came out of each one with more nerve than you took in, and with a name as the person to call.",
-        "ahead": "From your late forties the work people bring you is the hardest they have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked."
+        "ahead": "Once your Late Chapter opens, you take the hardest work people have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked."
       },
       "Growth": {
         "headline": "You grow by using your strength with more care.",
         "recognition": "You change by getting better at pressure, using less force to get the same result. Because you have tested yourself so many times, you know your limits well, and you spend your energy where it counts. You lose your temper less than you did, winning more ground by waiting.",
         "lived": "The hard tests have kept coming in your Late Chapter, and you have met them with better timing and a cooler head. You have picked the battles that mattered and let the rest pass, making fewer enemies than in your younger fights.",
-        "ahead": "In the years after your late forties the tests you face are tests of nerve more than strength, and you meet them with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it."
+        "ahead": "Once your Late Chapter opens, you meet tests of nerve more than of strength, with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it."
       },
       "Family": {
         "headline": "Your family learns to rise to your pressure.",
         "recognition": "You protect your family by making them strong, the hard lesson given early and the risk faced together. Because you trust pressure to build people, you push the young ones harder than outsiders and stand closest to them in a crisis. You are at your best with them in a storm, and less sure of yourself on the calm days.",
         "lived": "The people after you have brought you their hardest weeks in your Late Chapter, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next.",
-        "ahead": "Past your late forties the people after you take on fights of their own, and they borrow the nerve you showed them. You soften with them as they toughen, the one they want beside them when the stakes are real."
+        "ahead": "Once your Late Chapter opens, you lend the people after you the nerve you showed them as they take on fights of their own. You soften with them as they toughen, the one they want beside them when the stakes are real."
       }
     },
     "__ore": {
@@ -86,6 +86,11 @@
         "domain_climb.Career.lived": "Since your late forties you have been the one asked to lead when things went wrong, the rescue job or the project already failing. You came out of each one with more nerve than you took in, and with a name as the person to call.",
         "domain_climb.Growth.lived": "The hard tests have kept coming since your late forties, and you have met them with better timing and a cooler head. You have picked the battles that mattered and let the rest pass, making fewer enemies than in your younger fights.",
         "domain_climb.Family.lived": "The people after you have brought you their hardest weeks since your late forties, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Career.ahead": "From your late forties the work people bring you is the hardest they have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked.",
+        "domain_climb.Growth.ahead": "In the years after your late forties the tests you face are tests of nerve more than strength, and you meet them with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it.",
+        "domain_climb.Family.ahead": "Past your late forties the people after you take on fights of their own, and they borrow the nerve you showed them. You soften with them as they toughen, the one they want beside them when the stakes are real."
       }
     }
   },
@@ -236,6 +241,24 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Career.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Growth.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

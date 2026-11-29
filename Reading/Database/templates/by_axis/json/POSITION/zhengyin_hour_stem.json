@@ -39,19 +39,19 @@
         "headline": "Your family takes shelter with you.",
         "recognition": "When your family needs advice or a calm word in a bad week, you are the one they call. Because protecting the young matters to you deeply, you step in early when someone younger is struggling, and you give more than you are asked for. You are respected at family gatherings more than you are relaxed at them.",
         "lived": "Your door has stood open to the people after you in your Late Chapter, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way.",
-        "ahead": "From your late forties the people after you look to you for guidance, and for cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
+        "ahead": "Once your Late Chapter opens, you offer the people after you guidance, and cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
       },
       "Growth": {
         "headline": "Teaching is how you grow.",
         "recognition": "You grow each time you pass on what you know, through lessons, letters or the patient answer to a question. Because teaching makes you put your knowledge in order, you understand your own life better each time you explain it. You find purpose in being useful to people who are just starting.",
         "lived": "In your Late Chapter you have found yourself explaining things you once took for granted, and you have learned as much from it as the people you helped. You have grown more patient and surer of what you know, the guide people seek out on purpose.",
-        "ahead": "Your knowledge takes a lasting form from your late forties, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it."
+        "ahead": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it."
       },
       "Mind": {
         "headline": "Your thinking stays quick because people keep asking.",
         "recognition": "You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Because being consulted keeps you alert, you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends.",
         "lived": "Other people's questions have kept your mind active in your Late Chapter, the advice asked for and the problems brought to you. You have read and studied more in these years than since your schooling, and kept most of it.",
-        "ahead": "Past your late forties the people after you bring you their questions, and you take care to teach them properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with."
+        "ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with."
       }
     },
     "__ore": {
@@ -87,6 +87,11 @@
         "domain_climb.Family.lived": "Your door has stood open to the people after you since your late forties, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way.",
         "domain_climb.Growth.lived": "Since your late forties you have found yourself explaining things you once took for granted, and you have learned as much from it as the people you helped. You have grown more patient and surer of what you know, the guide people seek out on purpose.",
         "domain_climb.Mind.lived": "Other people's questions have kept your mind active since your late forties, the advice asked for and the problems brought to you. You have read and studied more in these years than since your schooling, and kept most of it."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Family.ahead": "From your late forties the people after you look to you for guidance, and for cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives.",
+        "domain_climb.Growth.ahead": "Your knowledge takes a lasting form from your late forties, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it.",
+        "domain_climb.Mind.ahead": "Past your late forties the people after you bring you their questions, and you take care to teach them properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with."
       }
     }
   },
@@ -238,6 +243,24 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Growth.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Mind.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

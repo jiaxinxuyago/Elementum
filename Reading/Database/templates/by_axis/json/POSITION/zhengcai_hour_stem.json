@@ -20,7 +20,7 @@
       "Family"
     ],
     "defline": "The Steward stands at your Hour Gate, in plain view: your later life is ordered and well provided for.",
-    "reading": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts after your late forties. You teach the people after you about money mostly by example, and you leave your family more than numbers.",
+    "reading": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts in your Late Chapter. You teach the people after you about money mostly by example, and you leave your family more than numbers.",
     "teaser": "Whatever the middle years scatter, you end well provided for. What you save builds toward an old age that pays its own way, with something left to hand on.",
     "domain_readings": {
       "Wealth": "Your money story ends better than it middles: late-life finances organize, debts clear, and the estate takes shape exactly when others’ unravel. Compounding is loyal to you because you were loyal to it first. Keep the discipline light in the final decades. The wall is built. Live against it.",
@@ -37,13 +37,13 @@
         "headline": "Your money gets steadier every decade.",
         "recognition": "You plan for the long run even when the present is messy, and a small regular saving pleases you more than a big win. Because security matters more to you than excitement, you judge a year by what you kept rather than what you earned. You are building something slowly, and you know it.",
         "lived": "In your Late Chapter your accounts have settled, the debts cleared and the savings finally visible. You became the one in your family with enough, and you have quietly paid for more than you mention.",
-        "ahead": "The slow years of saving start paying you back in your late forties, and money stops being something you check every week. You spend on the people you love without a second look at the budget, because the budget has held for decades."
+        "ahead": "Once your Late Chapter opens, you let the slow years of saving pay you back and stop checking your money every week. You spend on the people you love without a second look at the budget, because the budget has held for decades."
       },
       "Family": {
         "headline": "You end up as the one who provides.",
         "recognition": "You show love for the people who rely on you by making sure they are covered. Because provision is how you say what matters, you would rather pay for something than talk about it. You want everyone who comes after you to be safe, and you plan for it years early.",
         "lived": "You have covered the gaps in your family in your Late Chapter, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time.",
-        "ahead": "From your late forties your family leans on what you have saved, and you give it calmly. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says."
+        "ahead": "Once your Late Chapter opens, you give what you have saved to the family that leans on it, calmly and without counting. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says."
       }
     },
     "__ore": {
@@ -64,6 +64,11 @@
       "retired_2026-11-14_dom_p1": {
         "domain_climb.Wealth.lived": "Since your late forties your accounts have settled, the debts cleared and the savings finally visible. You became the one in your family with enough, and you have quietly paid for more than you mention.",
         "domain_climb.Family.lived": "You have covered the gaps in your family since your late forties, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Wealth.ahead": "The slow years of saving start paying you back in your late forties, and money stops being something you check every week. You spend on the people you love without a second look at the budget, because the budget has held for decades.",
+        "domain_climb.Family.ahead": "From your late forties your family leans on what you have saved, and you give it calmly. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says.",
+        "reading": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts after your late forties. You teach the people after you about money mostly by example, and you leave your family more than numbers."
       }
     }
   },
@@ -159,6 +164,24 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Wealth.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

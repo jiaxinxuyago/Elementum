@@ -37,13 +37,13 @@
         "headline": "Your family in later life is chosen as much as born.",
         "recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. Your family stays close on level terms, each of you with a life of your own.",
         "lived": "In your Late Chapter your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you.",
-        "ahead": "From your late forties the people after you grow into equals who stand side by side with you rather than behind you. You keep a smaller family than most, and its independence makes you prouder than anything you own."
+        "ahead": "Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own."
       },
       "Growth": {
         "headline": "You keep growing through the few who match you.",
         "recognition": "In later life you grow through two or three peers who expect as much of you as you expect of yourself. Because you learn only from someone who meets you on level ground, you let advice from anyone who talks down to you pass straight by. You notice within weeks whenever that small company drops away.",
         "lived": "A few equals have taught you most in your Late Chapter, friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class.",
-        "ahead": "From your late forties you find your peers among younger people as well as old friends, and they treat you as one of them rather than as an elder. Kept level by that company, you stay sharp long past the point where others slow down."
+        "ahead": "Through your Late Chapter you look for your peers among younger people as well as old friends, and you ask to be met as one of them. Kept level by that company, you stay sharp long past the point where others slow down."
       }
     },
     "__ore": {
@@ -69,6 +69,10 @@
       "retired_2026-11-14_dom_p1": {
         "domain_climb.Family.lived": "Since your late forties your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you.",
         "domain_climb.Growth.lived": "A few equals have taught you most since your late forties, friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Family.ahead": "From your late forties the people after you grow into equals who stand side by side with you rather than behind you. You keep a smaller family than most, and its independence makes you prouder than anything you own.",
+        "domain_climb.Growth.ahead": "From your late forties you find your peers among younger people as well as old friends, and they treat you as one of them rather than as an elder. Kept level by that company, you stay sharp long past the point where others slow down."
       }
     }
   },
@@ -169,6 +173,18 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Growth.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

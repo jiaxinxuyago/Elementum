@@ -37,13 +37,13 @@
         "headline": "Your family gathers where you are cooking.",
         "recognition": "In your family you remember the birthdays, cook for the holidays and never arrive empty-handed. Because ease is what you want for the people you love, you make an evening with you feel like time off. You are glad that your family takes after your kindness more than your opinions.",
         "lived": "You have become the relative who hosts in your Late Chapter, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping.",
-        "ahead": "From your late forties you become the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed."
+        "ahead": "Once your Late Chapter opens, you make yourself the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed."
       },
       "Career": {
         "headline": "Your work runs on appetite, not ambition.",
         "recognition": "You work best on things that feed people in some way, a meal or a garden or a well-made thing. Because making something well gives you more pleasure than climbing, you turn down promotions that would take you away from the work itself. You do more in a happy month than in a pressured year.",
         "lived": "In your Late Chapter your work has turned toward making, hosting and finishing the projects you had put off for years. You have made some of your best things in this stretch, better received than anything from your busier decades.",
-        "ahead": "Your working life slows to the pace that suits you from your late forties, and the work you make for others becomes the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year."
+        "ahead": "Once your Late Chapter opens, you slow your working life to the pace that suits you and make for others the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year."
       }
     },
     "__ore": {
@@ -73,6 +73,10 @@
       "retired_2026-11-14_dom_p1": {
         "domain_climb.Family.lived": "You have become the relative who hosts since your late forties, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping.",
         "domain_climb.Career.lived": "Since your late forties your work has turned toward making, hosting and finishing the projects you had put off for years. You have made some of your best things in this stretch, better received than anything from your busier decades."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Family.ahead": "From your late forties you become the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed.",
+        "domain_climb.Career.ahead": "Your working life slows to the pace that suits you from your late forties, and the work you make for others becomes the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year."
       }
     }
   },
@@ -192,6 +196,18 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Career.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

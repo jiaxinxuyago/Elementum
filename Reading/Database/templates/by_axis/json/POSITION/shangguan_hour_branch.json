@@ -37,13 +37,13 @@
         "headline": "Your family stays sharp with talk and argument.",
         "recognition": "You love your family through talk, about ideas and plans and whatever they are getting wrong. Because saying the true thing is how you stay close, you are sharper with the people you love than with anyone else, and the gentler ones keep their distance. You want a family with plenty to say, and a quiet week with them is the one you like least.",
         "lived": "In your Late Chapter the talk in your family has got sharper and funnier, and the people after you have learned to answer you back. You have been proudest when one of them beat you in an argument, though you have rarely said so.",
-        "ahead": "From your late forties the people after you seek you out for talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
+        "ahead": "Through your Late Chapter you give the people after you talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
       },
       "Mind": {
         "headline": "Your mind stays quick and restless with every decade.",
         "recognition": "You keep your mind busy with projects and opinions, and an empty week wears you down faster than a hard one. Since an idea feels finished to you only once it has been argued, you go looking for a debate when none comes to you. Your thinking stays quick while it has something to take apart, and it dulls within days when it has none.",
         "lived": "In your Late Chapter your mind has kept finding new work, a project or a cause picked up whenever an old one ran out. You have argued more with every year, and the arguing has kept your mind younger than your age.",
-        "ahead": "From your late forties your thinking turns bolder, and you question ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud."
+        "ahead": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud."
       }
     },
     "__ore": {
@@ -70,6 +70,10 @@
       "retired_2026-11-14_dom_p1": {
         "domain_climb.Family.lived": "Since your late forties the talk in your family has got sharper and funnier, and the people after you have learned to answer you back. You have been proudest when one of them beat you in an argument, though you have rarely said so.",
         "domain_climb.Mind.lived": "Since your late forties your mind has kept finding new work, a project or a cause picked up whenever an old one ran out. You have argued more with every year, and the arguing has kept your mind younger than your age."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Family.ahead": "From your late forties the people after you seek you out for talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had.",
+        "domain_climb.Mind.ahead": "From your late forties your thinking turns bolder, and you question ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud."
       }
     }
   },
@@ -176,6 +180,18 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Mind.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

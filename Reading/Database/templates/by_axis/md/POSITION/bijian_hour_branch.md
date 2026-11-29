@@ -37,11 +37,11 @@
 | `domain_climb.Family.headline` | Your family in later life is chosen as much as born. |
 | `domain_climb.Family.recognition` | You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. Your family stays close on level terms, each of you with a life of your own. |
 | `domain_climb.Family.lived` | In your Late Chapter your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you. |
-| `domain_climb.Family.ahead` | From your late forties the people after you grow into equals who stand side by side with you rather than behind you. You keep a smaller family than most, and its independence makes you prouder than anything you own. |
+| `domain_climb.Family.ahead` | Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own. |
 | `domain_climb.Growth.headline` | You keep growing through the few who match you. |
 | `domain_climb.Growth.recognition` | In later life you grow through two or three peers who expect as much of you as you expect of yourself. Because you learn only from someone who meets you on level ground, you let advice from anyone who talks down to you pass straight by. You notice within weeks whenever that small company drops away. |
 | `domain_climb.Growth.lived` | A few equals have taught you most in your Late Chapter, friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class. |
-| `domain_climb.Growth.ahead` | From your late forties you find your peers among younger people as well as old friends, and they treat you as one of them rather than as an elder. Kept level by that company, you stay sharp long past the point where others slow down. |
+| `domain_climb.Growth.ahead` | Through your Late Chapter you look for your peers among younger people as well as old friends, and you ask to be met as one of them. Kept level by that company, you stay sharp long past the point where others slow down. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -64,3 +64,5 @@
 | `retired_2026-11-14_rulings_round.domain_climb.Growth.ahead` | Your growth from your late forties comes through company, long talks and shared work with people who expect a great deal of you. You stay sharper in these years than most people your age, and you owe it to the few who keep you honest. |
 | `retired_2026-11-14_dom_p1.domain_climb.Family.lived` | Since your late forties your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you. |
 | `retired_2026-11-14_dom_p1.domain_climb.Growth.lived` | A few equals have taught you most since your late forties, friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class. |
+| `retired_2026-11-29_dom_p2.domain_climb.Family.ahead` | From your late forties the people after you grow into equals who stand side by side with you rather than behind you. You keep a smaller family than most, and its independence makes you prouder than anything you own. |
+| `retired_2026-11-29_dom_p2.domain_climb.Growth.ahead` | From your late forties you find your peers among younger people as well as old friends, and they treat you as one of them rather than as an elder. Kept level by that company, you stay sharp long past the point where others slow down. |

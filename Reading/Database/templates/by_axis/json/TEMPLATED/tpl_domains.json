@@ -13,37 +13,37 @@
       "Wealth": {
         "month": "Since sixteen you have put work, study and friends before money, and your income has followed your decades more than any plan of your own.",
         "day": "From your mid-thirties you shape your money around a partner, the home and a life of your own, and each decade sets how far it stretches.",
-        "hour": "From your late forties, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
+        "hour": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
       },
       "Family": {
         "month": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.",
         "day": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns.",
-        "hour": "From your late forties, you meet your family through the people after you, with each decade deciding who gathers close."
+        "hour": "In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close."
       },
       "Health": {
         "month": "From sixteen you run your body on the reserve your childhood gave you, as work and study come first and each decade sets your strength.",
         "day": "From your mid-thirties you stay well on habits formed long before, drawing on the strength each decade brings to your home and your days.",
-        "hour": "From your late forties, you take your energy from the decade you are in, and the people after you give your days their shape."
+        "hour": "In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape."
       },
       "Career": {
         "month": "From sixteen you take work as it comes through study, friends and family, and each decade turns the jobs of the moment into a direction.",
         "day": "From your mid-thirties you fit work around the home and the life you have chosen, while each decade decides how far your career climbs.",
-        "hour": "From your late forties, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you."
+        "hour": "In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you."
       },
       "Social": {
         "month": "Since sixteen you have kept friends around the edges of a full week of study, work and family, with each decade deciding who stays close.",
         "day": "From your mid-thirties you meet your circle by plan more than by chance, as home and a partner fill your evenings and each decade brings its own faces.",
-        "hour": "From your late forties, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
+        "hour": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
       },
       "Mind": {
         "month": "Since sixteen you have learned by doing more than by study, with each decade choosing the questions your work and friendships bring you.",
         "day": "From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you.",
-        "hour": "From your late forties, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention."
+        "hour": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention."
       },
       "Growth": {
         "month": "Since sixteen you have grown through work, friends and family more than through any plan to improve yourself, as each decade brings its own change.",
         "day": "From your mid-thirties you grow through the life you already have, the work and the home, while each decade sets the pace of change.",
-        "hour": "From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns."
+        "hour": "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns."
       }
     },
     "domain_unruled": {
@@ -110,6 +110,15 @@
         "domain_unruled.Wealth": "Your finances follow no single pattern from birth, and you trust one good year less than most people do. Some decades bring money in and others drain it, and you notice the turn before anyone around you does.",
         "domain_unruled.Mind": "Your thinking has no fixed shape of its own. It changes character with each decade, studious in one and restless or practical in another, and you notice the change in what you read before you notice it in yourself.",
         "domain_unruled.Growth": "Your growth keeps no steady pace of its own. You change fast in some decades and stand still in others, and you rarely notice which kind you are in until it ends."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_gaps.Wealth.hour": "From your late forties, you measure money by what it lets you give the people after you, with each decade setting how much comes in.",
+        "domain_gaps.Family.hour": "From your late forties, you meet your family through the people after you, with each decade deciding who gathers close.",
+        "domain_gaps.Health.hour": "From your late forties, you take your energy from the decade you are in, and the people after you give your days their shape.",
+        "domain_gaps.Career.hour": "From your late forties, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you.",
+        "domain_gaps.Social.hour": "From your late forties, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.",
+        "domain_gaps.Mind.hour": "From your late forties, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention.",
+        "domain_gaps.Growth.hour": "From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns."
       }
     },
     "domain_waiting": {
@@ -393,6 +402,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-TPL.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_gaps.Wealth.hour",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_gaps.Family.hour",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_gaps.Health.hour",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_gaps.Career.hour",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_gaps.Social.hour",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_gaps.Mind.hour",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_gaps.Growth.hour",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

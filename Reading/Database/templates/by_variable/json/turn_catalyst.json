@@ -91,13 +91,13 @@
         "id": "shishen_year_stem",
         "key": "食神在年干",
         "canonical_name": "The Artisan at the Year Gate",
-        "value": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Your luck circulates only when you do."
+        "value": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Openings reach you only when you go out to meet them."
       },
       {
         "id": "shishen_year_branch",
         "key": "食神在年支",
         "canonical_name": "The Artisan inside the Year Gate",
-        "value": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your luck refills through the body first."
+        "value": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first."
       },
       {
         "id": "shishen_month_stem",
@@ -175,7 +175,7 @@
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your luck commutes."
+        "value": "Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move."
       },
       {
         "id": "piancai_year_branch",

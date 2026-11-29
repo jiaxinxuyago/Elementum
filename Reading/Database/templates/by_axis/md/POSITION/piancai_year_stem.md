@@ -30,7 +30,7 @@
 | `domain_readings.Family` | Your family line carries a generous gambler: a father figure or elder whose open hands taught you about range and its price. The family’s money moved, and so does yours. Honor the generosity by adding the one thing they skipped, the floor beneath it. |
 | `life_chapter` | Your early chapter watched money move: generosity visible, fortunes fluid, opportunity treated as a family member. It gave you ease around risk that vault-raised people never learn. Expect openings to find you lifelong, and expect to need the anchor you were never handed. |
 | `relations` | The open-handed elder is this seat’s person: a father or patron whose generosity, or its costly absence, taught you what open hands do. You repay the lesson by giving with structure. Provide the way they meant to. Deliberately. |
-| `turn_catalyst` | Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your luck commutes. |
+| `turn_catalyst` | Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move. |
 | `turn_friction` | Run heavy, everything circulates: money, favors, attention, none of it settling. Anchor one asset this year and let it bore you. |
 | `shadow_line` | Overloaded, generosity performs: giving seen becoming the point of giving. |
 | `health_line` | Your vitality is circulatory: it rises in motion and pools in stillness. Move daily, travel seasonally, and the engine self-maintains. |
@@ -60,3 +60,4 @@
 | `retired_2026-11-14_rulings_round.domain_climb.Family.lived` | An older relative in your first home, a parent or someone who stood in for one, spent widely and drew people around them. Growing up you learned both the warmth of that generosity and what it cost the household. |
 | `retired_2026-11-14_p0_wording.domain_readings.Wealth` | Money entered your story as movement: a family that spent on people and chances, fortune arriving through doors rather than vaults. You inherited the nose for openings and the light grip. Keep one anchored account beyond charm’s reach. The rest genuinely belongs in play. |
 | `retired_2026-11-14_p0_wording.domain_readings.Family` | Your family line carries a generous gambler: a father figure or elder whose open hands taught you about range and its price. The family fortune moved, and so does yours. Honor the generosity by adding the one thing they skipped, the floor beneath it. |
+| `retired_2026-11-29_dom_fw2.turn_catalyst` | Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your luck commutes. |

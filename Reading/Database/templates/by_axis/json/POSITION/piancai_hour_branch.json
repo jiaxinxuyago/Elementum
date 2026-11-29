@@ -37,13 +37,13 @@
         "headline": "Your family spreads wide and gathers in bursts.",
         "recognition": "You love it best when your whole family gathers for a few full days, and you plan those days months early. Because distance has never felt like loss to you, long gaps between visits pass without worry. You travel far for a short visit, and the people you miss get many arrivals and few long stays.",
         "lived": "Your family has spread to new places in your Late Chapter, the people after you settling far from you and from each other. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own.",
-        "ahead": "From your late forties the people after you open new places to you, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them."
+        "ahead": "Through your Late Chapter you travel to the new places the people after you have opened, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them."
       },
       "Wealth": {
         "headline": "Your later money keeps moving, and so do you.",
         "recognition": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you put money into movement before you think of reserves. Your money is always on its way somewhere, and it comes back to you by routes nobody planned.",
         "lived": "In your Late Chapter your money has come in sideways, through late ventures and deals struck while travelling. You have spent much of it as fast as it arrived, and that motion has kept new chances reaching you.",
-        "ahead": "From your late forties a windfall or an offer from far away reaches you, and a move sets your money going again. You keep most of it in motion from then on, sleeping best while one part stays untouched."
+        "ahead": "Through your Late Chapter you do best with money in motion, saying yes to offers from far away and to the move that sets it going again. You keep most of it travelling, sleeping best while one part stays untouched."
       }
     },
     "__ore": {
@@ -74,6 +74,10 @@
       "retired_2026-11-14_dom_p1": {
         "domain_climb.Family.lived": "Your family has spread to new places since your late forties, the people after you settling far from you and from each other. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own.",
         "domain_climb.Wealth.lived": "Since your late forties your money has come in sideways, through late ventures and deals struck while travelling. You have spent much of it as fast as it arrived, and that motion has kept new chances reaching you."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Family.ahead": "From your late forties the people after you open new places to you, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them.",
+        "domain_climb.Wealth.ahead": "From your late forties a windfall or an offer from far away reaches you, and a move sets your money going again. You keep most of it in motion from then on, sleeping best while one part stays untouched."
       }
     }
   },
@@ -200,6 +204,18 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Wealth.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

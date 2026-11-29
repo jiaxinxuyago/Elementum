@@ -37,11 +37,11 @@
 | `domain_climb.Family.headline` | Your family gathers where you are cooking. |
 | `domain_climb.Family.recognition` | In your family you remember the birthdays, cook for the holidays and never arrive empty-handed. Because ease is what you want for the people you love, you make an evening with you feel like time off. You are glad that your family takes after your kindness more than your opinions. |
 | `domain_climb.Family.lived` | You have become the relative who hosts in your Late Chapter, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping. |
-| `domain_climb.Family.ahead` | From your late forties you become the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed. |
+| `domain_climb.Family.ahead` | Once your Late Chapter opens, you make yourself the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed. |
 | `domain_climb.Career.headline` | Your work runs on appetite, not ambition. |
 | `domain_climb.Career.recognition` | You work best on things that feed people in some way, a meal or a garden or a well-made thing. Because making something well gives you more pleasure than climbing, you turn down promotions that would take you away from the work itself. You do more in a happy month than in a pressured year. |
 | `domain_climb.Career.lived` | In your Late Chapter your work has turned toward making, hosting and finishing the projects you had put off for years. You have made some of your best things in this stretch, better received than anything from your busier decades. |
-| `domain_climb.Career.ahead` | Your working life slows to the pace that suits you from your late forties, and the work you make for others becomes the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year. |
+| `domain_climb.Career.ahead` | Once your Late Chapter opens, you slow your working life to the pace that suits you and make for others the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -66,3 +66,5 @@
 | `retired_2026-11-14_rulings_round.domain_climb.Career.ahead` | Your working life turns productive in the ways that suit you from your late forties, through mentoring and making and work done for others. You do some of your best work in these years, and you are paid for it in thanks as well as money. |
 | `retired_2026-11-14_dom_p1.domain_climb.Family.lived` | You have become the relative who hosts since your late forties, the one whose table the people after you head for first. You see your own habits of ease in how they now treat their guests, down to the second helping. |
 | `retired_2026-11-14_dom_p1.domain_climb.Career.lived` | Since your late forties your work has turned toward making, hosting and finishing the projects you had put off for years. You have made some of your best things in this stretch, better received than anything from your busier decades. |
+| `retired_2026-11-29_dom_p2.domain_climb.Family.ahead` | From your late forties you become the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed. |
+| `retired_2026-11-29_dom_p2.domain_climb.Career.ahead` | Your working life slows to the pace that suits you from your late forties, and the work you make for others becomes the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year. |

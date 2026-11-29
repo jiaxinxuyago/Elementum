@@ -21,7 +21,7 @@
     ],
     "defline": "The Horizon lives inside your Year Gate: underneath your settled surface sits a pull toward somewhere else, carried down your family.",
     "reading": "Someone in your family left home to look for something better, and you grew up hearing about it. Because moving was part of how your family got by, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to.",
-    "teaser": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your luck travels: opportunity favors you farther from home than comfort likes.",
+    "teaser": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes.",
     "domain_readings": {
       "Family": "A wanderer sits in your roots: the relative who left, the migration that made the family, the restlessness passed down as inheritance. Your bonds stretch across distances and hold. Keep the far ones fed with visits and calls. Your family was built by journeys, and it maintains by them.",
       "Wealth": "Your money has a passport: you find your openings away from home, in unfamiliar markets, foreign tables, the places comfort avoids. Build the base camp, then range from it. Money made at distance banks best near home. Complete the circuit every time."
@@ -61,6 +61,9 @@
       },
       "retired_2026-11-14_p0_wording": {
         "domain_readings.Wealth": "Your fortune has a passport: opportunity favors you away from home, in unfamiliar markets, foreign tables, the places comfort avoids. Build the base camp, then range from it. Money made at distance banks best near home. Complete the circuit every time."
+      },
+      "retired_2026-11-29_dom_fw2": {
+        "teaser": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your luck travels: opportunity favors you farther from home than comfort likes."
       }
     }
   },
@@ -144,6 +147,12 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), P0 wording pass",
       "date": "2026-11-14",
       "ruling": "owner PR1 A (2026-11-05), priority list #2 P0: no fate or forecast wording (BIZ_07 pillar 3, PL2 A); dispatched 2026-11-14"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-FW2 A (2026-11-29): the luck lines under DM-FW2 A, shipped as shown"
     }
   ]
 }

@@ -22,8 +22,8 @@
 | **The Rival inside the Day Gate** | 劫财在日支 | Run thin, the vividness dims to politeness: a fire tended down to embers. Argue about something honest this week. The marriage runs on live current. |
 | **The Rival at the Hour Gate** | 劫财在时干 | Run thin, the patron stays retired: nerve intact, checkbook shy. Back one small bold thing this year. The chapter wants you in it. |
 | **The Rival inside the Hour Gate** | 劫财在时支 | Run thin, the seat wants company late: back one young bold thing a year, with a number on it. |
-| **The Artisan at the Year Gate** | 食神在年干 | Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Your luck circulates only when you do. |
-| **The Artisan inside the Year Gate** | 食神在年支 | Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your luck refills through the body first. |
+| **The Artisan at the Year Gate** | 食神在年干 | Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Openings reach you only when you go out to meet them. |
+| **The Artisan inside the Year Gate** | 食神在年支 | Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first. |
 | **The Artisan at the Month Gate** | 食神在月干 | Run thin, the flow narrows: enjoyment rationed, output following it down. Feed the appetite first, the career eats second. It always worked that way. |
 | **The Artisan inside the Month Gate** | 食神在月支 | Run thin, the bench sits idle: skill present, practice postponed. Return to daily making, however small. The engine restarts on routine. |
 | **The Artisan inside the Day Gate** | 食神在日支 | Run thin, the hearth burns low: care given on schedule, warmth running on reserve. Let someone cook for you this week. Receiving is also hosting. |
@@ -36,7 +36,7 @@
 | **The Virtuoso inside the Day Gate** | 伤官在日支 | Run thin, the table goes quiet: banter rationed, brilliance saved for strangers. Bring your best material home this week. They had first claim. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | Run thin, the late act waits in the wings: material ready, curtain unpulled. Speak the true thing at the next opportunity. It is riper than you think. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | Run thin, the workshop dims early: wit intact, output shelved. Start the late project now. The root feeds on making, at every age. |
-| **The Horizon at the Year Gate** | 偏财在年干 | Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your luck commutes. |
+| **The Horizon at the Year Gate** | 偏财在年干 | Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move. |
 | **The Horizon inside the Year Gate** | 偏财在年支 | Run thin, the itch goes unscratched: elsewhere calling, tickets unbought. Go somewhere this quarter. The root feeds on horizon. |
 | **The Horizon at the Month Gate** | 偏财在月干 | Run thin, the nose goes unused: openings scented, doors unopened. Chase one lead to its end this month. The instinct sharpens on use. |
 | **The Horizon inside the Month Gate** | 偏财在月支 | Run thin, the weather goes unread: instincts idling in a salaried calm. Paper-trade something this season. The eye stays sharp only in use. |

@@ -37,13 +37,13 @@
         "headline": "Your later family is the people at your table.",
         "recognition": "You treat anyone who eats at your home every week as family, and a regular guest matters to you as much as a cousin. Because cooking for people is the pleasure you never tire of, you keep inviting them in years when others have given up hosting. You would feel lost in a home that no one visits, and yours stays busy because of it.",
         "lived": "Your home has filled with the people after you in your Late Chapter, and with friends who come for the food. You have hosted more in this stretch than in any earlier decade, and lately the people you once fed have started cooking for you.",
-        "ahead": "Your table fills up from your late forties, and the people after you stay longer each year for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away."
+        "ahead": "Through your Late Chapter you keep a table the people after you stay at longer each year, for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away."
       },
       "Health": {
         "headline": "Your body grows easier to live in each decade.",
         "recognition": "You keep your body well through good meals, gentle movement and people nearby, and it answers in kind. Since rest comes easily to you, a good week of it stretches into a slow month before you notice. You do best on pleasure rather than effort, and a forced regime wears you out faster than an idle week.",
         "lived": "Your sleep has deepened in your Late Chapter and your appetite has steadied, and you have enjoyed your food more than ever. Your energy has dipped in the stretches when you were on your own too much, and it has come back each time the house filled up again.",
-        "ahead": "From your late forties your body settles into an easy rhythm, with long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did."
+        "ahead": "Through your Late Chapter you settle your body into an easy rhythm of long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did."
       }
     },
     "__ore": {
@@ -70,6 +70,10 @@
       "retired_2026-11-14_dom_p1": {
         "domain_climb.Family.lived": "Your home has filled with the people after you since your late forties, and with friends who come for the food. You have hosted more in this stretch than in any earlier decade, and lately the people you once fed have started cooking for you.",
         "domain_climb.Health.lived": "Your sleep has deepened since your late forties and your appetite has steadied, and you have enjoyed your food more than ever. Your energy has dipped in the stretches when you were on your own too much, and it has come back each time the house filled up again."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "domain_climb.Family.ahead": "Your table fills up from your late forties, and the people after you stay longer each year for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away.",
+        "domain_climb.Health.ahead": "From your late forties your body settles into an easy rhythm, with long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did."
       }
     }
   },
@@ -170,6 +174,18 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_climb.Health.ahead",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

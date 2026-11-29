@@ -30,7 +30,7 @@
 | `domain_readings.Health` | Your constitution is a friendly one: good digestion of food and of life, recovery that arrives with rest and a proper meal. The risks are indulgence-shaped rather than fragility-shaped. Keep pleasure rhythmic, feast and fast in gentle alternation, and this body will carry you further than most. |
 | `life_chapter` | The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since. |
 | `relations` | Grandparents and the older kitchen line are this seat’s people: blessing descends to you through whoever fed the family. Keep their recipes and their names alive. The care you inherited wants passing on, and it multiplies when you host. |
-| `turn_catalyst` | Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your luck refills through the body first. |
+| `turn_catalyst` | Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first. |
 | `turn_friction` | Run heavy, ease becomes indulgence here: comfort eaten past nourishment. Keep the feasts, add the fasts. |
 | `shadow_line` | Overloaded, this root drifts: sweetness used as sedative, the couch quietly winning years. |
 | `health_line` | Your constitution runs on comfort honestly taken: regular meals, real rest, pleasure without guilt. Feed it on schedule and it forgives almost everything else. |
@@ -50,3 +50,4 @@
 | `retired_2026-10-21_section_audit.domain_climb.Family.lived` | Someone in your early life made comfort a daily thing, often an older relative who gave without being asked. You still judge a home by how it feels to walk into, and you have made yours warmer than the ones you grew up beside. |
 | `retired_2026-11-14_rulings_round.domain_climb.Family.headline` | You were fed well, and you became the one who feeds. |
 | `retired_2026-11-14_rulings_round.domain_climb.Family.lived` | Someone in your early life, an older relative who gave without being asked, made comfort a daily thing. You still judge a home by how it feels to walk into, and you have made yours warmer than the ones you grew up beside. |
+| `retired_2026-11-29_dom_fw2.turn_catalyst` | Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your luck refills through the body first. |

@@ -29,7 +29,7 @@
 | **The Artisan inside the Day Gate** | 食神在日支 | You are built for a warm table and a gentle partner. Marriage feeds you, literally and otherwise, so put your best effort into the home you two keep. |
 | **The Artisan at the Hour Gate** | 食神在时干 | What you make late in life may outshine everything before it. Children and students take after your gifts, and your last chapters read sweeter than your first. |
 | **The Artisan inside the Hour Gate** | 食神在时支 | Ease deepens as you age: the root of your late years is comfort earned, kept, and shared. Keep a warm table and steady sleep, and company stays. |
-| **The Virtuoso at the Year Gate** | 伤官在年干 | You were the bright one early, the child who outgrew the script. Authority and you started rough, and your luck improves every year you pick your own stage. |
+| **The Virtuoso at the Year Gate** | 伤官在年干 | You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage. |
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | Underneath your story runs an early refusal: some rule at home never fit, and you knew it young. That edge becomes brilliance once it stops needing an audience. |
 | **The Virtuoso at the Month Gate** | 伤官在月干 | The working world sees your talent before your discipline, and both are real. Careers with a stage suit you, and bosses who need obedience will not keep you. |
 | **The Virtuoso inside the Month Gate** | 伤官在月支 | Your prime runs on performance: you outdo, outshine, and occasionally overstep. The money follows your gift wherever the format is loose and the spotlight honest. |
@@ -37,7 +37,7 @@
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | The root of your late years is expression that never retires. You will be making, correcting, and dazzling to the end, and it will keep you young. |
 | **The Horizon at the Year Gate** | 偏财在年干 | Generosity was visible in your beginnings: a family that spent on people and chances. Money finds you through motion and strangers, rarely through sitting still. |
-| **The Horizon inside the Year Gate** | 偏财在年支 | Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your luck travels: opportunity favors you farther from home than comfort likes. |
+| **The Horizon inside the Year Gate** | 偏财在年支 | Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes. |
 | **The Horizon at the Month Gate** | 偏财在月干 | The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests. |
 | **The Horizon inside the Month Gate** | 偏财在月支 | Under your prime runs a trader’s instinct: you sense value moving before it moves. Trust it in the field, and let someone patient mind the vault. |
 | **The Horizon inside the Day Gate** | 偏财在日支 | You are drawn to partners with range, people who open doors you would not find alone. Marriage, for you, is also where opportunity walks in. |
@@ -66,8 +66,8 @@
 | **The Magistrate inside the Hour Gate** | 正官在时支 | Order is the root of your late years: affairs settled, duties completed, a name in good repair. Your legacy will be trusted, which is rarer than being missed. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | You were the watchful child, visibly different in how you learned. Your path stays unconventional: the strange skills gathered early become the livelihood nobody predicted. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | Your roots hold an unusual nurture: care that came sideways, through books, silence, or an unconventional guardian. Solitude restores you, and always will. |
-| **The Alchemist at the Month Gate** | 偏印在月干 | The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Career luck favors your niche over any ladder. |
-| **The Alchemist inside the Month Gate** | 偏印在月支 | Your mind works in private, on things most people find strange, and that is exactly where your career luck lives. The niche will pay what the mainstream never will. |
+| **The Alchemist at the Month Gate** | 偏印在月干 | The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder. |
+| **The Alchemist inside the Month Gate** | 偏印在月支 | Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will. |
 | **The Alchemist inside the Day Gate** | 偏印在日支 | You need a partner who respects your inner weather: closeness with breathing space built in. Marriage works as two studies with a shared door. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | The root of your late years is the inner library: study, intuition, chosen quiet. Age will suit you, because depth is the one asset that only accrues. |

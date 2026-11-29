@@ -24,7 +24,7 @@
 | `slot_kind` | stem |
 | `domains` | Wealth · Family |
 | `defline` | The Steward stands at your Hour Gate, in plain view: your later life is ordered and well provided for. |
-| `reading` | In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts after your late forties. You teach the people after you about money mostly by example, and you leave your family more than numbers. |
+| `reading` | In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts in your Late Chapter. You teach the people after you about money mostly by example, and you leave your family more than numbers. |
 | `teaser` | Whatever the middle years scatter, you end well provided for. What you save builds toward an old age that pays its own way, with something left to hand on. |
 | `domain_readings.Wealth` | Your money story ends better than it middles: late-life finances organize, debts clear, and the estate takes shape exactly when others’ unravel. Compounding is loyal to you because you were loyal to it first. Keep the discipline light in the final decades. The wall is built. Live against it. |
 | `domain_readings.Family` | To the people after you, you are provision made visible: the one whose planning becomes their safety. Children and heirs learn money by watching you, so narrate a little, show the ledger, explain the choices. The lesson lands deeper than the inheritance, and it cannot be spent. |
@@ -37,11 +37,11 @@
 | `domain_climb.Wealth.headline` | Your money gets steadier every decade. |
 | `domain_climb.Wealth.recognition` | You plan for the long run even when the present is messy, and a small regular saving pleases you more than a big win. Because security matters more to you than excitement, you judge a year by what you kept rather than what you earned. You are building something slowly, and you know it. |
 | `domain_climb.Wealth.lived` | In your Late Chapter your accounts have settled, the debts cleared and the savings finally visible. You became the one in your family with enough, and you have quietly paid for more than you mention. |
-| `domain_climb.Wealth.ahead` | The slow years of saving start paying you back in your late forties, and money stops being something you check every week. You spend on the people you love without a second look at the budget, because the budget has held for decades. |
+| `domain_climb.Wealth.ahead` | Once your Late Chapter opens, you let the slow years of saving pay you back and stop checking your money every week. You spend on the people you love without a second look at the budget, because the budget has held for decades. |
 | `domain_climb.Family.headline` | You end up as the one who provides. |
 | `domain_climb.Family.recognition` | You show love for the people who rely on you by making sure they are covered. Because provision is how you say what matters, you would rather pay for something than talk about it. You want everyone who comes after you to be safe, and you plan for it years early. |
 | `domain_climb.Family.lived` | You have covered the gaps in your family in your Late Chapter, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time. |
-| `domain_climb.Family.ahead` | From your late forties your family leans on what you have saved, and you give it calmly. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says. |
+| `domain_climb.Family.ahead` | Once your Late Chapter opens, you give what you have saved to the family that leans on it, calmly and without counting. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -57,3 +57,6 @@
 | `retired_2026-11-14_rulings_round.domain_climb.Family.ahead` | From your late forties your family leans on what you have built, and you give it calmly. You become the relative everyone trusts with arrangements, and you will find yourself saying out loud some of what your money already says. |
 | `retired_2026-11-14_dom_p1.domain_climb.Wealth.lived` | Since your late forties your accounts have settled, the debts cleared and the savings finally visible. You became the one in your family with enough, and you have quietly paid for more than you mention. |
 | `retired_2026-11-14_dom_p1.domain_climb.Family.lived` | You have covered the gaps in your family since your late forties, paying the fees and the deposits before anyone had to ask. You have earned the family's trust one settled bill at a time. |
+| `retired_2026-11-29_dom_p2.domain_climb.Wealth.ahead` | The slow years of saving start paying you back in your late forties, and money stops being something you check every week. You spend on the people you love without a second look at the budget, because the budget has held for decades. |
+| `retired_2026-11-29_dom_p2.domain_climb.Family.ahead` | From your late forties your family leans on what you have saved, and you give it calmly. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says. |
+| `retired_2026-11-29_dom_p2.reading` | In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts after your late forties. You teach the people after you about money mostly by example, and you leave your family more than numbers. |

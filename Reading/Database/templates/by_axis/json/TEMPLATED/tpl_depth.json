@@ -122,7 +122,7 @@
       "POSITION piancai_day_branch · chapter.now": "Your Home Chapter is wider than the ones before it, opened by a partner whose world is bigger than yours. Since your mid-thirties your days have filled with new people, side ventures and offers you did not go looking for. You say yes more often now than in any earlier chapter, and most of those yeses pay you back.",
       "POSITION pianyin_month_branch · chapter.now": "Beneath it runs a private education in things nobody asked you to learn. You are gathering the strange and specialist knowledge your later work is paid for, and you rarely explain it to anyone.",
       "POSITION shishen_year_branch · chapter.lived": "Inside it ran a steady supply of comfort, good food and someone who made sure you were fed. You still trust that early ease, and you go back to it whenever life runs thin.",
-      "POSITION zhengcai_hour_stem · chapter.coming": "Your Late Chapter is the well-kept one, when the care of every earlier decade finally shows. From your late forties your days run on order and calm, and you are the person others call when something needs sorting out.",
+      "POSITION zhengcai_hour_stem · chapter.coming": "Your Late Chapter is the well-kept one, when the care of every earlier decade finally shows. In it your days run on order and calm, and you are the person others call when something needs sorting out.",
       "POSITION zhengcai_year_stem · chapter.lived": "Your Early Chapter was an orderly one, with money counted at home and promises kept in front of you. You came out of it careful, and the habits you formed then still run your accounts.",
       "SEASON bing.chen · reading": "Late spring warms you steadily while damp Earth gathers around you and dulls your glow. The season asks for river Water to carry your light and for Wood to break that Earth apart, and it keeps Metal well away from the Wood. You light up a whole valley once the soil has been broken open.",
       "SEASON bing.chou · reading": "Late winter gives your sun its nerve back, strong enough to laugh at the snow and melt the frost. This month looks to Water to carry that new strength, and with so much frozen Earth about it calls on Wood to break the ground. You outshine the last of the cold once the soil loosens.",
@@ -453,7 +453,7 @@
       "TEMPLATED tpl_depth · bond.frame.month_hour.lived": "In your Late Chapter, you have carried the drive of your working years into later life, with the people you trained standing beside you as allies.",
       "TEMPLATED tpl_depth · bond.frame.month_hour.coming": "Your working momentum will carry far into your later years, with those you train turning into your closest allies.",
       "TEMPLATED tpl_depth · bond.frame.year_hour.lived": "Through your later years, you have taken up something your first family started and built on it beside the people after you.",
-      "TEMPLATED tpl_depth · bond.frame.year_hour.coming": "From your late forties, you will add to something your first home started, with the people after you working beside you.",
+      "TEMPLATED tpl_depth · bond.frame.year_hour.coming": "In your Late Chapter, you add to something your first home started, with the people after you working beside you.",
       "TEMPLATED tpl_depth · bond.frame.year_month.lived": "From your late teens, you walked into openings your parents or siblings had made, the family you grew up in giving your working life a running start.",
       "TEMPLATED tpl_depth · bond.frame.year_month.coming": "Your working life will start at a run, with parents or siblings opening its first doors for you.",
       "TEMPLATED tpl_depth · bond.selfpunish.month_hour.lived": "In your Late Chapter, you have met a habit from your working years a second time, and recognised it soon enough to turn it down.",
@@ -638,6 +638,10 @@
         "units.TEMPLATED tpl_depth · bond.clash.month_hour.lived": "From your late forties, you have let go of the career your rising years built and turned toward work that fits your later life.",
         "units.TEMPLATED tpl_depth · bond.frame.month_hour.lived": "Since your late forties, you have carried the drive of your working years into later life, with the people you trained standing beside you as allies.",
         "units.TEMPLATED tpl_depth · bond.selfpunish.month_hour.lived": "Since your late forties, you have met a habit from your working years a second time, and recognised it soon enough to turn it down."
+      },
+      "retired_2026-11-29_dom_p2": {
+        "units.POSITION zhengcai_hour_stem · chapter.coming": "Your Late Chapter is the well-kept one, when the care of every earlier decade finally shows. From your late forties your days run on order and calm, and you are the person others call when something needs sorting out.",
+        "units.TEMPLATED tpl_depth · bond.frame.year_hour.coming": "From your late forties, you will add to something your first home started, with the people after you working beside you."
       }
     }
   },
@@ -2256,6 +2260,18 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), DOM-P1 A",
       "date": "2026-11-14",
       "ruling": "owner DOM-P1 A (2026-11-14): lived beats keep the span, drop the age hook (\"In your Late Chapter …\"); P0 #2 with R14"
+    },
+    {
+      "field": "units.POSITION zhengcai_hour_stem · chapter.coming",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "units.TEMPLATED tpl_depth · bond.frame.year_hour.coming",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
     }
   ]
 }

@@ -22,7 +22,7 @@
     ],
     "defline": "The Alchemist holds your strongest seat, inside your Month Gate: your working years run on thinking done in private.",
     "reading": "You do your real thinking alone, on questions most people find strange, and your work is built on it. Because you trust what you have worked out yourself more than what you were taught, you look quiet from outside while the real work happens inside. You found your important teachers off the usual path, and you are slowly becoming the odd teacher someone else needs.",
-    "teaser": "Your mind works in private, on things most people find strange, and that is exactly where your career luck lives. The niche will pay what the mainstream never will.",
+    "teaser": "Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will.",
     "domain_readings": {
       "Mind": "Your mind is a private laboratory: it absorbs sideways, incubates in silence, and produces conclusions that look sudden to everyone who missed the years underneath. Trust the incubation. Your thinking cannot be rushed, only fed, and it repays every strange book and quiet hour with interest.",
       "Growth": "You grow in leaps disguised as stillness: long plateaus of gathering, then a step-change nobody saw building. Do not measure yourself against steady climbers. Your curve is a staircase, and the landings are where the real work happens. Keep faith on the flat stretches.",
@@ -70,6 +70,9 @@
       },
       "retired_2026-11-14_p0_wording": {
         "relations": "An unconventional teacher or guardian marks this seat’s people: care that arrived as instruction, or a mentor found off the official path. Expect your important guides to be odd ones. Trust the strange teachers. They were sent for you, and eventually you become one."
+      },
+      "retired_2026-11-29_dom_fw2": {
+        "teaser": "Your mind works in private, on things most people find strange, and that is exactly where your career luck lives. The niche will pay what the mainstream never will."
       }
     }
   },
@@ -193,6 +196,12 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), P0 wording pass",
       "date": "2026-11-14",
       "ruling": "owner PR1 A (2026-11-05), priority list #2 P0: no fate or forecast wording (BIZ_07 pillar 3, PL2 A); dispatched 2026-11-14"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
+      "date": "2026-11-29",
+      "ruling": "owner DOM-FW2 A (2026-11-29): the luck lines under DM-FW2 A, shipped as shown"
     }
   ]
 }

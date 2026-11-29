@@ -133,7 +133,7 @@
         "id": "shangguan_year_stem",
         "key": "伤官在年干",
         "canonical_name": "The Virtuoso at the Year Gate",
-        "value": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and your luck improves every year you pick your own stage."
+        "value": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage."
       },
       {
         "id": "shangguan_year_branch",
@@ -181,7 +181,7 @@
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your luck travels: opportunity favors you farther from home than comfort likes."
+        "value": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes."
       },
       {
         "id": "piancai_month_stem",
@@ -355,13 +355,13 @@
         "id": "pianyin_month_stem",
         "key": "偏印在月干",
         "canonical_name": "The Alchemist at the Month Gate",
-        "value": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Career luck favors your niche over any ladder."
+        "value": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder."
       },
       {
         "id": "pianyin_month_branch",
         "key": "偏印在月支",
         "canonical_name": "The Alchemist inside the Month Gate",
-        "value": "Your mind works in private, on things most people find strange, and that is exactly where your career luck lives. The niche will pay what the mainstream never will."
+        "value": "Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will."
       },
       {
         "id": "pianyin_day_branch",
