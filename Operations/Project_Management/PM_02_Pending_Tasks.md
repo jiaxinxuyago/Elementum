@@ -122,6 +122,7 @@ The owner's framing (2026-10-17): "Who runs it layer is a major Domain reading t
 - **Ruled:** round 9 v5, every row A (owner 2026-11-14, 08:26 UTC; PM_04 STAR-* ruled A; record `ComparativeAnalysis/Handoffs/2026-10-19-stars-content/03_RULINGS.md`).
 - **Landed:** L1 (hide unwritten lines live, then off once the batch landed), S5 (Virtues on the day stem; 586 of 4,488 sampled charts move; golden check updated), the two-word guest names and page rules (G0, C0, S3, S4, S6), and the full corpus: 283 units in `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json` (5 sealed writers, `ComparativeAnalysis/Prompts/out/handoff/2026-11-14-stars-batch/gate.mjs --all` PASS; 50 earlier texts in `__ore`), generated into `src/content/depthStars.js` by `tools/build-stars-content.mjs`.
 - **Coverage:** `qa-reading-coverage` Stars 0 of 30,025 lines (0.00%); `--from 2010 --to 2026` 0 of 29,705 (0.00%).
+- **Humanized pass (owner H1 A, H2 A; HS1–HS3, HP1, T1–T24 A, 2026-11-29):** landed. 182 texts rewritten (24 approved, 158 by sealed writers), 101 kept; old wording in `__ore`; coverage 0.00%.
 - **Next (this session):** the section audit (`ComparativeAnalysis/Evaluations/section-audit-2026-10-21/BRIEF.md`, R3), with each star's derivation checked against the classical tables.
 
 ### LC-1 · Life Chapters, energy first ✅ LIVE ON elementum.life (2026-10-21, owner: "Switch it on elementum.life")
