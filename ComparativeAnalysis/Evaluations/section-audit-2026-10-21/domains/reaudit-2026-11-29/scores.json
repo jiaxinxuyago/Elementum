@@ -1,5 +1,14 @@
 {
  "groups": {
+  "cross": {
+   "pages": 0,
+   "mean": {},
+   "findings": {
+    "MAJOR": 4,
+    "MINOR": 31,
+    "TWEAK": 13
+   }
+  },
   "group-BA": {
    "pages": 54,
    "mean": {
@@ -16,6 +25,24 @@
     "MAJOR": 6,
     "MINOR": 14,
     "TWEAK": 18
+   }
+  },
+  "group-BB": {
+   "pages": 54,
+   "mean": {
+    "A1": 2.81,
+    "A2": 3.57,
+    "A3": 2.89,
+    "A4": 3.67,
+    "A5": 3.11,
+    "B": 2.83,
+    "C": 2.54,
+    "D": 2.8
+   },
+   "findings": {
+    "MAJOR": 4,
+    "MINOR": 26,
+    "TWEAK": 15
    }
   },
   "group-BC": {
@@ -165,9 +192,9 @@
  },
  "surfaces": {
   "Blueprint": {
-   "pages": 106,
+   "pages": 160,
    "B": 2.84,
-   "A1": 3.08
+   "A1": 2.99
   },
   "Domains": {
    "pages": 240,
@@ -180,8 +207,8 @@
    "A1": 3.71
   },
   "Domains + Blueprint": {
-   "pages": 346,
-   "B": 3.26
+   "pages": 400,
+   "B": 3.2
   }
  },
  "october": {
