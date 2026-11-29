@@ -368,6 +368,8 @@ export function OnboardingShell({
   const progress =
     typeof progressValue === 'number' ? progressValue : step / total;
   const displayStep = stepLabel != null ? stepLabel : step;
+  // short phones (iPhone SE height): the pillar strip shrinks so Back and Continue stay on screen
+  const shortScreen = typeof window !== 'undefined' && window.innerHeight < 720;
 
   return (
     <div
@@ -430,7 +432,7 @@ export function OnboardingShell({
         style={{
           position: 'absolute',
           inset: 0,
-          padding: '130px 34px calc(8px + var(--sai-bottom, env(safe-area-inset-bottom, 0px)))',
+          padding: `${pillar != null && shortScreen ? 104 : 130}px 34px calc(8px + var(--sai-bottom, env(safe-area-inset-bottom, 0px)))`,
           display: 'flex',
           flexDirection: 'column',
           zIndex: 10,
@@ -457,19 +459,19 @@ export function OnboardingShell({
             what it is filling. The day pillar carries the seal ring: it is the one the
             Day Master is read from. */}
         {pillar != null ? (
-          <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'center', gap: 10, margin: '16px 0 -4px' }}>
+          <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'center', gap: 10, margin: shortScreen ? '8px 0 -10px' : '16px 0 -4px' }}>
             {['Year', 'Month', 'Day', 'Hour'].map((name, i) => {
               const done = i < pillar; const now = i === pillar;
               return (
                 <span key={name} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 5, opacity: done || now ? 1 : 0.38, transition: 'opacity 400ms ease' }}>
                   <span style={{
-                    width: 30, height: 40, borderRadius: 7, boxSizing: 'border-box',
+                    width: shortScreen ? 22 : 30, height: shortScreen ? 28 : 40, borderRadius: 7, boxSizing: 'border-box',
                     border: `1.5px solid ${now ? BRONZE_DARK : 'rgba(139,115,85,0.45)'}`,
                     background: done ? 'rgba(139,115,85,0.22)' : now ? 'rgba(250,246,238,0.85)' : 'transparent',
                     boxShadow: i === 2 ? `0 0 0 3px rgba(163,64,46,${now ? 0.32 : 0.16})` : 'none',
                     display: 'grid', placeItems: 'center', fontFamily: "'Cormorant Garamond', serif", fontSize: 17, color: INK,
                   }}>{done ? '\u2713' : ''}</span>
-                  <span style={{ fontFamily: 'Cinzel, Georgia, serif', fontSize: 7.5, letterSpacing: 1.8, textTransform: 'uppercase', color: now ? INK : INK_LIGHT }}>{name}</span>
+                  {shortScreen ? null : <span style={{ fontFamily: 'Cinzel, Georgia, serif', fontSize: 7.5, letterSpacing: 1.8, textTransform: 'uppercase', color: now ? INK : INK_LIGHT }}>{name}</span>}
                 </span>
               );
             })}
