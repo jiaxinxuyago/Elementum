@@ -122,10 +122,13 @@
       },
       "retired_2026-11-29_humanized": {
         "domain_gaps.Family.day": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_waiting.Wealth": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course."
       }
     },
     "domain_waiting": {
-      "Wealth": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course.",
+      "Wealth": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course.",
       "Health": "Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time.",
       "Career": "Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time.",
       "Family": "The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others.",
@@ -453,6 +456,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
       "date": "2026-11-29",
       "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"your earlier gates\")"
+    },
+    {
+      "field": "domain_waiting.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DB-039 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): At 29 words the unit is under its 30-word floor, and it ends on a participle tail."
     }
   ]
 }

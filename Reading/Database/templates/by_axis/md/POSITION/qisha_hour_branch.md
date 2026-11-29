@@ -33,10 +33,10 @@
 | `relations` | Your family and the people who depend on you live safely inside arrangements they rarely see. You build your care into their lives like an architect. Show them the plans now and then so their thanks finds its way to you, and put your guarded love into words too. |
 | `turn_catalyst` | If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine. |
 | `turn_friction` | When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned. |
-| `shadow_line` | When you protect your family too hard, you hem them in, and the people you love end up safe but a little imprisoned. |
+| `shadow_line` | When you protect your family too hard, you hem them in, and the people you love end up safe but short of air. |
 | `health_line` | In later life you stay strongest on a fixed routine, and shapeless days wear you down. Protect your morning habit, whatever it is. |
 | `domain_climb.Health.headline` | Your body stays strong by being tested. |
-| `domain_climb.Health.recognition` | You treat your body as something to test, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you. |
+| `domain_climb.Health.recognition` | You treat your body as something to challenge, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you. |
 | `domain_climb.Health.lived` | In your Late Chapter your body has answered every hard test you set it, and your strength has returned with every new round of training. You have pushed past the point of rest in tired weeks out of pride, and felt it for days afterwards. |
 | `domain_climb.Health.ahead` | Through your Late Chapter you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you. |
 | `domain_climb.Family.headline` | Your family feels your protection first. |
@@ -45,8 +45,8 @@
 | `domain_climb.Family.ahead` | Through your Late Chapter you are the one the people after you turn to first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there. |
 | `domain_climb.Growth.headline` | Hard tasks you set yourself keep you growing. |
 | `domain_climb.Growth.recognition` | You grow the way you always have, by taking on something difficult and holding yourself to it. Because an easy stretch makes you uneasy, you start a new practice or project long after others have stopped, and you finish it. You find unplanned days harder than hard work, and the quiet is what tests you most. |
-| `domain_climb.Growth.lived` | In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a hard new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook. |
-| `domain_climb.Growth.ahead` | Through your Late Chapter you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do. |
+| `domain_climb.Growth.lived` | In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a demanding new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook. |
+| `domain_climb.Growth.ahead` | Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -90,3 +90,7 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the garrison understaffs: discipline available, structure unbuilt. Set the daily drill this month. The root grows on routine. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the fortress admits no weather: spontaneity processed at the gate. Leave one day a week unplanned. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter holds the garrison: routines kept, standards held, protection running silently under everything. Expect stronger last decades than most, carried by discipline that forgot how to stop. Add the garden to the fortress. It is the one structure still missing. |
+| `retired_2026-11-29_reaudit.domain_climb.Health.recognition` | You treat your body as something to test, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you. |
+| `retired_2026-11-29_reaudit.domain_climb.Growth.ahead` | Through your Late Chapter you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do. |
+| `retired_2026-11-29_reaudit.domain_climb.Growth.lived` | In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a hard new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook. |
+| `retired_2026-11-29_reaudit.shadow_line` | When you protect your family too hard, you hem them in, and the people you love end up safe but a little imprisoned. |

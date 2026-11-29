@@ -24,7 +24,7 @@
     "teaser": "What you make late in life may outshine everything before it. Children and students take after your gifts, and your last chapters read sweeter than your first.",
     "domain_readings": {
       "Family": "You carry the family’s sweetness as an elder, the one who hosts, gives and marks birthdays with actual presents. Your children and grandchildren take after your gifts more than your advice. Cook with them, because your recipes are the will they will actually read.",
-      "Career": "Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people, at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story."
+      "Career": "Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story."
     },
     "life_chapter": null,
     "relations": "Your students and your grandchildren carry this side of you forward, inheriting your ease and your recipes. They come to you hungry for exactly what you have. Feed them without a lesson plan, because the best of you passes on over meals rather than lectures.",
@@ -89,6 +89,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter reads like dessert: the sweetness of the whole life concentrates at the end, projects finished, tables full, gifts landing in the right hands. Expect your last productive decades to be your most beloved ones. Schedule them like the harvest they are."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_readings.Career": "Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people, at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story."
       }
     }
   },
@@ -268,6 +271,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-75 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence."
     }
   ]
 }

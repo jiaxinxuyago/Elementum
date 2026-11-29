@@ -46,13 +46,13 @@
 | **The Steward at the Year Gate** | 正财在年干 | You learned early what things cost, and it shows in how carefully you build. Money grows for you the slow way, and it starts close to home. |
 | **The Steward inside the Year Gate** | 正财在年支 | Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices. |
 | **The Steward at the Month Gate** | 正财在月干 | Employers trust you with money, and rightly. Your career rewards you for keeping value safe in steady roles with real budgets, and your money grows on schedule, not by surprise. |
-| **The Steward inside the Month Gate** | 正财在月支 | You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs. |
+| **The Steward inside the Month Gate** | 正财在月支 | You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs. |
 | **The Steward inside the Day Gate** | 正财在日支 | You want a steady partner who keeps what you build and builds what you keep. Treat your marriage as your most reliable asset and tend it like one. |
 | **The Steward at the Hour Gate** | 正财在时干 | Whatever the middle years scatter, you end well provided for. What you save builds toward an old age that pays its own way, with something left to hand on. |
 | **The Steward inside the Hour Gate** | 正财在时支 | You feel more secure as you age, because you build your late years on provision done right. Your children learn thrift from you, and your estate lands as you intend. |
 | **The General at the Year Gate** | 七杀在年干 | People watched you carry real pressure from the start, and it forged you early. Authority found you young and still tests you, so plan for it. |
 | **The General inside the Year Gate** | 七杀在年支 | You carried a weight as a child that no one saw, and you turned it into spine. You rise in a crisis, because hard times are what you know best. |
-| **The General at the Month Gate** | 七杀在月干 | The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack. |
+| **The General at the Month Gate** | 七杀在月干 | The working world reads command on you before you speak. Careers with stakes suit you, and you rise fastest where others crack. |
 | **The General inside the Month Gate** | 七杀在月支 | You pick hard arenas on purpose, because easy work bores you. In your Home Chapter you turn the campaigns others refused into real power. |
 | **The General inside the Day Gate** | 七杀在日支 | Up close you want intensity, a partner with force and a home with some weather in it. Your love holds when you both turn that pressure outward together. |
 | **The General at the Hour Gate** | 七杀在时干 | You keep command to the end, and younger people both fear you and follow you. Your later authority is real, so soften your orders and their loyalty doubles. |
@@ -62,11 +62,11 @@
 | **The Magistrate at the Month Gate** | 正官在月干 | You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | You are made for committed love, a principled partner and a home run on kept promises. Your life steadies once you marry, and you want romance with weight that stays. |
-| **The Magistrate at the Hour Gate** | 正官在时干 | Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them. |
+| **The Magistrate at the Hour Gate** | 正官在时干 | Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them. |
 | **The Magistrate inside the Hour Gate** | 正官在时支 | You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | You were the watchful child who learned differently, and your path stays unusual. Your living comes from the strange skills you gathered early, in a way few people predicted. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small. |
-| **The Alchemist at the Month Gate** | 偏印在月干 | You come across at work as the specialist with an odd angle, the diagnostician who reads between lines. Build your career inside your niche instead of climbing a ladder. |
+| **The Alchemist at the Month Gate** | 偏印在月干 | You come across at work as the specialist with an odd angle, the one who reads between the lines. Build your career inside your niche instead of climbing a ladder. |
 | **The Alchemist inside the Month Gate** | 偏印在月支 | You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not. |
 | **The Alchemist inside the Day Gate** | 偏印在日支 | You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them. |
@@ -74,7 +74,7 @@
 | **The Sage at the Year Gate** | 正印在年干 | You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time. |
 | **The Sage inside the Year Gate** | 正印在年支 | You carry real nurture from your first years, a mother’s warmth that took. You trust people by default, and protectors you did not ask for keep turning up. |
 | **The Sage at the Month Gate** | 正印在月干 | You come across at work as credible, someone with real knowledge and a calm manner. You move up on your name and your study, with elders opening the way. |
-| **The Sage inside the Month Gate** | 正印在月支 | In your prime learning lifts you, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well. |
+| **The Sage inside the Month Gate** | 正印在月支 | In your prime you rise on learning, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well. |
 | **The Sage inside the Day Gate** | 正印在日支 | You thrive when someone cares for you up close and you trust it. You find shelter in marriage, with a partner steady enough to be your second spine. |
 | **The Sage at the Hour Gate** | 正印在时干 | Later on you become the elder people consult, keeping your knowledge warm by giving it away. Teach on purpose, because history keeps the protection you give. |
 | **The Sage inside the Hour Gate** | 正印在时支 | You lean on quiet backing in later years, goodwill returned like a pension, children who shelter you and easy sleep. You draw on the kindness you bank early. |

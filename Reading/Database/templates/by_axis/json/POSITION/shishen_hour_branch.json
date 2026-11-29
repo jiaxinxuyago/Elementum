@@ -27,10 +27,10 @@
       "Health": "Let yourself settle into ease as you age, with better sleep, steadier appetite and comfort taken at last without guilt. In your Late Chapter your health asks mainly for rhythm and company. Eat with other people as much as you are able, because meals alone age you faster than birthdays do."
     },
     "life_chapter": null,
-    "relations": "Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
+    "relations": "Your people in later life are the regulars at your table, your children, your old friends and the neighbour who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
     "turn_catalyst": "You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday.",
     "turn_friction": "When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes.",
-    "shadow_line": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness.",
+    "shadow_line": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy and sweet stillness.",
     "health_line": "You run on warmth and routine in later life, with regular meals, gentle movement and people nearby. Guard against loneliness above all, because it wears you down fastest.",
     "domain_climb": {
       "Family": {
@@ -87,6 +87,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter roots in earned comfort: the last decades keep a good table, deep sleep, and company that stays. The blessing is real and it is maintained, by hosting, by rhythm, by refusing to hurry. Expect old age to suit you unusually well. It was built for you."
+      },
+      "retired_2026-11-29_reaudit": {
+        "relations": "Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
+        "shadow_line": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness."
       }
     }
   },
@@ -253,6 +257,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-76 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-77 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas, and American 'cozy'."
     }
   ]
 }

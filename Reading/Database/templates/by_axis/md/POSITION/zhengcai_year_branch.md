@@ -29,7 +29,7 @@
 | `domain_readings.Family` | Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you. |
 | `domain_readings.Wealth` | You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them. |
+| `relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them. |
 | `turn_catalyst` | If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake. |
 | `turn_friction` | When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight. |
 | `shadow_line` | When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact. |
@@ -66,3 +66,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the root underclaims: stability inherited, never quite trusted. Start the smallest steady account this month and watch the temperament wake. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the counting tightens: every joy invoiced against the future. Spend one planned sum on pure delight. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter was quietly provisioned: a childhood of counted carefully and enough, where money had manners and promises held. The solvency you absorbed before understanding it remains your deepest asset. Expect stability to follow you the way it furnished those first years. |
+| `retired_2026-11-29_reaudit.relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them. |

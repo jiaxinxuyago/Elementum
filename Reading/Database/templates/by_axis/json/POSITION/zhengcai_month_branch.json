@@ -21,7 +21,7 @@
     ],
     "defline": "The Steward lives inside your Month Gate: your working years rest on steady effort and money you have plainly earned.",
     "reading": "You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
-    "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs.",
+    "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs.",
     "domain_readings": {
       "Career": "At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model.",
       "Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one."
@@ -35,7 +35,7 @@
     "domain_climb": {
       "Career": {
         "headline": "Every step you earn at work, you keep.",
-        "recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you.",
+        "recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you.",
         "lived": "Your working life has moved forward one step at a time since your late teens, with each job adding a skill you kept. Your pay has risen with every one of those skills, earned in full and owed to nobody.",
         "lived_past": "From sixteen to your mid-thirties your working life moved forward one step at a time, with each job adding a skill you kept. Your pay rose with every one of those skills, earned in full and owed to nobody."
       },
@@ -75,6 +75,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter builds on bedrock: the prime decades stack earned things, skills, savings, standing, layer by unspectacular layer. Expect to be underestimated at thirty and unbudgeable at fifty. The era’s whole trick is refusing to interrupt yourself. Keep laying courses."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Career.recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you.",
+        "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs."
       }
     }
   },
@@ -229,6 +233,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-021 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Underrated\" twice in one sentence."
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-077 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"It\" has no clear antecedent (the prime, the ground, the assets)."
     }
   ]
 }

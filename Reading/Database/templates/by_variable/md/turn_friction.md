@@ -26,7 +26,7 @@
 | **The Artisan inside the Year Gate** | 食神在年支 | You slide from ease into indulgence when this side runs high, eating comfort long past what nourishes you. Keep the feasts and add a few fasts. |
 | **The Artisan at the Month Gate** | 食神在月干 | When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea. |
 | **The Artisan inside the Month Gate** | 食神在月支 | When craft takes over, you make the workshop your whole world and perfect the work while your life outside it goes untended. Close the bench at a fixed hour. |
-| **The Artisan inside the Day Gate** | 食神在日支 | When comfort takes over your home, you heap on sweetness and ease until life there feels cozy but not quite alive. Add one shared challenge to the household diet. |
+| **The Artisan inside the Day Gate** | 食神在日支 | When comfort takes over your home, you heap on sweetness and ease until life there feels cosy but not quite alive. Add one shared challenge to the household diet. |
 | **The Artisan at the Hour Gate** | 食神在时干 | If hosting takes over, you keep the kitchen open until you are worn out. Let your visitors wash up, because they have been waiting to help. |
 | **The Artisan inside the Hour Gate** | 食神在时支 | When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes. |
 | **The Virtuoso at the Year Gate** | 伤官在年干 | When your sparkle starts to cut, you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept. |
@@ -36,7 +36,7 @@
 | **The Virtuoso inside the Day Gate** | 伤官在日支 | Once your wit takes over at home, you cross-examine your partner every night. Call off the questioning, because your affection needs no proof. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | When correcting gets ahead of connecting, you edit your family more than you embrace them. Give the hug first and save your revisions for later. |
-| **The Horizon at the Year Gate** | 偏财在年干 | When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
+| **The Horizon at the Year Gate** | 偏财在年干 | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
 | **The Horizon inside the Year Gate** | 偏财在年支 | When you wander too long, you lose the map home and keep moving to avoid what you would rather not face. Return on purpose, and bring the stories with you. |
 | **The Horizon at the Month Gate** | 偏财在月干 | When you work every angle, you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain. |
 | **The Horizon inside the Month Gate** | 偏财在月支 | When you treat every season as hunting season, you count rest as a loss. Sit out one obvious opening on purpose, and notice that you came through fine. |
@@ -50,7 +50,7 @@
 | **The Steward inside the Day Gate** | 正财在日支 | When order takes over at home, you run the household by procedure and let the spark between you go out. Pick one routine and break it together, somewhere unscheduled. |
 | **The Steward at the Hour Gate** | 正财在时干 | When providing turns into control in your later years, you hold the purse like a leash on your family. Give freely, and untie the strings. |
 | **The Steward inside the Hour Gate** | 正财在时支 | When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your estate can spare it. |
-| **The General at the Year Gate** | 七杀在年干 | When your armor stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose. |
+| **The General at the Year Gate** | 七杀在年干 | When your armour stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose. |
 | **The General inside the Year Gate** | 七杀在年支 | If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly. |
 | **The General at the Month Gate** | 七杀在月干 | When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week. |
 | **The General inside the Month Gate** | 七杀在月支 | When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it. |
@@ -62,7 +62,7 @@
 | **The Magistrate at the Month Gate** | 正官在月干 | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Leave your title at the door with your shoes. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | When duty takes over your marriage, you run your love like an office and file it correctly. Leave one evening a week unplanned and see what happens. |
-| **The Magistrate at the Hour Gate** | 正官在时干 | If your standards run too high, you check even your grandchildren for correctness from three generations away. Retire the inspector in you and keep the grandparent. |
+| **The Magistrate at the Hour Gate** | 正官在时干 | If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent. |
 | **The Magistrate inside the Hour Gate** | 正官在时支 | When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | If you lean on this side too hard, you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week. |

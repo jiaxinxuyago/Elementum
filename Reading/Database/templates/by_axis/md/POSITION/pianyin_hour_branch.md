@@ -46,7 +46,7 @@
 | `domain_climb.Growth.headline` | You grow in later life by keeping only what matters. |
 | `domain_climb.Growth.recognition` | Interests and habits that no longer tell you anything new fall away, and you hold on hard to the few that do. Because you grow by going deeper more than wider, you look as if you are doing less while you understand more. You care less each year about keeping up, and more about getting one obscure thing exactly right. |
 | `domain_climb.Growth.lived` | In your Late Chapter the commitments you took on from habit have gone, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new. |
-| `domain_climb.Growth.ahead` | Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out. |
+| `domain_climb.Growth.ahead` | Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they go on using them long after you have worked them out. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -89,3 +89,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the well seals over: depth present, drawing discouraged. Invite one person down this season. Wells exist to be drawn. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the library locks: wisdom hoarded past lending hours. Leave the notebooks visible. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter deepens in place: the last decades live in the inner library, distilling a lifetime’s strange learning into essence. Expect old age to suit you better than youth did. Become the family’s deep well, and let them draw from it. |
+| `retired_2026-11-29_reaudit.domain_climb.Growth.ahead` | Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out. |

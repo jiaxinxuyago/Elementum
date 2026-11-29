@@ -25,7 +25,7 @@
 | `domains` | Career · Wealth |
 | `defline` | The Steward lives inside your Month Gate: your working years rest on steady effort and money you have plainly earned. |
 | `reading` | You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you. |
-| `teaser` | You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs. |
+| `teaser` | You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs. |
 | `domain_readings.Career` | At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model. |
 | `domain_readings.Wealth` | You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one. |
 | `life_chapter` | *(unauthored)* |
@@ -35,7 +35,7 @@
 | `shadow_line` | Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself. |
 | `health_line` | Your body runs on routine the way machinery runs on oil. Keep up the small daily habits so little strains do not grow into big ones. |
 | `domain_climb.Career.headline` | Every step you earn at work, you keep. |
-| `domain_climb.Career.recognition` | You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you. |
+| `domain_climb.Career.recognition` | You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you. |
 | `domain_climb.Career.lived` | Your working life has moved forward one step at a time since your late teens, with each job adding a skill you kept. Your pay has risen with every one of those skills, earned in full and owed to nobody. |
 | `domain_climb.Career.lived_past` | From sixteen to your mid-thirties your working life moved forward one step at a time, with each job adding a skill you kept. Your pay rose with every one of those skills, earned in full and owed to nobody. |
 | `domain_climb.Wealth.headline` | Your savings grow quietly, year after year. |
@@ -66,3 +66,5 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the bedrock waits unbuilt: patience present, first courses unlaid. Start the boring valuable thing now. Time is the other ingredient. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the building never pauses: maintenance as compulsion, rest as risk. Schedule the fallow season deliberately. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter builds on bedrock: the prime decades stack earned things, skills, savings, standing, layer by unspectacular layer. Expect to be underestimated at thirty and unbudgeable at fifty. The era’s whole trick is refusing to interrupt yourself. Keep laying courses. |
+| `retired_2026-11-29_reaudit.domain_climb.Career.recognition` | You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you. |
+| `retired_2026-11-29_reaudit.teaser` | You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs. |

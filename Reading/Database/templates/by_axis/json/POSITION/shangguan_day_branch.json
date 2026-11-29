@@ -28,7 +28,7 @@
     },
     "life_chapter": null,
     "relations": "You married a sparring partner, someone quick, hard to intimidate and secretly your favorite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage.",
-    "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim.",
+    "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner has first claim on it.",
     "turn_friction": "Once your wit takes over at home, you cross-examine your partner every night. Call off the questioning, because your affection needs no proof.",
     "shadow_line": "When your critical eye takes over, you start reviewing the person you love and turn your home into a stage with one harsh critic.",
     "health_line": "How well you sleep depends on the last conversation of your day. Close your evenings with warmth instead of an open debate, and you sleep like you won.",
@@ -37,7 +37,7 @@
         "headline": "You love the person who can answer you back.",
         "recognition": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half.",
         "lived": "The partners you have chosen so far were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You have come out of them knowing which of your true words a partner can take.",
-        "ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to keep for everyone else.",
+        "ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to spare a partner.",
         "lived_past": "In your late thirties and forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take."
       },
       "Mind": {
@@ -45,7 +45,7 @@
         "recognition": "You think best out loud, with one person close enough to hear the rough version and sharp enough to push back. Because your ideas only feel real once they have been tested on someone, an evening of silence at home leaves you restless. You give a partner your best ideas first and your harshest opinions with them.",
         "lived": "Your best thinking so far has been done in argument, in late talks at home where every point you made was questioned. You have changed your mind only for a partner who argued better, and those talks have given you the sharpest voice in any group.",
         "ahead": "Your thinking grows bolder from your mid-thirties, and the arguments you have at home turn into work you show in public. You become known in these years for ideas first tried on a partner, and you say them more kindly than you once did.",
-        "lived_past": "In your late thirties and forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group."
+        "lived_past": "From your mid-thirties to your late forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group."
       }
     },
     "__ore": {
@@ -79,6 +79,11 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your home chapter crackles: the adult decades build a household with wit in the walls, debate at dinner, and affection dressed as teasing. Expect a marriage that thinks. The era’s single discipline is aiming the sharpness outward, at the world, never across the table."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Love.ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to keep for everyone else.",
+        "domain_climb.Mind.lived_past": "In your late thirties and forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group.",
+        "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim."
       }
     }
   },
@@ -248,6 +253,24 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Love.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DB-035 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Keep for everyone else\" reads first as \"aim at everyone else\". The intended sense is sparing the partner."
+    },
+    {
+      "field": "domain_climb.Mind.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-21 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span starts two years late and runs past the gate."
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-78 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Past tense for a claim that holds now."
     }
   ]
 }

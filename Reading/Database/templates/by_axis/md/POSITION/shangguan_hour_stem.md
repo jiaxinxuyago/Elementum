@@ -27,12 +27,12 @@
 | `reading` | In later life you do your boldest work, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you speak more freely each year, and some who hold rank resent it. You keep changing while there is something new to learn. You pass your talent to the people after you, children or younger relatives or someone you train, along with your dislike of being told what to do. |
 | `teaser` | Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example. |
 | `domain_readings.Career` | Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember. |
-| `domain_readings.Growth` | You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule. |
+| `domain_readings.Growth` | You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to. You look for new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candour matures into wisdom on schedule. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too. |
 | `turn_catalyst` | If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
 | `turn_friction` | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
-| `shadow_line` | When having the last word becomes your only goal, you end up right, ringing and alone. |
+| `shadow_line` | When having the last word becomes your only goal, you end up right, loud and alone. |
 | `health_line` | You rally for big occasions and crash afterward, and your energy keeps that rhythm through your Late Chapter. Build rest into every encore. |
 | `domain_climb.Career.headline` | Your work says what others will not. |
 | `domain_climb.Career.recognition` | You do your best work where you can say what you think, and a job that asks for quiet manners tires you. Because your skill has grown faster than your patience for rules, you are better at the job than many who manage it. You judge yourself by the work alone, never by the rank of whoever praised it. |
@@ -40,7 +40,7 @@
 | `domain_climb.Career.ahead` | Once your Late Chapter opens, you put your influence into what you say rather than into rank, and people begin to repeat it. You hear your own voice in the way the people after you argue with you, sharp lines and all. |
 | `domain_climb.Growth.headline` | You grow by breaking the rule you were given. |
 | `domain_climb.Growth.recognition` | You grow where someone has said a thing cannot be done, a rule to question or a method to beat. Because being told how bores you before it tires you, you leave a settled position sooner than others think wise. You speak more plainly after every break, whatever it costs you. |
-| `domain_climb.Growth.lived` | In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching. |
+| `domain_climb.Growth.lived` | In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You have grown more from each break than in the calmer years before, though each one looked risky to everyone watching. |
 | `domain_climb.Growth.ahead` | Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -75,3 +75,6 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the late act waits in the wings: material ready, curtain unpulled. Speak the true thing at the next opportunity. It is riper than you think. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the candor scorches: truth delivered at full wattage to dimming audiences. Add warmth to the spotlight. The message lands further. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter takes the mic: the last decades say the true things earlier eras only drafted, and the young write them down. Expect your influence to peak after the titles stop mattering. Legacy for you is quotation. Give them the material. |
+| `retired_2026-11-29_reaudit.domain_climb.Growth.lived` | In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching. |
+| `retired_2026-11-29_reaudit.domain_readings.Growth` | You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule. |
+| `retired_2026-11-29_reaudit.shadow_line` | When having the last word becomes your only goal, you end up right, ringing and alone. |

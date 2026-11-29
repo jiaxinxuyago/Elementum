@@ -19,13 +19,13 @@
         "id": "bijian_month_stem",
         "key": "比肩在月干",
         "canonical_name": "The Twin at the Month Gate",
-        "value": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the checkups it will not ask for."
+        "value": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the check-ups it will not ask for."
       },
       {
         "id": "bijian_month_branch",
         "key": "比肩在月支",
         "canonical_name": "The Twin inside the Month Gate",
-        "value": "You run hot and quiet at work, pushing on until your body stops. Schedule rest as a task, because your body will not ask for it."
+        "value": "You run hot and quiet at work, and you push on until your body forces a pause. Schedule rest as a task, because your body will not ask for it."
       },
       {
         "id": "bijian_day_branch",
@@ -49,7 +49,7 @@
         "id": "jiecai_year_stem",
         "key": "劫财在年干",
         "canonical_name": "The Rival at the Year Gate",
-        "value": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp."
+        "value": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by flat weeks. Eat and sleep at an even pace, and your nerve stays sharp."
       },
       {
         "id": "jiecai_year_branch",
@@ -109,7 +109,7 @@
         "id": "shishen_month_branch",
         "key": "食神在月支",
         "canonical_name": "The Artisan inside the Month Gate",
-        "value": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practice."
+        "value": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practise."
       },
       {
         "id": "shishen_day_branch",
@@ -139,7 +139,7 @@
         "id": "shangguan_year_branch",
         "key": "伤官在年支",
         "canonical_name": "The Virtuoso inside the Year Gate",
-        "value": "You stay on guard from old friction, tensing your jaw and shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over."
+        "value": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over."
       },
       {
         "id": "shangguan_month_stem",
@@ -199,7 +199,7 @@
         "id": "piancai_day_branch",
         "key": "偏财在日支",
         "canonical_name": "The Horizon inside the Day Gate",
-        "value": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep traveling, and you stay young in spirit."
+        "value": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep travelling, and you stay young in spirit."
       },
       {
         "id": "piancai_hour_stem",
@@ -265,7 +265,7 @@
         "id": "qisha_year_branch",
         "key": "七杀在年支",
         "canonical_name": "The General inside the Year Gate",
-        "value": "You have deep reserves and spend them in private, so exhaustion reaches you before you heed any warning. Set up your own warning signs and then heed them."
+        "value": "You have deep reserves and spend them in private, so exhaustion reaches you before any signal does. Set up your own warning signs and then heed them."
       },
       {
         "id": "qisha_month_stem",
@@ -289,7 +289,7 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "Your strength in later life is real, and you hoard tension in your body as well. Take your armor off every night, with a small ritual if that helps."
+        "value": "Your strength in later life is real, and you hoard tension in your body as well. Take your armour off every night, with a small ritual if that helps."
       },
       {
         "id": "qisha_hour_branch",
@@ -313,7 +313,7 @@
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "You carry on with your duties and file your body’s aches and strains under later. Open that file once a season with a professional."
+        "value": "You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional."
       },
       {
         "id": "zhengguan_month_branch",

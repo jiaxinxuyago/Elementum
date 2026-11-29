@@ -47,7 +47,7 @@
         "recognition": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
         "lived": "Your home so far has been the calm house in your family, where people come to be looked after when things go wrong elsewhere. You have kept its peace with steady care and with the things you chose not to say.",
         "ahead": "From your mid-thirties the shelter you give starts to work both ways, and a partner looks after you as closely as you look after them. You hold the household together in these years, and you speak up more than you used to.",
-        "lived_past": "In your late thirties and forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
+        "lived_past": "From your mid-thirties through your forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
       },
       "Health": {
         "headline": "Being looked after keeps you strong.",
@@ -94,6 +94,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your home chapter is the sheltered one: the adult decades build a marriage that tends, a house that heals, safety as the family business. Expect love to steady everything it touches in these years. Receive it without auditing. That is your era’s single assignment."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.lived_past": "In your late thirties and forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
       }
     }
   },
@@ -304,6 +307,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-41 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Home Chapter opens at 35, as its label and the same seats' ahead beats say."
     }
   ]
 }

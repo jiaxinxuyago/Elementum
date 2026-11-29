@@ -16,8 +16,8 @@
 | `Family.heavy.ahead` | Pride runs through your family, each person insisting on their own way and quarrelling over it. You come through by doing your part well and leaving others to theirs. |
 | `Growth.helping.lived` | Your progress came from peers who matched you, people you learned beside rather than beneath. By setting your own standard and meeting it, you built a confidence that held. |
 | `Growth.helping.ahead` | Self-reliance starts to pay. You teach yourself what you need, train beside equals who keep your pace, and end up more capable on your own terms. |
-| `Growth.heavy.lived` | You measured yourself against your peers and would not ask anyone further along for help. You progressed slower than you needed to, carried by knowing that every skill you gained was your own. |
-| `Growth.heavy.ahead` | Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own last best. |
+| `Growth.heavy.lived` | You measured yourself against your peers and would not ask anyone further along for help. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own. |
+| `Growth.heavy.ahead` | Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own best so far. |
 | `Social.helping.lived` | Your friendships ran between equals, people who matched your pace and asked nothing extra. Level with every friend, you never had to shrink to be liked. |
 | `Social.helping.ahead` | Friendship settles into a circle of equals, people with lives and strength of their own. You trust that small, solid circle more than any crowd. |
 | `Social.heavy.lived` | You held yourself apart from most groups, sure that few people matched your standard. Your circle shrank, but you stood on your own and found yourself good company. |
@@ -34,7 +34,7 @@
 | `Social.helping.lived` | Lively company filled your life, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square. |
 | `Social.helping.ahead` | Rivalry turns friendly, and the people who compete with you end up on your side. Your friendships stay busy and fair, with every win shared and every loss taken well. |
 | `Social.heavy.lived` | Friendship and contest mixed, and credit you had earned kept going to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival. |
-| `Social.heavy.ahead` | Comparison creeps into your friendships, and you notice who earns more and who wins more. You win friends back by giving a share freely, and a fair split comes to matter more to you than the prize. |
+| `Social.heavy.ahead` | Comparison creeps into your friendships, and you notice who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize. |
 | `Career.helping.lived` | Work was a contest, and you did best when someone else wanted the same result. You were sharpest racing a rival, and that drive carried you further than skill alone. |
 | `Career.helping.ahead` | Joint efforts carry your work, and you do best inside a group with something to win. You compete hard, share credit fairly and keep the backing of the people beside you. |
 | `Career.heavy.lived` | Others claimed credit for your work, and the reward kept going to people who pushed harder. You came out of the contest with a skill nobody could claim, built on your own effort. |
@@ -50,12 +50,12 @@
 | `Health.heavy.ahead` | Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep. |
 | `Family.helping.lived` | Home was warm, full of meals and unhurried evenings with the people you lived with. You were the comfort everyone at home gathered around. |
 | `Family.helping.ahead` | Your household softens around shared meals and slow weekends. You make the home a place of comfort where relatives drop by because it feels good to be there. |
-| `Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. Your own ease came back once others began to cook for you in turn. |
+| `Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. You got your own ease back once others began to cook for you in turn. |
 | `Family.heavy.ahead` | Indulgence runs the household, with treats, late meals and little order. You get through on the warmth itself, tiring less once the family learns to fend for itself. |
 | `Career.helping.lived` | Work came easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made. |
 | `Career.helping.ahead` | A craft you enjoy is what pays, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making. |
 | `Career.heavy.lived` | Comfort dulled your drive, and easy work held you longer than it served you. Well liked and under-stretched, you kept going on a skill you practised for pleasure. |
-| `Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep moving on the worth of what you make and finish the pieces people are waiting to enjoy. |
+| `Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy. |
 
 ### The Virtuoso · 伤官
 
@@ -64,7 +64,7 @@
 | `Social.helping.ahead` | You become more outspoken, and the people who enjoy a sharp voice seek you out. You gather an audience of your own and lose patience with company that asks you to be quieter. |
 | `Social.helping.lived` | In company you were the lively one, quick with a joke and a sharp opinion. You were sought out for your wit and loved being heard. |
 | `Social.heavy.lived` | Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence. |
-| `Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
+| `Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
 | `Mind.helping.ahead` | You turn your thinking outward, and you say in public what you used to keep to yourself. You are quicker and bolder with ideas than at any time before. |
 | `Mind.helping.lived` | Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument. |
 | `Mind.heavy.lived` | Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go. |
@@ -86,9 +86,9 @@
 | `Family.helping.lived` | Your household opened outward through travel, new relatives and friends who became family. You kept the door wide and gave generously to everyone who came through it. |
 | `Family.heavy.lived` | Plans and people far from home pulled you away, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared. |
 | `Family.heavy.ahead` | Distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home. |
-| `Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other. |
+| `Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other. |
 | `Social.helping.lived` | Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them. |
-| `Social.heavy.lived` | Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
+| `Social.heavy.lived` | Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
 | `Social.heavy.ahead` | You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings. |
 
 ### The Steward · 正财
@@ -97,10 +97,10 @@
 |---|---|
 | `Wealth.helping.ahead` | You turn steady work into something you own, a home or savings or a share in something lasting. You keep more of what you earn than in any decade before. |
 | `Wealth.helping.lived` | Careful earning paid off, and you saved steadily from regular work. You built something solid without gambles or shortcuts, trusting your own counting more than any tip. |
-| `Wealth.heavy.lived` | Expenses felt heavy, and you counted money long after there was enough. You came through on the security careful habit built, though your pleasure shrank as your savings grew. |
+| `Wealth.heavy.lived` | Expenses felt heavy, and you counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew. |
 | `Wealth.heavy.ahead` | Caution about money tightens, and spending on yourself feels wrong even when you can afford it. Each time you check, you find more put by than you thought and relax a little. |
 | `Family.helping.ahead` | Family life settles around the order you keep, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it. |
-| `Family.helping.lived` | You saw to chores, bills and repairs, and the household ran smoothly because of it. Your steadiness became something the family counted on. |
+| `Family.helping.lived` | You saw to chores, bills and repairs, and the household ran smoothly because of it. You became the steady one the family counted on. |
 | `Family.heavy.lived` | Careful keeping outweighed pleasure at home, and you noticed every purchase anyone made. You kept the household secure if a little tense, carried by the relatives who thanked you plainly. |
 | `Family.heavy.ahead` | Keeping the household in order weighs on you, and you carry more of the load than anyone else. You lean on the routines you built until the family sees the weight and takes some of it. |
 | `Career.helping.ahead` | Your work pays properly, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well. |
@@ -118,9 +118,9 @@
 | `Career.heavy.ahead` | Demands pile up in your work faster than you can meet them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go. |
 | `Growth.helping.ahead` | You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back. |
 | `Growth.helping.lived` | Challenges shaped you, and each hard test you passed raised the bar for the next. Facing pressure head on, you built a courage that has stayed with you. |
-| `Growth.heavy.lived` | The tests outran the lessons, with one hard stretch after another. On sheer refusal to stop, you kept going and came out tougher and more tired than you expected. |
+| `Growth.heavy.lived` | The tests outran the lessons, with one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected. |
 | `Growth.heavy.ahead` | Setbacks arrive without warning, and you are pushed before you feel ready. You get through on the discipline you already have, coming out tougher in ways that show later. |
-| `Health.helping.ahead` | You carry more pressure, and for once it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
+| `Health.helping.ahead` | You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
 | `Health.helping.lived` | Your body answered strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them. |
 | `Health.heavy.lived` | Strain gathered in your body, and you ran on less rest than you needed. You pushed through on nerve, and learned in the end that stopping takes courage too. |
 | `Health.heavy.ahead` | Pressure costs you sleep and energy, and short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts. |
@@ -133,7 +133,7 @@
 | `Family.helping.lived` | Order and good manners shaped your home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them. |
 | `Family.heavy.lived` | Family duty weighed on you, with expectations that left you little say in your own life. You did what was asked of you well and came out of it with a respect you had earned. |
 | `Family.heavy.ahead` | Obligations at home pile up, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone. |
-| `Career.helping.ahead` | You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it. |
+| `Career.helping.ahead` | You step into a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it. |
 | `Career.helping.lived` | Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well. |
 | `Career.heavy.lived` | Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you were carried to better posts later by your record. |
 | `Career.heavy.ahead` | Hierarchy presses on your work, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself. |

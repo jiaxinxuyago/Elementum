@@ -39,7 +39,7 @@
         "headline": "You see further than you can explain.",
         "recognition": "You see the shape of a problem before anyone has finished describing it to you. Because your judgement rests on patterns gathered from odd corners, you can name the answer long before you can show the working, and people find that hard to follow. You rarely explain how you got there, and some people stop asking.",
         "lived": "Your intuitions have hardened into a private method in your Late Chapter, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack.",
-        "ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
+        "ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharp on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
       },
       "Growth": {
         "headline": "You become more yourself the further you go from the crowd.",
@@ -108,6 +108,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter is the sage’s study: insight compounding past every retirement, the strange knowledge finally fully priced. Expect your last decades to be your most consulted. Lend the library generously. Wisdom unread is just weight."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Mind.ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
       }
     }
   },
@@ -349,6 +352,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Mind.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-26 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The intended phrase is \"keep your mind sharp\"."
     }
   ]
 }

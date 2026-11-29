@@ -24,13 +24,13 @@
     "teaser": "Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example.",
     "domain_readings": {
       "Career": "Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember.",
-      "Growth": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule."
+      "Growth": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to. You look for new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candour matures into wisdom on schedule."
     },
     "life_chapter": null,
     "relations": "You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too.",
     "turn_catalyst": "If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think.",
     "turn_friction": "When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further.",
-    "shadow_line": "When having the last word becomes your only goal, you end up right, ringing and alone.",
+    "shadow_line": "When having the last word becomes your only goal, you end up right, loud and alone.",
     "health_line": "You rally for big occasions and crash afterward, and your energy keeps that rhythm through your Late Chapter. Build rest into every encore.",
     "domain_climb": {
       "Career": {
@@ -42,7 +42,7 @@
       "Growth": {
         "headline": "You grow by breaking the rule you were given.",
         "recognition": "You grow where someone has said a thing cannot be done, a rule to question or a method to beat. Because being told how bores you before it tires you, you leave a settled position sooner than others think wise. You speak more plainly after every break, whatever it costs you.",
-        "lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+        "lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You have grown more from each break than in the calmer years before, though each one looked risky to everyone watching.",
         "ahead": "Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question."
       }
     },
@@ -88,6 +88,11 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter takes the mic: the last decades say the true things earlier eras only drafted, and the young write them down. Expect your influence to peak after the titles stop mattering. Legacy for you is quotation. Give them the material."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Growth.lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+        "domain_readings.Growth": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule.",
+        "shadow_line": "When having the last word becomes your only goal, you end up right, ringing and alone."
       }
     }
   },
@@ -266,6 +271,24 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-18 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A present-perfect \"now\" beat slips into the simple past."
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-79 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas, and American 'candor'."
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-80 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): 'Ringing' is not a state a person ends up in."
     }
   ]
 }

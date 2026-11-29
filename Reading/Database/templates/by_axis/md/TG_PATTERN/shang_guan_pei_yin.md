@@ -25,7 +25,7 @@
 | `line` | You have both flair and the patience to study, and each makes the other stronger. Learn the craft before you show off, and what you make will last. |
 | `reading` | Your boldest ideas and your patience for study help each other instead of fighting. Each credential you earn sharpens how you present, and each time you perform you find out whether the learning holds. Build your stage and your library in the same decade. Together they turn raw talent into a name that lasts. |
 | `fused_line` | Your talent and your training sit so close together that you rarely have to choose between them. |
-| `domain_lines.Career` | Your boldest ideas and your patience for study also feed each other, with every qualification you earn making you braver in public. |
+| `domain_lines.Career` | Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public. |
 | `domain_lines.Mind` | You also learn best when you can show what you learn, turning every course you finish into something you can say out loud. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -39,3 +39,4 @@
 | `retired_2026-11-14_rulings_round.domain_lines.Career` | Your boldest ideas and your patience for study also feed each other, and you grow braver in public with every qualification you earn. |
 | `retired_2026-11-14_rulings_round.domain_lines.Mind` | You also learn best when you can show what you learn, and you turn every course you finish into something you can say out loud. |
 | `retired_2026-11-14_rulings_round.fused_line` | In you the two never pull apart, and you rarely have to choose between your talent and your training. |
+| `retired_2026-11-29_reaudit.domain_lines.Career` | Your boldest ideas and your patience for study also feed each other, with every qualification you earn making you braver in public. |

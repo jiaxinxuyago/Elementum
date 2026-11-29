@@ -29,13 +29,13 @@
     "life_chapter": null,
     "relations": "You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately.",
     "turn_catalyst": "When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move.",
-    "turn_friction": "When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you.",
+    "turn_friction": "When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you.",
     "shadow_line": "When your generosity turns into a show, being seen to give becomes the reason you give.",
     "health_line": "You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order.",
     "domain_climb": {
       "Wealth": {
         "headline": "For you, money is for moving toward the next opening.",
-        "recognition": "You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a store apart from your generosity, and a windfall rarely stays long enough to start one.",
+        "recognition": "You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a nest egg apart from your generosity, and a windfall rarely stays long enough to start one.",
         "lived": "Growing up you saw money come into your first home through side doors and leave again on visitors and new plans. By your teens you had a quick eye for a chance, and saving was something you had to teach yourself."
       },
       "Family": {
@@ -83,6 +83,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter watched money move: generosity visible, fortunes fluid, opportunity treated as a family member. It gave you ease around risk that vault-raised people never learn. Expect openings to find you lifelong, and expect to need the anchor you were never handed."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Wealth.recognition": "You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a store apart from your generosity, and a windfall rarely stays long enough to start one.",
+        "turn_friction": "When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you."
       }
     }
   },
@@ -250,6 +254,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DB-036 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): At B1 \"a store\" reads as a shop."
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-069 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling is \"favours\"."
     }
   ]
 }

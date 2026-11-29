@@ -26,10 +26,10 @@
     "domain_readings": {
       "Mind": "You think in a private laboratory, taking ideas in from the side, letting them develop in silence and then reaching conclusions that look sudden to anyone who missed the years of work underneath. Trust that slow incubation. Feed your thinking instead of rushing it, and it repays each strange book and quiet hour with interest.",
       "Growth": "You grow in sudden leaps after long quiet spells of gathering, and the jump surprises people who did not see it building. Stop comparing yourself with people who climb at a steady pace. Your progress goes up like a staircase, and the landings are where the real work gets done, so keep faith on the flat stretches.",
-      "Career": "Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your specialty in public and let the strange work find you, because it is already looking for you."
+      "Career": "Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your speciality in public and let the strange work find you, because it is already looking for you."
     },
     "life_chapter": null,
-    "relations": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. They were sent your way, and in time you become one yourself.",
+    "relations": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. You seek them out, and in time you become one yourself.",
     "turn_catalyst": "When this side of you runs low, you go hungry for real study. Set aside one hour of deep reading every day and guard it like income.",
     "turn_friction": "When thinking takes over, you keep researching instead of acting, and the errand has no end. Finish one thing and hand it over before you open the next book.",
     "shadow_line": "If you trust your insight too far, it sours into suspicion and you see motives in what is only a passing mood.",
@@ -37,9 +37,9 @@
     "domain_climb": {
       "Mind": {
         "headline": "Your mind runs best on what others find strange.",
-        "recognition": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached alone, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, and it is the thing that matters most.",
-        "lived": "From your late teens your mind went its own way, into a subject or a method most people around you did not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds.",
-        "lived_past": "In your twenties and early thirties your mind went its own way, into a subject or a method most people around you did not follow. You spent more nights with a question than with company, and the reward was a corner of knowledge almost nobody else held."
+        "recognition": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached on your own, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, including the part that matters most.",
+        "lived": "From your late teens your mind has gone its own way, into a subject or a method most people around you do not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds.",
+        "lived_past": "From your late teens to your mid-thirties your mind went its own way, into a subject or a method most people around you did not follow. You spent more nights with a question than with company, and the reward was a corner of knowledge almost nobody else held."
       },
       "Growth": {
         "headline": "You grow late, and mostly in private.",
@@ -87,6 +87,13 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter runs underground: the years from adolescence through your thirties look quiet from outside while the real construction happens within. Late blooming is the design, and the strange knowledge gathered in this era becomes the authority of the next."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Mind.lived": "From your late teens your mind went its own way, into a subject or a method most people around you did not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds.",
+        "domain_climb.Mind.lived_past": "In your twenties and early thirties your mind went its own way, into a subject or a method most people around you did not follow. You spent more nights with a question than with company, and the reward was a corner of knowledge almost nobody else held.",
+        "domain_climb.Mind.recognition": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached alone, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, and it is the thing that matters most.",
+        "domain_readings.Career": "Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your specialty in public and let the strange work find you, because it is already looking for you.",
+        "relations": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. They were sent your way, and in time you become one yourself."
       }
     }
   },
@@ -276,6 +283,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/out-item9.json",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"), item 9: the teaser shared a five-word run with the seat's defline or reading and carried a forecast; rewritten under the humanized rules (H1 A, H2 A)"
+    },
+    {
+      "field": "domain_climb.Mind.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-15 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A \"now\" beat, for a gate the reader is still in, is in the simple past."
+    },
+    {
+      "field": "domain_climb.Mind.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-20 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Same span slip."
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-32 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Alone\" appears twice in two sentences, and \"it\" has no clear referent."
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-094 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling is \"speciality\"."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-095 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Sent your way\" implies a sender, which is fate language."
     }
   ]
 }

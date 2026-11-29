@@ -8,15 +8,15 @@ export const DOMAINS_CONTENT = {
      "headline": "You love best as an equal, or not at all.",
      "recognition": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself.",
      "lived": "Your longest relationships so far have been with people who needed no rescuing, and the partners who leaned on you faded within a season. What you have built from them is a way of loving side by side, with neither of you walking behind.",
-     "ahead": "From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you know you can stand on your own feet.",
+     "ahead": "From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you already stand on your own feet.",
      "lived_past": "In your late thirties and forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind."
     },
     "Social": {
      "headline": "Your friends are few, level and loyal.",
-     "recognition": "Your closest friends are the few you would let into your home, people who stand level with you. Because an equal footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and can say why each person in it is there.",
+     "recognition": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
      "lived": "Your closest friendships so far have been between equals, people who never needed you to rescue them. You have kept every friendship level, with nothing owed in either direction.",
      "ahead": "From your mid-thirties your circle narrows to a few people who meet you and a partner as equals and run lives of their own. By your forties you see fewer people than ever and trust each of them more.",
-     "lived_past": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship level, with nothing owed in either direction."
+     "lived_past": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction."
     }
    }
   },
@@ -24,7 +24,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Family": {
      "headline": "Your family in later life is chosen as much as born.",
-     "recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. Your family stays close on level terms, each of you with a life of your own.",
+     "recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own.",
      "lived": "In your Late Chapter your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you.",
      "ahead": "Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own."
     },
@@ -40,7 +40,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Growth": {
      "headline": "Your growth runs on your own measure.",
-     "recognition": "You measure yourself against your own last attempt, never against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
+     "recognition": "You measure yourself against your own last attempt now, not against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
      "lived": "In your Late Chapter you have taken on each new thing alone, without a class or a coach to keep you at it. You have become more fully your own person than at any age before, and less willing to be judged by anyone else.",
      "ahead": "Once your Late Chapter opens, you let go of the opinions that once steered you and make every choice that matters on your own. You grow more independent with each decade, quick to change course without asking anyone first."
     },
@@ -56,9 +56,9 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Career": {
      "headline": "You work best when the whole job is yours.",
-     "recognition": "You take a task from start to finish and want your name on the result. Because your sense of worth comes from your own output, you lose energy fast in any job where freedom exists only on paper. Your output rises with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would.",
-     "lived": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that carries your name alone, made in the jobs that gave you a free hand.",
-     "lived_past": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You came out of those years with a body of work under your name alone, made in the jobs that gave you a free hand."
+     "recognition": "You take a task from start to finish and want your name on the result. Because your sense of worth comes from your own output, you lose energy fast in any job where freedom exists only on paper. You speed up with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would.",
+     "lived": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that is yours alone, made in the jobs that gave you a free hand.",
+     "lived_past": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You left those years with a body of work that is yours alone, made in the jobs that gave you a free hand."
     },
     "Growth": {
      "headline": "Your skills are yours, and nobody can take them.",
@@ -78,7 +78,7 @@ export const DOMAINS_CONTENT = {
     },
     "Social": {
      "headline": "Your friends are your equals, or they drift.",
-     "recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you drift from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
+     "recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you pull away from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
      "lived": "Since your late teens your closest friends have been people at your own stage, classmates and colleagues who grew up beside you like siblings. You have learned among them to settle your own trouble first and to mention it once it is solved.",
      "lived_past": "Through your Rising Chapter your closest friends were people at your own stage, classmates and colleagues who grew up beside you like siblings. Among them you learned to settle your own trouble first and to mention it once it was solved."
     }
@@ -89,11 +89,11 @@ export const DOMAINS_CONTENT = {
     "Family": {
      "headline": "You meet your family as an equal.",
      "recognition": "You stand level with your relatives, present and practical and never fussy. Because closeness in your first years came from standing side by side, you show tenderness late and mostly through what you do. You turn up to fix a family problem before anyone asks, saying little about what you feel.",
-     "lived": "In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. Long before fifteen you settled your own quarrels, and the adults were the last to hear of them."
+     "lived": "In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. As a child you settled your own quarrels, and the adults were the last to hear of them."
     },
     "Growth": {
      "headline": "You grow from trusting yourself first.",
-     "recognition": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let that close.",
+     "recognition": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let in.",
      "lived": "From your first years you taught yourself what the adults around you had not shown you, and you kept quiet about how hard it was. You came into your teens with a stubborn way of learning, on your own terms and at your own pace."
     }
    }
@@ -135,7 +135,7 @@ export const DOMAINS_CONTENT = {
     "Family": {
      "headline": "Your family grows louder, and dearer, with age.",
      "recognition": "You are pulled toward the strong-willed people in your family, the ones who push back and want their share. Because you respect whoever stands up to you, you give most to whoever argues hardest, and the quieter ones get less of you. You love a full and noisy table more than a calm one.",
-     "lived": "In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to, and you would do most of it again.",
+     "lived": "In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to and would do most of it again.",
      "ahead": "Through your Late Chapter you share your attention among the people after you as fairly as you can, though each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's."
     },
     "Wealth": {
@@ -189,12 +189,12 @@ export const DOMAINS_CONTENT = {
     "Career": {
      "headline": "You rise fastest where the score is public.",
      "recognition": "You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. Because you need proof that you are winning, a vague team goal leaves you flat. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race.",
-     "lived": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. You have learned from the bids that soured over a vague split to agree who gets what before any work starts.",
-     "lived_past": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. You learned from the bids that soured over a vague split to agree who got what before any work started."
+     "lived": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you have learned to agree who gets what before any work starts.",
+     "lived_past": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you learned to agree who got what before any work started."
     },
     "Social": {
      "headline": "Your circle is full of rivals you respect.",
-     "recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you respect anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+     "recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you admire anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
      "lived": "From your late teens you have made friends through competition, in teams and courses and workplaces where everyone was ranked. You have shared each win with the people you beat, and those are the friendships that have lasted.",
      "lived_past": "Across your Rising Chapter you made friends through competition, in teams and courses and workplaces where everyone was ranked. You shared each win with the people you beat, and those were the friendships that lasted."
     }
@@ -259,7 +259,7 @@ export const DOMAINS_CONTENT = {
      "headline": "Your family spreads wide and gathers in bursts.",
      "recognition": "You love it best when your whole family gathers for a few full days, and you plan those days months early. Because distance has never felt like loss to you, long gaps between visits pass without worry. You travel far for a short visit, and the people you miss get many arrivals and few long stays.",
      "lived": "Your family has spread to new places in your Late Chapter, the people after you settling far from you and from each other. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own.",
-     "ahead": "Through your Late Chapter you travel to the new places the people after you have opened, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them."
+     "ahead": "Through your Late Chapter you travel to the new places the people after you have settled in, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those trips matter more to you than anything you could buy them."
     },
     "Wealth": {
      "headline": "Your later money keeps moving, and so do you.",
@@ -318,7 +318,7 @@ export const DOMAINS_CONTENT = {
     "Social": {
      "headline": "You know someone for every need.",
      "recognition": "You collect contacts the way other people collect friends, and you love introducing people who will get on. Because your network brings you work and money, the useful friendships and the warm ones get mixed together. You give a real friend the same quick hour you give a contact, and the difference is the last thing you notice.",
-     "lived": "Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life.",
+     "lived": "Many of your friendships since your late teens have begun far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life.",
      "lived_past": "From sixteen to your mid-thirties many of your friendships began far from home, over a deal or a trip or a shared plan. You kept a friend in each of the worlds you passed through, and a few of them became close for life."
     }
    }
@@ -341,7 +341,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Wealth": {
      "headline": "For you, money is for moving toward the next opening.",
-     "recognition": "You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a store apart from your generosity, and a windfall rarely stays long enough to start one.",
+     "recognition": "You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a nest egg apart from your generosity, and a windfall rarely stays long enough to start one.",
      "lived": "Growing up you saw money come into your first home through side doors and leave again on visitors and new plans. By your teens you had a quick eye for a chance, and saving was something you had to teach yourself."
     },
     "Family": {
@@ -365,7 +365,7 @@ export const DOMAINS_CONTENT = {
      "recognition": "For days you turn a problem over in private before you say a word about it, and you say it only once you have an answer. Because a half-formed thought feels unsafe to you, the people closest to you hear your conclusions without the reasoning. You let a partner further into your thinking than anyone, and even they see only part of it.",
      "lived": "Your clearest thinking so far has happened alone with a subject, late at night or on long walks away from the people you live with. From those hours you have built a command of one unusual field that nobody at home can follow.",
      "ahead": "From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and the work gets better for it.",
-     "lived_past": "In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow."
+     "lived_past": "From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. In those hours you built a command of one unusual field that nobody at home could follow."
     }
    }
   },
@@ -387,7 +387,7 @@ export const DOMAINS_CONTENT = {
      "headline": "You grow in later life by keeping only what matters.",
      "recognition": "Interests and habits that no longer tell you anything new fall away, and you hold on hard to the few that do. Because you grow by going deeper more than wider, you look as if you are doing less while you understand more. You care less each year about keeping up, and more about getting one obscure thing exactly right.",
      "lived": "In your Late Chapter the commitments you took on from habit have gone, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new.",
-     "ahead": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out."
+     "ahead": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they go on using them long after you have worked them out."
     }
    }
   },
@@ -397,7 +397,7 @@ export const DOMAINS_CONTENT = {
      "headline": "You see further than you can explain.",
      "recognition": "You see the shape of a problem before anyone has finished describing it to you. Because your judgement rests on patterns gathered from odd corners, you can name the answer long before you can show the working, and people find that hard to follow. You rarely explain how you got there, and some people stop asking.",
      "lived": "Your intuitions have hardened into a private method in your Late Chapter, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack.",
-     "ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
+     "ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharp on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
     },
     "Growth": {
      "headline": "You become more yourself the further you go from the crowd.",
@@ -417,9 +417,9 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Mind": {
      "headline": "Your mind runs best on what others find strange.",
-     "recognition": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached alone, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, and it is the thing that matters most.",
-     "lived": "From your late teens your mind went its own way, into a subject or a method most people around you did not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds.",
-     "lived_past": "In your twenties and early thirties your mind went its own way, into a subject or a method most people around you did not follow. You spent more nights with a question than with company, and the reward was a corner of knowledge almost nobody else held."
+     "recognition": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached on your own, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, including the part that matters most.",
+     "lived": "From your late teens your mind has gone its own way, into a subject or a method most people around you do not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds.",
+     "lived_past": "From your late teens to your mid-thirties your mind went its own way, into a subject or a method most people around you did not follow. You spent more nights with a question than with company, and the reward was a corner of knowledge almost nobody else held."
     },
     "Growth": {
      "headline": "You grow late, and mostly in private.",
@@ -440,13 +440,13 @@ export const DOMAINS_CONTENT = {
     "Career": {
      "headline": "Your work starts where the standard method fails.",
      "recognition": "Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. Because your value lies in unusual knowledge, you choose a narrow speciality over a broad ladder, and you lose interest in work anyone could do. Your reputation travels further than your rank, and it travels slowly.",
-     "lived": "Work with an odd corner to it has drawn you since your late teens, a niche most people around you ignored. You have watched people easier to explain win the early promotions and then been sent for when their fixes failed.",
-     "lived_past": "Between sixteen and your mid-thirties, work with an odd corner to it drew you, a niche most people around you ignored. You watched people easier to explain win the early promotions and then got sent for when their fixes failed."
+     "lived": "Work with an odd corner to it has drawn you since your late teens, a niche most people around you ignored. You have watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed.",
+     "lived_past": "Between sixteen and your mid-thirties, work with an odd corner to it drew you, a niche most people around you ignored. You watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed."
     },
     "Mind": {
      "headline": "Your mind is your trade, and it needs quiet.",
      "recognition": "Your mind goes straight to the corner of a subject everyone else skips, the exception or the case that breaks the pattern. Because your best insight comes in private, open offices and constant meetings scatter you within a day. You guard your quiet hours at work more closely than your free time.",
-     "lived": "Your thinking has set you apart at work since your late teens, quick to reach an odd answer and slow to explain it. You have handed project after project to a finisher once the puzzle was solved, because the finishing bored you.",
+     "lived": "Your thinking has set you apart at work since your late teens, quick to reach an odd answer and slow to explain it. You have handed project after project to a finisher once the puzzle was solved, because the finishing bores you.",
      "lived_past": "Through your Rising Chapter your thinking set you apart at work, quick to reach an odd answer and slow to explain it. You handed project after project to a finisher once the puzzle was solved, because the finishing bored you."
     }
    }
@@ -461,7 +461,7 @@ export const DOMAINS_CONTENT = {
     "Mind": {
      "headline": "Your mind runs on what you find out alone.",
      "recognition": "You learn best alone, from books and odd sources and your own testing, at a pace no class has ever matched. Because nobody handed you a set path, you trust the understanding you dig out yourself, and you forget what you were simply told. You know a great deal that you have never shown anyone.",
-     "lived": "Whatever you were given to read when you were small, you read past it into subjects nobody around you shared. By your teens you knew more about a few odd things than most adults did, mentioning it only to the one or two people who asked."
+     "lived": "Whatever you were given to read when you were small, you read past it into subjects your family did not share. Before you were fifteen you knew more about a few rare things than most adults did, mentioning it only to the one or two people who asked."
     },
     "Growth": {
      "headline": "Your growth takes the odd route, never the set one.",
@@ -498,7 +498,7 @@ export const DOMAINS_CONTENT = {
      "recognition": "You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over.",
      "lived": "Your strongest stretches so far have been the hard ones, when home and work both tested you and you held up on nerve and short sleep. You have come out of each test tougher and with a clear sense of how much you can carry.",
      "ahead": "From your mid-thirties a partner who pushes as hard as you do keeps you fit, and a house full of fights wears you out. You are at your strongest in these years whenever the two of you pull in the same direction.",
-     "lived_past": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on nerve and short sleep. You came out of each test tougher and with a clear sense of how much you could carry."
+     "lived_past": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry."
     }
    }
   },
@@ -506,7 +506,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Health": {
      "headline": "Your body stays strong by being tested.",
-     "recognition": "You treat your body as something to test, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+     "recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
      "lived": "In your Late Chapter your body has answered every hard test you set it, and your strength has returned with every new round of training. You have pushed past the point of rest in tired weeks out of pride, and felt it for days afterwards.",
      "ahead": "Through your Late Chapter you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you."
     },
@@ -519,8 +519,8 @@ export const DOMAINS_CONTENT = {
     "Growth": {
      "headline": "Hard tasks you set yourself keep you growing.",
      "recognition": "You grow the way you always have, by taking on something difficult and holding yourself to it. Because an easy stretch makes you uneasy, you start a new practice or project long after others have stopped, and you finish it. You find unplanned days harder than hard work, and the quiet is what tests you most.",
-     "lived": "In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a hard new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook.",
-     "ahead": "Through your Late Chapter you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do."
+     "lived": "In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a demanding new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook.",
+     "ahead": "Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do."
     }
    }
   },
@@ -567,8 +567,8 @@ export const DOMAINS_CONTENT = {
     "Career": {
      "headline": "Pressure is where your career is made.",
      "recognition": "You are given the urgent problem, the team in trouble or the deadline that cannot slip. Because you stay steady when others panic, your managers hand you more than your position covers, and the load keeps growing. You are at your calmest when the stakes are highest, and a quiet week makes you restless.",
-     "lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the project rescued. Your promotions have come out of the worst weeks, each one earned by the nerve you showed when a project was close to failing.",
-     "lived_past": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the project rescued. Your promotions came out of the worst weeks, each one earned by the nerve you showed when a project was close to failing."
+     "lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the deal rescued. You have been promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse.",
+     "lived_past": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the deal rescued. You were promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse."
     },
     "Social": {
      "headline": "Your friendships are tested before they are trusted.",
@@ -601,8 +601,8 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Social": {
      "headline": "People respect you first and like you second.",
-     "recognition": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because respect is what you learned to earn first, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
-     "lived": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. Your friends by your teens were either as tough as you or kept at a distance, and you learned diplomacy slowly."
+     "recognition": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because being taken seriously is what you learned to earn early, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
+     "lived": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. By your teens your friends were as tough as you, everyone else stayed at a distance, and you learned diplomacy slowly."
     },
     "Career": {
      "headline": "Authority keeps finding you, and the hard tests with it.",
@@ -617,7 +617,7 @@ export const DOMAINS_CONTENT = {
      "headline": "You love the person who can answer you back.",
      "recognition": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half.",
      "lived": "The partners you have chosen so far were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You have come out of them knowing which of your true words a partner can take.",
-     "ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to keep for everyone else.",
+     "ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to spare a partner.",
      "lived_past": "In your late thirties and forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take."
     },
     "Mind": {
@@ -625,7 +625,7 @@ export const DOMAINS_CONTENT = {
      "recognition": "You think best out loud, with one person close enough to hear the rough version and sharp enough to push back. Because your ideas only feel real once they have been tested on someone, an evening of silence at home leaves you restless. You give a partner your best ideas first and your harshest opinions with them.",
      "lived": "Your best thinking so far has been done in argument, in late talks at home where every point you made was questioned. You have changed your mind only for a partner who argued better, and those talks have given you the sharpest voice in any group.",
      "ahead": "Your thinking grows bolder from your mid-thirties, and the arguments you have at home turn into work you show in public. You become known in these years for ideas first tried on a partner, and you say them more kindly than you once did.",
-     "lived_past": "In your late thirties and forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group."
+     "lived_past": "From your mid-thirties to your late forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group."
     }
    }
   },
@@ -656,7 +656,7 @@ export const DOMAINS_CONTENT = {
     "Growth": {
      "headline": "You grow by breaking the rule you were given.",
      "recognition": "You grow where someone has said a thing cannot be done, a rule to question or a method to beat. Because being told how bores you before it tires you, you leave a settled position sooner than others think wise. You speak more plainly after every break, whatever it costs you.",
-     "lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+     "lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You have grown more from each break than in the calmer years before, though each one looked risky to everyone watching.",
      "ahead": "Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question."
     }
    }
@@ -666,8 +666,8 @@ export const DOMAINS_CONTENT = {
     "Career": {
      "headline": "You are paid to make things better.",
      "recognition": "You are best in jobs where improving things is the work itself, editing or design or reform of some kind. Because a weak plan is plain to you before anyone asks, you correct work that was never yours to correct. Your value at work grows with every process you improve, and you are known as the colleague who will not let poor work pass.",
-     "lived": "In class, in teams and in your first jobs you have been the one who said out loud what could be better. You have clashed with bosses over it, and they have been the ones who sent for you when something needed fixing.",
-     "lived_past": "Through your Rising Chapter, in class and in teams and in your first jobs, you were the one who said out loud what could be better. You clashed with bosses over it, and they were the ones who sent for you when something needed fixing."
+     "lived": "In class, in teams and in your first jobs you have been the one who said out loud what could be better. You have clashed with bosses over it, and you are still the first person they call when a project goes wrong.",
+     "lived_past": "Through your Rising Chapter, in class and in teams and in your first jobs, you were the one who said out loud what could be better. You clashed with bosses over it, yet they called you first when a project went wrong."
     },
     "Mind": {
      "headline": "Your mind never stops improving what it sees.",
@@ -697,7 +697,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Family": {
      "headline": "Your family gets your honesty along with your love.",
-     "recognition": "You love your family most easily where you are allowed to disagree, and a home that asks you to keep quiet feels cold to you. Because honesty was your first way of belonging at home, you say what others leave unsaid, and a relative or two finds you hard work. Your warmth is real, and it shows most with the people who argue back.",
+     "recognition": "You love your family most easily where you are allowed to disagree, and a home that asks you to keep quiet feels cold to you. Because honesty was your first way of belonging at home, you say what others leave unsaid, and a relative or two finds you hard work. You stay warm all the same, most of all with the people who argue back.",
      "lived": "As a child you questioned the house rules that everyone else accepted, and you said so out loud. You reached your teens with a name for being difficult and a sharp sense of which opinions to keep to yourself."
     },
     "Growth": {
@@ -712,7 +712,7 @@ export const DOMAINS_CONTENT = {
     "Social": {
      "headline": "People quote you after one meeting.",
      "recognition": "You get noticed in any group, for a quick remark or an opinion nobody else would voice. Because being seen as bright has been part of you since childhood, you feel flat in company that only wants small talk. You keep the friends who enjoy your sharpness for years and lose interest in the ones who only tolerate it.",
-     "lived": "When you were a child, your remarks were the ones other people repeated, at home and in class. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you."
+     "lived": "When you were a child, your remarks were the ones other people repeated, at home and at school. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you."
     },
     "Mind": {
      "headline": "Your mind gets there first and gets bored first.",
@@ -735,7 +735,7 @@ export const DOMAINS_CONTENT = {
      "recognition": "Your home is where your family ends up, for meals and holidays and the nights someone needs a bed. Because a full house makes you feel settled, you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end.",
      "lived": "The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent.",
      "ahead": "Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals.",
-     "lived_past": "In your late thirties and forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
+     "lived_past": "From your mid-thirties through your forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
     },
     "Health": {
      "headline": "Your body stays well on good food and rest.",
@@ -820,7 +820,7 @@ export const DOMAINS_CONTENT = {
     "Health": {
      "headline": "Your body trusts food and rest to put it right.",
      "recognition": "You trust your body to fix itself with a good meal and a long sleep, and for most of your life it has. Because comfort is how you recover, you reach for it under stress, and you turn the extra helping or the lost weekend into a habit before you notice. Your body asks you for rhythm more than for effort.",
-     "lived": "You were a child who recovered quickly, from colds and falls and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
+     "lived": "You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
     }
    }
   },
@@ -828,7 +828,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Social": {
      "headline": "You are welcomed in almost any company.",
-     "recognition": "People warm to you on first meeting, and they remember how you made them feel long after the talk itself. Since being liked was your first way of belonging, you give more than you take in every circle you join, through the meals you host and small kindnesses. Your friends are many and loyal, though you show your worries to very few of them.",
+     "recognition": "People warm to you on first meeting, and they remember how you made them feel long after the talk itself. Since being liked was your first way of belonging, you give more than you take in every circle you join, through the dinners you host and small kindnesses. Your friends are many and loyal, though you show your worries to very few of them.",
      "lived": "Other children wanted to sit next to you, and the adults at family meals made a fuss of you. By your teens you had more invitations than you could accept, and the pleasure of company was what took you to them."
     },
     "Health": {
@@ -843,13 +843,13 @@ export const DOMAINS_CONTENT = {
     "Love": {
      "headline": "You love by keeping a life running for two.",
      "recognition": "You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Because steady provision is how you feel secure, you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening.",
-     "lived": "The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards.",
+     "lived": "The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well with each of them that you noticed the quiet in the romance only afterwards.",
      "ahead": "From your mid-thirties you make love the steadiest part of your life, a partnership built on joint accounts and savings set aside for you both. You keep your warmest years by giving romance its place beside the upkeep.",
      "lived_past": "In your late thirties and forties the partners who lasted cared about upkeep and careful money as much as you did. You kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards."
     },
     "Family": {
      "headline": "You keep a household that never runs short.",
-     "recognition": "You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. Your family feels safe without knowing how much you do, because you rarely tell them.",
+     "recognition": "You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. You rarely tell your family how much you do, and they feel safe without knowing it.",
      "lived": "In every home you have shared, you have been the one who knows where the spare keys and the papers are. Your careful keeping has carried relatives through lean weeks, with something always put by for whoever needed it.",
      "ahead": "From your mid-thirties your household runs on what you put by, the savings and the repairs done before anything breaks. You spend these years keeping it stocked and mended, and every lean spell that passes through finds it ready.",
      "lived_past": "In your late thirties and forties you were the one in every shared home who knew where the spare keys and the papers were. Your careful keeping carried relatives through lean weeks, with something always put by for whoever needed it."
@@ -860,7 +860,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Family": {
      "headline": "Your family rests on what you quietly arrange.",
-     "recognition": "You keep your family covered, the bills paid and the plans made for whoever needs them. Because care for you means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it.",
+     "recognition": "You keep your family covered, the bills paid and the plans made for whoever needs them. Because to you care means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it.",
      "lived": "In your Late Chapter you have kept a steady store for your family, quietly topped up and ready before anyone asks. You have shown the people after you how to be careful with money mostly by example, and they have spent more wisely for it.",
      "ahead": "Through your Late Chapter you save and set aside what the people after you build their own lives on. You are the steady keeper behind them, and they learn only later how much of their footing you paid for."
     },
@@ -898,7 +898,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Career": {
      "headline": "Every step you earn at work, you keep.",
-     "recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you.",
+     "recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you.",
      "lived": "Your working life has moved forward one step at a time since your late teens, with each job adding a skill you kept. Your pay has risen with every one of those skills, earned in full and owed to nobody.",
      "lived_past": "From sixteen to your mid-thirties your working life moved forward one step at a time, with each job adding a skill you kept. Your pay rose with every one of those skills, earned in full and owed to nobody."
     },
@@ -966,9 +966,9 @@ export const DOMAINS_CONTENT = {
     "Family": {
      "headline": "Your home runs on kept promises.",
      "recognition": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
-     "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+     "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it.",
      "ahead": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
-     "lived_past": "In your late thirties and forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
+     "lived_past": "From your mid-thirties through your forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
     }
    }
   },
@@ -992,9 +992,9 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Family": {
      "headline": "Your word holds your family together.",
-     "recognition": "You take the formal roles in your family, the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
+     "recognition": "You take the formal roles in your family, as the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
      "lived": "In your Late Chapter you have carried your family's formal duties, answering for its name and holding it to what it has agreed. You have watched the people after you learn to hold a promise the way you hold yours.",
-     "ahead": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by."
+     "ahead": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry those jobs as a duty more than an honour, giving the people after you a fixed point to measure their own choices by."
     },
     "Social": {
      "headline": "Your reputation keeps rising, decade by decade.",
@@ -1027,7 +1027,7 @@ export const DOMAINS_CONTENT = {
     "Social": {
      "headline": "People rely on you to keep things steady.",
      "recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
-     "lived": "Your friendships have grown out of work and shared duties since your late teens, the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by a duty for years after the job ended.",
+     "lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
      "lived_past": "Your friendships in your Rising Chapter grew out of work and shared duties, the colleagues you trusted and the seniors who trusted you. You kept the friends bound to you by a duty for years after the job ended, while the ones with no shared task drifted away."
     }
    }
@@ -1042,7 +1042,7 @@ export const DOMAINS_CONTENT = {
     },
     "Social": {
      "headline": "Everyone trusts you with the responsible job.",
-     "recognition": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people trust you on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you.",
+     "recognition": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people find you dependable on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you.",
      "lived": "From your late teens you have been the dependable one in every group, the friend who organised and the colleague who covered. You have given that role weekends and holidays you planned for yourself, and in return it has earned you standing in every circle you belong to.",
      "lived_past": "Between sixteen and your mid-thirties you were the dependable one in every group, the friend who organised and the colleague who covered. You gave that role weekends and holidays you had planned for yourself, and in return it earned you standing in every circle you belonged to."
     }
@@ -1052,7 +1052,7 @@ export const DOMAINS_CONTENT = {
    "domains": {
     "Family": {
      "headline": "Your family's rules still live in you.",
-     "recognition": "The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. Your bond with your family is strong and dutiful, with a pull you feel wherever you live.",
+     "recognition": "The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. You hold a strong and dutiful bond with your family, and its pull reaches you wherever you live.",
      "lived": "You knew the rules of your first home without being told, and you rarely needed correcting. You came into your teens holding yourself to an older relative's standards as strictly as if they were your own."
     },
     "Growth": {
@@ -1090,7 +1090,7 @@ export const DOMAINS_CONTENT = {
      "recognition": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
      "lived": "Your home so far has been the calm house in your family, where people come to be looked after when things go wrong elsewhere. You have kept its peace with steady care and with the things you chose not to say.",
      "ahead": "From your mid-thirties the shelter you give starts to work both ways, and a partner looks after you as closely as you look after them. You hold the household together in these years, and you speak up more than you used to.",
-     "lived_past": "In your late thirties and forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
+     "lived_past": "From your mid-thirties through your forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
     },
     "Health": {
      "headline": "Being looked after keeps you strong.",
@@ -1111,7 +1111,7 @@ export const DOMAINS_CONTENT = {
     },
     "Health": {
      "headline": "Your health in later life rests on gentle rhythm.",
-     "recognition": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others carry your pace for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+     "recognition": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
      "lived": "In your Late Chapter your sleep has come more easily, and the care of people close to you has set a gentler pace for your days. Leaning on that support through tired weeks, you have come back from each one sooner than you once did.",
      "ahead": "Through your Late Chapter you keep your body well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout."
     },
@@ -1129,7 +1129,7 @@ export const DOMAINS_CONTENT = {
      "headline": "Your family takes shelter with you.",
      "recognition": "When your family needs advice or a calm word in a bad week, you are the one they call. Because protecting the young matters to you deeply, you step in early when someone younger is struggling, and you give more than you are asked for. You are respected at family gatherings more than you are relaxed at them.",
      "lived": "Your door has stood open to the people after you in your Late Chapter, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way.",
-     "ahead": "Once your Late Chapter opens, you offer the people after you guidance, and cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
+     "ahead": "Once your Late Chapter opens, you offer the people after you guidance, and shelter when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
     },
     "Growth": {
      "headline": "Teaching is how you grow.",
@@ -1141,7 +1141,7 @@ export const DOMAINS_CONTENT = {
      "headline": "Your thinking stays quick because people keep asking.",
      "recognition": "You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Because being consulted keeps you alert, you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends.",
      "lived": "Other people's questions have kept your mind active in your Late Chapter, the advice asked for and the problems brought to you. You have read and studied more in these years than since your schooling, and kept most of it.",
-     "ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with."
+     "ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and you feel most yourself when someone leaves understanding more than they came with."
     }
    }
   },
@@ -1156,14 +1156,14 @@ export const DOMAINS_CONTENT = {
     "Career": {
      "headline": "Your career rises on what you have studied.",
      "recognition": "You are trusted at work because you know your subject properly, and people check their facts with you. Because depth matters more to you than visibility, you leave the self-promotion to others, and promotion reaches you later than your knowledge has earned it. Your standing grows slowly and holds when louder careers fall away.",
-     "lived": "Your progress at work since your late teens has come through what you studied, with each qualification carrying you a step further. You have proved right every mentor who put your name forward before you felt ready.",
-     "lived_past": "Your progress at work in your twenties and early thirties came through what you studied, with each qualification carrying you a step further. You proved right every mentor who put your name forward before you felt ready."
+     "lived": "Your progress at work since your late teens has come through what you studied, with each course you finished carrying you a step further. You have proved right every mentor who believed in you before you felt ready.",
+     "lived_past": "Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready."
     },
     "Growth": {
      "headline": "Your growth waits on a readiness you already have.",
      "recognition": "Each step you take comes after the training is done and the support is in place. Because shelter feels like the right place to prepare, you stay in safe roles past the point they teach you anything, and you wait for one more sign that you are ready. You are readier than you feel, and have been for a long time.",
      "lived": "From your late teens you have grown in sheltered steps, under teachers and seniors who prepared you well. You have done better than you feared each time you moved, standing on the base they gave you.",
-     "lived_past": "In your twenties and early thirties you grew in sheltered steps, under teachers and seniors who prepared you well. You did better than you feared each time you moved, standing on the base they gave you."
+     "lived_past": "From your late teens to your mid-thirties you grew in sheltered steps, under teachers and seniors who prepared you well. You did better than you feared each time you moved, standing on the base they gave you."
     }
    }
   },
@@ -1178,7 +1178,7 @@ export const DOMAINS_CONTENT = {
     "Mind": {
      "headline": "Knowledge becomes second nature to you.",
      "recognition": "You learn by steady absorption, and what you study becomes part of how you think without effort. Because the learning feels natural to you, you forget how much of it you have, and others notice before you do. You underrate your own knowledge more than anyone around you does.",
-     "lived": "From your late teens you took in courses, books and advice from people who knew more, and kept nearly all of it. Over those years you learned fastest from the ones who trusted you early, and what they taught has become the base you build on.",
+     "lived": "From your late teens you have taken in courses, books and advice from people who knew more, and kept nearly all of it. In that time you have learned fastest from the ones who trusted you early, and what they taught has become the base you build on.",
      "lived_past": "From sixteen to your mid-thirties you took in courses, books and advice from people who knew more, and kept nearly all of it. You learned fastest from the ones who trusted you early, and what they taught became the base you built on."
     },
     "Social": {
@@ -1241,8 +1241,8 @@ export const DOMAINS_CONTENT = {
      "ahead": "Self-reliance starts to pay. You teach yourself what you need, train beside equals who keep your pace, and end up more capable on your own terms."
     },
     "heavy": {
-     "lived": "You measured yourself against your peers and would not ask anyone further along for help. You progressed slower than you needed to, carried by knowing that every skill you gained was your own.",
-     "ahead": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own last best."
+     "lived": "You measured yourself against your peers and would not ask anyone further along for help. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own.",
+     "ahead": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own best so far."
     }
    },
    "Social": {
@@ -1274,7 +1274,7 @@ export const DOMAINS_CONTENT = {
     },
     "heavy": {
      "lived": "Friendship and contest mixed, and credit you had earned kept going to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival.",
-     "ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You win friends back by giving a share freely, and a fair split comes to matter more to you than the prize."
+     "ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize."
     }
    },
    "Career": {
@@ -1305,7 +1305,7 @@ export const DOMAINS_CONTENT = {
      "ahead": "Your household softens around shared meals and slow weekends. You make the home a place of comfort where relatives drop by because it feels good to be there."
     },
     "heavy": {
-     "lived": "You gave your family more comfort than they asked for, and some of them came to expect it. Your own ease came back once others began to cook for you in turn.",
+     "lived": "You gave your family more comfort than they asked for, and some of them came to expect it. You got your own ease back once others began to cook for you in turn.",
      "ahead": "Indulgence runs the household, with treats, late meals and little order. You get through on the warmth itself, tiring less once the family learns to fend for itself."
     }
    },
@@ -1316,7 +1316,7 @@ export const DOMAINS_CONTENT = {
     },
     "heavy": {
      "lived": "Comfort dulled your drive, and easy work held you longer than it served you. Well liked and under-stretched, you kept going on a skill you practised for pleasure.",
-     "ahead": "Ambition softens, and the easy option keeps getting its way in your work. You keep moving on the worth of what you make and finish the pieces people are waiting to enjoy."
+     "ahead": "Ambition softens, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy."
     }
    }
   },
@@ -1328,7 +1328,7 @@ export const DOMAINS_CONTENT = {
     },
     "heavy": {
      "lived": "Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence.",
-     "ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
+     "ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
     }
    },
    "Mind": {
@@ -1375,11 +1375,11 @@ export const DOMAINS_CONTENT = {
    },
    "Social": {
     "helping": {
-     "ahead": "New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other.",
+     "ahead": "New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other.",
      "lived": "Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them."
     },
     "heavy": {
-     "lived": "Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
+     "lived": "Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
      "ahead": "You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings."
     }
    }
@@ -1391,14 +1391,14 @@ export const DOMAINS_CONTENT = {
      "lived": "Careful earning paid off, and you saved steadily from regular work. You built something solid without gambles or shortcuts, trusting your own counting more than any tip."
     },
     "heavy": {
-     "lived": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security careful habit built, though your pleasure shrank as your savings grew.",
+     "lived": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew.",
      "ahead": "Caution about money tightens, and spending on yourself feels wrong even when you can afford it. Each time you check, you find more put by than you thought and relax a little."
     }
    },
    "Family": {
     "helping": {
      "ahead": "Family life settles around the order you keep, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it.",
-     "lived": "You saw to chores, bills and repairs, and the household ran smoothly because of it. Your steadiness became something the family counted on."
+     "lived": "You saw to chores, bills and repairs, and the household ran smoothly because of it. You became the steady one the family counted on."
     },
     "heavy": {
      "lived": "Careful keeping outweighed pleasure at home, and you noticed every purchase anyone made. You kept the household secure if a little tense, carried by the relatives who thanked you plainly.",
@@ -1433,13 +1433,13 @@ export const DOMAINS_CONTENT = {
      "lived": "Challenges shaped you, and each hard test you passed raised the bar for the next. Facing pressure head on, you built a courage that has stayed with you."
     },
     "heavy": {
-     "lived": "The tests outran the lessons, with one hard stretch after another. On sheer refusal to stop, you kept going and came out tougher and more tired than you expected.",
+     "lived": "The tests outran the lessons, with one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected.",
      "ahead": "Setbacks arrive without warning, and you are pushed before you feel ready. You get through on the discipline you already have, coming out tougher in ways that show later."
     }
    },
    "Health": {
     "helping": {
-     "ahead": "You carry more pressure, and for once it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+     "ahead": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
      "lived": "Your body answered strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them."
     },
     "heavy": {
@@ -1461,7 +1461,7 @@ export const DOMAINS_CONTENT = {
    },
    "Career": {
     "helping": {
-     "ahead": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+     "ahead": "You step into a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
      "lived": "Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well."
     },
     "heavy": {
@@ -1554,7 +1554,7 @@ export const DOMAINS_CONTENT = {
   },
   "cai_guan_xiang_sheng": {
    "readings": {
-    "Career": "Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you.",
+    "Career": "Underneath, you turn each result into standing, and the title it earns you arrives before you think to claim it.",
     "Wealth": "You also turn money into position, feeling richer when a gain comes with respect than when it comes alone."
    },
    "fused_line": "You keep money and rank working together, and each gain you make argues quietly for your next step up."
@@ -1582,7 +1582,7 @@ export const DOMAINS_CONTENT = {
   },
   "shang_guan_pei_yin": {
    "readings": {
-    "Career": "Your boldest ideas and your patience for study also feed each other, with every qualification you earn making you braver in public.",
+    "Career": "Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public.",
     "Mind": "You also learn best when you can show what you learn, turning every course you finish into something you can say out loud."
    },
    "fused_line": "Your talent and your training sit so close together that you rarely have to choose between them."
@@ -1662,7 +1662,7 @@ export const DOMAINS_CONTENT = {
   "Social": "Your circle widens and thins with the decades."
  },
  "waiting": {
-  "Wealth": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course.",
+  "Wealth": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course.",
   "Health": "Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time.",
   "Career": "Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time.",
   "Family": "The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others.",

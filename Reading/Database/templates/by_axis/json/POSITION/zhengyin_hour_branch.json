@@ -29,7 +29,7 @@
       "Mind": "You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering."
     },
     "life_chapter": null,
-    "relations": "Later on you are looked after by your children, your old students and the neighbors you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
+    "relations": "Later on you are looked after by your children, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
     "turn_catalyst": "When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money.",
     "turn_friction": "Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours.",
     "shadow_line": "When you let others shelter you too completely, you stop facing the weather and end up protected from life itself.",
@@ -43,7 +43,7 @@
       },
       "Health": {
         "headline": "Your health in later life rests on gentle rhythm.",
-        "recognition": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others carry your pace for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+        "recognition": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
         "lived": "In your Late Chapter your sleep has come more easily, and the care of people close to you has set a gentler pace for your days. Leaning on that support through tired weeks, you have come back from each one sooner than you once did.",
         "ahead": "Through your Late Chapter you keep your body well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout."
       },
@@ -101,6 +101,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter is quietly banked: decades of kindness paying out as shelter, sleep, and company that arrives unbidden. Expect the gentlest old age your line has seen. You built it deposit by deposit. Draw it down without guilt."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Health.recognition": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others carry your pace for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+        "relations": "Later on you are looked after by your children, your old students and the neighbors you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work."
       }
     }
   },
@@ -317,6 +321,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-034 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Carry your pace\" is not an idiom, and \"pace\" repeats in the lived beat below it."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-98 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
     }
   ]
 }

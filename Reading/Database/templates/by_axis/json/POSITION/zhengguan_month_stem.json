@@ -23,7 +23,7 @@
     "reading": "Your record speaks for you, and the answer it gets is responsibility and rank. Because you are seen as correct and dependable, titles come to you in steady order, and they stay. In your circle you are the one made responsible, the person others call when something must be done properly. Your name matters more than your pay in these years, and over time it raises your pay as well.",
     "teaser": "You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary.",
     "domain_readings": {
-      "Career": "At work people see the officer in you, reliable, correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
+      "Career": "At work people see the officer in you, reliable and correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
       "Social": "Your circle makes you the responsible one, the emergency contact for whole departments, the keeper of the calendars, the colleague the grown-ups trust. That is how they show you respect. Accept the role and put a price on it, and keep one hobby with no rules, because even a judge needs a garden."
     },
     "life_chapter": null,
@@ -31,7 +31,7 @@
     "turn_catalyst": "You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think.",
     "turn_friction": "When your rank follows you home, you wear it at the dinner table as if you were still at the office. Leave your title at the door with your shoes.",
     "shadow_line": "When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it.",
-    "health_line": "You carry on with your duties and file your body’s aches and strains under later. Open that file once a season with a professional.",
+    "health_line": "You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional.",
     "domain_climb": {
       "Career": {
         "headline": "Your record earns you rank.",
@@ -41,7 +41,7 @@
       },
       "Social": {
         "headline": "Everyone trusts you with the responsible job.",
-        "recognition": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people trust you on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you.",
+        "recognition": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people find you dependable on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you.",
         "lived": "From your late teens you have been the dependable one in every group, the friend who organised and the colleague who covered. You have given that role weekends and holidays you planned for yourself, and in return it has earned you standing in every circle you belong to.",
         "lived_past": "Between sixteen and your mid-thirties you were the dependable one in every group, the friend who organised and the colleague who covered. You gave that role weekends and holidays you had planned for yourself, and in return it earned you standing in every circle you belonged to."
       }
@@ -73,6 +73,11 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter climbs by record: the prime decades stack titles, references, and a name that opens doors before you knock. Expect promotion by trust rather than campaign. The era rewards your correctness with rank, and rank with more correctness. Schedule some mischief."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Social.recognition": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people trust you on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you.",
+        "domain_readings.Career": "At work people see the officer in you, reliable, correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
+        "health_line": "You carry on with your duties and file your body’s aches and strains under later. Open that file once a season with a professional."
       }
     }
   },
@@ -222,6 +227,24 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-028 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"trust\" is said twice in two lines."
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-087 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence."
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-088 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Aches\" is a pain word."
     }
   ]
 }

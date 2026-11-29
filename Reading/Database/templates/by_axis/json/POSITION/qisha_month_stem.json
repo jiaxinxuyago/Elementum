@@ -21,7 +21,7 @@
     ],
     "defline": "The General stands at your Month Gate, in plain view: at work people see someone who can handle pressure.",
     "reading": "Authority shows on you before you say a word, and you are handed the hard jobs early. Because you meet pressure head on, you rise fastest in work with real stakes, and the crises that break others build your name. The friends you keep are mostly people who went through a hard stretch beside you, and colleagues respect you before they warm to you.",
-    "teaser": "The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack.",
+    "teaser": "The working world reads command on you before you speak. Careers with stakes suit you, and you rise fastest where others crack.",
     "domain_readings": {
       "Career": "You look like the one in charge before you say anything, and you are at your best in high-stakes work like operations, crises and leading under strain. You climb fastest exactly where other people crack. Pick the battles worth your strength and hand the skirmishes to others. Either way, you grow into real authority in your Home Chapter.",
       "Social": "You earn respect from colleagues first and warmth second, in that order, and you build your working circle from proven people. You scare off casual people with your intensity and draw in the serious ones. Keep one irreverent friend on your team, because when you lead you need a court jester you trust."
@@ -36,8 +36,8 @@
       "Career": {
         "headline": "Pressure is where your career is made.",
         "recognition": "You are given the urgent problem, the team in trouble or the deadline that cannot slip. Because you stay steady when others panic, your managers hand you more than your position covers, and the load keeps growing. You are at your calmest when the stakes are highest, and a quiet week makes you restless.",
-        "lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the project rescued. Your promotions have come out of the worst weeks, each one earned by the nerve you showed when a project was close to failing.",
-        "lived_past": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the project rescued. Your promotions came out of the worst weeks, each one earned by the nerve you showed when a project was close to failing."
+        "lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the deal rescued. You have been promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse.",
+        "lived_past": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the deal rescued. You were promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse."
       },
       "Social": {
         "headline": "Your friendships are tested before they are trusted.",
@@ -73,6 +73,11 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter is a campaign: the prime decades hand you pressure and watch you convert it, promotion by crisis, rank by weather survived. Expect your reputation to be forged in the storms others avoided. The era pays commanders, and it is paying you."
+      },
+      "retired_2026-11-29_reaudit": {
+        "teaser": "The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack.",
+        "domain_climb.Career.lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the project rescued. Your promotions have come out of the worst weeks, each one earned by the nerve you showed when a project was close to failing.",
+        "domain_climb.Career.lived_past": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the project rescued. Your promotions came out of the worst weeks, each one earned by the nerve you showed when a project was close to failing."
       }
     }
   },
@@ -221,6 +226,24 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-083 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Rank\" is the Magistrate's word, while the General rises through pressure."
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-024 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Project\" and \"out of\" twice each in one unit. On D145 \"project\" prints four times on the page."
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-024 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Project\" and \"out of\" twice each in one unit. On D145 \"project\" prints four times on the page."
     }
   ]
 }

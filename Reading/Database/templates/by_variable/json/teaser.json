@@ -235,7 +235,7 @@
         "id": "zhengcai_month_branch",
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
-        "value": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs."
+        "value": "You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs."
       },
       {
         "id": "zhengcai_day_branch",
@@ -271,7 +271,7 @@
         "id": "qisha_month_stem",
         "key": "七杀在月干",
         "canonical_name": "The General at the Month Gate",
-        "value": "The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack."
+        "value": "The working world reads command on you before you speak. Careers with stakes suit you, and you rise fastest where others crack."
       },
       {
         "id": "qisha_month_branch",
@@ -331,7 +331,7 @@
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them."
+        "value": "Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them."
       },
       {
         "id": "zhengguan_hour_branch",
@@ -355,7 +355,7 @@
         "id": "pianyin_month_stem",
         "key": "偏印在月干",
         "canonical_name": "The Alchemist at the Month Gate",
-        "value": "You come across at work as the specialist with an odd angle, the diagnostician who reads between lines. Build your career inside your niche instead of climbing a ladder."
+        "value": "You come across at work as the specialist with an odd angle, the one who reads between the lines. Build your career inside your niche instead of climbing a ladder."
       },
       {
         "id": "pianyin_month_branch",
@@ -403,7 +403,7 @@
         "id": "zhengyin_month_branch",
         "key": "正印在月支",
         "canonical_name": "The Sage inside the Month Gate",
-        "value": "In your prime learning lifts you, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well."
+        "value": "In your prime you rise on learning, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well."
       },
       {
         "id": "zhengyin_day_branch",

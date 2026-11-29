@@ -23,8 +23,8 @@
     "reading": "In later life you run your own affairs and turn down help politely, and the people around you notice. Because standing on your own is how you show who you are, children or younger relatives or someone you train learn self-reliance from watching you. You go on learning new skills long after most people stop. You pay for that independence with a distance the young find hard to cross.",
     "teaser": "You grow older on your own terms and make it look easy. Younger people learn your independence by watching, so keep a door open while you stand alone.",
     "domain_readings": {
-      "Growth": "You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use your last decades to finish becoming who you are.",
-      "Family": "In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both after you are gone."
+      "Growth": "You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use those decades to finish becoming who you are.",
+      "Family": "In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both from you."
     },
     "life_chapter": null,
     "relations": "Your children, your juniors and the young people who watch you inherit your independence, and you pass it on by example. You grow closer to them when you let yourself need them now and then. Book that vulnerability like an appointment, because it is the one gift your strength holds back.",
@@ -35,7 +35,7 @@
     "domain_climb": {
       "Growth": {
         "headline": "Your growth runs on your own measure.",
-        "recognition": "You measure yourself against your own last attempt, never against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
+        "recognition": "You measure yourself against your own last attempt now, not against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
         "lived": "In your Late Chapter you have taken on each new thing alone, without a class or a coach to keep you at it. You have become more fully your own person than at any age before, and less willing to be judged by anyone else.",
         "ahead": "Once your Late Chapter opens, you let go of the opinions that once steered you and make every choice that matters on your own. You grow more independent with each decade, quick to change course without asking anyone first."
       },
@@ -86,6 +86,11 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter keeps its own keys: the last decades run on self-command, health self-managed, affairs self-kept, dignity non-negotiable. Expect to be the oldest capable person at every table and quietly proud of it. Plan the interdependence early, because your default plans none."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Growth.recognition": "You measure yourself against your own last attempt, never against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
+        "domain_readings.Family": "In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both after you are gone.",
+        "domain_readings.Growth": "You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use your last decades to finish becoming who you are."
       }
     }
   },
@@ -265,6 +270,24 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/out-item9.json",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"), item 9: the teaser shared a five-word run with the seat's defline or reading and carried a forecast; rewritten under the humanized rules (H1 A, H2 A)"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-28 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Twin decade on the same page says \"You measured yourself against your peers\"."
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-67 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A death reference, which Q11 bars."
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-68 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A mortality frame on a growth line."
     }
   ]
 }

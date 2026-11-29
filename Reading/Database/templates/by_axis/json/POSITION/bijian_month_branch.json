@@ -31,13 +31,13 @@
     "turn_catalyst": "You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month.",
     "turn_friction": "You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair.",
     "shadow_line": "You let self-reliance turn your prime into a fortress, stacking up wins behind walls you invite no one past.",
-    "health_line": "You run hot and quiet at work, pushing on until your body stops. Schedule rest as a task, because your body will not ask for it.",
+    "health_line": "You run hot and quiet at work, and you push on until your body forces a pause. Schedule rest as a task, because your body will not ask for it.",
     "domain_climb": {
       "Career": {
         "headline": "You work best when the whole job is yours.",
-        "recognition": "You take a task from start to finish and want your name on the result. Because your sense of worth comes from your own output, you lose energy fast in any job where freedom exists only on paper. Your output rises with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would.",
-        "lived": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that carries your name alone, made in the jobs that gave you a free hand.",
-        "lived_past": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You came out of those years with a body of work under your name alone, made in the jobs that gave you a free hand."
+        "recognition": "You take a task from start to finish and want your name on the result. Because your sense of worth comes from your own output, you lose energy fast in any job where freedom exists only on paper. You speed up with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would.",
+        "lived": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that is yours alone, made in the jobs that gave you a free hand.",
+        "lived_past": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You left those years with a body of work that is yours alone, made in the jobs that gave you a free hand."
       },
       "Growth": {
         "headline": "Your skills are yours, and nobody can take them.",
@@ -70,6 +70,12 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter runs on your own fuel: the prime decades reward every skill you own outright and tax every dependency. Expect the pattern to sharpen through your thirties, autonomy paying, waiting costing. Build the engine early and service it always. The era belongs to the self-propelled."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Career.recognition": "You take a task from start to finish and want your name on the result. Because your sense of worth comes from your own output, you lose energy fast in any job where freedom exists only on paper. Your output rises with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would.",
+        "health_line": "You run hot and quiet at work, pushing on until your body stops. Schedule rest as a task, because your body will not ask for it.",
+        "domain_climb.Career.lived": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that carries your name alone, made in the jobs that gave you a free hand.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You came out of those years with a body of work under your name alone, made in the jobs that gave you a free hand."
       }
     }
   },
@@ -206,6 +212,30 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-023 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Output\" twice in adjacent sentences, and the close's subject is not the reader."
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-055 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Until your body stops\" pictures a collapse, which is not a wellness word."
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-036 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Name\" already sits in the recognition above it (\"want your name on the result\"). The lived_past also closes on the DC-003 frame."
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-036 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Name\" already sits in the recognition above it (\"want your name on the result\"). The lived_past also closes on the DC-003 frame."
     }
   ]
 }

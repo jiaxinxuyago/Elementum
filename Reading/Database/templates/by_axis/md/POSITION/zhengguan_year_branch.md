@@ -30,12 +30,12 @@
 | `domain_readings.Growth` | You grow within clear frameworks, finishing your courses and earning your ranks, and you have kept raising the standards you took in young. You climb frameworks the way a vine climbs a trellis. Choose ones worth your discipline and check them regularly, because your effort deserves a framework that deserves it back. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | Your parents set the standards that shaped you at home, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Keep their values and retire the guilt, because order you hold out of love ages into dignity. |
-| `turn_catalyst` | You have discipline to spare and no chosen framework, so it sits idle. Enroll in one worthy program this year, because your discipline wants a ladder. |
+| `turn_catalyst` | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |
 | `turn_friction` | If you audit yourself all day, you keep filing reports on your own conduct until you are exhausted. Approve of yourself once a day, without asking for evidence. |
 | `shadow_line` | When your conscience gets too strict, you become your own warden and police your correctness from inside a cell of your own making. |
 | `health_line` | You settle into routine gladly and quietly rebel against chaos, and irregular days drain you faster than hard work does. Keep the schedule and it keeps you. |
 | `domain_climb.Family.headline` | Your family's rules still live in you. |
-| `domain_climb.Family.recognition` | The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. Your bond with your family is strong and dutiful, with a pull you feel wherever you live. |
+| `domain_climb.Family.recognition` | The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. You hold a strong and dutiful bond with your family, and its pull reaches you wherever you live. |
 | `domain_climb.Family.lived` | You knew the rules of your first home without being told, and you rarely needed correcting. You came into your teens holding yourself to an older relative's standards as strictly as if they were your own. |
 | `domain_climb.Growth.headline` | You grow best where the rules are clear. |
 | `domain_climb.Growth.recognition` | You grow by finishing what you start, the course completed and the level passed and the standard met. Because order is where you first felt secure, you do well wherever the steps are clear and lose heart when they are not. You climb steadily, further in the end than people who started faster. |
@@ -64,3 +64,5 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the reports never stop filing: self-audited into exhaustion. Approve yourself once daily, without evidence. |
 | `retired_2026-11-29_humanized.domain_climb.Growth.headline` | You grow best inside a clear structure. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter internalized the frame: discipline absorbed so young it feels like temperament. Those years installed a conscience that files reports and a spine that never slouches. Expect structure to remain your native climate. Renovate it whenever it stops fitting. |
+| `retired_2026-11-29_reaudit.domain_climb.Family.recognition` | The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. Your bond with your family is strong and dutiful, with a pull you feel wherever you live. |
+| `retired_2026-11-29_reaudit.turn_catalyst` | You have discipline to spare and no chosen framework, so it sits idle. Enroll in one worthy program this year, because your discipline wants a ladder. |

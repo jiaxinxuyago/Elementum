@@ -27,11 +27,11 @@
       "Social": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. Let two or three of them all the way in. You keep your crowd small on purpose, and it holds when you choose well."
     },
     "life_chapter": null,
-    "relations": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you, sharpen you and now and then send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life.",
+    "relations": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you and sharpen you, and when money is shared they send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life.",
     "turn_catalyst": "When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot.",
     "turn_friction": "At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose.",
     "shadow_line": "If you measure yourself against your equals too hard, you turn each one into a rival and every meeting into a quiet arm-wrestle.",
-    "health_line": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the checkups it will not ask for.",
+    "health_line": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the check-ups it will not ask for.",
     "domain_climb": {
       "Career": {
         "headline": "You do your best work as nobody's junior.",
@@ -41,7 +41,7 @@
       },
       "Social": {
         "headline": "Your friends are your equals, or they drift.",
-        "recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you drift from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
+        "recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you pull away from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
         "lived": "Since your late teens your closest friends have been people at your own stage, classmates and colleagues who grew up beside you like siblings. You have learned among them to settle your own trouble first and to mention it once it is solved.",
         "lived_past": "Through your Rising Chapter your closest friends were people at your own stage, classmates and colleagues who grew up beside you like siblings. Among them you learned to settle your own trouble first and to mention it once it was solved."
       }
@@ -67,6 +67,11 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter is the proving decades: from your late teens through your thirties, life keeps handing you solo assignments, and each one carried alone becomes reputation. The era rewards independence and punishes waiting for rescue. Build the name early. It compounds."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Social.recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you drift from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
+        "relations": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you, sharpen you and now and then send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life.",
+        "health_line": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the checkups it will not ask for."
       }
     }
   },
@@ -204,6 +209,24 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-026 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"drift\" is said twice in two lines."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-053 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Now and then\" hedges a claim the way \"sometimes\" does."
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-054 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling is \"check-ups\"."
     }
   ]
 }

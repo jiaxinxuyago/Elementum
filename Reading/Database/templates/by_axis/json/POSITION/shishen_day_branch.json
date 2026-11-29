@@ -31,7 +31,7 @@
     "life_chapter": null,
     "relations": "You do best with a gentle partner, someone who makes ordinary days delicious and accepts your care without auditing it. If children come, they will remember your kitchen. Feed your marriage first, though, since your table works best with two hosts.",
     "turn_catalyst": "When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too.",
-    "turn_friction": "When comfort takes over your home, you heap on sweetness and ease until life there feels cozy but not quite alive. Add one shared challenge to the household diet.",
+    "turn_friction": "When comfort takes over your home, you heap on sweetness and ease until life there feels cosy but not quite alive. Add one shared challenge to the household diet.",
     "shadow_line": "You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry.",
     "health_line": "You take in the mood at home along with the food, and tension there hits your appetite first. Keep mealtimes peaceful and your portions honest.",
     "domain_climb": {
@@ -47,7 +47,7 @@
         "recognition": "Your home is where your family ends up, for meals and holidays and the nights someone needs a bed. Because a full house makes you feel settled, you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end.",
         "lived": "The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent.",
         "ahead": "Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals.",
-        "lived_past": "In your late thirties and forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
+        "lived_past": "From your mid-thirties through your forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
       },
       "Health": {
         "headline": "Your body stays well on good food and rest.",
@@ -95,6 +95,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your home chapter is the sweet one: the adult decades center on a household that feeds everyone who enters, you included. Expect marriage to soften you, home to anchor you, and comfort to be the era’s real project. Build the nest thoroughly. Everything else roosts in it."
+      },
+      "retired_2026-11-29_reaudit": {
+        "turn_friction": "When comfort takes over your home, you heap on sweetness and ease until life there feels cozy but not quite alive. Add one shared challenge to the household diet.",
+        "domain_climb.Family.lived_past": "In your late thirties and forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
       }
     }
   },
@@ -300,6 +304,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-74 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
+    },
+    {
+      "field": "domain_climb.Family.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-41 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Home Chapter opens at 35, as its label and the same seats' ahead beats say."
     }
   ]
 }

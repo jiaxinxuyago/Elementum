@@ -20,7 +20,7 @@
       "Mind"
     ],
     "defline": "The Virtuoso stands at your Year Gate, in plain view: you were known early as the bright child who answered back.",
-    "reading": "In class you spotted the flaw in a lesson and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work.",
+    "reading": "In class you spotted the flaws in lessons and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work.",
     "teaser": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage.",
     "domain_readings": {
       "Social": "You arrived brightly at every gathering as a child and people remembered you, the quick one with the sharp tongue that adults quoted. Around you, people still split into the delighted and the offended, and both camps stay full. Spend your time on the delighted, since they were your real audience from the start.",
@@ -36,7 +36,7 @@
       "Social": {
         "headline": "People quote you after one meeting.",
         "recognition": "You get noticed in any group, for a quick remark or an opinion nobody else would voice. Because being seen as bright has been part of you since childhood, you feel flat in company that only wants small talk. You keep the friends who enjoy your sharpness for years and lose interest in the ones who only tolerate it.",
-        "lived": "When you were a child, your remarks were the ones other people repeated, at home and in class. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you."
+        "lived": "When you were a child, your remarks were the ones other people repeated, at home and at school. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you."
       },
       "Mind": {
         "headline": "Your mind gets there first and gets bored first.",
@@ -75,6 +75,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter sparkled and chafed: brilliance noticed young, authority questioned younger. The friction of those years was voltage finding a circuit. Expect your luck to improve every year you choose your own stage, and it started improving the day you left the assigned one."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Social.lived": "When you were a child, your remarks were the ones other people repeated, at home and in class. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you.",
+        "reading": "In class you spotted the flaw in a lesson and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work."
       }
     }
   },
@@ -218,6 +222,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Social.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-024 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"in class\" appears twice in two consecutive beats."
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-063 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A single scene where Q9 asks for a definite pattern."
     }
   ]
 }

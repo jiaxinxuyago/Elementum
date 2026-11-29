@@ -27,7 +27,7 @@
       "Growth": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. Choose your teachers on purpose, because you grow fastest once you let someone work alongside you."
     },
     "life_chapter": null,
-    "relations": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honoring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
+    "relations": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
     "turn_catalyst": "Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you.",
     "turn_friction": "You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in.",
     "shadow_line": "When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help.",
@@ -36,11 +36,11 @@
       "Family": {
         "headline": "You meet your family as an equal.",
         "recognition": "You stand level with your relatives, present and practical and never fussy. Because closeness in your first years came from standing side by side, you show tenderness late and mostly through what you do. You turn up to fix a family problem before anyone asks, saying little about what you feel.",
-        "lived": "In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. Long before fifteen you settled your own quarrels, and the adults were the last to hear of them."
+        "lived": "In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. As a child you settled your own quarrels, and the adults were the last to hear of them."
       },
       "Growth": {
         "headline": "You grow from trusting yourself first.",
-        "recognition": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let that close.",
+        "recognition": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let in.",
         "lived": "From your first years you taught yourself what the adults around you had not shown you, and you kept quiet about how hard it was. You came into your teens with a stubborn way of learning, on your own terms and at your own pace."
       }
     },
@@ -71,6 +71,11 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter built the keel: somewhere before the world was watching, you learned to hold your own, and it set the hull for everything after. The strengths of those hidden years surface all your life as steadiness others cannot explain. Expect to be the calm one in every storm."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.lived": "In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. Long before fifteen you settled your own quarrels, and the adults were the last to hear of them.",
+        "domain_climb.Growth.recognition": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let that close.",
+        "relations": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honoring it keeps you whole. Reach back to them now and then, because the support runs both ways."
       }
     }
   },
@@ -201,6 +206,24 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-42 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): It puts an age in the text, where ages belong in the labels and DOM-P1 removed the age hooks."
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-33 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"That close\" points at nothing."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-052 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
     }
   ]
 }

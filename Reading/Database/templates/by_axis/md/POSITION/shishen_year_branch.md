@@ -39,7 +39,7 @@
 | `domain_climb.Family.lived` | In your first home an older relative made comfort a daily thing, giving food and warmth before anyone thought to ask. You still judge a home by how it feels to walk into, a measure those first years set in you for good. |
 | `domain_climb.Health.headline` | Your body trusts food and rest to put it right. |
 | `domain_climb.Health.recognition` | You trust your body to fix itself with a good meal and a long sleep, and for most of your life it has. Because comfort is how you recover, you reach for it under stress, and you turn the extra helping or the lost weekend into a habit before you notice. Your body asks you for rhythm more than for effort. |
-| `domain_climb.Health.lived` | You were a child who recovered quickly, from colds and falls and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you. |
+| `domain_climb.Health.lived` | You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -59,3 +59,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, ease becomes indulgence here: comfort eaten past nourishment. Keep the feasts, add the fasts. |
 | `retired_2026-11-29_unshown.life_chapter` | The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since. |
+| `retired_2026-11-29_reaudit.domain_climb.Health.lived` | You were a child who recovered quickly, from colds and falls and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you. |

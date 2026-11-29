@@ -47,7 +47,7 @@
 | `domain_unruled_headline.Mind` | Your thinking changes character with each decade. |
 | `domain_unruled_headline.Growth` | Your growth keeps the pace of each decade. |
 | `domain_unruled_headline.Social` | Your circle widens and thins with the decades. |
-| `domain_waiting.Wealth` | The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course. |
+| `domain_waiting.Wealth` | The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course. |
 | `domain_waiting.Health` | Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time. |
 | `domain_waiting.Career` | Your career waits on a character who arrives later in life, and until then each decade sets its course. You take the work in front of you as it comes, building a direction one stretch of years at a time. |
 | `domain_waiting.Family` | The character that shapes your family arrives in a later chapter, and for now each decade sets how you belong. You show up for your family in the ways each stretch of years allows, closer in some and freer in others. |
@@ -118,3 +118,4 @@
 | `retired_2026-11-29_dom_p2.domain_gaps.Mind.hour` | From your late forties, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention. |
 | `retired_2026-11-29_dom_p2.domain_gaps.Growth.hour` | From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns. |
 | `retired_2026-11-29_humanized.domain_gaps.Family.day` | From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns. |
+| `retired_2026-11-29_reaudit.domain_waiting.Wealth` | The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course. |

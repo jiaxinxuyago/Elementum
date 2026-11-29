@@ -156,6 +156,10 @@
         "decade_lines.Career.helping.lived": "Steady work rewarded you in those years, and your record stayed clean. You became known as the person who delivers on time, and the reputation followed you into later work.",
         "decade_lines.Career.heavy.lived": "Safety kept you in one place too long during those years, and your duties grew faster than your reward. You carried the extra load reliably, and it earned you a trust that later work paid for.",
         "decade_lines.Career.heavy.ahead": "Routine tightens around your work in these years, and caution keeps you from moves that would pay more. Your reliability earns you respect, and you find a better fit once someone else sees what you are worth."
+      },
+      "retired_2026-11-29_reaudit": {
+        "decade_lines.Family.helping.lived": "You saw to chores, bills and repairs, and the household ran smoothly because of it. Your steadiness became something the family counted on.",
+        "decade_lines.Wealth.heavy.lived": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security careful habit built, though your pleasure shrank as your savings grew."
       }
     },
     "ruling_domains": [
@@ -170,14 +174,14 @@
           "lived": "Careful earning paid off, and you saved steadily from regular work. You built something solid without gambles or shortcuts, trusting your own counting more than any tip."
         },
         "heavy": {
-          "lived": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security careful habit built, though your pleasure shrank as your savings grew.",
+          "lived": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew.",
           "ahead": "Caution about money tightens, and spending on yourself feels wrong even when you can afford it. Each time you check, you find more put by than you thought and relax a little."
         }
       },
       "Family": {
         "helping": {
           "ahead": "Family life settles around the order you keep, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it.",
-          "lived": "You saw to chores, bills and repairs, and the household ran smoothly because of it. Your steadiness became something the family counted on."
+          "lived": "You saw to chores, bills and repairs, and the household ran smoothly because of it. You became the steady one the family counted on."
         },
         "heavy": {
           "lived": "Careful keeping outweighed pleasure at home, and you noticed every purchase anyone made. You kept the household secure if a little tense, carried by the relatives who thanked you plainly.",
@@ -365,6 +369,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
       "replaced": "see __ore.retired_2026-11-29_fw3"
+    },
+    {
+      "field": "decade_lines.Family.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-29 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The last sentence's subject is not the reader."
+    },
+    {
+      "field": "decade_lines.Wealth.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DB-033 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A missing determiner and number: \"careful habit built\" reads as a noun phrase."
     }
   ],
   "__ore": {

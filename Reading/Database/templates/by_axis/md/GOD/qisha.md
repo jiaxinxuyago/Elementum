@@ -38,9 +38,9 @@
 | `decade_lines.Career.heavy.ahead` | Demands pile up in your work faster than you can meet them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go. |
 | `decade_lines.Growth.helping.ahead` | You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back. |
 | `decade_lines.Growth.helping.lived` | Challenges shaped you, and each hard test you passed raised the bar for the next. Facing pressure head on, you built a courage that has stayed with you. |
-| `decade_lines.Growth.heavy.lived` | The tests outran the lessons, with one hard stretch after another. On sheer refusal to stop, you kept going and came out tougher and more tired than you expected. |
+| `decade_lines.Growth.heavy.lived` | The tests outran the lessons, with one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected. |
 | `decade_lines.Growth.heavy.ahead` | Setbacks arrive without warning, and you are pushed before you feel ready. You get through on the discipline you already have, coming out tougher in ways that show later. |
-| `decade_lines.Health.helping.ahead` | You carry more pressure, and for once it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
+| `decade_lines.Health.helping.ahead` | You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
 | `decade_lines.Health.helping.lived` | Your body answered strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them. |
 | `decade_lines.Health.heavy.lived` | Strain gathered in your body, and you ran on less rest than you needed. You pushed through on nerve, and learned in the end that stopping takes courage too. |
 | `decade_lines.Health.heavy.ahead` | Pressure costs you sleep and energy, and short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts. |
@@ -106,3 +106,5 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Health.helping.lived` | Your body answered strain well in those years, and hard training or hard work made you stronger. You had energy for demanding days, and you recovered fast between them. |
 | `retired_2026-11-14_rulings_round.decade_lines.Health.heavy.lived` | Strain gathered in your body during those years, and it showed first in your sleep. You pushed through on nerve, and you got through because a few people made you stop. |
 | `retired_2026-11-14_rulings_round.decade_lines.Health.heavy.ahead` | Pressure costs you sleep and energy through these years, and short nights add up faster than you notice. What carries you is rest and slow meals given their place in the week, and you recover fast once the pressure lifts. |
+| `retired_2026-11-29_reaudit.decade_lines.Health.helping.ahead` | You carry more pressure, and for once it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
+| `retired_2026-11-29_reaudit.decade_lines.Growth.heavy.lived` | The tests outran the lessons, with one hard stretch after another. On sheer refusal to stop, you kept going and came out tougher and more tired than you expected. |

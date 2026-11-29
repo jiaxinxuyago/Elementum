@@ -30,7 +30,7 @@
 | `domain_readings.Mind` | You refuse the rocking chair and keep speaking up, putting things right and dazzling people to the end. That keeps you young more reliably than any routine. Give your mind projects and arguments worth having. If you starve a mind like yours of work, it makes trouble instead of resting. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | You trained your children and students to argue like you, and they turn it on you, which was the point. Let yourself enjoy losing to them now and then. Each loss is the diploma you were handing out all along. |
-| `turn_catalyst` | If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age. |
+| `turn_catalyst` | If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age. |
 | `turn_friction` | When correcting gets ahead of connecting, you edit your family more than you embrace them. Give the hug first and save your revisions for later. |
 | `shadow_line` | If your wit runs unchecked, you keep people at a distance with it and end up delivering brilliant commentary to empty chairs. |
 | `health_line` | You run warm into your Late Chapter on the fire of an engaged mind. Protect the sleep that fire forgets to want, and it burns steadily. |
@@ -76,3 +76,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the workshop dims early: wit intact, output shelved. Start the late project now. The root feeds on making, at every age. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the correcting outpaces the connecting: family edited more than embraced. Hug first, revise later. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter never stops making: the root of your last decades is expression that refuses retirement, projects multiplying, opinions sharpening pleasantly. Expect your old age to be your most honest era and, genuinely, your funniest. The house lights stay on late here. |
+| `retired_2026-11-29_reaudit.turn_catalyst` | If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age. |

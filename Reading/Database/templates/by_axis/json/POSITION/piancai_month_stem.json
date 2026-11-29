@@ -50,7 +50,7 @@
       "Social": {
         "headline": "You know someone for every need.",
         "recognition": "You collect contacts the way other people collect friends, and you love introducing people who will get on. Because your network brings you work and money, the useful friendships and the warm ones get mixed together. You give a real friend the same quick hour you give a contact, and the difference is the last thing you notice.",
-        "lived": "Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life.",
+        "lived": "Many of your friendships since your late teens have begun far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life.",
         "lived_past": "From sixteen to your mid-thirties many of your friendships began far from home, over a deal or a trip or a shared plan. You kept a friend in each of the worlds you passed through, and a few of them became close for life."
       }
     },
@@ -86,6 +86,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter hunts: the prime decades run on openings spotted and seized, money in surges, reputation as the one who knows first. Expect timing to be your edge and drift to be your tax. Harvest discipline turns this era’s stories into this era’s estate."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Social.lived": "Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life."
       }
     }
   },
@@ -273,6 +276,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/out-item9.json",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"), item 9: the teaser shared a five-word run with the seat's defline or reading and carried a forecast; rewritten under the humanized rules (H1 A, H2 A)"
+    },
+    {
+      "field": "domain_climb.Social.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-018 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"since\" needs the present perfect, which the second sentence already uses."
     }
   ]
 }

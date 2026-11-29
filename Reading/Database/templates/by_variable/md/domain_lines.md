@@ -17,7 +17,7 @@
 
 | Field | Value |
 |---|---|
-| `Career` | Your boldest ideas and your patience for study also feed each other, with every qualification you earn making you braver in public. |
+| `Career` | Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public. |
 | `Mind` | You also learn best when you can show what you learn, turning every course you finish into something you can say out loud. |
 
 ### The Alchemist starves the Artisan · 枭神夺食
@@ -59,7 +59,7 @@
 
 | Field | Value |
 |---|---|
-| `Career` | Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you. |
+| `Career` | Underneath, you turn each result into standing, and the title it earns you arrives before you think to claim it. |
 | `Wealth` | You also turn money into position, feeling richer when a gain comes with respect than when it comes alone. |
 
 ### Rank shelters the scholar · 官印相生

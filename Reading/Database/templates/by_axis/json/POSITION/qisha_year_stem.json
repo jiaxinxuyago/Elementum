@@ -24,19 +24,19 @@
     "teaser": "People watched you carry real pressure from the start, and it forged you early. Authority found you young and still tests you, so plan for it.",
     "domain_readings": {
       "Social": "You sort the people in your life by respect, and they either match your intensity or orbit around it, and both suit you. You walked into each group as a force and learned diplomacy later, if you learned it at all. Keep two peers who push back, because without friction you forget how heavy your authority is.",
-      "Career": "You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armor for, since you wear it either way."
+      "Career": "You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armour for, since you wear it either way."
     },
     "life_chapter": null,
-    "relations": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and, in their own way, shaped you most. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was.",
+    "relations": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was.",
     "turn_catalyst": "When you have earned authority but dodge the arenas that need it, you leave your command idle. Take the demanding role this season and use your early training.",
-    "turn_friction": "When your armor stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose.",
+    "turn_friction": "When your armour stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose.",
     "shadow_line": "When you demand respect above all, you make it the only currency you deal in and price warmth out of every exchange.",
     "health_line": "You were trained by pressure early, and your body still wears that tension loyally, like an old uniform. Take it off with real exercise, then real rest.",
     "domain_climb": {
       "Social": {
         "headline": "People respect you first and like you second.",
-        "recognition": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because respect is what you learned to earn first, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
-        "lived": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. Your friends by your teens were either as tough as you or kept at a distance, and you learned diplomacy slowly."
+        "recognition": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because being taken seriously is what you learned to earn early, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
+        "lived": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. By your teens your friends were as tough as you, everyone else stayed at a distance, and you learned diplomacy slowly."
       },
       "Career": {
         "headline": "Authority keeps finding you, and the hard tests with it.",
@@ -75,6 +75,13 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter carried visible weight: a demanding house, a hard start, a name that needed defending, and everyone could see you carrying it. The carrying built you in public. Expect tests to keep arriving early in every new arena, and promotions to follow them."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Social.lived": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. Your friends by your teens were either as tough as you or kept at a distance, and you learned diplomacy slowly.",
+        "domain_climb.Social.recognition": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because respect is what you learned to earn first, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
+        "domain_readings.Career": "You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armor for, since you wear it either way.",
+        "turn_friction": "When your armor stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose.",
+        "relations": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and, in their own way, shaped you most. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was."
       }
     }
   },
@@ -218,6 +225,36 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Social.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-019 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Friends who are kept at a distance are not friends, so the line contradicts itself."
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-029 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"respect … first\" is said twice in two lines."
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-078 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling is \"armour\"."
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-079 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling is \"armour\"."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-080 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence."
     }
   ]
 }

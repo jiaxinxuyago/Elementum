@@ -32,7 +32,7 @@
 | `life_chapter` | *(unauthored)* |
 | `relations` | You do best with a gentle partner, someone who makes ordinary days delicious and accepts your care without auditing it. If children come, they will remember your kitchen. Feed your marriage first, though, since your table works best with two hosts. |
 | `turn_catalyst` | When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too. |
-| `turn_friction` | When comfort takes over your home, you heap on sweetness and ease until life there feels cozy but not quite alive. Add one shared challenge to the household diet. |
+| `turn_friction` | When comfort takes over your home, you heap on sweetness and ease until life there feels cosy but not quite alive. Add one shared challenge to the household diet. |
 | `shadow_line` | You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry. |
 | `health_line` | You take in the mood at home along with the food, and tension there hits your appetite first. Keep mealtimes peaceful and your portions honest. |
 | `domain_climb.Love.headline` | You show love by making life easy. |
@@ -44,7 +44,7 @@
 | `domain_climb.Family.recognition` | Your home is where your family ends up, for meals and holidays and the nights someone needs a bed. Because a full house makes you feel settled, you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end. |
 | `domain_climb.Family.lived` | The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent. |
 | `domain_climb.Family.ahead` | Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals. |
-| `domain_climb.Family.lived_past` | In your late thirties and forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent. |
+| `domain_climb.Family.lived_past` | From your mid-thirties through your forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent. |
 | `domain_climb.Health.headline` | Your body stays well on good food and rest. |
 | `domain_climb.Health.recognition` | Your health runs on appetite and ease, and you are at your best in the seasons when meals at home are long and evenings are slow. Because pleasure is how your body recovers, a tense month with a partner shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night. |
 | `domain_climb.Health.lived` | So far your energy has risen in the years your household ate well together and dipped in the years everyone ate on the run. You have come back to yourself each time through a slow week of home cooking and rest. |
@@ -81,3 +81,5 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the hearth burns low: care given on schedule, warmth running on reserve. Let someone cook for you this week. Receiving is also hosting. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, comfort overfills: sweetness past nourishment, ease past aliveness. Add one shared challenge to the household diet. |
 | `retired_2026-11-29_unshown.life_chapter` | Your home chapter is the sweet one: the adult decades center on a household that feeds everyone who enters, you included. Expect marriage to soften you, home to anchor you, and comfort to be the era’s real project. Build the nest thoroughly. Everything else roosts in it. |
+| `retired_2026-11-29_reaudit.turn_friction` | When comfort takes over your home, you heap on sweetness and ease until life there feels cozy but not quite alive. Add one shared challenge to the household diet. |
+| `retired_2026-11-29_reaudit.domain_climb.Family.lived_past` | In your late thirties and forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent. |

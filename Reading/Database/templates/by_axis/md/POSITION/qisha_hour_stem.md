@@ -31,10 +31,10 @@
 | `domain_readings.Family` | You pass your standards down to your children, and they wince at the way you deliver them. Your family feels your protection more than your softness, and leans on both. Give your orders more gently and you win twice the loyalty. Praise them before you correct them each time, because they have measured themselves against you for decades. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | You shape your children and the juniors you train with your standards, and your delivery leaves its mark on them. They carry your words to their own teams. Give them one tender word for every ten instructions, because that ratio is what they remember. |
-| `turn_catalyst` | When you decline the service your authority is ready for, you leave your watch unmanned. Answer the next call, since these years honor the people who still answer. |
+| `turn_catalyst` | When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer. |
 | `turn_friction` | Once the battles are over, you keep giving orders and run your home like a garrison. Drop one house rule every season. |
 | `shadow_line` | When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them. |
-| `health_line` | Your strength in later life is real, and you hoard tension in your body as well. Take your armor off every night, with a small ritual if that helps. |
+| `health_line` | Your strength in later life is real, and you hoard tension in your body as well. Take your armour off every night, with a small ritual if that helps. |
 | `domain_climb.Career.headline` | You come alive when the work gets hard. |
 | `domain_climb.Career.recognition` | You are the one handed the crisis and the deadline nobody else will carry. Because pressure is where you feel useful, you take on the hard jobs other people step away from. What you find hardest is a calendar with nothing urgent in it, which you fill fast. |
 | `domain_climb.Career.lived` | In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the project already failing. You came out of each one with more nerve than you took in, and with a name as the person to call. |
@@ -91,3 +91,5 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the watch goes unmanned: authority ready, service declined. Answer the next call. The chapter honors those still answering. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, command outlives its wars: household run like a garrison. Decommission one rule per season. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter keeps the watch: the last decades carry authority that refuses to retire, and the young both fear and follow you. Expect to be consulted in every crisis until the end. Plan the softening deliberately. Late warmth from a commander lands like knighthood. |
+| `retired_2026-11-29_reaudit.health_line` | Your strength in later life is real, and you hoard tension in your body as well. Take your armor off every night, with a small ritual if that helps. |
+| `retired_2026-11-29_reaudit.turn_catalyst` | When you decline the service your authority is ready for, you leave your watch unmanned. Answer the next call, since these years honor the people who still answer. |

@@ -24,7 +24,7 @@
     "teaser": "You fall for bold ones, partners with fire and opinions. Home will never be dull, and it stays happy when the money keeps separate lanes.",
     "domain_readings": {
       "Love": "You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win.",
-      "Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
+      "Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it costs you. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
     },
     "life_chapter": null,
     "relations": "Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. The two of you also answer to in-laws and friends with claims of their own. Give the household one treasurer at a time, and take turns in the job.",
@@ -81,6 +81,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your home chapter is a lively one: the adult decades build a household with weather in it, passion, debate, shared bets, real warmth. Expect the era to test ownership more than affection. The couples version of you thrives on declared terms and honest fire. Arrange both."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_readings.Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
       }
     }
   },
@@ -249,6 +252,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-70 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A pain word."
     }
   ]
 }

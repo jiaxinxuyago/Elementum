@@ -44,7 +44,7 @@
       "Mind": {
         "headline": "Knowledge becomes second nature to you.",
         "recognition": "You learn by steady absorption, and what you study becomes part of how you think without effort. Because the learning feels natural to you, you forget how much of it you have, and others notice before you do. You underrate your own knowledge more than anyone around you does.",
-        "lived": "From your late teens you took in courses, books and advice from people who knew more, and kept nearly all of it. Over those years you learned fastest from the ones who trusted you early, and what they taught has become the base you build on.",
+        "lived": "From your late teens you have taken in courses, books and advice from people who knew more, and kept nearly all of it. In that time you have learned fastest from the ones who trusted you early, and what they taught has become the base you build on.",
         "lived_past": "From sixteen to your mid-thirties you took in courses, books and advice from people who knew more, and kept nearly all of it. You learned fastest from the ones who trusted you early, and what they taught became the base you built on."
       },
       "Social": {
@@ -82,6 +82,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter earns its reputation reading: the prime decades convert study into standing, references into rank, calm into authority. Expect elders to sponsor you and juniors to consult you, often in the same season. The era trusts you early. Deserve it on schedule."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Mind.lived": "From your late teens you took in courses, books and advice from people who knew more, and kept nearly all of it. Over those years you learned fastest from the ones who trusted you early, and what they taught has become the base you build on."
       }
     }
   },
@@ -250,6 +253,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Mind.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-16 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A \"now\" beat is in the simple past, and \"those years\" pushes an open span into the past."
     }
   ]
 }

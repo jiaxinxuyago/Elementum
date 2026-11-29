@@ -246,7 +246,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const missing = profile.filter((g) => g.state === 'absent').map((g) => {
     const decs = luck.filter((l) => l.god === g.god && l.startAge <= DEC_MAX);
     const nowOrNext = decs.find((l) => l.endAge >= age);
-    const tag = [hu ? `not in your three known pillars · your Hour Gate could hold it` : `no ${persona(g.god)}`, seasonGods.has(g.god) ? 'your season asks for it too' : null,
+    const tag = [hu ? `not in your three known gates · your Hour Gate could hold it` : `no ${persona(g.god)}`, seasonGods.has(g.god) ? 'your season asks for it too' : null,
       nowOrNext ? (nowOrNext.startAge <= age ? `it comes with your decade now, ${nowOrNext.startYear} to ${nowOrNext.endYear}` : `it arrives with your decade ${nowOrNext.startYear} to ${nowOrNext.endYear}`) : decs.length ? `your ${persona(g.god)} decade ${decs[decs.length - 1].startYear} to ${decs[decs.length - 1].endYear} is lived` : 'no decade of yours brings it'].filter(Boolean).join(' · ');
     const openKey = `GOD ${GOD_ID[g.god]} · missing.open`;
     return { god: g.god, label: tag, ...(hu && UNITS[openKey] ? unit(openKey, '') : unit(`GOD ${GOD_ID[g.god]} · missing`, `No ${persona(g.god)} sits in your chart, and its ${GLOSS[g.god]} reaches you only from outside.`)) };

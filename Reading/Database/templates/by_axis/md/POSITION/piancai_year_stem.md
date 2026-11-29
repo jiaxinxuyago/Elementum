@@ -31,11 +31,11 @@
 | `life_chapter` | *(unauthored)* |
 | `relations` | You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately. |
 | `turn_catalyst` | When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move. |
-| `turn_friction` | When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
+| `turn_friction` | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
 | `shadow_line` | When your generosity turns into a show, being seen to give becomes the reason you give. |
 | `health_line` | You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order. |
 | `domain_climb.Wealth.headline` | For you, money is for moving toward the next opening. |
-| `domain_climb.Wealth.recognition` | You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a store apart from your generosity, and a windfall rarely stays long enough to start one. |
+| `domain_climb.Wealth.recognition` | You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a nest egg apart from your generosity, and a windfall rarely stays long enough to start one. |
 | `domain_climb.Wealth.lived` | Growing up you saw money come into your first home through side doors and leave again on visitors and new plans. By your teens you had a quick eye for a chance, and saving was something you had to teach yourself. |
 | `domain_climb.Family.headline` | Generosity runs in your family, price and all. |
 | `domain_climb.Family.recognition` | You give freely in your family, the treat paid for and the loan made without terms. Because giving is how you feel close to people, you find it hard to refuse anyone near you. You widen the circle you give to past what you can afford, resenting it only later. |
@@ -70,3 +70,5 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, everything circulates: money, favors, attention, none of it settling. Anchor one asset this year and let it bore you. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter watched money move: generosity visible, fortunes fluid, opportunity treated as a family member. It gave you ease around risk that vault-raised people never learn. Expect openings to find you lifelong, and expect to need the anchor you were never handed. |
+| `retired_2026-11-29_reaudit.domain_climb.Wealth.recognition` | You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a store apart from your generosity, and a windfall rarely stays long enough to start one. |
+| `retired_2026-11-29_reaudit.turn_friction` | When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |

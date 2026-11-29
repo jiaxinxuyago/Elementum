@@ -28,13 +28,13 @@
 | **The Artisan inside the Month Gate** | 食神在月支 | You start hiding in your making when it goes too far, turning out beautiful work while you yourself go unvisited. |
 | **The Artisan inside the Day Gate** | 食神在日支 | You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry. |
 | **The Artisan at the Hour Gate** | 食神在时干 | When you overdo the giving, you hide behind it and hand people presents in place of your presence. |
-| **The Artisan inside the Hour Gate** | 食神在时支 | When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness. |
+| **The Artisan inside the Hour Gate** | 食神在时支 | When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy and sweet stillness. |
 | **The Virtuoso at the Year Gate** | 伤官在年干 | When your brilliance runs too strong, you need an audience, and good work that goes unseen feels wasted to you. |
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse. |
 | **The Virtuoso at the Month Gate** | 伤官在月干 | When performing takes over, you keep the show running all day and need applause even at breakfast. |
 | **The Virtuoso inside the Month Gate** | 伤官在月支 | When your inner editor turns on you, you revise yourself endlessly and do not let yourself reach a final draft. |
 | **The Virtuoso inside the Day Gate** | 伤官在日支 | When your critical eye takes over, you start reviewing the person you love and turn your home into a stage with one harsh critic. |
-| **The Virtuoso at the Hour Gate** | 伤官在时干 | When having the last word becomes your only goal, you end up right, ringing and alone. |
+| **The Virtuoso at the Hour Gate** | 伤官在时干 | When having the last word becomes your only goal, you end up right, loud and alone. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | If your wit runs unchecked, you keep people at a distance with it and end up delivering brilliant commentary to empty chairs. |
 | **The Horizon at the Year Gate** | 偏财在年干 | When your generosity turns into a show, being seen to give becomes the reason you give. |
 | **The Horizon inside the Year Gate** | 偏财在年支 | When you mistake restlessness for purpose, you keep leaving and rarely let yourself arrive. |
@@ -56,7 +56,7 @@
 | **The General inside the Month Gate** | 七杀在月支 | If difficulty becomes your drug, you walk away from peace to get back the weight you know. |
 | **The General inside the Day Gate** | 七杀在日支 | When your appetite for a fight goes too far, you make home your last battlefield, counting the arguments you win while your marriage loses. |
 | **The General at the Hour Gate** | 七杀在时干 | When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them. |
-| **The General inside the Hour Gate** | 七杀在时支 | When you protect your family too hard, you hem them in, and the people you love end up safe but a little imprisoned. |
+| **The General inside the Hour Gate** | 七杀在时支 | When you protect your family too hard, you hem them in, and the people you love end up safe but short of air. |
 | **The Magistrate at the Year Gate** | 正官在年干 | When your family name starts wearing you, you arrange your whole life for an audience of ancestors. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | When your conscience gets too strict, you become your own warden and police your correctness from inside a cell of your own making. |
 | **The Magistrate at the Month Gate** | 正官在月干 | When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it. |

@@ -156,6 +156,9 @@
         "decade_lines.Social.helping.ahead": "Rivalry turns friendly in these years, and people who compete with you end up on your side. You keep a busy circle through the decade, one where you give and receive in fair measure.",
         "decade_lines.Social.heavy.lived": "Friendship and contest mixed in those years, and more than once a friend took credit or a prize you had earned. The company itself got you through, and you learned to tell an ally from a competitor.",
         "decade_lines.Social.heavy.ahead": "Comparison runs through your friendships in these years, and you notice who earns more and who wins more. What carries you is one friend who never competes with you, and you lean on that friend above all others."
+      },
+      "retired_2026-11-29_reaudit": {
+        "decade_lines.Social.heavy.ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You win friends back by giving a share freely, and a fair split comes to matter more to you than the prize."
       }
     },
     "ruling_domains": [
@@ -181,7 +184,7 @@
         },
         "heavy": {
           "lived": "Friendship and contest mixed, and credit you had earned kept going to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival.",
-          "ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You win friends back by giving a share freely, and a fair split comes to matter more to you than the prize."
+          "ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize."
         }
       },
       "Career": {
@@ -338,6 +341,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-DEC-2.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "decade_lines.Social.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-022 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"more\" appears three times and \"win\" twice. On D143 \"you win\" also closes the lead."
     }
   ]
 }

@@ -22,7 +22,7 @@
     ],
     "defline": "The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see.",
     "reading": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. In your circle and at home your name is one people rely on, and you keep it in good order.",
-    "teaser": "Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
+    "teaser": "Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
     "domain_readings": {
       "Family": "Your children and the younger people you train size themselves up against your standards, quietly and for decades. If you give praise before correction, their measuring turns into love. In later life your family keeps you as its reference point, so be a warm one, and let the standard they inherit include kindness to themselves.",
       "Social": "You gain standing as you age, with honors that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes.",
@@ -31,15 +31,15 @@
     "life_chapter": null,
     "relations": "Your children and the juniors you bring along set their measure by your standards and keep checking against them. Your approval is the quiet currency they work for, so hand it out freely in later life, because its value to them only rises.",
     "turn_catalyst": "You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you.",
-    "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from three generations away. Retire the inspector in you and keep the grandparent.",
+    "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent.",
     "shadow_line": "When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length.",
     "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Add some pleasures that serve no duty, because those keep you well too.",
     "domain_climb": {
       "Family": {
         "headline": "Your word holds your family together.",
-        "recognition": "You take the formal roles in your family, the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
+        "recognition": "You take the formal roles in your family, as the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
         "lived": "In your Late Chapter you have carried your family's formal duties, answering for its name and holding it to what it has agreed. You have watched the people after you learn to hold a promise the way you hold yours.",
-        "ahead": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by."
+        "ahead": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry those jobs as a duty more than an honour, giving the people after you a fixed point to measure their own choices by."
       },
       "Social": {
         "headline": "Your reputation keeps rising, decade by decade.",
@@ -103,6 +103,12 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter collects the honors: the last decades bring respect that outlives every title, and a family calibrated by your example. Expect to matter more after retirement than during it. Praise generously in these years. It is the correction that teaches best."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.ahead": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by.",
+        "domain_climb.Family.recognition": "You take the formal roles in your family, the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
+        "teaser": "Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
+        "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from three generations away. Retire the inspector in you and keep the grandparent."
       }
     }
   },
@@ -337,6 +343,30 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-37 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Them\" reads as the family questions, not the jobs."
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DB-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Roles\" is in apposition to \"the one who\", which does not agree."
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-92 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling (teaser corpus marked LOCKED: a spelling fix is for the owner's list if so)."
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-93 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Grandchildren are two generations away."
     }
   ]
 }

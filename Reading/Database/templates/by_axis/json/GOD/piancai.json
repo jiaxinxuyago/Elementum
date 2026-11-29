@@ -157,6 +157,10 @@
         "decade_lines.Social.helping.lived": "Your circle spread wide in those years, through travel, work and friends of friends. You met people easily everywhere you went, and several of them opened doors for you.",
         "decade_lines.Social.heavy.lived": "Acquaintances crowded those years, and you knew people in many places without letting many of them close. One old friend who stayed kept you steady, and you confided in that friend more than in anyone new.",
         "decade_lines.Social.heavy.ahead": "You meet more people in these years than you can keep up with, and old friends see less of you. A small group who knew you before this busy decade stays close, and you return to them again and again."
+      },
+      "retired_2026-11-29_reaudit": {
+        "decade_lines.Social.helping.ahead": "New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other.",
+        "decade_lines.Social.heavy.lived": "Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start."
       }
     },
     "ruling_domains": [
@@ -187,11 +191,11 @@
       },
       "Social": {
         "helping": {
-          "ahead": "New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other.",
+          "ahead": "New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other.",
           "lived": "Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them."
         },
         "heavy": {
-          "lived": "Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
+          "lived": "Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
           "ahead": "You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings."
         }
       }
@@ -360,6 +364,18 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-DEC-2.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "decade_lines.Social.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-014 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The ahead text also serves the current decade, so \"will\" reads as not yet begun. The other 8 of the 10 ahead units use the present."
+    },
+    {
+      "field": "decade_lines.Social.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-021 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"many\" and \"place\" each appear twice in one unit."
     }
   ]
 }

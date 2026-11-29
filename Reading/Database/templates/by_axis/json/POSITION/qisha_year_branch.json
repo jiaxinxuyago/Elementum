@@ -25,7 +25,7 @@
     "teaser": "You carried a weight as a child that no one saw, and you turned it into spine. You rise in a crisis, because hard times are what you know best.",
     "domain_readings": {
       "Family": "You were forged early and in private, under a weight that pressed on you where no one watched. As an adult you give your household the protection you went without. Let them see your softness now and then, because protection that comes with warmth lands twice as deep.",
-      "Growth": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now, through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a scar.",
+      "Growth": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a weight.",
       "Health": "Your body kept the records of every early campaign, and you inherited the tension along with the strength. Train under load on purpose and treat rest as a discipline, because for you it is one. Keep to this and your stamina outlasts the people around you, or skip it and the strain shows in your Home Chapter."
     },
     "life_chapter": null,
@@ -33,7 +33,7 @@
     "turn_catalyst": "If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested.",
     "turn_friction": "If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly.",
     "shadow_line": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis because crisis is what you know.",
-    "health_line": "You have deep reserves and spend them in private, so exhaustion reaches you before you heed any warning. Set up your own warning signs and then heed them.",
+    "health_line": "You have deep reserves and spend them in private, so exhaustion reaches you before any signal does. Set up your own warning signs and then heed them.",
     "domain_climb": {
       "Family": {
         "headline": "You carry more for your family than anyone knows.",
@@ -86,6 +86,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter forged in private: weight carried where no one watched, strength built without witnesses. Those hidden years made you the person crises trust. Expect your resilience to seem inexplicable to others. It has a history, even if you rarely tell it."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_readings.Growth": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now, through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a scar.",
+        "health_line": "You have deep reserves and spend them in private, so exhaustion reaches you before you heed any warning. Set up your own warning signs and then heed them."
       }
     }
   },
@@ -255,6 +259,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-081 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence, and \"scar\" is a wound word."
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-082 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Heed\" and \"warning\" each twice in a 27-word line."
     }
   ]
 }

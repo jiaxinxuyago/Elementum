@@ -43,9 +43,9 @@
       "Family": {
         "headline": "Your home runs on kept promises.",
         "recognition": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
-        "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+        "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it.",
         "ahead": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
-        "lived_past": "In your late thirties and forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
+        "lived_past": "From your mid-thirties through your forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
       }
     },
     "__ore": {
@@ -82,6 +82,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your home chapter formalizes beautifully: the adult decades favor the long vow, the stable household, love as kept structure. Expect marriage to steady your whole chart and to deepen by anniversary. The era honors form. Fill the form with warmth, deliberately, forever."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+        "domain_climb.Family.lived_past": "In your late thirties and forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
       }
     }
   },
@@ -255,6 +259,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-38 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three tenses in one clause."
+    },
+    {
+      "field": "domain_climb.Family.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-41 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Home Chapter opens at 35, as its label and the same seats' ahead beats say."
     }
   ]
 }

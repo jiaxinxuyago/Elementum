@@ -26,7 +26,7 @@
 | `line` | Your earnings feed your standing. Your hard work turns into titles and your resources into reputation, and you rise by being worth promoting. Negotiate rank as deliberately as you earn. |
 | `reading` | What you earn keeps turning into standing, steadily, like an engine running in the background. When you bank results, people offer you titles, and through your middle decades your property and your position strengthen each other. Your one weak point is asking for too little. Negotiate rank as deliberately as you earn it, and make sure someone senior sees what you have delivered. |
 | `fused_line` | You keep money and rank working together, and each gain you make argues quietly for your next step up. |
-| `domain_lines.Career` | Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you. |
+| `domain_lines.Career` | Underneath, you turn each result into standing, and the title it earns you arrives before you think to claim it. |
 | `domain_lines.Wealth` | You also turn money into position, feeling richer when a gain comes with respect than when it comes alone. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -40,3 +40,4 @@
 | `retired_2026-11-14_rulings_round.domain_lines.Career` | Underneath, your earnings keep turning into standing, and you rarely ask for the title your results have already earned. |
 | `retired_2026-11-14_rulings_round.domain_lines.Wealth` | You also turn money into position, and you feel richer when a gain comes with respect than when it comes alone. |
 | `retired_2026-11-14_rulings_round.fused_line` | In you the two are tightly bound, and you find every gain arguing quietly for your next title. |
+| `retired_2026-11-29_reaudit.domain_lines.Career` | Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you. |

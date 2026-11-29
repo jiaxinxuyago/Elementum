@@ -21,11 +21,11 @@
       "Mind"
     ],
     "defline": "The Sage stands at your Hour Gate, in plain view: in later life you are seen as the one who teaches and protects.",
-    "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone's. Your family treats you as the person to call when something goes wrong. You hear other people's troubles far more often than anyone asks after you, and you feel that on quiet evenings.",
+    "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone’s. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
     "teaser": "Later on you become the elder people consult, keeping your knowledge warm by giving it away. Teach on purpose, because history keeps the protection you give.",
     "domain_readings": {
       "Family": "By your Late Chapter you are the elder your family turns to for advice, keeping what you know warm and giving it away, and your protection reaches your grandchildren. Your children and students carry your teaching further than your name will go. Teach on purpose in these years, because the shelter you build is what lasts.",
-      "Growth": "In your later years you grow by giving your learning a form, in classes, letters and notes that last after you. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
+      "Growth": "In your later years you grow by giving your learning a form, in classes, letters and notes that others keep. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
       "Mind": "Your mind ages like a well-kept library, warm, in order and visited more each year. You stay clear because you keep lending what you know. Stay in circulation by answering questions and returning letters promptly, because a mind people keep consulting stays well preserved."
     },
     "life_chapter": null,
@@ -39,7 +39,7 @@
         "headline": "Your family takes shelter with you.",
         "recognition": "When your family needs advice or a calm word in a bad week, you are the one they call. Because protecting the young matters to you deeply, you step in early when someone younger is struggling, and you give more than you are asked for. You are respected at family gatherings more than you are relaxed at them.",
         "lived": "Your door has stood open to the people after you in your Late Chapter, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way.",
-        "ahead": "Once your Late Chapter opens, you offer the people after you guidance, and cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
+        "ahead": "Once your Late Chapter opens, you offer the people after you guidance, and shelter when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
       },
       "Growth": {
         "headline": "Teaching is how you grow.",
@@ -51,7 +51,7 @@
         "headline": "Your thinking stays quick because people keep asking.",
         "recognition": "You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Because being consulted keeps you alert, you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends.",
         "lived": "Other people's questions have kept your mind active in your Late Chapter, the advice asked for and the problems brought to you. You have read and studied more in these years than since your schooling, and kept most of it.",
-        "ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with."
+        "ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and you feel most yourself when someone leaves understanding more than they came with."
       }
     },
     "__ore": {
@@ -106,6 +106,12 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter is the teaching one: the last decades give away what the earlier ones gathered, and the giving is the glory. Expect to be consulted, quoted, and quietly beloved. Protect the young deliberately, the way someone once protected you. That is the estate."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.ahead": "Once your Late Chapter opens, you offer the people after you guidance, and cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives.",
+        "domain_climb.Mind.ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with.",
+        "domain_readings.Growth": "In your later years you grow by giving your learning a form, in classes, letters and notes that last after you. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
+        "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone's. Your family treats you as the person to call when something goes wrong. You hear other people's troubles far more often than anyone asks after you, and you feel that on quiet evenings."
       }
     }
   },
@@ -335,6 +341,30 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-36 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Cover\" reads first as a verb, where \"shelter\" means the same as a noun or a verb and is the Sage's own word."
+    },
+    {
+      "field": "domain_climb.Mind.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-31 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The dropped \"you feel\" makes the reader parse the clause twice."
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-96 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A mortality frame."
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-97 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): 'Often' is on the hedge list."
     }
   ]
 }

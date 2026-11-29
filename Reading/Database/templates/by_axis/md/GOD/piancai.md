@@ -40,9 +40,9 @@
 | `decade_lines.Family.helping.lived` | Your household opened outward through travel, new relatives and friends who became family. You kept the door wide and gave generously to everyone who came through it. |
 | `decade_lines.Family.heavy.lived` | Plans and people far from home pulled you away, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared. |
 | `decade_lines.Family.heavy.ahead` | Distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home. |
-| `decade_lines.Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other. |
+| `decade_lines.Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other. |
 | `decade_lines.Social.helping.lived` | Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them. |
-| `decade_lines.Social.heavy.lived` | Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
+| `decade_lines.Social.heavy.lived` | Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
 | `decade_lines.Social.heavy.ahead` | You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -111,3 +111,5 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Social.helping.lived` | Your circle spread wide in those years, through travel, work and friends of friends. You met people easily everywhere you went, and several of them opened doors for you. |
 | `retired_2026-11-14_rulings_round.decade_lines.Social.heavy.lived` | Acquaintances crowded those years, and you knew people in many places without letting many of them close. One old friend who stayed kept you steady, and you confided in that friend more than in anyone new. |
 | `retired_2026-11-14_rulings_round.decade_lines.Social.heavy.ahead` | You meet more people in these years than you can keep up with, and old friends see less of you. A small group who knew you before this busy decade stays close, and you return to them again and again. |
+| `retired_2026-11-29_reaudit.decade_lines.Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other. |
+| `retired_2026-11-29_reaudit.decade_lines.Social.heavy.lived` | Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |

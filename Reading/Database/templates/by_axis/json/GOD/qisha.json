@@ -152,6 +152,10 @@
         "decade_lines.Health.helping.lived": "Your body answered strain well in those years, and hard training or hard work made you stronger. You had energy for demanding days, and you recovered fast between them.",
         "decade_lines.Health.heavy.lived": "Strain gathered in your body during those years, and it showed first in your sleep. You pushed through on nerve, and you got through because a few people made you stop.",
         "decade_lines.Health.heavy.ahead": "Pressure costs you sleep and energy through these years, and short nights add up faster than you notice. What carries you is rest and slow meals given their place in the week, and you recover fast once the pressure lifts."
+      },
+      "retired_2026-11-29_reaudit": {
+        "decade_lines.Health.helping.ahead": "You carry more pressure, and for once it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+        "decade_lines.Growth.heavy.lived": "The tests outran the lessons, with one hard stretch after another. On sheer refusal to stop, you kept going and came out tougher and more tired than you expected."
       }
     },
     "ruling_domains": [
@@ -176,13 +180,13 @@
           "lived": "Challenges shaped you, and each hard test you passed raised the bar for the next. Facing pressure head on, you built a courage that has stayed with you."
         },
         "heavy": {
-          "lived": "The tests outran the lessons, with one hard stretch after another. On sheer refusal to stop, you kept going and came out tougher and more tired than you expected.",
+          "lived": "The tests outran the lessons, with one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected.",
           "ahead": "Setbacks arrive without warning, and you are pushed before you feel ready. You get through on the discipline you already have, coming out tougher in ways that show later."
         }
       },
       "Health": {
         "helping": {
-          "ahead": "You carry more pressure, and for once it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+          "ahead": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
           "lived": "Your body answered strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them."
         },
         "heavy": {
@@ -341,6 +345,18 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-DEC-2.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "decade_lines.Health.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-030 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"For once\" leans on the reader's past. On D136 the General recognition says the body is at its best under pressure, so the page contradicts itself."
+    },
+    {
+      "field": "decade_lines.Growth.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-24 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The idiom is \"out of sheer refusal\"."
     }
   ]
 }

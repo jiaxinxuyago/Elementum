@@ -1,0 +1,2059 @@
+[
+ {
+  "id": "BA-022",
+  "key": "SEASON ding.chen · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.SEASON ding.chen · reading",
+  "now": "You came along in late spring with heavy Earth over your flame, damp soil that soaks up your warmth as fast as you make it. You lean first on Wood to feed you and push that Earth back, then on Metal to split it into usable pieces. You find your light again once your fire has something dry to hold.",
+  "new": "You came along in late spring with heavy Earth over your flame, damp soil that soaks up your warmth as fast as you make it. You lean first on Wood to feed you and push that Earth back, then on Metal to split that Wood into usable pieces. You find your light again once your fire has something dry to hold.",
+  "what": "\"it\" lands on the Earth, but in 三月丁 the Metal splits the Wood (先用甲木引丁制土，次看庚金).",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-023",
+  "key": "SEASON geng.si · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.SEASON geng.si · reading",
+  "now": "Your Metal first comes alive in early summer, your birth month, and the heat around you warms more than it melts. You need a river’s Water first to keep you cool and even, and solid Earth second to steady you, with the sun beside it. You meet each problem with the answer it calls for, not with a fixed order.",
+  "new": "Your Metal first comes alive in early summer, your birth month, and the heat around you warms more than it melts. You need a river’s Water first to keep you cool and even, and solid Earth second to steady you, with the sun beside it. You meet each problem with the answer it calls for rather than with a fixed routine.",
+  "what": "\"Order\" reads as a command as easily as a sequence.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-024",
+  "key": "SEASON bing.si · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.SEASON bing.si · reading",
+  "now": "Your birth falls in early summer, when you stand at full strength and the air shimmers with heat. The month calls on Water to take the edge off that blaze, a river that lets fire and water finish each other's work, with Metal at its source. You are at your most generous once a full river runs below you.",
+  "new": "Your birth falls in early summer, when you stand at full strength and the air shimmers with heat. The month calls on Water to take the edge off that blaze, a river that keeps fire and water in balance, with Metal at its source. You are at your most generous once a full river runs below you.",
+  "what": "The 既济 image does not parse on a first read.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-025",
+  "key": "SEASON gui.wei · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.SEASON gui.wei · reading",
+  "now": "You dry out slowly in late summer, the heat easing while the ground stays thirsty for all you carry. Metal is the whole of what you need, coarse and fine together, to keep your source from running dry. You stay generous through the late heat once that source is secure.",
+  "new": "You dry out slowly in late summer, the heat easing while the ground stays thirsty for all you carry. Metal is what you need most, coarse and fine together, to keep your source from running dry. You stay generous through the late heat once that source is secure.",
+  "what": "This is false for a chart born in the first half of 未. There the text adds 比劫助身, and the page lists the Twin and the Rival as season needs (穷通宝鉴 六月癸: 上半月金神衰弱，宜比劫助身).",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-026",
+  "key": "STRUCTURE shishen_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE shishen_ge · status.formed.none",
+  "now": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You can lean on the pleasure you take in the work, since people can taste it.",
+  "new": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You lean on the pleasure you take in the work, and it shows in everything you hand over.",
+  "what": "The line closes on a capacity, and \"people\" appears twice in two sentences.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-027",
+  "key": "STRUCTURE yueren_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE yueren_ge · status.formed.none",
+  "now": "Your hard edge is held in check, and your refusal to yield works for you rather than against you. You can count on your nerve whenever something of yours needs guarding.",
+  "new": "Your hard edge is held in check, and your refusal to yield works for you rather than against you. You count on your nerve whenever something of yours needs guarding.",
+  "what": "The line closes on a capacity.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-028",
+  "key": "STRUCTURE zhengguan_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE zhengguan_ge · status.formed.none",
+  "now": "Order runs in your favour, and the duties that land on you come with standing attached. You can lean on your good name, because people take your word before they check it.",
+  "new": "Order runs in your favour, and the duties that land on you come with standing attached. You lean on your good name, because people take your word before they check it.",
+  "what": "The line closes on a capacity.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-029",
+  "key": "STRUCTURE zhengyin_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE zhengyin_ge · status.formed.none",
+  "now": "Support holds steady around you, from teachers, credentials and people who speak up for you. You can lean on what you have learned, and on the people who taught you, whenever a setback comes.",
+  "new": "Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes.",
+  "what": "The line closes on a capacity.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-030",
+  "key": "STRUCTURE shangguan_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE shangguan_ge · status.formed.none",
+  "now": "Your voice carries, and your talent opens doors on its own merits. Your footing is being good at what you do, since people pay for it whatever they think of your tone.",
+  "new": "Your voice carries, and your talent opens doors on its own merits. You stand on your skill, since people pay for it whatever they think of your tone.",
+  "what": "The construction is broken: a gerund stands as the complement of \"footing\".",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-031",
+  "key": "GOD zhengyin · missing",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.GOD zhengyin · missing",
+  "now": "Without a Sage you learned early to reassure yourself and to praise your own effort. You trust help more when you did not have to ask for it.",
+  "new": "You learned early to reassure yourself and to praise your own effort. You trust help more when you did not have to ask for it.",
+  "what": "This is the only MISSING line that names its character inside the sentence, and the label above it already says \"no Sage\".",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-032",
+  "key": "TG_PATTERN sha_yin_xiang_sheng · blueprint_line",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TG_PATTERN sha_yin_xiang_sheng · blueprint_line",
+  "now": "You turn each hard test into something you know, leaving every demanding stretch with a qualification or a title you did not have before.",
+  "new": "You turn each hard test into something you know, leaving every demanding stretch with a skill or a qualification you did not have before.",
+  "what": "A title is the Magistrate's prize, and on 6 pages (B002, B004, B006, B018, B029, B043) it doubles the Magistrate's \"title\" lines.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-033",
+  "key": "TG_PATTERN guan_yin_xiang_sheng · blueprint_line",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TG_PATTERN guan_yin_xiang_sheng · blueprint_line",
+  "now": "You rise slowly and cleanly inside the places that take you in, with someone senior teaching you in each role you take on.",
+  "new": "You rise slowly and cleanly inside the places that take you in, with someone senior teaching you at every step.",
+  "what": "\"Take\" appears twice in one sentence, and \"role\" clashes with the Magistrate reading and 财官相生 on the same pages.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-034",
+  "key": "TEMPLATED tpl_depth · rescue.output",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · rescue.output",
+  "now": "What you make protects it, work you finish and show, and you find the time to make it in {when}.",
+  "new": "What you make protects it, work you finish and show, and you find the time for that work in {when}.",
+  "what": "\"Make\" appears twice, and \"it\" can be the structure or the work.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-036",
+  "key": "STRUCTURE zhengcai_ge · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE zhengcai_ge · reading",
+  "now": "Your chart is built around money kept and value earned. You do best when the work in front of you has a clear return, and you trust a slow sure gain over a fast one.",
+  "new": "Your chart is built around money kept and value earned. You do best when the work in front of you has a clear return, and you trust a slow, sure gain over a fast one.",
+  "what": "Two coordinate adjectives need a comma between them.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-037",
+  "key": "STRUCTURE pianyin_ge · status.formed.cured",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE pianyin_ge · status.formed.cured",
+  "now": "Something in your chart pulls your mind off its own subject, and your chart already pulls it back. You keep the strange angle that makes your thinking yours.",
+  "new": "Something in your chart pulls your mind off its own subject, and something else already brings your attention back. You keep the strange angle that makes your thinking yours.",
+  "what": "\"Chart\" and \"pulls\" each appear twice in one sentence.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-038",
+  "key": "TEMPLATED tpl_depth · bond.bind.day_hour.lived",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.bind.day_hour.lived",
+  "now": "By your Late Chapter, you had built a home with a partner that drew in the young people around you and became the centre of your later years.",
+  "new": "By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years.",
+  "what": "\"That\" can attach to the partner instead of the home.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BA-039",
+  "key": "GOD zhengcai · seen.plain",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.GOD zhengcai · seen.plain",
+  "now": "You come across as a careful provider, the one who pays on time and keeps count.",
+  "new": "You give the impression of a careful provider, the one who pays on time and keeps count.",
+  "what": "It uses the same opener as the Twin's plain line on the same pages.",
+  "report": "group-BA.md"
+ },
+ {
+  "id": "BB-33",
+  "key": "STRUCTURE zhengcai_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE zhengcai_ge · status.formed.none",
+  "now": "Earned money comes in on time and stays long enough to build on. You can count on steady pay for steady work, without anyone reaching for it.",
+  "new": "Earned money comes in on time and stays long enough to build on. You count on steady pay for steady work, and nobody reaches for it.",
+  "what": "Capacity close.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-36",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_hour.lived",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.frame.year_hour.lived",
+  "now": "Through your later years, you have taken up something your first family started and built on it beside the people after you.",
+  "new": "In your Late Chapter, you have taken up something your first family started and built on it beside the people after you.",
+  "what": "The one Late Chapter lived bond line DOM-P1 missed; its six siblings open \"In your Late Chapter\".",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-39",
+  "key": "SEASON gui.chen · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.SEASON gui.chen · reading",
+  "now": "Late spring warms you gently, pairing your rain with sunlight the way good weather does. The sun's Fire comes first to bring you into step with the season, and fine Metal and Wood follow to keep you fed as the heat climbs. You do best under a mild warmth, and it shows in how easily you work.",
+  "new": "Late spring warms you gently, pairing your rain with sunlight the way good weather does. The sun's Fire comes first to bring you into step with the season, and fine Metal follows to keep you fed, with Wood to loosen the Earth. You do best under a mild warmth, and it shows in how easily you work.",
+  "what": "Wood does not feed Water; in 穷通宝鉴 三月癸水 辛 feeds the source and 甲 breaks up the 辰 Earth (谷雨后，辛甲佐之).",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-40",
+  "key": "GOD piancai · seen.inside",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.GOD piancai · seen.inside",
+  "now": "You keep a second plan that nobody has heard about and want more open roads than you admit.",
+  "new": "You have a second plan that nobody has heard about and want more open roads than you admit.",
+  "what": "One of three inside lines that open \"You keep\" (with the Steward and the Rival), so 11 pages carry the opener two or more times in part 3 alone.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-41",
+  "key": "TEMPLATED tpl_depth · bond.clash.year_day",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.clash.year_day",
+  "now": "You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance.",
+  "new": "You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other.",
+  "what": "It reads first as keeping the partner at a distance.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-43",
+  "key": "STRUCTURE qisha_ge · status.formed.cured",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE qisha_ge · status.formed.cured",
+  "now": "Something in your chart turns the pressure up, and your chart already carries what tempers it. You still meet hard tests, but each one arrives with its answer close by.",
+  "new": "Something in your chart turns the pressure up, and something else in it already carries what tempers it. You still meet hard tests, but each one arrives with its answer close by.",
+  "what": "\"your chart\" twice in one sentence.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-44",
+  "key": "STRUCTURE shishen_ge · status.formed.cured",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE shishen_ge · status.formed.cured",
+  "now": "Something in your chart eats into your ease, and the chart already lays more on the table. You lose an afternoon here and there, but the making goes on.",
+  "new": "Something in your chart eats into your ease, and something else in it already lays more on the table. You lose an afternoon here and there, but the making goes on.",
+  "what": "\"your chart ... the chart\" in one sentence.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BC-030",
+  "key": "SEASON ji.you · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.SEASON ji.you · reading",
+  "now": "You arrive at the peak of the Metal season, in mid-autumn, and this month takes more out of your ground than any other. You need Water first, as rain to refill you, and Fire next to warm your strength back, with fine Metal feeding the rain. You hold firm against the season with all three at your side.",
+  "new": "You arrive at the peak of the Metal season, in mid-autumn, and this month takes more out of your ground than any other. You need Water first as rain to refill you, and Fire next to warm your strength back, with fine Metal feeding the rain. You hold firm against the season with all three at your side.",
+  "what": "Three commas in one sentence.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-031",
+  "key": "TEMPLATED tpl_depth · bond.bind.month_hour.lived",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.bind.month_hour.lived",
+  "now": "In your Late Chapter, you have kept the colleagues and skills of your rising years close around your later life.",
+  "new": "In your Late Chapter, you have kept the colleagues and skills of your rising years close to you.",
+  "what": "A broken idiom that repeats \"In your Late Chapter\".",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-032",
+  "key": "STRUCTURE qisha_ge · status.strained.alchemist",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE qisha_ge · status.strained.alchemist",
+  "now": "Overthinking cuts into the practical streak that keeps your pressure in check, and tests you could answer by acting wait while you deliberate. You meet them in the end, after carrying each one too long.",
+  "new": "Overthinking cuts into the practical streak that keeps your pressure in check, and you deliberate over tests you could answer by acting. You meet them in the end, after carrying each one too long.",
+  "what": "A garden-path clause: the reader reaches \"wait\" before finding the verb.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-033",
+  "key": "STRUCTURE piancai_ge · status.strained.general",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE piancai_ge · status.strained.general",
+  "now": "Every opening you take arrives with pressure attached, and the bigger the deal the harder the test behind it. You keep moving, but each windfall carries a test you never chose.",
+  "new": "Every opening you take arrives with pressure attached, and the bigger the deal the harder the demand behind it. You keep moving, but each windfall carries a test you never chose.",
+  "what": "\"Test\" twice in two sentences.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-035",
+  "key": "STRUCTURE shishen_ge · reading",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE shishen_ge · reading",
+  "now": "Your chart grows out of ease and appetite, the pleasure of making something well and sharing it. You thrive at your own pace on work you enjoy. What you make with a light hand is what people come back for.",
+  "new": "Your chart grows out of ease and appetite, the pleasure of making something well and sharing it. You thrive at your own pace on work you enjoy. You make things with a light hand, and that lightness is what people come back for.",
+  "what": "The last sentence's subject is a noun clause, not the reader.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-036",
+  "key": "STRUCTURE jianlu_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE jianlu_ge · status.formed.none",
+  "now": "Your strength is your own, and you finish what you start without waiting for anyone. You can lean on yourself and on equals who work side by side with you.",
+  "new": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+  "what": "A capacity opener.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-039",
+  "key": "STRUCTURE yuejie_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE yuejie_ge · status.formed.none",
+  "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You can lean on a crew that races you and backs you in equal measure.",
+  "new": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+  "what": "A capacity opener.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-040",
+  "key": "STRUCTURE piancai_ge · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE piancai_ge · status.formed.none",
+  "now": "Chances reach you from well outside your usual circle, and the deals you strike in passing pay out. You can lean on your range, because a new contact turns up whenever an old one closes.",
+  "new": "Chances reach you from well outside your usual circle, and the deals you strike in passing pay out. You lean on your range, because a new contact turns up whenever an old one closes.",
+  "what": "A capacity opener.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-041",
+  "key": "STRUCTURE self · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE self · status.formed.none",
+  "now": "Your own strength carries you, and you finish what you start without waiting for help. You can lean on your nerve and your circle of equals, and you stand firm when others wobble.",
+  "new": "Your own strength carries you, and you finish what you start without waiting for help. You lean on your nerve and your circle of equals, and you stand firm when others wobble.",
+  "what": "A capacity opener.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-042",
+  "key": "STRUCTURE wealth · status.formed.none",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE wealth · status.formed.none",
+  "now": "What you earn arrives on time and stays long enough to build on. You can count on a steady return from your work, and you keep hold of it without a fight.",
+  "new": "What you earn arrives on time and stays long enough to build on. You count on a steady return from your work, and you keep hold of it without a fight.",
+  "what": "A capacity opener.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "BC-043",
+  "key": "STRUCTURE wealth · status.formed.peers",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE wealth · status.formed.peers",
+  "now": "Equals stand close to your money, and a rule or contract keeps each share in place. You can lean on clear terms with friends and partners, and you come out with your part intact.",
+  "new": "Equals stand close to your money, and a rule or contract keeps each share in place. You lean on clear terms with friends and partners, and you come out with your part intact.",
+  "what": "A capacity opener.",
+  "report": "group-BC.md"
+ },
+ {
+  "id": "DA-28",
+  "key": "GOD shishen · year_domain.Family",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.GOD shishen · year_domain.Family",
+  "now": "This year you cook, host and make the place feel lived in, with home gathering around food and easy company.",
+  "new": "This year you cook, host and make the place feel lived in, with the household gathering around food and easy company.",
+  "what": "With no article, \"home gathering\" reads as a noun.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-29",
+  "key": "GOD zhengcai · decade_lines.Family.helping.lived",
+  "file": "GOD/zhengcai.json",
+  "path": "decade_lines.Family.helping.lived",
+  "now": "You saw to chores, bills and repairs, and the household ran smoothly because of it. Your steadiness became something the family counted on.",
+  "new": "You saw to chores, bills and repairs, and the household ran smoothly because of it. You became the steady one the family counted on.",
+  "what": "The last sentence's subject is not the reader.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-30",
+  "key": "GOD shishen · decade_lines.Family.heavy.lived",
+  "file": "GOD/shishen.json",
+  "path": "decade_lines.Family.heavy.lived",
+  "now": "You gave your family more comfort than they asked for, and some of them came to expect it. Your own ease came back once others began to cook for you in turn.",
+  "new": "You gave your family more comfort than they asked for, and some of them came to expect it. You got your own ease back once others began to cook for you in turn.",
+  "what": "The last sentence's subject is not the reader.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-31",
+  "key": "POSITION zhengguan_year_branch · domain_climb.Family.recognition",
+  "file": "POSITION/zhengguan_year_branch.json",
+  "path": "domain_climb.Family.recognition",
+  "now": "The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. Your bond with your family is strong and dutiful, with a pull you feel wherever you live.",
+  "new": "The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. You hold a strong and dutiful bond with your family, and its pull reaches you wherever you live.",
+  "what": "The last sentence's subject is not the reader.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-32",
+  "key": "POSITION shangguan_year_branch · domain_climb.Family.recognition",
+  "file": "POSITION/shangguan_year_branch.json",
+  "path": "domain_climb.Family.recognition",
+  "now": "You love your family most easily where you are allowed to disagree, and a home that asks you to keep quiet feels cold to you. Because honesty was your first way of belonging at home, you say what others leave unsaid, and a relative or two finds you hard work. Your warmth is real, and it shows most with the people who argue back.",
+  "new": "You love your family most easily where you are allowed to disagree, and a home that asks you to keep quiet feels cold to you. Because honesty was your first way of belonging at home, you say what others leave unsaid, and a relative or two finds you hard work. You stay warm all the same, most of all with the people who argue back.",
+  "what": "The last sentence's subject is not the reader.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-33",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Family.recognition",
+  "file": "POSITION/zhengcai_day_branch.json",
+  "path": "domain_climb.Family.recognition",
+  "now": "You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. Your family feels safe without knowing how much you do, because you rarely tell them.",
+  "new": "You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. You rarely tell your family how much you do, and they feel safe without knowing it.",
+  "what": "The last sentence's subject is not the reader.",
+  "report": "group-DA.md",
+  "gate_note": "reworded to pass the Domains rulings gate (2026-11-29)"
+ },
+ {
+  "id": "DA-34",
+  "key": "POSITION bijian_hour_branch · domain_climb.Family.recognition",
+  "file": "POSITION/bijian_hour_branch.json",
+  "path": "domain_climb.Family.recognition",
+  "now": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. Your family stays close on level terms, each of you with a life of your own.",
+  "new": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own.",
+  "what": "The last sentence's subject is not the reader.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-35",
+  "key": "POSITION zhengcai_hour_branch · domain_climb.Family.recognition",
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_climb.Family.recognition",
+  "now": "You keep your family covered, the bills paid and the plans made for whoever needs them. Because care for you means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it.",
+  "new": "You keep your family covered, the bills paid and the plans made for whoever needs them. Because to you care means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it.",
+  "what": "On a first read this means \"caring for you\", not \"for you, care is\".",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-36",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "now": "Once your Late Chapter opens, you offer the people after you guidance, and cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives.",
+  "new": "Once your Late Chapter opens, you offer the people after you guidance, and shelter when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives.",
+  "what": "\"Cover\" reads first as a verb, where \"shelter\" means the same as a noun or a verb and is the Sage's own word.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-37",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Family.ahead",
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Family.ahead",
+  "now": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by.",
+  "new": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry those jobs as a duty more than an honour, giving the people after you a fixed point to measure their own choices by.",
+  "what": "\"Them\" reads as the family questions, not the jobs.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-38",
+  "key": "POSITION zhengguan_day_branch · domain_climb.Family.lived",
+  "file": "POSITION/zhengguan_day_branch.json",
+  "path": "domain_climb.Family.lived",
+  "now": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+  "new": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it.",
+  "what": "Three tenses in one clause.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-39",
+  "key": "POSITION jiecai_hour_branch · domain_climb.Family.lived",
+  "file": "POSITION/jiecai_hour_branch.json",
+  "path": "domain_climb.Family.lived",
+  "now": "In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to, and you would do most of it again.",
+  "new": "In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to and would do most of it again.",
+  "what": "This is the second seat beat on D160 to close on \", and you\" (after `zhengguan_year_stem.lived`).",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-40",
+  "key": "POSITION piancai_hour_branch · domain_climb.Family.ahead",
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "now": "Through your Late Chapter you travel to the new places the people after you have opened, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them.",
+  "new": "Through your Late Chapter you travel to the new places the people after you have settled in, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those trips matter more to you than anything you could buy them.",
+  "what": "Places are not \"opened\", and no gathering has been named for \"those\" to point back to.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-42",
+  "key": "POSITION bijian_year_branch · domain_climb.Family.lived",
+  "file": "POSITION/bijian_year_branch.json",
+  "path": "domain_climb.Family.lived",
+  "now": "In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. Long before fifteen you settled your own quarrels, and the adults were the last to hear of them.",
+  "new": "In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. As a child you settled your own quarrels, and the adults were the last to hear of them.",
+  "what": "It puts an age in the text, where ages belong in the labels and DOM-P1 removed the age hooks.",
+  "report": "group-DA.md",
+  "gate_note": "reworded to pass the Domains rulings gate (2026-11-29)"
+ },
+ {
+  "id": "DB-033",
+  "key": "GOD zhengcai · decade_lines.Wealth.heavy.lived",
+  "file": "GOD/zhengcai.json",
+  "path": "decade_lines.Wealth.heavy.lived",
+  "now": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security careful habit built, though your pleasure shrank as your savings grew.",
+  "new": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew.",
+  "what": "A missing determiner and number: \"careful habit built\" reads as a noun phrase.",
+  "report": "group-DB.md"
+ },
+ {
+  "id": "DB-034",
+  "key": "POSITION bijian_day_branch · domain_climb.Love.ahead",
+  "file": "POSITION/bijian_day_branch.json",
+  "path": "domain_climb.Love.ahead",
+  "now": "From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you know you can stand on your own feet.",
+  "new": "From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you already stand on your own feet.",
+  "what": "A capacity close (\"you can\").",
+  "report": "group-DB.md"
+ },
+ {
+  "id": "DB-035",
+  "key": "POSITION shangguan_day_branch · domain_climb.Love.ahead",
+  "file": "POSITION/shangguan_day_branch.json",
+  "path": "domain_climb.Love.ahead",
+  "now": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to keep for everyone else.",
+  "new": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to spare a partner.",
+  "what": "\"Keep for everyone else\" reads first as \"aim at everyone else\". The intended sense is sparing the partner.",
+  "report": "group-DB.md"
+ },
+ {
+  "id": "DB-036",
+  "key": "POSITION piancai_year_stem · domain_climb.Wealth.recognition",
+  "file": "POSITION/piancai_year_stem.json",
+  "path": "domain_climb.Wealth.recognition",
+  "now": "You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a store apart from your generosity, and a windfall rarely stays long enough to start one.",
+  "new": "You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a nest egg apart from your generosity, and a windfall rarely stays long enough to start one.",
+  "what": "At B1 \"a store\" reads as a shop.",
+  "report": "group-DB.md"
+ },
+ {
+  "id": "DB-037",
+  "key": "POSITION zhengcai_day_branch · domain_climb.Love.lived",
+  "file": "POSITION/zhengcai_day_branch.json",
+  "path": "domain_climb.Love.lived",
+  "now": "The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards.",
+  "new": "The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well with each of them that you noticed the quiet in the romance only afterwards.",
+  "what": "Wrong preposition: \"in each of them\" points at the partners.",
+  "report": "group-DB.md"
+ },
+ {
+  "id": "DB-038",
+  "key": "POSITION zhengguan_hour_stem · domain_climb.Family.recognition",
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "domain_climb.Family.recognition",
+  "now": "You take the formal roles in your family, the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
+  "new": "You take the formal roles in your family, as the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
+  "what": "\"Roles\" is in apposition to \"the one who\", which does not agree.",
+  "report": "group-DB.md"
+ },
+ {
+  "id": "DC-021",
+  "key": "POSITION zhengcai_month_branch · domain_climb.Career.recognition",
+  "file": "POSITION/zhengcai_month_branch.json",
+  "path": "domain_climb.Career.recognition",
+  "now": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you.",
+  "new": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you.",
+  "what": "\"Underrated\" twice in one sentence.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-022",
+  "key": "GOD shishen · decade_lines.Career.heavy.ahead",
+  "file": "GOD/shishen.json",
+  "path": "decade_lines.Career.heavy.ahead",
+  "now": "Ambition softens, and the easy option keeps getting its way in your work. You keep moving on the worth of what you make and finish the pieces people are waiting to enjoy.",
+  "new": "Ambition softens, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy.",
+  "what": "\"Moving on\" first reads as leaving, so the sentence that carries the reader through takes two reads.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-023",
+  "key": "POSITION bijian_month_branch · domain_climb.Career.recognition",
+  "file": "POSITION/bijian_month_branch.json",
+  "path": "domain_climb.Career.recognition",
+  "now": "You take a task from start to finish and want your name on the result. Because your sense of worth comes from your own output, you lose energy fast in any job where freedom exists only on paper. Your output rises with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would.",
+  "new": "You take a task from start to finish and want your name on the result. Because your sense of worth comes from your own output, you lose energy fast in any job where freedom exists only on paper. You speed up with every piece of real freedom you get, and a manager who checks in daily costs you more than a lower salary would.",
+  "what": "\"Output\" twice in adjacent sentences, and the close's subject is not the reader.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-029",
+  "key": "TG_PATTERN cai_guan_xiang_sheng · domain_lines.Career",
+  "file": "TG_PATTERN/cai_guan_xiang_sheng.json",
+  "path": "domain_lines.Career",
+  "now": "Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you.",
+  "new": "Underneath, you turn each result into standing, and the title it earns you arrives before you think to claim it.",
+  "what": "The Magistrate stem beat beside it says \"have rarely had to ask for a step up\", so the page says \"rarely ask\" twice.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-030",
+  "key": "GOD qisha · decade_lines.Health.helping.ahead",
+  "file": "GOD/qisha.json",
+  "path": "decade_lines.Health.helping.ahead",
+  "now": "You carry more pressure, and for once it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+  "new": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+  "what": "\"For once\" leans on the reader's past. On D136 the General recognition says the body is at its best under pressure, so the page contradicts itself.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-031",
+  "key": "GOD zhengguan · decade_lines.Career.helping.ahead",
+  "file": "GOD/zhengguan.json",
+  "path": "decade_lines.Career.helping.ahead",
+  "now": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+  "new": "You step into a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+  "what": "It opens like the General decade beside it (\"You take on hard assignments\").",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-032",
+  "key": "GOD zhengyin · year_domain.Health",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.GOD zhengyin · year_domain.Health",
+  "now": "This year you accept more looking after than you normally allow, leaning on shelter, quiet evenings and someone else's care.",
+  "new": "This year you accept more looking after than you normally allow, leaning on quiet evenings, a calm home and someone else's care.",
+  "what": "Nobody says \"leaning on shelter\" about a week; the list needs plain items. This is not one of the seven Y2 sample lines (`worklist-6.json`).",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-033",
+  "key": "POSITION shishen_year_branch · domain_climb.Health.lived",
+  "file": "POSITION/shishen_year_branch.json",
+  "path": "domain_climb.Health.lived",
+  "now": "You were a child who recovered quickly, from colds and falls and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you.",
+  "new": "You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you.",
+  "what": "It names an illness and an accident in a Health beat.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-034",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Health.recognition",
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Health.recognition",
+  "now": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others carry your pace for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+  "new": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+  "what": "\"Carry your pace\" is not an idiom, and \"pace\" repeats in the lived beat below it.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-035",
+  "key": "POSITION qisha_day_branch · domain_climb.Health.lived_past",
+  "file": "POSITION/qisha_day_branch.json",
+  "path": "domain_climb.Health.lived_past",
+  "now": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on nerve and short sleep. You came out of each test tougher and with a clear sense of how much you could carry.",
+  "new": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry.",
+  "what": "\"Nerve\" repeats the General decade below it (\"You pushed through on nerve\"), and the close uses the DC-003 frame.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-037",
+  "key": "TG_PATTERN shang_guan_pei_yin · domain_lines.Career",
+  "file": "TG_PATTERN/shang_guan_pei_yin.json",
+  "path": "domain_lines.Career",
+  "now": "Your boldest ideas and your patience for study also feed each other, with every qualification you earn making you braver in public.",
+  "new": "Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public.",
+  "what": "The Sage stem beat beside it says \"You have collected qualifications\", so the word prints twice.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-038",
+  "key": "POSITION qisha_hour_branch · domain_climb.Health.recognition",
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Health.recognition",
+  "now": "You treat your body as something to test, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+  "new": "You treat your body as something to challenge, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+  "what": "\"Test\" is also in the headline (\"being tested\") and the lived beat (\"every hard test you set it\").",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DD-15",
+  "key": "POSITION pianyin_month_branch · domain_climb.Mind.lived",
+  "file": "POSITION/pianyin_month_branch.json",
+  "path": "domain_climb.Mind.lived",
+  "now": "From your late teens your mind went its own way, into a subject or a method most people around you did not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds.",
+  "new": "From your late teens your mind has gone its own way, into a subject or a method most people around you do not follow. You have spent more nights with a question than with company, and the result is a corner of knowledge almost nobody else holds.",
+  "what": "A \"now\" beat, for a gate the reader is still in, is in the simple past.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-16",
+  "key": "POSITION zhengyin_month_stem · domain_climb.Mind.lived",
+  "file": "POSITION/zhengyin_month_stem.json",
+  "path": "domain_climb.Mind.lived",
+  "now": "From your late teens you took in courses, books and advice from people who knew more, and kept nearly all of it. Over those years you learned fastest from the ones who trusted you early, and what they taught has become the base you build on.",
+  "new": "From your late teens you have taken in courses, books and advice from people who knew more, and kept nearly all of it. In that time you have learned fastest from the ones who trusted you early, and what they taught has become the base you build on.",
+  "what": "A \"now\" beat is in the simple past, and \"those years\" pushes an open span into the past.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-17",
+  "key": "POSITION pianyin_month_stem · domain_climb.Mind.lived",
+  "file": "POSITION/pianyin_month_stem.json",
+  "path": "domain_climb.Mind.lived",
+  "now": "Your thinking has set you apart at work since your late teens, quick to reach an odd answer and slow to explain it. You have handed project after project to a finisher once the puzzle was solved, because the finishing bored you.",
+  "new": "Your thinking has set you apart at work since your late teens, quick to reach an odd answer and slow to explain it. You have handed project after project to a finisher once the puzzle was solved, because the finishing bores you.",
+  "what": "The habit is still running, but the reason is in the past tense.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-18",
+  "key": "POSITION shangguan_hour_stem · domain_climb.Growth.lived",
+  "file": "POSITION/shangguan_hour_stem.json",
+  "path": "domain_climb.Growth.lived",
+  "now": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+  "new": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You have grown more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+  "what": "A present-perfect \"now\" beat slips into the simple past.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-19",
+  "key": "POSITION zhengyin_month_branch · domain_climb.Growth.lived_past",
+  "file": "POSITION/zhengyin_month_branch.json",
+  "path": "domain_climb.Growth.lived_past",
+  "now": "In your twenties and early thirties you grew in sheltered steps, under teachers and seniors who prepared you well. You did better than you feared each time you moved, standing on the base they gave you.",
+  "new": "From your late teens to your mid-thirties you grew in sheltered steps, under teachers and seniors who prepared you well. You did better than you feared each time you moved, standing on the base they gave you.",
+  "what": "The span drops the Month Gate's first four years (16 to 19). The slip is in the opening, so the opening changes.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-20",
+  "key": "POSITION pianyin_month_branch · domain_climb.Mind.lived_past",
+  "file": "POSITION/pianyin_month_branch.json",
+  "path": "domain_climb.Mind.lived_past",
+  "now": "In your twenties and early thirties your mind went its own way, into a subject or a method most people around you did not follow. You spent more nights with a question than with company, and the reward was a corner of knowledge almost nobody else held.",
+  "new": "From your late teens to your mid-thirties your mind went its own way, into a subject or a method most people around you did not follow. You spent more nights with a question than with company, and the reward was a corner of knowledge almost nobody else held.",
+  "what": "Same span slip.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-21",
+  "key": "POSITION shangguan_day_branch · domain_climb.Mind.lived_past",
+  "file": "POSITION/shangguan_day_branch.json",
+  "path": "domain_climb.Mind.lived_past",
+  "now": "In your late thirties and forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group.",
+  "new": "From your mid-thirties to your late forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group.",
+  "what": "The span starts two years late and runs past the gate.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-22",
+  "key": "POSITION pianyin_day_branch · domain_climb.Mind.lived_past",
+  "file": "POSITION/pianyin_day_branch.json",
+  "path": "domain_climb.Mind.lived_past",
+  "now": "In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow.",
+  "new": "From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. In those hours you built a command of one unusual field that nobody at home could follow.",
+  "what": "Same span slip. With the fix, \"From those hours\" would repeat the opener.",
+  "report": "group-DD.md",
+  "gate_note": "reworded to pass the Domains rulings gate (2026-11-29)"
+ },
+ {
+  "id": "DD-23",
+  "key": "GOD bijian · decade_lines.Growth.heavy.lived",
+  "file": "GOD/bijian.json",
+  "path": "decade_lines.Growth.heavy.lived",
+  "now": "You measured yourself against your peers and would not ask anyone further along for help. You progressed slower than you needed to, carried by knowing that every skill you gained was your own.",
+  "new": "You measured yourself against your peers and would not ask anyone further along for help. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own.",
+  "what": "The adverb is \"more slowly\".",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-24",
+  "key": "GOD qisha · decade_lines.Growth.heavy.lived",
+  "file": "GOD/qisha.json",
+  "path": "decade_lines.Growth.heavy.lived",
+  "now": "The tests outran the lessons, with one hard stretch after another. On sheer refusal to stop, you kept going and came out tougher and more tired than you expected.",
+  "new": "The tests outran the lessons, with one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected.",
+  "what": "The idiom is \"out of sheer refusal\".",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-25",
+  "key": "GOD bijian · decade_lines.Growth.heavy.ahead",
+  "file": "GOD/bijian.json",
+  "path": "decade_lines.Growth.heavy.ahead",
+  "now": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own last best.",
+  "new": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own best so far.",
+  "what": "\"Last best\" is not an English phrase, and a reader parses it twice.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-26",
+  "key": "POSITION pianyin_hour_stem · domain_climb.Mind.ahead",
+  "file": "POSITION/pianyin_hour_stem.json",
+  "path": "domain_climb.Mind.ahead",
+  "now": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words.",
+  "new": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharp on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words.",
+  "what": "The intended phrase is \"keep your mind sharp\".",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-27",
+  "key": "POSITION qisha_hour_branch · domain_climb.Growth.ahead",
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "now": "Through your Late Chapter you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do.",
+  "new": "Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do.",
+  "what": "\"Through\" appears twice in one clause.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-28",
+  "key": "POSITION bijian_hour_stem · domain_climb.Growth.recognition",
+  "file": "POSITION/bijian_hour_stem.json",
+  "path": "domain_climb.Growth.recognition",
+  "now": "You measure yourself against your own last attempt, never against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
+  "new": "You measure yourself against your own last attempt now, not against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down.",
+  "what": "The Twin decade on the same page says \"You measured yourself against your peers\".",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-29",
+  "key": "GOD qisha · year_domain.Growth",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.GOD qisha · year_domain.Growth",
+  "now": "You grow fastest this year where something forces you to, a deadline or a rival or a role with real stakes.",
+  "new": "You grow most this year where something forces you to, a deadline or an opponent or a role with real stakes.",
+  "what": "\"A rival\" names the Rival inside a General line. \"You grow fastest\" repeats the Rival recognition on D235 and the General decade on D227.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-30",
+  "key": "POSITION pianyin_hour_branch · domain_climb.Growth.ahead",
+  "file": "POSITION/pianyin_hour_branch.json",
+  "path": "domain_climb.Growth.ahead",
+  "now": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out.",
+  "new": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they go on using them long after you have worked them out.",
+  "what": "A forward beat drops into the simple past.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-31",
+  "key": "POSITION zhengyin_hour_stem · domain_climb.Mind.ahead",
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_climb.Mind.ahead",
+  "now": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with.",
+  "new": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and you feel most yourself when someone leaves understanding more than they came with.",
+  "what": "The dropped \"you feel\" makes the reader parse the clause twice.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-32",
+  "key": "POSITION pianyin_month_branch · domain_climb.Mind.recognition",
+  "file": "POSITION/pianyin_month_branch.json",
+  "path": "domain_climb.Mind.recognition",
+  "now": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached alone, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, and it is the thing that matters most.",
+  "new": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached on your own, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, including the part that matters most.",
+  "what": "\"Alone\" appears twice in two sentences, and \"it\" has no clear referent.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-33",
+  "key": "POSITION bijian_year_branch · domain_climb.Growth.recognition",
+  "file": "POSITION/bijian_year_branch.json",
+  "path": "domain_climb.Growth.recognition",
+  "now": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let that close.",
+  "new": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let in.",
+  "what": "\"That close\" points at nothing.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-34",
+  "key": "POSITION pianyin_year_branch · domain_climb.Mind.lived",
+  "file": "POSITION/pianyin_year_branch.json",
+  "path": "domain_climb.Mind.lived",
+  "now": "Whatever you were given to read when you were small, you read past it into subjects nobody around you shared. By your teens you knew more about a few odd things than most adults did, mentioning it only to the one or two people who asked.",
+  "new": "Whatever you were given to read when you were small, you read past it into subjects your family did not share. Before you were fifteen you knew more about a few rare things than most adults did, mentioning it only to the one or two people who asked.",
+  "what": "On D150 this beat follows pianyin_year_stem Mind.lived. Both second sentences open \"By your teens\", and \"odd\" and \"nobody\" each appear twice.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DD-35",
+  "key": "POSITION qisha_hour_branch · domain_climb.Growth.lived",
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "domain_climb.Growth.lived",
+  "now": "In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a hard new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook.",
+  "new": "In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a demanding new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook.",
+  "what": "\"Hard\" appears six times on D147.",
+  "report": "group-DD.md"
+ },
+ {
+  "id": "DE-014",
+  "key": "GOD piancai · decade_lines.Social.helping.ahead",
+  "file": "GOD/piancai.json",
+  "path": "decade_lines.Social.helping.ahead",
+  "now": "New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other.",
+  "new": "New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other.",
+  "what": "The ahead text also serves the current decade, so \"will\" reads as not yet begun. The other 8 of the 10 ahead units use the present.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-015",
+  "key": "GOD shangguan · decade_lines.Social.heavy.ahead",
+  "file": "GOD/shangguan.json",
+  "path": "decade_lines.Social.heavy.ahead",
+  "now": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point.",
+  "new": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point.",
+  "what": "The same slip as DE-014, on a heavy decade the reader is already living.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-017",
+  "key": "POSITION zhengguan_month_branch · domain_climb.Social.lived",
+  "file": "POSITION/zhengguan_month_branch.json",
+  "path": "domain_climb.Social.lived",
+  "now": "Your friendships have grown out of work and shared duties since your late teens, the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by a duty for years after the job ended.",
+  "new": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
+  "what": "The appositive lands on \"your late teens\".",
+  "report": "group-DE.md",
+  "gate_note": "reworded to pass the Domains rulings gate (2026-11-29)"
+ },
+ {
+  "id": "DE-018",
+  "key": "POSITION piancai_month_stem · domain_climb.Social.lived",
+  "file": "POSITION/piancai_month_stem.json",
+  "path": "domain_climb.Social.lived",
+  "now": "Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life.",
+  "new": "Many of your friendships since your late teens have begun far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life.",
+  "what": "\"since\" needs the present perfect, which the second sentence already uses.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-019",
+  "key": "POSITION qisha_year_stem · domain_climb.Social.lived",
+  "file": "POSITION/qisha_year_stem.json",
+  "path": "domain_climb.Social.lived",
+  "now": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. Your friends by your teens were either as tough as you or kept at a distance, and you learned diplomacy slowly.",
+  "new": "As a child you were the one others looked to in a fight or a dare, and you did not give way easily. By your teens your friends were as tough as you, everyone else stayed at a distance, and you learned diplomacy slowly.",
+  "what": "Friends who are kept at a distance are not friends, so the line contradicts itself.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-020",
+  "key": "GOD piancai · year_domain.Social",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.GOD piancai · year_domain.Social",
+  "now": "You move easily this year between groups that never meet each other, carried there by chance meetings and introductions.",
+  "new": "You move easily this year between groups that never meet each other, carried there by introductions and unplanned encounters.",
+  "what": "\"meet\" and \"meetings\" sit in one sentence, and \"chance\" repeats the Horizon decade line and gap.day on four pages.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-021",
+  "key": "GOD piancai · decade_lines.Social.heavy.lived",
+  "file": "GOD/piancai.json",
+  "path": "decade_lines.Social.heavy.lived",
+  "now": "Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
+  "new": "Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
+  "what": "\"many\" and \"place\" each appear twice in one unit.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-022",
+  "key": "GOD jiecai · decade_lines.Social.heavy.ahead",
+  "file": "GOD/jiecai.json",
+  "path": "decade_lines.Social.heavy.ahead",
+  "now": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You win friends back by giving a share freely, and a fair split comes to matter more to you than the prize.",
+  "new": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize.",
+  "what": "\"more\" appears three times and \"win\" twice. On D143 \"you win\" also closes the lead.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-023",
+  "key": "POSITION shishen_year_stem · domain_climb.Social.recognition",
+  "file": "POSITION/shishen_year_stem.json",
+  "path": "domain_climb.Social.recognition",
+  "now": "People warm to you on first meeting, and they remember how you made them feel long after the talk itself. Since being liked was your first way of belonging, you give more than you take in every circle you join, through the meals you host and small kindnesses. Your friends are many and loyal, though you show your worries to very few of them.",
+  "new": "People warm to you on first meeting, and they remember how you made them feel long after the talk itself. Since being liked was your first way of belonging, you give more than you take in every circle you join, through the dinners you host and small kindnesses. Your friends are many and loyal, though you show your worries to very few of them.",
+  "what": "The lead and its own lived beat always show together, and both say \"meals\".",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-024",
+  "key": "POSITION shangguan_year_stem · domain_climb.Social.lived",
+  "file": "POSITION/shangguan_year_stem.json",
+  "path": "domain_climb.Social.lived",
+  "now": "When you were a child, your remarks were the ones other people repeated, at home and in class. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you.",
+  "new": "When you were a child, your remarks were the ones other people repeated, at home and at school. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you.",
+  "what": "\"in class\" appears twice in two consecutive beats.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-025",
+  "key": "POSITION bijian_day_branch · domain_climb.Social.lived_past",
+  "file": "POSITION/bijian_day_branch.json",
+  "path": "domain_climb.Social.lived_past",
+  "now": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship level, with nothing owed in either direction.",
+  "new": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction.",
+  "what": "\"kept … level\" is repeated across the two Twin beats on one page.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-026",
+  "key": "POSITION bijian_month_stem · domain_climb.Social.recognition",
+  "file": "POSITION/bijian_month_stem.json",
+  "path": "domain_climb.Social.recognition",
+  "now": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you drift from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
+  "new": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you pull away from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
+  "what": "\"drift\" is said twice in two lines.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-027",
+  "key": "POSITION jiecai_month_stem · domain_climb.Social.recognition",
+  "file": "POSITION/jiecai_month_stem.json",
+  "path": "domain_climb.Social.recognition",
+  "now": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you respect anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+  "new": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you admire anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+  "what": "\"respect\" is said twice in two lines.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-028",
+  "key": "POSITION zhengguan_month_stem · domain_climb.Social.recognition",
+  "file": "POSITION/zhengguan_month_stem.json",
+  "path": "domain_climb.Social.recognition",
+  "now": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people trust you on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you.",
+  "new": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people find you dependable on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you.",
+  "what": "\"trust\" is said twice in two lines.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-029",
+  "key": "POSITION qisha_year_stem · domain_climb.Social.recognition",
+  "file": "POSITION/qisha_year_stem.json",
+  "path": "domain_climb.Social.recognition",
+  "now": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because respect is what you learned to earn first, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
+  "new": "You walk into a group and people sort themselves around you, some squaring up and others stepping aside. Because being taken seriously is what you learned to earn early, you are slow to relax with new people, and you test them before you trust them. You keep the few friends who push back when you push.",
+  "what": "\"respect … first\" is said twice in two lines.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "DE-030",
+  "key": "POSITION bijian_day_branch · domain_climb.Social.recognition",
+  "file": "POSITION/bijian_day_branch.json",
+  "path": "domain_climb.Social.recognition",
+  "now": "Your closest friends are the few you would let into your home, people who stand level with you. Because an equal footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and can say why each person in it is there.",
+  "new": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
+  "what": "The unit closes on a capacity statement, and \"level\" repeats the headline.",
+  "report": "group-DE.md"
+ },
+ {
+  "id": "SA-050",
+  "key": "POSITION bijian_year_stem · reading",
+  "file": "POSITION/bijian_year_stem.json",
+  "path": "reading",
+  "now": "As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. Asking your family or anyone else for something has stayed the hardest thing you do, and you go without more often than the people around you guess.",
+  "new": "As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. Asking your family or anyone else for something has stayed the hardest thing you do, and you go without more than the people around you guess.",
+  "what": "\"Often\" is on the hedge list.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-051",
+  "key": "POSITION bijian_year_stem · domain_readings.Family",
+  "file": "POSITION/bijian_year_stem.json",
+  "path": "domain_readings.Family",
+  "now": "Your family taught you to stand, and you honor it by standing, meeting duties unasked and giving help you do not owe. You are the relative who does not call needing something. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency.",
+  "new": "Your family taught you to stand, and you honour it by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency.",
+  "what": "American \"honor\", and \"does not call needing something\" is hard to parse.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-052",
+  "key": "POSITION bijian_year_branch · relations",
+  "file": "POSITION/bijian_year_branch.json",
+  "path": "relations",
+  "now": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honoring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
+  "new": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
+  "what": "American spelling.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-053",
+  "key": "POSITION bijian_month_stem · relations",
+  "file": "POSITION/bijian_month_stem.json",
+  "path": "relations",
+  "now": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you, sharpen you and now and then send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life.",
+  "new": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you and sharpen you, and when money is shared they send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life.",
+  "what": "\"Now and then\" hedges a claim the way \"sometimes\" does.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-054",
+  "key": "POSITION bijian_month_stem · health_line",
+  "file": "POSITION/bijian_month_stem.json",
+  "path": "health_line",
+  "now": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the checkups it will not ask for.",
+  "new": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the check-ups it will not ask for.",
+  "what": "British spelling is \"check-ups\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-055",
+  "key": "POSITION bijian_month_branch · health_line",
+  "file": "POSITION/bijian_month_branch.json",
+  "path": "health_line",
+  "now": "You run hot and quiet at work, pushing on until your body stops. Schedule rest as a task, because your body will not ask for it.",
+  "new": "You run hot and quiet at work, and you push on until your body forces a pause. Schedule rest as a task, because your body will not ask for it.",
+  "what": "\"Until your body stops\" pictures a collapse, which is not a wellness word.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-056",
+  "key": "POSITION jiecai_year_stem · domain_readings.Social",
+  "file": "POSITION/jiecai_year_stem.json",
+  "path": "domain_readings.Social",
+  "now": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes.",
+  "new": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn to tell the two apart, because the crowd just watches when trouble comes.",
+  "what": "Advice to learn something \"early\" is addressed to an adult reader whose early years are past.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-057",
+  "key": "POSITION jiecai_year_stem · health_line",
+  "file": "POSITION/jiecai_year_stem.json",
+  "path": "health_line",
+  "now": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp.",
+  "new": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by flat weeks. Eat and sleep at an even pace, and your nerve stays sharp.",
+  "what": "\"Weeks of crashing\" reads as illness, not wellness.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-058",
+  "key": "POSITION jiecai_month_stem · domain_readings.Social",
+  "file": "POSITION/jiecai_month_stem.json",
+  "path": "domain_readings.Social",
+  "now": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth.",
+  "new": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honoured, because that person is the one colleague sure to tell you the truth.",
+  "what": "American spelling.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-059",
+  "key": "POSITION shishen_month_branch · domain_readings.Career",
+  "file": "POSITION/shishen_month_branch.json",
+  "path": "domain_readings.Career",
+  "now": "You run on craft at work, producing steadily through the decades, without drama and better than louder people manage. You are suited to making, feeding, teaching or tending, or any field where your hands know things. Guard your routine like the machinery it is, because your career runs exactly as well as your habits do.",
+  "new": "You run on craft at work, producing steadily through the decades, without drama and better than louder people manage. You are suited to making, feeding, teaching or tending. You also do well in any field where your hands know things. Guard your routine like the machinery it is, because your career runs exactly as well as your habits do.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-060",
+  "key": "POSITION shishen_month_branch · relations",
+  "file": "POSITION/shishen_month_branch.json",
+  "path": "relations",
+  "now": "You work best among fellow makers, colleagues who respect craft, mentors who taught you by hand and, in time, apprentices who watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along.",
+  "new": "You work best among fellow makers and colleagues who respect craft. Mentors taught you by hand, and in time apprentices watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along.",
+  "what": "Four commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-061",
+  "key": "POSITION shishen_month_branch · domain_readings.Health",
+  "file": "POSITION/shishen_month_branch.json",
+  "path": "domain_readings.Health",
+  "now": "Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better toward its end.",
+  "new": "Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better towards its end.",
+  "what": "British usage is \"towards\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-062",
+  "key": "POSITION shishen_month_branch · health_line",
+  "file": "POSITION/shishen_month_branch.json",
+  "path": "health_line",
+  "now": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practice.",
+  "new": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practise.",
+  "what": "British spelling of the verb is \"practise\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-063",
+  "key": "POSITION shangguan_year_stem · reading",
+  "file": "POSITION/shangguan_year_stem.json",
+  "path": "reading",
+  "now": "In class you spotted the flaw in a lesson and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work.",
+  "new": "In class you spotted the flaws in lessons and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work.",
+  "what": "A single scene where Q9 asks for a definite pattern.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-064",
+  "key": "POSITION shangguan_year_branch · domain_readings.Growth",
+  "file": "POSITION/shangguan_year_branch.json",
+  "path": "domain_readings.Growth",
+  "now": "You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material, like systems, drafts and broken things, and it turns from rebellion into engineering.",
+  "new": "You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material such as systems, drafts and broken things, and it turns from rebellion into engineering.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-065",
+  "key": "POSITION shangguan_year_branch · health_line",
+  "file": "POSITION/shangguan_year_branch.json",
+  "path": "health_line",
+  "now": "You stay on guard from old friction, tensing your jaw and shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over.",
+  "new": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over.",
+  "what": "Two body parts in one line.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-066",
+  "key": "POSITION shangguan_month_stem · domain_readings.Career",
+  "file": "POSITION/shangguan_month_stem.json",
+  "path": "domain_readings.Career",
+  "now": "People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it, like pitching, teaching, creating or leading from the front. Close supervision drains you and a spotlight feeds you.",
+  "new": "People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it. Pitching, teaching, creating and leading from the front all suit you. Close supervision drains you and a spotlight feeds you.",
+  "what": "Four commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-067",
+  "key": "POSITION shangguan_month_stem · domain_readings.Social",
+  "file": "POSITION/shangguan_month_stem.json",
+  "path": "domain_readings.Social",
+  "now": "You split your professional circle on contact into champions and detractors, with few people in between. Your champions carry you further than any consensus would. Collect them on purpose, thank them loudly and let the detractors keep each other company. Being polarizing works as a strategy when you choose the sides.",
+  "new": "You split your professional circle on contact into champions and detractors, with few people in between. Your champions carry you further than any consensus would. Collect them on purpose, thank them loudly and let the detractors keep each other company. Being polarising works as a strategy when you choose the sides.",
+  "what": "British spelling is \"polarising\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-068",
+  "key": "POSITION shangguan_month_branch · domain_readings.Career",
+  "file": "POSITION/shangguan_month_branch.json",
+  "path": "domain_readings.Career",
+  "now": "Whatever your title says, you work as an improver, because you see the better version at once and cannot unsee it. Work where revision is the job, like editing, design, strategy or reform, pays you for what others put up with in you. Aim your critique at systems, since systems thank you and people vary.",
+  "new": "Whatever your title says, you work as an improver, because you see the better version at once and cannot unsee it. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. Aim your critique at systems, since systems thank you and people vary.",
+  "what": "A garden-path sentence (\"Work\" first reads as a command) with four commas.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-069",
+  "key": "POSITION piancai_year_stem · turn_friction",
+  "file": "POSITION/piancai_year_stem.json",
+  "path": "turn_friction",
+  "now": "When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you.",
+  "new": "When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you.",
+  "what": "British spelling is \"favours\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-070",
+  "key": "POSITION piancai_year_branch · domain_readings.Wealth",
+  "file": "POSITION/piancai_year_branch.json",
+  "path": "domain_readings.Wealth",
+  "now": "Your money carries a passport, because you find your openings away from home, in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time.",
+  "new": "Your money carries a passport, because you find your openings away from home. They come in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-071",
+  "key": "POSITION zhengcai_year_stem · reading",
+  "file": "POSITION/zhengcai_year_stem.json",
+  "path": "reading",
+  "now": "You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. You still run every budget on the habits you formed before sixteen, and they are why your savings grow when others stall.",
+  "new": "You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. You run every budget on habits you formed as a child, and they are why your savings grow when others stall.",
+  "what": "An age written as a word gets round the no-digits law, because ages live in the labels.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-072",
+  "key": "POSITION zhengcai_year_stem · domain_readings.Family",
+  "file": "POSITION/zhengcai_year_stem.json",
+  "path": "domain_readings.Family",
+  "now": "You treat family as a well-run estate more than a stage, meeting obligations, honoring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honor rather than a tax.",
+  "new": "You treat family as a well-run estate more than a stage, meeting obligations, honouring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honour and not a tax.",
+  "what": "American spelling twice, and \"rather than\" twice in one paragraph.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-073",
+  "key": "POSITION zhengcai_year_stem · relations",
+  "file": "POSITION/zhengcai_year_stem.json",
+  "path": "relations",
+  "now": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honor into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe.",
+  "new": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honour into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe.",
+  "what": "American spelling.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-074",
+  "key": "POSITION zhengcai_year_branch · relations",
+  "file": "POSITION/zhengcai_year_branch.json",
+  "path": "relations",
+  "now": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them.",
+  "new": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them.",
+  "what": "\"Decades later\" cannot be true for a reader in their twenties, and \"honor\" is American spelling.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-075",
+  "key": "POSITION zhengcai_month_stem · domain_readings.Wealth",
+  "file": "POSITION/zhengcai_month_stem.json",
+  "path": "domain_readings.Wealth",
+  "now": "You build wealth on schedule, banking your salary and earning each raise, on a smooth line while other people spike and crash. The pattern rewards your patience and punishes borrowed excitement. Stay in your own lane, with steady work and steady saving, and that lane keeps rising, because for you predictability is what pays.",
+  "new": "You build wealth on schedule, banking your salary and earning each raise, on a smooth line while other people spike and crash. The pattern rewards your patience and punishes borrowed excitement. Stay in your own lane, with steady work and steady saving. That lane keeps rising, because for you predictability is what pays.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-076",
+  "key": "POSITION zhengcai_month_stem · relations",
+  "file": "POSITION/zhengcai_month_stem.json",
+  "path": "relations",
+  "now": "At work your people are the bosses who hand you the books and the colleagues whose messes you quietly sort out. Being trusted is your standing with them. Ask to be paid for it now and then, in raises, titles and first pick, since trust you leave unpriced turns into furniture people stop noticing.",
+  "new": "At work your people are the bosses who hand you the books and the colleagues whose messes you quietly sort out. Being trusted is your standing with them. Ask to be paid for it in raises, titles and first pick. Trust you leave unpriced turns into furniture people stop noticing.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-077",
+  "key": "POSITION zhengcai_month_branch · teaser",
+  "file": "POSITION/zhengcai_month_branch.json",
+  "path": "teaser",
+  "now": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs.",
+  "new": "You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs.",
+  "what": "\"It\" has no clear antecedent (the prime, the ground, the assets).",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-078",
+  "key": "POSITION qisha_year_stem · domain_readings.Career",
+  "file": "POSITION/qisha_year_stem.json",
+  "path": "domain_readings.Career",
+  "now": "You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armor for, since you wear it either way.",
+  "new": "You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armour for, since you wear it either way.",
+  "what": "British spelling is \"armour\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-079",
+  "key": "POSITION qisha_year_stem · turn_friction",
+  "file": "POSITION/qisha_year_stem.json",
+  "path": "turn_friction",
+  "now": "When your armor stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose.",
+  "new": "When your armour stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose.",
+  "what": "British spelling is \"armour\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-080",
+  "key": "POSITION qisha_year_stem · relations",
+  "file": "POSITION/qisha_year_stem.json",
+  "path": "relations",
+  "now": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and, in their own way, shaped you most. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was.",
+  "new": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-081",
+  "key": "POSITION qisha_year_branch · domain_readings.Growth",
+  "file": "POSITION/qisha_year_branch.json",
+  "path": "domain_readings.Growth",
+  "now": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now, through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a scar.",
+  "new": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a weight.",
+  "what": "Three commas in one sentence, and \"scar\" is a wound word.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-082",
+  "key": "POSITION qisha_year_branch · health_line",
+  "file": "POSITION/qisha_year_branch.json",
+  "path": "health_line",
+  "now": "You have deep reserves and spend them in private, so exhaustion reaches you before you heed any warning. Set up your own warning signs and then heed them.",
+  "new": "You have deep reserves and spend them in private, so exhaustion reaches you before any signal does. Set up your own warning signs and then heed them.",
+  "what": "\"Heed\" and \"warning\" each twice in a 27-word line.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-083",
+  "key": "POSITION qisha_month_stem · teaser",
+  "file": "POSITION/qisha_month_stem.json",
+  "path": "teaser",
+  "now": "The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack.",
+  "new": "The working world reads command on you before you speak. Careers with stakes suit you, and you rise fastest where others crack.",
+  "what": "\"Rank\" is the Magistrate's word, while the General rises through pressure.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-084",
+  "key": "POSITION zhengguan_year_stem · domain_readings.Family",
+  "file": "POSITION/zhengguan_year_stem.json",
+  "path": "domain_readings.Family",
+  "now": "You were raised in a family that wore its order openly and met its standards where the neighbors could see. The family name brings you expectations and privileges in equal weight. Carry it lightly, break its pointless rules in private, and hand it on in better shape than you got it, because that is the whole job.",
+  "new": "You were raised in a family that wore its order openly and met its standards where the neighbours could see. The family name brings you expectations and privileges in equal weight. Carry it lightly and break its pointless rules in private. Hand it on in better shape than you got it, because that is the whole job.",
+  "what": "American \"neighbors\" on a page whose reading says \"neighbours\", and three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-085",
+  "key": "POSITION zhengguan_year_stem · relations",
+  "file": "POSITION/zhengguan_year_stem.json",
+  "path": "relations",
+  "now": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honor the standing and renegotiate the expectations, because both are ways of being a good child to them.",
+  "new": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honour the standing and renegotiate the expectations, because both are ways of being a good child to them.",
+  "what": "American spelling.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-086",
+  "key": "POSITION zhengguan_year_branch · turn_catalyst",
+  "file": "POSITION/zhengguan_year_branch.json",
+  "path": "turn_catalyst",
+  "now": "You have discipline to spare and no chosen framework, so it sits idle. Enroll in one worthy program this year, because your discipline wants a ladder.",
+  "new": "You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder.",
+  "what": "British spelling is \"Enrol\" and \"programme\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-087",
+  "key": "POSITION zhengguan_month_stem · domain_readings.Career",
+  "file": "POSITION/zhengguan_month_stem.json",
+  "path": "domain_readings.Career",
+  "now": "At work people see the officer in you, reliable, correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
+  "new": "At work people see the officer in you, reliable and correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-088",
+  "key": "POSITION zhengguan_month_stem · health_line",
+  "file": "POSITION/zhengguan_month_stem.json",
+  "path": "health_line",
+  "now": "You carry on with your duties and file your body’s aches and strains under later. Open that file once a season with a professional.",
+  "new": "You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional.",
+  "what": "\"Aches\" is a pain word.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-089",
+  "key": "POSITION zhengguan_month_branch · domain_readings.Growth",
+  "file": "POSITION/zhengguan_month_branch.json",
+  "path": "domain_readings.Growth",
+  "now": "You grow inside frameworks and outgrow them on schedule, as each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
+  "new": "You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-090",
+  "key": "POSITION zhengguan_month_branch · domain_readings.Social",
+  "file": "POSITION/zhengguan_month_branch.json",
+  "path": "domain_readings.Social",
+  "now": "When you join a team or a committee, it settles down and starts to work, because people organize themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands.",
+  "new": "When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands.",
+  "what": "British spelling is \"organise\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-091",
+  "key": "POSITION pianyin_year_branch · domain_readings.Family",
+  "file": "POSITION/pianyin_year_branch.json",
+  "path": "domain_readings.Family",
+  "now": "You were nurtured in roundabout ways, through books, silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
+  "new": "You were nurtured in roundabout ways, through books and silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-092",
+  "key": "POSITION pianyin_month_stem · teaser",
+  "file": "POSITION/pianyin_month_stem.json",
+  "path": "teaser",
+  "now": "You come across at work as the specialist with an odd angle, the diagnostician who reads between lines. Build your career inside your niche instead of climbing a ladder.",
+  "new": "You come across at work as the specialist with an odd angle, the one who reads between the lines. Build your career inside your niche instead of climbing a ladder.",
+  "what": "\"Diagnostician\" is above B2, and the idiom is \"between the lines\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-093",
+  "key": "POSITION pianyin_month_stem · domain_readings.Career",
+  "file": "POSITION/pianyin_month_stem.json",
+  "path": "domain_readings.Career",
+  "now": "Colleagues spot your odd angle first and see you as the specialist and diagnostician who reads between the lines. Your niche pays better than the ladder, and your name grows with every unsolvable problem you crack. Name your specialty in public, because staying unknown is the only price you pay here.",
+  "new": "Colleagues spot your odd angle first and see you as the specialist who reads between the lines. Your niche pays better than the ladder, and your name grows with every unsolvable problem you crack. Name your speciality in public, because staying unknown is the only price you pay here.",
+  "what": "\"Diagnostician\" is above B2, and British spelling is \"speciality\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-094",
+  "key": "POSITION pianyin_month_branch · domain_readings.Career",
+  "file": "POSITION/pianyin_month_branch.json",
+  "path": "domain_readings.Career",
+  "now": "Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your specialty in public and let the strange work find you, because it is already looking for you.",
+  "new": "Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your speciality in public and let the strange work find you, because it is already looking for you.",
+  "what": "British spelling is \"speciality\".",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-095",
+  "key": "POSITION pianyin_month_branch · relations",
+  "file": "POSITION/pianyin_month_branch.json",
+  "path": "relations",
+  "now": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. They were sent your way, and in time you become one yourself.",
+  "new": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. You seek them out, and in time you become one yourself.",
+  "what": "\"Sent your way\" implies a sender, which is fate language.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-096",
+  "key": "POSITION zhengyin_year_branch · domain_readings.Family",
+  "file": "POSITION/zhengyin_year_branch.json",
+  "path": "domain_readings.Family",
+  "now": "You were nurtured for real early on, by a mother’s warmth that sank in or by a caretaker whose steadiness became your own nervous system. You trust first because trust proved itself to you early. Guard that habit, because it is rarer than any talent and worth more.",
+  "new": "You were nurtured for real early on, by a mother’s warmth that sank in or by a caretaker whose steadiness became your own. You trust first because trust proved itself to you early. Guard that habit, because it is rarer than any talent and worth more.",
+  "what": "\"Nervous system\" is on the banned list.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-097",
+  "key": "POSITION zhengyin_month_branch · teaser",
+  "file": "POSITION/zhengyin_month_branch.json",
+  "path": "teaser",
+  "now": "In your prime learning lifts you, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well.",
+  "new": "In your prime you rise on learning, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well.",
+  "what": "Without a comma this reads as \"prime learning\", and adding one would make three commas.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "SA-098",
+  "key": "POSITION zhengyin_month_branch · domain_readings.Growth",
+  "file": "POSITION/zhengyin_month_branch.json",
+  "path": "domain_readings.Growth",
+  "now": "You face a gentle risk as you grow, because shelter can turn into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence.",
+  "new": "You face a gentle risk as you grow, because shelter turns into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence.",
+  "what": "\"Can\" hedges the claim.",
+  "report": "group-SA.md"
+ },
+ {
+  "id": "DC-024",
+  "key": "POSITION qisha_month_stem · domain_climb.Career.lived",
+  "file": "POSITION/qisha_month_stem.json",
+  "path": "domain_climb.Career.lived",
+  "now": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the project rescued. Your promotions have come out of the worst weeks, each one earned by the nerve you showed when a project was close to failing.",
+  "new": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the deal rescued. You have been promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse.",
+  "what": "\"Project\" and \"out of\" twice each in one unit. On D145 \"project\" prints four times on the page.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-024",
+  "key": "POSITION qisha_month_stem · domain_climb.Career.lived_past",
+  "file": "POSITION/qisha_month_stem.json",
+  "path": "domain_climb.Career.lived_past",
+  "now": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the project rescued. Your promotions came out of the worst weeks, each one earned by the nerve you showed when a project was close to failing.",
+  "new": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the deal rescued. You were promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse.",
+  "what": "\"Project\" and \"out of\" twice each in one unit. On D145 \"project\" prints four times on the page.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-025",
+  "key": "POSITION jiecai_month_stem · domain_climb.Career.lived",
+  "file": "POSITION/jiecai_month_stem.json",
+  "path": "domain_climb.Career.lived",
+  "now": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. You have learned from the bids that soured over a vague split to agree who gets what before any work starts.",
+  "new": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you have learned to agree who gets what before any work starts.",
+  "what": "\"Bids\" twice, and \"learned from … to agree\" splits the verb from its object, so the sentence parses twice.",
+  "report": "group-DC.md",
+  "gate_note": "reworded to pass the Domains rulings gate (2026-11-29)"
+ },
+ {
+  "id": "DC-025",
+  "key": "POSITION jiecai_month_stem · domain_climb.Career.lived_past",
+  "file": "POSITION/jiecai_month_stem.json",
+  "path": "domain_climb.Career.lived_past",
+  "now": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. You learned from the bids that soured over a vague split to agree who got what before any work started.",
+  "new": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you learned to agree who got what before any work started.",
+  "what": "\"Bids\" twice, and \"learned from … to agree\" splits the verb from its object, so the sentence parses twice.",
+  "report": "group-DC.md",
+  "gate_note": "reworded to pass the Domains rulings gate (2026-11-29)"
+ },
+ {
+  "id": "DC-026",
+  "key": "POSITION zhengyin_month_branch · domain_climb.Career.lived",
+  "file": "POSITION/zhengyin_month_branch.json",
+  "path": "domain_climb.Career.lived",
+  "now": "Your progress at work since your late teens has come through what you studied, with each qualification carrying you a step further. You have proved right every mentor who put your name forward before you felt ready.",
+  "new": "Your progress at work since your late teens has come through what you studied, with each course you finished carrying you a step further. You have proved right every mentor who believed in you before you felt ready.",
+  "what": "The Sage at the stem says \"quietly put your name forward\" and \"collected qualifications\", so both phrases print twice on D085. \"Trusted\" would clash with the Sage recognition, so the fix avoids it.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-026",
+  "key": "POSITION zhengyin_month_branch · domain_climb.Career.lived_past",
+  "file": "POSITION/zhengyin_month_branch.json",
+  "path": "domain_climb.Career.lived_past",
+  "now": "Your progress at work in your twenties and early thirties came through what you studied, with each qualification carrying you a step further. You proved right every mentor who put your name forward before you felt ready.",
+  "new": "Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready.",
+  "what": "The Sage at the stem says \"quietly put your name forward\" and \"collected qualifications\", so both phrases print twice on D085. \"Trusted\" would clash with the Sage recognition, so the fix avoids it.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-027",
+  "key": "POSITION pianyin_month_stem · domain_climb.Career.lived",
+  "file": "POSITION/pianyin_month_stem.json",
+  "path": "domain_climb.Career.lived",
+  "now": "Work with an odd corner to it has drawn you since your late teens, a niche most people around you ignored. You have watched people easier to explain win the early promotions and then been sent for when their fixes failed.",
+  "new": "Work with an odd corner to it has drawn you since your late teens, a niche most people around you ignored. You have watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed.",
+  "what": "\"Have … been sent for\" hangs on a distant auxiliary. In the past version, \"got sent for\" drops the register, and on D022 \"sent for\" also closes the Virtuoso beat.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-027",
+  "key": "POSITION pianyin_month_stem · domain_climb.Career.lived_past",
+  "file": "POSITION/pianyin_month_stem.json",
+  "path": "domain_climb.Career.lived_past",
+  "now": "Between sixteen and your mid-thirties, work with an odd corner to it drew you, a niche most people around you ignored. You watched people easier to explain win the early promotions and then got sent for when their fixes failed.",
+  "new": "Between sixteen and your mid-thirties, work with an odd corner to it drew you, a niche most people around you ignored. You watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed.",
+  "what": "\"Have … been sent for\" hangs on a distant auxiliary. In the past version, \"got sent for\" drops the register, and on D022 \"sent for\" also closes the Virtuoso beat.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-028",
+  "key": "POSITION shangguan_month_branch · domain_climb.Career.lived",
+  "file": "POSITION/shangguan_month_branch.json",
+  "path": "domain_climb.Career.lived",
+  "now": "In class, in teams and in your first jobs you have been the one who said out loud what could be better. You have clashed with bosses over it, and they have been the ones who sent for you when something needed fixing.",
+  "new": "In class, in teams and in your first jobs you have been the one who said out loud what could be better. You have clashed with bosses over it, and you are still the first person they call when a project goes wrong.",
+  "what": "The close's subject is the bosses, not the reader, and \"sent for\" repeats the Alchemist beat on D022.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-028",
+  "key": "POSITION shangguan_month_branch · domain_climb.Career.lived_past",
+  "file": "POSITION/shangguan_month_branch.json",
+  "path": "domain_climb.Career.lived_past",
+  "now": "Through your Rising Chapter, in class and in teams and in your first jobs, you were the one who said out loud what could be better. You clashed with bosses over it, and they were the ones who sent for you when something needed fixing.",
+  "new": "Through your Rising Chapter, in class and in teams and in your first jobs, you were the one who said out loud what could be better. You clashed with bosses over it, yet they called you first when a project went wrong.",
+  "what": "The close's subject is the bosses, not the reader, and \"sent for\" repeats the Alchemist beat on D022.",
+  "report": "group-DC.md",
+  "gate_note": "reworded to pass the Domains rulings gate (2026-11-29)"
+ },
+ {
+  "id": "DC-036",
+  "key": "POSITION bijian_month_branch · domain_climb.Career.lived",
+  "file": "POSITION/bijian_month_branch.json",
+  "path": "domain_climb.Career.lived",
+  "now": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that carries your name alone, made in the jobs that gave you a free hand.",
+  "new": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that is yours alone, made in the jobs that gave you a free hand.",
+  "what": "\"Name\" already sits in the recognition above it (\"want your name on the result\"). The lived_past also closes on the DC-003 frame.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "DC-036",
+  "key": "POSITION bijian_month_branch · domain_climb.Career.lived_past",
+  "file": "POSITION/bijian_month_branch.json",
+  "path": "domain_climb.Career.lived_past",
+  "now": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You came out of those years with a body of work under your name alone, made in the jobs that gave you a free hand.",
+  "new": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You left those years with a body of work that is yours alone, made in the jobs that gave you a free hand.",
+  "what": "\"Name\" already sits in the recognition above it (\"want your name on the result\"). The lived_past also closes on the DC-003 frame.",
+  "report": "group-DC.md"
+ },
+ {
+  "id": "SB-67",
+  "key": "POSITION bijian_hour_stem · domain_readings.Family",
+  "file": "POSITION/bijian_hour_stem.json",
+  "path": "domain_readings.Family",
+  "now": "In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both after you are gone.",
+  "new": "In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both from you.",
+  "what": "A death reference, which Q11 bars.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-68",
+  "key": "POSITION bijian_hour_stem · domain_readings.Growth",
+  "file": "POSITION/bijian_hour_stem.json",
+  "path": "domain_readings.Growth",
+  "now": "You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use your last decades to finish becoming who you are.",
+  "new": "You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use those decades to finish becoming who you are.",
+  "what": "A mortality frame on a growth line.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-69",
+  "key": "POSITION bijian_hour_branch · relations",
+  "file": "POSITION/bijian_hour_branch.json",
+  "path": "relations",
+  "now": "You share your later years with the equals you chose, old friends with a key to your house, children who grew into your peers, and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width.",
+  "new": "You share your later years with the equals you chose. They are old friends with a key to your house, children who grew into your peers and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-70",
+  "key": "POSITION jiecai_day_branch · domain_readings.Wealth",
+  "file": "POSITION/jiecai_day_branch.json",
+  "path": "domain_readings.Wealth",
+  "now": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money.",
+  "new": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it costs you. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money.",
+  "what": "A pain word.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-71",
+  "key": "POSITION jiecai_hour_stem · domain_readings.Growth",
+  "file": "POSITION/jiecai_hour_stem.json",
+  "path": "domain_readings.Growth",
+  "now": "In your Late Chapter you grow through young, daring people, their ventures and their nerve, with your experienced judgment on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely.",
+  "new": "In your Late Chapter you grow through young and daring people, their ventures and their nerve, with your experienced judgement on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely.",
+  "what": "Three commas, and American 'judgment' (S055 has 'judgement').",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-72",
+  "key": "POSITION jiecai_hour_stem · turn_catalyst",
+  "file": "POSITION/jiecai_hour_stem.json",
+  "path": "turn_catalyst",
+  "now": "When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter.",
+  "new": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Back one small bold venture this year and stay a player in your Late Chapter.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-73",
+  "key": "POSITION jiecai_hour_branch · domain_readings.Wealth",
+  "file": "POSITION/jiecai_hour_branch.json",
+  "path": "domain_readings.Wealth",
+  "now": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted.",
+  "new": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honour. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-74",
+  "key": "POSITION shishen_day_branch · turn_friction",
+  "file": "POSITION/shishen_day_branch.json",
+  "path": "turn_friction",
+  "now": "When comfort takes over your home, you heap on sweetness and ease until life there feels cozy but not quite alive. Add one shared challenge to the household diet.",
+  "new": "When comfort takes over your home, you heap on sweetness and ease until life there feels cosy but not quite alive. Add one shared challenge to the household diet.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-75",
+  "key": "POSITION shishen_hour_stem · domain_readings.Career",
+  "file": "POSITION/shishen_hour_stem.json",
+  "path": "domain_readings.Career",
+  "now": "Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people, at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story.",
+  "new": "Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-76",
+  "key": "POSITION shishen_hour_branch · relations",
+  "file": "POSITION/shishen_hour_branch.json",
+  "path": "relations",
+  "now": "Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
+  "new": "Your people in later life are the regulars at your table, your children, your old friends and the neighbour who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-77",
+  "key": "POSITION shishen_hour_branch · shadow_line",
+  "file": "POSITION/shishen_hour_branch.json",
+  "path": "shadow_line",
+  "now": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness.",
+  "new": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy and sweet stillness.",
+  "what": "Three commas, and American 'cozy'.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-78",
+  "key": "POSITION shangguan_day_branch · turn_catalyst",
+  "file": "POSITION/shangguan_day_branch.json",
+  "path": "turn_catalyst",
+  "now": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim.",
+  "new": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner has first claim on it.",
+  "what": "Past tense for a claim that holds now.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-79",
+  "key": "POSITION shangguan_hour_stem · domain_readings.Growth",
+  "file": "POSITION/shangguan_hour_stem.json",
+  "path": "domain_readings.Growth",
+  "now": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule.",
+  "new": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to. You look for new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candour matures into wisdom on schedule.",
+  "what": "Three commas, and American 'candor'.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-80",
+  "key": "POSITION shangguan_hour_stem · shadow_line",
+  "file": "POSITION/shangguan_hour_stem.json",
+  "path": "shadow_line",
+  "now": "When having the last word becomes your only goal, you end up right, ringing and alone.",
+  "new": "When having the last word becomes your only goal, you end up right, loud and alone.",
+  "what": "'Ringing' is not a state a person ends up in.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-81",
+  "key": "POSITION shangguan_hour_branch · turn_catalyst",
+  "file": "POSITION/shangguan_hour_branch.json",
+  "path": "turn_catalyst",
+  "now": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age.",
+  "new": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age.",
+  "what": "'Feeds you' is the locked relation word for what feeds the reader, here used of output.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-82",
+  "key": "POSITION piancai_day_branch · domain_readings.Love",
+  "file": "POSITION/piancai_day_branch.json",
+  "path": "domain_readings.Love",
+  "now": "You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips, and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting.",
+  "new": "You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting.",
+  "what": "Three commas in one sentence (a serial comma).",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-83",
+  "key": "POSITION piancai_day_branch · health_line",
+  "file": "POSITION/piancai_day_branch.json",
+  "path": "health_line",
+  "now": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep traveling, and you stay young in spirit.",
+  "new": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep travelling, and you stay young in spirit.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-84",
+  "key": "POSITION piancai_hour_stem · relations",
+  "file": "POSITION/piancai_hour_stem.json",
+  "path": "relations",
+  "now": "You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger, and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts.",
+  "new": "You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts.",
+  "what": "Three commas in one sentence (a serial comma).",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-85",
+  "key": "POSITION piancai_hour_branch · domain_readings.Family",
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "domain_readings.Family",
+  "now": "In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologizing. They are what your family really inherits from you, and you are the natural one to sponsor them.",
+  "new": "In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologising. They are what your family really inherits from you, and you are the natural one to sponsor them.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-86",
+  "key": "POSITION piancai_hour_branch · domain_readings.Wealth",
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "domain_readings.Wealth",
+  "now": "Your money keeps moving in later life, into ventures, trips and your family’s growth, and all of it draws on your reach. You need one discipline, a floor of savings that stays put while you travel. Set that floor, then leave it alone, and let the rest circulate the way your money likes to.",
+  "new": "In later life your money keeps moving into ventures, trips and your family’s growth, and all of it draws on your reach. You need one discipline, a floor of savings that stays put while you travel. Set that floor, then leave it alone, and let the rest circulate the way your money likes to.",
+  "what": "Three commas in one sentence.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-87",
+  "key": "POSITION piancai_hour_branch · relations",
+  "file": "POSITION/piancai_hour_branch.json",
+  "path": "relations",
+  "now": "You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by traveling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving.",
+  "new": "You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by travelling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-88",
+  "key": "POSITION zhengcai_hour_branch · domain_readings.Wealth",
+  "file": "POSITION/zhengcai_hour_branch.json",
+  "path": "domain_readings.Wealth",
+  "now": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort, on purpose, because you have earned it twice over.",
+  "new": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort on purpose, because you have earned it twice over.",
+  "what": "Three commas in one sentence (the estate stays for SB-03).",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-89",
+  "key": "POSITION qisha_hour_stem · health_line",
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "health_line",
+  "now": "Your strength in later life is real, and you hoard tension in your body as well. Take your armor off every night, with a small ritual if that helps.",
+  "new": "Your strength in later life is real, and you hoard tension in your body as well. Take your armour off every night, with a small ritual if that helps.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-90",
+  "key": "POSITION qisha_hour_stem · turn_catalyst",
+  "file": "POSITION/qisha_hour_stem.json",
+  "path": "turn_catalyst",
+  "now": "When you decline the service your authority is ready for, you leave your watch unmanned. Answer the next call, since these years honor the people who still answer.",
+  "new": "When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer.",
+  "what": "A gendered compound, and American 'honor'.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-91",
+  "key": "POSITION qisha_hour_branch · shadow_line",
+  "file": "POSITION/qisha_hour_branch.json",
+  "path": "shadow_line",
+  "now": "When you protect your family too hard, you hem them in, and the people you love end up safe but a little imprisoned.",
+  "new": "When you protect your family too hard, you hem them in, and the people you love end up safe but short of air.",
+  "what": "It pictures the family as prisoners and repeats 'hem them in'.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-92",
+  "key": "POSITION zhengguan_hour_stem · teaser",
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "teaser",
+  "now": "Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
+  "new": "Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
+  "what": "American spelling (teaser corpus marked LOCKED: a spelling fix is for the owner's list if so).",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-93",
+  "key": "POSITION zhengguan_hour_stem · turn_friction",
+  "file": "POSITION/zhengguan_hour_stem.json",
+  "path": "turn_friction",
+  "now": "If your standards run too high, you check even your grandchildren for correctness from three generations away. Retire the inspector in you and keep the grandparent.",
+  "new": "If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent.",
+  "what": "Grandchildren are two generations away.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-94",
+  "key": "POSITION zhengguan_hour_branch · domain_readings.Growth",
+  "file": "POSITION/zhengguan_hour_branch.json",
+  "path": "domain_readings.Growth",
+  "now": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a craftsman finishes wood, patiently, until it glows.",
+  "new": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a carpenter finishes wood, patiently, until it glows.",
+  "what": "A gendered noun.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-95",
+  "key": "POSITION zhengguan_hour_branch · relations",
+  "file": "POSITION/zhengguan_hour_branch.json",
+  "path": "relations",
+  "now": "In your Late Chapter your family organizes itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
+  "new": "In your Late Chapter your family organises itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-96",
+  "key": "POSITION zhengyin_hour_stem · domain_readings.Growth",
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "domain_readings.Growth",
+  "now": "In your later years you grow by giving your learning a form, in classes, letters and notes that last after you. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
+  "new": "In your later years you grow by giving your learning a form, in classes, letters and notes that others keep. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
+  "what": "A mortality frame.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-97",
+  "key": "POSITION zhengyin_hour_stem · reading",
+  "file": "POSITION/zhengyin_hour_stem.json",
+  "path": "reading",
+  "now": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone's. Your family treats you as the person to call when something goes wrong. You hear other people's troubles far more often than anyone asks after you, and you feel that on quiet evenings.",
+  "new": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone's. Your family treats you as the person to call when something goes wrong. You hear other people's troubles far more than anyone asks after you, and you feel that on quiet evenings.",
+  "what": "'Often' is on the hedge list.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "SB-98",
+  "key": "POSITION zhengyin_hour_branch · relations",
+  "file": "POSITION/zhengyin_hour_branch.json",
+  "path": "relations",
+  "now": "Later on you are looked after by your children, your old students and the neighbors you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
+  "new": "Later on you are looked after by your children, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
+  "what": "American spelling.",
+  "report": "group-SB.md"
+ },
+ {
+  "id": "BB-37",
+  "key": "TEMPLATED tpl_depth · rescue.officer.lived",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · rescue.officer.lived",
+  "now": "Outside pressure protects it, a boss or a rule or a deadline, and you met that pressure in decades now behind you.",
+  "new": "Outside pressure protects it, a boss or a rule or a deadline, and you met that pressure in years now behind you.",
+  "what": "Plural for a single lived decade.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-37",
+  "key": "TEMPLATED tpl_depth · rescue.output.lived",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · rescue.output.lived",
+  "now": "What you make protects it, work you finish and show, and you found the time for it in decades now behind you.",
+  "new": "What you make protects it, work you finish and show, and you found the time for it in years now behind you.",
+  "what": "Plural for a single lived decade.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-37",
+  "key": "TEMPLATED tpl_depth · rescue.seal.lived",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · rescue.seal.lived",
+  "now": "Support protects it, a teacher or a backer or a home base, and you found that support in decades now behind you.",
+  "new": "Support protects it, a teacher or a backer or a home base, and you found that support in years now behind you.",
+  "what": "Plural for a single lived decade.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "BB-37",
+  "key": "TEMPLATED tpl_depth · rescue.wealth.lived",
+  "file": "TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · rescue.wealth.lived",
+  "now": "Money protects it, a steady income or a shared venture, and you met it in decades now behind you.",
+  "new": "Money protects it, a steady income or a shared venture, and you met it in years now behind you.",
+  "what": "Plural for a single lived decade.",
+  "report": "group-BB.md"
+ },
+ {
+  "id": "DA-41",
+  "key": "POSITION zhengyin_day_branch · domain_climb.Family.lived_past",
+  "file": "POSITION/zhengyin_day_branch.json",
+  "path": "domain_climb.Family.lived_past",
+  "now": "In your late thirties and forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say.",
+  "new": "From your mid-thirties through your forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say.",
+  "what": "The Home Chapter opens at 35, as its label and the same seats' ahead beats say.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-41",
+  "key": "POSITION shishen_day_branch · domain_climb.Family.lived_past",
+  "file": "POSITION/shishen_day_branch.json",
+  "path": "domain_climb.Family.lived_past",
+  "now": "In your late thirties and forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent.",
+  "new": "From your mid-thirties through your forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent.",
+  "what": "The Home Chapter opens at 35, as its label and the same seats' ahead beats say.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DA-41",
+  "key": "POSITION zhengguan_day_branch · domain_climb.Family.lived_past",
+  "file": "POSITION/zhengguan_day_branch.json",
+  "path": "domain_climb.Family.lived_past",
+  "now": "In your late thirties and forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it.",
+  "new": "From your mid-thirties through your forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it.",
+  "what": "The Home Chapter opens at 35, as its label and the same seats' ahead beats say.",
+  "report": "group-DA.md"
+ },
+ {
+  "id": "DB-039",
+  "key": "TEMPLATED tpl_domains · domain_waiting.Wealth",
+  "file": "TEMPLATED/tpl_domains.json",
+  "path": "domain_waiting.Wealth",
+  "now": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course.",
+  "new": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, and each one sets its own course.",
+  "what": "At 29 words the unit is under its 30-word floor, and it ends on a participle tail.",
+  "report": "group-DB.md"
+ }
+]

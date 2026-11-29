@@ -158,6 +158,9 @@
       },
       "retired_2026-11-29_humanized": {
         "decade_lines.Career.helping.ahead": "Your work gains structure, a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it."
+      },
+      "retired_2026-11-29_reaudit": {
+        "decade_lines.Career.helping.ahead": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it."
       }
     },
     "ruling_domains": [
@@ -178,7 +181,7 @@
       },
       "Career": {
         "helping": {
-          "ahead": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+          "ahead": "You step into a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
           "lived": "Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well."
         },
         "heavy": {
@@ -346,6 +349,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
       "date": "2026-11-29",
       "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 1 and 5: \"your work gains structure\")"
+    },
+    {
+      "field": "decade_lines.Career.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-031 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): It opens like the General decade beside it (\"You take on hard assignments\")."
     }
   ]
 }

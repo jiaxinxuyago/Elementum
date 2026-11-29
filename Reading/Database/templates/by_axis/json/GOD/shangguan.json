@@ -147,6 +147,9 @@
         "decade_lines.Mind.helping.lived": "Ideas came fast in those years, and you spoke them aloud with confidence. You were quicker than the people around you, and you enjoyed proving it in argument.",
         "decade_lines.Mind.heavy.lived": "Restless thinking ran through those years, and you argued with most ideas that came from above. Your mind rarely settled, and what carried you was one project worth all that energy.",
         "decade_lines.Mind.heavy.ahead": "You argue with more of what you are told in these years, and every rule you meet feels like a challenge. One piece of work big enough to take all that argument carries you through, and you are calmest on the days you finish something."
+      },
+      "retired_2026-11-29_reaudit": {
+        "decade_lines.Social.heavy.ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
       }
     },
     "ruling_domains": [
@@ -162,7 +165,7 @@
         },
         "heavy": {
           "lived": "Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence.",
-          "ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
+          "ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
         }
       },
       "Mind": {
@@ -315,6 +318,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-DEC-2.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "decade_lines.Social.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-015 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The same slip as DE-014, on a heavy decade the reader is already living."
     }
   ]
 }

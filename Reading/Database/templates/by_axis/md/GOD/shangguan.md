@@ -35,7 +35,7 @@
 | `decade_lines.Social.helping.ahead` | You become more outspoken, and the people who enjoy a sharp voice seek you out. You gather an audience of your own and lose patience with company that asks you to be quieter. |
 | `decade_lines.Social.helping.lived` | In company you were the lively one, quick with a joke and a sharp opinion. You were sought out for your wit and loved being heard. |
 | `decade_lines.Social.heavy.lived` | Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence. |
-| `decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
+| `decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
 | `decade_lines.Mind.helping.ahead` | You turn your thinking outward, and you say in public what you used to keep to yourself. You are quicker and bolder with ideas than at any time before. |
 | `decade_lines.Mind.helping.lived` | Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument. |
 | `decade_lines.Mind.heavy.lived` | Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go. |
@@ -103,3 +103,4 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Mind.helping.lived` | Ideas came fast in those years, and you spoke them aloud with confidence. You were quicker than the people around you, and you enjoyed proving it in argument. |
 | `retired_2026-11-14_rulings_round.decade_lines.Mind.heavy.lived` | Restless thinking ran through those years, and you argued with most ideas that came from above. Your mind rarely settled, and what carried you was one project worth all that energy. |
 | `retired_2026-11-14_rulings_round.decade_lines.Mind.heavy.ahead` | You argue with more of what you are told in these years, and every rule you meet feels like a challenge. One piece of work big enough to take all that argument carries you through, and you are calmest on the days you finish something. |
+| `retired_2026-11-29_reaudit.decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |

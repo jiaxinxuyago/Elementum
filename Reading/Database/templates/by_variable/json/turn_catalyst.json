@@ -79,7 +79,7 @@
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter."
+        "value": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Back one small bold venture this year and stay a player in your Late Chapter."
       },
       {
         "id": "jiecai_hour_branch",
@@ -157,7 +157,7 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim."
+        "value": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner has first claim on it."
       },
       {
         "id": "shangguan_hour_stem",
@@ -169,7 +169,7 @@
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age."
+        "value": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age."
       },
       {
         "id": "piancai_year_stem",
@@ -289,7 +289,7 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "When you decline the service your authority is ready for, you leave your watch unmanned. Answer the next call, since these years honor the people who still answer."
+        "value": "When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer."
       },
       {
         "id": "qisha_hour_branch",
@@ -307,7 +307,7 @@
         "id": "zhengguan_year_branch",
         "key": "正官在年支",
         "canonical_name": "The Magistrate inside the Year Gate",
-        "value": "You have discipline to spare and no chosen framework, so it sits idle. Enroll in one worthy program this year, because your discipline wants a ladder."
+        "value": "You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder."
       },
       {
         "id": "zhengguan_month_stem",

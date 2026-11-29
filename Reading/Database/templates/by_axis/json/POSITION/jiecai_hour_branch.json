@@ -24,7 +24,7 @@
     "teaser": "You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request.",
     "domain_readings": {
       "Family": "In your Late Chapter you live in a lively family of children and younger relatives who have your boldness and their own sense of direction. Your household argues because it cares. Do not mistake their independence for distance, because they show love by pushing back. Set the table anyway, referee lightly, and you find the noise is the warmth.",
-      "Wealth": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted."
+      "Wealth": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honour. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted."
     },
     "life_chapter": null,
     "relations": "Your children are strong-willed, and in later life you collect proteges with nerve and friends among the young and bold. They argue with you and stand up for you. Love them by matching their spirit, and keep your own keys, with your home and your money still in your hands.",
@@ -36,7 +36,7 @@
       "Family": {
         "headline": "Your family grows louder, and dearer, with age.",
         "recognition": "You are pulled toward the strong-willed people in your family, the ones who push back and want their share. Because you respect whoever stands up to you, you give most to whoever argues hardest, and the quieter ones get less of you. You love a full and noisy table more than a calm one.",
-        "lived": "In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to, and you would do most of it again.",
+        "lived": "In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to and would do most of it again.",
         "ahead": "Through your Late Chapter you share your attention among the people after you as fairly as you can, though each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's."
       },
       "Wealth": {
@@ -85,6 +85,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter stays loud: heirs with opinions, ventures that refuse retirement, a household that debates at dinner. The last decades run warmer and riskier than most people’s, and they suit you. Keep the fire. Fence the fuel."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.lived": "In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to, and you would do most of it again.",
+        "domain_readings.Wealth": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted."
       }
     }
   },
@@ -259,6 +263,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-39 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): This is the second seat beat on D160 to close on \", and you\" (after `zhengguan_year_stem.lived`)."
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-73 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
     }
   ]
 }

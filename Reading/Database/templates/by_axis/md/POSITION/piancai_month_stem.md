@@ -45,7 +45,7 @@
 | `domain_climb.Wealth.lived_past` | From your late teens to your mid-thirties good years and thin ones followed each other, with money arriving in lumps. You put each windfall into a move or a venture before setting any of it aside, and those ventures widened your range more than your balance. |
 | `domain_climb.Social.headline` | You know someone for every need. |
 | `domain_climb.Social.recognition` | You collect contacts the way other people collect friends, and you love introducing people who will get on. Because your network brings you work and money, the useful friendships and the warm ones get mixed together. You give a real friend the same quick hour you give a contact, and the difference is the last thing you notice. |
-| `domain_climb.Social.lived` | Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life. |
+| `domain_climb.Social.lived` | Many of your friendships since your late teens have begun far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life. |
 | `domain_climb.Social.lived_past` | From sixteen to your mid-thirties many of your friendships began far from home, over a deal or a trip or a shared plan. You kept a friend in each of the worlds you passed through, and a few of them became close for life. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, everything is an angle: relationships priced, gatherings scanned. Attend one gathering with nothing to gain. |
 | `retired_2026-11-29_humanized.teaser` | The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter hunts: the prime decades run on openings spotted and seized, money in surges, reputation as the one who knows first. Expect timing to be your edge and drift to be your tax. Harvest discipline turns this era’s stories into this era’s estate. |
+| `retired_2026-11-29_reaudit.domain_climb.Social.lived` | Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life. |

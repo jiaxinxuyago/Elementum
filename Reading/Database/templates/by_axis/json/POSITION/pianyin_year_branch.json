@@ -24,7 +24,7 @@
     "reading": "As a child you were loved through books or silence or an adult who cared for you in ideas more than in hugs. Because you learned early to feed your own mind, you have depended on yourself for understanding ever since. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. Time alone still restores you in a way company never quite does, and you are used to being slightly apart.",
     "teaser": "You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small.",
     "domain_readings": {
-      "Family": "You were nurtured in roundabout ways, through books, silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
+      "Family": "You were nurtured in roundabout ways, through books and silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
       "Mind": "You have fed your own mind since you were small, teaching yourself in the corners and staying curious past every curriculum. Your early years gave you a self-reliant mind that most people do not develop. Trust it, because what you teach yourself stays taught, and the syllabus has been yours from the start.",
       "Growth": "In each stage of your life you grow through the unusual door, whether an odd mentor, a sideways opportunity or a path few people recommended. Keep walking through those doors. The conventional ones were open to you all along, but empty for someone built like you."
     },
@@ -43,7 +43,7 @@
       "Mind": {
         "headline": "Your mind runs on what you find out alone.",
         "recognition": "You learn best alone, from books and odd sources and your own testing, at a pace no class has ever matched. Because nobody handed you a set path, you trust the understanding you dig out yourself, and you forget what you were simply told. You know a great deal that you have never shown anyone.",
-        "lived": "Whatever you were given to read when you were small, you read past it into subjects nobody around you shared. By your teens you knew more about a few odd things than most adults did, mentioning it only to the one or two people who asked."
+        "lived": "Whatever you were given to read when you were small, you read past it into subjects your family did not share. Before you were fifteen you knew more about a few rare things than most adults did, mentioning it only to the one or two people who asked."
       },
       "Growth": {
         "headline": "Your growth takes the odd route, never the set one.",
@@ -86,6 +86,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter grew in the margins: nourishment found sideways, wisdom gathered from unassigned shelves. Those quiet roots feed everything unusual and valuable about you now. Expect your beginnings to make sense only in retrospect, and gloriously."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Mind.lived": "Whatever you were given to read when you were small, you read past it into subjects nobody around you shared. By your teens you knew more about a few odd things than most adults did, mentioning it only to the one or two people who asked.",
+        "domain_readings.Family": "You were nurtured in roundabout ways, through books, silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too."
       }
     }
   },
@@ -267,6 +271,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Mind.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-34 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): On D150 this beat follows pianyin_year_stem Mind.lived. Both second sentences open \"By your teens\", and \"odd\" and \"nobody\" each appear twice."
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-091 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence."
     }
   ]
 }

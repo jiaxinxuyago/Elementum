@@ -43,7 +43,7 @@
 | `domain_climb.Mind.recognition` | For days you turn a problem over in private before you say a word about it, and you say it only once you have an answer. Because a half-formed thought feels unsafe to you, the people closest to you hear your conclusions without the reasoning. You let a partner further into your thinking than anyone, and even they see only part of it. |
 | `domain_climb.Mind.lived` | Your clearest thinking so far has happened alone with a subject, late at night or on long walks away from the people you live with. From those hours you have built a command of one unusual field that nobody at home can follow. |
 | `domain_climb.Mind.ahead` | From your mid-thirties your thinking deepens and turns toward a single subject you have circled for years. You share more of the work in progress with a partner in these years, and the work gets better for it. |
-| `domain_climb.Mind.lived_past` | In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow. |
+| `domain_climb.Mind.lived_past` | From your mid-thirties to your late forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. In those hours you built a command of one unusual field that nobody at home could follow. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -71,3 +71,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the studies never open: parallel lives, adjacent solitudes. Breach your own door first. They are waiting. |
 | `retired_2026-11-29_humanized.domain_climb.Love.ahead` | The bond you make from your mid-thirties takes your private hours as part of love and not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it. |
 | `retired_2026-11-29_unshown.life_chapter` | Your home chapter keeps a shut door and a shared one: the adult decades build a household with solitude in the floor plan. Expect love that deepens through respected space. The marriage that lasts will know when to knock, and you will love it for knocking. |
+| `retired_2026-11-29_reaudit.domain_climb.Mind.lived_past` | In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow. |

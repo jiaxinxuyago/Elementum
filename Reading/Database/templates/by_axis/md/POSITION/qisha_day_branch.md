@@ -43,7 +43,7 @@
 | `domain_climb.Health.recognition` | You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over. |
 | `domain_climb.Health.lived` | Your strongest stretches so far have been the hard ones, when home and work both tested you and you held up on nerve and short sleep. You have come out of each test tougher and with a clear sense of how much you can carry. |
 | `domain_climb.Health.ahead` | From your mid-thirties a partner who pushes as hard as you do keeps you fit, and a house full of fights wears you out. You are at your strongest in these years whenever the two of you pull in the same direction. |
-| `domain_climb.Health.lived_past` | In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on nerve and short sleep. You came out of each test tougher and with a clear sense of how much you could carry. |
+| `domain_climb.Health.lived_past` | In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the intensity banks itself: passion rationed into politeness. Start a shared campaign this season. The marriage runs on missions. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the voltage arcs inward: love as siege. Surrender something small daily. It is the strongest move available. |
 | `retired_2026-11-29_unshown.life_chapter` | Your home chapter has weather: the adult decades build a household with force in it, passion, campaigns, renovation in every sense. Expect a marriage that could run a company. The era’s discipline is keeping the war outside the walls, and it is learnable. |
+| `retired_2026-11-29_reaudit.domain_climb.Health.lived_past` | In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on nerve and short sleep. You came out of each test tougher and with a clear sense of how much you could carry. |

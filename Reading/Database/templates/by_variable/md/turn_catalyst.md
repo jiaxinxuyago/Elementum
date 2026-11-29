@@ -20,7 +20,7 @@
 | **The Rival at the Month Gate** | 劫财在月干 | You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you. |
 | **The Rival inside the Month Gate** | 劫财在月支 | When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive. |
 | **The Rival inside the Day Gate** | 劫财在日支 | When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week. |
-| **The Rival at the Hour Gate** | 劫财在时干 | When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter. |
+| **The Rival at the Hour Gate** | 劫财在时干 | When you retire from backing people, you keep your nerve but leave your chequebook closed. Back one small bold venture this year and stay a player in your Late Chapter. |
 | **The Rival inside the Hour Gate** | 劫财在时支 | You go without bold young company in later life when this side of you stays quiet. Back one bold young venture each year, with a fixed sum on it. |
 | **The Artisan at the Year Gate** | 食神在年干 | When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them. |
 | **The Artisan inside the Year Gate** | 食神在年支 | If you go short on appetite and ease, your energy runs low. Eat well, rest properly and take the comfort offered, because you refill through your body first. |
@@ -33,9 +33,9 @@
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work. |
 | **The Virtuoso at the Month Gate** | 伤官在月干 | If you rehearse only in private, your talent waits for a show you have not announced. Book a venue, any venue, because your gift grows with witnesses. |
 | **The Virtuoso inside the Month Gate** | 伤官在月支 | When you see improvements and keep them to yourself, they compost into frustration. Make one fix public this month, however small. |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim. |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner has first claim on it. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
-| **The Virtuoso inside the Hour Gate** | 伤官在时支 | If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age. |
+| **The Virtuoso inside the Hour Gate** | 伤官在时支 | If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age. |
 | **The Horizon at the Year Gate** | 偏财在年干 | When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move. |
 | **The Horizon inside the Year Gate** | 偏财在年支 | When you leave your itch to travel unscratched, you hear the call and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance. |
 | **The Horizon at the Month Gate** | 偏财在月干 | If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use. |
@@ -55,10 +55,10 @@
 | **The General at the Month Gate** | 七杀在月干 | When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter. |
 | **The General inside the Month Gate** | 七杀在月支 | If you fill your calendar with ease, you leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out. |
 | **The General inside the Day Gate** | 七杀在日支 | If you hold your intensity in at home, the passion between you and your partner fades into politeness. Start a shared project this season, because your marriage runs on missions. |
-| **The General at the Hour Gate** | 七杀在时干 | When you decline the service your authority is ready for, you leave your watch unmanned. Answer the next call, since these years honor the people who still answer. |
+| **The General at the Hour Gate** | 七杀在时干 | When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer. |
 | **The General inside the Hour Gate** | 七杀在时支 | If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine. |
 | **The Magistrate at the Year Gate** | 正官在年干 | You inherited standing and leave it unused, with doors you have not knocked on. Use the family reputation once this season, since it was left to you to be used. |
-| **The Magistrate inside the Year Gate** | 正官在年支 | You have discipline to spare and no chosen framework, so it sits idle. Enroll in one worthy program this year, because your discipline wants a ladder. |
+| **The Magistrate inside the Year Gate** | 正官在年支 | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |
 | **The Magistrate at the Month Gate** | 正官在月干 | You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | If you hold back at home, you feel ready to commit and leave the vow unspoken. Make something official this year, because building is how you show love. |

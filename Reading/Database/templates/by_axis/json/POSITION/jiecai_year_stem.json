@@ -24,14 +24,14 @@
     "teaser": "Daring runs in your bloodline and shows early. Money moves fast around you, in and out, so back your nerve with a ledger someone honest keeps.",
     "domain_readings": {
       "Wealth": "You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts.",
-      "Social": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes."
+      "Social": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn to tell the two apart, because the crowd just watches when trouble comes."
     },
     "life_chapter": null,
     "relations": "Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.",
     "turn_catalyst": "When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use.",
     "turn_friction": "When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch.",
     "shadow_line": "You start performing your daring when it goes too far, taking risks for the audience and paying for them alone.",
-    "health_line": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp.",
+    "health_line": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by flat weeks. Eat and sleep at an even pace, and your nerve stays sharp.",
     "domain_climb": {
       "Wealth": {
         "headline": "You spend at the pace your friends set.",
@@ -77,6 +77,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter ran on nerve: a family line of risk and generosity, fortunes in motion, a child who learned that boldness gets fed first. The daring you inherited opens doors patience never finds. The bookkeeping you did not inherit is the one skill worth adding."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_readings.Social": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes.",
+        "health_line": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp."
       }
     }
   },
@@ -232,6 +236,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-056 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Advice to learn something \"early\" is addressed to an adult reader whose early years are past."
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-057 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Weeks of crashing\" reads as illness, not wellness."
     }
   ]
 }

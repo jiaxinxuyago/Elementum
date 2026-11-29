@@ -24,7 +24,7 @@
     "teaser": "At work you compete the way others breathe, and people feel it. Your career rises fastest in open contests, and slowest wherever the prize must be split.",
     "domain_readings": {
       "Career": "You come alive in work run as an open contest, with rankings, commissions and posted results. You go dull in vague group efforts and sharpen when the stakes are clear. Choose fields where your wins are measurable and your own. Your nerve unsettles quiet offices, and it is exactly what the podium pays for.",
-      "Social": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth."
+      "Social": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honoured, because that person is the one colleague sure to tell you the truth."
     },
     "life_chapter": null,
     "relations": "Through your Rising Chapter you measure yourself against your peers and share bets with your partners, while your parents watch with held breath. You keep these relationships strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness.",
@@ -36,12 +36,12 @@
       "Career": {
         "headline": "You rise fastest where the score is public.",
         "recognition": "You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. Because you need proof that you are winning, a vague team goal leaves you flat. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race.",
-        "lived": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. You have learned from the bids that soured over a vague split to agree who gets what before any work starts.",
-        "lived_past": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. You learned from the bids that soured over a vague split to agree who got what before any work started."
+        "lived": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you have learned to agree who gets what before any work starts.",
+        "lived_past": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. After deals that soured over a vague split, you learned to agree who got what before any work started."
       },
       "Social": {
         "headline": "Your circle is full of rivals you respect.",
-        "recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you respect anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+        "recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you admire anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
         "lived": "From your late teens you have made friends through competition, in teams and courses and workplaces where everyone was ranked. You have shared each win with the people you beat, and those are the friendships that have lasted.",
         "lived_past": "Across your Rising Chapter you made friends through competition, in teams and courses and workplaces where everyone was ranked. You shared each win with the people you beat, and those were the friendships that lasted."
       }
@@ -70,6 +70,12 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter is a tournament: the prime decades hand you contests, and you convert them into rank while steadier people convert hours. Expect wins that arrive in public and losses that arrive through partners. Compete openly, split prizes beforehand, and the era pays your nerve well."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Social.recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you respect anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+        "domain_readings.Social": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth.",
+        "domain_climb.Career.lived": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. You have learned from the bids that soured over a vague split to agree who gets what before any work starts.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. You learned from the bids that soured over a vague split to agree who got what before any work started."
       }
     }
   },
@@ -206,6 +212,30 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DE-027 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"respect\" is said twice in two lines."
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SA-058 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-025 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Bids\" twice, and \"learned from … to agree\" splits the verb from its object, so the sentence parses twice."
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-025 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Bids\" twice, and \"learned from … to agree\" splits the verb from its object, so the sentence parses twice."
     }
   ]
 }

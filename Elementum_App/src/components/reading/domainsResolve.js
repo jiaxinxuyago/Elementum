@@ -39,7 +39,7 @@ export const GATE_SPAN = { year: 'birth to 15', month: '16 to 34', day: '35 to 4
 export const RULING = { 比肩: ['Family', 'Growth', 'Social'], 劫财: ['Wealth', 'Social', 'Career'], 食神: ['Health', 'Family', 'Career'], 伤官: ['Mind', 'Career', 'Social'], 偏财: ['Wealth', 'Family', 'Social'], 正财: ['Wealth', 'Family', 'Career'], 七杀: ['Career', 'Health', 'Growth'], 正官: ['Family', 'Social', 'Career'], 偏印: ['Mind', 'Growth', 'Career'], 正印: ['Family', 'Mind', 'Health'] };
 // the domains an Hour Gate seat can rule (both hour slots, all ten gods) — the closed-hour note shows only on these
 const HOUR_DOMAINS = new Set(['Family', 'Growth', 'Health', 'Mind', 'Wealth', 'Career', 'Social']);
-const OWN = { Wealth: 'your money', Family: 'your family', Career: 'your work', Social: 'your friendships', Mind: 'your mind', Growth: 'your growth', Health: 'your body', Love: 'your love life' };
+const OWN = { Wealth: 'your money', Family: 'your family', Career: 'your work', Social: 'your social life', Mind: 'your mind', Growth: 'your growth', Health: 'your body', Love: 'your love life' };
 
 const gateIdx = (age) => (age < 16 ? 0 : age < 35 ? 1 : age < 48 ? 2 : 3);
 const persona = (god) => TG_PERSONA[god] || god;

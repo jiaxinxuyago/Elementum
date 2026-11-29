@@ -29,10 +29,10 @@
 | `domain_readings.Family` | As you grow older, whoever you feed becomes kin, and chosen family counts as fully as blood. Your kitchen stays the family’s true address. Keep hosting past the point that seems sensible, because the people you feed are the ones who look after you in turn, and they repay you many times over. |
 | `domain_readings.Health` | Let yourself settle into ease as you age, with better sleep, steadier appetite and comfort taken at last without guilt. In your Late Chapter your health asks mainly for rhythm and company. Eat with other people as much as you are able, because meals alone age you faster than birthdays do. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in. |
+| `relations` | Your people in later life are the regulars at your table, your children, your old friends and the neighbour who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in. |
 | `turn_catalyst` | You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday. |
 | `turn_friction` | When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes. |
-| `shadow_line` | When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness. |
+| `shadow_line` | When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy and sweet stillness. |
 | `health_line` | You run on warmth and routine in later life, with regular meals, gentle movement and people nearby. Guard against loneliness above all, because it wears you down fastest. |
 | `domain_climb.Family.headline` | Your later family is the people at your table. |
 | `domain_climb.Family.recognition` | You treat anyone who eats at your home every week as family, and a regular guest matters to you as much as a cousin. Because cooking for people is the pleasure you never tire of, you keep inviting them in years when others have given up hosting. You would feel lost in a home that no one visits, and yours stays busy because of it. |
@@ -74,3 +74,5 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the comfort waits unclaimed: ease deferred as if unearned. Take the nap, book the trip, set the nice table on a Tuesday. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, comfort settles too deep: the couch winning quiet years. Keep one standing engagement that requires shoes. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter roots in earned comfort: the last decades keep a good table, deep sleep, and company that stays. The blessing is real and it is maintained, by hosting, by rhythm, by refusing to hurry. Expect old age to suit you unusually well. It was built for you. |
+| `retired_2026-11-29_reaudit.relations` | Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in. |
+| `retired_2026-11-29_reaudit.shadow_line` | When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness. |

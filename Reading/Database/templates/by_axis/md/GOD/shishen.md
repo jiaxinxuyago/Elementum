@@ -38,12 +38,12 @@
 | `decade_lines.Health.heavy.ahead` | Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep. |
 | `decade_lines.Family.helping.lived` | Home was warm, full of meals and unhurried evenings with the people you lived with. You were the comfort everyone at home gathered around. |
 | `decade_lines.Family.helping.ahead` | Your household softens around shared meals and slow weekends. You make the home a place of comfort where relatives drop by because it feels good to be there. |
-| `decade_lines.Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. Your own ease came back once others began to cook for you in turn. |
+| `decade_lines.Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. You got your own ease back once others began to cook for you in turn. |
 | `decade_lines.Family.heavy.ahead` | Indulgence runs the household, with treats, late meals and little order. You get through on the warmth itself, tiring less once the family learns to fend for itself. |
 | `decade_lines.Career.helping.lived` | Work came easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made. |
 | `decade_lines.Career.helping.ahead` | A craft you enjoy is what pays, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making. |
 | `decade_lines.Career.heavy.lived` | Comfort dulled your drive, and easy work held you longer than it served you. Well liked and under-stretched, you kept going on a skill you practised for pleasure. |
-| `decade_lines.Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep moving on the worth of what you make and finish the pieces people are waiting to enjoy. |
+| `decade_lines.Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -110,3 +110,5 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Health.helping.lived` | Your appetite and sleep were good in those years, and ordinary pleasures kept you well. You ate with enjoyment and moved without strain, and you felt at ease in your own body. |
 | `retired_2026-11-14_rulings_round.decade_lines.Health.heavy.lived` | Rich food, late nights and easy evenings piled up in those years, and your energy dropped as the habits grew. A plain daily routine brought you back, and you felt the change within weeks. |
 | `retired_2026-11-14_rulings_round.decade_lines.Health.heavy.ahead` | Good food and long evenings cost you energy in these years, and the easy option wins more days than you mean it to. You hold steady through a simple routine you enjoy, and you keep to it because it gives you pleasure. |
+| `retired_2026-11-29_reaudit.decade_lines.Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. Your own ease came back once others began to cook for you in turn. |
+| `retired_2026-11-29_reaudit.decade_lines.Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep moving on the worth of what you make and finish the pieces people are waiting to enjoy. |

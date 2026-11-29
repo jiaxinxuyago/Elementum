@@ -16,7 +16,7 @@ for (const l of Object.values(WL)) if (l.fixed && !units.some((u) => u.key === l
 const curl = (t) => t.trim().replace(/(\w)'(\w)/g, '$1’$2').replace(/(s)'(\s|[.,!?]|$)/g, '$1’$2');
 const words = (t) => (t.match(/[A-Za-z’']+/g) || []).length;
 const sents = (t) => (t.match(/[^.!?]+[.!?]+/g) || []).map((s) => s.trim());
-const BAN = [[/[—–;:]/, 'punctuation'], [/\b(never|always|nothing|nobody|everyone|everybody|everything)\b/i, 'absolute'],
+const BAN = [[/[—–;:]/, 'punctuation'], // Absolutes (never, always, nothing, nobody …) are checklist shorthand, not law (owner 2026-11-29): no longer a failure.
   [/\b(may|might|perhaps|probably|possibly|likely|tends? to|often|usually|sometimes)\b/i, 'hedge'], [/\byou can\b/i, '"you can"'],
   [/\b(destiny|destined|fate|fated|lucky|luck|fortunes?|verdict|karma|cosmic|universe)\b/i, 'fate word'], [/\broom\b/i, '"room" (rationed)'],
   [/\b(gates?|seats?|stems?|branch(es)?|pillars?|roots?|structure|palace|ten gods?|bazi|day master|bonds?|guests?)\b/i, 'system word (test 5)'],

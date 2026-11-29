@@ -26,7 +26,7 @@
     "domain_readings": {
       "Family": "In your Late Chapter you hold your family up with what you provide, a household squared away and care paid for before anyone needs it. Your heirs pick up thrift by seeing how you live. Talk them through your choices now and then, because the lesson outlasts the money and they cannot misspend it.",
       "Health": "As you grow older you stay well through maintenance rather than heroics, keeping checkups like appointments with yourself and eating in moderation without misery. The patience you bring to your accounts pays off in your body too. Tend your health the way you tend the books, regularly, and you keep the energy to enjoy your retirement.",
-      "Wealth": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort, on purpose, because you have earned it twice over."
+      "Wealth": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort on purpose, because you have earned it twice over."
     },
     "life_chapter": null,
     "relations": "Later in life you provide for your children and grandchildren and for the household that rests on your quiet arrangements. They feel the warmth and miss the work behind it. Show them a little of the ledger, so they know what to thank you for.",
@@ -37,7 +37,7 @@
     "domain_climb": {
       "Family": {
         "headline": "Your family rests on what you quietly arrange.",
-        "recognition": "You keep your family covered, the bills paid and the plans made for whoever needs them. Because care for you means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it.",
+        "recognition": "You keep your family covered, the bills paid and the plans made for whoever needs them. Because to you care means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it.",
         "lived": "In your Late Chapter you have kept a steady store for your family, quietly topped up and ready before anyone asks. You have shown the people after you how to be careful with money mostly by example, and they have spent more wisely for it.",
         "ahead": "Through your Late Chapter you save and set aside what the people after you build their own lives on. You are the steady keeper behind them, and they learn only later how much of their footing you paid for."
       },
@@ -103,6 +103,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter is provisioned ground: the last decades run on reserves built early and kept honestly, a household that never feels the weather. Expect calm where others meet turbulence. The era’s one assignment is learning to enjoy what you secured."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.recognition": "You keep your family covered, the bills paid and the plans made for whoever needs them. Because care for you means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it.",
+        "domain_readings.Wealth": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort, on purpose, because you have earned it twice over."
       }
     }
   },
@@ -326,6 +330,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-35 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): On a first read this means \"caring for you\", not \"for you, care is\"."
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-88 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence (the estate stays for SB-03)."
     }
   ]
 }

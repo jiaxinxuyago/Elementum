@@ -29,7 +29,7 @@
     "reading": "What you earn keeps turning into standing, steadily, like an engine running in the background. When you bank results, people offer you titles, and through your middle decades your property and your position strengthen each other. Your one weak point is asking for too little. Negotiate rank as deliberately as you earn it, and make sure someone senior sees what you have delivered.",
     "fused_line": "You keep money and rank working together, and each gain you make argues quietly for your next step up.",
     "domain_lines": {
-      "Career": "Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you.",
+      "Career": "Underneath, you turn each result into standing, and the title it earns you arrives before you think to claim it.",
       "Wealth": "You also turn money into position, feeling richer when a gain comes with respect than when it comes alone."
     },
     "__ore": {
@@ -43,6 +43,9 @@
         "domain_lines.Career": "Underneath, your earnings keep turning into standing, and you rarely ask for the title your results have already earned.",
         "domain_lines.Wealth": "You also turn money into position, and you feel richer when a gain comes with respect than when it comes alone.",
         "fused_line": "In you the two are tightly bound, and you find every gain arguing quietly for your next title."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_lines.Career": "Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you."
       }
     }
   },
@@ -98,6 +101,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "domain_lines.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DC-029 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Magistrate stem beat beside it says \"have rarely had to ask for a step up\", so the page says \"rarely ask\" twice."
     }
   ],
   "__ore": {

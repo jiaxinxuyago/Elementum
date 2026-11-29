@@ -153,6 +153,10 @@
         "decade_lines.Social.helping.ahead": "Your friends in these ten years are equals, people with their own lives and their own strength. Your circle stays small and solid, and you trust it more than any crowd.",
         "decade_lines.Social.heavy.lived": "During those years you held yourself apart from most groups, sure that few people matched your standard. Your circle grew smaller than it had been, and you found the one or two friends who stayed were enough to carry you.",
         "decade_lines.Social.heavy.ahead": "Company that truly matches you is scarce in these years, and crowded groups wear you out quickly. One steady friend carries you through the decade, and you value that friend more than a full calendar."
+      },
+      "retired_2026-11-29_reaudit": {
+        "decade_lines.Growth.heavy.lived": "You measured yourself against your peers and would not ask anyone further along for help. You progressed slower than you needed to, carried by knowing that every skill you gained was your own.",
+        "decade_lines.Growth.heavy.ahead": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own last best."
       }
     },
     "ruling_domains": [
@@ -177,8 +181,8 @@
           "ahead": "Self-reliance starts to pay. You teach yourself what you need, train beside equals who keep your pace, and end up more capable on your own terms."
         },
         "heavy": {
-          "lived": "You measured yourself against your peers and would not ask anyone further along for help. You progressed slower than you needed to, carried by knowing that every skill you gained was your own.",
-          "ahead": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own last best."
+          "lived": "You measured yourself against your peers and would not ask anyone further along for help. You progressed more slowly than you needed to, carried by knowing that every skill you gained was your own.",
+          "ahead": "Comparison with peers drives you hard, and the standard you hold yourself to leaves you little slack. You will keep growing once the only measure you use is your own best so far."
         }
       },
       "Social": {
@@ -314,6 +318,18 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-DEC-2.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "decade_lines.Growth.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-23 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The adverb is \"more slowly\"."
+    },
+    {
+      "field": "decade_lines.Growth.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DD-25 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Last best\" is not an English phrase, and a reader parses it twice."
     }
   ]
 }

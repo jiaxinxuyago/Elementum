@@ -27,7 +27,7 @@
       "Growth": "You keep growing in your Late Chapter through two or three equals who did not need you to be weak and who sharpen you to the end. Treat those friendships as your pension and pay into them now. On your own strength you age fine, and with company you age well."
     },
     "life_chapter": null,
-    "relations": "You share your later years with the equals you chose, old friends with a key to your house, children who grew into your peers, and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width.",
+    "relations": "You share your later years with the equals you chose. They are old friends with a key to your house, children who grew into your peers and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width.",
     "turn_catalyst": "You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late.",
     "turn_friction": "You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down.",
     "shadow_line": "If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company.",
@@ -35,7 +35,7 @@
     "domain_climb": {
       "Family": {
         "headline": "Your family in later life is chosen as much as born.",
-        "recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. Your family stays close on level terms, each of you with a life of your own.",
+        "recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own.",
         "lived": "In your Late Chapter your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you.",
         "ahead": "Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own."
       },
@@ -86,6 +86,10 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter roots in chosen company: the harvest decades run on a few level bonds, tended long, trusted completely. Expect the final era to be sturdier than most people’s and smaller than most people’s, by design. The circle you build by fifty is the one that carries you after."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Family.recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. Your family stays close on level terms, each of you with a life of your own.",
+        "relations": "You share your later years with the equals you chose, old friends with a key to your house, children who grew into your peers, and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width."
       }
     }
   },
@@ -252,6 +256,18 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK DA-34 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The last sentence's subject is not the reader."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK SB-69 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence."
     }
   ]
 }
