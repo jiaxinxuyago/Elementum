@@ -12,7 +12,7 @@
 | Blueprint | Domains | Rules R1, R2 live | 2026-11-14 | 4f9bcc8 | `BLUEPRINT_RULES_LIVE = true` | 0% | none reported |
 | Life Chapters | session_01LKbtNcH4nTofFBwRv1HdHf | No note yet | | | | 0% (coordinator's run) | |
 | Stars | session_01MspmFFbcsCTE5ZhyTBhyBN | Done: 283 units in `TEMPLATED/tpl_stars.json`, built into `src/content/depthStars.js`; the ruled two-word guest names and page rules; S5 (two stars read on the day stem, moves 13% of sampled charts) | 2026-11-14 (done note) | 0224920, 4e9e0d4, a95940b, 80a68ee, d8314c6 | live (`DEPTH_LIVE`), no dev-only flag | 0% | Stars: its section audit, then a report to the owner |
-| Your Almanac | session_01CtFpHCUsMdTUYosYF5mHoy | Done: 329 units rewritten over two rounds, 27 retired, 19 new yin-month keys; P0 lines fixed; engine `EXACT_TERMS = true`, `ENGINE_VERSION = 4` | 2026-11-14 (`ComparativeAnalysis/Handoffs/2026-10-19-event-signature/07_DONE_NOTE.md`) | see its note | `ALMANAC_LIVE = true`; reminders off (`ALMANAC_PUSH`) | 0% (its run, 1,203 charts × 6 dates) | Owner: ALM-P4, ALM-YR2, ALM-AR1 (placement with the design director) |
+| Your Almanac | session_01CtFpHCUsMdTUYosYF5mHoy | Content complete: ALM-AR1 A (11 action lines, live), ALM-YR2 A (engine: an exact pillar repeat leads), ALM-P4 C (reminders stay off) | 2026-11-29 (note) | see its note, 845dfc6 | `ALMANAC_LIVE = true`; reminders off (`ALMANAC_PUSH`) | 0% (its run, 1,203 charts × 6 dates) | Owner: ALM-H1, ALM-H2 (language sample https://claude.ai/artifact/UFk5b8NFfWjbUp7oCp23fR) |
 | Day Master surfaces | this session | The Elementum Type, the Day Master page and the revelation on the ladder are live. BR1, BC1, FW1, EF1 applied | 2026-11-14 | e48a66df, 627963b4, and the BR1 commit | `TYPE_LIVE = true`, `RS_LIVE = true` | 0% on the ladder rows, the stem lines, how you run and the type (added to the sweep 2026-11-14). Not measured: the merged-journey fallbacks and band paragraphs, which are not flagged as drafts in code | Owner: fate words batch 2 (to be shown) |
 
 ## The coordinator's own run
@@ -59,7 +59,7 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 | Energy Blueprint | 429 | 284 | 145 | | same | |
 | Life Chapters | no count yet | | | | | |
 | Stars | no count yet | | | | | |
-| Your Almanac | no count yet | | | | | |
+| Your Almanac | 370 | 236 | 134 | 0 | With the owner (ALM-H1, ALM-H2) | |
 
 Domains' figures are its own (`humanized-language/domains/COUNTS.md`, commit 8075ac9).
 
