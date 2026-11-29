@@ -1,0 +1,579 @@
+{
+ "writer": "shishen",
+ "character": "the Artisan (making, ease, food, pleasure)",
+ "lines": [
+  {
+   "key": "POSITION shishen_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your household becomes the family’s hearth: the gathering point, the good table, the place children and strays remember. Build it on purpose, comfort is your architecture. The home you keep becomes the family’s institution, and its warmth outlives every argument held inside it."
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your health rises with home life: fed well and loved plainly, your body simply works better. The kitchen is your pharmacy and the shared table your therapy. Guard the household rhythms through busy seasons. They are holding more than the schedule shows."
+  },
+  {
+   "key": "POSITION shishen_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You love by feeding, in every sense: care arrives as meals, comfort, ease made daily. The partner who suits you receives gently and returns warmth without keeping score. Beware only the taker who mistakes your table for a service counter. Love should cook for you sometimes."
+  },
+  {
+   "key": "POSITION shishen_day_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body eats what the household serves, mood included: tension at home lands in your digestion first. Keep the table peaceful and portions honest."
+  },
+  {
+   "key": "POSITION shishen_day_branch · relations",
+   "field": "relations",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The gentle partner is this seat’s person: someone who makes ordinary days delicious and receives your care without audit. Children, if they come, will remember the kitchen. Feed the marriage first though. The table serves best with two hosts."
+  },
+  {
+   "key": "POSITION shishen_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the feeder disappears into the feeding: everyone full, host unfed."
+  },
+  {
+   "key": "POSITION shishen_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the hearth burns low: care given on schedule, warmth running on reserve. Let someone cook for you this week. Receiving is also hosting."
+  },
+  {
+   "key": "POSITION shishen_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, comfort overfills: sweetness past nourishment, ease past aliveness. Add one shared challenge to the household diet."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late family gathers by scent: whoever you feed becomes kin, and the kitchen stays the family’s true address. Chosen family counts fully here. Keep hosting past the point that seems sensible. The people you feed become the people who tend you, at astonishing exchange rates."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Ease deepens into your bones with age: sleep improves, appetite steadies, comfort finally guiltless. Your late health asks mostly for rhythm and company. Eat with people whenever you can manage it. Solitary meals age you faster than birthdays do."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late constitution runs on warmth and routine: regular meals, gentle movement, people nearby. Loneliness is the only illness to actually fear."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · relations",
+   "field": "relations",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The table’s regulars are this seat’s people: children, old friends, the neighbor who somehow always arrives at dinnertime. They are your late-life infrastructure wearing napkins. Keep the guest list warm and the door unlocked. This root feeds on footsteps."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, ease becomes sediment: cozy, sweet, and slowly sinking."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Ease deepens as you age: the root of your late years is comfort earned, kept, and shared. Keep a warm table and steady sleep, and company stays."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the comfort waits unclaimed: ease deferred as if unearned. Take the nap, book the trip, set the nice table on a Tuesday."
+  },
+  {
+   "key": "POSITION shishen_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, comfort settles too deep: the couch winning quiet years. Keep one standing engagement that requires shoes."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shishen_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late career leans generous: mentoring, finishing beautiful postponed projects, work that feeds people literally or otherwise. What you make after sixty may outshine the busy decades. Plan a productive late era, not a resting one. Your gift matures late and sweetens the whole story."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The family’s sweetness concentrates in your later role: the elder who hosts, gifts, and remembers birthdays with actual presents. Children and grandchildren take after your gifts more than your advice. Cook with them. The recipes are the will they will actually read."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "shishen_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late body stays kind if fed kindly: appetite is the gauge to watch. When it dims, rest before worrying. It usually only wants sleep."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · relations",
+   "field": "relations",
+   "seat": "shishen_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Students and grandchildren are this seat’s people: the young who inherit your ease and your recipes. They arrive hungry for exactly what you have. Feed them without curriculum. The best of you transfers over meals, never over lectures."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the giver retires into the giving: presence replaced by presents."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the late gift waits politely: projects postponed into someday. Finish one beautiful thing this year. Someday is a place setting, not a date."
+  },
+  {
+   "key": "POSITION shishen_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the hosting never closes: generous to depletion. Let the guests wash up. They have been waiting to."
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Craft is your deep engine: your working decades produce steadily, without drama, better than louder people manage. Making, feeding, teaching, tending, any field where the hands know things suits the wiring. Guard the routine like the machinery it is. Your career runs exactly as well as your habits."
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The production line is literally your body here: output rises with sleep, falls with skipped meals, and recovers with honest rest. Treat your health as a professional asset with a maintenance schedule. Kept well, this seat delivers the rarest arc, long, calm, and improving at the end."
+  },
+  {
+   "key": "POSITION shishen_month_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Body and craft share one engine here: strain shows in the work before the mirror. When quality dips, prescribe sleep before practice."
+  },
+  {
+   "key": "POSITION shishen_month_branch · relations",
+   "field": "relations",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Fellow makers are this seat’s people: the colleagues who respect craft, the mentors who taught by hand, eventually the apprentices who watch yours. Family learns to find you in the workshop. Invite them in sometimes. The craft was always partly for them."
+  },
+  {
+   "key": "POSITION shishen_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, making becomes hiding: beautiful output, unvisited maker."
+  },
+  {
+   "key": "POSITION shishen_month_branch · teaser",
+   "field": "teaser",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Craft sits in your bones: your prime years produce steadily, without drama, and better than louder people. Guard your health and routine, they are your production line."
+  },
+  {
+   "key": "POSITION shishen_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the bench sits idle: skill present, practice postponed. Return to daily making, however small. The engine restarts on routine."
+  },
+  {
+   "key": "POSITION shishen_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the workshop becomes the world: craft perfect, life unattended. Close the bench at a fixed hour."
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "shishen_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your career grows by appetite: the work you enjoy visibly outperforms the work you force, and everyone can tell which is which. Build the livelihood around what you would half-do for free. Enjoyment is your productivity system, and it does not transfer to joyless work."
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "shishen_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Colleagues relax around you, which is a career asset wearing a personality: tension leaves meetings when you enter, and deals close over meals you suggested. Use the gift on purpose. The host of the working world quietly ends up owning its address book."
+  },
+  {
+   "key": "POSITION shishen_month_stem · health_line",
+   "field": "health_line",
+   "seat": "shishen_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your working rhythm is your metabolism: output and appetite rise and fall together. Protect the meals and breaks. They are production infrastructure."
+  },
+  {
+   "key": "POSITION shishen_month_stem · relations",
+   "field": "relations",
+   "seat": "shishen_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Colleagues and creative peers are this seat’s people: collaborators drawn by your ease, students drawn by your generosity. Parents may mistake the flow for lack of ambition during these years. Show them the finished work occasionally. Output is your rebuttal."
+  },
+  {
+   "key": "POSITION shishen_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, pleasantness replaces progress: beloved in every meeting, absent from every decision."
+  },
+  {
+   "key": "POSITION shishen_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the flow narrows: enjoyment rationed, output following it down. Feed the appetite first, the career eats second. It always worked that way."
+  },
+  {
+   "key": "POSITION shishen_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the ease coasts: flowing everywhere, arriving nowhere. Choose one current and ride it to the sea.",
+   "fixed": "When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea."
+  },
+  {
+   "key": "POSITION shishen_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "shishen_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family root carries sweetness: somewhere in the early line, nurture was generous, and it still reaches you as an instinct for kinship and comfort. You gather relatives the way hearths gather chairs. Keep the recipes and the rituals. They are the family’s actual inheritance, and you are their keeper."
+  },
+  {
+   "key": "POSITION shishen_year_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your constitution is a friendly one: good digestion of food and of life, recovery that arrives with rest and a proper meal. The risks are indulgence-shaped rather than fragility-shaped. Keep pleasure rhythmic, feast and fast in gentle alternation, and this body will carry you further than most."
+  },
+  {
+   "key": "POSITION shishen_year_branch · health_line",
+   "field": "health_line",
+   "seat": "shishen_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your constitution runs on comfort honestly taken: regular meals, real rest, pleasure without guilt. Feed it on schedule and it forgives almost everything else."
+  },
+  {
+   "key": "POSITION shishen_year_branch · relations",
+   "field": "relations",
+   "seat": "shishen_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Grandparents and the older kitchen line are this seat’s people: blessing descends to you through whoever fed the family. Keep their recipes and their names alive. The care you inherited wants passing on, and it multiplies when you host."
+  },
+  {
+   "key": "POSITION shishen_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, this root drifts: sweetness used as sedative, the couch quietly winning years."
+  },
+  {
+   "key": "POSITION shishen_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first."
+  },
+  {
+   "key": "POSITION shishen_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, ease becomes indulgence here: comfort eaten past nourishment. Keep the feasts, add the fasts."
+  },
+  {
+   "key": "POSITION shishen_year_stem · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "shishen_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your constitution arrived friendly and stays friendly under rhythm: regular meals, honest sleep, pleasure taken without guilt. The risks in your chart are excess-shaped, never fragility-shaped. Alternate the feasts with quiet days and this body carries you smiling into old age."
+  },
+  {
+   "key": "POSITION shishen_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "shishen_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Warmth is your opening move and it has never failed you: people relax on meeting you and remember the feeling. Your social capital compounds through hosting, feeding, and easing. Spend it generously. The circles you warm keep returning the temperature, usually with interest."
+  },
+  {
+   "key": "POSITION shishen_year_stem · health_line",
+   "field": "health_line",
+   "seat": "shishen_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body forgives generously and remembers eventually: indulgence compounds quietly. Keep the pleasures rhythmic and the body stays your friend."
+  },
+  {
+   "key": "POSITION shishen_year_stem · relations",
+   "field": "relations",
+   "seat": "shishen_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The warm elders are this seat’s people: whoever praised, fed, and enjoyed you early set your template for care. You repay them by becoming them. Host the family table when it passes to you. It will, and it should."
+  },
+  {
+   "key": "POSITION shishen_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "shishen_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, charm becomes the whole job: liked everywhere, known nowhere."
+  },
+  {
+   "key": "POSITION shishen_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "shishen_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Openings reach you only when you go out to meet them."
+  },
+  {
+   "key": "POSITION shishen_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "shishen_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the sweetness overpours: pleasing everyone, becoming furniture. Warm the deserving. Lukewarm is fine for the rest."
+  }
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "writer": "piancai",
+ "character": "the Horizon (range, ventures, openings, travel)",
+ "lines": [
+  {
+   "key": "POSITION piancai_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In love you are drawn to range: partners with reach, plans, and a suitcase half-packed. Romance for you needs a horizon in it, shared ventures, travel, the next thing planned at breakfast. Choose a partner whose breadth has a center, and the marriage stays an expedition rather than a drift."
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your social world enters through the household: the partner’s people become your people, dinner guests become collaborators, and the address book grows by marriage. Host on purpose. The connected home is one of your chart’s quiet engines, and it runs on invitations."
+  },
+  {
+   "key": "POSITION piancai_day_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money moves through your intimate life: opportunities arriving via the partner, ventures shared across the pillow, windfalls with two names on them. It prospers with clean structure, shared goals, separate accounts, written agreements even in love. Romance handles the dreaming. Paperwork keeps the dream funded."
+  },
+  {
+   "key": "POSITION piancai_day_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Vitality here moves with novelty: stagnation dulls you in mood first, then in the body. Keep moving, keep traveling, and the engine stays young."
+  },
+  {
+   "key": "POSITION piancai_day_branch · relations",
+   "field": "relations",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The spouse and the father-line are this seat’s people: a partner with reach, and somewhere behind you a provider whose generosity or absence taught you about open hands. Your in-laws tend to have doors worth knocking on. Marry the network gladly. Audit it kindly.",
+   "fixed": "You find this energy in your partner and in your father's side of the family. You chose a partner with reach, and a parent's generosity or absence taught you to keep your hands open. Welcome your in-laws' contacts gladly and check them kindly."
+  },
+  {
+   "key": "POSITION piancai_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, charm at close range turns transactional: affection priced without anyone naming it."
+  },
+  {
+   "key": "POSITION piancai_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the seat wants circulation: accept the invitations for one season and let the household fill."
+  },
+  {
+   "key": "POSITION piancai_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the open house drains: every guest a venture, every venture a guest. Close the doors one night a week."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late family scatters and gathers: children across distances, reunions in bursts, love maintained by journeys and full tables. Fund the gatherings without apology. They are the family’s true estate, and you were always going to be their patron."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late money stays in motion here: ventures, travels, the family’s expansions all drawing on your width. The root asks one discipline, a floor that never travels. Set it, forget it, and let everything above it circulate the way your money always preferred."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Movement is your late medicine: the body stays young in transit and stiffens in storage. Walk far, fly occasionally, sit least."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · relations",
+   "field": "relations",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The scattered heirs are this seat’s people: children and grandchildren across distances, inheriting your range and possibly your restlessness. You hold the web by moving along it. Visit in rotation, host in seasons. The family stays whole because you circulate."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, circulation replaces connection: many visits, few arrivals."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late years keep a wide horizon: travel, ventures, younger company. Money comes more easily to you while something in your life stays in motion."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the gatherings thin too: distances winning by default. Book the reunion. This root is maintained, never inherited."
+  },
+  {
+   "key": "POSITION piancai_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the motion scatters the center: everywhere visited, nowhere kept. Name a home base and defend its calendar.",
+   "fixed": "With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late growth arrives through new fields: ventures entered past the age of supposed settling, younger company keeping your range honest. The horizon habit is your youth serum. Enter one unfamiliar arena per era. Curiosity is the muscle, and yours refuses to atrophy."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money stays lively to the end: late ventures, late windfalls, a door that never fully closes. The estate needs a map early, because your generosity will outrun your paperwork by a decade. Write it down while it is easy. Then keep playing. You are built for a wide ending."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late vitality feeds on novelty and company: new places, young voices, plans in the calendar. Stillness is the only ailment to dodge."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · relations",
+   "field": "relations",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The young and venturesome are this seat’s people: proteges with prospects, late friendships across generations, heirs who inherit your range. They keep your horizon honest and your calendar full. Back them with numbers attached. Patronage papered is patronage sustained."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the horizon never lands: motion to the end, arrival never scheduled."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You will stay opportunity’s friend to the end: late ventures, late windfalls, a wide door. Leave the estate mapped, because your generosity will outrun your paperwork."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the door drifts shut: range intact, ventures postponed. Open one this year, sized kindly. The chapter stays wide only in use.",
+   "fixed": "When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy."
+  },
+  {
+   "key": "POSITION piancai_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the openness leaks: every prospect funded, every trip taken. Map the estate first. Then wander freely."
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "A trader’s instinct runs your deep engine: value sensed moving before it moves, fields read the way farmers read sky. Careers in markets, sourcing, and scouting suit the wiring outright. In any other field, be the one who sees around corners. That is the job under your job.",
+   "fixed": "You have a trader's instinct, and you sense where value is heading before it moves. Work in markets, sourcing or scouting suits you outright. In any other field, make yourself the one who sees around corners, because that is the job under your job."
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your middle decades earn in cycles: surge, harvest, quiet, surge. The skill is keeping harvest discipline inside the hunting spirit, skimming every peak into something patient. Let a steady partner mind the vault. Paired that way, the cycles compound instead of merely repeating."
+  },
+  {
+   "key": "POSITION piancai_month_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your system cycles like your income: brilliant sprints, flat recoveries. Respect the fallow weeks. They are part of the yield."
+  },
+  {
+   "key": "POSITION piancai_month_branch · relations",
+   "field": "relations",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Partners of opposite temperament are this seat’s people: the patient ones who hold what you catch. Choose them with the care you give to openings. The hunter-keeper pairing, in business and at home, is this seat’s whole formula for lasting wealth."
+  },
+  {
+   "key": "POSITION piancai_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the instinct gambles its own harvest: winnings rehunted until gone."
+  },
+  {
+   "key": "POSITION piancai_month_branch · teaser",
+   "field": "teaser",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Under your prime runs a trader’s instinct: you sense value moving before it moves. Trust it in the field, and let someone patient mind the vault."
+  },
+  {
+   "key": "POSITION piancai_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the weather goes unread: instincts idling in a salaried calm. Paper-trade something this season. The eye stays sharp only in use."
+  },
+  {
+   "key": "POSITION piancai_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, every season is hunting season: rest read as loss. Sit out one obvious opening on purpose, and notice you survived."
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The working world reads you as the one who spots the opening: the tip, the timing, the door others walked past. Careers in deals, scouting, connecting, anything with a hunt in it, pay your instinct properly. Salaried stillness dulls you. Keep a hunt in the portfolio always."
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your network is an asset class: contacts on every shelf, favors in circulation, introductions as your signature product. Tend it like the portfolio it is, deliberately, generously, with records. The person who connects everyone eventually holds the gathering’s real wealth."
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money arrives in windfalls and timing, and leaves through generosity and drift: both flows are real and only one has a valve. Harvest every windfall into something boring before celebrating. The instinct finds the money. The discipline keeps enough to hunt again."
+  },
+  {
+   "key": "POSITION piancai_month_stem · health_line",
+   "field": "health_line",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy tracks the chase: vivid in pursuit, flat between hunts. Build ordinary-day vitality, meals, sleep, walks, so the engine survives the lulls."
+  },
+  {
+   "key": "POSITION piancai_month_stem · relations",
+   "field": "relations",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The network is this seat’s family: contacts who become friends, friends who become deals, a father-line lesson about provision running underneath it all. Keep the warm ones separate from the useful ones in your accounting. Both are real. Confusing them costs both."
+  },
+  {
+   "key": "POSITION piancai_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the hunter cannot stop: enough never arriving, the next opening always louder."
+  },
+  {
+   "key": "POSITION piancai_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the nose goes unused: openings scented, doors unopened. Chase one lead to its end this month. The instinct sharpens on use."
+  },
+  {
+   "key": "POSITION piancai_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, everything is an angle: relationships priced, gatherings scanned. Attend one gathering with nothing to gain."
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "A wanderer sits in your roots: the relative who left, the migration that made the family, the restlessness passed down as inheritance. Your bonds stretch across distances and hold. Keep the far ones fed with visits and calls. Your family was built by journeys, and it maintains by them."
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money has a passport: you find your openings away from home, in unfamiliar markets, foreign tables, the places comfort avoids. Build the base camp, then range from it. Money made at distance banks best near home. Complete the circuit every time."
+  },
+  {
+   "key": "POSITION piancai_year_branch · health_line",
+   "field": "health_line",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body needs new air on a schedule: staleness sickens you faster than strain. Change the scenery before the scenery changes you."
+  },
+  {
+   "key": "POSITION piancai_year_branch · relations",
+   "field": "relations",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The scattered kin are this seat’s people: family across cities or seas, bonds that survive distance because they were built by it. You are the connector between far points. Make the calls nobody else makes. The web holds because you do."
+  },
+  {
+   "key": "POSITION piancai_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, restlessness impersonates purpose: always leaving, rarely arriving."
+  },
+  {
+   "key": "POSITION piancai_year_branch · teaser",
+   "field": "teaser",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes."
+  },
+  {
+   "key": "POSITION piancai_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the itch goes unscratched: elsewhere calling, tickets unbought. Go somewhere this quarter. The root feeds on horizon."
+  },
+  {
+   "key": "POSITION piancai_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the wandering forgets the map home: motion as avoidance. Return deliberately, and bring the stories."
+  },
+  {
+   "key": "POSITION piancai_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family line carries a generous gambler: a father figure or elder whose open hands taught you about range and its price. The family’s money moved, and so does yours. Honor the generosity by adding the one thing they skipped, the floor beneath it."
+  },
+  {
+   "key": "POSITION piancai_year_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money entered your story as movement: a family that spent on people and chances, money arriving through doors rather than vaults. You inherited the nose for openings and the light grip. Keep one anchored account beyond charm’s reach. The rest genuinely belongs in play."
+  },
+  {
+   "key": "POSITION piancai_year_stem · health_line",
+   "field": "health_line",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your vitality is circulatory: it rises in motion and pools in stillness. Move daily, travel seasonally, and the engine self-maintains."
+  },
+  {
+   "key": "POSITION piancai_year_stem · relations",
+   "field": "relations",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The open-handed elder is this seat’s person: a father or patron whose generosity, or its costly absence, taught you what open hands do. You repay the lesson by giving with structure. Provide the way they meant to. Deliberately."
+  },
+  {
+   "key": "POSITION piancai_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, generosity performs: giving seen becoming the point of giving."
+  },
+  {
+   "key": "POSITION piancai_year_stem · teaser",
+   "field": "teaser",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Generosity was visible in your beginnings: a family that spent on people and chances. Money finds you through motion and strangers, rarely through sitting still."
+  },
+  {
+   "key": "POSITION piancai_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move."
+  },
+  {
+   "key": "POSITION piancai_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "piancai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, everything circulates: money, favors, attention, none of it settling. Anchor one asset this year and let it bore you."
+  }
+ ]
+}

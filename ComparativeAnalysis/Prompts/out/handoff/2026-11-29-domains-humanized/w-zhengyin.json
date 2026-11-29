@@ -1,0 +1,691 @@
+{
+ "writer": "zhengyin",
+ "character": "the Sage (care, learning, shelter, guidance)",
+ "lines": [
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your household runs on kindness kept ordinary: care as climate, gentleness as policy. The home becomes everyone’s recovery ward eventually, and yours first. Protect its softness fiercely. In a hard world, a gentle house is a strategic asset."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your health answers to your home: peace at the table shows up in your bloodwork. The body keeps score of domestic weather and pays dividends on calm. Invest in household peace as preventive medicine. It outperforms every supplement you will ever buy."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are built to be cared for at close range, and to trust it: marriage brings shelter, a partner whose steadiness becomes your second spine. Choose the nurturer over the dazzler, and your chart means it. Then receive well. Being tended without auditing is the whole lesson."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body is domestic: it flourishes on home cooking, shared beds, and peace. Guard the household calm and the checkups become formalities."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The steady nurturer is this seat’s person: a partner whose care arrives as reliability, whose presence lowers your pulse on contact. They become your second spine. Tend them back deliberately, because natural receivers forget. Gratitude is the household’s rent."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the cared-for stops carrying: love received as service, returned as assumption."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are built to be cared for at close range, and to trust it. Marriage brings shelter: a partner whose steadiness becomes your second spine."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the shelter stands half-built: care available, receiving rusty. Let yourself be tended fully through the next small illness. Practice.",
+   "fixed": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let your partner or family take over."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the tending smothers: care as management. Request breathing space kindly. Shelter should have windows."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Quiet backing is your late family’s shape: children who shelter you, goodwill banked across decades paying out as care. You taught them how by example. Accept the tending when it comes. They learned it watching you, and refusing it ungrades the lesson."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Kindness banked early pays your old age: sleep that comes easily, a body tended by people who want to tend it. Your late health is communal property in the best sense. Keep the gentle routines and the gentle company. Both are prescription."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The mind stays clear the way tended gardens stay green: routine, reading, company gentle by default. Late clarity is a maintained garden, never an accident. Keep the daily reading and the weekly conversations. They are the fence and the watering."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late body runs on gentleness and rhythm: soft exercise, regular company, unhurried meals. Managed so, it outlives every prediction."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The tending circle is this seat’s people: children, old students, neighbors whose kindness you seeded years back. They arrive with soup and stay for stories. Let them. The circle you fed is feeding back, exactly as designed."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the sheltered elder stops weathering: protected from life itself."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The root of your late years is quiet backing: pensions of goodwill, children who shelter you, sleep that comes easily. Kindness banked early pays your old age."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the bank goes undrawn: care accrued, withdrawals refused. Accept the next three offers of help outright. It is your money."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the gentleness settles too deep: tended into passivity. Keep one responsibility that is genuinely yours."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You end as the family’s consulted elder: knowledge kept warm and given away, protection extended to the third generation. Children and students carry your teaching further than your name. Teach deliberately in the last decades. History keeps the shelter you build."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late growth gives the learning form: classes, letters, a shelf of notes that outlives you. The last era converts wisdom into artifacts. Make them physical. What you write down becomes the estate that never probates."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind ages like a library in good hands: cataloged, warm, increasingly visited. Clarity holds because you keep lending it. Stay in circulation always, questions answered, letters returned promptly. The consulted mind is the preserved one."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late vitality flows from usefulness and rest in equal measure: teach mornings, nap afternoons, and the constitution carries you far past the tables.",
+   "fixed": "In later life your energy comes from being useful and from rest in equal parts. Teach or help in the mornings and nap in the afternoons."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · relations",
+   "field": "relations",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The sheltered young are this seat’s people: children, students, and strays who found warmth at your door. They will carry the teaching past your name, which is the better vehicle. Protect them deliberately. Someone once did it for you, and it made everything."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the elder becomes the archive: consulted often, embraced rarely."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You will end as the elder people consult: knowledge kept warm and given away. Teach deliberately, because your protection of others is what history keeps."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the teaching stays oral: wisdom given, form ungiven. Write the notes this year. The shelf is the succession plan."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the giving empties the giver: everyone sheltered except you. Accept protection from the protected. They have been offering."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Midlife converts your knowledge into quiet authority: students into allies, reading into rank. The career compounds through depth, never through noise. Trust the conversion. What you studied in obscurity gets promoted in daylight, reliably, on this seat’s schedule."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The hazard of your growth is gentle: shelter can become a reason to wait. Comfortable competence delays the leap this seat was built for. Set launch dates and honor them. Growth here needs deadlines the way gardens need fences."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Learning carries your working life: the deeper the study, the steadier the rise. Your name comes to rest on what you know, and it ages the way references beat headlines. Publish, apply, teach before you feel ready. Your readiness always lagged your ability by years."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your system thrives on scholarly rhythm: reading, walking, sleeping in order. Chaos taxes you doubly. Keep the days shaped, and the mind keeps the body."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Teachers and students are this seat’s people, and the roles alternate: mentors who deepened you, then learners who sharpen you by asking. Family may not follow the studies. They follow the calm the studies produce. Both are the inheritance."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, preparation becomes the profession: forever nearly ready."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your prime is carried by learning: the deeper the study, the steadier the rise. Let your name rest on what you know, and it ages well."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the depth defers: knowledge banked, application postponed. Teach or apply one thing this quarter. Depth pays only when drawn."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the study shelters too well: learning as delay. Book the leap with a date on it."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The working world reads you as credible: the one with the knowledge and the calm, promoted through reputation and study rather than push. Elders open your doors. Keep learning in public. Every course and kindness compounds into the name that becomes your salary’s engine."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind advances by absorption: study that becomes instinct, knowledge worn so naturally it reads as temperament. You learn continuously and forget to claim it. Claim it. Credentials are your native currency, and the mint is always open."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You become the counselor early: the colleague consulted, the friend who holds confidences, the calm one in every storm. The role deepens with rank. Set its hours. Even the counsel table needs closing time, and yours never learned one."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your steadiness spends real energy: holding the calm for others draws on your reserves. Refill in solitude and study, your original medicines."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · relations",
+   "field": "relations",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The door-opening elders are this seat’s people: mentors who sponsored, seniors who vouched, the lineage of teachers running through your career. You are the next link. Sponsor somebody before you feel senior enough. That is exactly when it counts.",
+   "fixed": "At work you were helped along by elders who opened doors, mentors who sponsored you and seniors who vouched for you. You are the next link in that line, so sponsor someone before you feel senior enough."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, credibility becomes caretaking: trusted by all, tended by none."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world reads you as credible: the one with the knowledge and the calm. Your career advances through reputation and study, and elders open the doors."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the credential waits unfinished: learning continuous, claiming postponed. Complete one public qualification this year. The name compounds on paper."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the counselor never closes: everyone’s calm, nobody’s evening. Post the hours and keep them."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Real nurture sits deep in your foundations: a mother-warmth that took, or a caretaker whose steadiness became your nervous system. You default to trust because trust was proven early. Guard the default. It is rarer than any talent and worth more."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Growth follows safety in your chart: you attempt best from shelter, learn best when held. Build the secure base before every leap, deliberately. It is not timidity. It is your actual architecture, and everything you build from it succeeds sooner."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your constitution is fundamentally kind: healing well, aging gently, forgiving much. It asks one thing, that you accept care instead of only providing it. Let yourself be tended through every illness. The body remembers who let it be loved."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body heals on trust and rest: recovery accelerates near people who love you. Convalesce accompanied whenever life allows."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · relations",
+   "field": "relations",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The nurturing root is this seat’s person: the mother or mother-figure whose care became your baseline. The bond runs beneath language. Tend it while you can, and grieve it fully when you must. Either way, become what it taught."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, being held becomes being kept: safety trading places with growth."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Deep in your roots is real nurture, a mother-warmth that took. You default to trust, and life keeps rewarding it with protectors you did not request."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the roots feel far: nurture remembered, not drawn on. Visit the sources, people or places, this season. The root refills by contact."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the holding never loosens: comfort as gravity. Leave the nest monthly, voluntarily, and return proud."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You were sheltered by someone principled and it shows in your bearing: the protection of your early years installed a baseline trust most people have to construct. Family remains your first reference for safety. Repay the shelter forward. It was always meant to travel."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Learning is your inheritance: credentials, teachers, timely knowledge arriving just before you needed it. Your mind was raised expecting to be taught, and it kept the posture. Stay a student in every decade. The inheritance pays out only while enrolled."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your constitution responds to care like a garden to rain: tended, it flourishes visibly. Accept the tending. Self-sufficiency is not the assignment here."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · relations",
+   "field": "relations",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The principled shelterer is this seat’s person: a mother, a mentor, an elder whose steadiness became your first floor. Their protection shaped your bearing. Shelter someone the same way, unasked, without invoice. That completes the circuit they opened."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, trust waits for rescue: capability paused until someone arrives."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You were sheltered by someone principled, and it shows in your bearing. Learning is your inheritance: credentials, teachers, and timely protection keep appearing across your life."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the shelter goes unclaimed: help nearby, requests unfiled. Ask a mentor for one thing this month. The inheritance activates on asking."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the shelter becomes the ceiling: protected past the point of growing. Step outside the umbrella deliberately."
+  }
+ ]
+}

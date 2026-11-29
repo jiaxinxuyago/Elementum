@@ -1,0 +1,645 @@
+{
+ "writer": "pianyin",
+ "character": "the Alchemist (private study, odd methods, niches)",
+ "lines": [
+  {
+   "key": "POSITION pianyin_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You need a partner who respects your inner weather: closeness with breathing space built in, marriage as two studies with a shared door. The one who pathologizes your solitude will exhaust you. The one who guards it will keep you. Choose the guard, then open your door on schedule.",
+   "fixed": "You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "At close range your mind stays private even in love: processing alone, concluding aloud. The partner learns your silences carry work, never distance. Teach them the difference early. Intimacy for you is a practice with a rhythm, and the rhythm is learnable."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body recharges in solitude and depletes in crowds, even beloved ones: schedule the alone time as marital infrastructure. It keeps the shared time warm."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The guarding partner is this seat’s person: someone who protects your solitude like a shared asset, because it is. They will explain you to bewildered relatives. Thank them specifically. Translation is an act of devotion, and they perform it weekly."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the inner weather becomes the marriage’s climate: two people, one forecast."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You need a partner who respects your inner weather: closeness with breathing space built in. Marriage works as two studies with a shared door."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the shared door sticks: closeness deferred to the study. Emerge on schedule this week, carrying something to show."
+  },
+  {
+   "key": "POSITION pianyin_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the studies never open: parallel lives, adjacent solitudes. Breach your own door first. They are waiting."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late family includes the minds you shaped: apprentices as kin, kin as students, a household that respects a shut door. The bonds are quiet and permanent. Emerge for the meals. The family learns you by your returns, and the returns are what they keep."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late growth is distillation: everything learned reducing to what was essential, wisdom by evaporation. The last era refines rather than accumulates. Trust the reduction. What remains at the bottom of the still is the inheritance."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The inner library is where your last chapters live: study, intuition, chosen quiet, depth as the one asset that only accrues. Age suits this mind unusually well. Keep a practice that pours it outward, notes, letters, one late apprentice. Poured, it stays lit."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late health mirrors your stillness practice: meditative routine literally maintains you. Keep the quiet hours and the gentle walks. They are the regimen."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The quiet heirs are this seat’s people: the child or student who understands the silences, who will keep the notebooks. One or two, no more, exactly as designed. Name them early and teach them everything. The depth transfers by apprenticeship only."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the deep well forgets the bucket: unreachable exactly when needed."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The root of your late years is the inner library: study, intuition, chosen quiet. Age will suit you, because depth is the one asset that only accrues."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the well seals over: depth present, drawing discouraged. Invite one person down this season. Wells exist to be drawn."
+  },
+  {
+   "key": "POSITION pianyin_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the library locks: wisdom hoarded past lending hours. Leave the notebooks visible."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late career turns advisory: the consulted mind, the strange mentor, the diagnostician emeritus. The gifted and unusual young will find you, whatever door you hide behind. Leave it ajar on purpose. They are your true heirs, whatever the bloodline says."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late growth bends toward the arcane: deeper study, rarer knowledge, mastery of what few pursue. The last decades reward your appetite for the overlooked. Publish the method in any form. What you refined alone deserves witnesses eventually."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Age sharpens your insight instead of dulling it: the late mind grows stranger and more precise at once. Your best ideas may arrive after everyone expects them. Keep the instrument in daily use. Minds like yours are libraries, and libraries are meant to lend."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late vitality is candle-like: steady, quiet, needing protection from drafts. Keep the routines gentle and the sleep deep, and it burns long."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · relations",
+   "field": "relations",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The unusual young are this seat’s people: the odd, gifted seekers who find you late and learn what universities could not teach them. They inherit the method. Choose them slowly, teach them completely. One true apprentice outweighs a hundred readers."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the sage disappears into the method: consulted, never accompanied."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the study door stays shut: wisdom stocked, lending suspended. Take one apprentice or one publication this year. The library wants circulation."
+  },
+  {
+   "key": "POSITION pianyin_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the arcane crowds out the ordinary: depth without daylight. Surface weekly, among people, on purpose."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Professionally you are the specialist, the one called when the usual answers fail. The niche will pay what the mainstream never will, and your reputation compounds through solved unsolvables. Name your specialty publicly and let the strange work find you. It is already looking."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow in leaps disguised as stillness: long plateaus of gathering, then a step-change nobody saw building. Do not measure yourself against steady climbers. Your curve is a staircase, and the landings are where the real work happens. Keep faith on the flat stretches."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind is a private laboratory: it absorbs sideways, incubates in silence, and produces conclusions that look sudden to everyone who missed the years underneath. Trust the incubation. Your thinking cannot be rushed, only fed, and it repays every strange book and quiet hour with interest."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Thinking seasons tax the body here: appetite and sleep thin when the mind runs long. Anchor both with routine, and step outside between chapters."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "An unconventional teacher or guardian marks this seat’s people: care that arrived as instruction, or a mentor found off the official path. Your important guides tend to be odd ones. Trust the strange teachers. They were sent for you, and eventually you become one."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, insight sours into suspicion: reading motives where there is only weather."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the seat asks for study: claim one hour of deep reading daily and guard it like income."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, thought eats action here: research becomes the errand that never ends. Ship one thing before the next book."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Your niche will always outpay the ladder, and your reputation compounds through solved unsolvables. Name the specialty publicly. Obscurity is the only tax on this gate."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Insight is your professional instrument: you are paid for what you notice, and you notice what training cannot teach. Protect the conditions it needs, quiet, autonomy, strange inputs. The mind that reads between lines cannot work in constant company."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · health_line",
+   "field": "health_line",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your working mind burns clean fuel or none: noise and interruption cost you double. Engineer the quiet, and the stamina appears."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · relations",
+   "field": "relations",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The consulting colleagues are this seat’s people: the ones who bring you the unsolvable and remember you for it. Your professional bonds form over hard problems, never small talk. Maintain them between crises. Gratitude has a short professional memory."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, insight isolates: the one who sees through everyone, invited by no one."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · teaser",
+   "field": "teaser",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the specialty stays unnamed: expertise real, shingle unhung. Declare the niche this quarter, in public, by name."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the reading-between never stops: motives diagnosed at dinner. Take some evenings at face value."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Nurture came to you sideways: through books, silence, an unconventional guardian, or a house where love spoke in ideas. The family remains slightly puzzled by you, lovingly. Translate yourself occasionally. They funded the library without reading it, and that too was love."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Growth arrives through the unusual door in every era of your life: the odd mentor, the sideways opportunity, the path nobody recommended. Keep walking through those. The conventional doors were never locked. They were just empty for someone built like you."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind feeds itself and always has: self-taught in the corners, curious past every curriculum. The root gives you intellectual self-sufficiency most people never develop. Trust it. What you teach yourself stays taught, and the syllabus was always yours."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · health_line",
+   "field": "health_line",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your constitution is quietly particular: it thrives on routines others find austere and sickens on excess others call fun. Trust your settings."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · relations",
+   "field": "relations",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The unconventional guardian is this seat’s person: whoever fed your mind when the standard channels missed you, a grandmother of odd wisdom, an absent parent’s bookshelf. The nurture was real and strangely shaped. Honor it by nurturing strangely too."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the root hides in its own depth: fed alone, known by none."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your roots hold an unusual nurture: care that came sideways, through books, silence, or an unconventional guardian. Solitude restores you, and always will."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the margins go unread: the self-feeding mind on rations. Claim your hour of strange study daily. It is nourishment, literally."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the sideways becomes the only direction: help refused unless unusual. Accept one ordinary kindness plainly."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · domain_readings.Mind",
+   "field": "domain_readings",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your mind was visibly different from the start: reading sideways, learning at strange angles, arriving at answers by unlisted roads. It remains your public signature, the odd lens people eventually pay for. Feed it strangeness on schedule. Ordinary inputs starve extraordinary instruments."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You run selective and always have: three real people over thirty acquaintances, depth over circulation. The watchful child became the adult others confide in precisely because you are not everywhere. Keep the ratio. Your social wealth was never meant to be liquid."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · health_line",
+   "field": "health_line",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your system runs sensitive and private: it registers what others miss and depletes from what others enjoy. Honor the early exits. They are maintenance."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · relations",
+   "field": "relations",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The puzzled adults are this seat’s people: family who loved you without quite decoding you, teachers who sensed more than they could grade. A few saw clearly, and you remember each one. Become that seer for another strange child. The debt transfers that way."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, difference becomes the fortress: understood by few, approached by fewer."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · teaser",
+   "field": "teaser",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You were the watchful child, visibly different in how you learned. Your path stays unconventional: the strange skills gathered early become the livelihood nobody predicted."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the lens caps itself: perception rationed, oddness disguised. Show the strange skill openly this month. It was always the asset."
+  },
+  {
+   "key": "POSITION pianyin_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "pianyin_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the watching replaces the joining: life observed from the doorway. Enter one gathering fully, coat off."
+  }
+ ]
+}

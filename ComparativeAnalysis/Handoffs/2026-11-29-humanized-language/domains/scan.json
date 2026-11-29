@@ -2,8 +2,8 @@
  "surfaces": {
   "Domains": {
    "shown": 803,
-   "passes": 760,
-   "fails": 31,
+   "passes": 761,
+   "fails": 30,
    "locked": 12
   },
   "Seat readings": {
@@ -14,8 +14,8 @@
   },
   "Blueprint": {
    "shown": 429,
-   "passes": 284,
-   "fails": 145,
+   "passes": 293,
+   "fails": 136,
    "locked": 0
   }
  },
@@ -40,8 +40,8 @@
   },
   "Domains | seat ahead": {
    "shown": 71,
-   "passes": 65,
-   "fails": 6,
+   "passes": 66,
+   "fails": 5,
    "locked": 0
   },
   "Domains | seat lived_past": {
@@ -124,8 +124,8 @@
   },
   "Blueprint | pairing fused line": {
    "shown": 9,
-   "passes": 0,
-   "fails": 9,
+   "passes": 9,
+   "fails": 0,
    "locked": 0
   },
   "Domains | section template domain_gaps": {
@@ -214,12 +214,12 @@
   }
  },
  "tests": {
-  "system word (T5)": 255,
+  "system word (T5)": 246,
   "colon in a sentence (T3)": 550,
   "reader not the subject of most sentences (T1)": 387,
   "opener with no subject (T2)": 142,
-  "sentence of four words or fewer (T2, T3)": 129,
-  "noun subject with \"reads as / is the / becomes the\" (T1)": 92
+  "sentence of four words or fewer (T2, T3)": 128,
+  "noun subject with \"reads as / is the / becomes the\" (T1)": 91
  },
  "rows": [
   {
@@ -466,7 +466,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION bijian_hour_branch · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you grow into equals who stand side by side with you rather than behind you. You keep a smaller family than most, and its independence makes you prouder than anything you own.",
+   "text": "Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -502,7 +502,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION bijian_hour_branch · domain_climb.Growth.ahead",
-   "text": "From your late forties you find your peers among younger people as well as old friends, and they treat you as one of them rather than as an elder. Kept level by that company, you stay sharp long past the point where others slow down.",
+   "text": "Through your Late Chapter you look for your peers among younger people as well as old friends, and you ask to be met as one of them. Kept level by that company, you stay sharp long past the point where others slow down.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -667,7 +667,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION bijian_hour_stem · domain_climb.Growth.ahead",
-   "text": "From your late forties the opinions that once steered you lose their hold, and you stand on your own feet in every choice that matters. You grow more independent with each decade, quick to change course without asking anyone first.",
+   "text": "Once your Late Chapter opens, you let go of the opinions that once steered you and make every choice that matters on your own. You grow more independent with each decade, quick to change course without asking anyone first.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -703,7 +703,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION bijian_hour_stem · domain_climb.Family.ahead",
-   "text": "Past your late forties the people after you need you less, and what grows between you is a bond between equals. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have.",
+   "text": "Once your Late Chapter opens, you step back from the people after you and build a bond between equals instead. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have.",
    "locked": false,
    "flags": [
     "system word (T5)"
@@ -1806,7 +1806,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION jiecai_hour_branch · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you compete for your attention, and each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's.",
+   "text": "Through your Late Chapter you share your attention among the people after you as fairly as you can, though each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -1842,7 +1842,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION jiecai_hour_branch · domain_climb.Wealth.ahead",
-   "text": "From your late forties your money turns into common ground, pooled with friends and split among the people after you. You divide it fairly enough that nobody needs to keep score.",
+   "text": "Through your Late Chapter you turn your money into common ground, pooling it with friends and splitting it among the people after you. You divide it fairly enough that nobody needs to keep score.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -2003,7 +2003,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION jiecai_hour_stem · domain_climb.Wealth.ahead",
-   "text": "From your late forties the people after you bring you their boldest plans, and you back them as if the race were your own. You divide more of what you have among them than you keep for yourself, glad to see them win.",
+   "text": "Once your Late Chapter opens, you back the boldest plans of the people after you as if the race were your own. You divide more of what you have among them than you keep for yourself, glad to see them win.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -2039,7 +2039,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION jiecai_hour_stem · domain_climb.Growth.ahead",
-   "text": "Past your late forties your rivals get younger, and you grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing.",
+   "text": "Once your Late Chapter opens, you pick younger rivals and grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -3265,7 +3265,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION piancai_hour_branch · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you open new places to you, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them.",
+   "text": "Through your Late Chapter you travel to the new places the people after you have opened, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those gatherings matter more to you than anything you could buy them.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -3301,7 +3301,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION piancai_hour_branch · domain_climb.Wealth.ahead",
-   "text": "From your late forties a windfall or an offer from far away reaches you, and a move sets your money going again. You keep most of it in motion from then on, sleeping best while one part stays untouched.",
+   "text": "Through your Late Chapter you do best with money in motion, saying yes to offers from far away and to the move that sets it going again. You keep most of it travelling, sleeping best while one part stays untouched.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -3461,7 +3461,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION piancai_hour_stem · domain_climb.Wealth.ahead",
-   "text": "From your late forties chances to earn keep arriving from far outside your usual circle, through new projects and through the people after you. You say yes to more of them than anyone your age, happiest when the offer comes from furthest away.",
+   "text": "Once your Late Chapter opens, you look for chances to earn far outside your usual circle, through new projects and through the people after you. You say yes to more of them than anyone your age, happiest when the offer comes from furthest away.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -3497,7 +3497,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION piancai_hour_stem · domain_climb.Growth.ahead",
-   "text": "Your world gets wider from your late forties, through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change.",
+   "text": "Once your Late Chapter opens, you widen your world through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -4141,7 +4141,7 @@
    "surface": "Seat readings",
    "field": "teaser",
    "key": "POSITION piancai_year_branch · teaser",
-   "text": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your luck travels: opportunity favors you farther from home than comfort likes.",
+   "text": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes.",
    "locked": false,
    "flags": [
     "colon in a sentence (T3)",
@@ -4346,11 +4346,10 @@
    "surface": "Seat readings",
    "field": "turn_catalyst",
    "key": "POSITION piancai_year_stem · turn_catalyst",
-   "text": "Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your luck commutes.",
+   "text": "Run thin, the doors stand unknocked: openings sensed, motion postponed. Travel somewhere on a hunch this season. Your openings come to you on the move.",
    "locked": false,
    "flags": [
     "colon in a sentence (T3)",
-    "sentence of four words or fewer (T2, T3)",
     "opener with no subject (T2)",
     "reader not the subject of most sentences (T1)"
    ],
@@ -4670,7 +4669,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION pianyin_hour_branch · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you come to you for what you understand, more than for company. You draw one or two of them close with your unusual method, and they carry it further than you could.",
+   "text": "Through your Late Chapter you offer the people after you what you understand more than your company, and you let the curious ones find you. You draw one or two of them close with your unusual method, and they carry it further than you could.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -4708,7 +4707,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION pianyin_hour_branch · domain_climb.Mind.ahead",
-   "text": "From your late forties private study of your own choosing fills your days, and you take each question as far as it goes. You give the answers to one or two of the people after you and keep the rest for yourself.",
+   "text": "Through your Late Chapter you fill your days with private study of your own choosing, taking each question as far as it goes. You give the answers to one or two of the people after you and keep the rest for yourself.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -4744,7 +4743,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION pianyin_hour_branch · domain_climb.Growth.ahead",
-   "text": "Your growth from your late forties lies in distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out.",
+   "text": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -4761,7 +4760,7 @@
    "surface": "Seat readings",
    "field": "reading",
    "key": "POSITION pianyin_hour_branch · reading",
-   "text": "Past your late forties your days gather around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it.",
+   "text": "In your Late Chapter you gather your days around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -4922,7 +4921,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION pianyin_hour_stem · domain_climb.Mind.ahead",
-   "text": "From your late forties your mind keeps sharpening, and you return to the obscure subjects you once put aside. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words.",
+   "text": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -4958,7 +4957,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION pianyin_hour_stem · domain_climb.Growth.ahead",
-   "text": "You grow from your late forties by mastering one rare thing completely. You go further into it than anyone around you, keeping your method in your head long after others ask you to write it down.",
+   "text": "Once your Late Chapter opens, you grow by mastering one rare subject completely. You go further into it than anyone around you, keeping your method in your head long after others ask you to write it down.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -4994,7 +4993,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION pianyin_hour_stem · domain_climb.Career.ahead",
-   "text": "The people after you seek out what you know from your late forties, bringing you the puzzles their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself.",
+   "text": "Once your Late Chapter opens, you take on the puzzles the people after you bring, the ones their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -5011,7 +5010,7 @@
    "surface": "Seat readings",
    "field": "reading",
    "key": "POSITION pianyin_hour_stem · reading",
-   "text": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, your strongest ideas and your most valued work come after your late forties. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
+   "text": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -5262,7 +5261,7 @@
    "surface": "Seat readings",
    "field": "teaser",
    "key": "POSITION pianyin_month_branch · teaser",
-   "text": "Your mind works in private, on things most people find strange, and that is exactly where your career luck lives. The niche will pay what the mainstream never will.",
+   "text": "Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -5466,7 +5465,7 @@
    "surface": "Seat readings",
    "field": "teaser",
    "key": "POSITION pianyin_month_stem · teaser",
-   "text": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Career luck favors your niche over any ladder.",
+   "text": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder.",
    "locked": false,
    "flags": [
     "colon in a sentence (T3)",
@@ -6223,7 +6222,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION qisha_hour_branch · domain_climb.Health.ahead",
-   "text": "From your late forties you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you.",
+   "text": "Through your Late Chapter you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -6259,7 +6258,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION qisha_hour_branch · domain_climb.Family.ahead",
-   "text": "Past your late forties the people after you turn to you first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there.",
+   "text": "Through your Late Chapter you are the one the people after you turn to first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -6295,7 +6294,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION qisha_hour_branch · domain_climb.Growth.ahead",
-   "text": "From your late forties you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do.",
+   "text": "Through your Late Chapter you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -6469,12 +6468,10 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION qisha_hour_stem · domain_climb.Career.ahead",
-   "text": "From your late forties the work people bring you is the hardest they have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked.",
+   "text": "Once your Late Chapter opens, you take the hardest work people have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked.",
    "locked": false,
-   "flags": [
-    "noun subject with \"reads as / is the / becomes the\" (T1)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -6507,7 +6504,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION qisha_hour_stem · domain_climb.Growth.ahead",
-   "text": "In the years after your late forties the tests you face are tests of nerve more than strength, and you meet them with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it.",
+   "text": "Once your Late Chapter opens, you meet tests of nerve more than of strength, with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -6543,7 +6540,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION qisha_hour_stem · domain_climb.Family.ahead",
-   "text": "Past your late forties the people after you take on fights of their own, and they borrow the nerve you showed them. You soften with them as they toughen, the one they want beside them when the stakes are real.",
+   "text": "Once your Late Chapter opens, you lend the people after you the nerve you showed them as they take on fights of their own. You soften with them as they toughen, the one they want beside them when the stakes are real.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -7711,7 +7708,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shangguan_hour_branch · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you seek you out for talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had.",
+   "text": "Through your Late Chapter you give the people after you talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -7747,7 +7744,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shangguan_hour_branch · domain_climb.Mind.ahead",
-   "text": "From your late forties your thinking turns bolder, and you question ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud.",
+   "text": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -7911,7 +7908,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shangguan_hour_stem · domain_climb.Career.ahead",
-   "text": "From your late forties your influence grows as rank starts to matter less, and people begin to repeat what you say. You hear your own voice in the way the people after you argue with you, sharp lines and all.",
+   "text": "Once your Late Chapter opens, you put your influence into what you say rather than into rank, and people begin to repeat it. You hear your own voice in the way the people after you argue with you, sharp lines and all.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -7947,7 +7944,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shangguan_hour_stem · domain_climb.Growth.ahead",
-   "text": "Past your late forties the people who once called you difficult start calling you wise, and your arguments get a hearing they never had. You keep your edge in these years by finding one settled idea after another to question.",
+   "text": "Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -8719,7 +8716,7 @@
    "surface": "Seat readings",
    "field": "teaser",
    "key": "POSITION shangguan_year_stem · teaser",
-   "text": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and your luck improves every year you pick your own stage.",
+   "text": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -9120,7 +9117,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shishen_hour_branch · domain_climb.Family.ahead",
-   "text": "Your table fills up from your late forties, and the people after you stay longer each year for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away.",
+   "text": "Through your Late Chapter you keep a table the people after you stay at longer each year, for rest as much as for food. You feed them without fuss, and the comfort of your kitchen becomes the thing they miss most when they are away.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -9156,7 +9153,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shishen_hour_branch · domain_climb.Health.ahead",
-   "text": "From your late forties your body settles into an easy rhythm, with long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did.",
+   "text": "Through your Late Chapter you settle your body into an easy rhythm of long meals, unhurried walks and sleep that comes without effort. You stay strong while there are people to eat with, and those years suit you better than your busier ones did.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -9317,7 +9314,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shishen_hour_stem · domain_climb.Family.ahead",
-   "text": "From your late forties you become the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed.",
+   "text": "Once your Late Chapter opens, you make yourself the place the people after you come to rest, the slow meal and the spare bed and the evening nobody rushes. You enjoy them more as they grow easy around you, unhurried and well fed.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -9353,7 +9350,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION shishen_hour_stem · domain_climb.Career.ahead",
-   "text": "Your working life slows to the pace that suits you from your late forties, and the work you make for others becomes the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year.",
+   "text": "Once your Late Chapter opens, you slow your working life to the pace that suits you and make for others the work you enjoy most. You are paid for it in thanks as well as money, a trade that pleases you more each year.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -9973,7 +9970,7 @@
    "surface": "Seat readings",
    "field": "turn_catalyst",
    "key": "POSITION shishen_year_branch · turn_catalyst",
-   "text": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your luck refills through the body first.",
+   "text": "Run thin, the seat asks for appetite: eat well, rest properly, accept comfort. Your energy refills through the body first.",
    "locked": false,
    "flags": [
     "colon in a sentence (T3)",
@@ -10147,7 +10144,7 @@
    "surface": "Seat readings",
    "field": "turn_catalyst",
    "key": "POSITION shishen_year_stem · turn_catalyst",
-   "text": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Your luck circulates only when you do.",
+   "text": "Run thin, the warmth banks itself: charm intact, invitations declined. Accept three this month. Openings reach you only when you go out to meet them.",
    "locked": false,
    "flags": [
     "colon in a sentence (T3)",
@@ -10470,7 +10467,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengcai_hour_branch · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you build their own lives on what you have saved and set aside for them. You are the steady keeper behind them, and they learn only later how much of their footing you paid for.",
+   "text": "Through your Late Chapter you save and set aside what the people after you build their own lives on. You are the steady keeper behind them, and they learn only later how much of their footing you paid for.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -10506,7 +10503,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengcai_hour_branch · domain_climb.Health.ahead",
-   "text": "From your late forties your body repays the care you keep giving it, with steady energy and regular sleep. You outlast people who run themselves down, and every ordinary habit turns out to have been worth its cost.",
+   "text": "Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You outlast people who run themselves down, and every ordinary habit turns out to have been worth its cost.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -10542,7 +10539,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengcai_hour_branch · domain_climb.Wealth.ahead",
-   "text": "From your late forties your money stays steady while others worry, and your plans for it land where you intend. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss.",
+   "text": "Through your Late Chapter you keep your money steady while others worry, and your plans for it land where you intend. You find that part of what you saved was always meant for you, and spending it on yourself stops feeling like a loss.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -10717,7 +10714,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengcai_hour_stem · domain_climb.Wealth.ahead",
-   "text": "The slow years of saving start paying you back in your late forties, and money stops being something you check every week. You spend on the people you love without a second look at the budget, because the budget has held for decades.",
+   "text": "Once your Late Chapter opens, you let the slow years of saving pay you back and stop checking your money every week. You spend on the people you love without a second look at the budget, because the budget has held for decades.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -10753,7 +10750,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengcai_hour_stem · domain_climb.Family.ahead",
-   "text": "From your late forties your family leans on what you have saved, and you give it calmly. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says.",
+   "text": "Once your Late Chapter opens, you give what you have saved to the family that leans on it, calmly and without counting. You become the relative everyone trusts with arrangements, saying in words at last some of what your money already says.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -10770,7 +10767,7 @@
    "surface": "Seat readings",
    "field": "reading",
    "key": "POSITION zhengcai_hour_stem · reading",
-   "text": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts after your late forties. You teach the people after you about money mostly by example, and you leave your family more than numbers.",
+   "text": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts in your Late Chapter. You teach the people after you about money mostly by example, and you leave your family more than numbers.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -11871,7 +11868,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengguan_hour_branch · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you take their sense of what is proper from you, and they hold one another to the rules you kept. You see your own standards in how they keep faith with each other, and that is worth more to you than any honour.",
+   "text": "Through your Late Chapter you show the people after you what is proper by keeping the rules yourself, and they hold one another to them. You see your own standards in how they keep faith with each other, and that is worth more to you than any honour.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -11907,7 +11904,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengguan_hour_branch · domain_climb.Growth.ahead",
-   "text": "Past your late forties you keep improving at what you know well, and each year adds polish more than novelty. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly.",
+   "text": "Through your Late Chapter you keep improving at what you know well, adding polish more than novelty with each year. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -12070,7 +12067,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengguan_hour_stem · domain_climb.Family.ahead",
-   "text": "From your late forties your word becomes the one that settles family questions, and the family's formal jobs pass to you one by one. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by.",
+   "text": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by.",
    "locked": false,
    "flags": [
     "noun subject with \"reads as / is the / becomes the\" (T1)"
@@ -12108,7 +12105,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengguan_hour_stem · domain_climb.Social.ahead",
-   "text": "Past your late forties your community keeps giving you positions of trust, the committee to chair or the fund to oversee. You are honoured more in these years than in your busiest working ones, lending your name only to causes you would answer for.",
+   "text": "Once your Late Chapter opens, you take the roles of trust your community offers, the committee to chair or the fund to oversee. You are honoured more in these years than in your busiest working ones, lending your name only to causes you would answer for.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -12146,7 +12143,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengguan_hour_stem · domain_climb.Career.ahead",
-   "text": "In the years after your late forties you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold.",
+   "text": "Once your Late Chapter opens, you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -13398,7 +13395,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengyin_hour_branch · domain_climb.Family.ahead",
-   "text": "The people after you gather around you from your late forties as a home base, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours.",
+   "text": "Through your Late Chapter you make yourself a home base for the people after you, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -13434,7 +13431,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengyin_hour_branch · domain_climb.Health.ahead",
-   "text": "From your late forties your body does well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout.",
+   "text": "Through your Late Chapter you keep your body well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -13470,7 +13467,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengyin_hour_branch · domain_climb.Mind.ahead",
-   "text": "From your late forties reading fills more of your days, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it.",
+   "text": "Through your Late Chapter you fill more of your days with reading, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -13643,7 +13640,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengyin_hour_stem · domain_climb.Family.ahead",
-   "text": "From your late forties the people after you look to you for guidance, and for cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives.",
+   "text": "Once your Late Chapter opens, you offer the people after you guidance, and cover when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -13679,7 +13676,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengyin_hour_stem · domain_climb.Growth.ahead",
-   "text": "Your knowledge takes a lasting form from your late forties, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it.",
+   "text": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -13715,7 +13712,7 @@
    "surface": "Domains",
    "field": "seat ahead",
    "key": "POSITION zhengyin_hour_stem · domain_climb.Mind.ahead",
-   "text": "Past your late forties the people after you bring you their questions, and you take care to teach them properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with.",
+   "text": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -15841,12 +15838,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN bi_jie_duo_cai · fused_line",
-   "text": "With your people and your money at one gate, you rarely own anything that is only yours.",
+   "text": "Your people and your money are so closely tied that you rarely own anything that is only yours.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -15870,12 +15865,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN cai_guan_xiang_sheng · fused_line",
-   "text": "You keep money and rank at one gate, where each gain argues quietly for your next step up.",
+   "text": "You keep money and rank working together, and each gain you make argues quietly for your next step up.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -15899,12 +15892,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN guan_yin_xiang_sheng · fused_line",
-   "text": "You carry rank and learning at one gate, and neither grows in you without the other.",
+   "text": "You grow in rank and in learning together, gaining little of one without the other.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -15937,12 +15928,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN sha_yin_xiang_sheng · fused_line",
-   "text": "In you the two sit at one gate, and you rarely meet a pressure without learning from it.",
+   "text": "You learn from pressure and rarely meet a strain without taking something from it.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -15957,12 +15946,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN shang_guan_jian_guan · fused_line",
-   "text": "Your voice and your role share one gate, which leaves you arguing first with the position you hold.",
+   "text": "You keep your voice and your role tied together, which makes the position you hold your first argument.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -15986,12 +15973,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN shang_guan_pei_yin · fused_line",
-   "text": "Your talent and your training sit at one gate, close enough that you rarely have to choose between them.",
+   "text": "Your talent and your training sit so close together that you rarely have to choose between them.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -16017,12 +16002,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN shi_shang_sheng_cai · fused_line",
-   "text": "Because making and earning share a gate, you barely see a line between your craft and your income.",
+   "text": "You link making and earning so closely that you barely see a line between your craft and your income.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -16046,12 +16029,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN shishen_zhi_sha · fused_line",
-   "text": "With ease and pressure at one gate, you keep a firm hold on every strain that reaches you.",
+   "text": "You keep your ease right beside your pressure and hold firm against every strain that reaches you.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -16084,12 +16065,10 @@
    "surface": "Blueprint",
    "field": "pairing fused line",
    "key": "TG_PATTERN xiao_shen_duo_shi · fused_line",
-   "text": "You hold thinking and making at one gate, and the thinking wins most of their arguments.",
+   "text": "Your thinking and your making pull against each other, and the thinking wins most of their arguments.",
    "locked": false,
-   "flags": [
-    "system word (T5)"
-   ],
-   "pile": "fails"
+   "flags": [],
+   "pile": "passes"
   },
   {
    "surface": "Domains",
@@ -16113,7 +16092,7 @@
    "surface": "Domains",
    "field": "section template domain_gaps",
    "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.hour",
-   "text": "From your late forties, you measure money by what it lets you give the people after you, with each decade setting how much comes in.",
+   "text": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -16142,7 +16121,7 @@
    "surface": "Domains",
    "field": "section template domain_gaps",
    "key": "TEMPLATED tpl_domains · domain_gaps.Family.hour",
-   "text": "From your late forties, you meet your family through the people after you, with each decade deciding who gathers close.",
+   "text": "In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -16169,7 +16148,7 @@
    "surface": "Domains",
    "field": "section template domain_gaps",
    "key": "TEMPLATED tpl_domains · domain_gaps.Health.hour",
-   "text": "From your late forties, you take your energy from the decade you are in, and the people after you give your days their shape.",
+   "text": "In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -16196,7 +16175,7 @@
    "surface": "Domains",
    "field": "section template domain_gaps",
    "key": "TEMPLATED tpl_domains · domain_gaps.Career.hour",
-   "text": "From your late forties, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you.",
+   "text": "In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -16223,7 +16202,7 @@
    "surface": "Domains",
    "field": "section template domain_gaps",
    "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
-   "text": "From your late forties, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.",
+   "text": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -16250,7 +16229,7 @@
    "surface": "Domains",
    "field": "section template domain_gaps",
    "key": "TEMPLATED tpl_domains · domain_gaps.Mind.hour",
-   "text": "From your late forties, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention.",
+   "text": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -16277,7 +16256,7 @@
    "surface": "Domains",
    "field": "section template domain_gaps",
    "key": "TEMPLATED tpl_domains · domain_gaps.Growth.hour",
-   "text": "From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns.",
+   "text": "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns.",
    "locked": false,
    "flags": [],
    "pile": "passes"
@@ -20519,7 +20498,7 @@
    "surface": "Blueprint",
    "field": "bond",
    "key": "TEMPLATED tpl_depth · bond.frame.year_hour.coming",
-   "text": "From your late forties, you will add to something your first home started, with the people after you working beside you.",
+   "text": "In your Late Chapter, you add to something your first home started, with the people after you working beside you.",
    "locked": false,
    "flags": [],
    "pile": "passes"

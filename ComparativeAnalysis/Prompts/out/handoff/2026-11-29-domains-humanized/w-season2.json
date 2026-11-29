@@ -1,0 +1,447 @@
+{
+ "writer": "season2",
+ "lines": [
+  {
+   "key": "SEASON jia.hai · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early winter fills the ground with cold water, and a tree like you risks floating loose from its roots. The month wants Metal and Fire together, the blade to shape you and the flame to warm the blade, with Earth to bank the rising water. You stand firm through the first cold when the flood is held back."
+  },
+  {
+   "key": "SEASON jia.mao · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Mid-spring brings your Wood to full strength, a tree growing too fast to hold its shape. This month calls for Metal before anything else, a blade that prunes you into form, with Earth behind it to keep the blade supplied. You do your finest work under a firm hand, and too much rain dulls that edge."
+  },
+  {
+   "key": "SEASON jia.shen · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Born in early autumn, you arrive when Metal rules the month and timber is cut. The season honours Fire above all, a flame that works the blade into a tool, and it still wants the Metal to shape you. Rain puts the flame out, and you turn the cutting season into craft while the fire stays lit."
+  },
+  {
+   "key": "SEASON jia.wu · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Midsummer is the height of the heat, and your Wood dries out faster than it can drink. Water as rain matters most to keep you supple, with Fire as a steady flame next to let your talent shine and Metal last to trim you. You flourish in the hottest weeks once the rain comes first."
+  },
+  {
+   "key": "SEASON jia.xu · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late autumn strips you bare, leaves falling and roots drying in a month ruled by Earth. The season loves Fire most to keep you lit, then Water as rain and river to feed what is left of your growth, with Metal and solid ground in support. You come through the bare months whole when warmth and water both stay near."
+  },
+  {
+   "key": "SEASON jia.yin · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "You were born at the very start of spring, a young tree standing in frost that has not yet lifted. The season wants Fire first to warm you through and then Water as soft rain to feed your roots, and you grow fastest with your face turned to the sun."
+  },
+  {
+   "key": "SEASON jia.you · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Mid-autumn is when Metal stands strongest, and your Wood is held in its grip, cut back and cooling. Fire is wanted twice over, first as a close flame that softens that Metal and then as full sun to warm you. You hold your ground in this month once fire stands between you and the cold."
+  },
+  {
+   "key": "SEASON ren.hai · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Your own season arrives in early winter, and you run at full strength with nothing in your way. Earth comes first as a high bank to hold that force, and sunlight second to warm it, with Metal guarding that bank from roots that would loosen it. You are most useful when your strength has clear edges."
+  },
+  {
+   "key": "SEASON ren.mao · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "In the middle of spring the cold has left you, and your streams run together into one wide flow. It needs no extra warmth now, only Earth first to give that flow its banks and fine Metal second to feed it from the source. You go furthest when something firm holds your course."
+  },
+  {
+   "key": "SEASON ren.shen · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early autumn opens a deep source under you, and you swell from weak to strong. The season wants Earth first to give all that water its banks, and Fire second as a steady flame to back the Earth and check the Metal that feeds you. You do your best work once your force has a firm course."
+  },
+  {
+   "key": "SEASON ren.wu · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Midsummer is the driest month for you, with the strongest heat of the year drawing your water down. Water comes first as rain to cool that heat and join your flow, and Metal second to open a fresh spring beneath you. You keep moving through the heat once both are with you."
+  },
+  {
+   "key": "SEASON wu.chen · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late spring is your own month, with Earth in charge and your mountain grown thick and heavy. The season reaches for Wood first to break that weight apart, then for Fire to warm what has been opened, and for Water after that. You feel lighter and more useful when roots are working their way through you."
+  },
+  {
+   "key": "SEASON wu.chou · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late winter keeps your mountain frozen through, wet ground locked hard under old snow. Sunlight is the one thing this month asks for, Fire with Wood behind it feeding that warmth. You soften and open as the year turns, and you start to give again once the thaw reaches you."
+  },
+  {
+   "key": "SEASON wu.hai · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early winter brings your mountain a brief warm spell before the real cold, a little summer at the start of the dark months. The month wants Wood first to keep your soil alive and Fire second to keep it warm. You make the most of the mild days, and you stay green when no Metal cuts the Wood away."
+  },
+  {
+   "key": "SEASON wu.mao · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "In mid-spring green growth climbs your slopes while the stone beneath still holds some cold. The sun's Fire comes before anything to warm you, with Wood next to loosen the soil and Water last of all to feed it. You turn from bare rock into a hill people want to walk on once that warmth comes through."
+  },
+  {
+   "key": "SEASON wu.si · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "You were born in early summer, solid on the outside and hollow within, warm on the surface and cool at the core. Wood is what the month needs most to open you up and set things growing, with Fire and Water in support. You come alive under the heat once something takes root in you."
+  },
+  {
+   "key": "SEASON wu.wei · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late summer leaves your mountain parched, dust on the slopes and every spring run low. Water as rain is the first thing this month wants for you, with Fire and Wood after it to keep the ground warm and broken open. You turn green again when the water comes first and the rest follows."
+  },
+  {
+   "key": "SEASON wu.wu · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Midsummer bakes your mountain dry, the stone hot to the touch and the soil cracking. The season looks first to a river's Water to cool and soak the ground, then to Wood to keep it loose and green. A light rain does little at this heat, and you are at your best once real water runs across your slopes."
+  },
+  {
+   "key": "SEASON wu.xu · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late autumn piles your mountain high and dry, with Earth at full power and little else moving on it. Sunlight alone is not enough this month, which looks first to Wood to break the mass apart and then to Water to soften what the Wood has opened. You feel useful and alive once something grows through the hard ground."
+  },
+  {
+   "key": "SEASON wu.yin · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early spring leaves your mountain cold and bare, with the thaw only starting on its slopes. The season wants Fire first as sunlight to warm the ground, then Wood to break the soil and bring it to life, and Water after that to make anything grow. You become a living hillside when all three reach you in that order."
+  },
+  {
+   "key": "SEASON wu.you · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Mid-autumn draws Metal out of your mountain and leaves the rock colder and thinner than before. The season relies on Fire to warm you back and on Water to keep the ground soft, and it can do without Wood. You give generously in these months, and you keep your strength when the sun stays on you."
+  },
+  {
+   "key": "SEASON wu.zi · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "In midwinter your mountain freezes solid, ice in every crevice and snow across the summit. The season depends on Fire alone to thaw you, with Wood as its helper to keep that fire supplied. You warm slowly and hold heat a long time, and you thaw the moment the light reaches your slopes."
+  },
+  {
+   "key": "SEASON xin.chou · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late winter is the deepest freeze of your year, and you lie locked in ice and damp ground. The sun's Fire has to come first to thaw you and running Water second to wash off what the winter left, with Earth as a later help. You come out polished only after you have been warmed and rinsed."
+  },
+  {
+   "key": "SEASON xin.hai · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early winter opens with a short false spring before the cold comes down on you. It asks first for flowing Water to keep you washed and bright, and then for the sun's Fire to warm you as the days shorten. You glint at your best in that brief warmth, and you carry the shine into the cold."
+  },
+  {
+   "key": "SEASON xin.mao · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Spring at its midpoint is mild and kind to you, and the only threat is Earth that clouds your shine. It honours running Water above all to wash you, and then Wood to hold back the Earth that would muddy that water. Kept clean and uncovered, you are noticed without having to ask."
+  },
+  {
+   "key": "SEASON xin.si · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early summer brings a dry fierce heat that dulls your shine. The season wants a river's Water above all to rinse and cool you, then Wood to keep Earth from piling up, and rain as a lighter help. You are clear right through once the washing reaches you, and people trust what they see."
+  },
+  {
+   "key": "SEASON xin.yin · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early spring hands the year to Wood, and a jewel like you has little strength of its own. The season asks first for soft Earth to feed and hold you, then for a river's Water to bring out your shine, with heavier Metal in support. You show your worth once you are both held and washed."
+  },
+  {
+   "key": "SEASON yi.chen · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "By late spring the heat is climbing faster than the soil can hold water, and your vine begins to thirst. This month reaches for Water first to keep you supple and for Fire second to bring you into bloom. You come into full flower when loose Earth and hard Metal both keep their distance."
+  },
+  {
+   "key": "SEASON yi.hai · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Early winter brings cold water up around your roots, more than a vine can take in, and growth stops. The month turns to Fire first to warm you and then to Earth as solid ground to hold back the water and give you footing. You stay above the flood when warmth and firm ground reach you together."
+  },
+  {
+   "key": "SEASON yi.mao · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Mid-spring warms you without effort, the vine in full leaf and the cold behind you. The season crowns Fire as the sun you reach for and keeps Water as its helper, one to open your flowers and the other to keep them fed. You spread widest when no Metal is cutting at your roots."
+  },
+  {
+   "key": "SEASON yi.shen · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Born in early autumn, you feel the colder air as Metal takes charge of the month. The season wants Fire first to soften that Metal and keep you warm, then Water to keep your leaves from drying, and soft Earth to hold your roots. You stay rooted through the turning season when that ground is under you."
+  },
+  {
+   "key": "SEASON yi.wei · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late summer dries the ground around you and hides the first cool of autumn under the heat. Water does the main work this month, soaking your roots, while Fire keeps you warm as that cool creeps in and Metal feeds the water from behind. You thrive at the end of summer once heavy Earth stays out of the way."
+  },
+  {
+   "key": "SEASON yi.xu · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "Late autumn dries your roots and drops your leaves, leaving the vine bare in hard ground. Everything this season turns on Water to bring you back to life, with fine Metal upstream to keep the rain flowing. Strong sun only bakes the ground harder, and you recover when the water reaches you first."
+  },
+  {
+   "key": "SEASON yi.zi · reading",
+   "field": "season",
+   "words": [
+    30,
+    60
+   ],
+   "sentences": [
+    2,
+    3
+   ],
+   "now": "In midwinter your vine freezes where it stands, though the light has already begun its slow return. This season leans on Fire alone, a sun to thaw you and turn your face toward the coming spring. Rain only adds to the frost, and you start to grow again the moment the sun touches you."
+  }
+ ]
+}

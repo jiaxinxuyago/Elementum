@@ -1,0 +1,612 @@
+{
+ "writer": "zhengcai",
+ "character": "the Steward (steady earning, saving, keeping)",
+ "lines": [
+  {
+   "key": "POSITION zhengcai_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your household runs provisioned: bills paid, pantry full, small people secure without knowing why. The home you keep becomes the family’s steady point, and its calm outlasts every storm that visits. Build it thoroughly. Everyone you love will shelter there eventually."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are made for steady love: a partner who keeps what you build and builds what you keep. Romance for you is reliability with warmth in it, promises kept on ordinary Tuesdays. Schedule the delight alongside the duties. Maintenance is your love language, and delight is its grammar."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body settles where the household settles: domestic peace is your baseline medicine. Guard the shared meals and the early nights."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The steady partner is this seat’s person: someone who finds maintenance romantic and returns it in kind. Together you become the couple others quietly rely on. Guard the courtship inside the partnership. Reliability wins the years, and romance keeps them warm."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, care calcifies into upkeep: the house perfect, the marriage furnished."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are made for steady love: a partner who keeps what you build and builds what you keep. Marriage becomes your most reliable asset, tended like one."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the provision runs quiet: love expressed so practically it goes unheard. Say the warm thing out loud this week, unprompted."
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the household becomes procedure: everything kept, nothing kindled. Break one routine together, somewhere unscheduled."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late family rests on your provision: the root of the last decades is a household squared away, heirs taught thrift by demonstration, care funded before it is needed. Narrate the choices occasionally. The lesson outlasts the money, and it cannot be misspent."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late health answers to stewardship: maintenance over heroics, checkups kept like appointments with yourself, moderation without misery. The body rewards the ledger-keeper’s patience. Tend it the way you tend accounts, regularly, and it funds a long retirement."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money finishes stable here: the estate lands where you point it, the household never feels the weather, and the floor holds. The discipline built it. Now spend some comfort on yourself deliberately. You will have earned it twice over by then."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late body keeps what you maintained: steady walks, kept appointments, honest portions. It ages like a well-serviced engine, gradually and without drama."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The provided-for are this seat’s people: children, grandchildren, the household that rests on your quiet arrangements. They may never see the work, only the warmth. Show a little of the work. Gratitude needs a ledger to read."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, provision becomes the last word: love spoken only through arrangements."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Security deepens with age: the root of your late years is provision done right. Children learn thrift from you, and your estate lands where you intend it."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the provisioning starts late: floors thinner than the plan. Begin the standing transfer today. Late compounding still compounds."
+  },
+  {
+   "key": "POSITION zhengcai_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the reserves outrank the living: comfort deferred in its own decade. Book the trip. The estate approves."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "To the people after you, you are provision made visible: the one whose planning becomes their safety. Children and heirs learn money by watching you, so narrate a little, show the ledger, explain the choices. The lesson lands deeper than the inheritance, and it cannot be spent."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your money story ends better than it middles: late-life finances organize, debts clear, and the estate takes shape exactly when others’ unravel. Compounding is loyal to you because you were loyal to it first. Keep the discipline light in the final decades. The wall is built. Live against it."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Late vitality tracks maintenance: steady walks, kept appointments, moderation without misery. Your body prefers upkeep to repair, and it rewards the ledger-keeper’s patience."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · relations",
+   "field": "relations",
+   "seat": "zhengcai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Children and juniors are this seat’s people: heirs who learn money by watching your hands. Provision is how you say the important things to them. Say a few out loud as well. The ledger teaches, the words are what they keep."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the estate outranks the evenings: comfort deferred in the very years built for it."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, start the late-life ledger now: one standing transfer, however small, builds the ending early."
+  },
+  {
+   "key": "POSITION zhengcai_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, provision becomes control near the end: the purse as leash. Fund freely, untie the strings."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Earned ground is your deep engine: income you can explain, skills you maintain, promises you keep. Careers reward you the way soil rewards farmers, seasonally, honestly, cumulatively. Avoid ventures requiring you to become someone else. Your character is the business model."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your wealth curve is unfashionably smooth: slower than wanted at first, further than guessed by the end. The engine is patience with compounding, and it runs your middle decades with quiet power. Protect it from excitement. Every boring year is secretly a very good one."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your health is maintenance-shaped: it responds to routine like machinery to oil. Skip nothing small and nothing large will arrive."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The long-haul colleagues are this seat’s people: working bonds measured in decades, references that read like family letters. You keep professional promises the way others keep photographs. The network never dazzles and never fails. Tend it annually, like the orchard it is."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the earned becomes the hoarded: value kept from everyone, including you."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your prime is built on earned ground: income you can explain, assets you maintain. It grows slower than you would like, so give it the years it needs."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the bedrock waits unbuilt: patience present, first courses unlaid. Start the boring valuable thing now. Time is the other ingredient."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the building never pauses: maintenance as compulsion, rest as risk. Schedule the fallow season deliberately."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The working world trusts you with the keys and should: budgets balance near you, chaos organizes, value stays kept. Stewardship roles pay you in rank and in reputation, and the reputation compounds longer. Charge properly for reliability. It is a premium service wearing modest clothes."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your wealth arrives on schedule: salary banked, increments earned, the curve smooth where others spike and crash. The pattern rewards patience and punishes borrowed excitement. Stay in your own lane and the lane keeps rising. Predictability, in your case, is what pays."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body runs on the same schedule as your money: steady deposits, rare withdrawals. Keep the sleep regular and it stays solvent."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · relations",
+   "field": "relations",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Employers and dependents are this seat’s people: the bosses who hand you the books, the colleagues whose messes you quietly order. Being trusted is your social position. Invoice it occasionally, in raises, in titles, in first pick. Trust unpriced becomes furniture."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, dependability becomes the whole identity: needed everywhere, celebrated nowhere."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world trusts you with money and should. Your career rewards stewardship: steady roles, real budgets, value kept. Wealth arrives on schedule rather than by surprise."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the trust goes unclaimed: reliable work, invisible reliability. Ask for the raise this quarter. The ledger supports the request."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, stewardship swallows the steward: everyone’s books balanced except your evenings. Return two hours nightly to yourself."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family root kept its word about money: a house that counted, saved, and never dramatized it. You inherited solvency as a temperament. Family remains your soundest network, help flowing reliably both ways. Keep the ledgers kind, and this root funds generations."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your wealth compounds from underneath: early habits, quiet accounts, patience the loud world mistakes for luck. Wealth for you is sedimentary, layer on layer until it is ground. Never interrupt the compounding for spectacle. Boring is your edge, and it is winning.",
+   "fixed": "You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your constitution is steady stock: it keeps well under routine and wears down only through neglect nobody notices. Notice on schedule."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · relations",
+   "field": "relations",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The careful keepers are this seat’s people: the parent or grandparent who saved without saying so, whose thrift was a love letter read decades later. You honor them by keeping the habit warm. Add the enjoying they postponed. Complete the lesson for them."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, thrift turns hereditary anxiety: saving as flinching, passed down intact."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Thrift is in your roots: a home that counted carefully and wasted little. Your savings compound the same way, quietly, and earlier than anyone notices."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the root underclaims: stability inherited, never quite trusted. Start the smallest steady account this month and watch the temperament wake."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the counting tightens: every joy invoiced against the future. Spend one planned sum on pure delight."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Family, for you, is a well-run estate more than a stage: obligations met, elders honored, help that arrives as groceries and paid bills rather than speeches. You may become the family treasurer early. Accept the role, set its limits in writing, and it becomes an honor rather than a tax."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "zhengcai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money entered your life with rules attached, and the rules took. You save younger than most, spend with a list, and quietly compound while louder people perform wealth. The curve stays boring and rising. Trust it: your wealth is built like a wall, one considered brick at a time."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengcai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The body budgets like you do: it thrives on regular hours and resents sudden splurges of effort. Keep the routines honest and it keeps the books balanced."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · relations",
+   "field": "relations",
+   "seat": "zhengcai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Elders are this seat’s people: a provident parent or grandparent whose carefulness reached you as safety. Honor arrives through them, and duty flows back. You are the relative others trust with arrangements, so keep that trust a role rather than a debt."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengcai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, prudence turns miserly here: joy postponed for a rainy day that never gets invited."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengcai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the seat asks for practice: budget something small monthly. Order grows the way savings do, by deposit."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengcai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the seat over-counts: generosity waits on spreadsheets. Loosen one ledger and let someone treat you."
+  }
+ ]
+}

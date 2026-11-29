@@ -1,0 +1,602 @@
+{
+ "writer": "jiecai",
+ "character": "the Rival (competition, sharing and splitting)",
+ "lines": [
+  {
+   "key": "POSITION jiecai_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "jiecai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You fall for fire: partners with opinions, appetites, and their own way with money. Mild love bores you within a season, and you know it. The marriage that lasts will be vivid, occasionally loud, and genuinely alive. Choose the flame that warms without needing to win."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money at close range runs contested: two strong wills, one household, accounts that blur affectionately and sting later. The fix is architectural, separate lanes, one shared road, terms agreed in calm weather. Do it early and the vividness stays fun. Skip it and every argument finds the wallet."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body reads the household weather: vivid seasons energize, contested ones erode. Make peace physically, walks, meals, sleep, and the vitality returns."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The spouse is this seat’s person: bold, opinionated, financially their own creature. You chose fire on purpose, so warm yourself instead of fighting it. In-laws and friends will have claims too. The household needs one treasurer and it should probably rotate."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, passion becomes rivalry at home: winning arguments, losing evenings."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the vividness dims to politeness: a fire tended down to embers. Argue about something honest this week. The marriage runs on live current."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the contest moves into the kitchen: love scored, money weaponized. Return the scoreboard to the garage.",
+   "fixed": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late family life is vivid: heirs with your fire and their own compass, a household that debates because it cares. Do not mistake their independence for distance. The Rival’s children love by contending. Set the table anyway, referee lightly, and the noise turns out to be the warmth."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late wealth needs a gatekeeper, and it should be you on your clearest day: claims will come dressed as family, opportunity, and honor. Fix your giving number annually, protect the floor beneath your own feet first. Generosity from a defended base reads as blessing. From an open vault it reads as weather."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Late strength is real here, and so is late tension: the body holds guard duty long after the watch ends. Put the armor down nightly."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Children and the youngest circle are this seat’s people: strong-willed heirs, proteges with nerve, late friendships with the young and bold. They will contend with you and for you. Love them by matching them, and by keeping your own keys."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, generosity becomes the last contest: giving as the final way to win."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The people who come after you will have your fire and their own ideas. Late in life, generosity is your grace and your leak: give on purpose, not on request."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the seat wants company late: back one young bold thing a year, with a number on it."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the shared purse leaks late: every request lands as family. Fix the yearly figure, then relax inside it."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your growth late in life comes through the young and daring: their ventures, their nerve, your seasoned eye on their bets. Mentoring bold people keeps your own boldness fed. Choose proteges the way you once chose risks. Carefully, then completely."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late money keeps your signature moves: the backing of bold things, the open hand, the requests that arrive dressed as opportunity. The estate survives on one discipline, the yearly number your yes can afford. Set it, give inside it freely, and generosity finishes as legacy instead of leakage."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late energy loves the arena more than the armchair: activity sustains you, idleness corrodes. Keep a physical practice with stakes, however small."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · relations",
+   "field": "relations",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Heirs and proteges are this seat’s people: young, bold, and drawn to your backing. They copy your nerve before your caution, which is the correct order and an expensive one. Teach the bookkeeping alongside the daring. That pairing is the true inheritance."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, patronage becomes the last contest: giving to outgive, remembered for the amounts."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You will show the future your nerve: heirs and juniors copy your boldness first. Budget for late generosity, because people will ask, and you will want to say yes."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the patron stays retired: nerve intact, checkbook shy. Back one small bold thing this year. The chapter wants you in it."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the yes outruns the ledger: every knock answered with funding. Publish your annual number and let it answer the door."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your career pulse is a gambler’s: bold moves feel safer than waiting, and the deep engine of your prime runs on stakes. Sales, ventures, turnarounds, anything scored in public suits the wiring. Pair with one patient operator and your daring becomes a business instead of a story."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your work circle doubles as your stake pool: friends become partners, partners become costs, and the warmth is real throughout. People trust your nerve with their hopes. Deserve it with structure. The written deal is how your boldness keeps its friends."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money through your middle decades arrives in surges and leaves through company: the win, the round of celebration, the friend’s venture, the lighter wallet. The pattern is fixable at the vault, never at the table. Automate the skim on every surge. Live richly on the rest."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your system runs on stakes and pays in tension: the body holds every open bet. Close positions before bed, financially and otherwise."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Partners and backers are this seat’s people: the ones in your bets, willingly or by marriage. They ride your surges and absorb your droughts, so declare the odds honestly. Family money and venture money want separate tables. Keep them seated apart."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the gamble becomes the identity: risk taken to feel real, not to win."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · teaser",
+   "field": "teaser",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Under your working life runs a gambler’s pulse: bold moves feel safer to you than waiting. Midlife pays your courage well once partners stop holding your purse.",
+   "fixed": "At work you have a gambler's pulse, and a bold move feels safer to you than waiting. Your courage pays best once your money is your own to steer."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the pulse mutes: safe years that itch. Take one measured stake this year, sized to lose gracefully. The engine needs live current."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, every surge finds an exit: winnings pre-spent, ventures pre-shared. Skim first, celebrate second, always in that order."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "jiecai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your career runs on open contest: rankings, commissions, arenas with scoreboards, and you visibly alive in them. Vague collectives dull you and clear stakes sharpen you. Choose fields where winning is measurable and yours. The nerve that unsettles quiet offices is exactly what podiums pay for."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "jiecai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Work fills your social ledger: allies made fast, rivals made faster, both rotated often. The respect you earn in competition outlasts the friendships it costs. Keep one rival close and honored. They are the only colleague who will always tell you the truth."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · health_line",
+   "field": "health_line",
+   "seat": "jiecai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Adrenaline is your work fuel and your work tax: the body scores every contest. Cool down as deliberately as you compete."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · relations",
+   "field": "relations",
+   "seat": "jiecai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Rivals and running mates are this seat’s people: the peers you measure against, the partners whose bets you share. Parents watch these decades with held breath. The relationships thrive on declared terms. Ambiguity is the only opponent that reliably beats you."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the colleague becomes the mark: wins counted in someone else’s losses."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the contests pass unentered: nerve present, number never taken. Sign up for one scored thing this quarter and let the era see you."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, everything becomes a heat: meetings, friendships, lunch. Save the competing for arenas that pay."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family root pooled everything: money, space, claims, love. It made you generous by reflex and watchful by experience, and both instincts are correct. As an adult, formalize what the childhood left loose. Written clarity is how this family stays warm instead of expensive."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Wealth in your story has always had company: shared accounts, borrowed sums, the relative whose need arrives before your surplus does. Your money grows best with boundaries it never had at home. One private account, one giving budget, and generosity becomes a joy again."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · health_line",
+   "field": "health_line",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your reserves deplete socially: family seasons drain you below the line you notice. Schedule solitary recovery after every gathering."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · relations",
+   "field": "relations",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Siblings and cousins are this seat’s people: the pack you shared everything with, and who still reach for you first. The claims are love wearing its work clothes. Answer them on purpose, within numbers you set annually, and the pack stays a blessing."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, generosity turns resentful: giving that keeps receipts and reads them aloud."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · teaser",
+   "field": "teaser",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You grew up where mine and yours blurred, and it made you generous and watchful at once. Keep sharing on purpose: looseness with money costs you relationships first."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the shared root underfeeds you: giving continues, receiving rusted shut. Ask the pack for one favor this season. They owe you plenty."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the pool floods: every relative a stakeholder in your wallet. Post the boundaries kindly and hold them plainly."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "jiecai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You draw people the way bold things draw crowds: quickly, warmly, and in numbers. The charm is real currency, and it buys crowds of allies with a handful of anchors. Learn to tell the two apart early. Anchors hold when the weather turns. Crowds watch."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Wealth",
+   "field": "domain_readings",
+   "seat": "jiecai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Money entered your story moving: a childhood where money shifted, generosity flowed, and nothing stayed in the vault long. You inherited the nerve and the leak together. Windfalls will find you socially all your life. Bank a fixed share of every one before the celebrating starts."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · health_line",
+   "field": "health_line",
+   "seat": "jiecai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your energy spends in bursts and borrows from tomorrow: brilliant days, crashed weeks. Even out the fuel and the nerve stays sharp."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · relations",
+   "field": "relations",
+   "seat": "jiecai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The bold elders are this seat’s people: a father or uncle whose daring shaped the family weather, siblings close enough to share and to claim. You love them by matching their nerve. Protect yourself by writing things down anyway. Both are loyalty."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "jiecai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, daring becomes performance: risks taken for the audience, paid for alone."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "jiecai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the nerve idles: chances watched instead of taken. Bet something small and social this month. The inheritance activates on use."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "jiecai_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, all of this runs louder: charm spending faster than it earns. Appoint one boring account no charm can reach."
+  }
+ ]
+}

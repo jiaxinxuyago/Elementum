@@ -1,0 +1,568 @@
+{
+ "writer": "bijian",
+ "character": "the Twin (self-reliance, your equals)",
+ "lines": [
+  {
+   "key": "POSITION bijian_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "bijian_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "In love you need a spine that matches yours: romance built on leaning never holds you, and admiration is your real aphrodisiac. The marriage that works is two captains with one map. Practice being carried occasionally. It is the single hardest and most bonding move available to you."
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "bijian_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your social life routes through respect: friends earned as equals, kept as family, never collected. Couple-friendships suit you, allies of the household rather than audiences for it. Keep the circle small and the standards visible. People rise to them or rotate out, and both outcomes serve."
+  },
+  {
+   "key": "POSITION bijian_day_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body mirrors the household: it settles when home is level and knots when home contests. Peace at the table is physical medicine here."
+  },
+  {
+   "key": "POSITION bijian_day_branch · relations",
+   "field": "relations",
+   "seat": "bijian_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The spouse is this seat’s person, and they will be your match: strong-willed, capable, unimpressed by performance. In-laws and close friends read your household as a unit. Guard against score-keeping at close range. Equals keep ledgers by instinct, and love asks you to lose count."
+  },
+  {
+   "key": "POSITION bijian_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, intimacy becomes negotiation: affection with terms, warmth with a scoreboard.",
+   "fixed": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection."
+  },
+  {
+   "key": "POSITION bijian_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the equal bond underclaims: love held at arm’s length for safety. Close the distance first this season, on purpose."
+  },
+  {
+   "key": "POSITION bijian_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the partnership turns contest: two captains, one wheel, daily elections. Hand over the wheel on alternating days."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late family is chosen as much as given: friends who became kin, children raised to stand level, a table where respect outranks ceremony. The root wants peers, so become one to your own descendants. The household that debates you as an equal is the one that keeps you young."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Growth in the last era comes through the small circle: two or three equals who never needed you weak, sharpening you to the end. Invest in those bonds now like the pension they are. Solitary strength ages fine. Companioned strength ages well."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Late health tracks companionship here: the tended body follows the tended bond. Walk with someone, and both outlast the actuary."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · relations",
+   "field": "relations",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The chosen equals are this seat’s people: old friends with keys to your house, children who grew into peers, the late companions who knock without ceremony. Keep them close and keep them few. This root holds by depth, never by width."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, chosen few becomes chosen none: dignity kept, company lost."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your later years run on a few chosen equals, friends who became family. Invest in that small circle now: it is the pension no market touches."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the circle thins with it: harvest years spent respected and unaccompanied. Recruit one equal this year. It is not too late, and never was."
+  },
+  {
+   "key": "POSITION bijian_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the small circle seals: newcomers vetted into oblivion. Leave one chair deliberately empty and see who sits."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "To family you become the standing example: the elder who needs nothing and notices everything. Children and juniors learn independence from your bearing before your words. Add the words anyway. Demonstrated strength teaches, but narrated strength comforts, and they will need both after you."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your growth never files for retirement: new skills past sixty, standards that keep rising after the audience leaves. What you demonstrate late becomes the masterclass. Keep one apprenticeship running, with you as either party. The last decades are for finishing the self, and you will."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "bijian_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late body answers to use: strength kept by training, stiffness earned by pride. Keep lifting lightly and asking occasionally."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · relations",
+   "field": "relations",
+   "seat": "bijian_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Children, juniors, and the young who watch you are this seat’s people: your independence is their inheritance, delivered by example. The relationships deepen when you occasionally need them. Schedule that vulnerability like an appointment. It is the one gift your strength withholds."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the example hardens into distance: admired from across a gap nobody chose."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the late engine starts cold: capability intact, initiative deferred. Begin the postponed project now. The chapter rewards starters at any age."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, self-command becomes sealed command: help refused at the exact age it becomes wisdom. Accept one standing offer."
+  },
+  {
+   "key": "POSITION bijian_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your career engine is self-propulsion: work owned whole, standards self-set, results signed. You flourish exactly where autonomy is real and suffocate where it is decorative. Interview employers for freedom before salary. Your output doubles when nobody is holding the other handle."
+  },
+  {
+   "key": "POSITION bijian_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your growth compounds through mastery held outright: skills nobody can reassign, a name nobody can dilute. The plateau danger is going it alone past the point of learning. Hire teachers the way you hire tools, deliberately, and your ceiling keeps moving."
+  },
+  {
+   "key": "POSITION bijian_month_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your working body runs hot and silent: it performs until it stops. Put rest into the schedule as a task, because it will never volunteer."
+  },
+  {
+   "key": "POSITION bijian_month_branch · relations",
+   "field": "relations",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Colleagues who became equals are this seat’s people: the working partnerships that survived because nobody was junior. Parents may read your independence as distance during these years. Translate for them occasionally. The engine was never a rejection."
+  },
+  {
+   "key": "POSITION bijian_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the prime becomes a fortress: victories stacking inside walls nobody is invited past."
+  },
+  {
+   "key": "POSITION bijian_month_branch · teaser",
+   "field": "teaser",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your prime runs on your own engine: careers built alone hold, careers built on rescue stall. Equity and credit stay cleanest when they are written down early."
+  },
+  {
+   "key": "POSITION bijian_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the engine idles below its power: capable years spent waiting for permission nobody needs to give. Start the thing this month."
+  },
+  {
+   "key": "POSITION bijian_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the engine overruns: every collaboration renegotiated into solo work, speed bought with isolation. Keep one true partnership serviced."
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "bijian_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your working life is a solo instrument played in public: you rise on competence witnessed, own tasks whole, and stall wherever credit blurs. Choose roles with clean scoreboards. Promotion for you follows visibility of workmanship, so work where the work can be seen, and signed."
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "bijian_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your circle runs level: peers, never patrons, and friendship as a pact between equals. People trust you fast and lean on you rarely, because you signal so little need. Let two or three actually in. The Twin’s crowd is small on purpose, and it holds when chosen well."
+  },
+  {
+   "key": "POSITION bijian_month_stem · health_line",
+   "field": "health_line",
+   "seat": "bijian_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body works like you do, alone and hard: it excels under self-set training and breaks quietly rather than complain. Schedule the checkups it will never request."
+  },
+  {
+   "key": "POSITION bijian_month_stem · relations",
+   "field": "relations",
+   "seat": "bijian_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Siblings and peers are this seat’s people: brothers in fact or in function, colleagues who become chosen family. They mirror you, sharpen you, and occasionally bill you. Keep the bonds level and the loans documented, and these are lifelong allies."
+  },
+  {
+   "key": "POSITION bijian_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the equal becomes the rival everywhere: every meeting a quiet arm-wrestle."
+  },
+  {
+   "key": "POSITION bijian_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the seat wants spine practice: take one task wholly yours this season and decline the co-pilot."
+  },
+  {
+   "key": "POSITION bijian_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, self-reliance walls you in at work: delegation feels like defeat. Hand one wheel over on purpose."
+  },
+  {
+   "key": "POSITION bijian_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your family root runs on quiet capability: a house where small people were treated as able ones, and you rose to it. As an adult you hold family the same way, present, level, unfussy. The tenderness is real underneath. Let it surface before occasions force it."
+  },
+  {
+   "key": "POSITION bijian_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "bijian_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow from self-trust outward: every skill you own began with deciding you could. That root makes you nearly unteachable by force and endlessly teachable by choice. Choose teachers on purpose. Growth accelerates the moment you allow someone alongside."
+  },
+  {
+   "key": "POSITION bijian_year_branch · health_line",
+   "field": "health_line",
+   "seat": "bijian_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your constitution is quietly durable: it endures more than it should before signaling. Build the habit of early rest, because your body will never demand it."
+  },
+  {
+   "key": "POSITION bijian_year_branch · relations",
+   "field": "relations",
+   "seat": "bijian_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Siblings and the earliest household are this seat’s people: bonds forged level, loyalty without ceremony. Whoever stood beside you in the first chapters keeps a claim on you, and honoring it keeps you whole. Reach back sometimes. The root feeds both directions."
+  },
+  {
+   "key": "POSITION bijian_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the root refuses replanting: growth declined because it required asking."
+  },
+  {
+   "key": "POSITION bijian_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the root holds but the trunk doubts: self-trust flickers at exactly the wrong moments. Practice one small self-kept promise weekly. The keel remembers."
+  },
+  {
+   "key": "POSITION bijian_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the sturdiness seals: needing no one becomes knowing no one deeply. Let the oldest bond back in first."
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "bijian_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Family taught you standing, and you honor it by standing: duties met without being asked, help given without being owed. You are the relative who never calls needing something. Call anyway sometimes. The family reads your silence as distance, and it was only ever self-sufficiency."
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "bijian_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your social world sorts itself early and stays sorted: a few equals held close, a wide ring kept at handshake distance. People read you as complete, which draws the strong and quietly deters the needy. Curate on purpose. Your circle is small by design, so every chair matters."
+  },
+  {
+   "key": "POSITION bijian_year_stem · health_line",
+   "field": "health_line",
+   "seat": "bijian_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body carries its loads without announcing them: strong frame, quiet strain. Check what you carry before it checks you."
+  },
+  {
+   "key": "POSITION bijian_year_stem · relations",
+   "field": "relations",
+   "seat": "bijian_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The father-line and early peers are this seat’s people: a self-made elder whose example outweighed his words, and childhood friends who competed you into shape. The bonds that last from that era are the level ones. Revisit them. They still hold."
+  },
+  {
+   "key": "POSITION bijian_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "bijian_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, early pride calcifies: help refused on principle, even the help you wanted."
+  },
+  {
+   "key": "POSITION bijian_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "bijian_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, all of this arrives quieter: the standing is real but underclaimed. Take one visible stand this season and let the early training show."
+  },
+  {
+   "key": "POSITION bijian_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "bijian_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the same ground hardens: self-sufficiency becomes a wall with a family on the other side. Open one door you usually guard."
+  }
+ ]
+}

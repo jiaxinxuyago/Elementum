@@ -1,0 +1,646 @@
+{
+ "writer": "qisha",
+ "character": "the General (pressure, tests, nerve)",
+ "lines": [
+  {
+   "key": "POSITION qisha_day_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your body scores every domestic round: contested seasons land in your sleep, your shoulders, your appetite. Peace at home is a physical program here. Make up before midnight as a health practice, and the constitution stays formidable."
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are drawn to intensity at close range: a partner with force, a home with weather, love that has never once been mild. The marriage thrives when you two aim the pressure outward, shared missions, shared builds, shared adversaries. Inward, the same voltage becomes the argument without end. Aim it."
+  },
+  {
+   "key": "POSITION qisha_day_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your vitality tracks the household’s treaty status: peace restores you at double rate. Invest in it like the medicine it is."
+  },
+  {
+   "key": "POSITION qisha_day_branch · relations",
+   "field": "relations",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The forceful partner is this seat’s person: someone with their own command, unimpressed by yours, magnetic for exactly that reason. You chose a co-commander, so share the theater. Divide the fronts, never the loyalty. The household runs beautifully on clear command structure."
+  },
+  {
+   "key": "POSITION qisha_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, home becomes the last battlefield: victories counted, marriage losing."
+  },
+  {
+   "key": "POSITION qisha_day_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are drawn to intensity at close range: a partner with force, a home with weather. Love holds when the two of you aim the pressure outward together."
+  },
+  {
+   "key": "POSITION qisha_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the intensity banks itself: passion rationed into politeness. Start a shared campaign this season. The marriage runs on missions."
+  },
+  {
+   "key": "POSITION qisha_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the voltage arcs inward: love as siege. Surrender something small daily. It is the strongest move available."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late family lives inside your protection: they feel the perimeter more than the embrace, and both are love. Let the walls show their doors. The household that knows it is guarded and knows it is cherished gives you the finest last years available."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Discipline never quite retires in you, and late growth rides it: new practices, kept standards, one more campaign than planned. The root stays strong through use. Keep a gate open for rest and visitors. Fortresses age best with gardens."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late body responds to training like an old soldier, gratefully and fast: strength returns on demand, stiffness arrives through pride. March daily, stretch nightly, rest like an order. Managed this way, the constitution outlasts every prediction made about it."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late vitality is drill-shaped: it thrives on kept routines and erodes in formless days. Keep the morning ritual sacred, whatever it is.",
+   "fixed": "In later life you stay strongest on a fixed routine, and shapeless days wear you down. Protect your morning habit, whatever it is."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · relations",
+   "field": "relations",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The protected are this seat’s people: family and dependents living safely inside arrangements they rarely see. Your care is architectural. Show the blueprints occasionally, and the gratitude finds its address. Guarded love wants naming too."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, protection becomes confinement: loved ones safe, slightly imprisoned."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The root of your late years is discipline that never quite retires. Standing and respect build, and so does the urge for one more campaign. Keep a gate for rest."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the garrison understaffs: discipline available, structure unbuilt. Set the daily drill this month. The root grows on routine."
+  },
+  {
+   "key": "POSITION qisha_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the fortress admits no weather: spontaneity processed at the gate. Leave one day a week unplanned."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You will command to the end: boards, councils, the midnight call that still comes because you still answer. Late authority is your pattern, and it deepens rather than fades. Keep one campaign running past every retirement age. Purpose is your pension, and this gate pays it in rank."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Heirs inherit your standards and flinch at your delivery: the family feels your protection more than your softness, and relies on both. Soften the orders and the loyalty doubles. Praise before correcting, always. They have been measuring themselves against you for decades."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late growth arrives through command refined: the same force, better aimed, more economical, increasingly wise. The last decades teach you to win without spending soldiers. Mentor the fierce young. Teaching restraint is the final promotion."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late strength is real and it hoards tension: the guard duty never quite ends in the body. Put the armor down nightly, with ceremony if needed."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · relations",
+   "field": "relations",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The heirs and lieutenants are this seat’s people: children and juniors formed by your standards, marked by your delivery. They will quote you at their own troops someday. Give them one tenderness for every ten instructions. That ratio becomes the memory."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the general cannot demobilize: peace administered instead of enjoyed."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You will command to the end, and the young will both fear and follow you. Late authority is yours: soften the orders and the loyalty doubles."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the watch goes unmanned: authority ready, service declined. Answer the next call. The chapter honors those still answering."
+  },
+  {
+   "key": "POSITION qisha_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, command outlives its wars: household run like a garrison. Decommission one rule per season."
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Pressure by design runs your deep engine: hard arenas chosen because ease bores you, power arriving midlife through campaigns nobody else would take. The wiring is elite and expensive. Service the machine, sleep, training, decompression, and the reign runs long."
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "This seat spends the body like salary: adrenaline drawn daily, invoices deferred. The forties collect if the thirties never paid. Train hard, rest harder, and treat decompression as a professional skill. A maintained commander is a long reign. An unmaintained one is a short story."
+  },
+  {
+   "key": "POSITION qisha_month_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your engine redlines silently: it performs through damage and reports late. Schedule the inspections your pride would cancel."
+  },
+  {
+   "key": "POSITION qisha_month_branch · relations",
+   "field": "relations",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "Fellow soldiers are this seat’s people: the colleagues who held the line beside you, bonded by campaigns the peaceful will never understand. The friendships are few, deep, and permanent. Reunite regularly. Nobody else speaks the dialect."
+  },
+  {
+   "key": "POSITION qisha_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, difficulty becomes the drug: peace abandoned for the familiar weight."
+  },
+  {
+   "key": "POSITION qisha_month_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your prime runs under pressure by design: you choose hard arenas because ease bores you. Power arrives midlife, through the campaigns nobody else would take."
+  },
+  {
+   "key": "POSITION qisha_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the arena stands empty: capacity for pressure, calendar of ease. Enter one worthy fight this year. Boredom is your only real burnout."
+  },
+  {
+   "key": "POSITION qisha_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the pressure has no off-season: every quarter a campaign. Declare an armistice month and hold it."
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The working world reads command on you before you speak: careers with stakes suit your prime, operations, crises, leadership under weather. Your rank rises fastest exactly where others crack. Choose battles worth your metal and delegate the skirmishes. Midlife hands you real authority either way."
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "qisha_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Colleagues respect you first and warm to you second, in that order, always: your professional circle is built of proven people. The intensity that deters the casual attracts the serious. Keep one irreverent friend on staff. Command needs a court jester it trusts."
+  },
+  {
+   "key": "POSITION qisha_month_stem · health_line",
+   "field": "health_line",
+   "seat": "qisha_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Adrenaline is your working fuel and its own tax: decompress as professionally as you perform. The body honors the discipline it is shown."
+  },
+  {
+   "key": "POSITION qisha_month_stem · relations",
+   "field": "relations",
+   "seat": "qisha_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The tested colleagues are this seat’s people: comrades from hard projects, loyal precisely because the loyalty was earned under fire. Parents may worry about the load these years. Show them the rank occasionally. It reads better than the schedule."
+  },
+  {
+   "key": "POSITION qisha_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the commander cannot be off duty: relaxation experienced as dereliction."
+  },
+  {
+   "key": "POSITION qisha_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the command waits in reserve: capability visible, stakes unclaimed. Take point on one hard thing this quarter. The era notices.",
+   "fixed": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter."
+  },
+  {
+   "key": "POSITION qisha_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, everything becomes an operation: meetings run, people managed, evenings scheduled. Stand down one day a week, fully."
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Some early weight pressed where no one watched, and you turned it into spine: your family story holds a hidden forge. As an adult you protect the household the way you were never protected. Let them see the softness occasionally. Protection with warmth lands twice as deep."
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Crisis promotes you, ease unsettles you: the hidden pressure of your first years set the growth pattern for life. Choose difficulty on purpose now, training, hard projects, honest stakes, and the old reflex becomes an engine instead of a scar."
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_readings.Health",
+   "field": "domain_readings",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The body kept the campaign records: tension is your inheritance alongside the strength. Train the load deliberately and rest like it is a discipline, because for you it is. Managed, this constitution outlasts everyone. Unmanaged, it invoices in your forties."
+  },
+  {
+   "key": "POSITION qisha_year_branch · health_line",
+   "field": "health_line",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your reserves are deep and privately spent: exhaustion arrives without warning signs you honor. Install the warning signs, then honor them."
+  },
+  {
+   "key": "POSITION qisha_year_branch · relations",
+   "field": "relations",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The household that pressed you is this seat’s people: family bound by what was survived together, or what was survived alone in their house. The bonds are complicated and load-bearing. Honor what held, forgive what pressed, and keep the strength either way."
+  },
+  {
+   "key": "POSITION qisha_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the survivor recruits new wars: calm manufactured into crisis for familiarity."
+  },
+  {
+   "key": "POSITION qisha_year_branch · teaser",
+   "field": "teaser",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Some early weight pressed on you where no one watched, and you turned it into spine. Crisis will always promote you: it is your native ladder."
+  },
+  {
+   "key": "POSITION qisha_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the spine goes unused: resilience banked, challenges declined. Volunteer for one hard thing this season. The forge misses you."
+  },
+  {
+   "key": "POSITION qisha_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the vigilance never stands down: peace read as prelude. Tell the troops the war ended. Repeat nightly."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Authority found you young, first as weight, then as rank: careers with stakes keep finding you, and you keep converting them. The early pressure became your qualification. Choose arenas worth the armor. You will wear it either way, so aim it."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your social world sorts by respect: people either match your intensity or orbit it, and both arrangements work. You entered every group as a force and learned diplomacy later, if at all. Keep two peers who push back. Command without friction forgets its own weight."
+  },
+  {
+   "key": "POSITION qisha_year_stem · health_line",
+   "field": "health_line",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body was trained by pressure and holds it loyally: tension is the old uniform. Take it off with real exercise, then real rest."
+  },
+  {
+   "key": "POSITION qisha_year_stem · relations",
+   "field": "relations",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The demanding elders are this seat’s people: whoever pressed you first, hardest, and, in their way, most formatively. The relationship softens once you outrank the memory. Visit it kindly. They forged what you now command, however rough the forge."
+  },
+  {
+   "key": "POSITION qisha_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, respect becomes the only currency: warmth priced out of the exchange."
+  },
+  {
+   "key": "POSITION qisha_year_stem · teaser",
+   "field": "teaser",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your beginnings carried real pressure, and everyone could see you carrying it. It forged you early. Authority found you young and still tests you, so plan for it."
+  },
+  {
+   "key": "POSITION qisha_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the command idles: authority earned, arenas avoided. Take the demanding seat this season. The early training wants using."
+  },
+  {
+   "key": "POSITION qisha_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "qisha_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the armor stays on at home: every dinner a debriefing. Disarm at the door, nightly, on purpose."
+  }
+ ]
+}

@@ -1,0 +1,634 @@
+{
+ "writer": "zhengguan",
+ "character": "the Magistrate (duty, rules, standing, your word)",
+ "lines": [
+  {
+   "key": "POSITION zhengguan_day_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your household runs on kept promises: standards visible, duties shared, a home other families point to. The order is real affection wearing its work clothes. Add the unscheduled tenderness. A correct house with warm corners is the full inheritance."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_readings.Love",
+   "field": "domain_readings",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are built for committed love: a principled partner, promises kept on ordinary days, romance that arrives with weight and stays. Things settle for you once the ring does. Choose character first, chemistry a close second, and honor the small ceremonies. This palace runs on kept form."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body thrives inside domestic order: regular meals, shared routines, early nights. The household schedule is half your medicine."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The principled partner is this seat’s person: someone whose word holds like yours, building a household on mutual reliability. In-laws respect the marriage almost immediately. Keep the courtship alive inside the contract. Vows are the walls. Romance is the heating."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the promise outweighs the person: duty attended, spouse assumed."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You are built for committed love: a principled partner, a household that runs on kept promises. Marriage steadies your whole chart, and it arrives with weight and stays."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the vow waits unspoken: commitment ready, formality postponed. Formalize something this year. Your love language is architecture."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_day_branch",
+   "where": "Day Gate: your home, your partner and your private life from thirty-five",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the marriage becomes administration: love filed correctly. Un-schedule one evening weekly and see what happens."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Order is the root of your late family: affairs settled, duties completed, a household that trusts your word because it never broke. Your legacy will be reliability itself. Add stories to the estate. The paperwork protects them, the telling makes them family."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Late growth is refinement here: the same values held to higher polish, wisdom as quality control. You do not reinvent in the last decades, you perfect. Finish the character the way craftsmen finish wood, patiently, until it glows."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late constitution runs on completed rest: sleep improves as duties resolve. Settle the affairs and the body settles with them."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The trusting household is this seat’s people: family organized around your word in the last decades, secure in arrangements that never wobble. They rest on your reliability. Rest on theirs occasionally. Trust flowing one way is duty. Both ways, it is home."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, good repair becomes the whole late life: maintained, correct, unlived."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Order is the root of your late years: affairs settled, duties completed, a name in good repair. Your legacy will be trusted, which is rarer than being missed."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the settling gets postponed: order intended, papers unfiled. Do the estate work this season. It is your love language anyway."
+  },
+  {
+   "key": "POSITION zhengguan_hour_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_hour_branch",
+   "where": "Hour Gate, inside: your later life and what you keep for yourself",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the completing never completes: perfection as the last deadline. Declare the ledger finished and go outside."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your late career leans toward governance: boards, councils, the keeping of institutions you once merely served. Endings are your specialty, so make yours exemplary. The trusted name is rarer than the missed one. You are building the first."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Children and juniors measure themselves against your standards, quietly and for decades: praise them before you correct them and the measuring becomes love. Your late family holds you as its reference point. Be a warm one. The standard they inherit should include kindness to themselves."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your standing grows with age: honors late, respect that outlives the job, a name consulted after the title expires. The community keeps electing you to things. Serve what deserves it. Late reputation is the purest kind, spend it on worthy causes."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your late body keeps its appointments and its posture: dutiful to the end. Add the undutiful pleasures. They are medicine too."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · relations",
+   "field": "relations",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The measuring young are this seat’s people: children and juniors who calibrated on your standards and never quite stopped. Your approval is their quiet currency. Mint it freely late in life. The exchange rate only rises."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the example forgets to embrace: revered at arm’s length."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your standing grows with age: honors late, respect that outlives the job. Children measure themselves against your standards, so praise them before you correct them."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the elder statesman defers: counsel ready, service declined. Accept the next board seat. The chapter wrote it for you."
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_hour_stem",
+   "where": "Hour Gate, on show: your later life from forty-eight and the people after you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the standards audit the grandchildren: correctness at three generations’ distance. Retire the inspector, keep the grandfather."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Duty done properly is the frame of your working life: your growth compounds inside institutions the way interest compounds inside banks. Midlife hands you titles that stay. The deep cost is elasticity. Renegotiate your role every few years on purpose. Structure serves best reviewed."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You grow inside frameworks and outgrow them on schedule: each structure teaches, then confines, then hands you to the next. Honor the rhythm. The promotion beyond a frame is also a form of loyalty to it. Climb without guilt."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    35,
+    60
+   ],
+   "now": "People organize around your steadiness: teams stabilize, committees function, chaos finds its filing system. Your influence wears reliability’s plain clothes. Know exactly what that is worth. The one who keeps things standing quietly decides what stands."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your health runs on office rhythm: regular hours suit you biologically. Guard the weekends from the weekdays, and both improve."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The org chart neighbors are this seat’s people: reports who trust you, seniors who rely on you, the whole scaffolding of working bonds. They will define these decades’ friendships. Take two of them beyond the building. Colleagues age into brothers if invited."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the frame holds you more than up: security renamed confinement."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your prime is built for responsibility: the frame of your working life is duty done properly. Titles find you midlife, and they tend to stick."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the frame stays theoretical: capability unenrolled. Join the structure worth your decade this year. The engine needs a building."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_month_branch",
+   "where": "Month Gate, inside: the engine of your working years",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the institution becomes the identity: the badge outranking the man. Spend one weekend monthly as nobody’s title."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_readings.Career",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "The working world sees the officer in you: reliable, correct, promotable, and it responds with rank. Titles find you and stick. Your name will matter more than your salary and eventually decide it. Keep the record clean and the climb takes care of itself."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You are the one made responsible: emergency contact of departments, keeper of the calendars, the colleague adults trust. It is how your circle pays respect. Accept the role and price it. Also keep one lawless hobby. Even judges need a garden."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body performs its duties and postpones its complaints: symptoms filed under later. Open that file quarterly, with a professional."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · relations",
+   "field": "relations",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The promoting elders are this seat’s people: bosses who trusted early, mentors who wrote the letters, seniors who said your name in the right meetings. Repay them by becoming one. The ladder you climbed stays standing only if you hold it for the next."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the position replaces the person: respected title, unvisited self.",
+   "fixed": "When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world sees the officer in you: reliable, correct, promotable. Your career climbs by rank and record, and your name will matter more than your salary."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the record goes unread: correctness kept, candidacy never filed. Apply upward this quarter. The name is stronger than you price it."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_month_stem",
+   "where": "Month Gate, on show: your working life from sixteen to thirty-four as others see it",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the office follows you home: rank worn at dinner. Leave the title at the door with the shoes."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Discipline was the air of your early home, felt more than announced: it gave you a straight spine before you knew you had one. Family bonds run on kept expectations. Keep them from love, never from fear. The difference decides how the order ages in you."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_readings.Growth",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    35,
+    60
+   ],
+   "now": "Your growth follows structure: courses finished, ranks earned, standards internalized young and upgraded ever since. You climb frameworks the way vines climb trellises. Choose worthy frames and audit them regularly. Your discipline deserves architecture that deserves it."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body obeys routine gratefully and rebels against chaos quietly: irregularity sickens you faster than strain. Keep the schedule and it keeps you."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · relations",
+   "field": "relations",
+   "seat": "zhengguan_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The expectant household is this seat’s people: family whose standards shaped you and whose approval still audits quietly. The residue is a conscience with their accent. Keep the values, pension the guilt. Order held from love ages into dignity."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the conscience turns warden: correctness enforced from a cell of its own."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the frame waits empty: discipline available, structure unchosen. Enroll in one worthy framework this year. The spine wants a ladder."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_year_branch",
+   "where": "Year Gate, inside: your roots and early family life",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the reports never stop filing: self-audited into exhaustion. Approve yourself once daily, without evidence."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · domain_readings.Family",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "You come from order worn openly: a family of standards met where neighbors could see. The name carries expectations and privileges in equal weight. Carry it lightly, break the pointless rules privately, and hand it forward improved. That is the whole assignment."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · domain_readings.Social",
+   "field": "domain_readings",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    35,
+    60
+   ],
+   "now": "People extend you trust on sight: the respectable name you came from still walks ahead of you. Your social standing is inherited capital, and it compounds while you keep it clean. Spend it opening doors for others. Reputation grows fastest in escrow."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · health_line",
+   "field": "health_line",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your body holds itself correctly and pays in stiffness: posture perfect, shoulders carrying the family name. Slouch somewhere safe, regularly."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · relations",
+   "field": "relations",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    30,
+    55
+   ],
+   "now": "The upstanding elders are this seat’s people: parents or grandparents whose correctness was both shelter and script. You inherited their standing and their expectations together. Honor the first, renegotiate the second. Both acts are filial."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · shadow_line",
+   "field": "shadow_line",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Overloaded, the name wears you: a life curated for an audience of ancestors."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · teaser",
+   "field": "teaser",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You come from order worn openly: a respectable name, early rules, standards met. Reputation is your inheritance, and it keeps paying as long as you keep it clean."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · turn_catalyst",
+   "field": "turn_catalyst",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run thin, the name goes unused: standing inherited, doors unknocked. Trade on the reputation once this season. It was left to you for using."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · turn_friction",
+   "field": "turn_friction",
+   "seat": "zhengguan_year_stem",
+   "where": "Year Gate, on show: your family of origin and childhood, how others first saw you",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Run heavy, the collar tightens: propriety policing your every appearance. Be unremarkable somewhere weekly, deliberately."
+  }
+ ]
+}
