@@ -1,0 +1,192 @@
+{
+ "units": [
+  {
+   "key": "GOD bijian · decade_lines.Family.helping.lived",
+   "text": "At home you were level with your relatives, an equal whose voice counted as much as anyone's. You stood on your own feet, and nobody in the family spoke over you."
+  },
+  {
+   "key": "GOD bijian · decade_lines.Family.helping.ahead",
+   "text": "You live in a household that runs on shared effort, with each person carrying a fair part of the load. You pull your weight as a matter of course and meet every relative as one equal meets another."
+  },
+  {
+   "key": "GOD bijian · decade_lines.Family.heavy.ahead",
+   "text": "You and your relatives are equally proud, and each of you insists on your own way and quarrels over it. You hold your own by doing your part well and leaving others to theirs."
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Wealth.helping.ahead",
+   "text": "You do well with shared money, because the contest with others keeps you sharp. You earn more with people at your side than alone and keep a fair cut of what you win together."
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Wealth.heavy.lived",
+   "text": "You spent money on friends, through loans to them or the cost of keeping up with them. You learned what generosity costs and stayed afloat on work you could do on your own."
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Wealth.heavy.ahead",
+   "text": "You have people reaching for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself."
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Career.heavy.lived",
+   "text": "You saw others claim credit for your work, and the reward kept going to people who pushed harder. What you kept from the contest was a skill nobody else could claim, built on your own effort."
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Career.heavy.ahead",
+   "text": "You lose energy to rivalry over shared work, and a joint effort takes more from you than it pays. You make your mark with work that is plainly yours, done where the people who matter see it."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Family.helping.lived",
+   "text": "You filled a warm home with meals and unhurried evenings among the people you lived with. You were the comfort everyone in the house gathered around."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Family.helping.ahead",
+   "text": "At home you settle into shared meals and slow weekends. You make the house a comfortable place, and relatives drop by because it feels good to be there."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Family.heavy.ahead",
+   "text": "You run an indulgent household, with treats, late meals and little order. You draw on the warmth itself and tire less once the family learns to fend for itself."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.helping.lived",
+   "text": "You took to work easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.helping.ahead",
+   "text": "You get paid for a craft you enjoy, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.heavy.lived",
+   "text": "You lost your drive to comfort, and easy work held you longer than it served you. Well liked and under-stretched, you kept your hand in with a skill you practised for pleasure."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Career.heavy.ahead",
+   "text": "You grow less ambitious, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.helping.lived",
+   "text": "You made your name on talent, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.helping.ahead",
+   "text": "You earn recognition for original work, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.heavy.lived",
+   "text": "You clashed with the people in charge at work, and every blunt word cost you favour. You found each next post on the strength of your skill rather than on anyone's goodwill."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Career.heavy.ahead",
+   "text": "You run up against authority, and a frank remark costs you more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.helping.ahead",
+   "text": "You make money through openings, an offer or a sale or a well-timed move, more than through regular pay. You take more chances with it than you are used to, and most of them pay."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.helping.lived",
+   "text": "You caught openings as they came, through a timely move, a chance offer or someone who knew someone. You grew bolder with money that reached you by routes regular pay never took."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.heavy.lived",
+   "text": "You saw easy money come and go, and each windfall left as fast as it arrived. You chased too many openings at once and held on through the one steady source you kept."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Wealth.heavy.ahead",
+   "text": "You meet more chances than you have time to follow, and the offers and requests spread you thin. You keep your balance by letting most of them pass and backing the few that already pay."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.helping.ahead",
+   "text": "You widen your family through new relatives, friends who become kin and a door kept open to visitors. You spend more on the people around you than you used to and mind it less than you thought."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.helping.lived",
+   "text": "You opened your household outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.heavy.lived",
+   "text": "You followed plans and people far from home, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Family.heavy.ahead",
+   "text": "You let distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home."
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Wealth.helping.ahead",
+   "text": "You turn steady effort into something you own, a home or savings or a share in something lasting. You keep more of what comes in and watch it add up."
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Wealth.heavy.ahead",
+   "text": "You grow more cautious with money, and spending on yourself feels wrong even when you have enough. Each time you check, you find more put by than you thought and relax a little."
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Family.helping.ahead",
+   "text": "You keep family life in good order, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it."
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Career.helping.ahead",
+   "text": "You earn a proper return on your work, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well."
+  },
+  {
+   "key": "GOD zhengcai · decade_lines.Career.heavy.ahead",
+   "text": "Routine tightens around your work, and caution keeps you from moves that would pay more. You find a better fit when you take your steadiness to a place that values it."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Career.helping.ahead",
+   "text": "You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Career.heavy.lived",
+   "text": "You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Career.heavy.ahead",
+   "text": "You have demands piling up at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.helping.ahead",
+   "text": "You take a proper place in the family, as the reliable one with a role and a duty. You earn a standing among your relatives that holds for years to come."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.helping.lived",
+   "text": "You lived by order and good manners at home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.heavy.lived",
+   "text": "You felt family duty weigh on you, with expectations that left you little say in your own life. You did what was asked of you well and earned real respect for it."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Family.heavy.ahead",
+   "text": "You shoulder more obligations at home, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Career.helping.lived",
+   "text": "You gained recognition the proper way, through good work noticed by the right people. You earned a place you could be proud of and lived up to its responsibility."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Career.heavy.lived",
+   "text": "Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you rose to better posts later because your record spoke for you."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Career.heavy.ahead",
+   "text": "You answer to a tighter hierarchy, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Career.heavy.lived",
+   "text": "You were pulled away from steady work by study and odd side paths. You learned a great deal that did not pay at the time and earned your keep with the one skill people kept asking you for."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Career.heavy.ahead",
+   "text": "You wander between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Career.helping.ahead",
+   "text": "You find work through unusual knowledge, in research, consulting or technical skill. You become known inside a small field as the one people ask about what others do not know."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Family.heavy.ahead",
+   "text": "You accept family care that comes with conditions, and help arrives with a say in your choices. You hold steady by keeping a way of your own without a quarrel, and the closeness survives the distance you need."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Family.helping.lived",
+   "text": "You had care and support all around you, from family who put your needs first and stepped in at the earliest sign of trouble. Feeling protected, you found the confidence to take on more than before."
+  }
+ ]
+}

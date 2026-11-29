@@ -1,0 +1,148 @@
+{
+ "units": [
+  {
+   "key": "GOD bijian · decade_lines.Growth.helping.lived",
+   "text": "You made progress among peers who matched you, people you learned beside rather than beneath. You set your own standard and met it, and built a confidence that held."
+  },
+  {
+   "key": "GOD bijian · decade_lines.Growth.helping.ahead",
+   "text": "You get further on your own effort than before. You work out what you need without waiting to be shown, train beside equals who keep your pace and end up more capable by your own measure."
+  },
+  {
+   "key": "GOD bijian · decade_lines.Growth.heavy.ahead",
+   "text": "You compare yourself with your peers all the time, and the standard you hold yourself to leaves you little slack. You keep growing once the only yardstick you use is your own best so far."
+  },
+  {
+   "key": "GOD bijian · decade_lines.Social.helping.lived",
+   "text": "You made friends among equals, people who matched your pace and asked nothing extra. Level with every friend, you never had to shrink to be liked."
+  },
+  {
+   "key": "GOD bijian · decade_lines.Social.helping.ahead",
+   "text": "You settle into a circle of equals, friends with lives and strength of their own. You trust that small, solid circle more than any crowd."
+  },
+  {
+   "key": "GOD bijian · decade_lines.Social.heavy.ahead",
+   "text": "You find little company that truly matches you, and crowded groups wear you out quickly. You lean on your own strength and prize a quiet evening over a full calendar."
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Social.helping.lived",
+   "text": "You filled your life with lively company, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square."
+  },
+  {
+   "key": "GOD jiecai · decade_lines.Social.helping.ahead",
+   "text": "You turn rivalry into friendship, and the people who compete with you end up on your side. You keep your friendships busy and fair, sharing every win and taking every loss well."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Health.helping.lived",
+   "text": "You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Health.heavy.lived",
+   "text": "You gave in to rich food, late nights and easy evenings, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks."
+  },
+  {
+   "key": "GOD shishen · decade_lines.Health.heavy.ahead",
+   "text": "You lose energy to good food and long evenings, and you take the easy option on more days than you mean to. You get back on track with a simple routine you actually enjoy, the only kind you ever keep."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Social.heavy.lived",
+   "text": "You lost friends over things you said aloud, and groups closed ranks after you spoke your mind. You found your people among the ones who wanted the sharp voice, who laughed where others took offence."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Social.heavy.ahead",
+   "text": "You speak bluntly and strain friendships, because some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
+  },
+  {
+   "key": "GOD shangguan · decade_lines.Mind.heavy.lived",
+   "text": "You turned a restless mind on everything and argued with most ideas that came from above. You rarely felt settled until one project gave all that argument somewhere to go."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Social.helping.ahead",
+   "text": "You keep meeting people through new places and new groups, and each one leads to more. You make friends faster than you get round to introducing them to each other."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Social.helping.lived",
+   "text": "You widened your circle through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them."
+  },
+  {
+   "key": "GOD piancai · decade_lines.Social.heavy.ahead",
+   "text": "You meet more people than you have time for, and old friends see less of you. You stay steady by giving your time to the few new contacts who open a real door and letting the busy evenings go."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Growth.helping.lived",
+   "text": "You grew through challenges, and each hard test you passed raised the bar for the next one. You met pressure head on and built a courage that stayed with you."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Growth.heavy.lived",
+   "text": "You met the tests before you had the lessons, one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Growth.heavy.ahead",
+   "text": "You meet setbacks without warning, and you are pushed before you feel ready. You fall back on the discipline you already have and grow tougher in ways that show later."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Health.helping.lived",
+   "text": "You took strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them."
+  },
+  {
+   "key": "GOD qisha · decade_lines.Health.heavy.lived",
+   "text": "You felt strain gather in your body, and you ran on less rest than you needed. You pushed through on grit, and learned in the end that stopping takes courage too."
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Social.heavy.ahead",
+   "text": "You feel duty pressing on your friendships, and you go out more from obligation than for pleasure. You hold on to your good name, steadied a little more by each promise you honour."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Mind.heavy.ahead",
+   "text": "You spend long stretches alone with your thoughts and leave work half done. You finish more once a single person understands your odd way of thinking and waits to see the result."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Mind.helping.lived",
+   "text": "You were drawn to strange subjects, and you learned through instinct and odd sources more than set courses. You became an original thinker, trusting hunches that later proved right."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Mind.helping.ahead",
+   "text": "You sense things more keenly, and you start putting your unusual ideas to use. You become the person people bring a puzzle to, for the angle nobody else saw."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Growth.heavy.ahead",
+   "text": "You slow down in long solitary searches, with many interests started and few carried through. You see how far you have come only when you finish one obscure project."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Growth.helping.lived",
+   "text": "You learned most on unconventional paths, from a strange course, a self-taught skill or an expert nobody else had heard of. You developed in your own direction and turned the difference into your strength."
+  },
+  {
+   "key": "GOD pianyin · decade_lines.Growth.helping.ahead",
+   "text": "You see your private study pay off, as the things you taught yourself start to count. You grow in directions nobody planned for you, toward work only you could do."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Health.heavy.ahead",
+   "text": "You grow dull on too much rest, and sheltered days leave you flat. You find your energy again whenever someone needs looking after, because caring for them gets you up early and moving."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Health.helping.lived",
+   "text": "You stayed well under good care, with someone close who noticed when you were tired. You recovered quickly from strain and felt safe in your body."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Health.helping.ahead",
+   "text": "You draw strength from support and good rest, and strain lifts quickly. You sleep soundly, with an energy that holds because you let yourself be looked after."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.helping.lived",
+   "text": "You took well to steady study, and people who knew more than you gave your learning firm ground. You absorbed knowledge patiently and laid down much of what you know best."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.helping.ahead",
+   "text": "You learn easily, from books, good guides or a course taken at your own pace. You think more calmly and more deeply, until you understand things you once rushed past."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.heavy.lived",
+   "text": "You sheltered inside what you already knew, and new ideas felt like a threat to it. You read and studied more than you acted, kept going by the depth of what you had learned."
+  },
+  {
+   "key": "GOD zhengyin · decade_lines.Mind.heavy.ahead",
+   "text": "You grow cautious in your thinking, and you read about things far more than you try them. You trust your own ideas again once teaching puts them to work in someone else."
+  }
+ ]
+}
