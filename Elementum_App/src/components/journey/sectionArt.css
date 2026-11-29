@@ -1,0 +1,23 @@
+/* ===================================================================
+   ELEMENTUM · section paintings (Pre-Beta design pass, owner DP-ART1 A, 2026-11-29)
+   One painted leaf or band per section, laid as ink on the paper: multiply
+   blend, edges dissolved by masks, never a box. The files and their prompts
+   are in Design/Library/Design_Pass_2026-10/Ink_Painting_Prompts.json.
+   =================================================================== */
+.sec-art{ display:block; background-size:cover; background-position:center; background-repeat:no-repeat; mix-blend-mode:multiply; pointer-events:none; flex:none; }
+/* a wide band that heads a card or a page; fades on every side */
+.sec-art.band{ width:100%; height:138px; background-position:center 62%;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 16%, #000 66%, transparent 100%), linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
+  -webkit-mask-composite:source-in; mask-image:linear-gradient(to bottom, transparent 0, #000 16%, #000 66%, transparent 100%), linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%); mask-composite:intersect; }
+.sec-art.band.low{ height:112px; }
+/* a square album leaf that sits beside text */
+.sec-art.leaf{ width:128px; height:128px; float:right; margin:-4px -6px 4px 10px; shape-outside:circle(50%);
+  -webkit-mask-image:radial-gradient(closest-side, #000 58%, transparent 100%); mask-image:radial-gradient(closest-side, #000 58%, transparent 100%); }
+.sec-art.leaf.sm{ width:96px; height:96px; }
+/* the head of a small grid card */
+.sec-art.tile{ width:100%; height:84px; background-position:center 56%;
+  -webkit-mask-image:linear-gradient(to bottom, #000 50%, transparent 100%); mask-image:linear-gradient(to bottom, #000 50%, transparent 100%); }
+.sec-todo{ display:block; }
+@media (max-height: 700px){ .sec-art.band{ height:112px; } .sec-art.leaf{ width:108px; height:108px; } }
+/* inside a button card the journey's own background rules outrank the ones above */
+.jny .sec-art.tile{ background-size:cover !important; background-position:center 56% !important; background-color:transparent !important; background-repeat:no-repeat !important; border-radius:10px; }

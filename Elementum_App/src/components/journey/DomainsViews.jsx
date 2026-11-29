@@ -17,6 +17,7 @@
 
 import { GATE_SPAN } from '../reading/domainsResolve.js';
 import { TG_DEFLINE } from '../../content/index.js';
+import { SectionArt } from './inkArt.jsx';
 
 const GATES = ['year', 'month', 'day', 'hour'];
 const GATE_NAME = { year: 'Year Gate', month: 'Month Gate', day: 'Day Gate', hour: 'Hour Gate' };
@@ -146,6 +147,7 @@ export function DomainPage({ page, dm, positions, tier, onUpgrade, onDiscoverHou
   return (
     <div className="dl-page">
       <div className="cardstock dl-headcard">
+        <SectionArt kind="dom" name={page.domain} shape="band" />
         <span className="laylab"><Use id={DOM[page.domain]} className="dl-headic" />The Domains · {page.domain}</span>
         {page.headline && <h2 className="dl-title">{page.headline}</h2>}
         <p className="body2 dl-sub">{page.empty ? `None of your known seats rules ${page.domain}, so your decades read it instead.` : `${page.count.replace(/ · .*/, '')} rule ${page.domain} in your chart: ${list([...new Set(page.seats.map((s) => GATE_NAME[s.gateKey]))])}.`}</p>

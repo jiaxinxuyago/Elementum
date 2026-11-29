@@ -83,7 +83,7 @@
 /* the function vignette slot (P2) beside the definition */
 .jny .ej-fnrow{ display:flex; gap:12px; align-items:flex-start; margin-top:8px; }
 .jny .ej-fnrow .el-fnbody{ margin:0; flex:1; }
-.jny .ej-fnart{ width:84px; height:84px; flex:none; border-radius:14px; object-fit:cover; }
+.jny .ej-fnart{ width:112px; height:112px; flex:none; object-fit:cover; mix-blend-mode:multiply; margin:-6px 0 -6px -8px; -webkit-mask-image:radial-gradient(closest-side, #000 58%, transparent 100%); mask-image:radial-gradient(closest-side, #000 58%, transparent 100%); }
 
 /* the persona seal slot (P3) on the seat row */
 .jny .ej-seal{ width:36px; height:36px; border-radius:50%; object-fit:cover; flex:none; margin-right:8px; border:1px solid var(--paperHair); }

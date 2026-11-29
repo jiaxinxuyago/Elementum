@@ -60,12 +60,28 @@
       ]
     },
     "T-HERO": {
-      "status": "new, test first",
+      "status": "locked (owner DP-ART1 A, 2026-11-29)",
       "text": "Minimal Chinese shanshui ink wash painting in the manner of Ma Yuan and Ni Zan, on plain warm rice paper, toned like a pale misty background plate. Landscape 3:2. The subject sits in the upper two thirds; the lower third is mist and blank paper. Few strokes, pale diluted ink, one darker accent, most of the paper blank (liubai). A barely visible {element wash}. Subject: {the energy element's yang or yin image}. No people, no text, no seal, no border.",
       "size": [
         1536,
         1024
       ]
+    },
+    "T-LEAF": {
+      "status": "locked (owner DP-ART1 A, 2026-11-29)",
+      "size": [
+        1024,
+        1024
+      ],
+      "text": "Minimal Chinese ink wash painting as a square album leaf, in the manner of Song album leaves and Ma Yuan, on plain warm rice paper. Few brushstrokes, pale grey ink with darker accents on the main subject, soft mist, generous blank paper around it. The main subject is clear and readable, set slightly off centre; the edges dissolve into mist and blank paper. A faint {wash} wash on the {part}. Subject: {subject}. The {object} is the darkest, most distinct form in the painting. No people, no hands, no text, no seal, no border."
+    },
+    "T-BAND": {
+      "status": "locked (owner DP-ART1 A, 2026-11-29)",
+      "size": [
+        1536,
+        1024
+      ],
+      "text": "Minimal Chinese shanshui ink wash painting in the manner of Ni Zan and Ma Yuan, on plain warm rice paper. Most of the paper is left blank (liubai). Level-distance composition along the lower half, few brushstrokes, one small dark accent, soft mist between the planes. Pale diluted ink with a faint {wash} tint. Landscape 3:2. Subject: {subject}. No people, no text, no seal, no border."
     }
   },
   "painted": {
@@ -173,7 +189,8 @@
       {
         "code": "D-geng-3",
         "file": "dm-geng-d3",
-        "subject": "a blade's edge pressed into a living spring branch that bends against it, a fine line of light along the unchipped edge (Metal and Wood)"
+        "subject": "a straight sword blade standing upright, edge outward, and a living spring branch with a few new leaves pressed against that edge and bowing in a clear deep curve around it without being cut, a fine line of light along the unchipped edge",
+        "note": "repainted 2026-11-29; the first painting is kept at Design/Assets/DayMaster/retired/dm-geng-d3_2026-10.jpg"
       },
       {
         "code": "D-xin-1",
@@ -823,13 +840,87 @@
         "file": "pair_geng_water",
         "note": "older F2 style, to repaint with T-PAIR using the strip's subject"
       }
-    ]
+    ],
+    "hero": {
+      "template": "T-HERO",
+      "master": "Design/Assets/Energy/hero_{el}_{yang|yin}.jpg",
+      "subjects": {
+        "metal_yang": "a sheer mountain face of bare ore-veined rock under a cold clear sky, one bright seam of metal catching the light",
+        "metal_yin": "seen close, a single small stone resting on a flat rock, one bright vein of ore running through it and catching a cold glint of light",
+        "wood_yang": "an ancient forest on a mountainside, great straight trunks rising through mist, one tall tree standing above the rest",
+        "wood_yin": "seen close, a single vine tendril with a few small leaves climbing a thin bamboo stake, its tip curling toward the light",
+        "fire_yang": "a great sun risen over a mountain ridge line, its light flooding the valley mist below",
+        "fire_yin": "seen close, one small oil lamp with a single steady flame on a stone ledge, a soft ring of glow around it in the dusk",
+        "earth_yang": "one broad massive mountain standing over a wide plain, low terraced foothills at its base",
+        "earth_yin": "seen close, a small plot of freshly tilled field furrows, a few young seedlings standing in the soft soil",
+        "water_yang": "a wide open ocean with long rolling swells running to the horizon, one great wave lifting in fine line brushwork",
+        "water_yin": "seen close, fine rain falling on a small still pool among reeds, rings spreading on the water"
+      }
+    },
+    "sections": {
+      "master": "Design/Assets/DesignPass/{kind}_{name}.jpg",
+      "app": "public/concept-arts/sections/{kind}_{name}.png",
+      "note": "All painted 2026-11-29 after the owner approved one test per set (DP-ART1 A).",
+      "fn (T-LEAF)": {
+        "body": "a single tall standing stone on open level ground, a little grass at its foot",
+        "mind": "an oil lamp and an open book on a low desk beside a round window, a quiet study",
+        "expression": "a small bird just leaving a bare branch, wings open, the branch still swaying",
+        "action": "an empty two-wheeled wooden cart standing on a road that runs toward a distant open gate",
+        "order": "a stone bridge over a quiet stream with a small roofed gate house standing at its near end"
+      },
+      "dom (T-LEAF)": {
+        "wealth": "a small thatched granary on stilts with three full clay jars of grain standing before its door",
+        "family": "a small courtyard house behind a low wall, a thin line of cooking smoke rising from its roof, a tree in the yard",
+        "career": "a gate tower standing over a road that climbs toward it, the gate open",
+        "social": "a low round tea table set for four, a teapot and four small cups, four empty cushions around it, under an open pavilion roof",
+        "health": "a clear spring welling from rocks beneath two old pines, the water running off as a small stream",
+        "love": "two red-crowned cranes standing together on a river bank among reeds, one with its neck bent toward the other",
+        "mind": "a blank scroll half unrolled on a desk with a brush resting on an inkstone beside it, bamboo seen through an open window behind",
+        "growth": "a young sapling tied to a stake, standing beside the thick trunk of an old tree"
+      },
+      "star (T-LEAF)": {
+        "protectors": "a single paper lantern, lit, hung beside an open wooden courtyard gate at dusk",
+        "learned": "an open book with blank pages lying on the top stone step of a temple doorway, the door half open behind it",
+        "providers": "a full bowl of rice with a pair of chopsticks laid beside it, set on a dark lacquered wooden threshold of an open doorway",
+        "heart": "a blossoming peach branch reaching over the top of a garden wall, a single red thread tied to it and hanging down",
+        "movers": "a saddled horse tied to a post at the door of a roadside post-house, a plain cloth banner without writing flying above the door",
+        "fierce": "a sheathed broad sabre laid flat across the stone threshold of an open doorway, barring the way",
+        "solitary": "a single painted Chinese opera mask hanging on a closed lattice screen door",
+        "empty": "one empty wooden chair drawn up to a small table laid with a bowl, a cup and chopsticks, an open doorway behind"
+      },
+      "chapter (T-STAGE, 3:2)": {
+        "early": "a gentle spring slope at dawn, new grass and one small blossoming tree, the first light low behind a far hill",
+        "rising": "a summer road climbing a green hillside toward a pass, tall grass at the roadside",
+        "home": "an autumn courtyard at dusk, a walled house with a persimmon tree, a few fallen leaves on the ground, a lit window",
+        "late": "a still winter lake under snow, bare far shores, one small empty boat resting on the water"
+      },
+      "compat (T-PAIR)": {
+        "water_wood": "steady rain falling on a young tree, water running down to its roots, new leaves opening",
+        "wood_fire": "dry branches stacked on a small fire, the flames climbing up through the wood, sparks rising",
+        "fire_earth": "a burnt-out fire on a field, its last embers glowing, pale ash settling into the dark soil where a new sprout rises",
+        "earth_metal": "a cut bank of earth on a hillside with a bright seam of metal ore showing in it, a few loose ore stones fallen at its foot",
+        "metal_water": "a bronze bell hanging from a wooden beam at dawn, dew beaded on its cold surface and dripping into a small pool below"
+      },
+      "guide (T-BAND, warm tint)": {
+        "draw": "a low wooden table under a pine, three small cards lying face down on it, a teacup beside them",
+        "manual": "a thread-bound book lying closed on a plain wooden desk, a brush on a rest beside it, a window onto a far hill",
+        "selfreport": "a perfectly still pond with one leaning pine on its bank, the pine mirrored exactly in the water",
+        "consultant": "two empty seats facing each other across a low table with a teapot and two cups, on a terrace over a misty valley",
+        "codex": "a long low wooden shelf holding rows of rolled scrolls, one scroll lying apart on top, a plain wall and mist behind"
+      },
+      "year (T-BAND, element tint)": {
+        "wood": "a whole valley in early spring, young trees in new leaf along a stream, willows budding, soft rain mist over green hills",
+        "fire": "a whole valley in high summer under a large pale red sun, heat haze over ripe fields, a far ridge",
+        "earth": "a whole plain at late-summer harvest, terraced fields of ripe grain stepping up low hills, stacked sheaves, a broad still sky",
+        "metal": "a whole valley in clear cold autumn, bare sharp rock ridges, frost on the ground, leafless trees, a thin pale moon in a high clear sky",
+        "water": "a whole river valley in deep winter, a wide dark river winding between snow banks, falling snow, far hills lost in mist"
+      }
+    }
   },
   "open": [
-    "D-geng-3 repaint: the branch must bow against the blade's edge",
-    "heroes: 10 to paint (test metal yang + yin first)",
-    "function vignettes and persona seals: spec first",
+    "heroes, function, domain, star, chapter, compatibility, guidance and year sets: all painted 2026-11-29 (owner DP-ART1 A)",
+    "persona seals: spec first",
     "strips: all 50 painted and approved (owner 2026-11-14)",
-    "pairs: NOT NEEDED (owner PB-A1 A, 2026-11-29): the fifty scroll strips take the energy sheet slot"
+    "pairs: NOT NEEDED (owner PB-A1 A, 2026-11-29)"
   ]
 }

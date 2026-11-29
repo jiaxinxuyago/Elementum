@@ -23,6 +23,7 @@ import './almanac.css';
 import { V5_LIVE } from '../../../liveFlags.js';
 import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
 import { elementArt } from '../../../styles/backgrounds.js';
+import { SectionArt } from '../../journey/inkArt.jsx';
 
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
@@ -269,6 +270,7 @@ export function AlmanacYear({ onBack }) {
     <main className="al"><Sprite />
       <Back label="Almanac · Year" onBack={onBack} />
       <Hero el={m.energy.el} sign={m.energy.sign} eyebrow={`${fmt(p.start)} ${p.start.slice(0, 4)} to ${fmt(p.end)} ${p.end.slice(0, 4)}`} head={m.head} />
+      <SectionArt kind="year" name={m.energy.el} shape="band" />
       <Leaves id="almanac-year" title="This year">
       {tier === 'advisor' ? <>
         <EnergyCard m={m} who="the year" />

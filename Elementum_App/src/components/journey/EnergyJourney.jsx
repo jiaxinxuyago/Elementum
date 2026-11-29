@@ -19,7 +19,7 @@ import './energy.css';
 const EL_NAME = { metal: 'Metal', wood: 'Wood', fire: 'Fire', earth: 'Earth', water: 'Water' };
 const HAN = { metal: '金', wood: '木', fire: '火', earth: '土', water: '水' };
 export const PAIR_ART = (stemPy, el) => `/concept-arts/pairs/pair_${stemPy}_${el}.png`;   // the GO-2 path (PM_02), per stem (owner 2026-11-05)
-export const FN_ART = (fnKey) => `/concept-arts/functions/${fnKey}.png`;
+export const FN_ART = (fnKey) => (fnKey ? `/concept-arts/sections/fn_${fnKey}.png` : null);   // painted 2026-11-29 (DP-ART1 A)
 export const PERSONA_ART = (god) => `/concept-arts/personas/${encodeURIComponent(god)}.png`;
 
 // An imagery slot: the asset when it exists, the fallback (or nothing) until it does.

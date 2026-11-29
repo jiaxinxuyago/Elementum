@@ -11,9 +11,11 @@
 //   scroll strips   /concept-arts/pairs/strip_{py}_{el}.png     (Day Master card 4, per stem)
 //   pair, 3:2       /concept-arts/pairs/pair_{py}_{el}.png      (energy page relation box, per stem)
 //   energy hero     /concept-arts/energy/hero_{el}_{yang|yin}.png (energy page name band, energy sheet)
+//   section art     /concept-arts/sections/{fn|dom|star|chapter|compat|guide|year}_{name}.png (Pre-Beta design pass)
 // ===================================================================
 import { useEffect, useState } from 'react';
 import { IS_DEV_TOOLS } from '../../devtools.js';
+import './sectionArt.css';
 
 const STEM_PY = { 甲: 'jia', 乙: 'yi', 丙: 'bing', 丁: 'ding', 戊: 'wu', 己: 'ji', 庚: 'geng', 辛: 'xin', 壬: 'ren', 癸: 'gui' };
 const YANG = { 甲: 1, 丙: 1, 戊: 1, 庚: 1, 壬: 1 };
@@ -44,4 +46,21 @@ export function useArtSrc(src, fallback) {
 export function ArtTodo({ path, className = '' }) {
   if (!IS_DEV_TOOLS || !path) return null;
   return <span className={`art-todo ${className}`} title={path}>art to come · {path.split('/').pop()}</span>;
+}
+
+// ── Section paintings (Pre-Beta design pass, owner DP-ART1 A, 2026-11-29) ──
+// One painting per function, domain, star family, life chapter, compatibility
+// step, guidance practice and year element. `shape` is how it sits: a band
+// that heads a card, a leaf beside text, or the head of a grid tile.
+export const sectionArt = (kind, name) => (name ? `/concept-arts/sections/${kind}_${String(name).toLowerCase().replace(/[^a-z_]+/g, '')}.png` : null);
+// the 19 star guests by painting family (ComparativeAnalysis/Handoffs/2026-10-19-stars-content/GUEST_FAMILIES.md)
+export const STAR_FAMILY = { tianyi: 'protectors', tiande: 'protectors', yuede: 'protectors', wenchang: 'learned', huagai: 'learned', lu: 'providers', jinyu: 'providers', hongluan: 'heart', tianxi: 'heart', taohua: 'heart', jiangxing: 'movers', yima: 'movers', yangren: 'fierce', jiesha: 'fierce', kuigang: 'fierce', wangshen: 'solitary', guchen: 'solitary', guasu: 'solitary', kongwang: 'empty' };
+// the five steps of the generating cycle, the reason two signs feed each other
+const FEEDS = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' };
+export const compatArt = (a, b) => { const x = String(a || '').toLowerCase(); const y = String(b || '').toLowerCase(); return FEEDS[x] === y ? sectionArt('compat', `${x}_${y}`) : FEEDS[y] === x ? sectionArt('compat', `${y}_${x}`) : null; };
+export function SectionArt({ kind, name, src = null, shape = 'band', className = '' }) {
+  const path = src || sectionArt(kind, name);
+  const a = useArtSrc(path, null);
+  if (!a.painted) return <ArtTodo path={path} className="sec-todo" />;
+  return <div className={`sec-art ${shape} ${className}`} style={{ backgroundImage: `url('${a.src}')` }} aria-hidden="true" />;
 }

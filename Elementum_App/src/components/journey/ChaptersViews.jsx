@@ -17,6 +17,7 @@ import { useState } from 'react';
 // ===================================================================
 
 import './chapters.css';
+import { SectionArt } from './inkArt.jsx';
 
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const FNI = { Body: 'fn-body', Mind: 'fn-mind', Expression: 'fn-expression', Action: 'fn-action', Order: 'fn-order' };
@@ -88,6 +89,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
         <p className="body2 el-domlock" style={{ margin: '4px 0 0' }}>Each decade is an energy. Green ones lift your chart, rust ones weigh on it.</p></div>
       {L.chapters.map((c) => (
         <div key={c.key} className={`cardstock dp-chap lc-chap${c.status === 'now' ? ' cur' : c.status === 'coming' ? ' fut' : ''}`}>
+          <SectionArt kind="chapter" name={(String(c.name).match(/Early|Rising|Home|Late/) || [''])[0]} shape="band" />
           <div className="dp-chh"><span className="dp-cn">{c.name}</span><span className={`dp-cs${c.status === 'now' ? ' now' : ''}`}>{c.span} · {c.status === 'coming' ? `from ${c.fromYear ?? ''}` : c.status}</span></div>
           {c.closed ? (
             <div className="dp-gaprow">Your Hour Gate is closed. Add your birth hour to read your Late Chapter. <button type="button" className="dp-inline" onClick={onDiscoverHour}>Add your hour ›</button></div>

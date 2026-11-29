@@ -16,6 +16,7 @@
 import { useState } from 'react';
 import './depth.css';
 import { EnergyChaptersPage } from './ChaptersViews.jsx';
+import { SectionArt, STAR_FAMILY } from './inkArt.jsx';
 
 const GATE_NAME = { year: 'Early', month: 'Rising', day: 'Home', hour: 'Late' };
 const GATE_AGES = { year: 'birth–15', month: '16–34', day: '35–47', hour: '48 on' };
@@ -130,6 +131,7 @@ export function DomainsHubPage({ dm, Use, DOM, onOpen }) {
       <div className="dp-domgrid">
         {dm.pages.map((p) => (
           <button type="button" key={p.domain} className={`cardstock dp-domcard${top.includes(p) ? ' heavy' : ''}`} onClick={() => onOpen(p.domain)}>
+            <SectionArt kind="dom" name={p.domain} shape="tile" />
             <span className="dp-dom"><span className="dp-domring"><Use id={DOM[p.domain]} /></span><span className="dp-domname">{p.domain}</span>
               <span className="dp-pips">{p.seats.map((s, i) => <i key={i} style={{ background: `var(--${s.el}Deep)` }} />)}</span></span>
             <span className="dp-domh">{p.headline || p.count}</span>
@@ -147,7 +149,7 @@ export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgr
   const seatBlocks = v.blocks.filter((b) => b.kind === 'seat');
   return (
     <>
-      <div className="cardstock dp-head"><span className="laylab"><Use id={DOM[v.domain]} className="dp-labic" />THE DOMAINS · {v.domain.toUpperCase()}</span>
+      <div className="cardstock dp-head"><SectionArt kind="dom" name={v.domain} shape="band" /><span className="laylab"><Use id={DOM[v.domain]} className="dp-labic" />THE DOMAINS · {v.domain.toUpperCase()}</span>
         {v.headline && <span className="serifline el-teasetitle dp-title">{v.headline}</span>}
         <p className="body2" style={{ margin: '0 0 2px' }}>{v.intro}</p>
         <LifeLine positions={positions} age={age} lit={v.lit} hourUnknown={hourUnknown} large /></div>
@@ -204,10 +206,11 @@ export function ChaptersPage({ L, positions, hourUnknown, tier, onUpgrade, onOpe
 // batch was written; the batch landed the same day (283 units, 0% drafts), so the
 // hiding is off and every unit shows.
 const shown = (u) => !!u;
-function StarCard({ s, kind, seeker }) {
+function StarCard({ s, kind, seeker, art = false }) {
   const readings = (s.readings || [s.reading]).filter(shown);
   return (
     <div className={`cardstock dp-starcard ${kind}`}>
+      {art ? <SectionArt kind="star" name={STAR_FAMILY[s.id]} shape="band low" /> : null}
       <span className={`dp-star ${kind === 'help' ? 'gift' : kind}`} style={{ alignSelf: 'flex-start' }}>{s.en}</span><span className="dp-zh">a star · {s.zh}</span>
       <span className="dp-seatmeta">{s.where}</span>
       {shown(s.line) && <U u={s.line} className="dp-one" />}
@@ -219,14 +222,17 @@ export function StarsPage({ S, tier, onUpgrade, Use }) {
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const yearStars = S.yearStars.filter((s) => adv ? shown(s.reading) : true);
   const years = [...new Set(yearStars.map((s) => s.year))];
+  // one painting per guest family, on the first card of that family down the page
+  const lead = new Set(); const fam = new Set();
+  [...S.help, ...S.test, ...S.arriving].forEach((x) => { const f = STAR_FAMILY[x.id]; if (f && !fam.has(f)) { fam.add(f); lead.add(x); } });
   return (
     <>
       <div className="cardstock dp-head"><span className="laylab"><Use id="ico-spark" className="dp-labic" />YOUR STARS</span><span className="serifline el-teasetitle dp-title">{S.claim.text}</span>
         <p className="body2" style={{ margin: 0 }}>The stars are an older, lighter layer of your reading. Each one is a guest that colours one part of your life at certain ages, and none of them outweighs the rest of your chart.</p></div>
-      {S.help.length > 0 && <><span className="dp-stepey dp-stephead">Guests who help</span>{S.help.map((s) => <StarCard key={s.id} s={s} kind="help" seeker={seeker} />)}</>}
-      {S.test.length > 0 && <><span className="dp-stepey dp-stephead">Guests who test</span>{S.test.map((s) => <StarCard key={s.id} s={s} kind="test" seeker={seeker} />)}</>}
+      {S.help.length > 0 && <><span className="dp-stepey dp-stephead">Guests who help</span>{S.help.map((s) => <StarCard key={s.id} s={s} kind="help" seeker={seeker} art={lead.has(s)} />)}</>}
+      {S.test.length > 0 && <><span className="dp-stepey dp-stephead">Guests who test</span>{S.test.map((s) => <StarCard key={s.id} s={s} kind="test" seeker={seeker} art={lead.has(s)} />)}</>}
       {(S.arriving.length > 0 || years.length > 0) && <span className="dp-stepey dp-stephead">Guests on their way</span>}
-      {seeker ? S.arriving.map((s) => <StarCard key={s.id + s.decade.startYear} s={s} kind="come" seeker />) : S.arriving.map((s) => (
+      {seeker ? S.arriving.map((s) => <StarCard key={s.id + s.decade.startYear} s={s} kind="come" seeker art={lead.has(s)} />) : S.arriving.map((s) => (
         <div key={s.id + s.decade.startYear} className="cardstock dp-starcard come"><span className="dp-star come" style={{ alignSelf: 'flex-start' }}>{s.en}</span><span className="dp-zh">a star · {s.zh}</span><span className="dp-seatmeta">{s.where}</span><p className="dp-locked">The guests your decades bring open with Seeker.</p></div>
       ))}
       {years.length > 0 && (adv ? (

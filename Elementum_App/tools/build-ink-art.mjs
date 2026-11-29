@@ -30,8 +30,11 @@ const SLOTS = [
   [/^pair_(\w+)_(\w+)\.jpg$/, (m) => `pairs/pair_${m[1]}_${m[2]}.png`, 1100, 733, null],
   [/^fan_(\w+)_(\w+)\.jpg$/, (m) => `pairs/fan_${m[1]}_${m[2]}.png`, 480, 480, 0.62],
   [/^hero_(\w+)_(yang|yin)\.jpg$/, (m) => `energy/hero_${m[1]}_${m[2]}.png`, 1100, 733, null],
+  // Pre-Beta design pass (owner DP-ART1 A, 2026-11-29): section paintings, masters in DesignPass/
+  [/^(fn|dom|star)_(\w+)\.jpg$/, (m) => `sections/${m[1]}_${m[2]}.png`, 720, 720, null],
+  [/^(chapter|compat|guide|year)_(\w+)\.jpg$/, (m) => `sections/${m[1]}_${m[2]}.png`, 1100, 733, null],
 ];
-const DIRS = ['DayMaster', 'Pairs', 'Energy'];
+const DIRS = ['DayMaster', 'Pairs', 'Energy', 'DesignPass'];
 const only = process.argv[2] || '';
 
 let n = 0; let over = 0;
