@@ -352,7 +352,7 @@ export function WheelArrows({ m, g }) {
 }
 
 // ── the energy sheet ──────────────────────────────────────────────
-export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null, onClose, onRead, onDomain, cover = false }) {
+export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null, strip = null, onClose, onRead, onDomain, cover = false }) {
   if (!row) return null;
   return (
     <div className="mg-sheetwrap" role="dialog" aria-label={row.head}>
@@ -366,7 +366,9 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
         </div>
         {/* the illustration slot: a placeholder on the dev site only, until the
             pair art exists */}
-        {typeof art === 'string'
+        {strip
+          ? <div className="mg-ill mg-strip" style={{ backgroundImage: `url('${strip}')` }} role="img" aria-label={`${row.name}, painted`} />
+          : typeof art === 'string'
           ? <div className={`mg-ill v5-plate e-${row.el}`} style={{ backgroundImage: `url('${art}')` }} role="img" aria-label={`${row.name}, painted`}><ArtTodo path={artTodo} className="on-band" /></div>
           : art ? <div className={`mg-ill e-${row.el}`}><Use id={`el-${row.el}`} /><span>illustration</span></div> : null}
         {row.story ? <p className="mg-story">{row.story}</p> : null}

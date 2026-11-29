@@ -80,6 +80,14 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
       {/* No masthead mark — silk, mountains, and the wordmark speak.
           The Reveal glyph is withheld until §9. */}
 
+      {/* Pre-Beta P1 (owner 2026-11-29): the ten Day Masters, so the first screen shows
+          what a reader is about to find. The plates are the stems' own; nothing is redrawn. */}
+      <div className="welcome-tagline" aria-hidden="true" style={{ position: 'absolute', top: '13%', left: 0, right: 0, zIndex: 5, display: 'grid', gridTemplateColumns: 'repeat(5, 54px)', justifyContent: 'center', gap: '10px 8px', pointerEvents: 'none' }}>
+        {[['jia', 'wood'], ['yi', 'wood'], ['bing', 'fire'], ['ding', 'fire'], ['wu', 'earth'], ['ji', 'earth'], ['geng', 'metal'], ['xin', 'metal'], ['ren', 'water'], ['gui', 'water']].map(([py, el]) => (
+          <img key={py} src={`/concept-arts/stems/proc/${py}-${el}.png`} alt="" style={{ width: 54, height: 54, objectFit: 'contain', mixBlendMode: 'multiply' }} />
+        ))}
+      </div>
+
       {/* Wordmark + tagline — ELEMENTUM sets the mark, single italic line below */}
       <div
         className="welcome-wordmark"

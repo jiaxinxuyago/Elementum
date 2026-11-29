@@ -48,6 +48,7 @@ export function Step1_Year({ onBack, onContinue }) {
     <OnboardingShell
       step={1}
       question="When were you born?"
+      pillar={0}
       subtitle={
         <>
           “The year you arrived reveals what you carry
@@ -90,6 +91,7 @@ export function Step2_Month({ onBack, onContinue }) {
     <OnboardingShell
       step={2}
       question="Which month?"
+      pillar={1}
       subtitle={
         <>
           “Your month is the season your soul
@@ -133,6 +135,7 @@ export function Step3_Day({ onBack, onContinue }) {
     <OnboardingShell
       step={3}
       question="What day?"
+      pillar={2}
       subtitle={
         <>
           “Your day is your core — the essence
@@ -177,6 +180,7 @@ export function Step4_Hour({ onBack, onContinue, onApproximate, onUnknown }) {
     <OnboardingShell
       step={4}
       question="What time?"
+      pillar={3}
       subtitle={
         <>
           “Your hour reveals how you express
@@ -345,6 +349,7 @@ export function Step4A_HourWindow({ onBack, onContinue, onUnknown }) {
       step={4}
       progressValue={4.5 / 7}
       question="Which part of the day?"
+      pillar={3}
       subtitle={
         <>
           “An approximate window still places

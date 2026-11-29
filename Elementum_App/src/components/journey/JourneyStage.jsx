@@ -64,7 +64,7 @@ import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
 import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs } from './MergedViews.jsx';
-import { dmStage, energyHero, useArtSrc } from './inkArt.jsx';
+import { dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
 import { LADDER, STEM_LADDER } from '../../content/ladder.js';
 import { MERGE_V1 } from './mergeFlag.js';
@@ -205,6 +205,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   const dmStem = chart?.dayMaster?.stem;
   const heroPage = useArtSrc(elOpen ? energyHero(elOpen, dmStem) : null, elOpen ? elementArt(elOpen, dmStem) : null);
   const heroSheet = useArtSrc(sheetEl ? energyHero(sheetEl, dmStem) : null, sheetEl ? elementArt(sheetEl, dmStem) : null);
+  // the energy sheet shows the stem's scroll strip for this energy (owner PB-A1 A, 2026-11-29: the strips take the pair paintings' slot)
+  const stripSheet = useArtSrc(sheetEl ? stripArt(dmStem, sheetEl) : null, null);
   const finishRef = useRef(null);
   const [posOpen, setPosOpen] = useState(null);    // element-page position accordion (position id)
   const [elSec, setElSec] = useState(null);        // element section detail ('mech' | 'fn' | 'dom') — fn re-split as the function reading's home (owner re-org 2026-09-02)
@@ -1580,7 +1582,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
           behind an energy page or a domain reading and is there on back */}
       {MERGE_V1 && merged && sheetEl && screen === 'catalogue' && (
         <EnergySheet row={merged.rows[sheetEl]} first={merged.first === sheetEl} Use={Use} DOM={DOM} cover={EJ_LIVE}
-          art={V5_LIVE ? heroSheet.src : IS_DEV_TOOLS} artTodo={heroSheet.painted ? null : energyHero(sheetEl, dmStem)}
+          art={V5_LIVE ? heroSheet.src : IS_DEV_TOOLS} artTodo={heroSheet.painted || stripSheet.painted ? null : energyHero(sheetEl, dmStem)} strip={stripSheet.painted ? stripSheet.src : null}
           onClose={() => setSheetEl(null)}
           onRead={() => goElement(sheetEl)}
           onDomain={depth ? (d) => openDepth('domain', d, 'catalogue') : null} />

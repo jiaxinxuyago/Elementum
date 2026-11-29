@@ -363,6 +363,7 @@ export function OnboardingShell({
   stepLabel,
   progressValue,
   eyebrow,   // overrides the "Step N of Y" counter line (e.g. friend flow: "Their birth · 1 of 5")
+  pillar = null,   // 0-3: which of the four pillars this step fills (Pre-Beta P1); null hides the strip
 }) {
   const progress =
     typeof progressValue === 'number' ? progressValue : step / total;
@@ -451,6 +452,29 @@ export function OnboardingShell({
         >
           {eyebrow != null ? eyebrow : `Step ${displayStep} of ${total}`}
         </div>
+
+        {/* Pre-Beta P1 (owner 2026-11-29): the four pillars, so each birth step shows
+            what it is filling. The day pillar carries the seal ring: it is the one the
+            Day Master is read from. */}
+        {pillar != null ? (
+          <div aria-hidden="true" style={{ display: 'flex', justifyContent: 'center', gap: 10, margin: '16px 0 -4px' }}>
+            {['Year', 'Month', 'Day', 'Hour'].map((name, i) => {
+              const done = i < pillar; const now = i === pillar;
+              return (
+                <span key={name} style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 5, opacity: done || now ? 1 : 0.38, transition: 'opacity 400ms ease' }}>
+                  <span style={{
+                    width: 30, height: 40, borderRadius: 7, boxSizing: 'border-box',
+                    border: `1.5px solid ${now ? BRONZE_DARK : 'rgba(139,115,85,0.45)'}`,
+                    background: done ? 'rgba(139,115,85,0.22)' : now ? 'rgba(250,246,238,0.85)' : 'transparent',
+                    boxShadow: i === 2 ? `0 0 0 3px rgba(163,64,46,${now ? 0.32 : 0.16})` : 'none',
+                    display: 'grid', placeItems: 'center', fontFamily: "'Cormorant Garamond', serif", fontSize: 17, color: INK,
+                  }}>{done ? '\u2713' : ''}</span>
+                  <span style={{ fontFamily: 'Cinzel, Georgia, serif', fontSize: 7.5, letterSpacing: 1.8, textTransform: 'uppercase', color: now ? INK : INK_LIGHT }}>{name}</span>
+                </span>
+              );
+            })}
+          </div>
+        ) : null}
 
         <h1
           style={{

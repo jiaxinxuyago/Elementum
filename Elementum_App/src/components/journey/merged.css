@@ -496,3 +496,8 @@ button.ty-cc{ cursor:pointer; }
 .jny .share-card .sn-inscr .sn-tai{ display:inline-block; margin:0 0 5px; vertical-align:middle; }
 .jny .ej-rungs{ margin-top:12px; display:flex; flex-direction:column; }
 .jny .ej-rungs .dmp-fd:first-child{ margin-top:0; }
+
+/* ── Pre-Beta design pass (owner 2026-11-29) ── */
+/* P3 · the energy sheet shows the stem's scroll strip (PB-A1 A) */
+.jny .mg-ill.mg-strip{ height:190px; border:0; border-radius:14px; background-color:transparent; background-size:cover; background-position:center 44%; mix-blend-mode:multiply;
+  -webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%); mask-image:linear-gradient(to bottom,#000 70%,transparent 100%); }
