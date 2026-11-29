@@ -114,3 +114,10 @@ Six gated stems are also on the cell's `avoid` list. The text uses each one only
     - 丙辰 甲 and 丙丑 甲: X says "不论土之有无多寡也".
     - 辛午 癸: "五月辛金，壬、癸、己、三者皆用" vs "无壬、癸亦可用".
     - 丙子 戊: X says "壬戊酌用".
+
+## The owner's rulings on the doubtful cases (2026-11-29)
+
+R4-1 B, R4-7 B, R4-15 B; A on the other twelve (packet `../r4-doubtful-2026-11-29/`).
+- Case 1: 甲卯 丁 is the second primary need after 庚 (tiaohou table; its gate is removed). The 甲卯 season reading now names Fire.
+- Case 7: 丁亥 and 丁丑 戊 need two 壬 on show: the new code `shown2:壬`.
+- Case 15, the stand-ins: `shown:` takes either of two stems (`shown:癸|壬`) for 甲申 戊, 乙子 戊 and 庚辰 壬 (with `frame:Fire`). 庚午 戊/己 and 戊寅/戊卯 庚 stay as coded.

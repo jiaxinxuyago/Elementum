@@ -1,18 +1,6 @@
 {
   "source": "Owner ruling R4 A (2026-11-14): print a stem only when its condition holds. Built from research/qiongtong-tiaohou.json (not modified). Quotes are verbatim from (A) Wikisource 《穷通宝鉴》 (src 'A', bold markup removed, A's own spelling kept) or from the 原文 lines of (X) 徐乐吾 评注本 on dajiazhao.com pages 6079-6210 (src 'X'); '……' joins separate lines. cells[stem]: a stem from primary/secondary/conditional of that research cell that is used only in a stated situation; every code in `when` must hold (AND). `optional` = print as optional support, never as a need. A stem not in `cells` keeps its research status (primary/secondary = unconditional). `rank` is where the stem sits in the research cell. `alt` (optional) = other AND-sets the text also gives for the same stem; not part of the gate, recorded for review. `research_when` = the research `conditional` entry this converts (all 98 are converted exactly once, in `cells` or `overlaps`). Conventions: shown:/absent: never count the Day Master itself (so absent:壬 for a 壬 Day Master means no other 壬); 比劫透干 is coded dm_strong; 柱多金水 is coded el_strong:Water; a quantity the vocabulary cannot count (two 壬, two 丙) is coded as one shown stem and said in the note. overlaps[stem]: research `conditional` entries for a stem that is already unconditional in primary/secondary of the same cell; they do not gate printing. effect 'first' = when `when` holds the stem moves to the front (or becomes the sole main use); effect 'pattern' = names a special formation the vocabulary cannot code.",
   "cells": {
-    "甲.卯": {
-      "丁": {
-        "rank": "conditional",
-        "when": [
-          "absent:庚"
-        ],
-        "quote": "或无庚金，有丁透，亦属文星，为木火通明之象",
-        "src": "A",
-        "research_when": "无庚金、有丁透：木火通明，伤官生财",
-        "note": "正二月 rule: with no 庚, a shown 丁 gives 木火通明 (伤官生财). Doubtful: the 总之 line '如有丁透，大富大贵之命也' and 徐乐吾本 '先看庚、次取丁' rank 丁 second even when 庚 is present."
-      }
-    },
     "甲.辰": {
       "丁": {
         "rank": "conditional",
@@ -52,7 +40,7 @@
       "戊": {
         "rank": "conditional",
         "when": [
-          "shown:癸"
+          "shown:癸|壬"
         ],
         "alt": [
           [
@@ -62,7 +50,8 @@
         "quote": "若有癸水阻隔，便灭丁火，壬水无碍，且能合丁，但须见戊土，方可制水存火",
         "src": "A",
         "research_when": "见壬癸水时，须戊土制水存火",
-        "note": "戊 is the cure when 癸 shows and blocks 丁. 徐乐吾 reads it for either water stem ('见壬癸，必须戊土为救'), hence the 壬 alternative."
+        "note": "戊 is the cure when 癸 shows and blocks 丁. 徐乐吾 reads it for either water stem ('见壬癸，必须戊土为救'), hence the 壬 alternative.",
+        "owner_ruling": "R4-15 B (owner 2026-11-29): either of the two stems the text names counts."
       }
     },
     "甲.亥": {
@@ -169,7 +158,7 @@
       "戊": {
         "rank": "conditional",
         "when": [
-          "shown:壬"
+          "shown:壬|癸"
         ],
         "alt": [
           [
@@ -182,7 +171,8 @@
         "quote": "或壬癸出干，有戊制，可作能人，即丙在支内，亦是俊秀。若壬透无戊，贫贱之人",
         "src": "A",
         "research_when": "壬癸出干：以戊制之",
-        "note": "戊 only checks shown water and is never the 用神 ('冬月之木，虽取戊制水，不可作用'). Alternatives: 癸 shown, or '或成水局，壬癸两透…得一戊救方可'."
+        "note": "戊 only checks shown water and is never the 用神 ('冬月之木，虽取戊制水，不可作用'). Alternatives: 癸 shown, or '或成水局，壬癸两透…得一戊救方可'.",
+        "owner_ruling": "R4-15 B (owner 2026-11-29): either of the two stems the text names counts."
       }
     },
     "丙.寅": {
@@ -486,11 +476,12 @@
       "戊": {
         "rank": "secondary",
         "when": [
-          "shown:壬"
+          "shown2:壬"
         ],
         "quote": "或时月二壬争合，取戊破之。有戊稍有富贵。无戊常人",
         "src": "A",
-        "note": "三冬: '癸戊权宜酌用'. The text needs two 壬 (month and hour) contending for 丁; the vocabulary cannot count, so one shown 壬 triggers it. Doubtful."
+        "note": "三冬: '癸戊权宜酌用'. The text needs two 壬 (month and hour) contending for 丁; the vocabulary cannot count, so one shown 壬 triggers it. Doubtful.",
+        "owner_ruling": "R4-7 B (owner 2026-11-29): only when two 壬 show, as the text says \"或时月二壬争合，取戊破之\"."
       },
       "癸": {
         "rank": "secondary",
@@ -532,11 +523,12 @@
       "戊": {
         "rank": "secondary",
         "when": [
-          "shown:壬"
+          "shown2:壬"
         ],
         "quote": "或时月二壬争合，取戊破之。有戊稍有富贵。无戊常人",
         "src": "A",
-        "note": "三冬: '癸戊权宜酌用'. The text needs two 壬 (month and hour) contending for 丁; the vocabulary cannot count, so one shown 壬 triggers it. Doubtful."
+        "note": "三冬: '癸戊权宜酌用'. The text needs two 壬 (month and hour) contending for 丁; the vocabulary cannot count, so one shown 壬 triggers it. Doubtful.",
+        "owner_ruling": "R4-7 B (owner 2026-11-29): only when two 壬 show, as the text says \"或时月二壬争合，取戊破之\"."
       },
       "癸": {
         "rank": "secondary",
@@ -862,12 +854,13 @@
         "rank": "conditional",
         "when": [
           "frame:Fire",
-          "shown:丙"
+          "shown:丙|丁"
         ],
         "quote": "有丙丁出干，见壬制之、方吉。无制、残疾之人",
         "src": "A",
         "research_when": "丙丁出干：见壬制之",
-        "note": "In a Fire frame with fire on the stems; a shown 丁 counts the same (丙丁出干). 徐乐吾: '若丙丁出干，更须壬水出干制之方吉'."
+        "note": "In a Fire frame with fire on the stems; a shown 丁 counts the same (丙丁出干). 徐乐吾: '若丙丁出干，更须壬水出干制之方吉'.",
+        "owner_ruling": "R4-15 B (owner 2026-11-29): either of the two stems the text names counts."
       }
     },
     "庚.巳": {

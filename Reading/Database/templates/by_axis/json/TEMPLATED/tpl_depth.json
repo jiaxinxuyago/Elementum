@@ -164,7 +164,7 @@
       "SEASON jia.chen · reading": "Your growth has spent most of its push by late spring, when you were born, and your ground turns heavy as Earth takes over. You need Metal first to carve you into something useful, then a river's Water to refill what spring used up. You stand tall again once blade and river both reach you.",
       "SEASON jia.chou · reading": "You begin in winter's last month, the coldest stretch of your year, with your Wood frozen and no sign of growth. You need Metal first to split you open and then Fire to catch in the opened grain, and Fire is the one you must have. You shine in the deep cold the moment that flame takes hold.",
       "SEASON jia.hai · reading": "You arrived in early winter, a tree in ground soaked with cold water and at risk of floating loose from your roots. You need Metal and Fire together, the blade to shape you and the flame to warm the blade, with Earth to bank the rising water. You stand firm through the first cold once the flood is held back.",
-      "SEASON jia.mao · reading": "Your birth month is mid-spring, when your Wood is strongest and you grow like a tree too fast to hold its shape. You need Metal before anything else, a blade that prunes you into form, with Earth behind it to keep it supplied. You do your finest work under a firm hand, and too much rain dulls that edge.",
+      "SEASON jia.mao · reading": "Your birth month is mid-spring, when your Wood is strongest and you grow like a tree too fast to hold its shape. You need Metal first to prune you into form and Fire next to show what you grow, with Earth behind both. You do your finest work under a firm hand, and heavy rain dulls that edge.",
       "SEASON jia.shen · reading": "You start life in early autumn, when Metal rules the month and timber is cut. You need Fire above all, a flame that works the blade into a tool, and you still need that Metal to shape you. Rain puts out your flame, and you turn the cutting season into craft while your fire stays lit.",
       "SEASON jia.si · reading": "Your birth falls in early summer, when the sun takes charge and your sap starts to drain. The month turns to Water first, a rain that cools you, and to Fire second as a small flame that lets your growth be seen. You stay green through the long days when rain reaches you first.",
       "SEASON jia.wei · reading": "Late summer works on you quietly, the first cool hidden inside the heaviest heat. This season leans on Fire first to keep you warm and bright, then on Metal to give you edges, and takes rain only if it comes. You do well at summer's close when a small flame keeps burning beside you.",
@@ -784,6 +784,9 @@
         "units.GOD qisha · year_domain.Career": "You hold up better than anyone expects this year, when a demanding task or a rival with standing tests your work.",
         "units.SEASON ding.xu · reading": "You started out in late autumn, your flame surrounded by dry Earth that drinks your warmth and gives little back. You need Wood to keep you lit, and wherever there is Wood you want Metal close by to split it. You turn sharp and articulate this month, and do your finest work once the fuel is cut and ready.",
         "units.TEMPLATED tpl_depth · rescue.wealth": "Money protects it, a steady income or a shared venture, and you meet it in {when}."
+      },
+      "retired_2026-11-29_r4": {
+        "units.SEASON jia.mao · reading": "Your birth month is mid-spring, when your Wood is strongest and you grow like a tree too fast to hold its shape. You need Metal before anything else, a blade that prunes you into form, with Earth behind it to keep it supplied. You do your finest work under a firm hand, and too much rain dulls that edge."
       }
     }
   },
@@ -3146,6 +3149,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-043 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The rescue line agrees with its decade (with BB-37: years, not decades)."
+    },
+    {
+      "field": "units.SEASON jia.mao · reading",
+      "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/r4-doubtful-2026-11-29/",
+      "date": "2026-11-29",
+      "ruling": "owner R4-1 B (2026-11-29): 丁 (Fire) is the second need after 庚 (Metal), so the reading names it"
     }
   ]
 }

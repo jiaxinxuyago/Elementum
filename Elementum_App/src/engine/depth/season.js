@@ -39,7 +39,10 @@ function holds(code, chart, hourUnknown) {
     case 'dm_strong': return /strong/.test(chart.dayMaster?.strength || '');
     case 'dm_weak': return /weak/.test(chart.dayMaster?.strength || '');
     case 'frame': return branchBonds(chart, { hourUnknown }).some((b) => (b.type === '三合' || b.type === '半合') && String(b.en).includes(v));
-    case 'shown': return stateOf(chart, v, hourUnknown) === 'shown';
+    // R4-15 B (owner 2026-11-29): "shown:癸|壬", where the text names two stems either one counts
+    case 'shown': return v.split('|').some((x) => stateOf(chart, x, hourUnknown) === 'shown');
+    // R4-7 B (owner 2026-11-29): "shown2:壬", the stem on show at least twice (二壬争合); the Day Master never counts
+    case 'shown2': return GATES.filter((g) => g !== 'day' && !(hourUnknown && g === 'hour') && chart.pillars[g]?.stem === v).length >= 2;
     case 'absent': return stateOf(chart, v, hourUnknown) === 'absent';
     case 'half': {
       const day = chart.meta?.birthDate; const p = day ? periodOf('month', day) : null; if (!p?.end) return false;

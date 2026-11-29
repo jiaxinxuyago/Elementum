@@ -33,7 +33,8 @@
       },
       "卯": {
         "primary": [
-          "庚"
+          "庚",
+          "丁"
         ],
         "secondary": [
           "戊",
@@ -45,13 +46,9 @@
         "quote": "二月甲木，庚金得所，名阳刃驾杀，可云小贵，异途显达，或主武职，但要财资之。……若见癸水，困了才杀，主为光棍……总之正二月甲木，有庚戊者上命。如有丁透，大富大贵之命也。",
         "disagreement": "[substantive] 徐乐吾本 (造化元钥评注) adds '正二月甲木一例，木乘旺气，无金必殃，先看庚、次取丁' (庚 then 丁); summary table lists 庚丙丁戊己 (专用庚金，以戊己滋杀为佐，无庚用丙丁泄秀). Wikisource/古文岛 only give 庚 + 财 (戊己) support, with 丁 as the alternative when 庚 is absent; 丙 is not named for 二月.",
         "month": "二月",
-        "conditional": [
-          {
-            "stem": "丁",
-            "when": "无庚金、有丁透：木火通明，伤官生财"
-          }
-        ],
-        "summary_table": "庚丙丁戊己"
+        "conditional": [],
+        "summary_table": "庚丙丁戊己",
+        "owner_ruling": "R4-1 B (owner 2026-11-29): 丁 is the second need after 庚, as X reads \"先看庚、次取丁\" and the base text's closing line \"如有丁透，大富大贵之命也\"; no longer gated on 庚 being absent."
       },
       "辰": {
         "primary": [
