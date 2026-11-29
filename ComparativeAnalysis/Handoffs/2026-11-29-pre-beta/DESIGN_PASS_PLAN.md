@@ -8,7 +8,8 @@
 
 - 37 screens captured from main (commit 5c96e97) on the golden chart (1995-04-29 18:00, the Blade, Overfueled) at 390×844: every route in `App.jsx` and every reading screen behind Your reading. No page errors.
 - Each section was scored from those screens by one reviewer (this session). The scores are a first reading, on one chart, of what a new reader meets first. They are not a user test. A section scored here must be rescored after its pass, on the golden chart, chart B and the Balanced chart, at both heights (Gate 2 item 6).
-- Not captured: the Domain page for one domain (the dev door opened a blank screen for `domain career`; to check whether the door or the page is at fault), the paid states behind Seeker and Advisor, and the 390×667 height. These are the first three items of the pass.
+- The single Domain page was blank in the first capture because the dev door wants the capitalised word (`domain Career`); the page itself is fine and was captured afterwards (no page errors). It leads with a clear line about the reader and a four-chapter timeline, then two tabs locked to Advisor and two seats locked to Seeker; it has no painting.
+- Not captured: the paid states behind Seeker and Advisor, and the 390×667 height. These are the first two items of the pass.
 
 ## 1 · Inventory and scores
 
