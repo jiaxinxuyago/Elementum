@@ -27,7 +27,7 @@
 | **The Artisan at the Month Gate** | 食神在月干 | The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best. |
 | **The Artisan inside the Month Gate** | 食神在月支 | You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them. |
 | **The Artisan inside the Day Gate** | 食神在日支 | You are built for a warm table and a gentle partner. Marriage feeds you, literally and otherwise, so put your best effort into the home you two keep. |
-| **The Artisan at the Hour Gate** | 食神在时干 | What you make late in life may outshine everything before it. Children and students take after your gifts, and your last chapters read sweeter than your first. |
+| **The Artisan at the Hour Gate** | 食神在时干 | What you make late in life outshines much of what came before it. Children and students take after your gifts, and your later chapters read sweeter than your first. |
 | **The Artisan inside the Hour Gate** | 食神在时支 | Your ease deepens with age, and your later years stand on comfort earned, kept and shared. Keep a warm table and steady sleep, and company stays with you. |
 | **The Virtuoso at the Year Gate** | 伤官在年干 | You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage. |
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience. |
@@ -69,7 +69,7 @@
 | **The Alchemist at the Month Gate** | 偏印在月干 | You come across at work as the specialist with an odd angle, the one who reads between the lines. Build your career inside your niche instead of climbing a ladder. |
 | **The Alchemist inside the Month Gate** | 偏印在月支 | You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not. |
 | **The Alchemist inside the Day Gate** | 偏印在日支 | You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door. |
-| **The Alchemist at the Hour Gate** | 偏印在时干 | Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them. |
+| **The Alchemist at the Hour Gate** | 偏印在时干 | Late life sharpens your insight instead of dulling it. You mentor the strange and gifted, and your best ideas arrive later than anyone expects them. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |
 | **The Sage at the Year Gate** | 正印在年干 | You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time. |
 | **The Sage inside the Year Gate** | 正印在年支 | You carry real nurture from your first years, a mother’s warmth that took. You trust people by default, and protectors you did not ask for keep turning up. |

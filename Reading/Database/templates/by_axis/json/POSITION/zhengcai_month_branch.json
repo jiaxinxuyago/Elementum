@@ -43,7 +43,7 @@
         "headline": "Your savings grow quietly, year after year.",
         "recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. Your caution keeps you safe, and a good year feels to you like relief more than joy.",
         "lived": "Even in lean months you have put money aside since your late teens, and your savings have grown more than people expected. You have turned down exciting offers that asked too much risk, and none of those refusals has cost you a night of sleep.",
-        "lived_past": "You put money aside even in the lean months of your twenties and early thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
+        "lived_past": "You put money aside even in the lean months from your late teens to your mid-thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
       }
     },
     "__ore": {
@@ -78,7 +78,8 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_climb.Career.recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you.",
-        "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs."
+        "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs.",
+        "domain_climb.Wealth.lived_past": "You put money aside even in the lean months of your twenties and early thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
       }
     }
   },
@@ -245,6 +246,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-077 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"It\" has no clear antecedent (the prime, the ground, the assets)."
+    },
+    {
+      "field": "domain_climb.Wealth.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

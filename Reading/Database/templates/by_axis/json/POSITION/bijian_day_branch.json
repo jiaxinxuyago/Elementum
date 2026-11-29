@@ -38,14 +38,14 @@
         "recognition": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself.",
         "lived": "Your longest relationships so far have been with people who needed no rescuing, and the partners who leaned on you faded within a season. What you have built from them is a way of loving side by side, with neither of you walking behind.",
         "ahead": "From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you already stand on your own feet.",
-        "lived_past": "In your late thirties and forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind."
+        "lived_past": "From your mid-thirties to your late forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind."
       },
       "Social": {
         "headline": "Your friends are few, level and loyal.",
         "recognition": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
         "lived": "Your closest friendships so far have been between equals, people who never needed you to rescue them. You have kept every friendship level, with nothing owed in either direction.",
         "ahead": "From your mid-thirties your circle narrows to a few people who meet you and a partner as equals and run lives of their own. By your forties you see fewer people than ever and trust each of them more.",
-        "lived_past": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction."
+        "lived_past": "From your mid-thirties to your late forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction."
       }
     },
     "__ore": {
@@ -84,8 +84,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_climb.Love.ahead": "From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you know you can stand on your own feet.",
-        "domain_climb.Social.lived_past": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship level, with nothing owed in either direction.",
-        "domain_climb.Social.recognition": "Your closest friends are the few you would let into your home, people who stand level with you. Because an equal footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and can say why each person in it is there."
+        "domain_climb.Social.lived_past": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction.",
+        "domain_climb.Social.recognition": "Your closest friends are the few you would let into your home, people who stand level with you. Because an equal footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and can say why each person in it is there.",
+        "domain_climb.Love.lived_past": "In your late thirties and forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind."
       }
     }
   },
@@ -272,6 +273,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DE-030 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The unit closes on a capacity statement, and \"level\" repeats the headline."
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "domain_climb.Social.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

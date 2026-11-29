@@ -29,7 +29,7 @@
       "Growth": "In each stage of your life you grow through the unusual door, whether an odd mentor, a sideways opportunity or a path few people recommended. Keep walking through those doors. The conventional ones were open to you all along, but empty for someone built like you."
     },
     "life_chapter": null,
-    "relations": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honor it by giving care in your own strange way too.",
+    "relations": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honour it by giving care in your own strange way too.",
     "turn_catalyst": "If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment.",
     "turn_friction": "If you lean on this side too hard, you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week.",
     "shadow_line": "At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you.",
@@ -89,7 +89,8 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_climb.Mind.lived": "Whatever you were given to read when you were small, you read past it into subjects nobody around you shared. By your teens you knew more about a few odd things than most adults did, mentioning it only to the one or two people who asked.",
-        "domain_readings.Family": "You were nurtured in roundabout ways, through books, silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too."
+        "domain_readings.Family": "You were nurtured in roundabout ways, through books, silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
+        "relations": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honor it by giving care in your own strange way too."
       }
     }
   },
@@ -283,6 +284,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-091 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
     }
   ]
 }

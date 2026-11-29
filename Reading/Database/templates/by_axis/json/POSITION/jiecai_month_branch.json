@@ -45,7 +45,7 @@
         "headline": "You earn hardest when someone is racing you.",
         "recognition": "You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, and a win is when you feel it most.",
         "lived": "Your income since your late teens has moved with your circle, climbing in the years your friends climbed and dipping when they did. You have spent most wins keeping pace with them, which has kept your place in the race secure and your reserve thin.",
-        "lived_past": "In your twenties and early thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin."
+        "lived_past": "From your late teens to your mid-thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin."
       },
       "Social": {
         "headline": "Work and friendship are one circle for you.",
@@ -88,6 +88,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter runs on wagers: the prime decades keep offering stakes, and your instinct to take them is usually right and occasionally expensive. Expect surges, droughts, and a net curve that rewards the brave-with-bookkeeping. The era’s best bet is backing yourself, properly papered."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Wealth.lived_past": "In your twenties and early thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin."
       }
     }
   },
@@ -280,6 +283,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Wealth.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

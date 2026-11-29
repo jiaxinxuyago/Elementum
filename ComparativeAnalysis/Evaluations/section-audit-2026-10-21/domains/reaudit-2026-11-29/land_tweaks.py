@@ -11,7 +11,7 @@ ST = ROOT + 'Reading/Database/templates/by_axis/json/'
 JS = ROOT + 'Elementum_App/src/content/positions.js'
 ORE = 'retired_2026-11-29_reaudit'
 dry = '--dry' in sys.argv
-C = json.load(open(HERE + 'tweaks.json', encoding='utf8'))
+C = json.load(open(HERE + (sys.argv[sys.argv.index('--in') + 1] if '--in' in sys.argv else 'tweaks.json'), encoding='utf8'))
 files = {}; js = open(JS, encoding='utf8').read(); n = jsn = 0
 def load(f): return files.setdefault(f, json.load(open(ST + f, encoding='utf8')))
 curl = lambda t: re.sub(r"(s)'(\s|[.,!?]|$)", r'\1’\2', re.sub(r"(\w)'(\w)", r'\1’\2', t))

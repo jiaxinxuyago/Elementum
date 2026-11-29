@@ -25,7 +25,7 @@
     "teaser": "You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows.",
     "domain_readings": {
       "Family": "Your family in later life includes the minds you shaped, so apprentices become kin and kin become your students. You keep a home where a shut door is respected, and these ties stay quiet and lasting. Come out for meals, because your family knows you by your returns, and those returns are what they keep.",
-      "Mind": "Your later years center on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive.",
+      "Mind": "Your later years centre on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive.",
       "Growth": "Your growth in later years works like a still, boiling down what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that reduction, because what stays at the bottom of the still is what you leave to others."
     },
     "life_chapter": null,
@@ -105,7 +105,8 @@
         "life_chapter": "Your late chapter deepens in place: the last decades live in the inner library, distilling a lifetime’s strange learning into essence. Expect old age to suit you better than youth did. Become the family’s deep well, and let them draw from it."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_climb.Growth.ahead": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out."
+        "domain_climb.Growth.ahead": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out.",
+        "domain_readings.Mind": "Your later years center on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive."
       }
     }
   },
@@ -340,6 +341,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DD-30 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A forward beat drops into the simple past."
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
     }
   ]
 }

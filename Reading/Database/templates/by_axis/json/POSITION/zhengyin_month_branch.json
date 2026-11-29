@@ -45,7 +45,7 @@
         "headline": "Your career rises on what you have studied.",
         "recognition": "You are trusted at work because you know your subject properly, and people check their facts with you. Because depth matters more to you than visibility, you leave the self-promotion to others, and promotion reaches you later than your knowledge has earned it. Your standing grows slowly and holds when louder careers fall away.",
         "lived": "Your progress at work since your late teens has come through what you studied, with each course you finished carrying you a step further. You have proved right every mentor who believed in you before you felt ready.",
-        "lived_past": "Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready."
+        "lived_past": "Your progress at work from your late teens to your mid-thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready."
       },
       "Growth": {
         "headline": "Your growth waits on a readiness you already have.",
@@ -95,7 +95,7 @@
         "teaser": "In your prime learning lifts you, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well.",
         "domain_readings.Growth": "You face a gentle risk as you grow, because shelter can turn into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence.",
         "domain_climb.Career.lived": "Your progress at work since your late teens has come through what you studied, with each qualification carrying you a step further. You have proved right every mentor who put your name forward before you felt ready.",
-        "domain_climb.Career.lived_past": "Your progress at work in your twenties and early thirties came through what you studied, with each qualification carrying you a step further. You proved right every mentor who put your name forward before you felt ready."
+        "domain_climb.Career.lived_past": "Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready."
       }
     }
   },
@@ -320,6 +320,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-026 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Sage at the stem says \"quietly put your name forward\" and \"collected qualifications\", so both phrases print twice on D085. \"Trusted\" would clash with the Sage recognition, so the fix avoids it."
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

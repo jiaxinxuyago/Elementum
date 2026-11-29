@@ -38,7 +38,7 @@
         "recognition": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
         "lived": "The people you have loved so far have fallen into two kinds, those who let your private hours be and those who took your silences personally. You have stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance.",
         "ahead": "From your mid-thirties you build a love that counts your private hours as part of it, not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
-        "lived_past": "In your late thirties and forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
+        "lived_past": "From your mid-thirties to your late forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
       },
       "Mind": {
         "headline": "You think alone and speak once you are sure.",
@@ -82,7 +82,8 @@
         "life_chapter": "Your home chapter keeps a shut door and a shared one: the adult decades build a household with solitude in the floor plan. Expect love that deepens through respected space. The marriage that lasts will know when to knock, and you will love it for knocking."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_climb.Mind.lived_past": "In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow."
+        "domain_climb.Mind.lived_past": "In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow.",
+        "domain_climb.Love.lived_past": "In your late thirties and forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
       }
     }
   },
@@ -250,6 +251,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DD-22 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Same span slip. With the fix, \"From those hours\" would repeat the opener."
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

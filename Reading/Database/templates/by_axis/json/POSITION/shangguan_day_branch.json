@@ -27,7 +27,7 @@
       "Mind": "You keep your mind lit at close range, and your partner gets your best material along with your roughest drafts. For you, closeness means thinking aloud with someone who is unafraid. Protect the play in it. Once you treat home as one more place to win, your brilliance starts to cost you."
     },
     "life_chapter": null,
-    "relations": "You married a sparring partner, someone quick, hard to intimidate and secretly your favorite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage.",
+    "relations": "You married a sparring partner, someone quick, hard to intimidate and secretly your favourite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage.",
     "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner has first claim on it.",
     "turn_friction": "Once your wit takes over at home, you cross-examine your partner every night. Call off the questioning, because your affection needs no proof.",
     "shadow_line": "When your critical eye takes over, you start reviewing the person you love and turn your home into a stage with one harsh critic.",
@@ -38,7 +38,7 @@
         "recognition": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half.",
         "lived": "The partners you have chosen so far were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You have come out of them knowing which of your true words a partner can take.",
         "ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to spare a partner.",
-        "lived_past": "In your late thirties and forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take."
+        "lived_past": "From your mid-thirties to your late forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take."
       },
       "Mind": {
         "headline": "Your mind is sharpest in conversation with someone close.",
@@ -83,7 +83,9 @@
       "retired_2026-11-29_reaudit": {
         "domain_climb.Love.ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to keep for everyone else.",
         "domain_climb.Mind.lived_past": "In your late thirties and forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group.",
-        "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim."
+        "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim.",
+        "domain_climb.Love.lived_past": "In your late thirties and forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take.",
+        "relations": "You married a sparring partner, someone quick, hard to intimidate and secretly your favorite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage."
       }
     }
   },
@@ -271,6 +273,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-78 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Past tense for a claim that holds now."
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
     }
   ]
 }

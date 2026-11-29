@@ -40,14 +40,14 @@
         "recognition": "You fall for steadiness, the partner who turns up on time and stays calm when you are not. Because being looked after is how you know you are loved, you relax completely with the right person, and you take their care as a given. You are slow to notice how much they carry, and slower to thank them.",
         "lived": "The partners who have mattered most to you so far were the ones who looked after you, practically and without fuss. You have handed whole parts of your life to their care, and found afterwards that you had forgotten how to run them yourself.",
         "ahead": "From your mid-thirties love turns into care that runs both ways, and you learn to give back the patience you once took for granted. You notice what a partner carries for you and take some of the weight yourself.",
-        "lived_past": "In your late thirties and forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself."
+        "lived_past": "From your mid-thirties to your late forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself."
       },
       "Family": {
         "headline": "Your home shelters everyone who walks into it.",
         "recognition": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
         "lived": "Your home so far has been the calm house in your family, where people come to be looked after when things go wrong elsewhere. You have kept its peace with steady care and with the things you chose not to say.",
         "ahead": "From your mid-thirties the shelter you give starts to work both ways, and a partner looks after you as closely as you look after them. You hold the household together in these years, and you speak up more than you used to.",
-        "lived_past": "From your mid-thirties through your forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
+        "lived_past": "From your mid-thirties to your late forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
       },
       "Health": {
         "headline": "Being looked after keeps you strong.",
@@ -96,7 +96,8 @@
         "life_chapter": "Your home chapter is the sheltered one: the adult decades build a marriage that tends, a house that heals, safety as the family business. Expect love to steady everything it touches in these years. Receive it without auditing. That is your era’s single assignment."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_climb.Family.lived_past": "In your late thirties and forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
+        "domain_climb.Family.lived_past": "From your mid-thirties through your forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say.",
+        "domain_climb.Love.lived_past": "In your late thirties and forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself."
       }
     }
   },
@@ -313,6 +314,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DA-41 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Home Chapter opens at 35, as its label and the same seats' ahead beats say."
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "domain_climb.Family.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

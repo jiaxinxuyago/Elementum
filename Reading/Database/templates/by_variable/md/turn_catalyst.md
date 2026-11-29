@@ -16,7 +16,7 @@
 | **The Twin at the Hour Gate** | 比肩在时干 | You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed now, because starting pays at any age. |
 | **The Twin inside the Hour Gate** | 比肩在时支 | You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late. |
 | **The Rival at the Year Gate** | 劫财在年干 | When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use. |
-| **The Rival inside the Year Gate** | 劫财在年支 | You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty. |
+| **The Rival inside the Year Gate** | 劫财在年支 | You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favour this season, since they owe you plenty. |
 | **The Rival at the Month Gate** | 劫财在月干 | You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you. |
 | **The Rival inside the Month Gate** | 劫财在月支 | When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive. |
 | **The Rival inside the Day Gate** | 劫财在日支 | When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week. |

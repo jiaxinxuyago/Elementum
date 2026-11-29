@@ -41,7 +41,7 @@
 | `domain_climb.Health.headline` | Your body carries the cost of your pace. |
 | `domain_climb.Health.recognition` | You run on adrenaline through long weeks and notice the tiredness only when the pressure lifts. Because effort is where you feel most like yourself, you push through poor sleep as if it were part of the job. Your energy runs deep, though you spend it faster than you replace it. |
 | `domain_climb.Health.lived` | Since your late teens your body has kept pace with demands that stopped most people around you. Your hardest seasons have ended with you worn out for weeks, and each one has taught you to stop a little sooner. |
-| `domain_climb.Health.lived_past` | In your twenties and early thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner. |
+| `domain_climb.Health.lived_past` | From your late teens to your mid-thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -64,3 +64,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the arena stands empty: capacity for pressure, calendar of ease. Enter one worthy fight this year. Boredom is your only real burnout. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the pressure has no off-season: every quarter a campaign. Declare an armistice month and hold it. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter runs under chosen pressure: the prime decades seek out the hard arenas and are built by them. Expect power to arrive through what you survived on purpose. The era’s only real enemy is the maintenance you skip. Skip none of it. |
+| `retired_2026-11-29_reaudit.domain_climb.Health.lived_past` | In your twenties and early thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner. |

@@ -37,7 +37,7 @@
         "headline": "You build a career by spotting openings first.",
         "recognition": "You are drawn to work where timing matters, buying and selling or finding things before others notice them. Because you read change early, a job where nothing moves bores you, and you leave it sooner than you planned. In any role you end up as the person who sees what is coming next.",
         "lived": "Since your late teens your best jobs have been the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you have widened your range of contacts, until a chance reaches you before anyone announces it.",
-        "lived_past": "In your twenties and early thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them."
+        "lived_past": "From your late teens to your mid-thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them."
       },
       "Wealth": {
         "headline": "Your money comes in strong seasons and quiet ones.",
@@ -74,6 +74,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter reads the weather: the prime decades reward your feel for movement, in markets, in crowds, in moments. Expect income shaped like seasons and instincts that improve with use. The era’s fortune goes to the harvester you choose to become at every peak."
+      },
+      "retired_2026-11-29_reaudit": {
+        "domain_climb.Career.lived_past": "In your twenties and early thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them."
       }
     }
   },
@@ -224,6 +227,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

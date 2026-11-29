@@ -26,7 +26,7 @@
     "domain_readings": {
       "Career": "At work people know you for catching the tip, the timing and the door others walked past. You earn what your instinct is worth in deals, scouting or connecting people, any work where you chase a lead. A still, salaried job dulls you, so keep at least one pursuit going on the side.",
       "Wealth": "Your money comes in through windfalls and good timing and goes out through generosity and drift. Both flows are real, but you hold the valve on only one of them, the money going out. Put each windfall into something boring before you celebrate. Your instinct finds the money, and your discipline keeps enough to go after the next one.",
-      "Social": "Your network is one of your real assets, with contacts in every corner, favors moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you."
+      "Social": "Your network is one of your real assets, with contacts in every corner, favours moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you."
     },
     "life_chapter": null,
     "relations": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. Keep the warm friendships and the useful ones in separate columns, because both are real and mixing them up costs you both.",
@@ -88,7 +88,8 @@
         "life_chapter": "Your rising chapter hunts: the prime decades run on openings spotted and seized, money in surges, reputation as the one who knows first. Expect timing to be your edge and drift to be your tax. Harvest discipline turns this era’s stories into this era’s estate."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_climb.Social.lived": "Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life."
+        "domain_climb.Social.lived": "Many of your friendships since your late teens began far from home, over a deal or a trip or a shared plan. You have kept a friend in each of the worlds you passed through, and a few of them have become close for life.",
+        "domain_readings.Social": "Your network is one of your real assets, with contacts in every corner, favors moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you."
       }
     }
   },
@@ -282,6 +283,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DE-018 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"since\" needs the present perfect, which the second sentence already uses."
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
     }
   ]
 }

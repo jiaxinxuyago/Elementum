@@ -38,14 +38,14 @@
         "recognition": "You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. Your kind of partner has the nerve to stand beside you when it counts.",
         "lived": "Your relationships so far have been tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you have learned to tell a bond that bends under pressure from one that breaks.",
         "ahead": "Love asks more of you from your mid-thirties, a shared load and the pressure of carrying it well. You come through these years closer to a partner when the two of you turn your strength to the same hard task.",
-        "lived_past": "In your late thirties and forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke."
+        "lived_past": "From your mid-thirties to your late forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke."
       },
       "Health": {
         "headline": "Your body grows strong under hard tests.",
         "recognition": "You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over.",
         "lived": "Your strongest stretches so far have been the hard ones, when home and work both tested you and you held up on nerve and short sleep. You have come out of each test tougher and with a clear sense of how much you can carry.",
         "ahead": "From your mid-thirties a partner who pushes as hard as you do keeps you fit, and a house full of fights wears you out. You are at your strongest in these years whenever the two of you pull in the same direction.",
-        "lived_past": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry."
+        "lived_past": "From your mid-thirties to your late forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry."
       }
     },
     "__ore": {
@@ -82,7 +82,8 @@
         "life_chapter": "Your home chapter has weather: the adult decades build a household with force in it, passion, campaigns, renovation in every sense. Expect a marriage that could run a company. The era’s discipline is keeping the war outside the walls, and it is learnable."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_climb.Health.lived_past": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on nerve and short sleep. You came out of each test tougher and with a clear sense of how much you could carry."
+        "domain_climb.Health.lived_past": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry.",
+        "domain_climb.Love.lived_past": "In your late thirties and forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke."
       }
     }
   },
@@ -255,6 +256,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-035 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Nerve\" repeats the General decade below it (\"You pushed through on nerve\"), and the close uses the DC-003 frame."
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "domain_climb.Health.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

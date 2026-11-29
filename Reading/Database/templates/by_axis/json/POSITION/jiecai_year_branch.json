@@ -28,7 +28,7 @@
     },
     "life_chapter": null,
     "relations": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing.",
-    "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty.",
+    "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favour this season, since they owe you plenty.",
     "turn_friction": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly.",
     "shadow_line": "You grow resentful when you give too much, keeping receipts for each gift and reading them aloud.",
     "health_line": "You spend your reserves on people, and family seasons drain you further than you notice. Plan some time alone to recover after each gathering.",
@@ -73,6 +73,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter blurred mine and yours: a household of pooled resources and open hands, where sharing was survival and boundaries were rude. It made you brave about money and loose about ownership. Expect both to echo lifelong. Keep the bravery. Upgrade the paperwork."
+      },
+      "retired_2026-11-29_reaudit": {
+        "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty."
       }
     }
   },
@@ -216,6 +219,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
     }
   ]
 }

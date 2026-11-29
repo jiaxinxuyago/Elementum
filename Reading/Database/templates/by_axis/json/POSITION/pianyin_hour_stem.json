@@ -22,7 +22,7 @@
     ],
     "defline": "The Alchemist stands at your Hour Gate, in plain view: in later life people come to you for what few others know.",
     "reading": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
-    "teaser": "Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them.",
+    "teaser": "Late life sharpens your insight instead of dulling it. You mentor the strange and gifted, and your best ideas arrive later than anyone expects them.",
     "domain_readings": {
       "Mind": "Age makes your insight sharper rather than duller, and your mind grows stranger and more precise together. Your best ideas arrive later than people expect. Put your mind to work every day, because a mind like yours is a library, and libraries exist to lend.",
       "Growth": "As you get older you grow toward the arcane, studying deeper, gathering rarer knowledge and mastering subjects few people pursue. Your appetite for what others overlook serves you best in these later decades. Publish your method in any form, because what you refined alone deserves witnesses in the end.",
@@ -110,7 +110,8 @@
         "life_chapter": "Your late chapter is the sage’s study: insight compounding past every retirement, the strange knowledge finally fully priced. Expect your last decades to be your most consulted. Lend the library generously. Wisdom unread is just weight."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_climb.Mind.ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
+        "domain_climb.Mind.ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words.",
+        "teaser": "Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them."
       }
     }
   },
@@ -358,6 +359,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DD-26 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The intended phrase is \"keep your mind sharp\"."
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-047 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Cross-reader fix (consistency or fit)."
     }
   ]
 }

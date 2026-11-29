@@ -27,7 +27,7 @@
       "Social": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn to tell the two apart, because the crowd just watches when trouble comes."
     },
     "life_chapter": null,
-    "relations": "Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.",
+    "relations": "An uncle or aunt set the weather at home with their daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.",
     "turn_catalyst": "When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use.",
     "turn_friction": "When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch.",
     "shadow_line": "You start performing your daring when it goes too far, taking risks for the audience and paying for them alone.",
@@ -80,7 +80,8 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_readings.Social": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes.",
-        "health_line": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp."
+        "health_line": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp.",
+        "relations": "Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."
       }
     }
   },
@@ -248,6 +249,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-057 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Weeks of crashing\" reads as illness, not wellness."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-046 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Cross-reader fix (consistency or fit)."
     }
   ]
 }

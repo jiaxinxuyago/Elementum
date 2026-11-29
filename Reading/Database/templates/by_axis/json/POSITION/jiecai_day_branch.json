@@ -38,14 +38,14 @@
         "recognition": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
         "lived": "Each relationship of yours so far has pooled what you both had and turned into a race over who put in more. Your eye for an uneven split has sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
         "ahead": "Your mid-thirties turn love into a team of two, with money and plans divided fairly and every win counted as joint. In these years you stop racing a partner and start racing beside one.",
-        "lived_past": "In your late thirties and forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got."
+        "lived_past": "From your mid-thirties to your late forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got."
       },
       "Wealth": {
         "headline": "Your money at home is shared, and contested.",
         "recognition": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
         "lived": "Each home you have shared so far has run a quiet contest over money, over who earned more and who spent it faster. Your money has swung between generous seasons and tight ones, because you won those contests by giving more than your share.",
         "ahead": "From your mid-thirties money and love run together in your household, and you and a partner race each other to bring more in. You earn well from the contest, and the quarrels ease once the two of you agree on the split.",
-        "lived_past": "In your late thirties and forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
+        "lived_past": "From your mid-thirties to your late forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
       }
     },
     "__ore": {
@@ -83,7 +83,9 @@
         "life_chapter": "Your home chapter is a lively one: the adult decades build a household with weather in it, passion, debate, shared bets, real warmth. Expect the era to test ownership more than affection. The couples version of you thrives on declared terms and honest fire. Arrange both."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_readings.Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
+        "domain_readings.Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money.",
+        "domain_climb.Love.lived_past": "In your late thirties and forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
+        "domain_climb.Wealth.lived_past": "In your late thirties and forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
       }
     }
   },
@@ -258,6 +260,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-70 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A pain word."
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "domain_climb.Wealth.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
     }
   ]
 }

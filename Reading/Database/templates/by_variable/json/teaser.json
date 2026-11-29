@@ -121,7 +121,7 @@
         "id": "shishen_hour_stem",
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
-        "value": "What you make late in life may outshine everything before it. Children and students take after your gifts, and your last chapters read sweeter than your first."
+        "value": "What you make late in life outshines much of what came before it. Children and students take after your gifts, and your later chapters read sweeter than your first."
       },
       {
         "id": "shishen_hour_branch",
@@ -373,7 +373,7 @@
         "id": "pianyin_hour_stem",
         "key": "偏印在时干",
         "canonical_name": "The Alchemist at the Hour Gate",
-        "value": "Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them."
+        "value": "Late life sharpens your insight instead of dulling it. You mentor the strange and gifted, and your best ideas arrive later than anyone expects them."
       },
       {
         "id": "pianyin_hour_branch",

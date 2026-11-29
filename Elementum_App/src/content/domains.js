@@ -9,14 +9,14 @@ export const DOMAINS_CONTENT = {
      "recognition": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself.",
      "lived": "Your longest relationships so far have been with people who needed no rescuing, and the partners who leaned on you faded within a season. What you have built from them is a way of loving side by side, with neither of you walking behind.",
      "ahead": "From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you already stand on your own feet.",
-     "lived_past": "In your late thirties and forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind."
+     "lived_past": "From your mid-thirties to your late forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind."
     },
     "Social": {
      "headline": "Your friends are few, level and loyal.",
      "recognition": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
      "lived": "Your closest friendships so far have been between equals, people who never needed you to rescue them. You have kept every friendship level, with nothing owed in either direction.",
      "ahead": "From your mid-thirties your circle narrows to a few people who meet you and a partner as equals and run lives of their own. By your forties you see fewer people than ever and trust each of them more.",
-     "lived_past": "In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction."
+     "lived_past": "From your mid-thirties to your late forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction."
     }
    }
   },
@@ -119,14 +119,14 @@ export const DOMAINS_CONTENT = {
      "recognition": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
      "lived": "Each relationship of yours so far has pooled what you both had and turned into a race over who put in more. Your eye for an uneven split has sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
      "ahead": "Your mid-thirties turn love into a team of two, with money and plans divided fairly and every win counted as joint. In these years you stop racing a partner and start racing beside one.",
-     "lived_past": "In your late thirties and forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got."
+     "lived_past": "From your mid-thirties to your late forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got."
     },
     "Wealth": {
      "headline": "Your money at home is shared, and contested.",
      "recognition": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
      "lived": "Each home you have shared so far has run a quiet contest over money, over who earned more and who spent it faster. Your money has swung between generous seasons and tight ones, because you won those contests by giving more than your share.",
      "ahead": "From your mid-thirties money and love run together in your household, and you and a partner race each other to bring more in. You earn well from the contest, and the quarrels ease once the two of you agree on the split.",
-     "lived_past": "In your late thirties and forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
+     "lived_past": "From your mid-thirties to your late forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
     }
    }
   },
@@ -174,7 +174,7 @@ export const DOMAINS_CONTENT = {
      "headline": "You earn hardest when someone is racing you.",
      "recognition": "You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, and a win is when you feel it most.",
      "lived": "Your income since your late teens has moved with your circle, climbing in the years your friends climbed and dipping when they did. You have spent most wins keeping pace with them, which has kept your place in the race secure and your reserve thin.",
-     "lived_past": "In your twenties and early thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin."
+     "lived_past": "From your late teens to your mid-thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin."
     },
     "Social": {
      "headline": "Work and friendship are one circle for you.",
@@ -235,21 +235,21 @@ export const DOMAINS_CONTENT = {
      "recognition": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
      "lived": "The people you have fallen for so far each came with a world attached, a circle of friends or a plan to move or a family that took you in. With each of them, you have stayed a little longer for the life around them than for the person.",
      "ahead": "From your mid-thirties love and money start to move together. You choose a partner in these years who brings an opening into your life, and the bond holds for as long as the two of you keep heading somewhere new.",
-     "lived_past": "In your late thirties and forties the partners you chose each came with a world attached, a circle of friends or a plan to move or a family that took you in. With each of them, you stayed a little longer for the life around them than for the person."
+     "lived_past": "From your mid-thirties to your late forties the partners you chose each came with a world attached, a circle of friends, a plan to move or a family that took you in. With each, you stayed a little longer for the life around them than for the person."
     },
     "Social": {
      "headline": "Your friends come with plans.",
      "recognition": "You collect friends who are going somewhere, the ones with a trip planned and a contact for everything. Because range is what draws you, you lose touch with friends whose lives stay small, and you feel guilty about it only later. You know a great many people, and you let only a few of them close.",
      "lived": "Most of your friendships so far have begun as an invitation into someone else's circle, on a trip or after a move to a new place. You have kept some of those circles longer than you kept the people who brought you in.",
      "ahead": "Your circle widens from your mid-thirties through a partner's world, through their friends and their family and their work. In your forties you know more people through a partner's side than through your own.",
-     "lived_past": "In your late thirties and forties most of your friendships began as an invitation into someone else's circle, on a trip or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in."
+     "lived_past": "From your mid-thirties to your late forties most of your friendships began as an invitation into someone else's circle, on a trip or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in."
     },
     "Wealth": {
      "headline": "Your money comes through the people close to you.",
      "recognition": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
      "lived": "Your best money moments so far came through someone else, a tip or a job offer or a deal brought to you by a friend. You lost money the same way, on ventures you joined on trust, yet the net of people who bring you chances has only widened.",
      "ahead": "From your mid-thirties your income starts to rise through the life you share with a partner, through a joint venture, a move or an opening from their side. You will earn more in these years than in all the years before, and you see the part with no clear owner slip away.",
-     "lived_past": "In your late thirties and forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought you chances only widened."
+     "lived_past": "From your mid-thirties to your late forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought chances only widened."
     }
    }
   },
@@ -291,7 +291,7 @@ export const DOMAINS_CONTENT = {
      "headline": "You build a career by spotting openings first.",
      "recognition": "You are drawn to work where timing matters, buying and selling or finding things before others notice them. Because you read change early, a job where nothing moves bores you, and you leave it sooner than you planned. In any role you end up as the person who sees what is coming next.",
      "lived": "Since your late teens your best jobs have been the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you have widened your range of contacts, until a chance reaches you before anyone announces it.",
-     "lived_past": "In your twenties and early thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them."
+     "lived_past": "From your late teens to your mid-thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them."
     },
     "Wealth": {
      "headline": "Your money comes in strong seasons and quiet ones.",
@@ -358,7 +358,7 @@ export const DOMAINS_CONTENT = {
      "recognition": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
      "lived": "The people you have loved so far have fallen into two kinds, those who let your private hours be and those who took your silences personally. You have stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance.",
      "ahead": "From your mid-thirties you build a love that counts your private hours as part of it, not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
-     "lived_past": "In your late thirties and forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
+     "lived_past": "From your mid-thirties to your late forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
     },
     "Mind": {
      "headline": "You think alone and speak once you are sure.",
@@ -491,14 +491,14 @@ export const DOMAINS_CONTENT = {
      "recognition": "You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. Your kind of partner has the nerve to stand beside you when it counts.",
      "lived": "Your relationships so far have been tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you have learned to tell a bond that bends under pressure from one that breaks.",
      "ahead": "Love asks more of you from your mid-thirties, a shared load and the pressure of carrying it well. You come through these years closer to a partner when the two of you turn your strength to the same hard task.",
-     "lived_past": "In your late thirties and forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke."
+     "lived_past": "From your mid-thirties to your late forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke."
     },
     "Health": {
      "headline": "Your body grows strong under hard tests.",
      "recognition": "You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over.",
      "lived": "Your strongest stretches so far have been the hard ones, when home and work both tested you and you held up on nerve and short sleep. You have come out of each test tougher and with a clear sense of how much you can carry.",
      "ahead": "From your mid-thirties a partner who pushes as hard as you do keeps you fit, and a house full of fights wears you out. You are at your strongest in these years whenever the two of you pull in the same direction.",
-     "lived_past": "In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry."
+     "lived_past": "From your mid-thirties to your late forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry."
     }
    }
   },
@@ -558,7 +558,7 @@ export const DOMAINS_CONTENT = {
      "headline": "Your body carries the cost of your pace.",
      "recognition": "You run on adrenaline through long weeks and notice the tiredness only when the pressure lifts. Because effort is where you feel most like yourself, you push through poor sleep as if it were part of the job. Your energy runs deep, though you spend it faster than you replace it.",
      "lived": "Since your late teens your body has kept pace with demands that stopped most people around you. Your hardest seasons have ended with you worn out for weeks, and each one has taught you to stop a little sooner.",
-     "lived_past": "In your twenties and early thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner."
+     "lived_past": "From your late teens to your mid-thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner."
     }
    }
   },
@@ -618,7 +618,7 @@ export const DOMAINS_CONTENT = {
      "recognition": "You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half.",
      "lived": "The partners you have chosen so far were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You have come out of them knowing which of your true words a partner can take.",
      "ahead": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to spare a partner.",
-     "lived_past": "In your late thirties and forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take."
+     "lived_past": "From your mid-thirties to your late forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take."
     },
     "Mind": {
      "headline": "Your mind is sharpest in conversation with someone close.",
@@ -728,21 +728,21 @@ export const DOMAINS_CONTENT = {
      "recognition": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
      "lived": "The relationships that have lasted for you were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You have learned from the others, who ate your cooking and gave little back, that ease has to run both ways.",
      "ahead": "Past your mid-thirties love settles into an easy rhythm with a partner who makes ordinary days pleasant. Your gift for ease comes back to you in these years, as a meal cooked for you or an evening planned around your rest.",
-     "lived_past": "In your late thirties and forties the relationships that lasted were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You learned from the others, who ate your cooking and gave little back, that ease had to run both ways."
+     "lived_past": "From your mid-thirties to your late forties your lasting relationships were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You learned from the others, who ate your cooking and gave little back, that ease had to run both ways."
     },
     "Family": {
      "headline": "You become the host your family returns to.",
      "recognition": "Your home is where your family ends up, for meals and holidays and the nights someone needs a bed. Because a full house makes you feel settled, you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end.",
      "lived": "The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent.",
      "ahead": "Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals.",
-     "lived_past": "From your mid-thirties through your forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
+     "lived_past": "From your mid-thirties to your late forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
     },
     "Health": {
      "headline": "Your body stays well on good food and rest.",
      "recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when meals at home are long and evenings are slow. Because pleasure is how your body recovers, a tense month with a partner shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
      "lived": "So far your energy has risen in the years your household ate well together and dipped in the years everyone ate on the run. You have come back to yourself each time through a slow week of home cooking and rest.",
      "ahead": "From your mid-thirties your health settles around the table you share with a partner, around food you make and evenings with nothing planned. You stay well in the fullest of these years because you take the time to enjoy them.",
-     "lived_past": "In your late thirties and forties your energy rose in the years your household ate well together and dipped in the years everyone ate on the run. You came back to yourself each time through a slow week of home cooking and rest."
+     "lived_past": "From your mid-thirties to your late forties your energy rose in the years your household ate well together and dipped in the years everyone ate on the run. You came back to yourself each time through a slow week of home cooking and rest."
     }
    }
   },
@@ -820,7 +820,7 @@ export const DOMAINS_CONTENT = {
     "Health": {
      "headline": "Your body trusts food and rest to put it right.",
      "recognition": "You trust your body to fix itself with a good meal and a long sleep, and for most of your life it has. Because comfort is how you recover, you reach for it under stress, and you turn the extra helping or the lost weekend into a habit before you notice. Your body asks you for rhythm more than for effort.",
-     "lived": "You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
+     "lived": "You were a child who bounced back quickly, from late nights and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
     }
    }
   },
@@ -845,14 +845,14 @@ export const DOMAINS_CONTENT = {
      "recognition": "You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Because steady provision is how you feel secure, you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening.",
      "lived": "The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well with each of them that you noticed the quiet in the romance only afterwards.",
      "ahead": "From your mid-thirties you make love the steadiest part of your life, a partnership built on joint accounts and savings set aside for you both. You keep your warmest years by giving romance its place beside the upkeep.",
-     "lived_past": "In your late thirties and forties the partners who lasted cared about upkeep and careful money as much as you did. You kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards."
+     "lived_past": "From your mid-thirties to your late forties the partners who lasted cared about upkeep and careful money as much as you did. You kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards."
     },
     "Family": {
      "headline": "You keep a household that never runs short.",
      "recognition": "You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. You rarely tell your family how much you do, and they feel safe without knowing it.",
      "lived": "In every home you have shared, you have been the one who knows where the spare keys and the papers are. Your careful keeping has carried relatives through lean weeks, with something always put by for whoever needed it.",
      "ahead": "From your mid-thirties your household runs on what you put by, the savings and the repairs done before anything breaks. You spend these years keeping it stocked and mended, and every lean spell that passes through finds it ready.",
-     "lived_past": "In your late thirties and forties you were the one in every shared home who knew where the spare keys and the papers were. Your careful keeping carried relatives through lean weeks, with something always put by for whoever needed it."
+     "lived_past": "From your mid-thirties to your late forties you were the one in every shared home who knew where the spare keys and the papers were. Your careful keeping carried relatives through lean weeks, with something always put by for whoever needed it."
     }
    }
   },
@@ -906,7 +906,7 @@ export const DOMAINS_CONTENT = {
      "headline": "Your savings grow quietly, year after year.",
      "recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. Your caution keeps you safe, and a good year feels to you like relief more than joy.",
      "lived": "Even in lean months you have put money aside since your late teens, and your savings have grown more than people expected. You have turned down exciting offers that asked too much risk, and none of those refusals has cost you a night of sleep.",
-     "lived_past": "You put money aside even in the lean months of your twenties and early thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
+     "lived_past": "You put money aside even in the lean months from your late teens to your mid-thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
     }
    }
   },
@@ -961,14 +961,14 @@ export const DOMAINS_CONTENT = {
      "recognition": "You are drawn to partners with clear values, people who keep their word and expect you to keep yours. Because reliability is what love means to you, you trust slowly and commit fully, and you find casual romance empty. You want a partner you can count on for life and give the same in return.",
      "lived": "The relationships that mattered to you have been serious from early on, with plans made and promises kept. You have kept your word in them even after the feeling faded, slow to admit when a promise had outlived the love inside it.",
      "ahead": "Love settles into something formal and lasting from your mid-thirties, a public commitment and a shared name for what you are. In the small rituals you keep together, you find the warmth that duty alone never gave you.",
-     "lived_past": "In your late thirties and forties the relationships that mattered to you were serious from the start, with plans made and promises kept. You kept your word in them even after the feeling faded, slow to admit when a promise outlived the love inside it."
+     "lived_past": "From your mid-thirties to your late forties the relationships that mattered to you were serious from the start, with plans made and promises kept. You kept your word in them even after the feeling faded, slow to admit when a promise outlived the love inside it."
     },
     "Family": {
      "headline": "Your home runs on kept promises.",
      "recognition": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
      "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it.",
      "ahead": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
-     "lived_past": "From your mid-thirties through your forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
+     "lived_past": "From your mid-thirties to your late forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
     }
    }
   },
@@ -1083,14 +1083,14 @@ export const DOMAINS_CONTENT = {
      "recognition": "You fall for steadiness, the partner who turns up on time and stays calm when you are not. Because being looked after is how you know you are loved, you relax completely with the right person, and you take their care as a given. You are slow to notice how much they carry, and slower to thank them.",
      "lived": "The partners who have mattered most to you so far were the ones who looked after you, practically and without fuss. You have handed whole parts of your life to their care, and found afterwards that you had forgotten how to run them yourself.",
      "ahead": "From your mid-thirties love turns into care that runs both ways, and you learn to give back the patience you once took for granted. You notice what a partner carries for you and take some of the weight yourself.",
-     "lived_past": "In your late thirties and forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself."
+     "lived_past": "From your mid-thirties to your late forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself."
     },
     "Family": {
      "headline": "Your home shelters everyone who walks into it.",
      "recognition": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
      "lived": "Your home so far has been the calm house in your family, where people come to be looked after when things go wrong elsewhere. You have kept its peace with steady care and with the things you chose not to say.",
      "ahead": "From your mid-thirties the shelter you give starts to work both ways, and a partner looks after you as closely as you look after them. You hold the household together in these years, and you speak up more than you used to.",
-     "lived_past": "From your mid-thirties through your forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
+     "lived_past": "From your mid-thirties to your late forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say."
     },
     "Health": {
      "headline": "Being looked after keeps you strong.",
@@ -1157,7 +1157,7 @@ export const DOMAINS_CONTENT = {
      "headline": "Your career rises on what you have studied.",
      "recognition": "You are trusted at work because you know your subject properly, and people check their facts with you. Because depth matters more to you than visibility, you leave the self-promotion to others, and promotion reaches you later than your knowledge has earned it. Your standing grows slowly and holds when louder careers fall away.",
      "lived": "Your progress at work since your late teens has come through what you studied, with each course you finished carrying you a step further. You have proved right every mentor who believed in you before you felt ready.",
-     "lived_past": "Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready."
+     "lived_past": "Your progress at work from your late teens to your mid-thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready."
     },
     "Growth": {
      "headline": "Your growth waits on a readiness you already have.",

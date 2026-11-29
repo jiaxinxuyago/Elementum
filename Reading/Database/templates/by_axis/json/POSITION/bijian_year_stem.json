@@ -27,7 +27,7 @@
       "Family": "Your family taught you to stand, and you honour it by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency."
     },
     "life_chapter": null,
-    "relations": "On your father’s side you had a self-made elder whose example said more than his words, and the friends you grew up with competed you into shape. Go back to the level friendships from that time, because those are the ones that last and they still hold.",
+    "relations": "On your father’s side you had a self-made elder whose example said more than their words, and the friends you grew up with competed you into shape. Go back to the level friendships from that time, because those are the ones that last and they still hold.",
     "turn_catalyst": "You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show.",
     "turn_friction": "You lean so hard on self-sufficiency that it turns into a wall with your family on the other side. Open one door you keep guarded.",
     "shadow_line": "If the pride you learned early sets too hard, you refuse help on principle, even the help you wanted.",
@@ -76,7 +76,8 @@
       },
       "retired_2026-11-29_reaudit": {
         "reading": "As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. Asking your family or anyone else for something has stayed the hardest thing you do, and you go without more often than the people around you guess.",
-        "domain_readings.Family": "Your family taught you to stand, and you honor it by standing, meeting duties unasked and giving help you do not owe. You are the relative who does not call needing something. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency."
+        "domain_readings.Family": "Your family taught you to stand, and you honor it by standing, meeting duties unasked and giving help you do not owe. You are the relative who does not call needing something. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency.",
+        "relations": "On your father’s side you had a self-made elder whose example said more than his words, and the friends you grew up with competed you into shape. Go back to the level friendships from that time, because those are the ones that last and they still hold."
       }
     }
   },
@@ -214,6 +215,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-051 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American \"honor\", and \"does not call needing something\" is hard to parse."
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-046 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Cross-reader fix (consistency or fit)."
     }
   ]
 }

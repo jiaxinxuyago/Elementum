@@ -41,7 +41,7 @@
 | `domain_climb.Wealth.headline` | Your savings grow quietly, year after year. |
 | `domain_climb.Wealth.recognition` | You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. Your caution keeps you safe, and a good year feels to you like relief more than joy. |
 | `domain_climb.Wealth.lived` | Even in lean months you have put money aside since your late teens, and your savings have grown more than people expected. You have turned down exciting offers that asked too much risk, and none of those refusals has cost you a night of sleep. |
-| `domain_climb.Wealth.lived_past` | You put money aside even in the lean months of your twenties and early thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep. |
+| `domain_climb.Wealth.lived_past` | You put money aside even in the lean months from your late teens to your mid-thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -68,3 +68,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter builds on bedrock: the prime decades stack earned things, skills, savings, standing, layer by unspectacular layer. Expect to be underestimated at thirty and unbudgeable at fifty. The era’s whole trick is refusing to interrupt yourself. Keep laying courses. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.recognition` | You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you. |
 | `retired_2026-11-29_reaudit.teaser` | You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs. |
+| `retired_2026-11-29_reaudit.domain_climb.Wealth.lived_past` | You put money aside even in the lean months of your twenties and early thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep. |

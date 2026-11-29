@@ -25,7 +25,7 @@
 | `domains` | Family · Career |
 | `defline` | The Artisan stands at your Hour Gate, in plain view: your later years are known for what you make and give. |
 | `reading` | In later life people see you cooking, mending or teaching for others, and children or younger relatives or someone you train pick up your skills along with your generosity. Because being useful puts you at ease, you keep making things for the pleasure of it and passing on what your hands know. Comfort that asks nothing of you is the one thing that slows your work, and you notice it in the weeks with no one to make anything for. |
-| `teaser` | What you make late in life may outshine everything before it. Children and students take after your gifts, and your last chapters read sweeter than your first. |
+| `teaser` | What you make late in life outshines much of what came before it. Children and students take after your gifts, and your later chapters read sweeter than your first. |
 | `domain_readings.Family` | You carry the family’s sweetness as an elder, the one who hosts, gives and marks birthdays with actual presents. Your children and grandchildren take after your gifts more than your advice. Cook with them, because your recipes are the will they will actually read. |
 | `domain_readings.Career` | Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story. |
 | `life_chapter` | *(unauthored)* |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the hosting never closes: generous to depletion. Let the guests wash up. They have been waiting to. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter reads like dessert: the sweetness of the whole life concentrates at the end, projects finished, tables full, gifts landing in the right hands. Expect your last productive decades to be your most beloved ones. Schedule them like the harvest they are. |
 | `retired_2026-11-29_reaudit.domain_readings.Career` | Your later career turns generous, toward mentoring, finishing beautiful projects you postponed and work that feeds people, at a table or in other ways. Plan your Late Chapter as a productive stretch rather than a rest, and aim to make work there that outshines your busy decades. Your gift ripens late and sweetens the whole story. |
+| `retired_2026-11-29_reaudit.teaser` | What you make late in life may outshine everything before it. Children and students take after your gifts, and your last chapters read sweeter than your first. |

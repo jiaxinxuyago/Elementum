@@ -41,7 +41,7 @@
       "Health": {
         "headline": "Your body trusts food and rest to put it right.",
         "recognition": "You trust your body to fix itself with a good meal and a long sleep, and for most of your life it has. Because comfort is how you recover, you reach for it under stress, and you turn the extra helping or the lost weekend into a habit before you notice. Your body asks you for rhythm more than for effort.",
-        "lived": "You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
+        "lived": "You were a child who bounced back quickly, from late nights and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
       }
     },
     "__ore": {
@@ -72,7 +72,7 @@
         "life_chapter": "The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since."
       },
       "retired_2026-11-29_reaudit": {
-        "domain_climb.Health.lived": "You were a child who recovered quickly, from colds and falls and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
+        "domain_climb.Health.lived": "You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
       }
     }
   },
@@ -204,6 +204,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-033 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): It names an illness and an accident in a Health beat."
+    },
+    {
+      "field": "domain_climb.Health.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
+      "date": "2026-11-29",
+      "ruling": "re-audit TWEAK CR-039 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Tense and fit to the Early Chapter."
     }
   ]
 }
