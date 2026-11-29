@@ -124,7 +124,14 @@ The owner's framing (2026-10-17): "Who runs it layer is a major Domain reading t
 - **Landed:** L1 (hide unwritten lines live, then off once the batch landed), S5 (Virtues on the day stem; 586 of 4,488 sampled charts move; golden check updated), the two-word guest names and page rules (G0, C0, S3, S4, S6), and the full corpus: 283 units in `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json` (5 sealed writers, `ComparativeAnalysis/Prompts/out/handoff/2026-11-14-stars-batch/gate.mjs --all` PASS; 50 earlier texts in `__ore`), generated into `src/content/depthStars.js` by `tools/build-stars-content.mjs`.
 - **Coverage:** `qa-reading-coverage` Stars 0 of 30,025 lines (0.00%); `--from 2010 --to 2026` 0 of 29,705 (0.00%).
 - **Humanized pass (owner H1 A, H2 A; HS1–HS3, HP1, T1–T24 A, 2026-11-29):** landed. 182 texts rewritten (24 approved, 158 by sealed writers), 101 kept; old wording in `__ore`; coverage 0.00%.
-- **Next (this session):** the section audit (`ComparativeAnalysis/Evaluations/section-audit-2026-10-21/BRIEF.md`, R3), with each star's derivation checked against the classical tables.
+- **Gate 1 (Pre-Beta, 2026-11-29): passed for Stars.** No open ruling in PM_04; coverage 0.00%; `npm run check`, the voice audit and the build pass.
+- **Left open for Beta 1** (one line each, detail where named):
+  1. The Stars section audit (R3) is not run: sealed auditors on assembled pages, and each star's derivation against the classical tables (`ComparativeAnalysis/Evaluations/section-audit-2026-10-21/BRIEF.md`; tables in `ComparativeAnalysis/Handoffs/2026-10-17-domains/research/shensha-rules.md`). Stars has no surface in `ComparativeAnalysis/Prompts/audit/pages.mjs` yet.
+  2. Year stars use the calendar year for the year pillar (`depthResolve.js` resolveStars, `(y - 4) % 10`); the 流年 turns at 立春 (about 4 February), so a January birthday-year label can show the previous year's stars. Engine question, not ruled.
+  3. School variants kept as alternates, not shown: the yin-stem Ram Warrior, 庚's Noble Helper on 寅午, the season-based 天喜, the year-stem bases (`engine/depth/stars.js` alt maps; owner I1, W7, W8, W13).
+  4. The round-8 STAR units still sit unused in the shared `TEMPLATED/tpl_depth.json` and `src/content/depth.js` (superseded by `tpl_stars.json`, copies in its `__ore`); retire them when that file's owner next regenerates it.
+  5. `tools/build-depth-samples.mjs` now serves no section (SETS empty); it can be deleted.
+  6. `STAR * · reading.hour.lived` is written for readers past 120 (birth dates from 1900); rare by design, audited with the rest.
 
 ### LC-1 · Life Chapters, energy first ✅ LIVE ON elementum.life (2026-10-21, owner: "Switch it on elementum.life")
 Session "Elementum Life Chapters reading content" (session_01LKbtNcH4nTofFBwRv1HdHf). Record: `ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/03_RULINGS.md` (round 1 Q1–Q11 A, round 2 L1–L10 A, R1–R4 A, S1–S2 A).
