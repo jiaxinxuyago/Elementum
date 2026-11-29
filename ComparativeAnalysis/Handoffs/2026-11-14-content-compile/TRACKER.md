@@ -63,3 +63,17 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 
 Domains' figures are its own (`humanized-language/domains/COUNTS.md`, commit 8075ac9).
 
+## Readiness check for the design pass (coordinator, 2026-11-29, main at 5904147)
+
+Run by this session, not taken from notes:
+- `export-reading-templates --check`: station and code in sync across 250 files.
+- Every generated content file in sync with the station: `dmPools`, `depthStars` (283), `depthChaptersEnergy` (484), `almanac` (384), `depth` (447), `domains` (70 seats, 10 gods, 9 pairs). `domains.js` was stale after this session's pairing rewrites and was regenerated; `npm run check` now runs every generator's `--check` and the export check.
+- `qa-reading-coverage --n 1200`: 1,203 charts, 0 threw, 0 failing lines in every section.
+- Station scan (12 axes, 254 files): no field marked draft, to write, planned or unruled. One empty field, `CONDITION.balanced.remedy`, empty by design.
+- Voice audit clean; `npm run check` and the build pass.
+
+Not ready yet:
+- **Domains:** DOM-P2 (60 lines) and DOM-FW2 (7 lines) are content rulings still with the owner; its language sample follows them.
+- **Language pass in flight:** Stars and Your Almanac batches are being written (owner ruled both samples A); Life Chapters' sample is with the owner; Day Master's ten "Your nature" paragraphs (YN1) are with the owner.
+- **Not audited:** text written inside screens and not held in the station (compatibility, the Self-Report, the Elemental Draw, the AI Consultant's canned lines).
+
