@@ -1,0 +1,177 @@
+[
+ {
+  "rule": "H1",
+  "key": "POSITION qisha_month_stem · turn_catalyst",
+  "max": 30,
+  "after": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter.",
+  "code": "L1",
+  "before": "Run thin, the command waits in reserve: capability visible, stakes unclaimed. Take point on one hard thing this quarter. The era notices.",
+  "label": "The General at the Month Gate · when it runs low"
+ },
+ {
+  "rule": "H1",
+  "key": "POSITION zhengyin_day_branch · turn_catalyst",
+  "max": 30,
+  "after": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let your partner or family take over.",
+  "code": "L2",
+  "before": "Run thin, the shelter stands half-built: care available, receiving rusty. Let yourself be tended fully through the next small illness. Practice.",
+  "label": "The Sage inside the Day Gate · when it runs low"
+ },
+ {
+  "rule": "H1",
+  "key": "POSITION piancai_hour_stem · turn_catalyst",
+  "max": 30,
+  "after": "When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy.",
+  "code": "L3",
+  "before": "Run thin, the door drifts shut: range intact, ventures postponed. Open one this year, sized kindly. The chapter stays wide only in use.",
+  "label": "The Horizon at the Hour Gate · when it runs low"
+ },
+ {
+  "rule": "H1",
+  "key": "POSITION piancai_hour_branch · turn_friction",
+  "max": 30,
+  "after": "With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there.",
+  "code": "L4",
+  "before": "Run heavy, the motion scatters the center: everywhere visited, nowhere kept. Name a home base and defend its calendar.",
+  "label": "The Horizon inside the Hour Gate · when it runs high"
+ },
+ {
+  "rule": "H1",
+  "key": "POSITION shishen_month_stem · turn_friction",
+  "max": 30,
+  "after": "When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea.",
+  "code": "L5",
+  "before": "Run heavy, the ease coasts: flowing everywhere, arriving nowhere. Choose one current and ride it to the sea.",
+  "label": "The Artisan at the Month Gate · when it runs high"
+ },
+ {
+  "rule": "H1",
+  "key": "POSITION jiecai_day_branch · turn_friction",
+  "max": 30,
+  "after": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house.",
+  "code": "L6",
+  "before": "Run heavy, the contest moves into the kitchen: love scored, money weaponized. Return the scoreboard to the garage.",
+  "label": "The Rival inside the Day Gate · when it runs high"
+ },
+ {
+  "rule": "H2",
+  "key": "POSITION zhengguan_month_stem · shadow_line",
+  "max": 30,
+  "after": "When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it.",
+  "code": "L7",
+  "before": "Overloaded, the position replaces the person: respected title, unvisited self.",
+  "label": "The Magistrate at the Month Gate · shadow line"
+ },
+ {
+  "rule": "H2",
+  "key": "POSITION bijian_day_branch · shadow_line",
+  "max": 30,
+  "after": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection.",
+  "code": "L8",
+  "before": "Overloaded, intimacy becomes negotiation: affection with terms, warmth with a scoreboard.",
+  "label": "The Twin inside the Day Gate · shadow line"
+ },
+ {
+  "rule": "H2",
+  "key": "POSITION shangguan_year_stem · shadow_line",
+  "max": 30,
+  "after": "When your brilliance runs too strong, you need an audience, and good work that goes unseen feels wasted to you.",
+  "code": "L9",
+  "before": "Overloaded, brilliance demands witnesses: unwatched excellence feeling like waste.",
+  "label": "The Virtuoso at the Year Gate · shadow line"
+ },
+ {
+  "rule": "H2",
+  "key": "POSITION qisha_hour_branch · health_line",
+  "max": 30,
+  "after": "In later life you stay strongest on a fixed routine, and shapeless days wear you down. Protect your morning habit, whatever it is.",
+  "code": "L10",
+  "before": "Your late vitality is drill-shaped: it thrives on kept routines and erodes in formless days. Keep the morning ritual sacred, whatever it is.",
+  "label": "The General inside the Hour Gate · health line"
+ },
+ {
+  "rule": "H2",
+  "key": "POSITION zhengyin_hour_stem · health_line",
+  "max": 30,
+  "after": "In later life your energy comes from being useful and from rest in equal parts. Teach or help in the mornings and nap in the afternoons.",
+  "code": "L11",
+  "before": "Your late vitality flows from usefulness and rest in equal measure: teach mornings, nap afternoons, and the constitution carries you far past the tables.",
+  "label": "The Sage at the Hour Gate · health line"
+ },
+ {
+  "rule": "H3",
+  "key": "POSITION piancai_day_branch · relations",
+  "min": 30,
+  "max": 55,
+  "after": "You find this energy in your partner and in your father's side of the family. You chose a partner with reach, and a parent's generosity or absence taught you to keep your hands open. Welcome your in-laws' contacts gladly and check them kindly.",
+  "code": "L12",
+  "before": "The spouse and the father-line are this seat’s people: a partner with reach, and somewhere behind you a provider whose generosity or absence taught you about open hands. Your in-laws tend to have doors worth knocking on. Marry the network gladly. Audit it kindly.",
+  "label": "The Horizon inside the Day Gate · the people"
+ },
+ {
+  "rule": "H3",
+  "key": "POSITION zhengyin_month_stem · relations",
+  "min": 30,
+  "max": 55,
+  "after": "At work you were helped along by elders who opened doors, mentors who sponsored you and seniors who vouched for you. You are the next link in that line, so sponsor someone before you feel senior enough.",
+  "code": "L13",
+  "before": "The door-opening elders are this seat’s people: mentors who sponsored, seniors who vouched, the lineage of teachers running through your career. You are the next link. Sponsor somebody before you feel senior enough. That is exactly when it counts.",
+  "label": "The Sage at the Month Gate · the people"
+ },
+ {
+  "rule": "H4",
+  "key": "POSITION zhengcai_year_branch · domain_readings.Wealth",
+  "max": 60,
+  "after": "You build wealth slowly, from habits you formed early and accounts you keep quietly, with a patience louder people mistake for luck. Layer by layer it turns into solid ground under you. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge.",
+  "code": "L14",
+  "before": "Your wealth compounds from underneath: early habits, quiet accounts, patience the loud world mistakes for luck. Wealth for you is sedimentary, layer on layer until it is ground. Never interrupt the compounding for spectacle. Boring is your edge, and it is winning.",
+  "label": "The Steward inside the Year Gate · Wealth reading"
+ },
+ {
+  "rule": "H4",
+  "key": "POSITION piancai_month_branch · domain_readings.Career",
+  "max": 60,
+  "after": "You have a trader's instinct, and you sense where value is heading before it moves. Work in markets, sourcing or scouting suits you outright. In any other field, make yourself the one who sees around corners, because that is the job under your job.",
+  "code": "L15",
+  "before": "A trader’s instinct runs your deep engine: value sensed moving before it moves, fields read the way farmers read sky. Careers in markets, sourcing, and scouting suit the wiring outright. In any other field, be the one who sees around corners. That is the job under your job.",
+  "label": "The Horizon inside the Month Gate · Career reading"
+ },
+ {
+  "rule": "H4",
+  "key": "POSITION pianyin_day_branch · domain_readings.Love",
+  "max": 60,
+  "after": "You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times.",
+  "code": "L16",
+  "before": "You need a partner who respects your inner weather: closeness with breathing space built in, marriage as two studies with a shared door. The one who pathologizes your solitude will exhaust you. The one who guards it will keep you. Choose the guard, then open your door on schedule.",
+  "label": "The Alchemist inside the Day Gate · Love reading"
+ },
+ {
+  "rule": "H4",
+  "key": "POSITION jiecai_month_branch · teaser",
+  "max": 30,
+  "after": "At work you have a gambler's pulse, and a bold move feels safer to you than waiting. Your courage pays best once your money is your own to steer.",
+  "code": "L17",
+  "before": "Under your working life runs a gambler’s pulse: bold moves feel safer to you than waiting. Midlife pays your courage well once partners stop holding your purse.",
+  "label": "The Rival inside the Month Gate · teaser"
+ },
+ {
+  "rule": "H5",
+  "key": "SEASON ji.mao · reading",
+  "min": 30,
+  "max": 60,
+  "after": "You were born in mid-spring, with warmth rising in you and green shoots breaking through before your field has opened out. You need Wood first to loosen your soil and the soft rain of Water to feed it, with the sun's Fire on top. You flourish once your ground has been turned and watered.",
+  "code": "L18",
+  "before": "In the middle of spring the warmth in you is rising, and green shoots break your surface before the field has opened out. Wood comes first to loosen your soil and the Water of soft rain second to feed it, with the sun's Fire on top, and you flourish once the ground has been turned and watered.",
+  "label": "Blueprint · your season (ji.mao)"
+ },
+ {
+  "rule": "H5",
+  "key": "SEASON ding.zi · reading",
+  "min": 30,
+  "max": 60,
+  "after": "You were born in midwinter, a small flame ringed by cold water in the darkest month. Wood is what keeps you alight, with Metal to split it and Earth to bank the water when it rises. You hold your glow through the deep cold as long as you keep dry wood beside you.",
+  "code": "L19",
+  "before": "Midwinter rings your flame with cold water on every side, the darkest month for a small fire. The season looks to Wood as the one thing that keeps you alight and to Metal to split it, with Earth to bank the water when it rises. You hold your glow in the deep cold while dry wood stays beside you.",
+  "label": "Blueprint · your season (ding.zi)"
+ }
+]
