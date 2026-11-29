@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Social |
-| `defline` | The Artisan stands at your Month Gate, in plain view: at work and among friends you are known as the easy, gifted maker. |
+| `defline` | The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker. |
 | `reading` | Much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Because enjoyment is what drives you, the jobs you like go well for you and the ones you only endure stall. Colleagues and friends find you easy company, and that ease has brought you more openings than ambition has. You coast through a smooth year without noticing, and you feel the cost only when it ends. |
 | `teaser` | The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best. |
 | `domain_readings.Career` | Your career grows on appetite, so the jobs you love visibly outshine the ones you push yourself through, and people can tell which is which. Build your living around what you would half-do for free. Enjoyment is how you get things done, and it does not carry over into joyless work. |
@@ -64,3 +64,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the flow narrows: enjoyment rationed, output following it down. Feed the appetite first, the career eats second. It always worked that way. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the ease coasts: flowing everywhere, arriving nowhere. Choose one current and ride it to the sea. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter flows rather than climbs: the prime decades reward your ease with steady output and pleasant company, and the only tax is drift. Pick one craft to deepen deliberately through your thirties. Ease plus chosen depth is the whole formula for your era. |
+| `retired_2026-11-29_au.defline` | The Artisan stands at your Month Gate, in plain view: at work and among friends you are known as the easy, gifted maker. |

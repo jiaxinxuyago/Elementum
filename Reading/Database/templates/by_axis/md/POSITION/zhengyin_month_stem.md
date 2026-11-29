@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Mind · Social |
-| `defline` | The Sage stands at your Month Gate, in plain view: at work you are seen as the calm one who knows things. |
+| `defline` | The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things. |
 | `reading` | The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. Your friends come to you with their problems for the same reason. You give a great deal of calm away, and you are rarely the one anyone thinks to look after. |
 | `teaser` | You come across at work as credible, someone with real knowledge and a calm manner. You move up on your name and your study, with elders opening the way. |
 | `domain_readings.Career` | At work people find you credible, the colleague with the knowledge and the calm, and you get promoted on your reputation and your study rather than by pushing. Older colleagues open doors for you. Keep learning where people can see it, because each course and each kindness builds the name that drives your pay. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the counselor never closes: everyone’s calm, nobody’s evening. Post the hours and keep them. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter earns its reputation reading: the prime decades convert study into standing, references into rank, calm into authority. Expect elders to sponsor you and juniors to consult you, often in the same season. The era trusts you early. Deserve it on schedule. |
 | `retired_2026-11-29_reaudit.domain_climb.Mind.lived` | From your late teens you took in courses, books and advice from people who knew more, and kept nearly all of it. Over those years you learned fastest from the ones who trusted you early, and what they taught has become the base you build on. |
+| `retired_2026-11-29_au.defline` | The Sage stands at your Month Gate, in plain view: at work you are seen as the calm one who knows things. |

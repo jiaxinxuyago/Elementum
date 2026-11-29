@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Mind · Growth |
-| `defline` | The Alchemist lives inside your Year Gate: underneath your childhood was care that came in unusual forms. |
+| `defline` | The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms. |
 | `reading` | As a child you were loved through books or silence or an adult who cared for you in ideas more than in hugs. Because you learned early to feed your own mind, you have depended on yourself for understanding ever since. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. Time alone still restores you in a way company never quite does, and you are used to being slightly apart. |
 | `teaser` | You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small. |
 | `domain_readings.Family` | You were nurtured in roundabout ways, through books and silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too. |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Mind.lived` | Whatever you were given to read when you were small, you read past it into subjects nobody around you shared. By your teens you knew more about a few odd things than most adults did, mentioning it only to the one or two people who asked. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | You were nurtured in roundabout ways, through books, silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too. |
 | `retired_2026-11-29_reaudit.relations` | In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honor it by giving care in your own strange way too. |
+| `retired_2026-11-29_au.defline` | The Alchemist lives inside your Year Gate: underneath your childhood was care that came in unusual forms. |

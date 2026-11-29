@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Social · Family |
-| `defline` | The Magistrate stands at your Year Gate, in plain view: you come from a family whose good name others could see. |
+| `defline` | The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see. |
 | `reading` | You grew up in a household known for doing things properly, and its rules were kept in public as well as at home. Because that reputation came with you, your word was believed early and responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family's standing into every group you join, and you behave in it as if the neighbours were still watching. |
 | `teaser` | You come from a respectable name, early rules and standards met in public. Your reputation is your inheritance, and it keeps paying as long as you keep it clean. |
 | `domain_readings.Social` | People trust you on sight, because the respectable name you came from still walks ahead of you. Your standing is capital you inherited, and it grows while you keep it clean. Spend it opening doors for other people, since your reputation grows fastest when you hold it on their behalf. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter wore a pressed collar: rules early, standards visible, a name that behaved in public. The order of those years gave you a bearing people still trust on sight. Expect doors to keep opening on reputation. Keep the hinges honest. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | You were raised in a family that wore its order openly and met its standards where the neighbors could see. The family name brings you expectations and privileges in equal weight. Carry it lightly, break its pointless rules in private, and hand it on in better shape than you got it, because that is the whole job. |
 | `retired_2026-11-29_reaudit.relations` | Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honor the standing and renegotiate the expectations, because both are ways of being a good child to them. |
+| `retired_2026-11-29_au.defline` | The Magistrate stands at your Year Gate, in plain view: you come from a family whose good name others could see. |

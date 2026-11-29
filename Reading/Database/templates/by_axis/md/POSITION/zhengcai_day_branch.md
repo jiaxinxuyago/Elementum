@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Family |
-| `defline` | The Steward lives inside your Day Gate, the seat of your partner: your private life is built on steady, practical care. |
+| `defline` | The Steward lives inside your Day Gate, the seat of your partner. Your private life is built on steady, practical care. |
 | `reading` | You love by providing, with the bills paid and food in the house on ordinary days. Because steadiness is how you feel safe, you want a partner who values upkeep as much as you do. The cost comes when care turns into chores and the warmth goes quiet. The people you love come to rely on the calm home you keep, and you are proudest of that. |
 | `teaser` | You want a steady partner who keeps what you build and builds what you keep. Treat your marriage as your most reliable asset and tend it like one. |
 | `domain_readings.Love` | You are made for steady love, with a partner who looks after what you build and adds to what you keep. For you romance is reliability with warmth in it, like promises kept on an ordinary Tuesday. Plan the treats alongside the chores. Upkeep is how you show love, and the delight is what lets your partner feel it. |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived` | The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties the partners who lasted cared about upkeep and careful money as much as you did. You kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards. |
 | `retired_2026-11-29_reaudit.domain_climb.Family.lived_past` | In your late thirties and forties you were the one in every shared home who knew where the spare keys and the papers were. Your careful keeping carried relatives through lean weeks, with something always put by for whoever needed it. |
+| `retired_2026-11-29_au.defline` | The Steward lives inside your Day Gate, the seat of your partner: your private life is built on steady, practical care. |

@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Health |
-| `defline` | The General holds your strongest seat, inside your Month Gate: your working years run on pressure you choose for yourself. |
+| `defline` | The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself. |
 | `reading` | Easy work has bored you since your late teens, and you went looking for the demanding course or the tough job or the role others turned down. The strain you took on built your ability faster than comfort could have, and your standing grew through it. You have rarely rested before a job was finished, and your sleep and your energy are what that pace has cost you. |
 | `teaser` | You pick hard arenas on purpose, because easy work bores you. In your Home Chapter you turn the campaigns others refused into real power. |
 | `domain_readings.Career` | At heart you run on pressure, choosing the hardest fields because comfort bores you and gaining power in your Home Chapter from jobs others would not touch. You are wired like a fine machine, built to perform and costly to run. Keep it serviced with sleep, training and real decompression, and you stay in charge for a long time. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the pressure has no off-season: every quarter a campaign. Declare an armistice month and hold it. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter runs under chosen pressure: the prime decades seek out the hard arenas and are built by them. Expect power to arrive through what you survived on purpose. The era’s only real enemy is the maintenance you skip. Skip none of it. |
 | `retired_2026-11-29_reaudit.domain_climb.Health.lived_past` | In your twenties and early thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner. |
+| `retired_2026-11-29_au.defline` | The General holds your strongest seat, inside your Month Gate: your working years run on pressure you choose for yourself. |

@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Wealth · Social |
-| `defline` | The Rival stands at your Year Gate, in plain view: you grew up in a bold family where money moved fast. |
+| `defline` | The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast. |
 | `reading` | People who knew your first home remember its nerve and its charm, the way it won over a crowded table. Because boldness was praised at home, people warm to you quickly, and you act while others are still deciding. You learned to spend as fast as you earn, much of it on friends, and you feel uneasy holding on to money for long. |
 | `teaser` | Daring runs in your bloodline and shows early. Money moves fast around you, in and out, so back your nerve with a ledger someone honest keeps. |
 | `domain_readings.Wealth` | You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Social` | You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes. |
 | `retired_2026-11-29_reaudit.health_line` | You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp. |
 | `retired_2026-11-29_reaudit.relations` | Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty. |
+| `retired_2026-11-29_au.defline` | The Rival stands at your Year Gate, in plain view: you grew up in a bold family where money moved fast. |

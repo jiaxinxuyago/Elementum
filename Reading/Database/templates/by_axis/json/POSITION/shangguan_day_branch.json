@@ -19,7 +19,7 @@
       "Love",
       "Mind"
     ],
-    "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner: your closest bond runs on talk, wit and honesty.",
+    "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty.",
     "reading": "You want a partner quick enough to argue with and warm enough to praise you, and you lose interest in anyone who only agrees. Because being understood is how you feel loved, you say exactly what you notice at home, and the sharpest of it lands on the person you care about most. Your best ideas get worked out in those arguments, and you think more clearly beside someone who pushes back than on your own.",
     "teaser": "You need a partner who applauds, and you notice when they do not. Marriage thrives once the two of you compete with the world instead of each other.",
     "domain_readings": {
@@ -86,6 +86,9 @@
         "turn_catalyst": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim.",
         "domain_climb.Love.lived_past": "In your late thirties and forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take.",
         "relations": "You married a sparring partner, someone quick, hard to intimidate and secretly your favorite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Virtuoso lives inside your Day Gate, the seat of your partner: your closest bond runs on talk, wit and honesty."
       }
     }
   },
@@ -285,6 +288,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

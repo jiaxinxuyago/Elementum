@@ -19,7 +19,7 @@
       "Love",
       "Mind"
     ],
-    "defline": "The Alchemist lives inside your Day Gate, the seat of your partner: your closest life keeps a quiet corner of its own.",
+    "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
     "reading": "You want someone near and a door you can shut, and you work out what you feel on your own before you say it. Because your thinking runs in private, you bring a partner conclusions more than first reactions, and anyone who reads your quiet as coldness wears you down. You have learned to explain early that the silence is about the problem in front of you. From your mid-thirties you share your home with someone who values how you think.",
     "teaser": "You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door.",
     "domain_readings": {
@@ -84,6 +84,9 @@
       "retired_2026-11-29_reaudit": {
         "domain_climb.Mind.lived_past": "In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow.",
         "domain_climb.Love.lived_past": "In your late thirties and forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Alchemist lives inside your Day Gate, the seat of your partner: your closest life keeps a quiet corner of its own."
       }
     }
   },
@@ -257,6 +260,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

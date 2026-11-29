@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Social · Family |
-| `defline` | The Twin stands at your Year Gate, in plain view: your family raised you to stand on your own. |
+| `defline` | The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own. |
 | `reading` | As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. Asking your family or anyone else for something has stayed the hardest thing you do, and you go without more than the people around you guess. |
 | `teaser` | Independence was the family lesson, and you took it early. You still manage before you ask, so learn to say yes when help does come. |
 | `domain_readings.Social` | You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly deters the needy. Choose friends on purpose, since your circle is small by design and each place in it counts. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_reaudit.reading` | As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. Asking your family or anyone else for something has stayed the hardest thing you do, and you go without more often than the people around you guess. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | Your family taught you to stand, and you honor it by standing, meeting duties unasked and giving help you do not owe. You are the relative who does not call needing something. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency. |
 | `retired_2026-11-29_reaudit.relations` | On your father’s side you had a self-made elder whose example said more than his words, and the friends you grew up with competed you into shape. Go back to the level friendships from that time, because those are the ones that last and they still hold. |
+| `retired_2026-11-29_au.defline` | The Twin stands at your Year Gate, in plain view: your family raised you to stand on your own. |

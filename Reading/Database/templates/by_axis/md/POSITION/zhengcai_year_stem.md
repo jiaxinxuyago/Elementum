@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Wealth · Family |
-| `defline` | The Steward stands at your Year Gate, in plain view: your first home ran on care, counting and things kept. |
+| `defline` | The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept. |
 | `reading` | You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. You run every budget on habits you formed as a child, and they are why your savings grow when others stall. |
 | `teaser` | You learned early what things cost, and it shows in how carefully you build. Money grows for you the slow way, and it starts close to home. |
 | `domain_readings.Wealth` | Money came into your life with rules attached, and the rules stuck. You save younger than most, spend from a list and quietly compound while louder people show off their wealth. Your progress stays boring and keeps rising. Trust it, because you build your wealth like a wall, one considered brick at a time. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_reaudit.reading` | You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. You still run every budget on the habits you formed before sixteen, and they are why your savings grow when others stall. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | You treat family as a well-run estate more than a stage, meeting obligations, honoring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honor rather than a tax. |
 | `retired_2026-11-29_reaudit.relations` | Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honor into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe. |
+| `retired_2026-11-29_au.defline` | The Steward stands at your Year Gate, in plain view: your first home ran on care, counting and things kept. |

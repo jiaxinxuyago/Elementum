@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Mind |
-| `defline` | The Virtuoso holds your strongest seat, inside your Month Gate: your working years run on seeing how everything could be better. |
+| `defline` | The Virtuoso holds your strongest seat, inside your Month Gate. Your working years run on seeing how everything could be better. |
 | `reading` | You spot the better version of a plan, a process or a piece of work almost at once, and the weaker version nags at you for days. Because an unfixed flaw weighs on you more than hard work does, you keep improving things long after others call them finished, and you are still thinking about them at night. Managers find you tiring and colleagues find you useful, and you are proud of being both. |
 | `teaser` | Through your working years you run on performance, outdoing, outshining and now and then overstepping. You earn best from your gift where the format is loose and the spotlight honest. |
 | `domain_readings.Career` | Whatever your title says, you work as an improver, because you see the better version at once and cannot unsee it. Revision is the whole job in editing, design, strategy or reform. Those fields pay you for what others put up with in you. Aim your critique at systems, since systems thank you and people vary. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Career` | Whatever your title says, you work as an improver, because you see the better version at once and cannot unsee it. Work where revision is the job, like editing, design, strategy or reform, pays you for what others put up with in you. Aim your critique at systems, since systems thank you and people vary. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived` | In class, in teams and in your first jobs you have been the one who said out loud what could be better. You have clashed with bosses over it, and they have been the ones who sent for you when something needed fixing. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived_past` | Through your Rising Chapter, in class and in teams and in your first jobs, you were the one who said out loud what could be better. You clashed with bosses over it, and they were the ones who sent for you when something needed fixing. |
+| `retired_2026-11-29_au.defline` | The Virtuoso holds your strongest seat, inside your Month Gate: your working years run on seeing how everything could be better. |

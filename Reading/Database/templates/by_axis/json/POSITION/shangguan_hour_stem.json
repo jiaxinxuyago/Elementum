@@ -19,7 +19,7 @@
       "Career",
       "Growth"
     ],
-    "defline": "The Virtuoso stands at your Hour Gate, in plain view: your later years are when people hear you most clearly.",
+    "defline": "The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly.",
     "reading": "In later life you do your boldest work, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you speak more freely each year, and some who hold rank resent it. You keep changing while there is something new to learn. You pass your talent to the people after you, children or younger relatives or someone you train, along with your dislike of being told what to do.",
     "teaser": "Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example.",
     "domain_readings": {
@@ -93,6 +93,9 @@
         "domain_climb.Growth.lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching.",
         "domain_readings.Growth": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule.",
         "shadow_line": "When having the last word becomes your only goal, you end up right, ringing and alone."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Virtuoso stands at your Hour Gate, in plain view: your later years are when people hear you most clearly."
       }
     }
   },
@@ -289,6 +292,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-80 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): 'Ringing' is not a state a person ends up in."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

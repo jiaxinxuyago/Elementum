@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Wealth · Growth |
-| `defline` | The Horizon stands at your Hour Gate, in plain view: people see your later years as busy with new chances and new ventures. |
+| `defline` | The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures. |
 | `reading` | In later life younger people seek you out, because you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new field or a new venture when others your age are winding down. The people after you, children or younger relatives or someone you train, get more of your time and money than you planned. You are remembered for what you started more than for what you kept. |
 | `teaser` | You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork. |
 | `domain_readings.Wealth` | Your money stays lively to the end of your life, with late ventures, late windfalls and a door to new chances that stays ajar. Put your estate in writing early, because your giving runs years ahead of your paperwork. Do it while it is easy, then keep playing, since a wide finish suits you. |
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the openness leaks: every prospect funded, every trip taken. Map the estate first. Then wander freely. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter keeps the door open: opportunity stays your friend past every retirement age, and the last decades run wide, peopled, and in motion. Expect to be the elder with the newest stories. Map the estate early, then spend the rest of the era collecting more. |
 | `retired_2026-11-29_reaudit.relations` | You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger, and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts. |
+| `retired_2026-11-29_au.defline` | The Horizon stands at your Hour Gate, in plain view: people see your later years as busy with new chances and new ventures. |

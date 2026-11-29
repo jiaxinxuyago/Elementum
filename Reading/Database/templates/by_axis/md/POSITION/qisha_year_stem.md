@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Social · Career |
-| `defline` | The General stands at your Year Gate, in plain view: from childhood people saw you as someone strong under pressure. |
+| `defline` | The General stands at your Year Gate, in plain view. From childhood people saw you as someone strong under pressure. |
 | `reading` | Your early life carried pressure that others could see, a demanding home or a tough school or a name you had to defend. Because you were tested young and in public, people learned to respect you early, and authority came to you sooner than to your friends. That start made you hard to push around, and you still take the measure of every new group or job before you settle into it. |
 | `teaser` | People watched you carry real pressure from the start, and it forged you early. Authority found you young and still tests you, so plan for it. |
 | `domain_readings.Social` | You sort the people in your life by respect, and they either match your intensity or orbit around it, and both suit you. You walked into each group as a force and learned diplomacy later, if you learned it at all. Keep two peers who push back, because without friction you forget how heavy your authority is. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Career` | You met authority young, first as a weight you carried and later as a rank you held. Jobs with real stakes keep finding you, and you keep turning them into wins, because that early pressure became your qualification. Choose fields worth wearing your armor for, since you wear it either way. |
 | `retired_2026-11-29_reaudit.turn_friction` | When your armor stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose. |
 | `retired_2026-11-29_reaudit.relations` | You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and, in their own way, shaped you most. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was. |
+| `retired_2026-11-29_au.defline` | The General stands at your Year Gate, in plain view: from childhood people saw you as someone strong under pressure. |

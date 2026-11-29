@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
-| `defline` | The Rival lives inside your Hour Gate: what you build in later life you will share, and you will defend your part of it. |
+| `defline` | The Rival lives inside your Hour Gate. What you build in later life you will share, and you will defend your part of it. |
 | `reading` | Your later life stays loud and full, with children or younger relatives or someone you train arguing with you and for you. Because you value being matched more than being obeyed, you are drawn to the bold ones, and you give them more than you promised yourself. You share most of what you build late, and you hold on to your part only where you fixed its size early. |
 | `teaser` | You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request. |
 | `domain_readings.Family` | In your Late Chapter you live in a lively family of children and younger relatives who have your boldness and their own sense of direction. Your household argues because it cares. Do not mistake their independence for distance, because they show love by pushing back. Set the table anyway, referee lightly, and you find the noise is the warmth. |
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter stays loud: heirs with opinions, ventures that refuse retirement, a household that debates at dinner. The last decades run warmer and riskier than most people’s, and they suit you. Keep the fire. Fence the fuel. |
 | `retired_2026-11-29_reaudit.domain_climb.Family.lived` | In your Late Chapter your family has grown louder, with the people after you claiming your time, your backing and your money. You have given more than you meant to, and you would do most of it again. |
 | `retired_2026-11-29_reaudit.domain_readings.Wealth` | In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted. |
+| `retired_2026-11-29_au.defline` | The Rival lives inside your Hour Gate: what you build in later life you will share, and you will defend your part of it. |

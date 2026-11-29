@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Social |
-| `defline` | The General stands at your Month Gate, in plain view: at work people see someone who can handle pressure. |
+| `defline` | The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure. |
 | `reading` | Authority shows on you before you say a word, and you are handed the hard jobs early. Because you meet pressure head on, you rise fastest in work with real stakes, and the crises that break others build your name. The friends you keep are mostly people who went through a hard stretch beside you, and colleagues respect you before they warm to you. |
 | `teaser` | The working world reads command on you before you speak. Careers with stakes suit you, and you rise fastest where others crack. |
 | `domain_readings.Career` | You look like the one in charge before you say anything, and you are at your best in high-stakes work like operations, crises and leading under strain. You climb fastest exactly where other people crack. Pick the battles worth your strength and hand the skirmishes to others. Either way, you grow into real authority in your Home Chapter. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_reaudit.teaser` | The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived` | Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the project rescued. Your promotions have come out of the worst weeks, each one earned by the nerve you showed when a project was close to failing. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived_past` | Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the project rescued. Your promotions came out of the worst weeks, each one earned by the nerve you showed when a project was close to failing. |
+| `retired_2026-11-29_au.defline` | The General stands at your Month Gate, in plain view: at work people see someone who can handle pressure. |

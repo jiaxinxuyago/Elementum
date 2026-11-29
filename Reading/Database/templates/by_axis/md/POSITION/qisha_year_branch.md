@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Growth · Health |
-| `defline` | The General lives inside your Year Gate: underneath your early years was a weight you carried quietly. |
+| `defline` | The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly. |
 | `reading` | Your first home asked a lot of you as a child, and you gave it more strength than anyone thought to ask about. Because you had to be strong early, you learned to stay calm in a crisis and uneasy when life goes easy. The same strength left a habit of carrying everything alone, and you still keep your tiredness to yourself. Each hard stretch since has added to what you can carry, and you are steadier for it. |
 | `teaser` | You carried a weight as a child that no one saw, and you turned it into spine. You rise in a crisis, because hard times are what you know best. |
 | `domain_readings.Family` | You were forged early and in private, under a weight that pressed on you where no one watched. As an adult you give your household the protection you went without. Let them see your softness now and then, because protection that comes with warmth lands twice as deep. |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now, through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a scar. |
 | `retired_2026-11-29_reaudit.health_line` | You have deep reserves and spend them in private, so exhaustion reaches you before you heed any warning. Set up your own warning signs and then heed them. |
 | `retired_2026-11-29_reaudit.relations` | Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honor what held you, forgive what pressed you and keep your strength either way. |
+| `retired_2026-11-29_au.defline` | The General lives inside your Year Gate: underneath your early years was a weight you carried quietly. |

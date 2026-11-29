@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
-| `defline` | The Rival lives inside your Year Gate: in your first home almost everything was shared, and almost everything was claimed. |
+| `defline` | The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed. |
 | `reading` | As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Because nothing at home stayed yours for long, you learned to give quickly and to keep a quiet count. Your family reaches for your help and your money first, and you say yes before you have worked out what it costs. |
 | `teaser` | You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first. |
 | `domain_readings.Family` | As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the pool floods: every relative a stakeholder in your wallet. Post the boundaries kindly and hold them plainly. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter blurred mine and yours: a household of pooled resources and open hands, where sharing was survival and boundaries were rude. It made you brave about money and loose about ownership. Expect both to echo lifelong. Keep the bravery. Upgrade the paperwork. |
 | `retired_2026-11-29_reaudit.turn_catalyst` | You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty. |
+| `retired_2026-11-29_au.defline` | The Rival lives inside your Year Gate: in your first home almost everything was shared, and almost everything was claimed. |

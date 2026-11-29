@@ -19,7 +19,7 @@
       "Family",
       "Wealth"
     ],
-    "defline": "The Horizon lives inside your Year Gate: underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+    "defline": "The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family.",
     "reading": "Someone in your family left home to look for something better, and you grew up hearing about it. Because moving was part of how your family got by, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to.",
     "teaser": "You carry the restlessness of a wanderer somewhere back in your family. You find more of your openings far from home, farther than feels comfortable.",
     "domain_readings": {
@@ -80,6 +80,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_readings.Wealth": "Your money carries a passport, because you find your openings away from home, in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Horizon lives inside your Year Gate: underneath your settled surface sits a pull toward somewhere else, carried down your family."
       }
     }
   },
@@ -229,6 +232,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-070 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

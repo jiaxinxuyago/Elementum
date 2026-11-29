@@ -20,7 +20,7 @@
       "Social",
       "Career"
     ],
-    "defline": "The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see.",
+    "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
     "reading": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. In your circle and at home your name is one people rely on, and you keep it in good order.",
     "teaser": "Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
     "domain_readings": {
@@ -110,6 +110,9 @@
         "teaser": "Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
         "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from three generations away. Retire the inspector in you and keep the grandparent.",
         "domain_readings.Social": "You gain standing as you age, with honors that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see."
       }
     }
   },
@@ -374,6 +377,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Growth · Health |
-| `defline` | The Sage lives inside your Year Gate: underneath your childhood was real care, steady enough to trust. |
+| `defline` | The Sage lives inside your Year Gate. Underneath your childhood was real care, steady enough to trust. |
 | `reading` | Someone in your first home gave you decent, patient care, and the ease it gave you became the way you meet the world. Because care reached you early, you trust people first, and you find the protective ones quickly. The same safety made leaving it hard, and you have stayed in comfortable places longer than they helped you grow. You still sleep and eat better after a hard season once you are back with the people who love you. |
 | `teaser` | You carry real nurture from your first years, a mother’s warmth that took. You trust people by default, and protectors you did not ask for keep turning up. |
 | `domain_readings.Family` | You were nurtured for real early on, by a mother’s warmth that sank in or by a caretaker whose steadiness became your own. You trust first because trust proved itself to you early. Guard that habit, because it is rarer than any talent and worth more. |
@@ -74,3 +74,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the holding never loosens: comfort as gravity. Leave the nest monthly, voluntarily, and return proud. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter was held: nurture deep enough to become your nervous system, warmth that still steadies your pulse in hard seasons. Those roots are your lifelong advantage. Expect to trust first and be right about it more often than the guarded ever are. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | You were nurtured for real early on, by a mother’s warmth that sank in or by a caretaker whose steadiness became your own nervous system. You trust first because trust proved itself to you early. Guard that habit, because it is rarer than any talent and worth more. |
+| `retired_2026-11-29_au.defline` | The Sage lives inside your Year Gate: underneath your childhood was real care, steady enough to trust. |

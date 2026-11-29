@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Growth |
-| `defline` | The Twin holds your strongest seat, inside your Month Gate: your working years run on your own effort. |
+| `defline` | The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort. |
 | `reading` | Under everything you do at work sits a need to own it, the skill and the result and the name on it. Because depending on anyone feels like losing yourself, you have built your working life on effort nobody else can claim. You learn the same way, slowly and in full, until a skill is yours to the last detail. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result. |
 | `teaser` | In your prime you run on your own engine, and careers built alone hold while those built on rescue stall. Write equity and credit down early to keep them clean. |
 | `domain_readings.Career` | You drive your own career, owning the work whole, setting your own standards and putting your name on the results. You flourish where your freedom is real and suffocate where it is only for show. Ask employers about freedom before you ask about salary. You get twice as much done alone, with no one else on the other handle. |
@@ -67,3 +67,4 @@
 | `retired_2026-11-29_reaudit.health_line` | You run hot and quiet at work, pushing on until your body stops. Schedule rest as a task, because your body will not ask for it. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived` | You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that carries your name alone, made in the jobs that gave you a free hand. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived_past` | From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You came out of those years with a body of work under your name alone, made in the jobs that gave you a free hand. |
+| `retired_2026-11-29_au.defline` | The Twin holds your strongest seat, inside your Month Gate: your working years run on your own effort. |

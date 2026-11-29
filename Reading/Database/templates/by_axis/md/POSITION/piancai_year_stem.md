@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Wealth · Family |
-| `defline` | The Horizon stands at your Year Gate, in plain view: your first home spent openly on people and on chances. |
+| `defline` | The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances. |
 | `reading` | You grew up in a family that spent on guests, gifts and new plans, and everyone who visited could see it. Because money moved freely in the house you grew up in, you learned to spot a chance quickly and to hold cash loosely. That ease with risk has served you well, and you still give faster than you keep. |
 | `teaser` | As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still. |
 | `domain_readings.Wealth` | You learned early that money moves, in a household that spent on people and chances and found its money through open doors rather than vaults. You picked up their eye for openings and their loose grip on cash. Keep one account fixed and out of charm’s reach, and leave the rest in play where it belongs. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Wealth.recognition` | You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a store apart from your generosity, and a windfall rarely stays long enough to start one. |
 | `retired_2026-11-29_reaudit.turn_friction` | When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honor that generosity by adding the one thing they skipped, a floor of savings beneath it. |
+| `retired_2026-11-29_au.defline` | The Horizon stands at your Year Gate, in plain view: your first home spent openly on people and on chances. |

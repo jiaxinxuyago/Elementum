@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
-| `defline` | The Horizon lives inside your Hour Gate: underneath your later years runs a wish to keep moving and keep meeting people. |
+| `defline` | The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people. |
 | `reading` | In later life you want plans on the calendar and people arriving from far away. Because new places and new company keep you lively, a quiet year weighs on you more than a busy one, and you spend on trips without much counting. Those who come after you, children or younger relatives or someone you train, pick up some of your restlessness as your family gathers in bursts. You count those gatherings as your real wealth, and you pay for most of them yourself. |
 | `teaser` | You keep your later years wide open, with travel, new ventures and younger company. Money reaches you more easily while part of your life stays on the move. |
 | `domain_readings.Family` | In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologising. They are what your family really inherits from you, and you are the natural one to sponsor them. |
@@ -80,3 +80,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Family` | In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologizing. They are what your family really inherits from you, and you are the natural one to sponsor them. |
 | `retired_2026-11-29_reaudit.domain_readings.Wealth` | Your money keeps moving in later life, into ventures, trips and your family’s growth, and all of it draws on your reach. You need one discipline, a floor of savings that stays put while you travel. Set that floor, then leave it alone, and let the rest circulate the way your money likes to. |
 | `retired_2026-11-29_reaudit.relations` | You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by traveling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving. |
+| `retired_2026-11-29_au.defline` | The Horizon lives inside your Hour Gate: underneath your later years runs a wish to keep moving and keep meeting people. |

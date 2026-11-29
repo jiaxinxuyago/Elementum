@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Social · Wealth |
-| `defline` | The Horizon lives inside your Day Gate, the seat of your partner: your private life always has an opening in it. |
+| `defline` | The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it. |
 | `reading` | You want a home life with somewhere to go in it, and you are drawn to people whose world is wider than yours. Because your openings come through the people closest to you, love and opportunity arrive together for you more often than for most. Your home years open wider than any before them, and you share them with a person whose world is bigger than your own. |
 | `teaser` | You are drawn to partners with range, people who open doors you would not find alone. Marriage, for you, is also where opportunity walks in. |
 | `domain_readings.Love` | You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting. |
@@ -85,3 +85,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties the partners you chose each came with a world attached, a circle of friends or a plan to move or a family that took you in. With each of them, you stayed a little longer for the life around them than for the person. |
 | `retired_2026-11-29_reaudit.domain_climb.Social.lived_past` | In your late thirties and forties most of your friendships began as an invitation into someone else's circle, on a trip or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in. |
 | `retired_2026-11-29_reaudit.domain_climb.Wealth.lived_past` | In your late thirties and forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought you chances only widened. |
+| `retired_2026-11-29_au.defline` | The Horizon lives inside your Day Gate, the seat of your partner: your private life always has an opening in it. |

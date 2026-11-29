@@ -19,7 +19,7 @@
       "Career",
       "Wealth"
     ],
-    "defline": "The Horizon lives inside your Month Gate: under your working years runs a quiet sense of where value is about to move.",
+    "defline": "The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move.",
     "reading": "You sense where prices and people and fashions are heading before most of the people around you, and you build your work on that instinct. Because you trust it more than any plan, you earn in waves, with strong seasons followed by flat ones. Each good run makes you want a bigger one, and the gains go back into the next chance. You keep most in the years when someone patient holds what you bring in.",
     "teaser": "In your prime you work on a trader’s instinct, sensing value moving before it moves. Trust it out in the field, and let someone patient keep the vault.",
     "domain_readings": {
@@ -77,6 +77,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_climb.Career.lived_past": "In your twenties and early thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Horizon lives inside your Month Gate: under your working years runs a quiet sense of where value is about to move."
       }
     }
   },
@@ -233,6 +236,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

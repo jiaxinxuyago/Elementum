@@ -19,7 +19,7 @@
       "Family",
       "Wealth"
     ],
-    "defline": "The Steward lives inside your Year Gate: underneath your first years lay a careful home where nothing was wasted.",
+    "defline": "The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted.",
     "reading": "You took in your family's habits with money before you could name them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, you save quietly and early, and your money grows in ways other people mistake for a windfall. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years.",
     "teaser": "Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices.",
     "domain_readings": {
@@ -80,6 +80,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "relations": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Steward lives inside your Year Gate: underneath your first years lay a careful home where nothing was wasted."
       }
     }
   },
@@ -229,6 +232,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-074 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Decades later\" cannot be true for a reader in their twenties, and \"honor\" is American spelling."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

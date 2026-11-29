@@ -20,7 +20,7 @@
       "Growth",
       "Mind"
     ],
-    "defline": "The Sage stands at your Hour Gate, in plain view: in later life you are seen as the one who teaches and protects.",
+    "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
     "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone’s. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
     "teaser": "Later on you become the elder people consult, keeping your knowledge warm by giving it away. Teach on purpose, because history keeps the protection you give.",
     "domain_readings": {
@@ -112,6 +112,9 @@
         "domain_climb.Mind.ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with.",
         "domain_readings.Growth": "In your later years you grow by giving your learning a form, in classes, letters and notes that last after you. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
         "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone's. Your family treats you as the person to call when something goes wrong. You hear other people's troubles far more often than anyone asks after you, and you feel that on quiet evenings."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Sage stands at your Hour Gate, in plain view: in later life you are seen as the one who teaches and protects."
       }
     }
   },
@@ -365,6 +368,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-97 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): 'Often' is on the hedge list."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

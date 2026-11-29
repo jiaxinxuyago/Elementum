@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Growth · Family |
-| `defline` | The Twin stands at your Hour Gate, in plain view: people see you run your later life on your own terms. |
+| `defline` | The Twin stands at your Hour Gate, in plain view. People see you run your later life on your own terms. |
 | `reading` | In later life you run your own affairs and turn down help politely, and the people around you notice. Because standing on your own is how you show who you are, children or younger relatives or someone you train learn self-reliance from watching you. You go on learning new skills long after most people stop. You pay for that independence with a distance the young find hard to cross. |
 | `teaser` | You grow older on your own terms and make it look easy. Younger people learn your independence by watching, so keep a door open while you stand alone. |
 | `domain_readings.Growth` | You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use those decades to finish becoming who you are. |
@@ -78,3 +78,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Growth.recognition` | You measure yourself against your own last attempt, never against the crowd. Because your own standard is the only one you answer to, you keep raising it long after anyone else is watching. You grow best alone, at the price of the help you turn down. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both after you are gone. |
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use your last decades to finish becoming who you are. |
+| `retired_2026-11-29_au.defline` | The Twin stands at your Hour Gate, in plain view: people see you run your later life on your own terms. |

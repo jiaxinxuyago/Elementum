@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Career · Growth · Family |
-| `defline` | The General stands at your Hour Gate, in plain view: in later life people see your authority before your warmth. |
+| `defline` | The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth. |
 | `reading` | You keep working under pressure in later life, and people go on bringing you the hard problems because you still take them. Because demanding work is how you know you matter, stopping feels like losing your place, and you keep growing in how calmly you carry the load. You set the standard for the people who come after you, children or younger relatives or someone you train, and they respect you more than they relax around you. |
 | `teaser` | You keep command to the end, and younger people both fear you and follow you. Your later authority is real, so soften your orders and their loyalty doubles. |
 | `domain_readings.Career` | You lead to the very end, on boards and councils, and you still get the midnight call because you still pick up. Your authority in later life deepens instead of fading. Keep one campaign running past any retirement age, because purpose is your pension and it pays you in rank. |
@@ -93,3 +93,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter keeps the watch: the last decades carry authority that refuses to retire, and the young both fear and follow you. Expect to be consulted in every crisis until the end. Plan the softening deliberately. Late warmth from a commander lands like knighthood. |
 | `retired_2026-11-29_reaudit.health_line` | Your strength in later life is real, and you hoard tension in your body as well. Take your armor off every night, with a small ritual if that helps. |
 | `retired_2026-11-29_reaudit.turn_catalyst` | When you decline the service your authority is ready for, you leave your watch unmanned. Answer the next call, since these years honor the people who still answer. |
+| `retired_2026-11-29_au.defline` | The General stands at your Hour Gate, in plain view: in later life people see your authority before your warmth. |

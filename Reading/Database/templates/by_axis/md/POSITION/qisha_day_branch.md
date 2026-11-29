@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Health |
-| `defline` | The General lives inside your Day Gate, the seat of your partner: your closest bond runs on force and pressure. |
+| `defline` | The General lives inside your Day Gate, the seat of your partner. Your closest bond runs on force and pressure. |
 | `reading` | You are drawn to a partner whose will is as strong as yours, and a calm match has not held you for long. Because pressure is what makes you feel alive, your home life runs hot, and a fight that runs for days shows first in how badly you sleep. You stay longest with a partner who pushes in the same direction as you, toward the work and the home you are building together. |
 | `teaser` | Up close you want intensity, a partner with force and a home with some weather in it. Your love holds when you both turn that pressure outward together. |
 | `domain_readings.Love` | You want a love that is anything but mild, with a partner who has force of their own. Your marriage thrives when you two aim that pressure outward, at shared missions, shared projects and shared rivals. If you turn it on each other, the same charge becomes an argument without end, so keep it aimed outward. |
@@ -75,3 +75,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your home chapter has weather: the adult decades build a household with force in it, passion, campaigns, renovation in every sense. Expect a marriage that could run a company. The era’s discipline is keeping the war outside the walls, and it is learnable. |
 | `retired_2026-11-29_reaudit.domain_climb.Health.lived_past` | In your late thirties and forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke. |
+| `retired_2026-11-29_au.defline` | The General lives inside your Day Gate, the seat of your partner: your closest bond runs on force and pressure. |

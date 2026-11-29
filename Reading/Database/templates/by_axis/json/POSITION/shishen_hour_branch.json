@@ -19,7 +19,7 @@
       "Family",
       "Health"
     ],
-    "defline": "The Artisan lives inside your Hour Gate: your later life settles into good food, deep sleep and people who keep coming back.",
+    "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
     "reading": "In later life you get to enjoy the comfort you have worked for, and your home fills with younger people and long friendships. Because care has always meant a good meal and a warm bed to you, you keep feeding whoever comes, whether they are children or younger relatives or someone you train. Ease is both the reward of those years and their one risk, and you stay well for as long as your days keep a rhythm.",
     "teaser": "Your ease deepens with age, and your later years stand on comfort earned, kept and shared. Keep a warm table and steady sleep, and company stays with you.",
     "domain_readings": {
@@ -91,6 +91,9 @@
       "retired_2026-11-29_reaudit": {
         "relations": "Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
         "shadow_line": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Artisan lives inside your Hour Gate: your later life settles into good food, deep sleep and people who keep coming back."
       }
     }
   },
@@ -269,6 +272,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-77 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas, and American 'cozy'."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

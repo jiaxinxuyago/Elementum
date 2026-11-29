@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Growth |
-| `defline` | The Magistrate lives inside your Year Gate: underneath your early years was a quiet order you absorbed as a child. |
+| `defline` | The Magistrate lives inside your Year Gate. Underneath your early years was a quiet order you absorbed as a child. |
 | `reading` | Rules in your first home were felt more than spoken, and you took them in before you could name them. Because order meant safety to you when you were small, you formed a firm sense of right and a strong conscience early. The same conscience keeps a close record of your mistakes, and guilt reaches you faster than it reaches most people. You still measure yourself by the standards you learned at home, and you do best wherever the next step is written down. |
 | `teaser` | Discipline was the air of your early home, felt more than announced. It gave you a straight spine. Institutions will trust you early and promote you steadily. |
 | `domain_readings.Family` | Your early home ran on discipline that you felt more than heard, and it straightened your spine before you knew you had one. Your family runs on expectations that each of you keeps. Keep them out of love and not out of fear, because that choice decides how the order ages in you. |
@@ -66,3 +66,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter internalized the frame: discipline absorbed so young it feels like temperament. Those years installed a conscience that files reports and a spine that never slouches. Expect structure to remain your native climate. Renovate it whenever it stops fitting. |
 | `retired_2026-11-29_reaudit.domain_climb.Family.recognition` | The expectations you grew up with stay with you, and you feel uneasy when a family duty goes undone. Because approval at home came through doing things right, you check yourself against what your elders would think. Your bond with your family is strong and dutiful, with a pull you feel wherever you live. |
 | `retired_2026-11-29_reaudit.turn_catalyst` | You have discipline to spare and no chosen framework, so it sits idle. Enroll in one worthy program this year, because your discipline wants a ladder. |
+| `retired_2026-11-29_au.defline` | The Magistrate lives inside your Year Gate: underneath your early years was a quiet order you absorbed as a child. |

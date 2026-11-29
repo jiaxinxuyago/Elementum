@@ -19,7 +19,7 @@
       "Love",
       "Wealth"
     ],
-    "defline": "The Rival lives inside your Day Gate, the seat of your partner: your love life carries real stakes, in money and in pride.",
+    "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
     "reading": "You are drawn to bold partners with strong opinions and their own way with money, and a mild love has rarely held you long. Because you feel most alive when someone pushes back, your home is lively and loud, full of debate and shared bets. Money is where the two of you clash most, since you both want your way. You keep the peace best where each of you holds an account of your own, and the arguments turn back to love.",
     "teaser": "You fall for bold ones, partners with fire and opinions. Home will never be dull, and it stays happy when the money keeps separate lanes.",
     "domain_readings": {
@@ -86,6 +86,9 @@
         "domain_readings.Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money.",
         "domain_climb.Love.lived_past": "In your late thirties and forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
         "domain_climb.Wealth.lived_past": "In your late thirties and forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Rival lives inside your Day Gate, the seat of your partner: your love life carries real stakes, in money and in pride."
       }
     }
   },
@@ -272,6 +275,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

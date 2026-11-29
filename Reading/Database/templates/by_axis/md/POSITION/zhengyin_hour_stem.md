@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Family · Growth · Mind |
-| `defline` | The Sage stands at your Hour Gate, in plain view: in later life you are seen as the one who teaches and protects. |
+| `defline` | The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects. |
 | `reading` | Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone’s. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings. |
 | `teaser` | Later on you become the elder people consult, keeping your knowledge warm by giving it away. Teach on purpose, because history keeps the protection you give. |
 | `domain_readings.Family` | By your Late Chapter you are the elder your family turns to for advice, keeping what you know warm and giving it away, and your protection reaches your grandchildren. Your children and students carry your teaching further than your name will go. Teach on purpose in these years, because the shelter you build is what lasts. |
@@ -94,3 +94,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Mind.ahead` | Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and most yourself when someone leaves understanding more than they came with. |
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | In your later years you grow by giving your learning a form, in classes, letters and notes that last after you. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you. |
 | `retired_2026-11-29_reaudit.reading` | Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone's. Your family treats you as the person to call when something goes wrong. You hear other people's troubles far more often than anyone asks after you, and you feel that on quiet evenings. |
+| `retired_2026-11-29_au.defline` | The Sage stands at your Hour Gate, in plain view: in later life you are seen as the one who teaches and protects. |

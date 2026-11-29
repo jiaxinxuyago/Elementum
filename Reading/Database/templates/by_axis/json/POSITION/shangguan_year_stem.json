@@ -19,7 +19,7 @@
       "Social",
       "Mind"
     ],
-    "defline": "The Virtuoso stands at your Year Gate, in plain view: you were known early as the bright child who answered back.",
+    "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
     "reading": "In class you spotted the flaws in lessons and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work.",
     "teaser": "You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage.",
     "domain_readings": {
@@ -79,6 +79,9 @@
       "retired_2026-11-29_reaudit": {
         "domain_climb.Social.lived": "When you were a child, your remarks were the ones other people repeated, at home and in class. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you.",
         "reading": "In class you spotted the flaw in a lesson and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Virtuoso stands at your Year Gate, in plain view: you were known early as the bright child who answered back."
       }
     }
   },
@@ -234,6 +237,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-063 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A single scene where Q9 asks for a definite pattern."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

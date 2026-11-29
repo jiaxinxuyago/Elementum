@@ -64,7 +64,6 @@ for (const [k, t] of Object.entries(depth)) {
 // 5 · the Blueprint: missing (and its no-hour version), seen, the season needs, the close
 for (const gid of GODS) {
   add({ key: `GOD ${gid} · missing`, kind: 'missing', page: 'bp-missing', family: 'missing', text: depth[`GOD ${gid} · missing`] });
-  add({ key: `GOD ${gid} · missing.open`, kind: 'missing', page: 'bp-missing', family: 'missing.open', text: depth[`GOD ${gid} · missing.open`] });
   for (const k of ['seen.plain', 'seen.inside']) add({ key: `GOD ${gid} · ${k}`, kind: 'seen', page: `bp-${k}`, family: k.replace('.', '-'), text: depth[`GOD ${gid} · ${k}`] });
   for (const s of ['shown', 'rooted', 'hidden']) add({ key: `GOD ${gid} · season_need.${s}`, kind: 'season_need', page: 'bp-need', family: `need.${s}`, text: depth[`GOD ${gid} · season_need.${s}`] });
 }

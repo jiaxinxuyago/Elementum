@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Mind · Growth · Career |
-| `defline` | The Alchemist holds your strongest seat, inside your Month Gate: your working years run on thinking done in private. |
+| `defline` | The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private. |
 | `reading` | You do your real thinking alone, on questions most people find strange, and your work is built on it. Because you trust what you have worked out yourself more than what you were taught, you look quiet from outside while the real work happens inside. You found your important teachers off the usual path, and you are slowly becoming the odd teacher someone else needs. |
 | `teaser` | You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not. |
 | `domain_readings.Mind` | You think in a private laboratory, taking ideas in from the side, letting them develop in silence and then reaching conclusions that look sudden to anyone who missed the years of work underneath. Trust that slow incubation. Feed your thinking instead of rushing it, and it repays each strange book and quiet hour with interest. |
@@ -76,3 +76,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Mind.recognition` | You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached alone, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, and it is the thing that matters most. |
 | `retired_2026-11-29_reaudit.domain_readings.Career` | Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your specialty in public and let the strange work find you, because it is already looking for you. |
 | `retired_2026-11-29_reaudit.relations` | Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. They were sent your way, and in time you become one yourself. |
+| `retired_2026-11-29_au.defline` | The Alchemist holds your strongest seat, inside your Month Gate: your working years run on thinking done in private. |

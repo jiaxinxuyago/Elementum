@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
-| `defline` | The Steward lives inside your Year Gate: underneath your first years lay a careful home where nothing was wasted. |
+| `defline` | The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted. |
 | `reading` | You took in your family's habits with money before you could name them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, you save quietly and early, and your money grows in ways other people mistake for a windfall. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years. |
 | `teaser` | Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices. |
 | `domain_readings.Family` | Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you. |
@@ -67,3 +67,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the counting tightens: every joy invoiced against the future. Spend one planned sum on pure delight. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter was quietly provisioned: a childhood of counted carefully and enough, where money had manners and promises held. The solvency you absorbed before understanding it remains your deepest asset. Expect stability to follow you the way it furnished those first years. |
 | `retired_2026-11-29_reaudit.relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them. |
+| `retired_2026-11-29_au.defline` | The Steward lives inside your Year Gate: underneath your first years lay a careful home where nothing was wasted. |

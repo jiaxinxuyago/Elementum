@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Family |
-| `defline` | The Magistrate lives inside your Day Gate, the seat of your partner: you love seriously, with promises meant to last. |
+| `defline` | The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last. |
 | `reading` | You want love that is committed and clear, with a partner whose word holds as firmly as yours. Because keeping promises is how you show care, you judge a partner from the start by what they do on ordinary days. Over time that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. The home you build with a partner becomes the steadiest place in your family, and you keep it that way on purpose. |
 | `teaser` | You are made for committed love, a principled partner and a home run on kept promises. Your life steadies once you marry, and you want romance with weight that stays. |
 | `domain_readings.Love` | You are happiest in committed love, with a principled partner, promises kept on ordinary days and a romance that lands with weight and stays put. You feel settled once the ring is on. Choose character first and chemistry a close second, and keep up the small ceremonies, because your love lives on the forms you keep. |
@@ -76,3 +76,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Family.lived` | Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it. |
 | `retired_2026-11-29_reaudit.domain_climb.Family.lived_past` | From your mid-thirties through your forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties the relationships that mattered to you were serious from the start, with plans made and promises kept. You kept your word in them even after the feeling faded, slow to admit when a promise outlived the love inside it. |
+| `retired_2026-11-29_au.defline` | The Magistrate lives inside your Day Gate, the seat of your partner: you love seriously, with promises meant to last. |

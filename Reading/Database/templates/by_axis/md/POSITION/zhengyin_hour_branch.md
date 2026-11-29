@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Health · Mind |
-| `defline` | The Sage lives inside your Hour Gate: underneath your later years is a quiet store of care, given back. |
+| `defline` | The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back. |
 | `reading` | Accepting help feels strange to you, because for most of your life you have done the looking after. In later life help reaches you anyway, as care from children or younger relatives or someone you trained, and you learn to take it slowly. Your days settle into steady routines of reading, rest and good company, and your mind stays clear on them. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so. |
 | `teaser` | You lean on quiet backing in later years, goodwill returned like a pension, children who shelter you and easy sleep. You draw on the kindness you bank early. |
 | `domain_readings.Family` | In your Late Chapter you draw on quiet backing from your family, with children who look out for you and decades of goodwill coming back as care. You taught them how by your own example. Accept their help when it arrives, because they learned it by watching you, and turning it down undoes the lesson. |
@@ -89,3 +89,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter is quietly banked: decades of kindness paying out as shelter, sleep, and company that arrives unbidden. Expect the gentlest old age your line has seen. You built it deposit by deposit. Draw it down without guilt. |
 | `retired_2026-11-29_reaudit.domain_climb.Health.recognition` | You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others carry your pace for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge. |
 | `retired_2026-11-29_reaudit.relations` | Later on you are looked after by your children, your old students and the neighbors you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work. |
+| `retired_2026-11-29_au.defline` | The Sage lives inside your Hour Gate: underneath your later years is a quiet store of care, given back. |

@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Mind · Social |
-| `defline` | The Alchemist stands at your Year Gate, in plain view: as a child you were seen as watchful, deep and a little apart. |
+| `defline` | The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart. |
 | `reading` | Adults noticed early that you learned differently from other children, and some of them were unsure what to make of it. Because you took in the world on your own terms, teachers found you older than your years and other children found you hard to read. That early difference still shapes how people see you, thoughtful and selective and slow to open up. You let a few friends close in place of a crowd, and you have not regretted the trade. |
 | `teaser` | You were the watchful child who learned differently, and your path stays unusual. Your living comes from the strange skills you gathered early, in a way few people predicted. |
 | `domain_readings.Mind` | Your mind stood out from the start, reading sideways, learning at strange angles and reaching answers by unmarked roads. People still know you by that odd lens, and it is what they end up paying you for. Feed your mind something strange on a schedule, because ordinary input starves it. |
@@ -64,3 +64,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the lens caps itself: perception rationed, oddness disguised. Show the strange skill openly this month. It was always the asset. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the watching replaces the joining: life observed from the doorway. Enter one gathering fully, coat off. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter watched from the doorway: visibly different, quietly cataloguing, gathering the strange skills nobody assigned. Those years built the unusual instrument you became. Expect the oddness of your beginnings to keep converting into the authority of your middles. |
+| `retired_2026-11-29_au.defline` | The Alchemist stands at your Year Gate, in plain view: as a child you were seen as watchful, deep and a little apart. |

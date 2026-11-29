@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Social |
-| `defline` | The Twin lives inside your Day Gate, the seat of your partner: you love as an equal, and only as an equal. |
+| `defline` | The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal. |
 | `reading` | At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you track who conceded the last argument, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you. |
 | `teaser` | In love you need an equal, someone with a spine that matches yours. Marriage will feel like a partnership of captains, and it works when neither keeps score. |
 | `domain_readings.Love` | You want a partner whose will matches yours, because romance built on leaning does not hold you and admiration draws you in. In marriage you do best as one of two captains sharing a single map. Let your partner carry you now and then. It is the hardest move you make, and the one that brings you closest. |
@@ -76,3 +76,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Social.lived_past` | In your late thirties and forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction. |
 | `retired_2026-11-29_reaudit.domain_climb.Social.recognition` | Your closest friends are the few you would let into your home, people who stand level with you. Because an equal footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and can say why each person in it is there. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind. |
+| `retired_2026-11-29_au.defline` | The Twin lives inside your Day Gate, the seat of your partner: you love as an equal, and only as an equal. |

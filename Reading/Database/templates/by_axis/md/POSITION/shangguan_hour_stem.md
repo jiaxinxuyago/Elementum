@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Career · Growth |
-| `defline` | The Virtuoso stands at your Hour Gate, in plain view: your later years are when people hear you most clearly. |
+| `defline` | The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly. |
 | `reading` | In later life you do your boldest work, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you speak more freely each year, and some who hold rank resent it. You keep changing while there is something new to learn. You pass your talent to the people after you, children or younger relatives or someone you train, along with your dislike of being told what to do. |
 | `teaser` | Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example. |
 | `domain_readings.Career` | Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember. |
@@ -78,3 +78,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Growth.lived` | In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You grew more from each break than in the calmer years before, though each one looked risky to everyone watching. |
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule. |
 | `retired_2026-11-29_reaudit.shadow_line` | When having the last word becomes your only goal, you end up right, ringing and alone. |
+| `retired_2026-11-29_au.defline` | The Virtuoso stands at your Hour Gate, in plain view: your later years are when people hear you most clearly. |

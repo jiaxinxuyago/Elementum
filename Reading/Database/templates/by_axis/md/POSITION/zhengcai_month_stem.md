@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Wealth |
-| `defline` | The Steward stands at your Month Gate, in plain view: at work you are known as the one trusted with the money. |
+| `defline` | The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money. |
 | `reading` | You are handed the budget, the accounts and the jobs that need order in every place you work. Because being relied on is how you prove your worth, you take on other people's messes and sort them without fuss. Your income rises on a steady schedule, and your standing rises with it. You are needed everywhere at work, and you are thanked less than you are used. |
 | `teaser` | Employers trust you with money, and rightly. Your career rewards you for keeping value safe in steady roles with real budgets, and your money grows on schedule, not by surprise. |
 | `domain_readings.Career` | At work people rightly trust you with the money, because budgets balance, chaos gets sorted and value stays put when you are near. Roles that look after money pay you in rank and in reputation, and the reputation keeps paying for longer. Charge properly for your reliability, because it is a premium service dressed in modest clothes. |
@@ -66,3 +66,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter earns trust first and money second: the prime decades hand you stewardship, then keys, then titles, in that order. Expect advancement that looks slow yearly and remarkable by decade. The era pays your reliability compound interest. Collect it without apology. |
 | `retired_2026-11-29_reaudit.domain_readings.Wealth` | You build wealth on schedule, banking your salary and earning each raise, on a smooth line while other people spike and crash. The pattern rewards your patience and punishes borrowed excitement. Stay in your own lane, with steady work and steady saving, and that lane keeps rising, because for you predictability is what pays. |
 | `retired_2026-11-29_reaudit.relations` | At work your people are the bosses who hand you the books and the colleagues whose messes you quietly sort out. Being trusted is your standing with them. Ask to be paid for it now and then, in raises, titles and first pick, since trust you leave unpriced turns into furniture people stop noticing. |
+| `retired_2026-11-29_au.defline` | The Steward stands at your Month Gate, in plain view: at work you are known as the one trusted with the money. |

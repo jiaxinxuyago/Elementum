@@ -19,7 +19,7 @@
       "Career",
       "Social"
     ],
-    "defline": "The Artisan stands at your Month Gate, in plain view: at work and among friends you are known as the easy, gifted maker.",
+    "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
     "reading": "Much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Because enjoyment is what drives you, the jobs you like go well for you and the ones you only endure stall. Colleagues and friends find you easy company, and that ease has brought you more openings than ambition has. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
     "teaser": "The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best.",
     "domain_readings": {
@@ -71,6 +71,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your rising chapter flows rather than climbs: the prime decades reward your ease with steady output and pleasant company, and the only tax is drift. Pick one craft to deepen deliberately through your thirties. Ease plus chosen depth is the whole formula for your era."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Artisan stands at your Month Gate, in plain view: at work and among friends you are known as the easy, gifted maker."
       }
     }
   },
@@ -214,6 +217,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

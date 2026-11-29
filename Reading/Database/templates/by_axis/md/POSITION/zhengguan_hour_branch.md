@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Growth |
-| `defline` | The Magistrate lives inside your Hour Gate: your later years rest on a quiet sense of duty done well. |
+| `defline` | The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well. |
 | `reading` | You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. Because keeping your word is how you feel at peace, you finish what you owe before you allow yourself to rest. The ones who come after you, children or younger relatives or someone you train, trust that your arrangements will hold. Your growth in later life comes from the few things you value, done a little better each year. |
 | `teaser` | You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed. |
 | `domain_readings.Family` | You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family. |
@@ -76,3 +76,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter closes its books properly: affairs settled early, duties completed fully, a name kept in good repair to the end. Expect the calm that correctness purchases. Then spend some of it, unscheduled evenings, unplanned laughter, sunsets without agenda. |
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a craftsman finishes wood, patiently, until it glows. |
 | `retired_2026-11-29_reaudit.relations` | In your Late Chapter your family organizes itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home. |
+| `retired_2026-11-29_au.defline` | The Magistrate lives inside your Hour Gate: your later years rest on a quiet sense of duty done well. |

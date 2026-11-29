@@ -165,7 +165,7 @@ export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgr
         {seatBlocks.length > 0 && <span className="dp-stepey dp-stephead">The {seatBlocks.length === 1 ? 'seat that rules' : `${NUMW[seatBlocks.length].toLowerCase()} seats that rule`} your {v.domain}</span>}
         {v.blocks.length > 0 && (
           <div className="cardstock dp-seats">
-            {v.blocks.map((b, i) => (b.kind === 'gap'
+            {v.blocks.filter((b) => !(b.kind === 'gap' && b.decInGate && adv)).map((b, i) => (b.kind === 'gap'
               ? <div key={`g${i}`} className="dp-gaprow"><b>{b.label}</b> {seeker ? b.text : 'Opens with Seeker.'}</div>
               : (
                 <div key={b.seat.id} className="dp-seat">

@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Social |
-| `defline` | The Magistrate stands at your Month Gate, in plain view: at work people see someone reliable and ready for promotion. |
+| `defline` | The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion. |
 | `reading` | Your record speaks for you, and the answer it gets is responsibility and rank. Because you are seen as correct and dependable, titles come to you in steady order, and they stay. In your circle you are the one made responsible, the person others call when something must be done properly. Your name matters more than your pay in these years, and over time it raises your pay as well. |
 | `teaser` | You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary. |
 | `domain_readings.Career` | At work people see the officer in you, reliable and correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself. |
@@ -67,3 +67,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Social.recognition` | Your friends and colleagues hand you the keys, the calendar and the emergency. Because people trust you on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, with less time for fun than the people who lean on you. |
 | `retired_2026-11-29_reaudit.domain_readings.Career` | At work people see the officer in you, reliable, correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself. |
 | `retired_2026-11-29_reaudit.health_line` | You carry on with your duties and file your body’s aches and strains under later. Open that file once a season with a professional. |
+| `retired_2026-11-29_au.defline` | The Magistrate stands at your Month Gate, in plain view: at work people see someone reliable and ready for promotion. |

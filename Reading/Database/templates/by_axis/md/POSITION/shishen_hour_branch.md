@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Health |
-| `defline` | The Artisan lives inside your Hour Gate: your later life settles into good food, deep sleep and people who keep coming back. |
+| `defline` | The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back. |
 | `reading` | In later life you get to enjoy the comfort you have worked for, and your home fills with younger people and long friendships. Because care has always meant a good meal and a warm bed to you, you keep feeding whoever comes, whether they are children or younger relatives or someone you train. Ease is both the reward of those years and their one risk, and you stay well for as long as your days keep a rhythm. |
 | `teaser` | Your ease deepens with age, and your later years stand on comfort earned, kept and shared. Keep a warm table and steady sleep, and company stays with you. |
 | `domain_readings.Family` | As you grow older, whoever you feed becomes kin, and chosen family counts as fully as blood. Your kitchen stays the family’s true address. Keep hosting past the point that seems sensible, because the people you feed are the ones who look after you in turn, and they repay you many times over. |
@@ -76,3 +76,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter roots in earned comfort: the last decades keep a good table, deep sleep, and company that stays. The blessing is real and it is maintained, by hosting, by rhythm, by refusing to hurry. Expect old age to suit you unusually well. It was built for you. |
 | `retired_2026-11-29_reaudit.relations` | Your people in later life are the regulars at your table, your children, your old friends and the neighbor who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in. |
 | `retired_2026-11-29_reaudit.shadow_line` | When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness. |
+| `retired_2026-11-29_au.defline` | The Artisan lives inside your Hour Gate: your later life settles into good food, deep sleep and people who keep coming back. |

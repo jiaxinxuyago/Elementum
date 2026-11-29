@@ -20,7 +20,7 @@
       "Growth",
       "Career"
     ],
-    "defline": "The Alchemist holds your strongest seat, inside your Month Gate: your working years run on thinking done in private.",
+    "defline": "The Alchemist holds your strongest seat, inside your Month Gate. Your working years run on thinking done in private.",
     "reading": "You do your real thinking alone, on questions most people find strange, and your work is built on it. Because you trust what you have worked out yourself more than what you were taught, you look quiet from outside while the real work happens inside. You found your important teachers off the usual path, and you are slowly becoming the odd teacher someone else needs.",
     "teaser": "You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not.",
     "domain_readings": {
@@ -94,6 +94,9 @@
         "domain_climb.Mind.recognition": "You think best alone, on problems other people have given up on or never noticed. Because you trust only the conclusions you reached alone, you rework a problem long after others have moved on, and you find small talk harder than hard questions. You keep most of what you know to yourself, and it is the thing that matters most.",
         "domain_readings.Career": "Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your specialty in public and let the strange work find you, because it is already looking for you.",
         "relations": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. They were sent your way, and in time you become one yourself."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Alchemist holds your strongest seat, inside your Month Gate: your working years run on thinking done in private."
       }
     }
   },
@@ -313,6 +316,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-095 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Sent your way\" implies a sender, which is fate language."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

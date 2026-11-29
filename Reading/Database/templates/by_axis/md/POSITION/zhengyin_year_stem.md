@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Family · Mind |
-| `defline` | The Sage stands at your Year Gate, in plain view: as a child you were seen to be well looked after and well taught. |
+| `defline` | The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught. |
 | `reading` | Someone with clear principles raised you, and it showed early in your manners and in the way you spoke to adults. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own. |
 | `teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time. |
 | `domain_readings.Family` | You grew up under the shelter of a principled person, and people still see it in how you carry yourself. That early protection gave you a baseline of trust that most people have to build for themselves, and your family stays your first idea of safety. Pay the shelter forward to someone else, because it was meant to travel. |
@@ -66,3 +66,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the shelter goes unclaimed: help nearby, requests unfiled. Ask a mentor for one thing this month. The inheritance activates on asking. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the shelter becomes the ceiling: protected past the point of growing. Step outside the umbrella deliberately. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter was gently guarded: a principled protector, a house with books, safety arriving before you knew to want it. Those years installed your deep settings, trust, learning, decency. Expect protectors to keep appearing lifelong. You were trained to deserve them. |
+| `retired_2026-11-29_au.defline` | The Sage stands at your Year Gate, in plain view: as a child you were seen to be well looked after and well taught. |

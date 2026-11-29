@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Wealth · Growth |
-| `defline` | The Rival stands at your Hour Gate, in plain view: in later life people see your nerve and ask you to back them. |
+| `defline` | The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them. |
 | `reading` | Your later years stay bold and public, and you keep taking risks long after people your age have stopped. Because being in the contest keeps you feeling alive, you say yes to children or younger relatives or someone you train more than you planned, and their ventures keep you learning. You find real joy in some of that backing, and you lose part of what you give because you say yes before you ask what it is for. |
 | `teaser` | Your heirs and the juniors after you copy your boldness first. Set a budget for giving in later life, because people will ask and you will want to say yes. |
 | `domain_readings.Wealth` | You keep your signature money habits in later life, backing bold ventures, giving generously and hearing requests that sound like opportunity. You hold your estate together with one discipline, a yearly limit on how much your yes costs. Set it, give freely inside it, and your generosity ends as a legacy instead of a leak. |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter stays in the game: backing ventures, funding nerve, refusing the spectator seat. The last decades run warmer and more generous than most, and the only threat is unbounded yes. Fence the giving, keep the fire, and the ending reads like a patron’s, not a lesson. |
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | In your Late Chapter you grow through young, daring people, their ventures and their nerve, with your experienced judgment on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely. |
 | `retired_2026-11-29_reaudit.turn_catalyst` | When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter. |
+| `retired_2026-11-29_au.defline` | The Rival stands at your Hour Gate, in plain view: in later life people see your nerve and ask you to back them. |

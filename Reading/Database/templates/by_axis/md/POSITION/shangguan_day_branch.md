@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Mind |
-| `defline` | The Virtuoso lives inside your Day Gate, the seat of your partner: your closest bond runs on talk, wit and honesty. |
+| `defline` | The Virtuoso lives inside your Day Gate, the seat of your partner. Your closest bond runs on talk, wit and honesty. |
 | `reading` | You want a partner quick enough to argue with and warm enough to praise you, and you lose interest in anyone who only agrees. Because being understood is how you feel loved, you say exactly what you notice at home, and the sharpest of it lands on the person you care about most. Your best ideas get worked out in those arguments, and you think more clearly beside someone who pushes back than on your own. |
 | `teaser` | You need a partner who applauds, and you notice when they do not. Marriage thrives once the two of you compete with the world instead of each other. |
 | `domain_readings.Love` | You need applause and honesty from the same person, a partner who spars with you and then claps warmly. You show love through banter, and your critique slips out by accident. Praise your partner first and polish second, in that order. Each evening you decide whether your marriage feels like a writers’ table or a courtroom. |
@@ -75,3 +75,4 @@
 | `retired_2026-11-29_reaudit.turn_catalyst` | If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner had first claim. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take. |
 | `retired_2026-11-29_reaudit.relations` | You married a sparring partner, someone quick, hard to intimidate and secretly your favorite audience. They married the entertainer in you as well as the person. Give them the warm side of your wit and the world the sharp side. If you mix them up, that is the one real betrayal in your marriage. |
+| `retired_2026-11-29_au.defline` | The Virtuoso lives inside your Day Gate, the seat of your partner: your closest bond runs on talk, wit and honesty. |

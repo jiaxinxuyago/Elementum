@@ -19,7 +19,7 @@
       "Social",
       "Family"
     ],
-    "defline": "The Magistrate stands at your Year Gate, in plain view: you come from a family whose good name others could see.",
+    "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
     "reading": "You grew up in a household known for doing things properly, and its rules were kept in public as well as at home. Because that reputation came with you, your word was believed early and responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family's standing into every group you join, and you behave in it as if the neighbours were still watching.",
     "teaser": "You come from a respectable name, early rules and standards met in public. Your reputation is your inheritance, and it keeps paying as long as you keep it clean.",
     "domain_readings": {
@@ -72,6 +72,9 @@
       "retired_2026-11-29_reaudit": {
         "domain_readings.Family": "You were raised in a family that wore its order openly and met its standards where the neighbors could see. The family name brings you expectations and privileges in equal weight. Carry it lightly, break its pointless rules in private, and hand it on in better shape than you got it, because that is the whole job.",
         "relations": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honor the standing and renegotiate the expectations, because both are ways of being a good child to them."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Magistrate stands at your Year Gate, in plain view: you come from a family whose good name others could see."
       }
     }
   },
@@ -214,6 +217,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-085 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

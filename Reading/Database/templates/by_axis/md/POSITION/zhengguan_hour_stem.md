@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Family · Social · Career |
-| `defline` | The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see. |
+| `defline` | The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see. |
 | `reading` | Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. In your circle and at home your name is one people rely on, and you keep it in good order. |
 | `teaser` | Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them. |
 | `domain_readings.Family` | Your children and the younger people you train size themselves up against your standards, quietly and for decades. If you give praise before correction, their measuring turns into love. In later life your family keeps you as its reference point, so be a warm one, and let the standard they inherit include kindness to themselves. |
@@ -94,3 +94,4 @@
 | `retired_2026-11-29_reaudit.teaser` | Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them. |
 | `retired_2026-11-29_reaudit.turn_friction` | If your standards run too high, you check even your grandchildren for correctness from three generations away. Retire the inspector in you and keep the grandparent. |
 | `retired_2026-11-29_reaudit.domain_readings.Social` | You gain standing as you age, with honors that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes. |
+| `retired_2026-11-29_au.defline` | The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see. |

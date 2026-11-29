@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Wealth · Social |
-| `defline` | The Rival holds your strongest seat, inside your Month Gate: your working years are built on risk and on people who share it. |
+| `defline` | The Rival holds your strongest seat, inside your Month Gate. Your working years are built on risk and on people who share it. |
 | `reading` | Underneath what you do for a living is a need to have something at stake, and waiting has always felt riskier than acting. Because you measure yourself against the people beside you, you do your best work where results are counted in public and shared with partners. Your colleagues and your friends end up as one circle, and your income arrives in surges that you spend on them as fast as it comes. You build more than you keep, and it rarely troubles you. |
 | `teaser` | At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. Your courage pays best once your money is your own to steer. |
 | `domain_readings.Career` | You run your career like a gambler, and bold moves feel less risky to you than standing still. In your prime you work best with stakes on the table. You suit sales, ventures, turnarounds and any work scored in public. Work beside one patient operator and you turn your daring into a business, not a story. |
@@ -79,3 +79,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, every surge finds an exit: winnings pre-spent, ventures pre-shared. Skim first, celebrate second, always in that order. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter runs on wagers: the prime decades keep offering stakes, and your instinct to take them is usually right and occasionally expensive. Expect surges, droughts, and a net curve that rewards the brave-with-bookkeeping. The era’s best bet is backing yourself, properly papered. |
 | `retired_2026-11-29_reaudit.domain_climb.Wealth.lived_past` | In your twenties and early thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin. |
+| `retired_2026-11-29_au.defline` | The Rival holds your strongest seat, inside your Month Gate: your working years are built on risk and on people who share it. |

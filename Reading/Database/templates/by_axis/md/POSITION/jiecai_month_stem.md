@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Social |
-| `defline` | The Rival stands at your Month Gate, in plain view: at work people see your nerve before anything else. |
+| `defline` | The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else. |
 | `reading` | You volunteer whenever there is a contest to enter, and the colleague who ranks first is the one you watch. Because winning in the open is how you prove your worth, you climb quickest where results are ranked and stall where credit is pooled. You make friends and allies through the same contests, and you lose some of them as quickly as you made them. Your worst setbacks have come through bets you shared with someone else. |
 | `teaser` | At work you compete the way others breathe, and people feel it. Your career rises fastest in open contests, and slowest wherever the prize must be split. |
 | `domain_readings.Career` | You come alive in work run as an open contest, with rankings, commissions and posted results. You go dull in vague group efforts and sharpen when the stakes are clear. Choose fields where your wins are measurable and your own. Your nerve unsettles quiet offices, and it is exactly what the podium pays for. |
@@ -67,3 +67,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Social` | You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived` | Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. You have learned from the bids that soured over a vague split to agree who gets what before any work starts. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived_past` | From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. You learned from the bids that soured over a vague split to agree who got what before any work started. |
+| `retired_2026-11-29_au.defline` | The Rival stands at your Month Gate, in plain view: at work people see your nerve before anything else. |

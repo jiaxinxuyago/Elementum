@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
-| `defline` | The Horizon lives inside your Year Gate: underneath your settled surface sits a pull toward somewhere else, carried down your family. |
+| `defline` | The Horizon lives inside your Year Gate. Underneath your settled surface sits a pull toward somewhere else, carried down your family. |
 | `reading` | Someone in your family left home to look for something better, and you grew up hearing about it. Because moving was part of how your family got by, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to. |
 | `teaser` | You carry the restlessness of a wanderer somewhere back in your family. You find more of your openings far from home, farther than feels comfortable. |
 | `domain_readings.Family` | There is a wanderer in your family’s past, the relative who left and the move that made the family, and you inherited that restlessness. Your ties stretch across distances and hold. Keep up with the relatives who live far away through visits and calls, because travel built your family and travel keeps it going. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the wandering forgets the map home: motion as avoidance. Return deliberately, and bring the stories. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter planted the itch: somewhere in the roots, movement was survival or salvation, and it lives in you as a quiet pull toward elsewhere. Expect your best luck at a distance and your best rest at home. The design wants both. Alternate deliberately. |
 | `retired_2026-11-29_reaudit.domain_readings.Wealth` | Your money carries a passport, because you find your openings away from home, in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time. |
+| `retired_2026-11-29_au.defline` | The Horizon lives inside your Year Gate: underneath your settled surface sits a pull toward somewhere else, carried down your family. |

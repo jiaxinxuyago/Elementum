@@ -19,7 +19,7 @@
       "Wealth",
       "Growth"
     ],
-    "defline": "The Horizon stands at your Hour Gate, in plain view: people see your later years as busy with new chances and new ventures.",
+    "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
     "reading": "In later life younger people seek you out, because you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new field or a new venture when others your age are winding down. The people after you, children or younger relatives or someone you train, get more of your time and money than you planned. You are remembered for what you started more than for what you kept.",
     "teaser": "You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork.",
     "domain_readings": {
@@ -87,6 +87,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "relations": "You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger, and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Horizon stands at your Hour Gate, in plain view: people see your later years as busy with new chances and new ventures."
       }
     }
   },
@@ -271,6 +274,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-84 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Three commas in one sentence (a serial comma)."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

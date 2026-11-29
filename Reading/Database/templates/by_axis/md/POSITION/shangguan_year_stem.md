@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Social · Mind |
-| `defline` | The Virtuoso stands at your Year Gate, in plain view: you were known early as the bright child who answered back. |
+| `defline` | The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back. |
 | `reading` | In class you spotted the flaws in lessons and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work. |
 | `teaser` | You were the bright one early, the child who outgrew the script. Authority and you started rough, and you do better every year you pick your own stage. |
 | `domain_readings.Social` | You arrived brightly at every gathering as a child and people remembered you, the quick one with the sharp tongue that adults quoted. Around you, people still split into the delighted and the offended, and both camps stay full. Spend your time on the delighted, since they were your real audience from the start. |
@@ -66,3 +66,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter sparkled and chafed: brilliance noticed young, authority questioned younger. The friction of those years was voltage finding a circuit. Expect your luck to improve every year you choose your own stage, and it started improving the day you left the assigned one. |
 | `retired_2026-11-29_reaudit.domain_climb.Social.lived` | When you were a child, your remarks were the ones other people repeated, at home and in class. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you. |
 | `retired_2026-11-29_reaudit.reading` | In class you spotted the flaw in a lesson and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, and you have done better each time you picked your own friends and your own work. |
+| `retired_2026-11-29_au.defline` | The Virtuoso stands at your Year Gate, in plain view: you were known early as the bright child who answered back. |

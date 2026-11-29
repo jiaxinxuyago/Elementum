@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Family · Health |
-| `defline` | The Artisan lives inside your Day Gate, the seat of your partner: your private life is built around comfort shared at home. |
+| `defline` | The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home. |
 | `reading` | You are happiest where food, rest and easy company are part of every day, and you choose a partner who enjoys them with you. Because ease makes you feel safe, you look after the people you live with through meals and small favours more than through words. Your relatives and friends end up at your table, and you give so much to the household that your own rest comes last. |
 | `teaser` | You are built for a warm table and a gentle partner. Marriage feeds you, literally and otherwise, so put your best effort into the home you two keep. |
 | `domain_readings.Love` | You show love by feeding people in every sense, with meals, comfort and small daily ease. The partner who suits you accepts that care gently and gives warmth back without keeping score. Watch only for someone who treats your table like a service counter, and make sure the one you love cooks for you too. |
@@ -85,3 +85,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Family.lived_past` | From your mid-thirties through your forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties the relationships that lasted were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You learned from the others, who ate your cooking and gave little back, that ease had to run both ways. |
 | `retired_2026-11-29_reaudit.domain_climb.Health.lived_past` | In your late thirties and forties your energy rose in the years your household ate well together and dipped in the years everyone ate on the run. You came back to yourself each time through a slow week of home cooking and rest. |
+| `retired_2026-11-29_au.defline` | The Artisan lives inside your Day Gate, the seat of your partner: your private life is built around comfort shared at home. |

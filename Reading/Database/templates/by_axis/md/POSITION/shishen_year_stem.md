@@ -23,7 +23,7 @@
 | `slot_zh` | 年干 |
 | `slot_kind` | stem |
 | `domains` | Social · Health |
-| `defline` | The Artisan stands at your Year Gate, in plain view: warmth and easy charm were the first things people saw in you. |
+| `defline` | The Artisan stands at your Year Gate, in plain view. Warmth and easy charm were the first things people saw in you. |
 | `reading` | Affection reached you early and without effort, from the older relatives around you and from children you had only just met. Because being liked came so easily, you expect a welcome wherever you go, and you usually get one. Your body has run well on regular meals and sleep, and you feel the cost of too many late nights later than your friends do. |
 | `teaser` | Warmth was your first language, learned young and worn openly. Doors open for you through charm and good taste, and they keep opening as long as you keep giving. |
 | `domain_readings.Social` | You open with warmth, and it has served you well from the start, because people relax when they meet you and remember how it felt. Your social credit grows each time you host, feed people or put them at ease. Spend it generously, since the circles you warm give the warmth back with interest. |
@@ -64,3 +64,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the sweetness overpours: pleasing everyone, becoming furniture. Warm the deserving. Lukewarm is fine for the rest. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter was visibly sweet: charm noticed young, ease worn openly, doors that opened because you were pleasant to have around. The generosity you learned in those years remains your best economics. Expect life to keep feeding whoever keeps feeding others. That was always the deal. |
 | `retired_2026-11-29_reaudit.domain_climb.Social.recognition` | People warm to you on first meeting, and they remember how you made them feel long after the talk itself. Since being liked was your first way of belonging, you give more than you take in every circle you join, through the meals you host and small kindnesses. Your friends are many and loyal, though you show your worries to very few of them. |
+| `retired_2026-11-29_au.defline` | The Artisan stands at your Year Gate, in plain view: warmth and easy charm were the first things people saw in you. |

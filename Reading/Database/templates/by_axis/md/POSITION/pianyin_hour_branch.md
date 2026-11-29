@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Mind · Growth |
-| `defline` | The Alchemist lives inside your Hour Gate: your later years turn inward, toward study and a quiet you choose. |
+| `defline` | The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose. |
 | `reading` | In your Late Chapter you gather your days around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it. |
 | `teaser` | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |
 | `domain_readings.Family` | Your family in later life includes the minds you shaped, so apprentices become kin and kin become your students. You keep a home where a shut door is respected, and these ties stay quiet and lasting. Come out for meals, because your family knows you by your returns, and those returns are what they keep. |
@@ -91,3 +91,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter deepens in place: the last decades live in the inner library, distilling a lifetime’s strange learning into essence. Expect old age to suit you better than youth did. Become the family’s deep well, and let them draw from it. |
 | `retired_2026-11-29_reaudit.domain_climb.Growth.ahead` | Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they are still using them long after you worked them out. |
 | `retired_2026-11-29_reaudit.domain_readings.Mind` | Your later years center on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive. |
+| `retired_2026-11-29_au.defline` | The Alchemist lives inside your Hour Gate: your later years turn inward, toward study and a quiet you choose. |

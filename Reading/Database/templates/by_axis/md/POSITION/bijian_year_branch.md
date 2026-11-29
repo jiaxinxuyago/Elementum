@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Growth |
-| `defline` | The Twin lives inside your Year Gate: underneath your early years you learned to rely on yourself. |
+| `defline` | The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself. |
 | `reading` | Your first home expected you to manage, and you were trusted with your own problems before most children are. Because you were trusted young, you came to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes it hard for you to let people in, at home or anywhere, and you accept help only after you have tried it alone. |
 | `teaser` | Some part of you grew up fast and private, learning to need very little. That toughness holds, though letting people in will always take deliberate effort. |
 | `domain_readings.Family` | You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, so let it show before an occasion forces it out. |
@@ -67,3 +67,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Family.lived` | In your first home you grew up beside another child who stood level with you, and the two of you handled most things together. Long before fifteen you settled your own quarrels, and the adults were the last to hear of them. |
 | `retired_2026-11-29_reaudit.domain_climb.Growth.recognition` | Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take instruction only from someone you have chosen. You pick things up fastest with one equal working beside you, a peer you have let that close. |
 | `retired_2026-11-29_reaudit.relations` | You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honoring it keeps you whole. Reach back to them now and then, because the support runs both ways. |
+| `retired_2026-11-29_au.defline` | The Twin lives inside your Year Gate: underneath your early years you learned to rely on yourself. |

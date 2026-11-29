@@ -19,7 +19,7 @@
       "Family",
       "Mind"
     ],
-    "defline": "The Virtuoso lives inside your Hour Gate: your later life stays full of ideas, opinions and people who argue back.",
+    "defline": "The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back.",
     "reading": "In later life you keep making things and saying what you think, and you look for younger people who will take you on. Because being heard has always kept you well, the ones who stand up to you become your favourites, whether they are children or younger relatives or someone you train. Your family gets your sharpest wit and your newest plans, and you stay closest to the ones who also get your warmth.",
     "teaser": "Your self-expression does not retire in your later years. You keep making, correcting and dazzling right to the end, and that is how you stay young.",
     "domain_readings": {
@@ -90,6 +90,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "turn_catalyst": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Virtuoso lives inside your Hour Gate: your later life stays full of ideas, opinions and people who argue back."
       }
     }
   },
@@ -268,6 +271,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-81 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): 'Feeds you' is the locked relation word for what feeds the reader, here used of output."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

@@ -19,7 +19,7 @@
       "Career",
       "Health"
     ],
-    "defline": "The General holds your strongest seat, inside your Month Gate: your working years run on pressure you choose for yourself.",
+    "defline": "The General holds your strongest seat, inside your Month Gate. Your working years run on pressure you choose for yourself.",
     "reading": "Easy work has bored you since your late teens, and you went looking for the demanding course or the tough job or the role others turned down. The strain you took on built your ability faster than comfort could have, and your standing grew through it. You have rarely rested before a job was finished, and your sleep and your energy are what that pace has cost you.",
     "teaser": "You pick hard arenas on purpose, because easy work bores you. In your Home Chapter you turn the campaigns others refused into real power.",
     "domain_readings": {
@@ -74,6 +74,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_climb.Health.lived_past": "In your twenties and early thirties your body kept pace with demands that stopped most people around you. Your hardest seasons ended with you worn out for weeks, and each one taught you to stop a little sooner."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The General holds your strongest seat, inside your Month Gate: your working years run on pressure you choose for yourself."
       }
     }
   },
@@ -216,6 +219,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

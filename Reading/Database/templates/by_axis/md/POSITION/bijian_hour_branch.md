@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Growth |
-| `defline` | The Twin lives inside your Hour Gate: your later years rest on a few people who treat you as their equal. |
+| `defline` | The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal. |
 | `reading` | In later life you keep company only where you are met level, with old friends who became family and with children or younger relatives or someone you train who speak to you as equals. Because dignity matters more to you than comfort, you turn down help that comes with pity. You keep learning through the few people who still argue with you. The circle gets smaller as the decades pass, and you lean on the ones who remain more than you admit. |
 | `teaser` | You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension. |
 | `domain_readings.Family` | You choose your later family as much as you are given it, from friends who became kin to children raised to stand level with you. At your table you put respect ahead of ceremony. You need peers, so become a peer to your own descendants. A household that debates you as an equal keeps you young. |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter roots in chosen company: the harvest decades run on a few level bonds, tended long, trusted completely. Expect the final era to be sturdier than most people’s and smaller than most people’s, by design. The circle you build by fifty is the one that carries you after. |
 | `retired_2026-11-29_reaudit.domain_climb.Family.recognition` | You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. Your family stays close on level terms, each of you with a life of your own. |
 | `retired_2026-11-29_reaudit.relations` | You share your later years with the equals you chose, old friends with a key to your house, children who grew into your peers, and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width. |
+| `retired_2026-11-29_au.defline` | The Twin lives inside your Hour Gate: your later years rest on a few people who treat you as their equal. |

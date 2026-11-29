@@ -19,7 +19,7 @@
       "Career",
       "Growth"
     ],
-    "defline": "The Twin holds your strongest seat, inside your Month Gate: your working years run on your own effort.",
+    "defline": "The Twin holds your strongest seat, inside your Month Gate. Your working years run on your own effort.",
     "reading": "Under everything you do at work sits a need to own it, the skill and the result and the name on it. Because depending on anyone feels like losing yourself, you have built your working life on effort nobody else can claim. You learn the same way, slowly and in full, until a skill is yours to the last detail. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result.",
     "teaser": "In your prime you run on your own engine, and careers built alone hold while those built on rescue stall. Write equity and credit down early to keep them clean.",
     "domain_readings": {
@@ -76,6 +76,9 @@
         "health_line": "You run hot and quiet at work, pushing on until your body stops. Schedule rest as a task, because your body will not ask for it.",
         "domain_climb.Career.lived": "You have picked work you could own outright since your late teens, even when a shared role paid better. By now you have a body of work that carries your name alone, made in the jobs that gave you a free hand.",
         "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you picked work you could own outright, even when a shared role paid better. You came out of those years with a body of work under your name alone, made in the jobs that gave you a free hand."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Twin holds your strongest seat, inside your Month Gate: your working years run on your own effort."
       }
     }
   },
@@ -236,6 +239,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-036 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Name\" already sits in the recognition above it (\"want your name on the result\"). The lived_past also closes on the DC-003 frame."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

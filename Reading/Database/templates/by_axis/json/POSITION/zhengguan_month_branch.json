@@ -20,7 +20,7 @@
       "Growth",
       "Social"
     ],
-    "defline": "The Magistrate holds your strongest seat, inside your Month Gate: your working years are built on duty done properly.",
+    "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
     "reading": "You feel most yourself with a clear role and a job done properly, and you look for that in every place you join. Because steady reliability earns trust, your responsibilities grow year by year, and each new rank teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you are relied on more than thanked.",
     "teaser": "In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you.",
     "domain_readings": {
@@ -96,6 +96,9 @@
         "domain_climb.Social.lived": "Your friendships have grown out of work and shared duties since your late teens, the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by a duty for years after the job ended.",
         "domain_readings.Growth": "You grow inside frameworks and outgrow them on schedule, as each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
         "domain_readings.Social": "When you join a team or a committee, it settles down and starts to work, because people organize themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Magistrate holds your strongest seat, inside your Month Gate: your working years are built on duty done properly."
       }
     }
   },
@@ -333,6 +336,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-090 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling is \"organise\"."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

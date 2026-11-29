@@ -19,7 +19,7 @@
       "Mind",
       "Social"
     ],
-    "defline": "The Alchemist stands at your Year Gate, in plain view: as a child you were seen as watchful, deep and a little apart.",
+    "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
     "reading": "Adults noticed early that you learned differently from other children, and some of them were unsure what to make of it. Because you took in the world on your own terms, teachers found you older than your years and other children found you hard to read. That early difference still shapes how people see you, thoughtful and selective and slow to open up. You let a few friends close in place of a crowd, and you have not regretted the trade.",
     "teaser": "You were the watchful child who learned differently, and your path stays unusual. Your living comes from the strange skills you gathered early, in a way few people predicted.",
     "domain_readings": {
@@ -73,6 +73,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your early chapter watched from the doorway: visibly different, quietly cataloguing, gathering the strange skills nobody assigned. Those years built the unusual instrument you became. Expect the oddness of your beginnings to keep converting into the authority of your middles."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Alchemist stands at your Year Gate, in plain view: as a child you were seen as watchful, deep and a little apart."
       }
     }
   },
@@ -216,6 +219,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

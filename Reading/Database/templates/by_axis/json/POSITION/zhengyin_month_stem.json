@@ -20,7 +20,7 @@
       "Mind",
       "Social"
     ],
-    "defline": "The Sage stands at your Month Gate, in plain view: at work you are seen as the calm one who knows things.",
+    "defline": "The Sage stands at your Month Gate, in plain view. At work you are seen as the calm one who knows things.",
     "reading": "The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. Your friends come to you with their problems for the same reason. You give a great deal of calm away, and you are rarely the one anyone thinks to look after.",
     "teaser": "You come across at work as credible, someone with real knowledge and a calm manner. You move up on your name and your study, with elders opening the way.",
     "domain_readings": {
@@ -85,6 +85,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_climb.Mind.lived": "From your late teens you took in courses, books and advice from people who knew more, and kept nearly all of it. Over those years you learned fastest from the ones who trusted you early, and what they taught has become the base you build on."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Sage stands at your Month Gate, in plain view: at work you are seen as the calm one who knows things."
       }
     }
   },
@@ -259,6 +262,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DD.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DD-16 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A \"now\" beat is in the simple past, and \"those years\" pushes an open span into the past."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

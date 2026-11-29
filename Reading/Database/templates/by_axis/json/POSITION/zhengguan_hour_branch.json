@@ -19,7 +19,7 @@
       "Family",
       "Growth"
     ],
-    "defline": "The Magistrate lives inside your Hour Gate: your later years rest on a quiet sense of duty done well.",
+    "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
     "reading": "You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. Because keeping your word is how you feel at peace, you finish what you owe before you allow yourself to rest. The ones who come after you, children or younger relatives or someone you train, trust that your arrangements will hold. Your growth in later life comes from the few things you value, done a little better each year.",
     "teaser": "You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed.",
     "domain_readings": {
@@ -91,6 +91,9 @@
       "retired_2026-11-29_reaudit": {
         "domain_readings.Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a craftsman finishes wood, patiently, until it glows.",
         "relations": "In your Late Chapter your family organizes itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Magistrate lives inside your Hour Gate: your later years rest on a quiet sense of duty done well."
       }
     }
   },
@@ -276,6 +279,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-95 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

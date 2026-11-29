@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Mind |
-| `defline` | The Virtuoso lives inside your Hour Gate: your later life stays full of ideas, opinions and people who argue back. |
+| `defline` | The Virtuoso lives inside your Hour Gate. Your later life stays full of ideas, opinions and people who argue back. |
 | `reading` | In later life you keep making things and saying what you think, and you look for younger people who will take you on. Because being heard has always kept you well, the ones who stand up to you become your favourites, whether they are children or younger relatives or someone you train. Your family gets your sharpest wit and your newest plans, and you stay closest to the ones who also get your warmth. |
 | `teaser` | Your self-expression does not retire in your later years. You keep making, correcting and dazzling right to the end, and that is how you stay young. |
 | `domain_readings.Family` | You keep your family loud with ideas in your Late Chapter. You trained these minds around the table, where debate is the house language and affection comes as banter. The young people in your family come back for the conversation, so keep hosting it. A family that thinks together stays entertained together, and you have built one. |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the correcting outpaces the connecting: family edited more than embraced. Hug first, revise later. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter never stops making: the root of your last decades is expression that refuses retirement, projects multiplying, opinions sharpening pleasantly. Expect your old age to be your most honest era and, genuinely, your funniest. The house lights stay on late here. |
 | `retired_2026-11-29_reaudit.turn_catalyst` | If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making feeds you at every age. |
+| `retired_2026-11-29_au.defline` | The Virtuoso lives inside your Hour Gate: your later life stays full of ideas, opinions and people who argue back. |

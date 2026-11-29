@@ -19,7 +19,7 @@
       "Family",
       "Health"
     ],
-    "defline": "The Artisan lives inside your Year Gate: underneath your early years were comfort and care, given freely.",
+    "defline": "The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely.",
     "reading": "As a child you were fed well, in more than one sense, and that early comfort still sits under the way you live. Because ease was given to you before you had to earn it, you recover through simple things, food and a full night's sleep and the company of people you love. Whatever else your first home held, you took from it a store of warmth you have drawn on in every hard season since.",
     "teaser": "Somewhere early, someone fed you well, in every sense. That ease still lives underneath you, and providing for others will keep quietly providing for you.",
     "domain_readings": {
@@ -73,6 +73,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_climb.Health.lived": "You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Artisan lives inside your Year Gate: underneath your early years were comfort and care, given freely."
       }
     }
   },
@@ -210,6 +213,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-039 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): Tense and fit to the Early Chapter."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

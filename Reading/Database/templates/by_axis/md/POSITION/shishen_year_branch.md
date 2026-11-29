@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Health |
-| `defline` | The Artisan lives inside your Year Gate: underneath your early years were comfort and care, given freely. |
+| `defline` | The Artisan lives inside your Year Gate. Underneath your early years were comfort and care, given freely. |
 | `reading` | As a child you were fed well, in more than one sense, and that early comfort still sits under the way you live. Because ease was given to you before you had to earn it, you recover through simple things, food and a full night's sleep and the company of people you love. Whatever else your first home held, you took from it a store of warmth you have drawn on in every hard season since. |
 | `teaser` | Somewhere early, someone fed you well, in every sense. That ease still lives underneath you, and providing for others will keep quietly providing for you. |
 | `domain_readings.Family` | Your family carries sweetness, because someone in its early generations cared for others generously, and that care still reaches you as an instinct for kinship and comfort. You gather relatives the way a hearth gathers chairs. Keep the recipes and the rituals going, since they are the real inheritance and you are their keeper. |
@@ -60,3 +60,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, ease becomes indulgence here: comfort eaten past nourishment. Keep the feasts, add the fasts. |
 | `retired_2026-11-29_unshown.life_chapter` | The early chapter fed you: comfort somewhere in the first years that your nervous system still trusts. Even if the house was imperfect, something nourishing got through, and you have drawn on that deposit in every lean season since. |
 | `retired_2026-11-29_reaudit.domain_climb.Health.lived` | You were a child who recovered quickly, from long days and bad nights alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you. |
+| `retired_2026-11-29_au.defline` | The Artisan lives inside your Year Gate: underneath your early years were comfort and care, given freely. |

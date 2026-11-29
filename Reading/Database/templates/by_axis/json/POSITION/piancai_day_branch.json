@@ -20,7 +20,7 @@
       "Social",
       "Wealth"
     ],
-    "defline": "The Horizon lives inside your Day Gate, the seat of your partner: your private life always has an opening in it.",
+    "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
     "reading": "You want a home life with somewhere to go in it, and you are drawn to people whose world is wider than yours. Because your openings come through the people closest to you, love and opportunity arrive together for you more often than for most. Your home years open wider than any before them, and you share them with a person whose world is bigger than your own.",
     "teaser": "You are drawn to partners with range, people who open doors you would not find alone. Marriage, for you, is also where opportunity walks in.",
     "domain_readings": {
@@ -101,6 +101,9 @@
         "domain_climb.Love.lived_past": "In your late thirties and forties the partners you chose each came with a world attached, a circle of friends or a plan to move or a family that took you in. With each of them, you stayed a little longer for the life around them than for the person.",
         "domain_climb.Social.lived_past": "In your late thirties and forties most of your friendships began as an invitation into someone else's circle, on a trip or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in.",
         "domain_climb.Wealth.lived_past": "In your late thirties and forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought you chances only widened."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Horizon lives inside your Day Gate, the seat of your partner: your private life always has an opening in it."
       }
     }
   },
@@ -338,6 +341,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

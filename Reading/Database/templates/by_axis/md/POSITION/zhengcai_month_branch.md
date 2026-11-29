@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Wealth |
-| `defline` | The Steward lives inside your Month Gate: your working years rest on steady effort and money you have plainly earned. |
+| `defline` | The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned. |
 | `reading` | You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you. |
 | `teaser` | You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs. |
 | `domain_readings.Career` | At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Career.recognition` | You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who underrated you. |
 | `retired_2026-11-29_reaudit.teaser` | You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs. |
 | `retired_2026-11-29_reaudit.domain_climb.Wealth.lived_past` | You put money aside even in the lean months of your twenties and early thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep. |
+| `retired_2026-11-29_au.defline` | The Steward lives inside your Month Gate: your working years rest on steady effort and money you have plainly earned. |

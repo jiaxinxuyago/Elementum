@@ -19,7 +19,7 @@
       "Career",
       "Mind"
     ],
-    "defline": "The Alchemist stands at your Month Gate, in plain view: at work you are known as the specialist nobody quite understands.",
+    "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
     "reading": "Colleagues have seen your odd angle since your first jobs, and they bring you the problems that have beaten everyone else. Because your thinking catches what training does not teach, you are paid for insight more than for hours, and you do your best work with quiet and freedom. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved, and you are left out of the meeting after it.",
     "teaser": "You come across at work as the specialist with an odd angle, the one who reads between the lines. Build your career inside your niche instead of climbing a ladder.",
     "domain_readings": {
@@ -82,6 +82,9 @@
         "domain_readings.Career": "Colleagues spot your odd angle first and see you as the specialist and diagnostician who reads between the lines. Your niche pays better than the ladder, and your name grows with every unsolvable problem you crack. Name your specialty in public, because staying unknown is the only price you pay here.",
         "domain_climb.Career.lived": "Work with an odd corner to it has drawn you since your late teens, a niche most people around you ignored. You have watched people easier to explain win the early promotions and then been sent for when their fixes failed.",
         "domain_climb.Career.lived_past": "Between sixteen and your mid-thirties, work with an odd corner to it drew you, a niche most people around you ignored. You watched people easier to explain win the early promotions and then got sent for when their fixes failed."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Alchemist stands at your Month Gate, in plain view: at work you are known as the specialist nobody quite understands."
       }
     }
   },
@@ -266,6 +269,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-027 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Have … been sent for\" hangs on a distant auxiliary. In the past version, \"got sent for\" drops the register, and on D022 \"sent for\" also closes the Virtuoso beat."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

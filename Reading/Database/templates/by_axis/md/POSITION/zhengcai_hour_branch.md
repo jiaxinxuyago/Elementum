@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Family · Health · Wealth |
-| `defline` | The Steward lives inside your Hour Gate: underneath your later years sits a quiet habit of keeping everything provided for. |
+| `defline` | The Steward lives inside your Hour Gate. Underneath your later years sits a quiet habit of keeping everything provided for. |
 | `reading` | In later life you want things settled, with savings kept, care arranged and nothing left to chance. Because providing is how you love, you make arrangements for others long before they are needed, and you keep your own sleep and meals in the same good order. Those who come after you, children or younger relatives or someone you train, learn thrift by watching you. Your hardest task in these years is enjoying what you have secured, and you come to it slowly. |
 | `teaser` | You feel more secure as you age, because you build your late years on provision done right. Your children learn thrift from you, and your estate lands as you intend. |
 | `domain_readings.Family` | In your Late Chapter you hold your family up with what you provide, a household squared away and care paid for before anyone needs it. Your heirs pick up thrift by seeing how you live. Talk them through your choices now and then, because the lesson outlasts the money and they cannot misspend it. |
@@ -89,3 +89,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter is provisioned ground: the last decades run on reserves built early and kept honestly, a household that never feels the weather. Expect calm where others meet turbulence. The era’s one assignment is learning to enjoy what you secured. |
 | `retired_2026-11-29_reaudit.domain_climb.Family.recognition` | You keep your family covered, the bills paid and the plans made for whoever needs them. Because care for you means provision, you say almost nothing about what you have arranged. You prefer it when your family sees the calm and not the work behind it. |
 | `retired_2026-11-29_reaudit.domain_readings.Wealth` | You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort, on purpose, because you have earned it twice over. |
+| `retired_2026-11-29_au.defline` | The Steward lives inside your Hour Gate: underneath your later years sits a quiet habit of keeping everything provided for. |

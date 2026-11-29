@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Growth · Social |
-| `defline` | The Magistrate holds your strongest seat, inside your Month Gate: your working years are built on duty done properly. |
+| `defline` | The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly. |
 | `reading` | You feel most yourself with a clear role and a job done properly, and you look for that in every place you join. Because steady reliability earns trust, your responsibilities grow year by year, and each new rank teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you are relied on more than thanked. |
 | `teaser` | In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you. |
 | `domain_readings.Career` | You build your working life on duty done well, and you grow inside institutions the way interest compounds in a bank. In your Home Chapter you earn titles and keep them. The price is your flexibility, so renegotiate your role on purpose every few years and review the frame you work in. |
@@ -82,3 +82,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Social.lived` | Your friendships have grown out of work and shared duties since your late teens, the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by a duty for years after the job ended. |
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You grow inside frameworks and outgrow them on schedule, as each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt. |
 | `retired_2026-11-29_reaudit.domain_readings.Social` | When you join a team or a committee, it settles down and starts to work, because people organize themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands. |
+| `retired_2026-11-29_au.defline` | The Magistrate holds your strongest seat, inside your Month Gate: your working years are built on duty done properly. |

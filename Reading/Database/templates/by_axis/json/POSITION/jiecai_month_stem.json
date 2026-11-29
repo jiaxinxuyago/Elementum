@@ -19,7 +19,7 @@
       "Career",
       "Social"
     ],
-    "defline": "The Rival stands at your Month Gate, in plain view: at work people see your nerve before anything else.",
+    "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
     "reading": "You volunteer whenever there is a contest to enter, and the colleague who ranks first is the one you watch. Because winning in the open is how you prove your worth, you climb quickest where results are ranked and stall where credit is pooled. You make friends and allies through the same contests, and you lose some of them as quickly as you made them. Your worst setbacks have come through bets you shared with someone else.",
     "teaser": "At work you compete the way others breathe, and people feel it. Your career rises fastest in open contests, and slowest wherever the prize must be split.",
     "domain_readings": {
@@ -76,6 +76,9 @@
         "domain_readings.Social": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth.",
         "domain_climb.Career.lived": "Since your late teens the colleagues you raced hardest have also been the ones you teamed up with on joint bids and shared clients. You have learned from the bids that soured over a vague split to agree who gets what before any work starts.",
         "domain_climb.Career.lived_past": "From sixteen to your mid-thirties the colleagues you raced hardest were also the ones you teamed up with on joint bids and shared clients. You learned from the bids that soured over a vague split to agree who got what before any work started."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Rival stands at your Month Gate, in plain view: at work people see your nerve before anything else."
       }
     }
   },
@@ -236,6 +239,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-025 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Bids\" twice, and \"learned from … to agree\" splits the verb from its object, so the sentence parses twice."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Social |
-| `defline` | The Twin stands at your Month Gate, in plain view: at work you are seen as the one who carries their own weight. |
+| `defline` | The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight. |
 | `reading` | You built your working life on your own effort, and the people around you have always seen it. Because doing it yourself is how you stay sure of your worth, you take whole tasks and sign your name to them, and you stall wherever credit is shared loosely. You keep your equals close at work, and you have quietly let go of everyone who treated you as junior. |
 | `teaser` | You do your best work as nobody’s junior. Midlife rewards your independence, though shared money with friends will need clearer lines than friendship likes. |
 | `domain_readings.Career` | You work like a soloist playing in public, rising when people see your skill, owning whole tasks and stalling where credit gets blurred. Choose roles where it is clear who did what. You get promoted when your workmanship is on view, so work where your work can be seen and signed. |
@@ -63,3 +63,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Social.recognition` | You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you drift from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years. |
 | `retired_2026-11-29_reaudit.relations` | You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you, sharpen you and now and then send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life. |
 | `retired_2026-11-29_reaudit.health_line` | Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the checkups it will not ask for. |
+| `retired_2026-11-29_au.defline` | The Twin stands at your Month Gate, in plain view: at work you are seen as the one who carries their own weight. |

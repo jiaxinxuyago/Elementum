@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Wealth |
-| `defline` | The Rival lives inside your Day Gate, the seat of your partner: your love life carries real stakes, in money and in pride. |
+| `defline` | The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride. |
 | `reading` | You are drawn to bold partners with strong opinions and their own way with money, and a mild love has rarely held you long. Because you feel most alive when someone pushes back, your home is lively and loud, full of debate and shared bets. Money is where the two of you clash most, since you both want your way. You keep the peace best where each of you holds an account of your own, and the arguments turn back to love. |
 | `teaser` | You fall for bold ones, partners with fire and opinions. Home will never be dull, and it stays happy when the money keeps separate lanes. |
 | `domain_readings.Love` | You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win. |
@@ -75,3 +75,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Wealth` | You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got. |
 | `retired_2026-11-29_reaudit.domain_climb.Wealth.lived_past` | In your late thirties and forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share. |
+| `retired_2026-11-29_au.defline` | The Rival lives inside your Day Gate, the seat of your partner: your love life carries real stakes, in money and in pride. |

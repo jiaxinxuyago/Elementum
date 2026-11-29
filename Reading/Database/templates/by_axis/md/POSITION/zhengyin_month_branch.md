@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Mind · Career · Growth |
-| `defline` | The Sage holds your strongest seat, inside your Month Gate: your working years are carried by steady learning. |
+| `defline` | The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning. |
 | `reading` | You keep studying long after the people around you have stopped, and what you know sits under everything you do. Because learning is how you feel safe, you prepare thoroughly for every step, and you wait to feel ready before you put yourself forward at work. Your ability has outrun your confidence for years, and the people who taught you saw it before you did. You grow at your own careful pace, and you are usually the last to see how far you have come. |
 | `teaser` | In your prime you rise on learning, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well. |
 | `domain_readings.Mind` | You build your working life on learning, and the deeper you study, the steadier you rise. Your name settles on what you know, and it ages the way a good reference outlasts a headline. Publish, apply and teach before you feel ready, because your readiness has trailed your ability by years. |
@@ -80,3 +80,4 @@
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You face a gentle risk as you grow, because shelter can turn into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived` | Your progress at work since your late teens has come through what you studied, with each qualification carrying you a step further. You have proved right every mentor who put your name forward before you felt ready. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived_past` | Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready. |
+| `retired_2026-11-29_au.defline` | The Sage holds your strongest seat, inside your Month Gate: your working years are carried by steady learning. |

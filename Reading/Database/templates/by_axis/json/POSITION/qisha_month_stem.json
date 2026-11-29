@@ -19,7 +19,7 @@
       "Career",
       "Social"
     ],
-    "defline": "The General stands at your Month Gate, in plain view: at work people see someone who can handle pressure.",
+    "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
     "reading": "Authority shows on you before you say a word, and you are handed the hard jobs early. Because you meet pressure head on, you rise fastest in work with real stakes, and the crises that break others build your name. The friends you keep are mostly people who went through a hard stretch beside you, and colleagues respect you before they warm to you.",
     "teaser": "The working world reads command on you before you speak. Careers with stakes suit you, and you rise fastest where others crack.",
     "domain_readings": {
@@ -78,6 +78,9 @@
         "teaser": "The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack.",
         "domain_climb.Career.lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the project rescued. Your promotions have come out of the worst weeks, each one earned by the nerve you showed when a project was close to failing.",
         "domain_climb.Career.lived_past": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the project rescued. Your promotions came out of the worst weeks, each one earned by the nerve you showed when a project was close to failing."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The General stands at your Month Gate, in plain view: at work people see someone who can handle pressure."
       }
     }
   },
@@ -244,6 +247,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-024 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"Project\" and \"out of\" twice each in one unit. On D145 \"project\" prints four times on the page."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

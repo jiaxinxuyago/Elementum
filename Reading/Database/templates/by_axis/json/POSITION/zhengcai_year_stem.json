@@ -19,7 +19,7 @@
       "Wealth",
       "Family"
     ],
-    "defline": "The Steward stands at your Year Gate, in plain view: your first home ran on care, counting and things kept.",
+    "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
     "reading": "You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. You run every budget on habits you formed as a child, and they are why your savings grow when others stall.",
     "teaser": "You learned early what things cost, and it shows in how carefully you build. Money grows for you the slow way, and it starts close to home.",
     "domain_readings": {
@@ -76,6 +76,9 @@
         "reading": "You grew up where money was spoken about plainly and spent with a plan, and that order was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. You still run every budget on the habits you formed before sixteen, and they are why your savings grow when others stall.",
         "domain_readings.Family": "You treat family as a well-run estate more than a stage, meeting obligations, honoring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honor rather than a tax.",
         "relations": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honor into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Steward stands at your Year Gate, in plain view: your first home ran on care, counting and things kept."
       }
     }
   },
@@ -229,6 +232,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-073 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

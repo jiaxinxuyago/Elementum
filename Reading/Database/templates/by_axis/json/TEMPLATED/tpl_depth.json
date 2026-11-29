@@ -387,16 +387,6 @@
       "STRUCTURE yuejie_ge · status.strained.idle": "Your competitive streak has no real prize in front of it, and it turns on friends and small contests instead. You win games that do not matter while the real prize goes unclaimed.",
       "STRUCTURE yueren_ge · status.formed.none": "Your hard edge is held in check, and your refusal to yield works for you rather than against you. You count on your nerve whenever something of yours needs guarding.",
       "STRUCTURE yueren_ge · status.strained.idle": "Your edge has nothing to guard and no real opponent to face, and it turns on the people closest to you. You win arguments with friends and come away with nothing you wanted.",
-      "GOD bijian · missing.open": "The Twin does not show in your Year, Month or Day Gate, and the Hour Gate your birth time would open could still hold it. For now you think problems through with someone at your side before you carry them alone.",
-      "GOD jiecai · missing.open": "None of the three gates your chart can read holds the Rival, though your birth hour could still seat it. Until that hour is known, you race nobody for the prize and compete only when someone else starts it.",
-      "GOD shishen · missing.open": "Nothing in your Year, Month and Day Gates carries the Artisan, and only your birth time can show whether the Hour Gate does. For now you treat rest as a reward for finished work and rarely take it for pleasure alone.",
-      "GOD shangguan · missing.open": "The Virtuoso is absent from the gates your birth date fills, and the Hour Gate stays dark until your birth time is set. Until then you take a plan as given and save your objections for after the decision.",
-      "GOD piancai · missing.open": "Your birth date shows no Horizon, and the one place left to look is the gate your birth hour opens. Meanwhile you take the main road to what you want and trust a plan you made over a chance that finds you.",
-      "GOD zhengcai · missing.open": "The Steward shows nowhere from the Year Gate through the Day Gate, and the unread Hour Gate is where it could yet sit. As things stand you count only when a bill makes you and trust someone else's tally over your own.",
-      "GOD qisha · missing.open": "The first three gates of your chart hold no General, though the Hour Gate is a door your birth time has yet to open. On what the chart shows, you keep an easy pace and meet a hard test only when someone sets one.",
-      "GOD zhengguan · missing.open": "No Magistrate appears in the gates that can be read without your birth time, and the Hour Gate is the one place it could still be. For the moment you take your rules from the job and settle once someone else sets the terms.",
-      "GOD pianyin · missing.open": "The Alchemist is not among the stems and branches your birth date gives, and whether the Hour Gate holds it waits on your birth time. In the meantime you take what you are taught at face value and act on it before any doubt arrives.",
-      "GOD zhengyin · missing.open": "Your chart can read three gates, and none of them holds the Sage, though the Hour Gate could. For now you talk yourself through hard stretches and trust help most when it comes unasked.",
       "TEMPLATED tpl_depth · bond.bind.day_hour.lived": "By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years.",
       "TEMPLATED tpl_depth · bond.bind.day_hour.coming": "In your later years, you will find the household you make with a partner drawing the younger ones around you inside it.",
       "TEMPLATED tpl_depth · bond.bind.month_hour.lived": "In your Late Chapter, you have kept the colleagues and skills of your rising years close to you.",
@@ -787,6 +777,18 @@
       },
       "retired_2026-11-29_r4": {
         "units.SEASON jia.mao · reading": "Your birth month is mid-spring, when your Wood is strongest and you grow like a tree too fast to hold its shape. You need Metal before anything else, a blade that prunes you into form, with Earth behind it to keep it supplied. You do your finest work under a firm hand, and too much rain dulls that edge."
+      },
+      "retired_2026-11-29_au": {
+        "units.GOD bijian · missing.open": "The Twin does not show in your Year, Month or Day Gate, and the Hour Gate your birth time would open could still hold it. For now you think problems through with someone at your side before you carry them alone.",
+        "units.GOD jiecai · missing.open": "None of the three gates your chart can read holds the Rival, though your birth hour could still seat it. Until that hour is known, you race nobody for the prize and compete only when someone else starts it.",
+        "units.GOD shishen · missing.open": "Nothing in your Year, Month and Day Gates carries the Artisan, and only your birth time can show whether the Hour Gate does. For now you treat rest as a reward for finished work and rarely take it for pleasure alone.",
+        "units.GOD shangguan · missing.open": "The Virtuoso is absent from the gates your birth date fills, and the Hour Gate stays dark until your birth time is set. Until then you take a plan as given and save your objections for after the decision.",
+        "units.GOD piancai · missing.open": "Your birth date shows no Horizon, and the one place left to look is the gate your birth hour opens. Meanwhile you take the main road to what you want and trust a plan you made over a chance that finds you.",
+        "units.GOD zhengcai · missing.open": "The Steward shows nowhere from the Year Gate through the Day Gate, and the unread Hour Gate is where it could yet sit. As things stand you count only when a bill makes you and trust someone else's tally over your own.",
+        "units.GOD qisha · missing.open": "The first three gates of your chart hold no General, though the Hour Gate is a door your birth time has yet to open. On what the chart shows, you keep an easy pace and meet a hard test only when someone sets one.",
+        "units.GOD zhengguan · missing.open": "No Magistrate appears in the gates that can be read without your birth time, and the Hour Gate is the one place it could still be. For the moment you take your rules from the job and settle once someone else sets the terms.",
+        "units.GOD pianyin · missing.open": "The Alchemist is not among the stems and branches your birth date gives, and whether the Hour Gate holds it waits on your birth time. In the meantime you take what you are taught at face value and act on it before any doubt arrives.",
+        "units.GOD zhengyin · missing.open": "Your chart can read three gates, and none of them holds the Sage, though the Hour Gate could. For now you talk yourself through hard stretches and trust help most when it comes unasked."
       }
     }
   },
@@ -3155,6 +3157,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/r4-doubtful-2026-11-29/",
       "date": "2026-11-29",
       "ruling": "owner R4-1 B (2026-11-29): 丁 (Fire) is the second need after 庚 (Metal), so the reading names it"
+    },
+    {
+      "field": "units (10 GOD … · missing.open)",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-8 A (2026-11-29): the no-hour caveat stays in the label; the line under it is the plain missing line"
     }
   ]
 }

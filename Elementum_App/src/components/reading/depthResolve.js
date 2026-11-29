@@ -248,8 +248,9 @@ export function resolveBlueprint(chart, positions, opts = {}) {
     const nowOrNext = decs.find((l) => l.endAge >= age);
     const tag = [hu ? `not in your three known gates · your Hour Gate could hold it` : `no ${persona(g.god)}`, seasonGods.has(g.god) ? 'your season asks for it too' : null,
       nowOrNext ? (nowOrNext.startAge <= age ? `it comes with your decade now, ${nowOrNext.startYear} to ${nowOrNext.endYear}` : `it arrives with your decade ${nowOrNext.startYear} to ${nowOrNext.endYear}`) : decs.length ? `your ${persona(g.god)} decade ${decs[decs.length - 1].startYear} to ${decs[decs.length - 1].endYear} is lived` : 'no decade of yours brings it'].filter(Boolean).join(' · ');
-    const openKey = `GOD ${GOD_ID[g.god]} · missing.open`;
-    return { god: g.god, label: tag, ...(hu && UNITS[openKey] ? unit(openKey, '') : unit(`GOD ${GOD_ID[g.god]} · missing`, `No ${persona(g.god)} sits in your chart, and its ${GLOSS[g.god]} reaches you only from outside.`)) };
+    // AU-8 A (owner 2026-11-29): with no birth hour the label carries the Hour Gate caveat, and the line under it is the
+    // plain missing line (the missing.open versions repeated the caveat and tied a habit to the unknown hour; retired).
+    return { god: g.god, label: tag, ...unit(`GOD ${GOD_ID[g.god]} · missing`, `No ${persona(g.god)} sits in your chart, and its ${GLOSS[g.god]} reaches you only from outside.`) };
   });
   const seasonReading = season ? unit(`SEASON ${PINYIN[dm]}.${PINYIN[season.month]} · reading`, `You were born in ${SEASON_PHRASE[season.month]}, and your season asks for ${season.asks.filter((a) => a.rank === 'primary').map((a) => STEM_EL[a.stem]).filter((x, i, arr) => arr.indexOf(x) === i).join(' first and ')}${season.asks.filter((a) => a.rank === 'primary').length > 1 ? ' second' : ''}.`) : null;
   const STATE_WORD = { shown: 'on show', rooted: 'inside a branch, not on show', hidden: 'hidden deep' };
@@ -313,12 +314,13 @@ export function resolveDomainView(page, chart, content, opts = {}) {
     const meta = [CHAPTER[p.gateKey], t === 'coming' ? `from ${GATE_START[p.gateKey]}${birthYear == null ? '' : ` · ${birthYear + GATE_START[p.gateKey]}`}` : GATE_SPAN[p.gateKey], p.kind === 'stem' ? 'in plain view' : null, t === 'now' ? 'now' : t].filter(Boolean).join(' · ');
     blocks.push({ kind: 'seat', gate: p.gateKey, seat: p, name: p.term, meta, text, src: `POSITION ${p.id} · domain_climb.${d}.${useAhead ? 'ahead' : usePast ? 'lived_past' : 'lived'}` });
   }
-  // the gap row: the reader's own gate holds no seat for this domain
-  // (and never while a decade that rules this domain runs in that gate: the round-1 rule resolveDomains keeps, section audit DA-001)
+  // the gap row: the reader's own gate holds no seat for this domain. A decade that rules this domain may run in that
+  // gate; its line shows only on the Advisor tab, so the row is kept and flagged, and the page hides it only for a reader
+  // whose tier shows that decade (AU-10 A, owner 2026-11-29; it was dropped for everyone, section audit DA-001)
   const decInGate = luck.some((l) => RULING[l.god]?.includes(d) && l.startAge <= age && l.endAge >= GATE_START[gateNow]);
-  if (page.seats.length && gateNow !== 'year' && !decInGate && !page.seats.some((p) => p.gateKey === gateNow) && !(gateNow === 'hour' && c.hourUnknown)) {
+  if (page.seats.length && gateNow !== 'year' && !page.seats.some((p) => p.gateKey === gateNow) && !(gateNow === 'hour' && c.hourUnknown)) {
     const g = content?.gaps?.[d]?.[gateNow];
-    if (g) blocks.push({ kind: 'gap', gate: gateNow, label: `${CHAPTER[gateNow]} · ${GATE_START[gateNow]} to now · no ${d} seat.`, text: g, src: `TEMPLATED tpl_domains · domain_gaps.${d}.${gateNow}` });
+    if (g) blocks.push({ kind: 'gap', gate: gateNow, decInGate, label: `${CHAPTER[gateNow]} · ${GATE_START[gateNow]} to now · no ${d} seat.`, text: g, src: `TEMPLATED tpl_domains · domain_gaps.${d}.${gateNow}` });
   }
   blocks.sort((a, b) => GATE_ORDER.indexOf(a.gate) - GATE_ORDER.indexOf(b.gate) || (a.kind === 'gap' ? -1 : 0));
   const per = GATE_ORDER.map((g) => [g, page.seats.filter((p) => p.gateKey === g).length]).filter(([, n]) => n);

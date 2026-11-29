@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Mind |
-| `defline` | The Alchemist lives inside your Day Gate, the seat of your partner: your closest life keeps a quiet corner of its own. |
+| `defline` | The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own. |
 | `reading` | You want someone near and a door you can shut, and you work out what you feel on your own before you say it. Because your thinking runs in private, you bring a partner conclusions more than first reactions, and anyone who reads your quiet as coldness wears you down. You have learned to explain early that the silence is about the problem in front of you. From your mid-thirties you share your home with someone who values how you think. |
 | `teaser` | You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door. |
 | `domain_readings.Love` | You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your home chapter keeps a shut door and a shared one: the adult decades build a household with solitude in the floor plan. Expect love that deepens through respected space. The marriage that lasts will know when to knock, and you will love it for knocking. |
 | `retired_2026-11-29_reaudit.domain_climb.Mind.lived_past` | In your late thirties and forties your clearest thinking happened alone with a subject, late at night or on long walks away from the people you lived with. From those hours you built a command of one unusual field that nobody at home could follow. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance. |
+| `retired_2026-11-29_au.defline` | The Alchemist lives inside your Day Gate, the seat of your partner: your closest life keeps a quiet corner of its own. |

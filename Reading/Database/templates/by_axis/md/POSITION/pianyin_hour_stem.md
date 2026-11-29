@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Mind · Growth · Career |
-| `defline` | The Alchemist stands at your Hour Gate, in plain view: in later life people come to you for what few others know. |
+| `defline` | The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know. |
 | `reading` | You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should. |
 | `teaser` | Late life sharpens your insight instead of dulling it. You mentor the strange and gifted, and your best ideas arrive later than anyone expects them. |
 | `domain_readings.Mind` | Age makes your insight sharper rather than duller, and your mind grows stranger and more precise together. Your best ideas arrive later than people expect. Put your mind to work every day, because a mind like yours is a library, and libraries exist to lend. |
@@ -94,3 +94,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter is the sage’s study: insight compounding past every retirement, the strange knowledge finally fully priced. Expect your last decades to be your most consulted. Lend the library generously. Wisdom unread is just weight. |
 | `retired_2026-11-29_reaudit.domain_climb.Mind.ahead` | Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharpening on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words. |
 | `retired_2026-11-29_reaudit.teaser` | Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them. |
+| `retired_2026-11-29_au.defline` | The Alchemist stands at your Hour Gate, in plain view: in later life people come to you for what few others know. |

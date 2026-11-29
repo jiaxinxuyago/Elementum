@@ -23,7 +23,7 @@
 | `slot_zh` | 日支 |
 | `slot_kind` | branch |
 | `domains` | Love · Family · Health |
-| `defline` | The Sage lives inside your Day Gate, the seat of your partner: your closest life is built around shelter and care. |
+| `defline` | The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care. |
 | `reading` | You want a home that feels safe before it feels exciting, and you are drawn to partners who are steady more than dazzling. Because being cared for close up settles your sleep and your mood, you do your best everywhere else when home is calm. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you keep a gentle household, and you start returning the care you are given. |
 | `teaser` | You thrive when someone cares for you up close and you trust it. You find shelter in marriage, with a partner steady enough to be your second spine. |
 | `domain_readings.Love` | You are made to be cared for up close and to trust it. Marriage gives you shelter, with a partner whose steadiness holds you up like a second spine. Your chart is clear here, so choose the one who nurtures you over the one who dazzles you. Then take their care without second-guessing it, which is the whole lesson. |
@@ -86,3 +86,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your home chapter is the sheltered one: the adult decades build a marriage that tends, a house that heals, safety as the family business. Expect love to steady everything it touches in these years. Receive it without auditing. That is your era’s single assignment. |
 | `retired_2026-11-29_reaudit.domain_climb.Family.lived_past` | From your mid-thirties through your forties your home was the calm house in your family, where people came to be looked after when things went wrong elsewhere. You kept its peace with steady care and with the things you chose not to say. |
 | `retired_2026-11-29_reaudit.domain_climb.Love.lived_past` | In your late thirties and forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself. |
+| `retired_2026-11-29_au.defline` | The Sage lives inside your Day Gate, the seat of your partner: your closest life is built around shelter and care. |

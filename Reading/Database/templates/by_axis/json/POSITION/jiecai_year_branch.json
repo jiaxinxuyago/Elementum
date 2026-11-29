@@ -19,7 +19,7 @@
       "Family",
       "Wealth"
     ],
-    "defline": "The Rival lives inside your Year Gate: in your first home almost everything was shared, and almost everything was claimed.",
+    "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
     "reading": "As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Because nothing at home stayed yours for long, you learned to give quickly and to keep a quiet count. Your family reaches for your help and your money first, and you say yes before you have worked out what it costs.",
     "teaser": "You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first.",
     "domain_readings": {
@@ -76,6 +76,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Rival lives inside your Year Gate: in your first home almost everything was shared, and almost everything was claimed."
       }
     }
   },
@@ -225,6 +228,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

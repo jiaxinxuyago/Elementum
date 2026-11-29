@@ -19,7 +19,7 @@
       "Wealth",
       "Growth"
     ],
-    "defline": "The Rival stands at your Hour Gate, in plain view: in later life people see your nerve and ask you to back them.",
+    "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
     "reading": "Your later years stay bold and public, and you keep taking risks long after people your age have stopped. Because being in the contest keeps you feeling alive, you say yes to children or younger relatives or someone you train more than you planned, and their ventures keep you learning. You find real joy in some of that backing, and you lose part of what you give because you say yes before you ask what it is for.",
     "teaser": "Your heirs and the juniors after you copy your boldness first. Set a budget for giving in later life, because people will ask and you will want to say yes.",
     "domain_readings": {
@@ -90,6 +90,9 @@
       "retired_2026-11-29_reaudit": {
         "domain_readings.Growth": "In your Late Chapter you grow through young, daring people, their ventures and their nerve, with your experienced judgment on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely.",
         "turn_catalyst": "When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Rival stands at your Hour Gate, in plain view: in later life people see your nerve and ask you to back them."
       }
     }
   },
@@ -280,6 +283,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SB-72 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): American spelling."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

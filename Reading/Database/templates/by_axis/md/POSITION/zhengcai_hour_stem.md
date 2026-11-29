@@ -23,7 +23,7 @@
 | `slot_zh` | 时干 |
 | `slot_kind` | stem |
 | `domains` | Wealth · Family |
-| `defline` | The Steward stands at your Hour Gate, in plain view: your later life is ordered and well provided for. |
+| `defline` | The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for. |
 | `reading` | In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts in your Late Chapter. You teach the people after you about money mostly by example, and you leave your family more than numbers. |
 | `teaser` | Whatever the middle years scatter, you end well provided for. What you save builds toward an old age that pays its own way, with something left to hand on. |
 | `domain_readings.Wealth` | Your money does better at the end than in the middle. Later in life you sort your finances, clear your debts and shape your estate while other people’s come apart. Compounding pays you back because you stuck with it first. Keep the discipline light by then, and lean on the savings you built like a wall. |
@@ -68,3 +68,4 @@
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, start the late-life ledger now: one standing transfer, however small, builds the ending early. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, provision becomes control near the end: the purse as leash. Fund freely, untie the strings. |
 | `retired_2026-11-29_unshown.life_chapter` | Your late chapter is the well-kept one: the years past your prime organize instead of unravel, and what the busy decades scattered gets gathered, labeled, and funded. Expect your sixties onward to feel like harvest bookkeeping, calm, provisioned, and quietly generous. |
+| `retired_2026-11-29_au.defline` | The Steward stands at your Hour Gate, in plain view: your later life is ordered and well provided for. |

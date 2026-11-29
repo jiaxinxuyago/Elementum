@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Wealth |
-| `defline` | The Horizon lives inside your Month Gate: under your working years runs a quiet sense of where value is about to move. |
+| `defline` | The Horizon lives inside your Month Gate. Under your working years runs a quiet sense of where value is about to move. |
 | `reading` | You sense where prices and people and fashions are heading before most of the people around you, and you build your work on that instinct. Because you trust it more than any plan, you earn in waves, with strong seasons followed by flat ones. Each good run makes you want a bigger one, and the gains go back into the next chance. You keep most in the years when someone patient holds what you bring in. |
 | `teaser` | In your prime you work on a trader’s instinct, sensing value moving before it moves. Trust it out in the field, and let someone patient keep the vault. |
 | `domain_readings.Career` | You have a trader’s instinct, and you sense where value is heading before it moves. Work in markets, sourcing or scouting suits you outright. In any other field, make yourself the one who sees around corners, because that is the job under your job. |
@@ -66,3 +66,4 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, every season is hunting season: rest read as loss. Sit out one obvious opening on purpose, and notice you survived. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter reads the weather: the prime decades reward your feel for movement, in markets, in crowds, in moments. Expect income shaped like seasons and instincts that improve with use. The era’s fortune goes to the harvester you choose to become at every peak. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived_past` | In your twenties and early thirties your best jobs were the ones where you could spot a trend early, in trading or sales or finding the right people. With every move you widened your range of contacts, until chances reached you before anyone announced them. |
+| `retired_2026-11-29_au.defline` | The Horizon lives inside your Month Gate: under your working years runs a quiet sense of where value is about to move. |

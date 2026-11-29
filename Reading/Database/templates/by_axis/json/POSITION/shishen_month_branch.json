@@ -19,7 +19,7 @@
       "Career",
       "Health"
     ],
-    "defline": "The Artisan holds your strongest seat, inside your Month Gate: your working years run on steady craft and a body kept well.",
+    "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
     "reading": "You do your work quietly and without fuss, and over the years you produce more than people who make more noise. Because your energy comes from sleep, food and routine, your work rises and falls with how well you are living. You do your best in making, feeding or teaching, and you keep improving at it long after others have peaked.",
     "teaser": "You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them.",
     "domain_readings": {
@@ -78,6 +78,9 @@
         "relations": "You work best among fellow makers, colleagues who respect craft, mentors who taught you by hand and, in time, apprentices who watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along.",
         "domain_readings.Health": "Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better toward its end.",
         "health_line": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practice."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Artisan holds your strongest seat, inside your Month Gate: your working years run on steady craft and a body kept well."
       }
     }
   },
@@ -238,6 +241,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-SA.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK SA-062 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling of the verb is \"practise\"."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

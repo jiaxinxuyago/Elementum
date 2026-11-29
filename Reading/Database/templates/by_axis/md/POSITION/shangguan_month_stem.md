@@ -23,7 +23,7 @@
 | `slot_zh` | 月干 |
 | `slot_kind` | stem |
 | `domains` | Career · Social |
-| `defline` | The Virtuoso stands at your Month Gate, in plain view: at work and among friends you are seen as gifted and hard to manage. |
+| `defline` | The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage. |
 | `reading` | Your talent is the first thing colleagues see, and your patience with rules is the last. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You have walked away from at least one job that wanted you quieter. |
 | `teaser` | The working world sees your talent before your discipline, and both are real. Careers with a stage suit you, and bosses who need obedience will not keep you. |
 | `domain_readings.Career` | People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it. Pitching, teaching, creating and leading from the front all suit you. Close supervision drains you and a spotlight feeds you. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter performs: the prime decades run on visible wins, quotable work, and the occasional bridge burned with flair. Expect reputation to be your currency and finish to be your challenge. The era pays completed brilliance triple. Ship the encore, not just the opening night. |
 | `retired_2026-11-29_reaudit.domain_readings.Career` | People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it, like pitching, teaching, creating or leading from the front. Close supervision drains you and a spotlight feeds you. |
 | `retired_2026-11-29_reaudit.domain_readings.Social` | You split your professional circle on contact into champions and detractors, with few people in between. Your champions carry you further than any consensus would. Collect them on purpose, thank them loudly and let the detractors keep each other company. Being polarizing works as a strategy when you choose the sides. |
+| `retired_2026-11-29_au.defline` | The Virtuoso stands at your Month Gate, in plain view: at work and among friends you are seen as gifted and hard to manage. |

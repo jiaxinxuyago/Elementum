@@ -20,7 +20,7 @@
       "Career",
       "Growth"
     ],
-    "defline": "The Sage holds your strongest seat, inside your Month Gate: your working years are carried by steady learning.",
+    "defline": "The Sage holds your strongest seat, inside your Month Gate. Your working years are carried by steady learning.",
     "reading": "You keep studying long after the people around you have stopped, and what you know sits under everything you do. Because learning is how you feel safe, you prepare thoroughly for every step, and you wait to feel ready before you put yourself forward at work. Your ability has outrun your confidence for years, and the people who taught you saw it before you did. You grow at your own careful pace, and you are usually the last to see how far you have come.",
     "teaser": "In your prime you rise on learning, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well.",
     "domain_readings": {
@@ -96,6 +96,9 @@
         "domain_readings.Growth": "You face a gentle risk as you grow, because shelter can turn into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence.",
         "domain_climb.Career.lived": "Your progress at work since your late teens has come through what you studied, with each qualification carrying you a step further. You have proved right every mentor who put your name forward before you felt ready.",
         "domain_climb.Career.lived_past": "Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Sage holds your strongest seat, inside your Month Gate: your working years are carried by steady learning."
       }
     }
   },
@@ -326,6 +329,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-038 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

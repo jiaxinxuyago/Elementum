@@ -23,7 +23,7 @@
 | `slot_zh` | 时支 |
 | `slot_kind` | branch |
 | `domains` | Health · Family · Growth |
-| `defline` | The General lives inside your Hour Gate: your later years keep a private discipline that never quite stops. |
+| `defline` | The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops. |
 | `reading` | In later life you keep habits others let slip, the early start and the standard kept. Because being strong is how you feel safe, you push on past the point where others would ease off, and rest comes hard to you. The younger ones in your life, children or younger relatives or someone you train, feel protected by you more than held. You grow each time you take on something hard, and your strength holds because you use it. |
 | `teaser` | You carry a discipline into later life that does not quite retire. You gain standing and respect, and the urge for one more campaign grows, so guard your rest. |
 | `domain_readings.Health` | Your body answers training in later life like an old soldier, gratefully and fast. You get your strength back on demand, and you stiffen up when pride gets in the way. Walk every day, stretch every night and rest as if ordered to. Look after yourself this way and you stay stronger than anyone predicted. |
@@ -94,3 +94,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Growth.ahead` | Through your Late Chapter you grow through challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do. |
 | `retired_2026-11-29_reaudit.domain_climb.Growth.lived` | In your Late Chapter you have taken on new disciplines one after another, a skill or a sport or a hard new trade, and stuck with each longer than people expected. You have come out of each one steadier, with a nerve that holds where it once shook. |
 | `retired_2026-11-29_reaudit.shadow_line` | When you protect your family too hard, you hem them in, and the people you love end up safe but a little imprisoned. |
+| `retired_2026-11-29_au.defline` | The General lives inside your Hour Gate: your later years keep a private discipline that never quite stops. |

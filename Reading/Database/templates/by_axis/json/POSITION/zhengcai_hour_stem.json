@@ -19,7 +19,7 @@
       "Wealth",
       "Family"
     ],
-    "defline": "The Steward stands at your Hour Gate, in plain view: your later life is ordered and well provided for.",
+    "defline": "The Steward stands at your Hour Gate, in plain view. Your later life is ordered and well provided for.",
     "reading": "In later life you pay your own way, even when the middle years scatter your plans. Because keeping things in order is how you show care, the habits you hold turn into calm accounts and settled debts in your Late Chapter. You teach the people after you about money mostly by example, and you leave your family more than numbers.",
     "teaser": "Whatever the middle years scatter, you end well provided for. What you save builds toward an old age that pays its own way, with something left to hand on.",
     "domain_readings": {
@@ -81,6 +81,9 @@
       },
       "retired_2026-11-29_unshown": {
         "life_chapter": "Your late chapter is the well-kept one: the years past your prime organize instead of unravel, and what the busy decades scattered gets gathered, labeled, and funded. Expect your sixties onward to feel like harvest bookkeeping, calm, provisioned, and quietly generous."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Steward stands at your Hour Gate, in plain view: your later life is ordered and well provided for."
       }
     }
   },
@@ -242,6 +245,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md item 2",
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29 (\"Do the ten remaining items now\"): never shown since the chapter energy line replaced it (W5, R4 A, 2026-10-21; JourneyStage.jsx falls back to it only without a chart), so retired to __ore rather than rewritten"
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

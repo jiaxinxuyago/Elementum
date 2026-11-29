@@ -19,7 +19,7 @@
       "Love",
       "Family"
     ],
-    "defline": "The Magistrate lives inside your Day Gate, the seat of your partner: you love seriously, with promises meant to last.",
+    "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
     "reading": "You want love that is committed and clear, with a partner whose word holds as firmly as yours. Because keeping promises is how you show care, you judge a partner from the start by what they do on ordinary days. Over time that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. The home you build with a partner becomes the steadiest place in your family, and you keep it that way on purpose.",
     "teaser": "You are made for committed love, a principled partner and a home run on kept promises. Your life steadies once you marry, and you want romance with weight that stays.",
     "domain_readings": {
@@ -87,6 +87,9 @@
         "domain_climb.Family.lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
         "domain_climb.Family.lived_past": "From your mid-thirties through your forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it.",
         "domain_climb.Love.lived_past": "In your late thirties and forties the relationships that mattered to you were serious from the start, with plans made and promises kept. You kept your word in them even after the feeling faded, slow to admit when a promise outlived the love inside it."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The Magistrate lives inside your Day Gate, the seat of your partner: you love seriously, with promises meant to last."
       }
     }
   },
@@ -284,6 +287,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The span fits the gate: the Home Chapter is 35 to 47, the Rising Chapter 16 to 34."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

@@ -20,7 +20,7 @@
       "Growth",
       "Health"
     ],
-    "defline": "The General lives inside your Year Gate: underneath your early years was a weight you carried quietly.",
+    "defline": "The General lives inside your Year Gate. Underneath your early years was a weight you carried quietly.",
     "reading": "Your first home asked a lot of you as a child, and you gave it more strength than anyone thought to ask about. Because you had to be strong early, you learned to stay calm in a crisis and uneasy when life goes easy. The same strength left a habit of carrying everything alone, and you still keep your tiredness to yourself. Each hard stretch since has added to what you can carry, and you are steadier for it.",
     "teaser": "You carried a weight as a child that no one saw, and you turned it into spine. You rise in a crisis, because hard times are what you know best.",
     "domain_readings": {
@@ -91,6 +91,9 @@
         "domain_readings.Growth": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now, through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a scar.",
         "health_line": "You have deep reserves and spend them in private, so exhaustion reaches you before you heed any warning. Set up your own warning signs and then heed them.",
         "relations": "Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honor what held you, forgive what pressed you and keep your strength either way."
+      },
+      "retired_2026-11-29_au": {
+        "defline": "The General lives inside your Year Gate: underneath your early years was a weight you carried quietly."
       }
     }
   },
@@ -278,6 +281,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/cross.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK CR-045 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): British spelling (B1–B2 British English)."
+    },
+    {
+      "field": "defline",
+      "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
     }
   ]
 }

@@ -23,7 +23,7 @@
 | `slot_zh` | 月支 |
 | `slot_kind` | branch |
 | `domains` | Career · Health |
-| `defline` | The Artisan holds your strongest seat, inside your Month Gate: your working years run on steady craft and a body kept well. |
+| `defline` | The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well. |
 | `reading` | You do your work quietly and without fuss, and over the years you produce more than people who make more noise. Because your energy comes from sleep, food and routine, your work rises and falls with how well you are living. You do your best in making, feeding or teaching, and you keep improving at it long after others have peaked. |
 | `teaser` | You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them. |
 | `domain_readings.Career` | You run on craft at work, producing steadily through the decades, without drama and better than louder people manage. You are suited to making, feeding, teaching or tending. You also do well in any field where your hands know things. Guard your routine like the machinery it is, because your career runs exactly as well as your habits do. |
@@ -69,3 +69,4 @@
 | `retired_2026-11-29_reaudit.relations` | You work best among fellow makers, colleagues who respect craft, mentors who taught you by hand and, in time, apprentices who watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along. |
 | `retired_2026-11-29_reaudit.domain_readings.Health` | Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better toward its end. |
 | `retired_2026-11-29_reaudit.health_line` | Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practice. |
+| `retired_2026-11-29_au.defline` | The Artisan holds your strongest seat, inside your Month Gate: your working years run on steady craft and a body kept well. |

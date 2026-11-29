@@ -23,7 +23,7 @@
 | `slot_zh` | 年支 |
 | `slot_kind` | branch |
 | `domains` | Family · Growth |
-| `defline` | The Virtuoso lives inside your Year Gate: underneath your childhood ran a quiet disagreement with the way things were done at home. |
+| `defline` | The Virtuoso lives inside your Year Gate. Underneath your childhood ran a quiet disagreement with the way things were done at home. |
 | `reading` | You asked why before most children do, and the habit of doubting first has stayed with you. Because you learned early to trust your own judgement over what you were told, you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out. |
 | `teaser` | You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience. |
 | `domain_readings.Family` | You knew young that some rule at home did not fit you, and that old refusal under your story is an honest one. As an adult you get on best with family wherever honesty is allowed. Keep telling the truth kindly, and the relatives who can hear it become your real family. |
@@ -65,3 +65,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Family.recognition` | You love your family most easily where you are allowed to disagree, and a home that asks you to keep quiet feels cold to you. Because honesty was your first way of belonging at home, you say what others leave unsaid, and a relative or two finds you hard work. Your warmth is real, and it shows most with the people who argue back. |
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material, like systems, drafts and broken things, and it turns from rebellion into engineering. |
 | `retired_2026-11-29_reaudit.health_line` | You stay on guard from old friction, tensing your jaw and shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over. |
+| `retired_2026-11-29_au.defline` | The Virtuoso lives inside your Year Gate: underneath your childhood ran a quiet disagreement with the way things were done at home. |
