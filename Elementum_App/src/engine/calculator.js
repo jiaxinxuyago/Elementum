@@ -18,7 +18,8 @@ import { termInstant } from './almanac/solarTerms.js';
 // v3 (2026-07-09): solar-time sign fix + January 五虎遁 wrap fix — bumping
 // forces cached charts to recompute on next open (affects non-120°E
 // birthplaces and 小寒–立春 births; all previously-verified charts unchanged).
-export const ENGINE_VERSION = 4;
+// v5 (2026-11-29, LC-M1R A): the luck start counts from the birth instant to the exact 节 (term-day births).
+export const ENGINE_VERSION = 5;
 
 // ---------- Heavenly Stems / Earthly Branches / element maps ----------
 export const HS = ["甲","乙","丙","丁","戊","己","庚","辛","壬","癸"];
@@ -595,7 +596,14 @@ export function calculateBaziChart(input) {
   const forward = (male&&yangYear)||(!male&&!yangYear);
   const birthDate = new Date(year,month-1,day);
   let termDays=0;
-  if (forward) {
+  if (exact) {
+    // LC-M1R A (owner 2026-11-29): with the exact table, count from the birth instant (local solar time) to the
+    // exact 节 instant, so a birth on a term day falls on the same side as its month pillar. 3 days = 1 year.
+    const ts=[]; for (const yy of [baziYear-1, baziYear, baziYear+1]) for (let ti=0;ti<12;ti++) ts.push(termAtLon(yy,ti,lon));
+    ts.sort((x,y)=>x-y);
+    const t = forward ? ts.find((x)=>x>birthSolar) : [...ts].reverse().find((x)=>x<=birthSolar);
+    termDays = Math.abs(t-birthSolar)/86400000;
+  } else if (forward) {
     outer: for (let off=0;off<=1;off++) for (let ti=0;ti<12;ti++) { const td=termDate(baziYear+off,ti); if (td>birthDate){termDays=Math.round((td-birthDate)/86400000);break outer;} }
   } else {
     // Backward: the previous 节. A birth from 小寒 to 立春 sits in the NEXT
