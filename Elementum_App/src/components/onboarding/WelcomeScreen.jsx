@@ -6,7 +6,7 @@
 // is withheld until §9. ELEMENTUM wordmark IS the identity mark here.
 // ===================================================================
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { INK, INK_SOFT, SILK, BRONZE_DARK, StatusBar } from '../../styles/tokens.jsx';
 import { useAuth } from '../../store/authContext.jsx';
 import { useChart } from '../../store/chartContext.jsx';
@@ -15,6 +15,27 @@ import AuthModal from '../dashboard/AuthModal.jsx';
 // `onEnterApp` — returning account with a chart already on this device →
 // Loading → the reading catalogue (owner ruling 2026-09-10: no onboarding, no
 // Today detour). `onContinue` — into onboarding (new chart / new device).
+const WELCOME_PLATES = [['jia', 'wood', 'The Oak'], ['yi', 'wood', 'The Vine'], ['bing', 'fire', 'The Sun'], ['ding', 'fire', 'The Candle'], ['wu', 'earth', 'The Mountain'], ['ji', 'earth', 'The Field'], ['geng', 'metal', 'The Blade'], ['xin', 'metal', 'The Jewel'], ['ren', 'water', 'The Ocean'], ['gui', 'water', 'The Rain']];
+function WelcomePlates() {
+  const [i, setI] = useState(0);
+  const still = typeof window !== 'undefined' && window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  useEffect(() => {
+    if (still) return undefined;
+    const id = setInterval(() => setI((v) => (v + 1) % WELCOME_PLATES.length), 1900);
+    return () => clearInterval(id);
+  }, [still]);
+  return (
+    <div className="welcome-tagline" aria-hidden="true" style={{ position: 'absolute', top: '15%', left: 0, right: 0, zIndex: 5, height: 240, pointerEvents: 'none' }}>
+      {WELCOME_PLATES.map(([py, el, name], k) => (
+        <div key={py} style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 10, opacity: k === i ? 1 : 0, transform: k === i ? 'scale(1)' : 'scale(0.96)', transition: 'opacity 900ms ease, transform 900ms ease' }}>
+          <img src={`/concept-arts/stems/proc/${py}-${el}.png`} alt="" style={{ width: 'min(190px, 23vh)', height: 'min(190px, 23vh)', objectFit: 'contain', mixBlendMode: 'multiply' }} />
+          <span style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 21, fontWeight: 600, color: INK, letterSpacing: 0.3 }}>{name}</span>
+        </div>
+      ))}
+    </div>
+  );
+}
+
 export default function WelcomeScreen({ onContinue, onEnterApp }) {
   const { user } = useAuth();
   const { chart } = useChart();
@@ -80,13 +101,10 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
       {/* No masthead mark — silk, mountains, and the wordmark speak.
           The Reveal glyph is withheld until §9. */}
 
-      {/* Pre-Beta P1 (owner 2026-11-29): the ten Day Masters, so the first screen shows
-          what a reader is about to find. The plates are the stems' own; nothing is redrawn. */}
-      <div className="welcome-tagline" aria-hidden="true" style={{ position: 'absolute', top: '13%', left: 0, right: 0, zIndex: 5, display: 'grid', gridTemplateColumns: 'repeat(5, 54px)', justifyContent: 'center', gap: '10px 8px', pointerEvents: 'none' }}>
-        {[['jia', 'wood'], ['yi', 'wood'], ['bing', 'fire'], ['ding', 'fire'], ['wu', 'earth'], ['ji', 'earth'], ['geng', 'metal'], ['xin', 'metal'], ['ren', 'water'], ['gui', 'water']].map(([py, el]) => (
-          <img key={py} src={`/concept-arts/stems/proc/${py}-${el}.png`} alt="" style={{ width: 54, height: 54, objectFit: 'contain', mixBlendMode: 'multiply' }} />
-        ))}
-      </div>
+      {/* Pre-Beta P1 (owner DP-OB2 B, 2026-11-29): the ten Day Masters shown one at a time, each
+          plate cross-fading into the next with its name. One large plate, not a ring, so it does
+          not read as the loading screen. The plates are the stems' own; nothing is redrawn. */}
+      <WelcomePlates />
 
       {/* Wordmark + tagline — ELEMENTUM sets the mark, single italic line below */}
       <div
@@ -126,7 +144,7 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
             letterSpacing: 0.1,
           }}
         >
-          Your elemental energy,<br />read from the moment you were born.
+          Ten signs. Five energies.<br />Which one are you?
         </p>
       </div>
 

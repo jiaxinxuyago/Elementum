@@ -153,3 +153,8 @@
 /* N3 A (2026-10-27): the needed energy's dot is marked, the Needs chip is its door */
 .jny .v5-rxb.need{ display:inline-flex; flex-direction:column; align-items:center; gap:1px; cursor:default; border-radius:0; }
 .jny .v5-rxb.need small{ font-family:Cinzel,Georgia,serif; font-size:7px; letter-spacing:1.4px; text-transform:uppercase; color:var(--sealRed,#A3402E); }
+
+/* Pre-Beta design pass P2 (owner DP-AL1 A, 2026-11-29): the wheel follows the type line; the four
+   type chips sit under it as the doors. Order only: the same parts and the same words. */
+.jny .v5-hub > .v5-id{ order:0; } .jny .v5-hub > .v5-mani{ order:1; } .jny .v5-hub > .mg-wtile{ order:2; } .jny .v5-hub > .ty-chips{ order:3; } .jny .v5-hub > *{ order:4; }
+.jny .v5-hub > .v5-id{ order:0; } .jny .v5-hub > .v5-mani{ order:1; } .jny .v5-hub > .mg-wtile{ order:2; } .jny .v5-hub > .ty-chips{ order:3; }
