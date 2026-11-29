@@ -23,7 +23,7 @@
     "reading": "Someone in your family left home to look for something better, and you grew up hearing about it. Because moving was part of how your family got by, you feel most alive in unfamiliar places and most at rest when you come back. Your best chances with money come from far off, and you have always needed a fixed home to return to.",
     "teaser": "You carry the restlessness of a wanderer somewhere back in your family. You find more of your openings far from home, farther than feels comfortable.",
     "domain_readings": {
-      "Family": "There is a wanderer in your family’s past, the relative who left and the move that made the family, and you inherited that restlessness. Your ties stretch across distances and hold. Keep up with the relatives who live far away through visits and calls, because travel built your family and travel keeps it going.",
+      "Family": "As a child you took after the restless side of your family. You love your relatives most easily with a little distance between you. You come home for the occasions that matter, and you leave again without guilt.",
       "Wealth": "Your money carries a passport, because you find your openings away from home. They come in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time."
     },
     "life_chapter": null,
@@ -82,7 +82,8 @@
         "domain_readings.Wealth": "Your money carries a passport, because you find your openings away from home, in unfamiliar markets, at foreign tables and in places that feel uncomfortable. Set up a solid home base first and range out from it. Bring the money you make far away back to bank near home, and close that loop every time."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Horizon lives inside your Year Gate: underneath your settled surface sits a pull toward somewhere else, carried down your family."
+        "defline": "The Horizon lives inside your Year Gate: underneath your settled surface sits a pull toward somewhere else, carried down your family.",
+        "domain_readings.Family": "There is a wanderer in your family’s past, the relative who left and the move that made the family, and you inherited that restlessness. Your ties stretch across distances and hold. Keep up with the relatives who live far away through visits and calls, because travel built your family and travel keeps it going."
       }
     }
   },
@@ -238,6 +239,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

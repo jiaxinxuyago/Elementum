@@ -20,14 +20,14 @@
       "Health"
     ],
     "defline": "The Artisan lives inside your Hour Gate. Your later life settles into good food, deep sleep and people who keep coming back.",
-    "reading": "In later life you get to enjoy the comfort you have worked for, and your home fills with younger people and long friendships. Because care has always meant a good meal and a warm bed to you, you keep feeding whoever comes, whether they are children or younger relatives or someone you train. Ease is both the reward of those years and their one risk, and you stay well for as long as your days keep a rhythm.",
+    "reading": "In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, so you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for everything before, and it becomes your one risk when you stop making plans.",
     "teaser": "Your ease deepens with age, and your later years stand on comfort earned, kept and shared. Keep a warm table and steady sleep, and company stays with you.",
     "domain_readings": {
       "Family": "As you grow older, whoever you feed becomes kin, and chosen family counts as fully as blood. Your kitchen stays the family’s true address. Keep hosting past the point that seems sensible, because the people you feed are the ones who look after you in turn, and they repay you many times over.",
       "Health": "Let yourself settle into ease as you age, with better sleep, steadier appetite and comfort taken at last without guilt. In your Late Chapter your health asks mainly for rhythm and company. Eat with other people as much as you are able, because meals alone age you faster than birthdays do."
     },
     "life_chapter": null,
-    "relations": "Your people in later life are the regulars at your table, your children, your old friends and the neighbour who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in.",
+    "relations": "Your people in later life are old friends, neighbours who drop in and the younger ones you have taken under your wing. They are the support you lean on. You thrive on visits nobody planned, and you leave the door on the latch for them.",
     "turn_catalyst": "You put comfort off when ease runs short, as if you had not earned it. Take the nap, book the trip, set the nice table on a Tuesday.",
     "turn_friction": "When comfort settles in too deep, you let the couch win whole quiet years. Keep one standing appointment that needs proper shoes.",
     "shadow_line": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy and sweet stillness.",
@@ -93,7 +93,9 @@
         "shadow_line": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Artisan lives inside your Hour Gate: your later life settles into good food, deep sleep and people who keep coming back."
+        "defline": "The Artisan lives inside your Hour Gate: your later life settles into good food, deep sleep and people who keep coming back.",
+        "reading": "In later life you get to enjoy the comfort you have worked for, and your home fills with younger people and long friendships. Because care has always meant a good meal and a warm bed to you, you keep feeding whoever comes, whether they are children or younger relatives or someone you train. Ease is both the reward of those years and their one risk, and you stay well for as long as your days keep a rhythm.",
+        "relations": "Your people in later life are the regulars at your table, your children, your old friends and the neighbour who somehow turns up at dinnertime. They are the support you lean on, napkins and all. Keep inviting them and leave the door unlocked, because you thrive on people dropping in."
       }
     }
   },
@@ -278,6 +280,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

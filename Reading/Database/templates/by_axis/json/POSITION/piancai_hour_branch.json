@@ -20,15 +20,15 @@
       "Wealth"
     ],
     "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
-    "reading": "In later life you want plans on the calendar and people arriving from far away. Because new places and new company keep you lively, a quiet year weighs on you more than a busy one, and you spend on trips without much counting. Those who come after you, children or younger relatives or someone you train, pick up some of your restlessness as your family gathers in bursts. You count those gatherings as your real wealth, and you pay for most of them yourself.",
+    "reading": "From your late forties on you want plans on the calendar and younger people arriving from far away to see you. Because new places and new company keep you lively, you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one.",
     "teaser": "You keep your later years wide open, with travel, new ventures and younger company. Money reaches you more easily while part of your life stays on the move.",
     "domain_readings": {
-      "Family": "In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologising. They are what your family really inherits from you, and you are the natural one to sponsor them.",
+      "Family": "In your Late Chapter you gather your family in bursts rather than every week, with trips and a full table. You pay for those gatherings without apologising, and you are the natural one to sponsor them. To you they are the best thing your money buys.",
       "Wealth": "In later life your money keeps moving into ventures, trips and your family’s growth, and all of it draws on your reach. You need one discipline, a floor of savings that stays put while you travel. Set that floor, then leave it alone, and let the rest circulate the way your money likes to."
     },
     "life_chapter": null,
-    "relations": "You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by travelling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving.",
-    "turn_catalyst": "When you stop pulling people together, the gatherings thin out and distance wins by default. Book the reunion, since a close family is kept up and not inherited.",
+    "relations": "The people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn.",
+    "turn_catalyst": "When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up.",
     "turn_friction": "With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there.",
     "shadow_line": "When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people.",
     "health_line": "You stay supple into later life while you keep moving, and you stiffen when you park yourself at home. Walk far, fly now and then, and sit less.",
@@ -99,7 +99,11 @@
         "relations": "You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by traveling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Horizon lives inside your Hour Gate: underneath your later years runs a wish to keep moving and keep meeting people."
+        "defline": "The Horizon lives inside your Hour Gate: underneath your later years runs a wish to keep moving and keep meeting people.",
+        "reading": "In later life you want plans on the calendar and people arriving from far away. Because new places and new company keep you lively, a quiet year weighs on you more than a busy one, and you spend on trips without much counting. Those who come after you, children or younger relatives or someone you train, pick up some of your restlessness as your family gathers in bursts. You count those gatherings as your real wealth, and you pay for most of them yourself.",
+        "relations": "You have children and grandchildren spread across distances, and they inherit your wide range and a share of your itch to move. You hold that family web together by travelling along it. Visit each household in turn and host them all at set seasons, because you keep the family whole by moving.",
+        "turn_catalyst": "When you stop pulling people together, the gatherings thin out and distance wins by default. Book the reunion, since a close family is kept up and not inherited.",
+        "domain_readings.Family": "In your Late Chapter you watch your family scatter and then gather again. Your children live far apart, reunions come in bursts, and you keep the love going with trips and a full table. Pay for those gatherings without apologising. They are what your family really inherits from you, and you are the natural one to sponsor them."
       }
     }
   },
@@ -322,6 +326,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

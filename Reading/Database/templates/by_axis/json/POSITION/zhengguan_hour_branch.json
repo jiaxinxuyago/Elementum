@@ -20,15 +20,15 @@
       "Growth"
     ],
     "defline": "The Magistrate lives inside your Hour Gate. Your later years rest on a quiet sense of duty done well.",
-    "reading": "You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. Because keeping your word is how you feel at peace, you finish what you owe before you allow yourself to rest. The ones who come after you, children or younger relatives or someone you train, trust that your arrangements will hold. Your growth in later life comes from the few things you value, done a little better each year.",
-    "teaser": "You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed.",
+    "reading": "You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. You only feel at peace once your word is kept, so a promise still open weighs on you more than a full day of work. In later life the younger people who count on you trust that your arrangements will hold, and few of them see what that certainty costs you.",
+    "teaser": "You put your later years in order, seeing to your duties and keeping your name in good repair. You earn the trust of the people after you.",
     "domain_readings": {
-      "Family": "You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family.",
+      "Family": "As you age you give your family order, and every duty you take on gets done. Reliability is what the younger ones learn from you without being told. The order you keep protects them, and the stories you tell are what make them feel like family, which is the part that comes to you less easily.",
       "Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a carpenter finishes wood, patiently, until it glows."
     },
     "life_chapter": null,
     "relations": "In your Late Chapter your family organises itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
-    "turn_catalyst": "You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love.",
+    "turn_catalyst": "You mean to put your affairs in order and keep putting it off, with papers still unfiled. File them this season, since order is how you show love.",
     "turn_friction": "When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside.",
     "shadow_line": "If good repair becomes your whole later life, you keep it maintained and correct and leave it unlived.",
     "health_line": "You sleep better in your Late Chapter as each duty gets settled, because you rest once things are done. Settle your affairs and your body settles with them.",
@@ -93,7 +93,11 @@
         "relations": "In your Late Chapter your family organizes itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Magistrate lives inside your Hour Gate: your later years rest on a quiet sense of duty done well."
+        "defline": "The Magistrate lives inside your Hour Gate: your later years rest on a quiet sense of duty done well.",
+        "teaser": "You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed.",
+        "reading": "You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. Because keeping your word is how you feel at peace, you finish what you owe before you allow yourself to rest. The ones who come after you, children or younger relatives or someone you train, trust that your arrangements will hold. Your growth in later life comes from the few things you value, done a little better each year.",
+        "turn_catalyst": "You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love.",
+        "domain_readings.Family": "You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family."
       }
     }
   },
@@ -285,6 +289,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

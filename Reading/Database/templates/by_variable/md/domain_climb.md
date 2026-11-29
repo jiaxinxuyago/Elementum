@@ -60,13 +60,13 @@
 |---|---|
 | `Love.headline` | You love best as an equal, or not at all. |
 | `Love.recognition` | You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself. |
-| `Love.lived` | Your longest relationships so far have been with people who needed no rescuing, and the partners who leaned on you faded within a season. What you have built from them is a way of loving side by side, with neither of you walking behind. |
-| `Love.ahead` | From your mid-thirties love becomes a partnership of two people who each run their own lives and still choose each other. You learn in these years to lean on a partner without feeling smaller, because you already stand on your own feet. |
-| `Love.lived_past` | From your mid-thirties to your late forties your closest bonds were with people who needed no rescuing, and the partners who leaned on you faded within a season. From those years you built a way of loving side by side, with neither of you walking behind. |
+| `Love.lived` | In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have built a way of loving side by side, with neither of you walking behind. |
+| `Love.ahead` | From your mid-thirties you look for love between two people who each run their own lives and still choose each other. In these years you learn to lean on someone you love without feeling smaller, because you already stand on your own feet. |
+| `Love.lived_past` | From your mid-thirties to your late forties you loved as an equal, rescuing no one and asking no one to rescue you. From those years you built a way of loving side by side, with neither of you walking behind. |
 | `Social.headline` | Your friends are few, level and loyal. |
 | `Social.recognition` | Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there. |
 | `Social.lived` | Your closest friendships so far have been between equals, people who never needed you to rescue them. You have kept every friendship level, with nothing owed in either direction. |
-| `Social.ahead` | From your mid-thirties your circle narrows to a few people who meet you and a partner as equals and run lives of their own. By your forties you see fewer people than ever and trust each of them more. |
+| `Social.ahead` | From your mid-thirties you narrow your circle to a few equals, people who run lives of their own and respect the life you have built. By your forties you see fewer people than ever and trust each of them more. |
 | `Social.lived_past` | From your mid-thirties to your late forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction. |
 
 ### The Twin at the Hour Gate · 比肩在时干
@@ -153,13 +153,13 @@
 |---|---|
 | `Love.headline` | Your love runs on sharing, and on keeping count. |
 | `Love.recognition` | You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back. |
-| `Love.lived` | Each relationship of yours so far has pooled what you both had and turned into a race over who put in more. Your eye for an uneven split has sharpened with each of them, along with a soft spot for partners who gave as good as they got. |
+| `Love.lived` | So far you have loved by pooling what you have and then racing over who puts in more. You have sharpened your eye for an uneven split, and grown a soft spot for anyone who gives as good as they get. |
 | `Love.ahead` | Your mid-thirties turn love into a team of two, with money and plans divided fairly and every win counted as joint. In these years you stop racing a partner and start racing beside one. |
-| `Love.lived_past` | From your mid-thirties to your late forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got. |
+| `Love.lived_past` | From your mid-thirties to your late forties you loved by pooling everything and then racing over who put in more. You sharpened your eye for an uneven split in those years, and grew a soft spot for anyone who gave as good as they got. |
 | `Wealth.headline` | Your money at home is shared, and contested. |
 | `Wealth.recognition` | You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage. |
 | `Wealth.lived` | Each home you have shared so far has run a quiet contest over money, over who earned more and who spent it faster. Your money has swung between generous seasons and tight ones, because you won those contests by giving more than your share. |
-| `Wealth.ahead` | From your mid-thirties money and love run together in your household, and you and a partner race each other to bring more in. You earn well from the contest, and the quarrels ease once the two of you agree on the split. |
+| `Wealth.ahead` | From your mid-thirties, whenever money and love share a pot, you keep count of who brings more in and who takes more out. You argue hardest over the split and grow calmer once each side holds a share of its own. |
 | `Wealth.lived_past` | From your mid-thirties to your late forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share. |
 
 ### The Rival at the Hour Gate · 劫财在时干
@@ -242,9 +242,9 @@
 |---|---|
 | `Love.headline` | You show love by making life easy. |
 | `Love.recognition` | You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes. |
-| `Love.lived` | The relationships that have lasted for you were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You have learned from the others, who ate your cooking and gave little back, that ease has to run both ways. |
+| `Love.lived` | So far in love you have been happiest beside someone who enjoys a slow night in as much as you do. You have learned that ease has to run both ways, and that cooking for someone who returns nothing wears thin. |
 | `Love.ahead` | Past your mid-thirties love settles into an easy rhythm with a partner who makes ordinary days pleasant. Your gift for ease comes back to you in these years, as a meal cooked for you or an evening planned around your rest. |
-| `Love.lived_past` | From your mid-thirties to your late forties your lasting relationships were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You learned from the others, who ate your cooking and gave little back, that ease had to run both ways. |
+| `Love.lived_past` | From your mid-thirties to your late forties you were happiest in love beside someone who enjoyed a slow night in as much as you did. You learned that ease had to run both ways, and that cooking for someone who returned nothing wore thin. |
 | `Family.headline` | You become the host your family returns to. |
 | `Family.recognition` | Your home is where your family ends up, for meals and holidays and the nights someone needs a bed. Because a full house makes you feel settled, you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end. |
 | `Family.lived` | The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent. |
@@ -336,9 +336,9 @@
 |---|---|
 | `Love.headline` | You love the person who can answer you back. |
 | `Love.recognition` | You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half. |
-| `Love.lived` | The partners you have chosen so far were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You have come out of them knowing which of your true words a partner can take. |
-| `Love.ahead` | Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to spare a partner. |
-| `Love.lived_past` | From your mid-thirties to your late forties your partners were quick ones who argued well and laughed at the right moments, and each cold spell between you began with honesty that arrived before warmth. You came out of them knowing which of your true words a partner could take. |
+| `Love.lived` | So far you have fallen for quick wit, for someone who argues well and laughs at the right moments. You have learned which of your true words a partner can take, and that a cold spell starts when the truth comes before the warmth. |
+| `Love.ahead` | From your mid-thirties you fill love with talk, and you look for a partner who matches you word for word. In these years you grow closer through the arguments you enjoy, and you learn which of your sharpest words to spare the one you love. |
+| `Love.lived_past` | From your mid-thirties to your late forties you fell for quick wit, for someone who argued well and laughed at the right moments. You learned which of your true words a partner could take, and that a cold spell started when the truth came before the warmth. |
 | `Mind.headline` | Your mind is sharpest in conversation with someone close. |
 | `Mind.recognition` | You think best out loud, with one person close enough to hear the rough version and sharp enough to push back. Because your ideas only feel real once they have been tested on someone, an evening of silence at home leaves you restless. You give a partner your best ideas first and your harshest opinions with them. |
 | `Mind.lived` | Your best thinking so far has been done in argument, in late talks at home where every point you made was questioned. You have changed your mind only for a partner who argued better, and those talks have given you the sharpest voice in any group. |
@@ -429,9 +429,9 @@
 |---|---|
 | `Love.headline` | You fall for people who widen your life. |
 | `Love.recognition` | In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless. |
-| `Love.lived` | The people you have fallen for so far each came with a world attached, a circle of friends or a plan to move or a family that took you in. With each of them, you have stayed a little longer for the life around them than for the person. |
-| `Love.ahead` | From your mid-thirties love and money start to move together. You choose a partner in these years who brings an opening into your life, and the bond holds for as long as the two of you keep heading somewhere new. |
-| `Love.lived_past` | From your mid-thirties to your late forties the partners you chose each came with a world attached, a circle of friends, a plan to move or a family that took you in. With each, you stayed a little longer for the life around them than for the person. |
+| `Love.lived` | So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them. |
+| `Love.ahead` | From your mid-thirties you let love and money move together. In these years you are drawn to a partner who brings an opening into your life and keeps heading somewhere new with you. |
+| `Love.lived_past` | From your mid-thirties to your late forties you were drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You learned in those years to tell the person from the life around them. |
 | `Social.headline` | Your friends come with plans. |
 | `Social.recognition` | You collect friends who are going somewhere, the ones with a trip planned and a contact for everything. Because range is what draws you, you lose touch with friends whose lives stay small, and you feel guilty about it only later. You know a great many people, and you let only a few of them close. |
 | `Social.lived` | Most of your friendships so far have begun as an invitation into someone else's circle, on a trip or after a move to a new place. You have kept some of those circles longer than you kept the people who brought you in. |
@@ -523,9 +523,9 @@
 |---|---|
 | `Love.headline` | You love by keeping a life running for two. |
 | `Love.recognition` | You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Because steady provision is how you feel secure, you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening. |
-| `Love.lived` | The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well with each of them that you noticed the quiet in the romance only afterwards. |
-| `Love.ahead` | From your mid-thirties you make love the steadiest part of your life, a partnership built on joint accounts and savings set aside for you both. You keep your warmest years by giving romance its place beside the upkeep. |
-| `Love.lived_past` | From your mid-thirties to your late forties the partners who lasted cared about upkeep and careful money as much as you did. You kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards. |
+| `Love.lived` | So far you have felt safest with someone who cares about upkeep and careful money as much as you do. You have kept the everyday running so smoothly that a quiet spell in the romance has crept up on you. |
+| `Love.ahead` | From your mid-thirties you treat love as the steadiest part of your life, and you tend it as carefully as your savings. You keep the warmth by giving romance its place beside the upkeep. |
+| `Love.lived_past` | From your mid-thirties to your late forties you felt safest with someone who cared about upkeep and careful money as much as you did. You kept the everyday running so smoothly that a quiet spell in the romance crept up on you. |
 | `Family.headline` | You keep a household that never runs short. |
 | `Family.recognition` | You keep your household running, the cupboards full and the bills paid before they are due. Because a well-kept home is how you show love, you feel uneasy when things at home are left undone. You rarely tell your family how much you do, and they feel safe without knowing it. |
 | `Family.lived` | In every home you have shared, you have been the one who knows where the spare keys and the papers are. Your careful keeping has carried relatives through lean weeks, with something always put by for whoever needed it. |
@@ -556,7 +556,7 @@
 | `Health.headline` | Your body does best on steady upkeep. |
 | `Health.recognition` | Your body gets the same care as your accounts, with regular walks, plain food and early nights. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You catch the first sign of tiredness early and spend your energy as carefully as your money. |
 | `Health.lived` | In your Late Chapter your energy has held steady, because you kept your sleep and your habits in good order. You have more of it in reserve than people who spent theirs freely, and that reserve has been worth every early night. |
-| `Health.ahead` | Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You outlast people who run themselves down, and every ordinary habit turns out to have been worth its cost. |
+| `Health.ahead` | Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You hold your pace long after people who run themselves down have slowed, and every ordinary habit proves worth its cost. |
 | `Wealth.headline` | Your money ends up settled and secure. |
 | `Wealth.recognition` | You keep reserves for every possible need, and a full account calms you more than any purchase. Because security is what you work for, you spend on others easily and on yourself with reluctance. You have more put by than you let yourself spend. |
 | `Wealth.lived` | In your Late Chapter your finances have settled, and your household has felt the hard times around it less than most. You built your savings slowly and kept them whole through every lean year, and they have become the fund your household falls back on. |
@@ -619,13 +619,13 @@
 |---|---|
 | `Love.headline` | You love hardest when something is at stake. |
 | `Love.recognition` | You trust a love that has come through something hard, and you feel closest to a partner in the weeks when everything is on the line. Because pressure is how you know a bond is real, you test a partner without meaning to whenever love runs easy. Your kind of partner has the nerve to stand beside you when it counts. |
-| `Love.lived` | Your relationships so far have been tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you have learned to tell a bond that bends under pressure from one that breaks. |
-| `Love.ahead` | Love asks more of you from your mid-thirties, a shared load and the pressure of carrying it well. You come through these years closer to a partner when the two of you turn your strength to the same hard task. |
-| `Love.lived_past` | From your mid-thirties to your late forties your relationships were tested hard, by heavy loads and bad stretches carried together, and the strain itself felt like closeness. From them, you learned to tell a bond that bent under pressure from one that broke. |
+| `Love.lived` | So far in love you have felt the strain of a heavy stretch as a kind of closeness. You have learned to tell strain that draws two people together from strain that only wears them down. |
+| `Love.ahead` | From your mid-thirties you want love that carries a shared load, and you take pride in carrying it well. In these years you draw nearest to a partner who turns their strength to the same hard task as you. |
+| `Love.lived_past` | From your mid-thirties to your late forties you felt the strain of a heavy stretch as a kind of closeness in love. You learned in those years to tell strain that drew two people together from strain that only wore them down. |
 | `Health.headline` | Your body grows strong under hard tests. |
 | `Health.recognition` | You feel best in the weeks your body is pushed hard, by training, by heavy work or by a goal with real stakes. Because you meet pressure by bracing against it, a long strain at home goes into your sleep before you admit it is there. You recover within days once the fight is over. |
 | `Health.lived` | Your strongest stretches so far have been the hard ones, when home and work both tested you and you held up on nerve and short sleep. You have come out of each test tougher and with a clear sense of how much you can carry. |
-| `Health.ahead` | From your mid-thirties a partner who pushes as hard as you do keeps you fit, and a house full of fights wears you out. You are at your strongest in these years whenever the two of you pull in the same direction. |
+| `Health.ahead` | From your mid-thirties you stay fittest beside someone who pushes as hard as you do, and a long quarrel close to home wears you out faster than any workload. You are at your strongest in these years when the person closest to you pulls in your direction. |
 | `Health.lived_past` | From your mid-thirties to your late forties your strongest stretches were the hard ones, when home and work both tested you and you held up on willpower and short sleep. You left each test tougher and clearer about how much you could carry. |
 
 ### The General at the Hour Gate · 七杀在时干
@@ -719,10 +719,10 @@
 | Field | Value |
 |---|---|
 | `Love.headline` | You love with promises, and you keep them. |
-| `Love.recognition` | You are drawn to partners with clear values, people who keep their word and expect you to keep yours. Because reliability is what love means to you, you trust slowly and commit fully, and you find casual romance empty. You want a partner you can count on for life and give the same in return. |
-| `Love.lived` | The relationships that mattered to you have been serious from early on, with plans made and promises kept. You have kept your word in them even after the feeling faded, slow to admit when a promise had outlived the love inside it. |
-| `Love.ahead` | Love settles into something formal and lasting from your mid-thirties, a public commitment and a shared name for what you are. In the small rituals you keep together, you find the warmth that duty alone never gave you. |
-| `Love.lived_past` | From your mid-thirties to your late forties the relationships that mattered to you were serious from the start, with plans made and promises kept. You kept your word in them even after the feeling faded, slow to admit when a promise outlived the love inside it. |
+| `Love.recognition` | You are drawn to a partner with clear values, someone who keeps their word and expects you to keep yours. Because reliability is what love means to you, you trust slowly and commit fully, and you find casual romance empty. You want a partner to count on for life and give the same in return. |
+| `Love.lived` | So far in love you have made plans early and stood by every promise. You have built a quiet standing at home as the one who follows through, and you have learned that a promise holds best with warmth inside it. |
+| `Love.ahead` | From your mid-thirties you want love that is formal and lasting, a commitment other people can see and a name everyone can use for it. You look for its warmth in the small rituals two people keep together, more than in the duty itself. |
+| `Love.lived_past` | From your mid-thirties to your late forties you made plans early in love and stood by every promise. You built a quiet standing at home in those years as the one who followed through, and you learned that a promise held best with warmth inside it. |
 | `Family.headline` | Your home runs on kept promises. |
 | `Family.recognition` | You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict. |
 | `Family.lived` | Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it. |
@@ -820,9 +820,9 @@
 |---|---|
 | `Love.headline` | You love best with time alone built in. |
 | `Love.recognition` | You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back. |
-| `Love.lived` | The people you have loved so far have fallen into two kinds, those who let your private hours be and those who took your silences personally. You have stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance. |
+| `Love.lived` | So far in love you have kept time alone with your thoughts, and you have felt closest to anyone who let it be. You have learned to say that your silence is thinking and not distance. |
 | `Love.ahead` | From your mid-thirties you build a love that counts your private hours as part of it, not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it. |
-| `Love.lived_past` | From your mid-thirties to your late forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance. |
+| `Love.lived_past` | From your mid-thirties to your late forties you kept time alone with your thoughts, and you felt closest to anyone who let it be. From those years you learned to say that your silence was thinking and not distance. |
 | `Mind.headline` | You think alone and speak once you are sure. |
 | `Mind.recognition` | For days you turn a problem over in private before you say a word about it, and you say it only once you have an answer. Because a half-formed thought feels unsafe to you, the people closest to you hear your conclusions without the reasoning. You let a partner further into your thinking than anyone, and even they see only part of it. |
 | `Mind.lived` | Your clearest thinking so far has happened alone with a subject, late at night or on long walks away from the people you live with. From those hours you have built a command of one unusual field that nobody at home can follow. |
@@ -928,9 +928,9 @@
 |---|---|
 | `Love.headline` | You love the person who makes you feel safe. |
 | `Love.recognition` | You fall for steadiness, the partner who turns up on time and stays calm when you are not. Because being looked after is how you know you are loved, you relax completely with the right person, and you take their care as a given. You are slow to notice how much they carry, and slower to thank them. |
-| `Love.lived` | The partners who have mattered most to you so far were the ones who looked after you, practically and without fuss. You have handed whole parts of your life to their care, and found afterwards that you had forgotten how to run them yourself. |
+| `Love.lived` | So far in love you have leaned on someone who handles the practical side without fuss. You have handed whole parts of your life over to that support and lost the knack of running those parts yourself. |
 | `Love.ahead` | From your mid-thirties love turns into care that runs both ways, and you learn to give back the patience you once took for granted. You notice what a partner carries for you and take some of the weight yourself. |
-| `Love.lived_past` | From your mid-thirties to your late forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself. |
+| `Love.lived_past` | From your mid-thirties to your late forties you loved by leaning on someone who handled the practical side without fuss. You handed whole parts of your life over to that support and lost the knack of running those parts yourself. |
 | `Family.headline` | Your home shelters everyone who walks into it. |
 | `Family.recognition` | You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself. |
 | `Family.lived` | Your home so far has been the calm house in your family, where people come to be looked after when things go wrong elsewhere. You have kept its peace with steady care and with the things you chose not to say. |
@@ -953,7 +953,7 @@
 | `Growth.headline` | Teaching is how you grow. |
 | `Growth.recognition` | You grow each time you pass on what you know, through lessons, letters or the patient answer to a question. Because teaching makes you put your knowledge in order, you understand your own life better each time you explain it. You find purpose in being useful to people who are just starting. |
 | `Growth.lived` | In your Late Chapter you have found yourself explaining things you once took for granted, and you have learned as much from it as the people you helped. You have grown more patient and surer of what you know, the guide people seek out on purpose. |
-| `Growth.ahead` | Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it. |
+| `Growth.ahead` | Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing others put it to use without needing you there. |
 | `Mind.headline` | Your thinking stays quick because people keep asking. |
 | `Mind.recognition` | You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Because being consulted keeps you alert, you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends. |
 | `Mind.lived` | Other people's questions have kept your mind active in your Late Chapter, the advice asked for and the problems brought to you. You have read and studied more in these years than since your schooling, and kept most of it. |

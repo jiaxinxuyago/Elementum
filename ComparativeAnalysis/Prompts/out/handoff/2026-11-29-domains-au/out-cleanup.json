@@ -23,6 +23,18 @@
   {
    "key": "POSITION zhengyin_hour_stem · domain_climb.Growth.ahead",
    "text": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing others put it to use without needing you there."
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Love.ahead",
+   "text": "From your mid-thirties you want love that carries a shared load, and you take pride in carrying it well. In these years you draw nearest to a partner who turns their strength to the same hard task as you."
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_climb.Love.ahead",
+   "text": "From your mid-thirties you fill love with talk, and you look for a partner who matches you word for word. In these years you grow closer through the arguments you enjoy, and you learn which of your sharpest words to spare the one you love."
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour",
+   "text": "What you struggle with at home shows up again in the people after you, and you break the habit in yourself before they take it on."
   }
  ]
 }

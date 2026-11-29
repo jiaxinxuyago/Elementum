@@ -41,40 +41,40 @@
 | **The Horizon at the Month Gate** | 偏财在月干 | When the chase takes over, you keep hunting because no amount feels like enough, and the next opening sounds louder than what you hold. |
 | **The Horizon inside the Month Gate** | 偏财在月支 | When your nose for the next deal runs too hot, you gamble your own harvest, staking each win again until it is gone. |
 | **The Horizon inside the Day Gate** | 偏财在日支 | When your eye for openings comes home with you, your charm turns into a trade, and you price affection without either of you saying so. |
-| **The Horizon at the Hour Gate** | 偏财在时干 | When you chase the next opening too hard, you keep moving to the end and set no date for landing anywhere. |
+| **The Horizon at the Hour Gate** | 偏财在时干 | When you chase the next opening too hard, you keep moving and set no date for landing anywhere. |
 | **The Horizon inside the Hour Gate** | 偏财在时支 | When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people. |
 | **The Steward at the Year Gate** | 正财在年干 | If you let prudence turn miserly, you save your joy for a rainy day and then leave that day off the calendar. |
-| **The Steward inside the Year Gate** | 正财在年支 | When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact. |
+| **The Steward inside the Year Gate** | 正财在年支 | When thrift turns into the worry you absorbed at home, you save out of fear instead of for a plan, and the money stops feeling like safety. |
 | **The Steward at the Month Gate** | 正财在月干 | When you let being dependable become your whole identity, people need you in every corner and celebrate you in none. |
 | **The Steward inside the Month Gate** | 正财在月支 | Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself. |
-| **The Steward inside the Day Gate** | 正财在日支 | When your caring goes too far, it turns into plain upkeep, and you keep a perfect house and a well-furnished marriage that neither of you really lives in. |
-| **The Steward at the Hour Gate** | 正财在时干 | When you rank the estate above your evenings, you put off comfort in the very years you were saving for. |
+| **The Steward inside the Day Gate** | 正财在日支 | When your caring goes too far, it turns into plain upkeep, and you keep a perfect house that nobody feels at home in. |
+| **The Steward at the Hour Gate** | 正财在时干 | When you rank the balance above your evenings, you put off comfort in the very years you were saving for. |
 | **The Steward inside the Hour Gate** | 正财在时支 | When providing goes too far, you let the arrangements have the last word and say your love only through what you have set up. |
 | **The General at the Year Gate** | 七杀在年干 | When you demand respect above all, you make it the only currency you deal in and price warmth out of every exchange. |
 | **The General inside the Year Gate** | 七杀在年支 | When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis because crisis is what you know. |
 | **The General at the Month Gate** | 七杀在月干 | At your most driven you cannot go off duty, and resting feels to you like deserting your post. |
 | **The General inside the Month Gate** | 七杀在月支 | If difficulty becomes your drug, you walk away from peace to get back the weight you know. |
-| **The General inside the Day Gate** | 七杀在日支 | When your appetite for a fight goes too far, you make home your last battlefield, counting the arguments you win while your marriage loses. |
+| **The General inside the Day Gate** | 七杀在日支 | When your appetite for a fight goes too far, you turn home into a battlefield and fight to win arguments while your love loses ground. |
 | **The General at the Hour Gate** | 七杀在时干 | When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them. |
 | **The General inside the Hour Gate** | 七杀在时支 | When you protect your family too hard, you hem them in, and the people you love end up safe but short of air. |
 | **The Magistrate at the Year Gate** | 正官在年干 | When your family name starts wearing you, you arrange your whole life for an audience of ancestors. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | When your conscience gets too strict, you become your own warden and police your correctness from inside a cell of your own making. |
 | **The Magistrate at the Month Gate** | 正官在月干 | When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement. |
-| **The Magistrate inside the Day Gate** | 正官在日支 | When you let your promise outweigh the person you made it to, you see to every duty at home and take your partner for granted. |
+| **The Magistrate inside the Day Gate** | 正官在日支 | When you let a promise outweigh the person you made it to, you see to every duty at home and take that person for granted. |
 | **The Magistrate at the Hour Gate** | 正官在时干 | When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length. |
 | **The Magistrate inside the Hour Gate** | 正官在时支 | If good repair becomes your whole later life, you keep it maintained and correct and leave it unlived. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | When you make your difference into a fortress, few people understand you and even fewer try to come near. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you. |
 | **The Alchemist at the Month Gate** | 偏印在月干 | You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere. |
 | **The Alchemist inside the Month Gate** | 偏印在月支 | If you trust your insight too far, it sours into suspicion and you see motives in what is only a passing mood. |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | When you let your moods take over, you set the weather for the whole marriage and your partner has to live under it. |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | When you let your moods take over, you set the weather for the whole house and everyone else has to live under it. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | If you lose yourself in your method, people consult you but almost none of them keep you company. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | When you go too deep into your own quiet, you become a well with no bucket, out of reach exactly when someone needs you. |
 | **The Sage at the Year Gate** | 正印在年干 | When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives. |
 | **The Sage inside the Year Gate** | 正印在年支 | When you cling to being held, it turns into being kept, and you give up growing in exchange for feeling safe. |
 | **The Sage at the Month Gate** | 正印在月干 | When your credibility tips into caretaking, you end up trusted by all and looked after by none. |
 | **The Sage inside the Month Gate** | 正印在月支 | When preparation takes over, you make it your profession and stay forever nearly ready. |
-| **The Sage inside the Day Gate** | 正印在日支 | When being cared for gets too comfortable, you stop carrying your share, take your partner’s love as a service and simply assume it will keep coming. |
+| **The Sage inside the Day Gate** | 正印在日支 | When being cared for gets too comfortable, you stop carrying your share, treat the love you are given as a service and assume it will keep coming. |
 | **The Sage at the Hour Gate** | 正印在时干 | If you let yourself become the family archive, people come to you for answers and rarely for a hug. |
 | **The Sage inside the Hour Gate** | 正印在时支 | When you let others shelter you too completely, you stop facing the weather and end up protected from life itself. |

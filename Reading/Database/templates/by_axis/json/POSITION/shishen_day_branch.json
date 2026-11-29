@@ -22,14 +22,14 @@
     ],
     "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
     "reading": "You are happiest where food, rest and easy company are part of every day, and you choose a partner who enjoys them with you. Because ease makes you feel safe, you look after the people you live with through meals and small favours more than through words. Your relatives and friends end up at your table, and you give so much to the household that your own rest comes last.",
-    "teaser": "You are built for a warm table and a gentle partner. Marriage feeds you, literally and otherwise, so put your best effort into the home you two keep.",
+    "teaser": "You make a warm table the centre of your home, and a gentle partner who shares it with you feeds you in more ways than one.",
     "domain_readings": {
       "Love": "You show love by feeding people in every sense, with meals, comfort and small daily ease. The partner who suits you accepts that care gently and gives warmth back without keeping score. Watch only for someone who treats your table like a service counter, and make sure the one you love cooks for you too.",
       "Family": "You turn your home into the family’s hearth, the good table where children and stray friends gather and the place they remember. Build that comfort on purpose, because it is what holds your household up. Tend it, and your house becomes the family’s fixed meeting point, warm enough to outlast any argument held under its roof.",
       "Health": "You stay healthiest when home life goes well, when you are fed properly and loved plainly. Your kitchen is your pharmacy, and the meals you share at your table keep you steady. Guard your household routines through busy months, because they carry more of your wellbeing than your calendar shows."
     },
     "life_chapter": null,
-    "relations": "You do best with a gentle partner, someone who makes ordinary days delicious and accepts your care without auditing it. If children come, they will remember your kitchen. Feed your marriage first, though, since your table works best with two hosts.",
+    "relations": "You do best with a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, because the house works best with two people looking after it.",
     "turn_catalyst": "When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too.",
     "turn_friction": "When comfort takes over your home, you heap on sweetness and ease until life there feels cosy but not quite alive. Add one shared challenge to the household diet.",
     "shadow_line": "You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry.",
@@ -38,9 +38,9 @@
       "Love": {
         "headline": "You show love by making life easy.",
         "recognition": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
-        "lived": "The relationships that have lasted for you were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You have learned from the others, who ate your cooking and gave little back, that ease has to run both ways.",
+        "lived": "So far in love you have been happiest beside someone who enjoys a slow night in as much as you do. You have learned that ease has to run both ways, and that cooking for someone who returns nothing wears thin.",
         "ahead": "Past your mid-thirties love settles into an easy rhythm with a partner who makes ordinary days pleasant. Your gift for ease comes back to you in these years, as a meal cooked for you or an evening planned around your rest.",
-        "lived_past": "From your mid-thirties to your late forties your lasting relationships were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You learned from the others, who ate your cooking and gave little back, that ease had to run both ways."
+        "lived_past": "From your mid-thirties to your late forties you were happiest in love beside someone who enjoyed a slow night in as much as you did. You learned that ease had to run both ways, and that cooking for someone who returned nothing wore thin."
       },
       "Family": {
         "headline": "You become the host your family returns to.",
@@ -103,7 +103,11 @@
         "domain_climb.Health.lived_past": "In your late thirties and forties your energy rose in the years your household ate well together and dipped in the years everyone ate on the run. You came back to yourself each time through a slow week of home cooking and rest."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Artisan lives inside your Day Gate, the seat of your partner: your private life is built around comfort shared at home."
+        "defline": "The Artisan lives inside your Day Gate, the seat of your partner: your private life is built around comfort shared at home.",
+        "domain_climb.Love.lived": "The relationships that have lasted for you were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You have learned from the others, who ate your cooking and gave little back, that ease has to run both ways.",
+        "domain_climb.Love.lived_past": "From your mid-thirties to your late forties your lasting relationships were the easy ones, with partners who enjoyed a slow evening and a good meal as much as you. You learned from the others, who ate your cooking and gave little back, that ease had to run both ways.",
+        "teaser": "You are built for a warm table and a gentle partner. Marriage feeds you, literally and otherwise, so put your best effort into the home you two keep.",
+        "relations": "You do best with a gentle partner, someone who makes ordinary days delicious and accepts your care without auditing it. If children come, they will remember your kitchen. Feed your marriage first, though, since your table works best with two hosts."
       }
     }
   },
@@ -345,6 +349,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Love.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

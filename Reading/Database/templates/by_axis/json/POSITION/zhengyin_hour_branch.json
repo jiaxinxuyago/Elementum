@@ -21,15 +21,15 @@
       "Mind"
     ],
     "defline": "The Sage lives inside your Hour Gate. Underneath your later years is a quiet store of care, given back.",
-    "reading": "Accepting help feels strange to you, because for most of your life you have done the looking after. In later life help reaches you anyway, as care from children or younger relatives or someone you trained, and you learn to take it slowly. Your days settle into steady routines of reading, rest and good company, and your mind stays clear on them. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
-    "teaser": "You lean on quiet backing in later years, goodwill returned like a pension, children who shelter you and easy sleep. You draw on the kindness you bank early.",
+    "reading": "Accepting help feels strange to you, because for most of your life you have done the looking after. In later life help reaches you anyway from the people after you, and you learn to take it a little at a time. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
+    "teaser": "In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called.",
     "domain_readings": {
-      "Family": "In your Late Chapter you draw on quiet backing from your family, with children who look out for you and decades of goodwill coming back as care. You taught them how by your own example. Accept their help when it arrives, because they learned it by watching you, and turning it down undoes the lesson.",
+      "Family": "In your Late Chapter you want to pay back every favour your family does you, and you try to do it the same day. You treat their help as a debt, and they would rather you treated it as a gift. You repay them best with a plain thank you.",
       "Health": "In later years you get back the kindness you gave early, as easy sleep and as care from people glad to give it. Your health then becomes something you share, in the best sense. Keep up your gentle routines and your gentle company, and treat both as what the doctor ordered.",
       "Mind": "You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering."
     },
     "life_chapter": null,
-    "relations": "Later on you are looked after by your children, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
+    "relations": "Later on you are looked after by the younger ones in your family, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories, and the staying matters more to you than the soup.",
     "turn_catalyst": "When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money.",
     "turn_friction": "Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours.",
     "shadow_line": "When you let others shelter you too completely, you stop facing the weather and end up protected from life itself.",
@@ -107,7 +107,11 @@
         "relations": "Later on you are looked after by your children, your old students and the neighbors you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Sage lives inside your Hour Gate: underneath your later years is a quiet store of care, given back."
+        "defline": "The Sage lives inside your Hour Gate: underneath your later years is a quiet store of care, given back.",
+        "teaser": "You lean on quiet backing in later years, goodwill returned like a pension, children who shelter you and easy sleep. You draw on the kindness you bank early.",
+        "reading": "Accepting help feels strange to you, because for most of your life you have done the looking after. In later life help reaches you anyway, as care from children or younger relatives or someone you trained, and you learn to take it slowly. Your days settle into steady routines of reading, rest and good company, and your mind stays clear on them. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
+        "relations": "Later on you are looked after by your children, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
+        "domain_readings.Family": "In your Late Chapter you draw on quiet backing from your family, with children who look out for you and decades of goodwill coming back as care. You taught them how by your own example. Accept their help when it arrives, because they learned it by watching you, and turning it down undoes the lesson."
       }
     }
   },
@@ -342,6 +346,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

@@ -22,25 +22,25 @@
     ],
     "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
     "reading": "You want a home life with somewhere to go in it, and you are drawn to people whose world is wider than yours. Because your openings come through the people closest to you, love and opportunity arrive together for you more often than for most. Your home years open wider than any before them, and you share them with a person whose world is bigger than your own.",
-    "teaser": "You are drawn to partners with range, people who open doors you would not find alone. Marriage, for you, is also where opportunity walks in.",
+    "teaser": "You let new people and their plans into your private life, and they open doors you would not find alone. For you, love is also where opportunity walks in.",
     "domain_readings": {
-      "Love": "You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting.",
-      "Social": "You build your social life through your home. Your partner’s people become yours, the friends you have to dinner turn into collaborators, and your address book grows through marriage. Set the dates and host on purpose, because your home works for you as a quiet engine that runs on invitations.",
-      "Wealth": "Your money moves through your private life. Chances reach you through your partner, you share ventures with the person you live with, and windfalls arrive with two names on them. You do best with shared goals, separate accounts and written agreements, even in love. Let romance do the dreaming and the paperwork keep the dream funded."
+      "Love": "In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay longest with someone who ranges widely and still knows where home is.",
+      "Social": "You build your social life through your home. The friends you have to dinner turn into collaborators, and a partner’s circle joins your own. You set the dates and host on purpose, and your home works as a quiet engine that runs on invitations.",
+      "Wealth": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You do best with separate accounts and plans written down, even in love, so the romance does the dreaming and the paperwork keeps the dream funded."
     },
     "life_chapter": null,
-    "relations": "You find this energy in your partner and in your father’s side of the family. You chose a partner with reach, and a parent’s generosity or absence taught you to keep your hands open. Welcome your in-laws’ contacts gladly and check them kindly.",
+    "relations": "You meet this energy in a partner with reach and in your father’s side of the family, the relatives who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it.",
     "turn_catalyst": "If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill.",
     "turn_friction": "When you keep open house, each visitor turns into a venture and each venture into a visitor, and you run dry. Close your doors one night a week.",
     "shadow_line": "When your eye for openings comes home with you, your charm turns into a trade, and you price affection without either of you saying so.",
-    "health_line": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep travelling, and you stay young in spirit.",
+    "health_line": "You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling.",
     "domain_climb": {
       "Love": {
         "headline": "You fall for people who widen your life.",
         "recognition": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
-        "lived": "The people you have fallen for so far each came with a world attached, a circle of friends or a plan to move or a family that took you in. With each of them, you have stayed a little longer for the life around them than for the person.",
-        "ahead": "From your mid-thirties love and money start to move together. You choose a partner in these years who brings an opening into your life, and the bond holds for as long as the two of you keep heading somewhere new.",
-        "lived_past": "From your mid-thirties to your late forties the partners you chose each came with a world attached, a circle of friends, a plan to move or a family that took you in. With each, you stayed a little longer for the life around them than for the person."
+        "lived": "So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them.",
+        "ahead": "From your mid-thirties you let love and money move together. In these years you are drawn to a partner who brings an opening into your life and keeps heading somewhere new with you.",
+        "lived_past": "From your mid-thirties to your late forties you were drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You learned in those years to tell the person from the life around them."
       },
       "Social": {
         "headline": "Your friends come with plans.",
@@ -103,7 +103,16 @@
         "domain_climb.Wealth.lived_past": "In your late thirties and forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought you chances only widened."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Horizon lives inside your Day Gate, the seat of your partner: your private life always has an opening in it."
+        "defline": "The Horizon lives inside your Day Gate, the seat of your partner: your private life always has an opening in it.",
+        "domain_climb.Love.ahead": "From your mid-thirties love and money start to move together. You choose a partner in these years who brings an opening into your life, and the bond holds for as long as the two of you keep heading somewhere new.",
+        "domain_climb.Love.lived_past": "From your mid-thirties to your late forties the partners you chose each came with a world attached, a circle of friends, a plan to move or a family that took you in. With each, you stayed a little longer for the life around them than for the person.",
+        "domain_climb.Love.lived": "The people you have fallen for so far each came with a world attached, a circle of friends or a plan to move or a family that took you in. With each of them, you have stayed a little longer for the life around them than for the person.",
+        "teaser": "You are drawn to partners with range, people who open doors you would not find alone. Marriage, for you, is also where opportunity walks in.",
+        "relations": "You find this energy in your partner and in your father’s side of the family. You chose a partner with reach, and a parent’s generosity or absence taught you to keep your hands open. Welcome your in-laws’ contacts gladly and check them kindly.",
+        "health_line": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep travelling, and you stay young in spirit.",
+        "domain_readings.Love": "You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting.",
+        "domain_readings.Social": "You build your social life through your home. Your partner’s people become yours, the friends you have to dinner turn into collaborators, and your address book grows through marriage. Set the dates and host on purpose, because your home works for you as a quiet engine that runs on invitations.",
+        "domain_readings.Wealth": "Your money moves through your private life. Chances reach you through your partner, you share ventures with the person you live with, and windfalls arrive with two names on them. You do best with shared goals, separate accounts and written agreements, even in love. Let romance do the dreaming and the paperwork keep the dream funded."
       }
     }
   },
@@ -347,6 +356,60 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Love.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Love.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-cleanup.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

@@ -21,14 +21,14 @@
     ],
     "defline": "The Magistrate stands at your Year Gate, in plain view. You come from a family whose good name others could see.",
     "reading": "You grew up in a household known for doing things properly, and its rules were kept in public as well as at home. Because that reputation came with you, your word was believed early and responsibility found you young. The name has its price, and you have always felt the pressure to live up to it. You carry your family's standing into every group you join, and you behave in it as if the neighbours were still watching.",
-    "teaser": "You come from a respectable name, early rules and standards met in public. Your reputation is your inheritance, and it keeps paying as long as you keep it clean.",
+    "teaser": "You grew up under a respected name, with standards met in public. Your reputation keeps paying as long as you keep it clean.",
     "domain_readings": {
-      "Social": "People trust you on sight, because the respectable name you came from still walks ahead of you. Your standing is capital you inherited, and it grows while you keep it clean. Spend it opening doors for other people, since your reputation grows fastest when you hold it on their behalf.",
+      "Social": "Among friends and neighbours you are the one people ask to vouch for them, because a word from you carries weight. Your standing grows fastest when it opens doors for other people, and slowest when it only serves you.",
       "Family": "You were raised in a family that wore its order openly and met its standards where the neighbours could see. The family name brings you expectations and privileges in equal weight. Carry it lightly and break its pointless rules in private. Hand it on in better shape than you got it, because that is the whole job."
     },
     "life_chapter": null,
-    "relations": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honour the standing and renegotiate the expectations, because both are ways of being a good child to them.",
-    "turn_catalyst": "You inherited standing and leave it unused, with doors you have not knocked on. Use the family reputation once this season, since it was left to you to be used.",
+    "relations": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You took on their standing and their expectations together. You want to honour the first and renegotiate the second, and both are ways of being a good child to them.",
+    "turn_catalyst": "You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used.",
     "turn_friction": "When you let propriety rule you, your collar tightens and you police every appearance you make. Go somewhere once a week on purpose to be unremarkable.",
     "shadow_line": "When your family name starts wearing you, you arrange your whole life for an audience of ancestors.",
     "health_line": "You hold yourself correctly and pay for it in stiffness, with perfect posture and shoulders that carry the family name. Let yourself slouch somewhere safe, and do it regularly.",
@@ -74,7 +74,11 @@
         "relations": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honor the standing and renegotiate the expectations, because both are ways of being a good child to them."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Magistrate stands at your Year Gate, in plain view: you come from a family whose good name others could see."
+        "defline": "The Magistrate stands at your Year Gate, in plain view: you come from a family whose good name others could see.",
+        "teaser": "You come from a respectable name, early rules and standards met in public. Your reputation is your inheritance, and it keeps paying as long as you keep it clean.",
+        "relations": "Your parents or grandparents were upstanding people, and their correctness gave you both a shelter and a script to follow. You inherited their standing and their expectations together. Honour the standing and renegotiate the expectations, because both are ways of being a good child to them.",
+        "turn_catalyst": "You inherited standing and leave it unused, with doors you have not knocked on. Use the family reputation once this season, since it was left to you to be used.",
+        "domain_readings.Social": "People trust you on sight, because the respectable name you came from still walks ahead of you. Your standing is capital you inherited, and it grows while you keep it clean. Spend it opening doors for other people, since your reputation grows fastest when you hold it on their behalf."
       }
     }
   },
@@ -223,6 +227,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

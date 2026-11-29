@@ -21,15 +21,15 @@
       "Family"
     ],
     "defline": "The General stands at your Hour Gate, in plain view. In later life people see your authority before your warmth.",
-    "reading": "You keep working under pressure in later life, and people go on bringing you the hard problems because you still take them. Because demanding work is how you know you matter, stopping feels like losing your place, and you keep growing in how calmly you carry the load. You set the standard for the people who come after you, children or younger relatives or someone you train, and they respect you more than they relax around you.",
-    "teaser": "You keep command to the end, and younger people both fear you and follow you. Your later authority is real, so soften your orders and their loyalty doubles.",
+    "reading": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Because demanding work is how you know you matter, stopping feels like losing your place, and you keep growing in how calmly you handle strain. You set the pace for the younger people in your family and for anyone you train, and they respect you more than they relax around you.",
+    "teaser": "You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently.",
     "domain_readings": {
       "Career": "You lead to the very end, on boards and councils, and you still get the midnight call because you still pick up. Your authority in later life deepens instead of fading. Keep one campaign running past any retirement age, because purpose is your pension and it pays you in rank.",
       "Growth": "In your Late Chapter you grow by refining how you lead, with the same force aimed better, used more sparingly and steered more wisely. You learn to win without spending soldiers. Mentor the fierce young people around you, because teaching them restraint is your final promotion.",
-      "Family": "You pass your standards down to your children, and they wince at the way you deliver them. Your family feels your protection more than your softness, and leans on both. Give your orders more gently and you win twice the loyalty. Praise them before you correct them each time, because they have measured themselves against you for decades."
+      "Family": "In your family you are the one who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. When a crisis comes they call you first, because you stay calm under fire and you know what to do next."
     },
     "life_chapter": null,
-    "relations": "You shape your children and the juniors you train with your standards, and your delivery leaves its mark on them. They carry your words to their own teams. Give them one tender word for every ten instructions, because that ratio is what they remember.",
+    "relations": "You shape the younger people you bring along by how much you ask of them, and your delivery leaves its mark. They carry your words into their own work and their own hard weeks. They remember your rare tender word long after your many instructions.",
     "turn_catalyst": "When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer.",
     "turn_friction": "Once the battles are over, you keep giving orders and run your home like a garrison. Drop one house rule every season.",
     "shadow_line": "When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them.",
@@ -111,7 +111,11 @@
         "turn_catalyst": "When you decline the service your authority is ready for, you leave your watch unmanned. Answer the next call, since these years honor the people who still answer."
       },
       "retired_2026-11-29_au": {
-        "defline": "The General stands at your Hour Gate, in plain view: in later life people see your authority before your warmth."
+        "defline": "The General stands at your Hour Gate, in plain view: in later life people see your authority before your warmth.",
+        "teaser": "You keep command to the end, and younger people both fear you and follow you. Your later authority is real, so soften your orders and their loyalty doubles.",
+        "reading": "You keep working under pressure in later life, and people go on bringing you the hard problems because you still take them. Because demanding work is how you know you matter, stopping feels like losing your place, and you keep growing in how calmly you carry the load. You set the standard for the people who come after you, children or younger relatives or someone you train, and they respect you more than they relax around you.",
+        "relations": "You shape your children and the juniors you train with your standards, and your delivery leaves its mark on them. They carry your words to their own teams. Give them one tender word for every ten instructions, because that ratio is what they remember.",
+        "domain_readings.Family": "You pass your standards down to your children, and they wince at the way you deliver them. Your family feels your protection more than your softness, and leans on both. Give your orders more gently and you win twice the loyalty. Praise them before you correct them each time, because they have measured themselves against you for decades."
       }
     }
   },
@@ -358,6 +362,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

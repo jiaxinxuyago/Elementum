@@ -25,12 +25,12 @@
 | `domains` | Family · Mind |
 | `defline` | The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught. |
 | `reading` | Someone with clear principles raised you, and it showed early in your manners and in the way you spoke to adults. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own. |
-| `teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time. |
+| `teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out. |
 | `domain_readings.Family` | You grew up under the shelter of a principled person, and people still see it in how you carry yourself. That early protection gave you a baseline of trust that most people have to build for themselves, and your family stays your first idea of safety. Pay the shelter forward to someone else, because it was meant to travel. |
-| `domain_readings.Mind` | You inherited learning, with credentials, teachers and timely knowledge arriving just before you needed it. You were raised expecting to be taught, and your mind has kept that posture. Stay a student in every decade, because that inheritance pays out only while you are enrolled. |
+| `domain_readings.Mind` | You grew up around adults who answered your questions properly, and your mind still expects every question to have a good answer somewhere. You stay a student in some form in every decade, and that early start keeps working for you while you do. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | Growing up you were sheltered by someone principled, your mother, a mentor or an elder whose steadiness was the first floor you stood on. Their protection shaped your bearing. Shelter someone the same way, without being asked and without expecting anything back, because that finishes what they started. |
-| `turn_catalyst` | Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you inherited starts working once you ask. |
+| `turn_catalyst` | Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you were given works once you ask. |
 | `turn_friction` | When you shelter under others too long, their protection turns into a ceiling and you stop growing. Step out from under it on purpose. |
 | `shadow_line` | When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives. |
 | `health_line` | You respond to care the way a garden responds to rain, and you flourish visibly when someone tends you. Accept it, since going it alone is not your job here. |
@@ -67,3 +67,6 @@
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, the shelter becomes the ceiling: protected past the point of growing. Step outside the umbrella deliberately. |
 | `retired_2026-11-29_unshown.life_chapter` | Your early chapter was gently guarded: a principled protector, a house with books, safety arriving before you knew to want it. Those years installed your deep settings, trust, learning, decency. Expect protectors to keep appearing lifelong. You were trained to deserve them. |
 | `retired_2026-11-29_au.defline` | The Sage stands at your Year Gate, in plain view: as a child you were seen to be well looked after and well taught. |
+| `retired_2026-11-29_au.teaser` | You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time. |
+| `retired_2026-11-29_au.turn_catalyst` | Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you inherited starts working once you ask. |
+| `retired_2026-11-29_au.domain_readings.Mind` | You inherited learning, with credentials, teachers and timely knowledge arriving just before you needed it. You were raised expecting to be taught, and your mind has kept that posture. Stay a student in every decade, because that inheritance pays out only while you are enrolled. |

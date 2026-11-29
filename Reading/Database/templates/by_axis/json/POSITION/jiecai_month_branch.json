@@ -29,7 +29,7 @@
       "Social": "At work your friends double as the people you share your bets with. You turn friends into partners and partners into costs, and your warmth stays real throughout. People trust your nerve with their hopes, so earn that trust with clear terms. You keep your friends through bold ventures by putting every deal in writing."
     },
     "life_chapter": null,
-    "relations": "Your business partners and backers are in your bets with you, whether they joined by choice or by marrying you. They share your good years and absorb your lean ones, so tell them the odds honestly. Keep family money and venture money at separate tables.",
+    "relations": "The people in your bets with you are teammates, business partners and the brothers, sisters or friends who lend you a hand. They share your good years and carry your lean ones with you. They trust you most when you tell them the odds honestly.",
     "turn_catalyst": "When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive.",
     "turn_friction": "When risk takes over, you spend each win before it lands and share out each venture in advance. Put your savings aside first and celebrate second, in that order.",
     "shadow_line": "If taking risks becomes who you are, you start betting to feel real rather than to win.",
@@ -93,7 +93,8 @@
         "domain_climb.Wealth.lived_past": "In your twenties and early thirties your income moved with your circle, climbing in the years your friends climbed and dipping when they did. You spent most wins keeping pace with them, which kept your place in the race secure and your reserve thin."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Rival holds your strongest seat, inside your Month Gate: your working years are built on risk and on people who share it."
+        "defline": "The Rival holds your strongest seat, inside your Month Gate: your working years are built on risk and on people who share it.",
+        "relations": "Your business partners and backers are in your bets with you, whether they joined by choice or by marrying you. They share your good years and absorb your lean ones, so tell them the odds honestly. Keep family money and venture money at separate tables."
       }
     }
   },
@@ -298,6 +299,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

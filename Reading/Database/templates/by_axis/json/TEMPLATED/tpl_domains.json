@@ -12,7 +12,7 @@
     "domain_gaps": {
       "Wealth": {
         "month": "Since sixteen you have put work, study and friends before money, and your income has followed your decades more than any plan of your own.",
-        "day": "From your mid-thirties you shape your money around a partner, the home and a life of your own, and each decade sets how far it stretches.",
+        "day": "From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches.",
         "hour": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
       },
       "Family": {
@@ -125,6 +125,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_waiting.Wealth": "The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course."
+      },
+      "retired_2026-11-29_au": {
+        "domain_gaps.Wealth.day": "From your mid-thirties you shape your money around a partner, the home and a life of your own, and each decade sets how far it stretches."
       }
     },
     "domain_waiting": {
@@ -462,6 +465,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DB-039 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): At 29 words the unit is under its 30-word floor, and it ends on a participle tail."
+    },
+    {
+      "field": "domain_gaps.Wealth.day",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-cleanup.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

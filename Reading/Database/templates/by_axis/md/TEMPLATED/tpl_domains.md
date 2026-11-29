@@ -17,7 +17,7 @@
 | Variable | Value |
 |---|---|
 | `domain_gaps.Wealth.month` | Since sixteen you have put work, study and friends before money, and your income has followed your decades more than any plan of your own. |
-| `domain_gaps.Wealth.day` | From your mid-thirties you shape your money around a partner, the home and a life of your own, and each decade sets how far it stretches. |
+| `domain_gaps.Wealth.day` | From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches. |
 | `domain_gaps.Wealth.hour` | In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in. |
 | `domain_gaps.Family.month` | From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings. |
 | `domain_gaps.Family.day` | From your mid-thirties you shape family life around a partner and the home you keep, carrying the habits of your earlier years into each new decade. |
@@ -119,3 +119,4 @@
 | `retired_2026-11-29_dom_p2.domain_gaps.Growth.hour` | From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns. |
 | `retired_2026-11-29_humanized.domain_gaps.Family.day` | From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns. |
 | `retired_2026-11-29_reaudit.domain_waiting.Wealth` | The character that rules your money arrives later in your life. Until then you earn and spend by the decade you are in, each one setting its own course. |
+| `retired_2026-11-29_au.domain_gaps.Wealth.day` | From your mid-thirties you shape your money around a partner, the home and a life of your own, and each decade sets how far it stretches. |

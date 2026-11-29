@@ -20,14 +20,14 @@
       "Growth"
     ],
     "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
-    "reading": "In later life you keep company only where you are met level, with old friends who became family and with children or younger relatives or someone you train who speak to you as equals. Because dignity matters more to you than comfort, you turn down help that comes with pity. You keep learning through the few people who still argue with you. The circle gets smaller as the decades pass, and you lean on the ones who remain more than you admit.",
+    "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Because dignity matters more to you than comfort, you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit.",
     "teaser": "You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension.",
     "domain_readings": {
-      "Family": "You choose your later family as much as you are given it, from friends who became kin to children raised to stand level with you. At your table you put respect ahead of ceremony. You need peers, so become a peer to your own descendants. A household that debates you as an equal keeps you young.",
-      "Growth": "You keep growing in your Late Chapter through two or three equals who did not need you to be weak and who sharpen you to the end. Treat those friendships as your pension and pay into them now. On your own strength you age fine, and with company you age well."
+      "Family": "You choose your later family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
+      "Growth": "You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving."
     },
     "life_chapter": null,
-    "relations": "You share your later years with the equals you chose. They are old friends with a key to your house, children who grew into your peers and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width.",
+    "relations": "You share your later years with the equals you chose. They are old friends with a key to your house, younger people who grew into your peers and newer companions who knock without ceremony. You keep them close and few, and your circle holds by depth rather than width.",
     "turn_catalyst": "You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late.",
     "turn_friction": "You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down.",
     "shadow_line": "If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company.",
@@ -92,7 +92,11 @@
         "relations": "You share your later years with the equals you chose, old friends with a key to your house, children who grew into your peers, and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Twin lives inside your Hour Gate: your later years rest on a few people who treat you as their equal."
+        "defline": "The Twin lives inside your Hour Gate: your later years rest on a few people who treat you as their equal.",
+        "reading": "In later life you keep company only where you are met level, with old friends who became family and with children or younger relatives or someone you train who speak to you as equals. Because dignity matters more to you than comfort, you turn down help that comes with pity. You keep learning through the few people who still argue with you. The circle gets smaller as the decades pass, and you lean on the ones who remain more than you admit.",
+        "relations": "You share your later years with the equals you chose. They are old friends with a key to your house, children who grew into your peers and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width.",
+        "domain_readings.Family": "You choose your later family as much as you are given it, from friends who became kin to children raised to stand level with you. At your table you put respect ahead of ceremony. You need peers, so become a peer to your own descendants. A household that debates you as an equal keeps you young.",
+        "domain_readings.Growth": "You keep growing in your Late Chapter through two or three equals who did not need you to be weak and who sharpen you to the end. Treat those friendships as your pension and pay into them now. On your own strength you age fine, and with company you age well."
       }
     }
   },
@@ -277,6 +281,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

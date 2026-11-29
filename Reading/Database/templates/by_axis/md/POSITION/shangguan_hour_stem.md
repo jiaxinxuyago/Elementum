@@ -24,12 +24,12 @@
 | `slot_kind` | stem |
 | `domains` | Career · Growth |
 | `defline` | The Virtuoso stands at your Hour Gate, in plain view. Your later years are when people hear you most clearly. |
-| `reading` | In later life you do your boldest work, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you speak more freely each year, and some who hold rank resent it. You keep changing while there is something new to learn. You pass your talent to the people after you, children or younger relatives or someone you train, along with your dislike of being told what to do. |
-| `teaser` | Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example. |
+| `reading` | From your late forties you speak more freely each year, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you say it in public, and some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do. |
+| `teaser` | You do your boldest work in later life, and you say things plainly enough for the young to quote you. |
 | `domain_readings.Career` | Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember. |
 | `domain_readings.Growth` | You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to. You look for new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candour matures into wisdom on schedule. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too. |
+| `relations` | You are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too. |
 | `turn_catalyst` | If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think. |
 | `turn_friction` | When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further. |
 | `shadow_line` | When having the last word becomes your only goal, you end up right, loud and alone. |
@@ -79,3 +79,6 @@
 | `retired_2026-11-29_reaudit.domain_readings.Growth` | You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to, with new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candor matures into wisdom on schedule. |
 | `retired_2026-11-29_reaudit.shadow_line` | When having the last word becomes your only goal, you end up right, ringing and alone. |
 | `retired_2026-11-29_au.defline` | The Virtuoso stands at your Hour Gate, in plain view: your later years are when people hear you most clearly. |
+| `retired_2026-11-29_au.teaser` | Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example. |
+| `retired_2026-11-29_au.reading` | In later life you do your boldest work, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you speak more freely each year, and some who hold rank resent it. You keep changing while there is something new to learn. You pass your talent to the people after you, children or younger relatives or someone you train, along with your dislike of being told what to do. |
+| `retired_2026-11-29_au.relations` | You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too. |

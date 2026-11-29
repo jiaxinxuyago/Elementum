@@ -21,17 +21,17 @@
       "Career"
     ],
     "defline": "The Magistrate stands at your Hour Gate, in plain view. In later life your standing and your standards are what people see.",
-    "reading": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. In your circle and at home your name is one people rely on, and you keep it in good order.",
-    "teaser": "Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
+    "reading": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. You earn your place by doing things properly, so you take on roles of trust in later life and fill them with care. Friends and colleagues bring you their duties more than their company, and you rarely turn a duty down.",
+    "teaser": "You gain standing as you age, and you collect most of your honours late. You become the measure the younger people around you hold themselves to.",
     "domain_readings": {
-      "Family": "Your children and the younger people you train size themselves up against your standards, quietly and for decades. If you give praise before correction, their measuring turns into love. In later life your family keeps you as its reference point, so be a warm one, and let the standard they inherit include kindness to themselves.",
-      "Social": "You gain standing as you age, with honours that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes.",
+      "Family": "At home you become the one whose opinion settles a question, and the younger members of the family listen closely to how you say it. When you give praise before correction, their measuring turns into love. The standard you pass on is warmest when it includes being kind to themselves.",
+      "Social": "In your circles you become the one people trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, and you give it even when it costs you their good mood.",
       "Career": "Later in your career you move toward governing, sitting on boards and councils and looking after institutions you once only served. You handle endings well, so make your own exit one others learn from. You are building a name people trust, which is rarer than one they miss."
     },
     "life_chapter": null,
-    "relations": "Your children and the juniors you bring along set their measure by your standards and keep checking against them. Your approval is the quiet currency they work for, so hand it out freely in later life, because its value to them only rises.",
+    "relations": "The younger people in your life, a child in the family or a junior you bring along, work quietly for your approval. It is the currency they value most from you, and its worth to them only rises with the years.",
     "turn_catalyst": "You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you.",
-    "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent.",
+    "turn_friction": "If your standards run too high, you check even the youngest in the family for correctness. Retire the inspector in you and keep the elder they like to visit.",
     "shadow_line": "When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length.",
     "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Add some pleasures that serve no duty, because those keep you well too.",
     "domain_climb": {
@@ -112,7 +112,13 @@
         "domain_readings.Social": "You gain standing as you age, with honors that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see."
+        "defline": "The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see.",
+        "teaser": "Your standing grows as you age, with late honours and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
+        "reading": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. In your circle and at home your name is one people rely on, and you keep it in good order.",
+        "relations": "Your children and the juniors you bring along set their measure by your standards and keep checking against them. Your approval is the quiet currency they work for, so hand it out freely in later life, because its value to them only rises.",
+        "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent.",
+        "domain_readings.Family": "Your children and the younger people you train size themselves up against your standards, quietly and for decades. If you give praise before correction, their measuring turns into love. In later life your family keeps you as its reference point, so be a warm one, and let the standard they inherit include kindness to themselves.",
+        "domain_readings.Social": "You gain standing as you age, with honours that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes."
       }
     }
   },
@@ -383,6 +389,42 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

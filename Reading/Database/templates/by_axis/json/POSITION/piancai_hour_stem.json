@@ -20,17 +20,17 @@
       "Growth"
     ],
     "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
-    "reading": "In later life younger people seek you out, because you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new field or a new venture when others your age are winding down. The people after you, children or younger relatives or someone you train, get more of your time and money than you planned. You are remembered for what you started more than for what you kept.",
-    "teaser": "You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork.",
+    "reading": "In later life you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new venture while others your age are winding down. The cost is that the people coming up behind you get more of your time and money than you planned. You care more about what you start than about what you keep.",
+    "teaser": "You keep a wide door open in later life, and you say yes to late ventures and late windfalls.",
     "domain_readings": {
-      "Wealth": "Your money stays lively to the end of your life, with late ventures, late windfalls and a door to new chances that stays ajar. Put your estate in writing early, because your giving runs years ahead of your paperwork. Do it while it is easy, then keep playing, since a wide finish suits you.",
-      "Growth": "You keep growing in later life by moving into new fields, starting ventures when people your age are meant to settle and keeping younger friends who hold your range honest. Take up one unfamiliar field in each stage of your Late Chapter, since curiosity is the muscle that keeps you young, and yours stays strong with use."
+      "Wealth": "You find money through side doors in your Late Chapter, in new ventures and chances nobody else took. You let it go almost as freely as it arrives, and you count the trying as part of the return. You keep a small share fixed and let the rest move, because money that sits still bores you.",
+      "Growth": "You keep growing in later life by moving into fields you know nothing about yet. In each stage of your Late Chapter you take up something unfamiliar, a language or a craft or a new trade. Curiosity works like a muscle for you, and yours stays strong because you keep using it."
     },
     "life_chapter": null,
-    "relations": "You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts.",
+    "relations": "From your late forties on you gather young and venturesome people around you, the promising ones you mentor and friends a generation younger. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts.",
     "turn_catalyst": "When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy.",
-    "turn_friction": "If you fund every prospect and take every trip, your openness starts to leak money. Sort out your estate first, then wander as freely as you like.",
-    "shadow_line": "When you chase the next opening too hard, you keep moving to the end and set no date for landing anywhere.",
+    "turn_friction": "If you fund every prospect and take every trip, your openness starts to leak money. Settle your own accounts first, then wander as freely as you like.",
+    "shadow_line": "When you chase the next opening too hard, you keep moving and set no date for landing anywhere.",
     "health_line": "Your energy in later life feeds on new places, young voices and plans on the calendar. The one thing you need to dodge is a long spell of sitting still.",
     "domain_climb": {
       "Wealth": {
@@ -89,7 +89,14 @@
         "relations": "You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger, and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Horizon stands at your Hour Gate, in plain view: people see your later years as busy with new chances and new ventures."
+        "defline": "The Horizon stands at your Hour Gate, in plain view: people see your later years as busy with new chances and new ventures.",
+        "teaser": "You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork.",
+        "reading": "In later life younger people seek you out, because you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new field or a new venture when others your age are winding down. The people after you, children or younger relatives or someone you train, get more of your time and money than you planned. You are remembered for what you started more than for what you kept.",
+        "relations": "You draw young and venturesome people to you in later life, the promising ones you mentor, friends a generation younger and heirs who take on your range. They keep your outlook honest and your calendar full. When you back them, put the amounts in writing, because support on paper is support that lasts.",
+        "turn_friction": "If you fund every prospect and take every trip, your openness starts to leak money. Sort out your estate first, then wander as freely as you like.",
+        "shadow_line": "When you chase the next opening too hard, you keep moving to the end and set no date for landing anywhere.",
+        "domain_readings.Wealth": "Your money stays lively to the end of your life, with late ventures, late windfalls and a door to new chances that stays ajar. Put your estate in writing early, because your giving runs years ahead of your paperwork. Do it while it is easy, then keep playing, since a wide finish suits you.",
+        "domain_readings.Growth": "You keep growing in later life by moving into new fields, starting ventures when people your age are meant to settle and keeping younger friends who hold your range honest. Take up one unfamiliar field in each stage of your Late Chapter, since curiosity is the muscle that keeps you young, and yours stays strong with use."
       }
     }
   },
@@ -280,6 +287,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

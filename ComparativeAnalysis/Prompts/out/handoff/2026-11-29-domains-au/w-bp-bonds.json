@@ -713,11 +713,12 @@
   {
    "key": "TEMPLATED tpl_depth · bond.bind.day_hour.lived",
    "kind": "bond",
-   "now": "By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years.",
+   "now": "In your Late Chapter, you drew the young people around you into the home you made with a partner, and that household became the centre of your later years.",
    "gate_problems": [
     "TEMPLATED tpl_depth · bond.bind.day_hour.lived and TEMPLATED tpl_depth · bond.selfpunish.year_day: shared run \"home with a partner and\""
    ],
-   "findings": []
+   "findings": [],
+   "landed_early": "2026-11-29, as a TWEAK, to clear the red npm run check (3639f45)"
   },
   {
    "key": "TEMPLATED tpl_depth · bond.bind.month_hour.coming",

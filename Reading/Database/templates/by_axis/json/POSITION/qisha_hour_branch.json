@@ -21,7 +21,7 @@
       "Growth"
     ],
     "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
-    "reading": "In later life you keep habits others let slip, the early start and the standard kept. Because being strong is how you feel safe, you push on past the point where others would ease off, and rest comes hard to you. The younger ones in your life, children or younger relatives or someone you train, feel protected by you more than held. You grow each time you take on something hard, and your strength holds because you use it.",
+    "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Because being strong is how you feel safe, you push on past the point where others would ease off, and rest comes hard to you. The people coming up after you feel protected by you more than held.",
     "teaser": "You carry a discipline into later life that does not quite retire. You gain standing and respect, and the urge for one more campaign grows, so guard your rest.",
     "domain_readings": {
       "Health": "Your body answers training in later life like an old soldier, gratefully and fast. You get your strength back on demand, and you stiffen up when pride gets in the way. Walk every day, stretch every night and rest as if ordered to. Look after yourself this way and you stay stronger than anyone predicted.",
@@ -114,7 +114,8 @@
         "shadow_line": "When you protect your family too hard, you hem them in, and the people you love end up safe but a little imprisoned."
       },
       "retired_2026-11-29_au": {
-        "defline": "The General lives inside your Hour Gate: your later years keep a private discipline that never quite stops."
+        "defline": "The General lives inside your Hour Gate: your later years keep a private discipline that never quite stops.",
+        "reading": "In later life you keep habits others let slip, the early start and the standard kept. Because being strong is how you feel safe, you push on past the point where others would ease off, and rest comes hard to you. The younger ones in your life, children or younger relatives or someone you train, feel protected by you more than held. You grow each time you take on something hard, and your strength holds because you use it."
       }
     }
   },
@@ -379,6 +380,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

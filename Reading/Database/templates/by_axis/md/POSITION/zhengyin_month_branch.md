@@ -30,7 +30,7 @@
 | `domain_readings.Career` | As your working years go on, you turn what you know into quiet authority, your students into allies and your reading into rank. You rise through depth, not noise. Trust that process, because what you studied out of sight is what gets you promoted in daylight, on its own steady schedule. |
 | `domain_readings.Growth` | You face a gentle risk as you grow, because shelter turns into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | Your teachers and your students take turns in your working life, first the mentors who deepened you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. Count both as part of your inheritance. |
+| `relations` | Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. You carry something from each of them into every new role. |
 | `turn_catalyst` | If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it. |
 | `turn_friction` | When study turns into shelter, you use learning as a way to put off the leap. Book that leap with a date on it. |
 | `shadow_line` | When preparation takes over, you make it your profession and stay forever nearly ready. |
@@ -81,3 +81,4 @@
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived` | Your progress at work since your late teens has come through what you studied, with each qualification carrying you a step further. You have proved right every mentor who put your name forward before you felt ready. |
 | `retired_2026-11-29_reaudit.domain_climb.Career.lived_past` | Your progress at work in your twenties and early thirties came through what you studied, with each course you finished carrying you a step further. You proved right every mentor who believed in you before you felt ready. |
 | `retired_2026-11-29_au.defline` | The Sage holds your strongest seat, inside your Month Gate: your working years are carried by steady learning. |
+| `retired_2026-11-29_au.relations` | Your teachers and your students take turns in your working life, first the mentors who deepened you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. Count both as part of your inheritance. |

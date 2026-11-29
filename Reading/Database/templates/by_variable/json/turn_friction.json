@@ -31,7 +31,7 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "When your marriage turns into a contest, you and your partner become two captains at one wheel, voting daily on who steers. Hand over the wheel on alternating days."
+        "value": "When equal footing turns into a contest, you and a partner argue over every choice. Give way on one of them this week, on purpose."
       },
       {
         "id": "bijian_hour_stem",
@@ -73,7 +73,7 @@
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house."
+        "value": "When competing runs your home life, you keep score with a partner over love and money. Let one disagreement end this week without deciding who won."
       },
       {
         "id": "jiecai_hour_stem",
@@ -157,7 +157,7 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "Once your wit takes over at home, you cross-examine your partner every night. Call off the questioning, because your affection needs no proof."
+        "value": "Once your wit takes over at home, you cross-examine the one you love every night. Call off the questioning, because your affection needs no proof."
       },
       {
         "id": "shangguan_hour_stem",
@@ -205,7 +205,7 @@
         "id": "piancai_hour_stem",
         "key": "偏财在时干",
         "canonical_name": "The Horizon at the Hour Gate",
-        "value": "If you fund every prospect and take every trip, your openness starts to leak money. Sort out your estate first, then wander as freely as you like."
+        "value": "If you fund every prospect and take every trip, your openness starts to leak money. Settle your own accounts first, then wander as freely as you like."
       },
       {
         "id": "piancai_hour_branch",
@@ -253,7 +253,7 @@
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your estate can spare it."
+        "value": "When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your savings can spare it."
       },
       {
         "id": "qisha_year_stem",
@@ -325,13 +325,13 @@
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "When duty takes over your marriage, you run your love like an office and file it correctly. Leave one evening a week unplanned and see what happens."
+        "value": "When duty takes over your love life, you run it like an office and file everything correctly. Leave one evening a week unplanned and see what happens."
       },
       {
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent."
+        "value": "If your standards run too high, you check even the youngest in the family for correctness. Retire the inspector in you and keep the elder they like to visit."
       },
       {
         "id": "zhengguan_hour_branch",
@@ -367,7 +367,7 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "Once privacy wins out, you and your partner stay shut in separate studies, living side by side but apart. Open your own door first, because they are waiting."
+        "value": "Once privacy takes over, you shut yourself away and the people at home live beside you, not with you. Come out first this week with one thing to share."
       },
       {
         "id": "pianyin_hour_stem",
@@ -409,7 +409,7 @@
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "When care at home grows too thick, you feel managed instead of loved. Ask your partner kindly for breathing space, because even a shelter needs windows."
+        "value": "When care at home grows too thick, you feel managed instead of loved. Ask kindly for some breathing space, because even a shelter needs windows."
       },
       {
         "id": "zhengyin_hour_stem",

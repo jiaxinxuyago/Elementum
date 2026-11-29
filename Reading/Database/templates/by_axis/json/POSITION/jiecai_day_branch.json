@@ -20,31 +20,31 @@
       "Wealth"
     ],
     "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
-    "reading": "You are drawn to bold partners with strong opinions and their own way with money, and a mild love has rarely held you long. Because you feel most alive when someone pushes back, your home is lively and loud, full of debate and shared bets. Money is where the two of you clash most, since you both want your way. You keep the peace best where each of you holds an account of your own, and the arguments turn back to love.",
-    "teaser": "You fall for bold ones, partners with fire and opinions. Home will never be dull, and it stays happy when the money keeps separate lanes.",
+    "reading": "In your Home Chapter you want closeness with some contest in it, where every opinion gets argued out. Because you feel most alive when someone pushes back, you keep a lively and loud home, full of debate and shared plans. The cost is that a calm week makes you uneasy, and you pick a fight just to feel close again.",
+    "teaser": "In love you are drawn to fire, a bold partner who matches you instead of giving way.",
     "domain_readings": {
-      "Love": "You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win.",
-      "Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it costs you. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
+      "Love": "You get restless when the stakes go out of a relationship, and you know it. You last longest with someone who stays vivid and fully alive, and who still chooses you at the end of a loud evening.",
+      "Wealth": "If you share a household with a partner, money is where your two strong wills meet head on. You let shared accounts blur out of fondness, and later it costs you. You stay easy about money in love when each of you keeps an account of your own and shared costs are agreed calmly."
     },
     "life_chapter": null,
-    "relations": "Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. The two of you also answer to in-laws and friends with claims of their own. Give the household one treasurer at a time, and take turns in the job.",
-    "turn_catalyst": "When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week.",
-    "turn_friction": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house.",
+    "relations": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you also answer to each other’s families and friends, who have their own claims. You keep the peace in a shared household by taking turns as the one who handles the money.",
+    "turn_catalyst": "When the arguing stops at home, you let love cool from passion into politeness. Have one honest argument this week with someone you love.",
+    "turn_friction": "When competing runs your home life, you keep score with a partner over love and money. Let one disagreement end this week without deciding who won.",
     "shadow_line": "Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love.",
     "health_line": "Your energy follows the weather at home, rising in lively spells and wearing down in tense ones. Make peace through walks, meals and sleep, and it comes back.",
     "domain_climb": {
       "Love": {
         "headline": "Your love runs on sharing, and on keeping count.",
         "recognition": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
-        "lived": "Each relationship of yours so far has pooled what you both had and turned into a race over who put in more. Your eye for an uneven split has sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
+        "lived": "So far you have loved by pooling what you have and then racing over who puts in more. You have sharpened your eye for an uneven split, and grown a soft spot for anyone who gives as good as they get.",
         "ahead": "Your mid-thirties turn love into a team of two, with money and plans divided fairly and every win counted as joint. In these years you stop racing a partner and start racing beside one.",
-        "lived_past": "From your mid-thirties to your late forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got."
+        "lived_past": "From your mid-thirties to your late forties you loved by pooling everything and then racing over who put in more. You sharpened your eye for an uneven split in those years, and grew a soft spot for anyone who gave as good as they got."
       },
       "Wealth": {
         "headline": "Your money at home is shared, and contested.",
         "recognition": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
         "lived": "Each home you have shared so far has run a quiet contest over money, over who earned more and who spent it faster. Your money has swung between generous seasons and tight ones, because you won those contests by giving more than your share.",
-        "ahead": "From your mid-thirties money and love run together in your household, and you and a partner race each other to bring more in. You earn well from the contest, and the quarrels ease once the two of you agree on the split.",
+        "ahead": "From your mid-thirties, whenever money and love share a pot, you keep count of who brings more in and who takes more out. You argue hardest over the split and grow calmer once each side holds a share of its own.",
         "lived_past": "From your mid-thirties to your late forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
       }
     },
@@ -88,7 +88,17 @@
         "domain_climb.Wealth.lived_past": "In your late thirties and forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Rival lives inside your Day Gate, the seat of your partner: your love life carries real stakes, in money and in pride."
+        "defline": "The Rival lives inside your Day Gate, the seat of your partner: your love life carries real stakes, in money and in pride.",
+        "domain_climb.Love.lived": "Each relationship of yours so far has pooled what you both had and turned into a race over who put in more. Your eye for an uneven split has sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
+        "domain_climb.Love.lived_past": "From your mid-thirties to your late forties every relationship pooled what you both had and turned into a race over who put in more. Your eye for an uneven split sharpened with each of them, along with a soft spot for partners who gave as good as they got.",
+        "domain_climb.Wealth.ahead": "From your mid-thirties money and love run together in your household, and you and a partner race each other to bring more in. You earn well from the contest, and the quarrels ease once the two of you agree on the split.",
+        "teaser": "You fall for bold ones, partners with fire and opinions. Home will never be dull, and it stays happy when the money keeps separate lanes.",
+        "reading": "You are drawn to bold partners with strong opinions and their own way with money, and a mild love has rarely held you long. Because you feel most alive when someone pushes back, your home is lively and loud, full of debate and shared bets. Money is where the two of you clash most, since you both want your way. You keep the peace best where each of you holds an account of your own, and the arguments turn back to love.",
+        "relations": "Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. The two of you also answer to in-laws and friends with claims of their own. Give the household one treasurer at a time, and take turns in the job.",
+        "turn_catalyst": "When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week.",
+        "turn_friction": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house.",
+        "domain_readings.Love": "You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win.",
+        "domain_readings.Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it costs you. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
       }
     }
   },
@@ -281,6 +291,66 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Love.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Wealth.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

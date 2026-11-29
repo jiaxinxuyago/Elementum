@@ -21,15 +21,15 @@
       "Career"
     ],
     "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
-    "reading": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
+    "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. Because you built your method alone, the young people who seek you out learn from you what no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
     "teaser": "Late life sharpens your insight instead of dulling it. You mentor the strange and gifted, and your best ideas arrive later than anyone expects them.",
     "domain_readings": {
       "Mind": "Age makes your insight sharper rather than duller, and your mind grows stranger and more precise together. Your best ideas arrive later than people expect. Put your mind to work every day, because a mind like yours is a library, and libraries exist to lend.",
       "Growth": "As you get older you grow toward the arcane, studying deeper, gathering rarer knowledge and mastering subjects few people pursue. Your appetite for what others overlook serves you best in these later decades. Publish your method in any form, because what you refined alone deserves witnesses in the end.",
-      "Career": "In your Late Chapter you move into advisory work, as the mind people consult, the unusual mentor and the expert still called in on hard cases. Gifted and unusual young people find you whatever door you hide behind, so leave it ajar on purpose. They are your true heirs, whatever your family tree says."
+      "Career": "In later life you move into advisory work, as the mind people consult and the expert still called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing."
     },
     "life_chapter": null,
-    "relations": "Later in life you attract odd, gifted young seekers who find you late and learn from you what universities could not teach them. They are the ones who inherit your method. Choose them slowly and teach them completely, because one true apprentice outweighs a hundred readers.",
+    "relations": "Later in life you keep a few young people close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers.",
     "turn_catalyst": "Once you shut your study door, you sit on a store of wisdom and lend none of it out. Take on one apprentice or one publication this year.",
     "turn_friction": "When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose.",
     "shadow_line": "If you lose yourself in your method, people consult you but almost none of them keep you company.",
@@ -114,7 +114,10 @@
         "teaser": "Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Alchemist stands at your Hour Gate, in plain view: in later life people come to you for what few others know."
+        "defline": "The Alchemist stands at your Hour Gate, in plain view: in later life people come to you for what few others know.",
+        "reading": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
+        "relations": "Later in life you attract odd, gifted young seekers who find you late and learn from you what universities could not teach them. They are the ones who inherit your method. Choose them slowly and teach them completely, because one true apprentice outweighs a hundred readers.",
+        "domain_readings.Career": "In your Late Chapter you move into advisory work, as the mind people consult, the unusual mentor and the expert still called in on hard cases. Gifted and unusual young people find you whatever door you hide behind, so leave it ajar on purpose. They are your true heirs, whatever your family tree says."
       }
     }
   },
@@ -374,6 +377,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

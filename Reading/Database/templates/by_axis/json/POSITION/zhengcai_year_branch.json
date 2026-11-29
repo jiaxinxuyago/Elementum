@@ -23,14 +23,14 @@
     "reading": "You took in your family's habits with money before you could name them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, you save quietly and early, and your money grows in ways other people mistake for a windfall. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years.",
     "teaser": "Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices.",
     "domain_readings": {
-      "Family": "Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you.",
+      "Family": "You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech.",
       "Wealth": "You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge."
     },
     "life_chapter": null,
     "relations": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them.",
-    "turn_catalyst": "If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake.",
+    "turn_catalyst": "If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns.",
     "turn_friction": "When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight.",
-    "shadow_line": "When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact.",
+    "shadow_line": "When thrift turns into the worry you absorbed at home, you save out of fear instead of for a plan, and the money stops feeling like safety.",
     "health_line": "You come from steady stock, keeping well on routine and wearing down only through neglect that slips past you. Check on your sleep and energy at set times.",
     "domain_climb": {
       "Family": {
@@ -82,7 +82,10 @@
         "relations": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Steward lives inside your Year Gate: underneath your first years lay a careful home where nothing was wasted."
+        "defline": "The Steward lives inside your Year Gate: underneath your first years lay a careful home where nothing was wasted.",
+        "turn_catalyst": "If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake.",
+        "shadow_line": "When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact.",
+        "domain_readings.Family": "Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you."
       }
     }
   },
@@ -238,6 +241,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

@@ -37,7 +37,7 @@ if '--au34' in sys.argv:
 def gate(cmd):
     r = subprocess.run(cmd, cwd=ROOT + 'Elementum_App', capture_output=True, text=True); print(r.stdout.strip().split('\n')[-1]); return r.returncode == 0
 only = ['--only'] if '--au34' in sys.argv else []  # with only part landing, the held units still fail the new rules
-ok = gate(['node', 'tools/qa-seat-gate.mjs', '--with', ','.join(seat_outs)] + only) & gate(['node', 'tools/qa-domains-gate.mjs', '--with', ','.join(dom_outs)] + only)
+ok = gate(['node', 'tools/qa-seat-gate.mjs', '--with', ','.join(seat_outs)] + only) & gate(['node', 'tools/qa-domains-gate.mjs', '--au', '--with', ','.join(dom_outs)] + only)
 if not ok: sys.exit('not landed: a gate failed (run it without --only to see every problem)')
 curl = lambda t: re.sub(r"(s)'(\s|[.,!?]|$)", r'\1’\2', re.sub(r"(\w)'(\w)", r'\1’\2', t))
 files = {}; js = open(JS, encoding='utf8').read(); n = jsn = new = same = 0

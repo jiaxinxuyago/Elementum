@@ -21,16 +21,16 @@
       "Mind"
     ],
     "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
-    "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone’s. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
+    "reading": "Because care and knowledge are what you have to give, you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
     "teaser": "Later on you become the elder people consult, keeping your knowledge warm by giving it away. Teach on purpose, because history keeps the protection you give.",
     "domain_readings": {
-      "Family": "By your Late Chapter you are the elder your family turns to for advice, keeping what you know warm and giving it away, and your protection reaches your grandchildren. Your children and students carry your teaching further than your name will go. Teach on purpose in these years, because the shelter you build is what lasts.",
-      "Growth": "In your later years you grow by giving your learning a form, in classes, letters and notes that others keep. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you.",
+      "Family": "By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
+      "Growth": "In your later years you grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do.",
       "Mind": "Your mind ages like a well-kept library, warm, in order and visited more each year. You stay clear because you keep lending what you know. Stay in circulation by answering questions and returning letters promptly, because a mind people keep consulting stays well preserved."
     },
     "life_chapter": null,
-    "relations": "In later life you shelter the young, your children, your students and strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Protect them on purpose, because someone once did that for you and it made all the difference.",
-    "turn_catalyst": "When you teach only out loud, people hear your wisdom but have no record to keep. Write the notes this year, since a shelf of them is your succession plan.",
+    "relations": "In later life you shelter the young, from your own relatives to the people you have trained and the strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Sheltering them keeps your own learning alive.",
+    "turn_catalyst": "When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks.",
     "turn_friction": "When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering.",
     "shadow_line": "If you let yourself become the family archive, people come to you for answers and rarely for a hug.",
     "health_line": "In later life your energy comes from being useful and from rest in equal parts. Teach or help in the mornings and nap in the afternoons.",
@@ -45,7 +45,7 @@
         "headline": "Teaching is how you grow.",
         "recognition": "You grow each time you pass on what you know, through lessons, letters or the patient answer to a question. Because teaching makes you put your knowledge in order, you understand your own life better each time you explain it. You find purpose in being useful to people who are just starting.",
         "lived": "In your Late Chapter you have found yourself explaining things you once took for granted, and you have learned as much from it as the people you helped. You have grown more patient and surer of what you know, the guide people seek out on purpose.",
-        "ahead": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it."
+        "ahead": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing others put it to use without needing you there."
       },
       "Mind": {
         "headline": "Your thinking stays quick because people keep asking.",
@@ -114,7 +114,13 @@
         "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone's. Your family treats you as the person to call when something goes wrong. You hear other people's troubles far more often than anyone asks after you, and you feel that on quiet evenings."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Sage stands at your Hour Gate, in plain view: in later life you are seen as the one who teaches and protects."
+        "defline": "The Sage stands at your Hour Gate, in plain view: in later life you are seen as the one who teaches and protects.",
+        "domain_climb.Growth.ahead": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing it outlast your own part in it.",
+        "reading": "Because care and knowledge are what you have to give, you pass them on freely, to children or younger relatives or someone you train. Most of your growth in later life comes through teaching, and it sorts out your own thinking as much as anyone’s. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
+        "relations": "In later life you shelter the young, your children, your students and strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Protect them on purpose, because someone once did that for you and it made all the difference.",
+        "turn_catalyst": "When you teach only out loud, people hear your wisdom but have no record to keep. Write the notes this year, since a shelf of them is your succession plan.",
+        "domain_readings.Family": "By your Late Chapter you are the elder your family turns to for advice, keeping what you know warm and giving it away, and your protection reaches your grandchildren. Your children and students carry your teaching further than your name will go. Teach on purpose in these years, because the shelter you build is what lasts.",
+        "domain_readings.Growth": "In your later years you grow by giving your learning a form, in classes, letters and notes that others keep. You turn what you know into things people can hold, so make them physical. What you write down becomes an inheritance that goes straight to the people after you."
       }
     }
   },
@@ -374,6 +380,42 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Growth.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-cleanup.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

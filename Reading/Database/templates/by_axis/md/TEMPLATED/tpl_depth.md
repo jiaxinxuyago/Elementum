@@ -313,7 +313,7 @@
 | `units.STRUCTURE zhengyin_ge · status.strained.money` | Money pulls at your learning, and study keeps losing out to whatever pays this month. You trade mentors and courses for earnings, while the shelter behind you wears thinner. |
 | `units.TEMPLATED tpl_depth · bond.bind.day_hour` | Your home with a partner pulls the younger people in your life close, and that household anchors your later years. |
 | `units.TEMPLATED tpl_depth · bond.bind.day_hour.coming` | In your later years, you will find the household you make with a partner drawing the younger ones around you inside it. |
-| `units.TEMPLATED tpl_depth · bond.bind.day_hour.lived` | By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years. |
+| `units.TEMPLATED tpl_depth · bond.bind.day_hour.lived` | In your Late Chapter, you drew the young people around you into the home you made with a partner, and that household became the centre of your later years. |
 | `units.TEMPLATED tpl_depth · bond.bind.month_day` | Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin. |
 | `units.TEMPLATED tpl_depth · bond.bind.month_hour` | You carry the people and skills of your working life into your later years, keeping close the circle you build at work. |
 | `units.TEMPLATED tpl_depth · bond.bind.month_hour.coming` | Your later life will hold on to the people and crafts of your rising years, with that working circle staying beside you. |
@@ -324,17 +324,25 @@
 | `units.TEMPLATED tpl_depth · bond.bind.year_hour.lived` | In your Late Chapter, you have handed the ways of your first family down to those who come after you, your later years mirroring your childhood. |
 | `units.TEMPLATED tpl_depth · bond.bind.year_month` | Your first family stays tied to your working life, with a trade or a contact or a loyalty from home going into every job you hold. |
 | `units.TEMPLATED tpl_depth · bond.clash.day_hour` | The people after you pull against the life you share with a partner, but you keep both by moving house or reworking your days. |
+| `units.TEMPLATED tpl_depth · bond.clash.day_hour.coming` | In your Late Chapter, you keep your home life and anyone you raise or train in step by moving house or reworking your days when they pull apart. |
+| `units.TEMPLATED tpl_depth · bond.clash.day_hour.lived` | In your Late Chapter, you felt the people after you pull against the life you shared with a partner, but you kept both by moving house or reworking your days. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_day` | Your work and your home compete for the same hours, and a new job or a new address follows whenever the strain grows too loud. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_hour` | What you build at work in your rising years stops fitting your later life, and you change course when that chapter opens rather than hold on to it. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_hour.coming` | Your later life will outgrow the career you shape in your rising years, and when the Late Chapter opens you will change course rather than cling to it. |
 | `units.TEMPLATED tpl_depth · bond.clash.month_hour.lived` | In your Late Chapter, you have let go of the career your rising years built and turned toward work that fits your later life. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_day` | You make a household that breaks sharply from the home of your childhood, keeping a partner and your first family at a careful distance from each other. |
+| `units.TEMPLATED tpl_depth · bond.clash.year_day.coming` | In your Home Chapter, you build a household that breaks sharply from the home of your childhood and keep your first family at a careful distance from it. |
+| `units.TEMPLATED tpl_depth · bond.clash.year_day.lived` | In your Home Chapter, you made a household that broke sharply from the home of your childhood and kept a partner and your first family carefully apart. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_hour` | You raise or train the people after you by rules you wrote yourself, because little from the house you grew up in passes to them cleanly. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_month` | You choose work that breaks with what your family expected and make your own way in a trade they did not pick for you. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_month.coming` | In your late teens, you will leave home early to follow work your family never pictured for you. |
 | `units.TEMPLATED tpl_depth · bond.clash.year_month.lived` | From your late teens, you made your own way early and away from home, in a trade nobody in your family had chosen. |
 | `units.TEMPLATED tpl_depth · bond.frame.day_hour` | You, a partner and the young ones you raise or train pull together around one shared aim, your household growing stronger with each passing year. |
+| `units.TEMPLATED tpl_depth · bond.frame.day_hour.coming` | In your Late Chapter, you rally the people at home and anyone younger you raise or train around one shared aim and watch your household grow stronger. |
+| `units.TEMPLATED tpl_depth · bond.frame.day_hour.lived` | In your Late Chapter, you pulled together with a partner and the young ones you raised or trained around one shared aim and watched your household grow stronger. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day` | Your work feeds straight into your household, with you and a partner backing the same plan or running something together. |
+| `units.TEMPLATED tpl_depth · bond.frame.month_day.coming` | In your Home Chapter, you feed your work straight into your home life, backing the same plan as anyone you share it with or running something together. |
+| `units.TEMPLATED tpl_depth · bond.frame.month_day.lived` | In your Home Chapter, you fed your work straight into your household, with a partner backing the same plan or running something with you. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day_hour` | Work, home and the people after you build on each other, and you keep growing what you start in your rising years through every later decade. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day_hour.coming` | You will keep building on what you begin in your rising years, as your home and the next generation add to it through each later decade. |
 | `units.TEMPLATED tpl_depth · bond.frame.month_day_hour.lived` | What you started in your rising years has grown through your Home Chapter into your later life, with work, a partner and the next generation adding to it. |
@@ -353,10 +361,14 @@
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_day_hour` | You watch one story gather weight across every part of your life, from your first home through work and partnership to the people after you. |
 | `units.TEMPLATED tpl_depth · bond.frame.year_month_hour` | You carry skills learned in your first home through your career into the people you train, becoming the link that passes them forward. |
 | `units.TEMPLATED tpl_depth · bond.harm.day_hour` | You spend years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody says out loud. |
+| `units.TEMPLATED tpl_depth · bond.harm.day_hour.coming` | In your Late Chapter, you smooth over a quiet friction between your home life and the young people in your life, the complaints nobody says out loud. |
+| `units.TEMPLATED tpl_depth · bond.harm.day_hour.lived` | You spent years smoothing over a quiet friction between a partner and the younger ones in your life, the complaints nobody said out loud. |
 | `units.TEMPLATED tpl_depth · bond.harm.month_day` | Late evenings and calls on days off wear quietly at your home life, and you guard one part of every week from your work. |
 | `units.TEMPLATED tpl_depth · bond.harm.month_hour` | Your work rubs at the people after you in small ways, a missed evening or a forgotten promise that you make up to them in person. |
 | `units.TEMPLATED tpl_depth · bond.harm.year_day` | You settle an old irritation from your first home one small argument at a time, after it follows you into your life with a partner. |
 | `units.TEMPLATED tpl_depth · bond.harm.year_hour` | You notice a tone or a rule from your childhood rubbing at how you treat the children you raise or train, and smooth it over before it grows. |
+| `units.TEMPLATED tpl_depth · bond.harm.year_hour.coming` | In your Late Chapter, you hear a tone or a rule from your childhood in how you treat anyone younger you guide, and smooth it over before it grows. |
+| `units.TEMPLATED tpl_depth · bond.harm.year_hour.lived` | You heard a tone or a rule from your childhood in how you treated the younger people you raised or trained, and smoothed it over before it grew. |
 | `units.TEMPLATED tpl_depth · bond.harm.year_month` | Your family never quite approves of the work you choose, a quiet doubt you answer with results more than with arguments. |
 | `units.TEMPLATED tpl_depth · bond.none_hard` | You move from one chapter of your life to the next without a sharp break, because no clash, punishment or harm sits between your gates. |
 | `units.TEMPLATED tpl_depth · bond.punish.day_hour` | The same argument returns at home between you and those who follow you, but you break the loop by changing your own rule first. |
@@ -365,7 +377,9 @@
 | `units.TEMPLATED tpl_depth · bond.punish.year_day` | You hear old house rules from your childhood in your own voice with a partner, and rewrite them one at a time as they come back. |
 | `units.TEMPLATED tpl_depth · bond.punish.year_hour` | You hold the people after you to the standards you were raised on, with the same friction repeating until you decide which of those rules to keep. |
 | `units.TEMPLATED tpl_depth · bond.punish.year_month` | Your family's expectations follow you into every job, driving you harder than any boss asks until you settle on your own measure. |
-| `units.TEMPLATED tpl_depth · bond.selfpunish.day_hour` | What you struggle with at home reappears in the people after you, and breaking the habit in yourself first keeps them from inheriting it. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.day_hour` | What you struggle with at home shows up again in the people after you, and you break the habit in yourself before they take it on. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.day_hour.coming` | In your Late Chapter, you see your struggles at home show up again in the people after you, and break the habit in yourself before they take it on. |
+| `units.TEMPLATED tpl_depth · bond.selfpunish.day_hour.lived` | You saw what you struggled with at home show up again in the people after you, and broke the habit in yourself before they took it on. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_day` | You make the same mistake at work and at home, taking on too much and resenting it later, catching it sooner each time it returns. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_hour` | You meet a habit that holds you back at work a second time in your later life, seeing it coming early and turning it down. |
 | `units.TEMPLATED tpl_depth · bond.selfpunish.month_hour.coming` | Your later life will bring back an old working habit, and the second time around you will see it coming and turn it down. |
@@ -782,3 +796,5 @@
 | `retired_2026-11-29_au.units.GOD zhengguan · missing.open` | No Magistrate appears in the gates that can be read without your birth time, and the Hour Gate is the one place it could still be. For the moment you take your rules from the job and settle once someone else sets the terms. |
 | `retired_2026-11-29_au.units.GOD pianyin · missing.open` | The Alchemist is not among the stems and branches your birth date gives, and whether the Hour Gate holds it waits on your birth time. In the meantime you take what you are taught at face value and act on it before any doubt arrives. |
 | `retired_2026-11-29_au.units.GOD zhengyin · missing.open` | Your chart can read three gates, and none of them holds the Sage, though the Hour Gate could. For now you talk yourself through hard stretches and trust help most when it comes unasked. |
+| `retired_2026-11-29_au.units.TEMPLATED tpl_depth · bond.bind.day_hour.lived` | By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years. |
+| `retired_2026-11-29_au.units.TEMPLATED tpl_depth · bond.selfpunish.day_hour` | What you struggle with at home reappears in the people after you, and breaking the habit in yourself first keeps them from inheriting it. |

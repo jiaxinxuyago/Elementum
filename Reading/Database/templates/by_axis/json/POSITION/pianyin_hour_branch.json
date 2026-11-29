@@ -21,7 +21,7 @@
       "Growth"
     ],
     "defline": "The Alchemist lives inside your Hour Gate. Your later years turn inward, toward study and a quiet you choose.",
-    "reading": "In your Late Chapter you gather your days around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it.",
+    "reading": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. Because you trust what you have worked out alone, you stop chasing the views of others and follow your own questions further each year. You pass your thinking to the younger people around you slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it.",
     "teaser": "You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows.",
     "domain_readings": {
       "Family": "Your family in later life includes the minds you shaped, so apprentices become kin and kin become your students. You keep a home where a shut door is respected, and these ties stay quiet and lasting. Come out for meals, because your family knows you by your returns, and those returns are what they keep.",
@@ -29,7 +29,7 @@
       "Growth": "Your growth in later years works like a still, boiling down what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that reduction, because what stays at the bottom of the still is what you leave to others."
     },
     "life_chapter": null,
-    "relations": "Your quiet heirs are one of your children or a student who understands your silences, someone you would trust with your notebooks. You need one or two of them, no more, and that number suits you. Pick them early and teach them all you know, because your depth passes on only through apprenticeship.",
+    "relations": "In later life you let one or two younger people into your thinking, the ones who understand your silences and could be trusted with your notebooks. You need no more than that, and the small number suits you. What you know reaches others only through that kind of close apprenticeship.",
     "turn_catalyst": "If you keep your depth sealed like a covered well, you discourage anyone from drawing on it. Invite one person into your thinking this season.",
     "turn_friction": "If this side of you grows too strong, you lock your inner library and hoard what you know past lending hours. Leave your notebooks out where others see them.",
     "shadow_line": "When you go too deep into your own quiet, you become a well with no bucket, out of reach exactly when someone needs you.",
@@ -109,7 +109,9 @@
         "domain_readings.Mind": "Your later years center on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Alchemist lives inside your Hour Gate: your later years turn inward, toward study and a quiet you choose."
+        "defline": "The Alchemist lives inside your Hour Gate: your later years turn inward, toward study and a quiet you choose.",
+        "reading": "In your Late Chapter you gather your days around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it.",
+        "relations": "Your quiet heirs are one of your children or a student who understands your silences, someone you would trust with your notebooks. You need one or two of them, no more, and that number suits you. Pick them early and teach them all you know, because your depth passes on only through apprenticeship."
       }
     }
   },
@@ -356,6 +358,18 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

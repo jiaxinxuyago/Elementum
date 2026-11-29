@@ -26,11 +26,11 @@
 | `defline` | The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast. |
 | `reading` | People who knew your first home remember its nerve and its charm, the way it won over a crowded table. Because boldness was praised at home, people warm to you quickly, and you act while others are still deciding. You learned to spend as fast as you earn, much of it on friends, and you feel uneasy holding on to money for long. |
 | `teaser` | Daring runs in your bloodline and shows early. Money moves fast around you, in and out, so back your nerve with a ledger someone honest keeps. |
-| `domain_readings.Wealth` | You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts. |
+| `domain_readings.Wealth` | When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round, and to back their plans before your own. You hold on to more whenever the split is clear before the money arrives. |
 | `domain_readings.Social` | You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn to tell the two apart, because the crowd just watches when trouble comes. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | An uncle or aunt set the weather at home with their daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty. |
-| `turn_catalyst` | When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use. |
+| `turn_catalyst` | When your nerve sits idle, you let friends take the dares you once took first. Enter one friendly contest this month, and your daring wakes with use. |
 | `turn_friction` | When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch. |
 | `shadow_line` | You start performing your daring when it goes too far, taking risks for the audience and paying for them alone. |
 | `health_line` | You burn energy in bursts and borrow from tomorrow, with brilliant days followed by flat weeks. Eat and sleep at an even pace, and your nerve stays sharp. |
@@ -70,3 +70,5 @@
 | `retired_2026-11-29_reaudit.health_line` | You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp. |
 | `retired_2026-11-29_reaudit.relations` | Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty. |
 | `retired_2026-11-29_au.defline` | The Rival stands at your Year Gate, in plain view: you grew up in a bold family where money moved fast. |
+| `retired_2026-11-29_au.turn_catalyst` | When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use. |
+| `retired_2026-11-29_au.domain_readings.Wealth` | You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts. |

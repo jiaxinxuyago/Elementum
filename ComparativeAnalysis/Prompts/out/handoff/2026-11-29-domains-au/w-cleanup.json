@@ -42,6 +42,27 @@
    "gate_problems": [
     "AU-4: \"outlast your own part in it\" frames the reader's end"
    ]
+  },
+  {
+   "key": "POSITION qisha_day_branch · domain_climb.Love.ahead",
+   "now": "Love asks more of you from your mid-thirties, a shared load and the pressure of carrying it well. You come through these years closer to a partner when the two of you turn your strength to the same hard task.",
+   "gate_problems": [
+    "R12 (AU-3): \"the two of you\" takes a partner as given"
+   ]
+  },
+  {
+   "key": "POSITION shangguan_day_branch · domain_climb.Love.ahead",
+   "now": "Love from your mid-thirties fills with talk, and you look for a partner who matches you word for word. In these years you grow closer through what the two of you argue about, and you learn which of your sharpest words to spare a partner.",
+   "gate_problems": [
+    "R12 (AU-3): \"the two of you\" takes a partner as given"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.selfpunish.day_hour",
+   "now": "What you struggle with at home reappears in the people after you, and breaking the habit in yourself first keeps them from inheriting it.",
+   "gate_problems": [
+    "AU-4: \"inheriting\"; the base line stays in the station behind its lived and coming versions"
+   ]
   }
  ]
 }

@@ -26,7 +26,7 @@
     "domain_readings": {
       "Family": "You were forged early and in private, under a weight that pressed on you where no one watched. As an adult you give your household the protection you went without. Let them see your softness now and then, because protection that comes with warmth lands twice as deep.",
       "Growth": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a weight.",
-      "Health": "Your body kept the records of every early campaign, and you inherited the tension along with the strength. Train under load on purpose and treat rest as a discipline, because for you it is one. Keep to this and your stamina outlasts the people around you, or skip it and the strain shows in your Home Chapter."
+      "Health": "Your body kept the records of every early campaign, and you took on the tension along with the strength. You stay strongest when you train under load on purpose and treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
     },
     "life_chapter": null,
     "relations": "Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honour what held you, forgive what pressed you and keep your strength either way.",
@@ -93,7 +93,8 @@
         "relations": "Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honor what held you, forgive what pressed you and keep your strength either way."
       },
       "retired_2026-11-29_au": {
-        "defline": "The General lives inside your Year Gate: underneath your early years was a weight you carried quietly."
+        "defline": "The General lives inside your Year Gate: underneath your early years was a weight you carried quietly.",
+        "domain_readings.Health": "Your body kept the records of every early campaign, and you inherited the tension along with the strength. Train under load on purpose and treat rest as a discipline, because for you it is one. Keep to this and your stamina outlasts the people around you, or skip it and the strain shows in your Home Chapter."
       }
     }
   },
@@ -287,6 +288,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

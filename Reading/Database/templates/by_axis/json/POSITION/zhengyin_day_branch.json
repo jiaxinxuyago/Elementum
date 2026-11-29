@@ -21,26 +21,26 @@
       "Health"
     ],
     "defline": "The Sage lives inside your Day Gate, the seat of your partner. Your closest life is built around shelter and care.",
-    "reading": "You want a home that feels safe before it feels exciting, and you are drawn to partners who are steady more than dazzling. Because being cared for close up settles your sleep and your mood, you do your best everywhere else when home is calm. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you keep a gentle household, and you start returning the care you are given.",
-    "teaser": "You thrive when someone cares for you up close and you trust it. You find shelter in marriage, with a partner steady enough to be your second spine.",
+    "reading": "You want a home that feels safe before it feels exciting. Because being cared for close up steadies you, you do your best everywhere else when home is calm. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you start returning the care you are given, and you learn to look after whoever looks after you.",
+    "teaser": "You thrive when someone cares for you up close and you trust it. You find shelter with a steady partner, and you rest more deeply for it.",
     "domain_readings": {
-      "Love": "You are made to be cared for up close and to trust it. Marriage gives you shelter, with a partner whose steadiness holds you up like a second spine. Your chart is clear here, so choose the one who nurtures you over the one who dazzles you. Then take their care without second-guessing it, which is the whole lesson.",
+      "Love": "In love you choose the one who nurtures you over the one who dazzles you, and you know you are loved when someone looks after you in small practical ways. The hard part for you is taking that care without second-guessing it, and learning that is the whole lesson.",
       "Family": "You run your household on everyday kindness, with gentleness as the house rule rather than a special occasion. In time your home becomes the place where the whole family comes to recover, and you recover there first. Guard its softness fiercely, because in a hard world a gentle house gives you a real advantage.",
       "Health": "Your health follows the mood of your home, and a peaceful dinner table shows up in how well you sleep and how much energy you have. Keep the peace at home as part of looking after yourself. It does more for you than any supplement you will ever buy."
     },
     "life_chapter": null,
-    "relations": "Your partner is your steady nurturer, someone who cares by being reliable and who calms you the moment they walk in. You come to lean on them heavily. Look after them back on purpose, because people used to receiving forget to give back, and treat your thanks as the rent on your shared home.",
-    "turn_catalyst": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let your partner or family take over.",
-    "turn_friction": "When care at home grows too thick, you feel managed instead of loved. Ask your partner kindly for breathing space, because even a shelter needs windows.",
-    "shadow_line": "When being cared for gets too comfortable, you stop carrying your share, take your partner’s love as a service and simply assume it will keep coming.",
+    "relations": "The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. You come to lean on them heavily. You notice how much they carry for you on the days they are too tired to carry it.",
+    "turn_catalyst": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let someone close to you take over.",
+    "turn_friction": "When care at home grows too thick, you feel managed instead of loved. Ask kindly for some breathing space, because even a shelter needs windows.",
+    "shadow_line": "When being cared for gets too comfortable, you stop carrying your share, treat the love you are given as a service and assume it will keep coming.",
     "health_line": "Your body is a homebody and thrives on home cooking, a shared bed and a peaceful house. Guard that calm, and you will need little else to stay well.",
     "domain_climb": {
       "Love": {
         "headline": "You love the person who makes you feel safe.",
         "recognition": "You fall for steadiness, the partner who turns up on time and stays calm when you are not. Because being looked after is how you know you are loved, you relax completely with the right person, and you take their care as a given. You are slow to notice how much they carry, and slower to thank them.",
-        "lived": "The partners who have mattered most to you so far were the ones who looked after you, practically and without fuss. You have handed whole parts of your life to their care, and found afterwards that you had forgotten how to run them yourself.",
+        "lived": "So far in love you have leaned on someone who handles the practical side without fuss. You have handed whole parts of your life over to that support and lost the knack of running those parts yourself.",
         "ahead": "From your mid-thirties love turns into care that runs both ways, and you learn to give back the patience you once took for granted. You notice what a partner carries for you and take some of the weight yourself.",
-        "lived_past": "From your mid-thirties to your late forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself."
+        "lived_past": "From your mid-thirties to your late forties you loved by leaning on someone who handled the practical side without fuss. You handed whole parts of your life over to that support and lost the knack of running those parts yourself."
       },
       "Family": {
         "headline": "Your home shelters everyone who walks into it.",
@@ -100,7 +100,16 @@
         "domain_climb.Love.lived_past": "In your late thirties and forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Sage lives inside your Day Gate, the seat of your partner: your closest life is built around shelter and care."
+        "defline": "The Sage lives inside your Day Gate, the seat of your partner: your closest life is built around shelter and care.",
+        "domain_climb.Love.lived": "The partners who have mattered most to you so far were the ones who looked after you, practically and without fuss. You have handed whole parts of your life to their care, and found afterwards that you had forgotten how to run them yourself.",
+        "domain_climb.Love.lived_past": "From your mid-thirties to your late forties the partners who mattered most were the ones who looked after you, practically and without fuss. You handed whole parts of your life to their care, and found afterwards that you no longer knew how to run them yourself.",
+        "teaser": "You thrive when someone cares for you up close and you trust it. You find shelter in marriage, with a partner steady enough to be your second spine.",
+        "reading": "You want a home that feels safe before it feels exciting, and you are drawn to partners who are steady more than dazzling. Because being cared for close up settles your sleep and your mood, you do your best everywhere else when home is calm. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you keep a gentle household, and you start returning the care you are given.",
+        "relations": "Your partner is your steady nurturer, someone who cares by being reliable and who calms you the moment they walk in. You come to lean on them heavily. Look after them back on purpose, because people used to receiving forget to give back, and treat your thanks as the rent on your shared home.",
+        "turn_catalyst": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let your partner or family take over.",
+        "turn_friction": "When care at home grows too thick, you feel managed instead of loved. Ask your partner kindly for breathing space, because even a shelter needs windows.",
+        "shadow_line": "When being cared for gets too comfortable, you stop carrying your share, take your partner’s love as a service and simply assume it will keep coming.",
+        "domain_readings.Love": "You are made to be cared for up close and to trust it. Marriage gives you shelter, with a partner whose steadiness holds you up like a second spine. Your chart is clear here, so choose the one who nurtures you over the one who dazzles you. Then take their care without second-guessing it, which is the whole lesson."
       }
     }
   },
@@ -335,6 +344,60 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Love.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Love.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }

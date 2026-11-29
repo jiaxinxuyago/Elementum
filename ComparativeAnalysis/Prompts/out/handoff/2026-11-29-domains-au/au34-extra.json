@@ -61,5 +61,8 @@
  "POSITION zhengyin_day_branch · shadow_line": "AU-3: \"your partner\" on a Day Gate unit asserts a partner, counts partners or ends a bond",
  "POSITION zhengyin_hour_branch · teaser": "AU-3: \"children\" states the people after you as fact",
  "POSITION zhengyin_hour_branch · domain_readings.Family": "AU-3: \"children\" states the people after you as fact",
- "POSITION zhengyin_hour_stem · turn_catalyst": "AU-4: \"succession\" frames the reader's end or lifespan"
+ "POSITION zhengyin_hour_stem · turn_catalyst": "AU-4: \"succession\" frames the reader's end or lifespan",
+ "POSITION zhengguan_day_branch · domain_climb.Love.ahead": "AU-3: \"a name for what the two of you are\" takes a partner as given (R12)",
+ "POSITION zhengguan_day_branch · domain_readings.Love": "lands with its card's AU-3 teaser: the live text shares \"committed love with a principled\" with the new teaser (AU-12 one claim per field)",
+ "POSITION zhengguan_hour_stem · domain_readings.Social": "lands with its card's AU-4 teaser: the live text shares \"you gain standing as you\" with the new teaser (AU-12 one claim per field)"
 }

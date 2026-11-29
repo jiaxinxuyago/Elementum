@@ -6,6 +6,7 @@
 //   node tools/qa-seat-gate.mjs                     the station as it stands (npm run check)
 //   node tools/qa-seat-gate.mjs --with out.json     the station with a writer's units laid over it ({ units: [{ key, text }] })
 //   --only <file>                                   report only problems on the overlay's keys
+//   --au34                                          report only AU-3 and AU-4 (marriage, children, the people list, endings)
 // Laws: REA_16 §2c budgets and voice (no colon, semicolon or dash, at most two commas a sentence, whole sentences, no
 // hedge, no "you can", no fate word, British spelling); the humanized rules (H1–H5: the reader acts, no system word, no
 // chapter as a subject); AU-3 (no marriage, spouse or in-laws, no children or heirs stated as fact; Q10's people
@@ -21,6 +22,8 @@ const ST = path.resolve(HERE, '../../Reading/Database/templates/by_axis/json/POS
 const argv = process.argv.slice(2); const opt = (n) => { const i = argv.indexOf('--' + n); return i >= 0 ? argv[i + 1] : null; };
 const overlay = {}; if (opt('with')) for (const f of opt('with').split(',')) for (const u of JSON.parse(fs.readFileSync(path.resolve(f), 'utf8')).units) overlay[u.key] = u.text;
 const ONLY = argv.includes('--only');
+// --au34: report only the AU-3 and AU-4 problems (npm run check, while the owner settles when the other twelve rulings land)
+const AU34 = argv.includes('--au34');
 
 const BUDGET = { teaser: [10, 30], reading: [55, 85], domain_readings: [35, 60], relations: [30, 55], turn_catalyst: [10, 30], turn_friction: [10, 30], shadow_line: [10, 30], health_line: [10, 30] };
 const words = (t) => (t.match(/[A-Za-z’']+/g) || []).length;
@@ -82,5 +85,6 @@ for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json')).sort()) {
     const a = runs(units[i].text || ''); for (const x of runs(units[j].text || '')) if (a.has(x)) { fails.push(`${units[i].key} and ${units[j].key}: one claim twice, shared run "${x}" (AU-12)`); break; }
   }
 }
+if (AU34) fails.splice(0, fails.length, ...fails.filter((f) => /\(AU-3\)|\(AU-4\)|fixed people list/.test(f)));
 if (fails.length) { console.log(fails.join('\n')); console.log(`\n${fails.length} problem(s) across ${n} seat units.`); process.exit(1); }
-console.log(`PASS: ${n} seat units clean.`);
+console.log(`PASS: ${n} seat units clean${AU34 ? ' of AU-3 and AU-4' : ''}.`);

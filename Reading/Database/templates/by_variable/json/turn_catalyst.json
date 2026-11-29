@@ -49,7 +49,7 @@
         "id": "jiecai_year_stem",
         "key": "劫财在年干",
         "canonical_name": "The Rival at the Year Gate",
-        "value": "When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use."
+        "value": "When your nerve sits idle, you let friends take the dares you once took first. Enter one friendly contest this month, and your daring wakes with use."
       },
       {
         "id": "jiecai_year_branch",
@@ -73,7 +73,7 @@
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week."
+        "value": "When the arguing stops at home, you let love cool from passion into politeness. Have one honest argument this week with someone you love."
       },
       {
         "id": "jiecai_hour_stem",
@@ -157,7 +157,7 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, because your partner has first claim on it."
+        "value": "If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, since love has first claim on it."
       },
       {
         "id": "shangguan_hour_stem",
@@ -211,7 +211,7 @@
         "id": "piancai_hour_branch",
         "key": "偏财在时支",
         "canonical_name": "The Horizon inside the Hour Gate",
-        "value": "When you stop pulling people together, the gatherings thin out and distance wins by default. Book the reunion, since a close family is kept up and not inherited."
+        "value": "When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up."
       },
       {
         "id": "zhengcai_year_stem",
@@ -223,7 +223,7 @@
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake."
+        "value": "If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns."
       },
       {
         "id": "zhengcai_month_stem",
@@ -283,7 +283,7 @@
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "If you hold your intensity in at home, the passion between you and your partner fades into politeness. Start a shared project this season, because your marriage runs on missions."
+        "value": "If you hold your intensity in at home, you let passion with a partner fade into politeness. Start a shared project this season, because your love runs on missions."
       },
       {
         "id": "qisha_hour_stem",
@@ -301,7 +301,7 @@
         "id": "zhengguan_year_stem",
         "key": "正官在年干",
         "canonical_name": "The Magistrate at the Year Gate",
-        "value": "You inherited standing and leave it unused, with doors you have not knocked on. Use the family reputation once this season, since it was left to you to be used."
+        "value": "You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used."
       },
       {
         "id": "zhengguan_year_branch",
@@ -325,7 +325,7 @@
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "If you hold back at home, you feel ready to commit and leave the vow unspoken. Make something official this year, because building is how you show love."
+        "value": "When you hold back in love, you feel ready to commit and leave the promise unsaid. Make one thing official this year, since you love by building."
       },
       {
         "id": "zhengguan_hour_stem",
@@ -337,7 +337,7 @@
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love."
+        "value": "You mean to put your affairs in order and keep putting it off, with papers still unfiled. File them this season, since order is how you show love."
       },
       {
         "id": "pianyin_year_stem",
@@ -385,7 +385,7 @@
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you inherited starts working once you ask."
+        "value": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you were given works once you ask."
       },
       {
         "id": "zhengyin_year_branch",
@@ -409,13 +409,13 @@
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let your partner or family take over."
+        "value": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let someone close to you take over."
       },
       {
         "id": "zhengyin_hour_stem",
         "key": "正印在时干",
         "canonical_name": "The Sage at the Hour Gate",
-        "value": "When you teach only out loud, people hear your wisdom but have no record to keep. Write the notes this year, since a shelf of them is your succession plan."
+        "value": "When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks."
       },
       {
         "id": "zhengyin_hour_branch",

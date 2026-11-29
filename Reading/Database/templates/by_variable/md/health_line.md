@@ -40,7 +40,7 @@
 | **The Horizon inside the Year Gate** | 偏财在年支 | You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. Change your scenery before the sameness starts to wear on you. |
 | **The Horizon at the Month Gate** | 偏财在月干 | You run on the chase, bright while you pursue something and flat between hunts. Build steady habits of meals, sleep and walks to carry you through the lulls. |
 | **The Horizon inside the Month Gate** | 偏财在月支 | Your energy runs in cycles like your income, with brilliant sprints and flat spells of recovery. Treat the fallow weeks as part of the harvest and rest through them. |
-| **The Horizon inside the Day Gate** | 偏财在日支 | Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep travelling, and you stay young in spirit. |
+| **The Horizon inside the Day Gate** | 偏财在日支 | You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling. |
 | **The Horizon at the Hour Gate** | 偏财在时干 | Your energy in later life feeds on new places, young voices and plans on the calendar. The one thing you need to dodge is a long spell of sitting still. |
 | **The Horizon inside the Hour Gate** | 偏财在时支 | You stay supple into later life while you keep moving, and you stiffen when you park yourself at home. Walk far, fly now and then, and sit less. |
 | **The Steward at the Year Gate** | 正财在年干 | You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Keep your routines honest and your energy stays even. |

@@ -24,7 +24,7 @@
     "teaser": "You learned early what things cost, and it shows in how carefully you build. Money grows for you the slow way, and it starts close to home.",
     "domain_readings": {
       "Wealth": "Money came into your life with rules attached, and the rules stuck. You save younger than most, spend from a list and quietly compound while louder people show off their wealth. Your progress stays boring and keeps rising. Trust it, because you build your wealth like a wall, one considered brick at a time.",
-      "Family": "You treat family as a well-run estate more than a stage, meeting obligations, honouring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honour and not a tax."
+      "Family": "You treat family as a household to keep running more than a stage to perform on. You meet what you owe your relatives, look after your elders and help with groceries and paid bills rather than speeches. In your first home that was how love looked, and it is still the way you show yours."
     },
     "life_chapter": null,
     "relations": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honour into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe.",
@@ -78,7 +78,8 @@
         "relations": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honor into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Steward stands at your Year Gate, in plain view: your first home ran on care, counting and things kept."
+        "defline": "The Steward stands at your Year Gate, in plain view: your first home ran on care, counting and things kept.",
+        "domain_readings.Family": "You treat family as a well-run estate more than a stage, meeting obligations, honouring your elders and helping with groceries and paid bills rather than speeches. If you end up as the family treasurer early, accept the role and set its limits in writing, so it feels like an honour and not a tax."
       }
     }
   },
@@ -238,6 +239,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
     }
   ]
 }
