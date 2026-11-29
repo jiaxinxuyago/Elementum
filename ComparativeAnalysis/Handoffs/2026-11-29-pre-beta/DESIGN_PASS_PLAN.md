@@ -1,0 +1,85 @@
+# Pre-Beta · stage 2 · the design pass: inventory, scores and plan
+
+> **By:** the design director session (session_01KJDZ1kMntpuhi1pR192vYL), 2026-11-29, for the coordinator (the Day Master session) and the owner.
+> **Asked by:** `PLAN.md` in this folder, stage 2 and Gate 2. **North star:** `Operations/Business/BIZ_07_Product_Pillars.md`. **Rubric:** `ComparativeAnalysis/Evaluations/revelation-2026-11-05/EVAL.md` §2 (Identity 20, Comprehension 25, Use 15, Visual 15, Resonance 25; the bar is 80).
+> **Status:** a plan. Nothing reader-facing changes until Gate 1 passes and the coordinator says so.
+
+## How this was made, and what it is not
+
+- 37 screens captured from main (commit 5c96e97) on the golden chart (1995-04-29 18:00, the Blade, Overfueled) at 390×844: every route in `App.jsx` and every reading screen behind Your reading. No page errors.
+- Each section was scored from those screens by one reviewer (this session). The scores are a first reading, on one chart, of what a new reader meets first. They are not a user test. A section scored here must be rescored after its pass, on the golden chart, chart B and the Balanced chart, at both heights (Gate 2 item 6).
+- Not captured: the Domain page for one domain (the dev door opened a blank screen for `domain career`; to check whether the door or the page is at fault), the paid states behind Seeker and Advisor, and the 390×667 height. These are the first three items of the pass.
+
+## 1 · Inventory and scores
+
+Scores are out of 100 on the rubric. "Bare" means more than 40% of the first screen is empty paper (Gate 2 item 3).
+
+| # | Section | Steps as built | What a new reader would not understand | Illustration | Score |
+|---|---|---|---|---|---|
+| 1 | **Onboarding** (7 steps, loading) | Year, month, day, time, place, gender, morning reading, then a loading screen | Why each fact is asked (the quoted lines are poetic, not explanatory: "the season your soul chose"). Step 6 names "Life Chapters (大运)" before the reader knows what a chapter is. Nothing says what they are about to get: a Day Master | One mist background for all seven steps; a small sprout on loading. No Day Master imagery, no sign of what is coming | **42** (I 6, C 12, U 4, V 8, R 12) |
+| 2 | **The revelation** (the Naming, nine pages) | Rebuilt this month on the explanation ladder; live on both sites | Little: five named ideas, meaning before numbers | Fully painted for all ten stems (stage, sign, corner, fifty scroll strips) | **82** projected in EVAL, to verify by the same rubric after this pass |
+| 3 | **Your reading (the album)** | Type line and four chips, the wheel with two views, energy sheet, tiles for Domains, Life Chapters, Stars, Blueprint, circle | The first screen holds too much at once: four chips, a wheel with relation labels, two toggle views and a progress count. "What they do to you / By amount" is not self-explanatory | The wheel and plates are strong. Tiles below are text | **66** (I 17, C 13, U 8, V 12, R 16) |
+| 4 | **The Day Master page** | Seven cards, read as cards or one page | Little after the ladder rewrite | Painted; design pass done 2026-11-14 | **80** (I 18, C 20, U 12, V 13, R 17) |
+| 5 | **How am I running?** | Seven cards | The "adds to you / spends you" figure is small and its labels are tiny | A figure, no painting. Lower third bare | **68** (I 12, C 18, U 11, V 8, R 19) |
+| 6 | **Energy sheet and energy page** | Sheet from the wheel, then the page: cover, five-rung card, character, what it means now, domains, across your chart; three sub-pages (function, mechanism, domains) | The sub-pages are thin and mostly bare. The mechanism page opens on a classical Chinese quote. "Who runs it: The General · 七杀" is jargon on a first read. The sheet and the cover both show an "art to come" marker on dev | The energy hero (10) and the function vignette (5) are not painted. The sheet still shows the older-style pair painting | **58** (I 10, C 15, U 11, V 7, R 15) |
+| 7 | **Domains** | A grid of eight, then a domain page | "One of ten characters sits in each seat" is the system explaining itself. The grid is clear once past that | Line icons only. No painting | **60** (I 8, C 16, U 10, V 7, R 19) |
+| 8 | **The Blueprint** | A title and four locked rows | "A Steward structure · 正财格" means nothing on first read. Everything is behind Advisor | None. About 60% bare | **30** (I 6, C 6, U 2, V 4, R 12) |
+| 9 | **Life Chapters** | Six cards; a four-gate timeline with decade chips | "Rising Chapter", "gates", green and rust chips: the legend is one small line | A timeline figure. Lower half bare | **55** (I 8, C 13, U 8, V 8, R 18) |
+| 10 | **Stars** | Nine cards | "Guests" and "a helper is on the way" need a picture to land | None. More than half bare | **45** (I 6, C 12, U 6, V 4, R 17) |
+| 11 | **Your Almanac** (Today, day, month, year) | Hub with a painted hero, then day, month, year | Day and month pages are dense: a balance bar, "weighs / lifts", four "gates". The year page is one line and a paywall | Hero painted on the hub only. Year page about 70% bare | **64** (I 8, C 15, U 13, V 10, R 18) |
+| 12 | **Guidance** (hub, Draw, Manual, Self-Report, Consultant, Codex) | A hub of five, each a short page | "Seeker" and "Advisor" appear as locks with no explanation of what they are. The Draw page is one button | A shared mountain header; the Draw page is about 60% bare | **50** (I 5, C 13, U 12, V 9, R 11) |
+| 13 | **Compatibility** | A painted hero, three steps, then their birth (five steps) | "hé hūn" and "the joining" are costume more than explanation; the five-element logic that is our edge (pillar 1) is not shown before the ask | Hero painted. No picture of two signs meeting | **58** (I 12, C 12, U 8, V 10, R 16) |
+| 14 | **The share card** | One card, from the wheel and the revelation's last page | Nothing | Done; type version live | **84** (I 19, C 20, U 9, V 14, R 22) |
+| 15 | **Profile, the pillar chart, Chart Resonance** | Utility pages | The pillar chart names seats ("The Steward at the Year Gate") | Plain; Chart Resonance about 50% bare | **not scored** (utility); held to Gate 2 items 1 to 4 only |
+
+**Read across:** the three surfaces rebuilt on the ladder this month (the revelation, the Day Master page, the share card) meet or approach the bar. Everything else sits between 30 and 68, and the two commonest causes are the same everywhere: a screen that explains the system before it says something about the reader (Comprehension), and a screen with no picture (Visual, and the 40% rule).
+
+## 2 · The plan, in build order
+
+The order follows where a new reader goes, so each step improves the first session before the depths. Each step ends with real screens for the owner on the three charts at both heights, and a rescore.
+
+| Step | Section | What changes | Reader-visible ruling needed |
+|---|---|---|---|
+| **P1** | Onboarding | One picture per step that shows what the fact is for, drawn from art we have (the five signs for the day, the stage paintings); a first screen that says what the reader will get ("Find your Day Master") before asking for a year; the loading screen shows the five signs gathering. The asked-for lines stay the station's | Yes: the added first screen, and whether the seven steps stay seven |
+| **P2** | Your reading (the album) | One main action on the first screen: the type line and the wheel. The four chips and the second wheel view move below the fold or behind a tap. Section tiles (Domains, Life Chapters, Stars, Blueprint) each gain a small painting | Yes: what leaves the first screen |
+| **P3** | Energy sheet and energy page | The sheet takes the stem's scroll strip (painted, approved) in place of the older pair painting. The cover takes the energy hero. The three thin sub-pages fold into the energy page as sections, so a reader scrolls one page | Yes: folding three pages into one |
+| **P4** | How am I running? | The adds and spends figure redrawn at reading size with the five signs; the corner painting (D3) under the last card | No |
+| **P5** | Your Almanac | Day and month: one idea per card, the balance bar given a plain label, the four gates given signs and a legend. Year: a painted hero and the year's line above the paywall | Yes, if the gates move |
+| **P6** | Domains and the Blueprint | Domains: the grid leads with the reader's two heaviest domains, each with a vignette; the system sentence moves under a tap. Blueprint: the structure's plain meaning first, the term second, a painting; the locked rows show one free line each | Yes: Blueprint's order; any free line is a money ruling (PM_04 rule 4) |
+| **P7** | Life Chapters | Four chapter paintings (Early, Rising, Home, Late) behind the timeline; the legend made a real key | No |
+| **P8** | Stars | One painting per guest family; the first card shows the guests as a picture | No |
+| **P9** | Compatibility | Before the ask, one screen that shows the logic with the signs (Wood feeds Fire); the result leads with the two plates meeting | Yes: the added screen |
+| **P10** | Guidance | Each practice gets its own header painting; "Seeker" and "Advisor" explained once, in place | No |
+| **P11** | Utility pages | The 40% rule and the taichi rule only | No |
+
+Design laws that hold throughout (Gate 2 item 4): the wheel, the five element signs, the stem signs and the background arts are not redesigned; no italic; every ink dot carries its sign; the taichi symbol beside every Yin or Yang; only ink lands on the paper. Words are the station's: a line that does not fit goes to its section's session through the coordinator.
+
+## 3 · Art slots to paint
+
+Style law and templates: `Design/Library/Design_Pass_2026-10/Ink_Painting_System.md`; prompts kept in `Ink_Painting_Prompts.json`. Tool: Figma `generate_image`, model `gpt-image-2.5-sunburst`. Every set is tested on one item and shown to the owner before the batch.
+
+| Slot | Count | Used by | Prompt (subject line; the template supplies the style) |
+|---|---|---|---|
+| Energy hero | 10 (5 elements, yang and yin) | Energy page cover, energy sheet (P3) | T-HERO. Yang: the element at full scale (Metal: a mountain face of bare ore under a cold sky). Yin: the element close and small (Metal: one bright vein of ore in a held stone). One element's pair must read as the same element at two scales |
+| Function vignette | 5 | Energy page function section (P3) | T-D square. Body: a single standing stone on open ground. Mind: a lamp and an open book by a window. Expression: a bird leaving a branch. Action: a cart on a road toward a gate. Order: a bridge with a gate house |
+| Domain vignette | 8 | Domains grid and page (P6) | T-D square. Wealth: a granary with full jars. Family: a courtyard house with smoke rising. Career: a gate tower on a road. Social: a tea table set for four. Health: a spring under pines. Love: two cranes on a bank. Mind: a study with a scroll. Growth: a sapling staked beside an old tree |
+| Chapter painting | 4 | Life Chapters (P7) | T-STAGE. Early: a spring slope at dawn. Rising: a summer road climbing. Home: an autumn courtyard at dusk. Late: a winter lake, one boat |
+| Star guest painting | one per guest family (count from the Stars session) | Stars (P8) | T-D square, the guest as an object at a threshold: a lantern at a gate, a horse at a post, a flower at a wall |
+| Compatibility logic | 5 | Compatibility (P9) | T-PAIR 3:2. One per cycle step, two elements meeting: rain on roots, wood on a fire, ash into soil, ore in the ground, dew on metal |
+| Guidance headers | 5 | Guidance (P10) | T-STAGE band. Draw: a table with three face-down cards. Manual: a bound book on a desk. Self-Report: a still pond and its reflection. Consultant: two seats and a tea set. Codex: a shelf of scrolls |
+| Year hero | 5 (one per element) | Almanac year page (P5) | T-STAGE. The element as a season across a whole landscape |
+| The Blade's edge painting, repaint | 1 | Day Master page, the run page | T-D. The branch bows against the blade's edge |
+
+Not needed after all: the 50 pair paintings in the old queue. The fifty scroll strips (approved 2026-11-14) take that slot on the energy sheet (P3), which removes them from the store-build condition if the owner agrees.
+
+**Total new paintings:** about 43 plus the star guests.
+
+## 4 · What I need from the coordinator
+
+1. The note that Gate 1 has passed.
+2. From the Stars session: the list of guest families, so the star paintings can be counted and prompted.
+3. From each section's session: which lines changed length in the humanized pass, so layouts are checked against the final words and not last week's.
+
+## 5 · For `BETA_1_KICKOFF.md`
+
+At the end of the pass this file is replaced by: the final brief per section (what was built, with screens), the slots still unpainted with their prompts, the rescored table, and the build order for what remains.
