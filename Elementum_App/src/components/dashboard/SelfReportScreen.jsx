@@ -112,8 +112,8 @@ export default function SelfReportScreen({ onBack }) {
       <div style={{ height: 14 }} />
       {!hasSelfReport && payState === 'waiting' ? (
         <PayJourneyCard
-          headline="Complete your purchase in the page that just opened — this screen unlocks automatically."
-          ctaLabel="I've paid — check now"
+          headline="Complete your purchase in the page that just opened. This screen unlocks automatically."
+          ctaLabel="I've paid, check now"
           onCta={() => refreshEntitlements()}
           footLabel="Checkout didn't open? Reopen it →"
           onFoot={() => goToStripe(user)}
@@ -131,7 +131,7 @@ export default function SelfReportScreen({ onBack }) {
       ) : (
       <>
       <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14, lineHeight: 1.6, color: inkSoft, margin: '0 0 22px' }}>
-        Tell your report where you actually are — it is drawn from your chart <em style={{ fontStyle: 'normal' }}>and</em> your answers, and redrawn every time you update them.
+        Tell your report where you actually are. It is drawn from your chart <em style={{ fontStyle: 'normal' }}>and</em> your answers, and redrawn every time you update them.
       </p>
 
       {savedAt && (
@@ -294,7 +294,7 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
   return (
     <div>
       <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14, lineHeight: 1.6, color: inkSoft, margin: '0 0 18px' }}>
-        A one-time calibration that tunes your readings — and your consultant — to how your energy actually shows up in your life.
+        A one-time calibration that tunes your readings, and your consultant, to how your energy actually shows up in your life.
       </p>
 
       {/* What it tunes */}
@@ -307,7 +307,7 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
         </div>
         <Bullet>The life chapter you're actually in</Bullet>
         <Bullet>The domains most alive for you right now</Bullet>
-        <Bullet>Anything you want your readings to know — in your own words</Bullet>
+        <Bullet>Anything you want your readings to know, in your own words</Bullet>
         <div style={{ marginTop: 6, paddingTop: 12, borderTop: `1px solid ${paperHair}`, fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, color: inkLight, lineHeight: 1.5 }}>
           Feeds directly into your AI Consultant and contextualizes your readings.
         </div>

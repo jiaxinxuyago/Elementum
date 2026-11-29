@@ -72,7 +72,7 @@ function DayPageLegacy({ onBack, onOpen }) {
         <button
           type="button"
           onClick={() => onOpen?.('app-decade')}
-          aria-label={`Within The ${decade.element} Decade — open Life Chapter`}
+          aria-label={`Within The ${decade.element} Decade: open Life Chapter`}
           style={{
             appearance: 'none', display: 'flex', alignItems: 'center', gap: 10,
             width: '100%', marginTop: 10, padding: '12px 14px',

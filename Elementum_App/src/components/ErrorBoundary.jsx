@@ -47,7 +47,7 @@ export default class ErrorBoundary extends React.Component {
           fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 28, fontWeight: 400,
           lineHeight: 1.3, color: '#2B2722', margin: 0, maxWidth: 300,
         }}>
-          We couldn't place your birth data precisely — a small adjustment will help.
+          We couldn't place your birth data precisely. A small adjustment will help.
         </h1>
         <p style={{
           fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.65,

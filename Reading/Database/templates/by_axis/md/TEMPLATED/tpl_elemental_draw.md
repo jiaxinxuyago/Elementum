@@ -1,0 +1,44 @@
+# tpl_elemental_draw  ·  TEMPLATED archetype
+
+> **GENERATED from the by_axis JSON — do not hand-edit.** Edit the JSON (or request the change), then re-run `node tools/build-template-twins.mjs`.
+>
+> The deck is chosen by the day's stem element; two pairs are drawn per calendar day.
+
+| | |
+|---|---|
+| **axis** | TEMPLATED |
+| **key** | tpl_elemental_draw |
+| **construct** | The Elemental Draw: one deck per day element, question and answer pairs |
+| **status** | LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A) with its wording unchanged; it predates the voice laws and the humanized-language pass, and is listed for the Beta 1 content audit |
+| **budget** | question ≤18w · answer ≤45w |
+| **sources** | src/content/elementalDraw.js · DES_04 (deck-name mapping) |
+
+## Candidate variables
+
+| Variable | Value |
+|---|---|
+| `decks.Wood.name` | Growth & Vision |
+| `decks.Wood.questions[0].q` | What are you ready to begin that you have only been imagining? |
+| `decks.Wood.questions[0].a` | Wood days favour the first move. The thing you keep picturing is asking to be started, not perfected. Begin it small and visible today — momentum is the only proof Wood respects. |
+| `decks.Wood.questions[1].q` | Where is your reach exceeding your roots? |
+| `decks.Wood.questions[1].a` | Growth without grounding spreads thin. Name the one commitment you have outgrown, and let it close so the rest can deepen. |
+| `decks.Fire.name` | Passion & Purpose |
+| `decks.Fire.questions[0].q` | What would you do today if you were not waiting for permission? |
+| `decks.Fire.questions[0].a` | Fire reveals before it warms. The thing you would do unpermitted is usually the truest thing — bring a little of it into the light today. |
+| `decks.Fire.questions[1].q` | Where does your light expose what others would rather leave hidden? |
+| `decks.Fire.questions[1].a` | Your clarity is not cruelty, but it lands hot. Today, aim the flame at a problem, not a person. |
+| `decks.Earth.name` | Stability & Wealth |
+| `decks.Earth.questions[0].q` | What foundation are you building whose top you cannot yet see? |
+| `decks.Earth.questions[0].a` | Earth rewards the unglamorous middle. Trust the layer you are laying now even though no one is applauding it — that is where durable things are made. |
+| `decks.Earth.questions[1].q` | Where are you holding steady when you might be holding on too long? |
+| `decks.Earth.questions[1].a` | Stability becomes stuckness quietly. Ask whether the thing you are protecting still serves you, or only feels safe. |
+| `decks.Metal.name` | Clarity & Career |
+| `decks.Metal.questions[0].q` | What decision have you already made but not admitted yet? |
+| `decks.Metal.questions[0].a` | Metal cuts cleanly once you stop arguing with what you already know. You know. Say it today, at least to yourself — the relief is in the naming. |
+| `decks.Metal.questions[1].q` | Where is your precision a gift, and where is it a wall? |
+| `decks.Metal.questions[1].a` | The same edge that makes your work exact can keep people out. Notice where the standard is protecting quality, and where it is protecting you from being reached. |
+| `decks.Water.name` | Depth & Relationships |
+| `decks.Water.questions[0].q` | What are you feeling that you have not let yourself name? |
+| `decks.Water.questions[0].a` | Water knows before the mind admits it. The feeling you are stepping around is information — let it surface without needing to solve it today. |
+| `decks.Water.questions[1].q` | Where would yielding carry you further than pushing? |
+| `decks.Water.questions[1].a` | Water wins by flowing around, not through. Find the one place today where softening is the stronger move. |

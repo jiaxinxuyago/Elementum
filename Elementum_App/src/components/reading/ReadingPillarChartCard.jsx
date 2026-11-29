@@ -90,10 +90,13 @@ export default function ReadingPillarChartCard({ pillars, energies, positions = 
           </div>
         )}
 
-        <div className="layer">
-          <div className="layer-label">Patterns · where the chart argues with itself</div>
-          <p>{patterns}</p>
-        </div>
+        {/* Patterns: shown only with a line read from this chart. The fixed filler line was removed 2026-11-29 (owner ST3 A). */}
+        {patterns ? (
+          <div className="layer">
+            <div className="layer-label">Patterns · where the chart argues with itself</div>
+            <p>{patterns}</p>
+          </div>
+        ) : null}
 
         <div className="layer">
           <div className="layer-label">Energy map · the whole of you, at once</div>
@@ -110,7 +113,7 @@ export default function ReadingPillarChartCard({ pillars, energies, positions = 
         </div>
 
         {hourUnknown && (
-          <div className="hour-chip">Cast without your hour — close, not exact. <span className="go" style={{ cursor: 'pointer' }} onClick={onDiscoverHour}>Discover it →</span></div>
+          <div className="hour-chip">Cast without your hour. Close, not exact. <span className="go" style={{ cursor: 'pointer' }} onClick={onDiscoverHour}>Discover it →</span></div>
         )}
         <div className="codex-link" style={{ marginTop: 10 }}>What&apos;s a pillar? → Codex</div>
       </div>

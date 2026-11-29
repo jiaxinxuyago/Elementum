@@ -81,7 +81,7 @@ export function UpgradeModalProvider({ children }) {
 
 // Tier feature lists (DES_04 §21 modal copy).
 const SEEKER_FEATURES = [
-  'Your Energy Manual — 5-domain living document',
+  'Your Energy Manual: 5-domain living document',
   'Full Energy Map readings',
   'Advanced BaZi Codex',
   'Unlimited Elemental Draw',
@@ -94,10 +94,10 @@ const ADVISOR_FEATURES = [
 // Founding pass — beta-only one-time offer (S5 A, 2026-10-22): Seeker for life
 // plus 12 months of Advisor; capped at 300 passes, closed at public launch.
 const FOUNDING_FEATURES = [
-  'Seeker for life — every full reading, forever',
+  'Seeker for life: every full reading, forever',
   'Advisor for your first 12 months: AI Consultant + AI-tailored daily readings',
   'Energy Manual, full readings, Codex, unlimited Draw',
-  'Founding member — locked in before public launch',
+  'Founding member, locked in before public launch',
 ];
 
 // ───────────────────────────────────────────────────────────────────
@@ -324,7 +324,7 @@ export function UpgradeModalHost() {
               ⟡ Founding Pass
             </div>
             <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.6, color: inkSoft, margin: '0 0 14px' }}>
-              Complete your purchase in the page that just opened —<br />this screen unlocks automatically.
+              Complete your purchase in the page that just opened.<br />This screen unlocks automatically.
             </p>
             <button
               type="button"
@@ -589,9 +589,9 @@ function CeremonyScreen({ element, stemKey, onDone }) {
 function WelcomeToSeekerScreen({ element, stemKey, archetype, onDone }) {
   const flood = FLOOD_COLOR[element] || FLOOD_COLOR.Metal;
   const unlocked = [
-    'Energy Manual — your 5-domain living document',
+    'Energy Manual: your 5-domain living document',
     'Full Energy Map readings',
-    'Life Chapters — your decade-by-decade arc',
+    'Life Chapters: your decade-by-decade arc',
   ];
   return (
     <div

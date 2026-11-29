@@ -478,3 +478,10 @@ Ruled corpus exemplars and current lab bests — grows as the owner rules. **Lab
 - **Retired (CC5 A):** `STEM.who`, `tpl_presence_frames`, `tpl_pattern_conclusion`, and the PLANNED rows above.
 - **The legacy card file (CC6 A).** An audit of `src/content/archetypeSource.js` found about 6% of its text reaches readers. Read by no production screen, and so RETIRED from the unruled inventory: `STEM_CARD_DATA.blocks[]`, `.manual.*`, `.subtitle`, `.chips`, `.yourNature.phrase`, `.identity.keywords`, `.identity.identityIcon`, and all of `TG_CARD_DATA`. The file is kept. Still shown and still unruled: `identity.elementIntro` and `identity.archetypeLabel` (the paid Self-Report); they go into the humanized-language pass. The voice audit's pending-tier count still includes the retired fields until its surface list is narrowed.
 
+### 2026-11-29 · text that lived outside the station (owner ST1 A, ST2 A, ST3 A, ST4 A)
+
+- **Now station-backed, wording unchanged:** `TEMPLATED/tpl_elemental_draw` (`src/content/elementalDraw.js`, 5 decks × 2 pairs), `TEMPLATED/tpl_compat` (`src/content/compatContent.js`, 15 pair readings and 5 teasers; the scores and logic stay in `src/engine/compatibility.js`), `TEMPLATED/tpl_self_report` (`src/content/selfReportContent.js`). All three are mapped in `export-reading-templates.mjs`. They are LIVE and NOT RULED: they predate the voice laws and the humanized-language pass, and are listed for the Beta 1 content audit.
+- **Still outside the station:** about 160 sentence pieces inside the resolvers (`depthResolve.js`, `chaptersResolve.js`, `almanacResolve.js`, `domainsResolve.js`, `journeyData.js`). Inventory: `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/SCREEN_TEXT_INVENTORY.md`. Beta 1.
+- **Removed (ST3 A):** the fixed "Patterns" line every reader saw on the birth chart screen. The layer shows again when a line is read from the chart.
+- **ST4 A:** the dashes and semicolons in 53 interface strings were replaced with plain punctuation; wording unchanged.
+

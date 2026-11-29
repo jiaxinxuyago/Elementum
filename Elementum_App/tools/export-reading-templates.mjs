@@ -395,6 +395,13 @@ T('tpl_now_line', 'RULED 2026-11-29 (owner CC2 A) · the energy sheet\'s now lin
 T('tpl_codex_tests', 'RULED 2026-11-29 (owner CC2 A) · the Codex panel under How am I running?', '≤22w per line', { score: mr.CODEX_TESTS.score, reason: mr.CODEX_TESTS.reason, season: mr.CODEX_TESTS.season, root: mr.CODEX_TESTS.root, allies: mr.CODEX_TESTS.allies });
 T('tpl_type', 'RULED 2026-10-27 (owner M1–M6 A; then the needs clauses ×7 and the opener "Your chart is heaviest in", replacing "Most of your chart") · the circle tile (K4 A) · the share card and the album (TYPE_V1)', 'name ≤6w · line ≤22w', { name: mr.TYPE_LINE.name, pattern: mr.TYPE_LINE.pattern, mode: mr.TYPE_LINE.mode, needs: mr.TYPE_LINE.needs, circle: mr.TYPE_LINE.circle, five: mr.TYPE_LINE.five });
 T('tpl_ladder', 'RULED 2026-11-13 (owner: the Blade script V0–V9 A, then S1–S7 A) · the revelation\'s first pass, five rungs per label · not rendered until the design session\'s build', 'one sentence per rung, ≤28w; condition body ≤40w', ladder.LADDER);
+// The three features whose words lived outside the station until 2026-11-29 (owner ST1 A, ST2 A).
+const draw = await import('../src/content/elementalDraw.js');
+const compat = await import('../src/content/compatContent.js');
+const selfReport = await import('../src/content/selfReportContent.js');
+T('tpl_elemental_draw', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'question ≤18w · answer ≤45w', { decks: draw.DRAW_DECKS });
+T('tpl_compat', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'reading 3–4 sentences', { pairs: compat.COMPAT_PAIR_TEXT, teaser: compat.COMPAT_TEASER });
+T('tpl_self_report', 'LIVE, NOT RULED · moved into the station 2026-11-29 (owner ST1 A, ST2 A), wording unchanged; for the Beta 1 content audit', 'one short paragraph each', { chapter_element: selfReport.CHAPTER_ELEMENT, domain_element: selfReport.DOMAIN_ELEMENT, catalyst_close: selfReport.CATALYST_CLOSE });
 T('tpl_pattern_conclusion', 'RETIRED 2026-11-29 (owner CC5 A)', '≤25w · per pattern type (~6)', { pattern: null, clauses: null });
 T('tpl_section_teasers', 'LIVE (curation v6, owner 2026-08-19) — ONE conclusive quoted line per section card', 'one line each', {
   pattern: 'mech: "{state turn, first sentence}" · fn: "{function body, first sentence}" · dom: "{lead seat defline}[ And {n-1 word} more seat(s) besides.]" — position rows above the dom line: {term} · {汉字} / "rules {declared domains}"',

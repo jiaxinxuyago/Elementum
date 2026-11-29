@@ -61,3 +61,11 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 5. `tools/build-depth-samples.mjs` serves no section and can be deleted.
 6. `STAR * · reading.hour.lived` exists for readers past 120 (births from 1900); rare by design.
 
+### Text outside the station · detail in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/SCREEN_TEXT_INVENTORY.md`
+1. The Self-Report, the Elemental Draw and the compatibility result are station-backed since 2026-11-29 (`tpl_self_report`, `tpl_elemental_draw`, `tpl_compat`) with their old wording. None is ruled; all three need the humanized-language pass (sample to the owner first) and a voice-registry row each.
+2. About 160 sentence pieces are still built inside the resolvers (`depthResolve.js` 70, `chaptersResolve.js` 16, `almanacResolve.js` 18, `domainsResolve.js` 8, `journeyData.js` 16, and single lines in several views). Move them into the station.
+3. 46 of those are fallback drafts shown only when a station unit is missing (coverage says never today). Decide: remove, or fail the build when one is reached.
+4. 20 are code copies of wording the station already holds, with nothing keeping the two in sync.
+5. The birth chart screen's "Patterns" layer is empty (the fixed filler line was removed, owner ST3 A). A real per-chart line needs the combination-pattern detection.
+6. 45 explainer strings (the Codex, onboarding hints) and about 185 interface strings live in the screens by design; 20 explainer and about 90 resolver reading strings still carry dashes.
+

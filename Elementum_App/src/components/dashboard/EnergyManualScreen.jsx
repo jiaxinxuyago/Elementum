@@ -86,7 +86,7 @@ export default function EnergyManualScreen({ onBack, onOpenConsultant }) {
         <div style={{ height: 14 }} />
         <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.65, color: inkSoft, margin: '0 0 18px' }}>
           Your Manual is a living reading across the domains that matter most.
-          Choose where to focus — it updates on its own as your cycles turn.
+          Choose where to focus. It updates on its own as your cycles turn.
         </p>
         <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 10, letterSpacing: 2, textTransform: 'uppercase', color: bronzeDark, fontWeight: 500, marginBottom: 10 }}>
           Which domains matter most?
@@ -153,8 +153,8 @@ export default function EnergyManualScreen({ onBack, onOpenConsultant }) {
         })}
       </div>
 
-      <Section pig={pig} label="Natal — your base nature here">{natal}</Section>
-      {sig && <Section pig={pig} label="Dominant energy — how it shows up">{sig.text}</Section>}
+      <Section pig={pig} label="Natal: your base nature here">{natal}</Section>
+      {sig && <Section pig={pig} label="Dominant energy: how it shows up">{sig.text}</Section>}
       <Section pig={pig} label="Current chapter — now">{current}</Section>
 
       {isAdvisor && (

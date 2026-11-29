@@ -54,7 +54,7 @@ export default function GuidanceScreen({ onOpen }) {
         sidePad={18}
         eyebrow="Your Guidance"
         title="Paths Forward"
-        subtitle="Five ways to walk with your chart — from a daily question to a reading of your whole life."
+        subtitle="Five ways to walk with your chart, from a daily question to a reading of your whole life."
       />
 
       {/* Five practices — mono divider */}

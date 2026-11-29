@@ -91,8 +91,8 @@ export default function AIConsultantScreen({ onBack }) {
   const [consented, setConsented] = useState(readConsent);
   const [busy, setBusy] = useState(false);
   const opening = srActive
-    ? "I've read your chart, your Manual, and your Self-Report — I know where you actually are right now, not just what the chart says. Tell me what's on your mind."
-    : "I've read your chart and your Manual. I know what the chart says — tell me what's actually on your mind. (Add a Self-Report in Guidance and I'll tune to your life context too.)";
+    ? "I've read your chart, your Manual, and your Self-Report. I know where you actually are right now, not just what the chart says. Tell me what's on your mind."
+    : "I've read your chart and your Manual. I know what the chart says. Tell me what's actually on your mind. (Add a Self-Report in Guidance and I'll tune to your life context too.)";
 
   const [messages, setMessages] = useState(() => readStoredChat(user?.id));   // {role, text}
   const [streaming, setStreaming] = useState('');  // partial consultant text
@@ -166,7 +166,7 @@ export default function AIConsultantScreen({ onBack }) {
       const token = data?.session?.access_token;
       if (!token) {
         setStreaming('');
-        streamReply('The consultant reads from your account — sign in on the Profile tab first, then come back with your question.');
+        streamReply('The consultant reads from your account. Sign in on the Profile tab first, then come back with your question.');
         return;
       }
       const res = await fetch(`${LLM_URL}/chat`, {
@@ -185,7 +185,7 @@ export default function AIConsultantScreen({ onBack }) {
         setStreaming('');
         streamReply(err.error === 'advisor required'
           ? 'The full consultant opens with Advisor access.'
-          : (err.error || 'The consultant is momentarily unavailable — try again shortly.'));
+          : (err.error || 'The consultant is momentarily unavailable. Try again shortly.'));
         return;
       }
       // Parse the SSE stream: append text deltas as they arrive.
@@ -218,7 +218,7 @@ export default function AIConsultantScreen({ onBack }) {
       setStreaming('');
     } catch {
       setStreaming('');
-      streamReply('The consultant is momentarily unavailable — try again in a moment.');
+      streamReply('The consultant is momentarily unavailable. Try again in a moment.');
     } finally {
       setBusy(false);
     }
@@ -246,7 +246,7 @@ export default function AIConsultantScreen({ onBack }) {
           display: 'inline-flex', alignItems: 'center', gap: 5,
         }}>
           <Icon id="ico-chev-r" size={12} color={inkLight} />
-          {contextOpen ? 'Context loaded' : 'Context loaded — tap to view'}
+          {contextOpen ? 'Context loaded' : 'Context loaded, tap to view'}
         </button>
         {contextOpen && (
           <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkSoft, marginTop: 4, lineHeight: 1.5 }}>
@@ -267,8 +267,8 @@ export default function AIConsultantScreen({ onBack }) {
         <div style={{ flexShrink: 0, padding: '14px 20px 18px', borderTop: `1px solid ${paperHair}`, background: cream }}>
           <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, lineHeight: 1.55, color: inkSoft, margin: '0 0 10px' }}>
             The consultant reads your chart. When you send a message, <strong>your chart and
-            life context are sent to our AI provider (Anthropic)</strong> to compose the reply —
-            they are not used for training, and your conversation is never stored on our
+            life context are sent to our AI provider (Anthropic)</strong> to compose the reply.
+            They are not used for training, and your conversation is never stored on our
             servers. Details in <a href="/legal#privacy" target="_blank" rel="noopener" style={{ color: bronzeDark }}>the privacy policy</a>.
           </p>
           <button
@@ -280,7 +280,7 @@ export default function AIConsultantScreen({ onBack }) {
               fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14, fontWeight: 500, letterSpacing: 0.4,
             }}
           >
-            I understand — begin the conversation
+            I understand, begin the conversation
           </button>
         </div>
       ) : (

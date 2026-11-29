@@ -467,3 +467,5 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 - **PB-A2 A:** the Blueprint's locked rows stay locked, with the structure's plain meaning and a painting above them. Relayed to the design director.
 - **ST1 A:** every reader-facing line written inside screens is listed (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/SCREEN_TEXT_INVENTORY.md`), and the reading-type ones move into the station before the design pass.
 
+**Ruled 2026-11-29 · ST2 A, ST3 A, ST4 A.** The Self-Report, the Elemental Draw and the compatibility result moved into the station unchanged; the fixed "Patterns" line removed; dashes fixed in 53 interface strings. The resolver-held pieces go to Beta 1. Record: REA_16, the 2026-11-29 entry.
+

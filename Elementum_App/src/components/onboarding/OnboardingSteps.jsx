@@ -571,7 +571,7 @@ export function Step5_Location({ onBack, onContinue }) {
               if (suggestions.length > 0) setShowDropdown(true);
             }}
             onKeyDown={onKeyDown}
-            placeholder="Start typing a city — e.g. London"
+            placeholder="Start typing a city, e.g. London"
             autoComplete="off"
             autoCorrect="off"
             spellCheck={false}
@@ -749,7 +749,7 @@ export function Step5_Location({ onBack, onContinue }) {
           >
             {picked
               ? 'Clock time drifts from the sun by up to sixteen minutes. We’ll use your city’s true longitude to place your chart precisely.'
-              : 'If we don’t recognise the city, we’ll use the traditional Beijing solar time — you can update your location in Profile later.'}
+              : 'If we don’t recognise the city, we’ll use the traditional Beijing solar time. You can update your location in Profile later.'}
           </p>
         </div>
       </div>
@@ -914,7 +914,7 @@ export function Step6A_EnergyCurrent({ onBack, onContinue }) {
             textAlign: 'center',
           }}
         >
-          Either choice is structural only — we use it
+          Either choice is structural only. We use it
           <br />
           to read 大运, not to name you.
         </div>

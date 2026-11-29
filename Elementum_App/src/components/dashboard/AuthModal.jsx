@@ -69,7 +69,7 @@ export default function AuthModal({ open, onClose, onSuccess, purchase = false, 
     setErr(null); setBusy(true);
     const { error } = await resendConfirmation(email.trim());
     setBusy(false);
-    if (error) setErr(error.message); else setNote('Sent again. It can take a minute; check spam too.');
+    if (error) setErr(error.message); else setNote('Sent again. It can take a minute. Check spam too.');
   };
 
   const sendReset = async (e) => {
@@ -99,8 +99,8 @@ export default function AuthModal({ open, onClose, onSuccess, purchase = false, 
       : view === 'resetSent'
         ? `If ${email.trim() || 'that email'} has an account, a reset link is on its way. Open it on this device to set a new password.`
         : purchase
-          ? 'Your Founding Pass is tied to this account — so it’s yours forever, restorable on any device. Birth data stays on this device.'
-          : 'Your birth data stays on this device — an account just keeps your unlocks and lets you restore them on any device.';
+          ? 'Your Founding Pass is tied to this account, so it’s yours forever, restorable on any device. Birth data stays on this device.'
+          : 'Your birth data stays on this device. An account just keeps your unlocks and lets you restore them on any device.';
   const linkBtn = { display: 'block', margin: '14px auto 0', background: 'transparent', border: 'none', color: inkLight, fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, cursor: 'pointer' };
   const mainBtn = { width: '100%', padding: '13px 0', borderRadius: 999, border: 'none', background: bronzeDark, color: '#F8F6F0', fontFamily: 'Cinzel, serif', fontSize: 11, letterSpacing: 2, textTransform: 'uppercase', cursor: busy ? 'default' : 'pointer', opacity: busy ? 0.7 : 1 };
   const errLine = err && <div style={{ color: '#B0452F', fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12.5, margin: '2px 2px 10px' }}>{err}</div>;

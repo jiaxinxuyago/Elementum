@@ -124,7 +124,7 @@ function MonthPageLegacy({ onBack }) {
           <div style={{
             fontFamily: "'EB Garamond', Georgia, serif",
             fontSize: 13, color: inkLight, padding: '4px 0',
-          }}>No standout dates this month — read by week instead.</div>
+          }}>No standout dates this month. Read by week instead.</div>
         )}
       </PanelCard>
 
@@ -183,14 +183,14 @@ function useKeyDates(year, monthIdx, chart) {
         const r = high[0];
         out.push({
           label: `${MONTHS[monthIdx].slice(0,3)} ${r.start}${r.end !== r.start ? `–${r.end}` : ''}`,
-          note: 'Favorable — launch & commit',
+          note: 'Favorable: launch & commit',
         });
       }
       if (low.length) {
         const r = low[0];
         out.push({
           label: `${MONTHS[monthIdx].slice(0,3)} ${r.start}${r.end !== r.start ? `–${r.end}` : ''}`,
-          note: 'Caution — defer decisions',
+          note: 'Caution: defer decisions',
         });
       }
       return out;

@@ -138,7 +138,7 @@ export default function ProfileScreen() {
         )}
         {locationNotConfirmed && (
           <Notice
-            text="Location not confirmed — using standard solar time."
+            text="Location not confirmed. Using standard solar time."
             cta="Update →"
             onClick={goHash('step5')}
           />
@@ -219,9 +219,9 @@ export default function ProfileScreen() {
             fontFamily: "'EB Garamond', Georgia, serif", fontSize: 12,
             color: inkLight, padding: '8px 0 2px', lineHeight: 1.45,
           }}>
-            {pushMsg === 'denied' && 'Notifications are blocked for this site — allow them in your browser settings, then try again.'}
+            {pushMsg === 'denied' && 'Notifications are blocked for this site. Allow them in your browser settings, then try again.'}
             {pushMsg === 'unsupported' && 'This browser can’t receive notifications. On iPhone: add Elementum to your Home Screen first, then enable here.'}
-            {pushMsg === 'error' && 'Couldn’t enable notifications just now — please try again.'}
+            {pushMsg === 'error' && 'Couldn’t enable notifications just now. Please try again.'}
           </div>
         )}
         {/* Row 2 — Current plan + tier pill */}

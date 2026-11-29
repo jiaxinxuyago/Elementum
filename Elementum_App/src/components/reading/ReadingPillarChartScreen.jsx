@@ -12,10 +12,6 @@ import { buildPillars } from './pillars.js';
 import { resolvePositions } from './positionsResolve.js';
 import { useReading } from './useReading.js';
 
-// Templated filler — real combination-pattern detection lands later; the
-// conclusion never surfaces 合/冲 vocabulary (charter rule).
-const PATTERNS_FILLER = 'One quiet alliance runs through your branches — forces that look opposed conspiring toward the same end.';
-
 export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpenChapters }) {
   const { chart, ec, hourUnknown } = useReading();
   if (!ec || !chart) return null;
@@ -31,7 +27,6 @@ export default function ReadingPillarChartScreen({ onBack, onDiscoverHour, onOpe
         pillars={pillars}
         energies={ec.energies}
         positions={positions}
-        patterns={PATTERNS_FILLER}
         hourUnknown={hourUnknown}
         onBack={onBack}
         onDiscoverHour={onDiscoverHour}

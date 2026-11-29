@@ -255,7 +255,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   const doShare = async (platform) => {
     flashCard('Rendering your card…');
     const r = await shareCard(cardRef.current, { filename: 'elementum-identity.png', title: 'Elementum', text: 'My identity on Elementum', pixelRatio: SC_LIVE ? 1080 / 306 : undefined });
-    flashCard(r === 'shared' ? `Shared — finish in ${platform}` : r === 'downloaded' ? 'Image saved — post it anywhere' : r === 'cancelled' ? null : 'Could not share');
+    flashCard(r === 'shared' ? `Shared. Finish in ${platform}` : r === 'downloaded' ? 'Image saved — post it anywhere' : r === 'cancelled' ? null : 'Could not share');
   };
   const doSave = async () => {
     const ok = await downloadCardPng(cardRef.current, 'elementum-identity.png', SC_LIVE ? { pixelRatio: 1080 / 306 } : undefined);
@@ -637,14 +637,14 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
 
   // the wheel with its arrows (THE MERGE), shared by the merged beats and the V5 album
   const mergedWheel = merged ? (
-                      <div className={`wheel mg-wheel${wheelView === 'do' ? ' mg-do' : ''}`} ref={wheelRef} aria-label="Dominance wheel — tap any energy to open its sheet">
+                      <div className={`wheel mg-wheel${wheelView === 'do' ? ' mg-do' : ''}`} ref={wheelRef} aria-label="Dominance wheel: tap any energy to open its sheet">
                         <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={() => goScreen('run')} />
                         <WheelArrows m={m} g={merged} />
                     {m.els.map((r) => (
                       <button key={r.el} data-el={r.el}
                         className={`node n-${r.el}${r.isCore ? ' is-core' : ''}`}
                         style={{ width: r.size, height: r.size, left: r.seat.left, top: r.seat.top }}
-                        aria-label={`${r.name}, ${r.presence} percent — ${r.isCore ? 'your core' : r.role}; its relation with your core`}
+                        aria-label={`${r.name}, ${r.presence} percent, ${r.isCore ? 'your core' : r.role}, and its relation with your core`}
                         onClick={() => setSheetEl(r.el)}>
                         <Use id={`el-${r.el}`} className="elmark" />
                         <span className="pc">{r.presence}%</span>
@@ -749,7 +749,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               </div>
               <span className="rvl-inscr" aria-label="Your sign and birth cast">{m.stemLit} · {m.cast.replace(/^CAST FROM /, '')}</span>
               </>)}
-              <button className="rvl-swipe" aria-label="Continue to your energies — swipe up or tap"><Use id="ico-chev-r" /><span>Swipe up</span></button>
+              <button className="rvl-swipe" aria-label="Continue to your energies: swipe up or tap"><Use id="ico-chev-r" /><span>Swipe up</span></button>
             </div>
           )}
 
@@ -868,13 +868,13 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                       </span>
                     </div>
                   )}
-                  <div className="wheel" ref={wheelRef} aria-label="Dominance wheel — tap any energy to open its reading">
-                    <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="The Day Master seal — open your identity card" onClick={() => setShowShare(true)} />
+                  <div className="wheel" ref={wheelRef} aria-label="Dominance wheel: tap any energy to open its reading">
+                    <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="The Day Master seal: open your identity card" onClick={() => setShowShare(true)} />
                     {m.els.map((r) => (
                       <button key={r.el} data-el={r.el}
                         className={`node n-${r.el}${r.isCore ? ' is-core' : ''}`}
                         style={{ width: r.size, height: r.size, left: r.seat.left, top: r.seat.top }}
-                        aria-label={`${r.name}, ${r.presence} percent — ${r.isCore ? 'your core' : r.role}; its relation with your core`}
+                        aria-label={`${r.name}, ${r.presence} percent, ${r.isCore ? 'your core' : r.role}, and its relation with your core`}
                         onClick={() => setDotOpen(r.el)}>
                         <Use id={`el-${r.el}`} className="elmark" />
                         <span className="pc">{r.presence}%</span>
@@ -1588,7 +1588,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       {dot && (
         <div className="wordpop open" role="presentation">
           <div className="wp-scrim" onClick={() => setDotOpen(null)} />
-          <div className={`wp-sheet wp-dotcard wp-cover ${dot.tint}`} role="dialog" aria-label={`${dot.r.name} — its reading and its relation with your core`}>
+          <div className={`wp-sheet wp-dotcard wp-cover ${dot.tint}`} role="dialog" aria-label={`${dot.r.name}: its reading and its relation with your core`}>
             <button className="wp-x wp-coverx" aria-label="Close" onClick={() => setDotOpen(null)}><Use id="ico-close" /></button>
             <div className="wp-inner">
               {/* THE CTA IS THE THUMBNAIL (owner 2026-09-04): the cover = one

@@ -36,10 +36,10 @@ const HOURS = [
 // 3 rounds of resonance prompts; each option carries tags that score HOURS.
 const ROUNDS = [
   { q: 'When does your energy naturally rise?', opts: [
-    { t: 'Before the world wakes — in stillness', tags: ['night', 'predawn', 'still'] },
-    { t: 'As the day begins — fresh and climbing', tags: ['dawn', 'morning', 'fresh'] },
-    { t: 'At the height of day — full and bright', tags: ['midday', 'radiant', 'outward'] },
-    { t: 'As things wind down — in the quiet after', tags: ['dusk', 'evening', 'still'] },
+    { t: 'Before the world wakes, in stillness', tags: ['night', 'predawn', 'still'] },
+    { t: 'As the day begins, fresh and climbing', tags: ['dawn', 'morning', 'fresh'] },
+    { t: 'At the height of day, full and bright', tags: ['midday', 'radiant', 'outward'] },
+    { t: 'As things wind down, in the quiet after', tags: ['dusk', 'evening', 'still'] },
   ] },
   { q: 'How do you meet a new situation?', opts: [
     { t: 'I watch and read it first', tags: ['perceptive', 'strategic', 'guarded'] },
@@ -134,7 +134,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
   // ── result ──
   const top = result.top;
   const confNote = {
-    high: 'A clear resonance — your hour reads with confidence.',
+    high: 'A clear resonance. Your hour reads with confidence.',
     moderate: 'A strong resonance, with a close second. Your hour stem will carry a ~ until confirmed.',
     approximate: 'Two periods resonate nearly equally. We’ll use the closest, marked ~ as approximate.',
   }[result.confidence];
