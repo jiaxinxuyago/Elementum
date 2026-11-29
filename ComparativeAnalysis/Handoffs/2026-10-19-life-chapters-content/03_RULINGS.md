@@ -143,3 +143,10 @@ All rows were ruled as recommended:
 5. **The 5 November P0 sweep** (fate, fated, destiny, lucky, fortune, verdict, "expect" as a forecast) over `depthChaptersEnergy.js` and the station: no hits. Every "expect" is other people's expectation or a past fact ("faster than you expected"), not a forecast. `positions.js` was left to Domains.
 6. **Records:** PM_02 LC-1, PM_04 §3 (LC-N1 to LC-N6, LC-M1R) and §4 (the MINOR adoption), and the other-pages line no longer lists Life Chapters M2–M9.
 
+## Open rulings put to the owner (2026-11-29, the coordinator's request)
+
+Page: https://claude.ai/artifact/W7bquTC5UEmboefxFd3sdF.
+
+- **The rows put to the owner:** N3, N1, POL (N2, N4 and N6), N5, P1 and M1R. They cover PM_04 LC-N1 to LC-N6, LC-M1R and LC-P1.
+- **The 7-day default is not applied.** It would have taken the old option A on the MAJOR rows. The new options instead defer the polish findings to the language pass (H1 A).
+- **Note to the coordinator:** `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/FROM_LIFE_CHAPTERS.md`.
