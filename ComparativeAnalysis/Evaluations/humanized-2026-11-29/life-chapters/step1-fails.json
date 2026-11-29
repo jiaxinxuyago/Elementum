@@ -1,0 +1,221 @@
+{
+ "domain": [
+  [
+   "ENERGY action · chapter_domain.Social.grow",
+   "no-subject opener",
+   "With friends, this chapter favours saying yes to the invitation over staying in, and the people you meet in passing open doors you could not reach alone."
+  ],
+  [
+   "ENERGY action · chapter_domain.Social.release",
+   "no-subject opener",
+   "With friends, this chapter favours a few close people over a wide circle, and you keep the ones who ask nothing of your money."
+  ],
+  [
+   "ENERGY body · chapter_domain.Social.grow",
+   "no-subject opener",
+   "With friends, this chapter favours peers who challenge you over people who admire you, and you gain nerve from every friendly contest."
+  ],
+  [
+   "ENERGY body · chapter_domain.Social.release",
+   "no-subject opener",
+   "With friends, this chapter favours a shared meal over a friendly contest, and what you give up in winning comes back as company."
+  ],
+  [
+   "ENERGY expression · chapter_domain.Social.grow",
+   "no-subject opener",
+   "With friends, this chapter favours a lively table over a quiet evening in, and you become the one who gets everyone talking."
+  ],
+  [
+   "ENERGY expression · chapter_domain.Social.release",
+   "no-subject opener",
+   "With friends, this chapter favours a long walk with one person over a big night with many, but you are trusted more when you share less."
+  ],
+  [
+   "ENERGY mind · chapter_domain.Family.grow",
+   "reads-as",
+   "At home, this chapter favours a quiet household over a busy one, and what you find there is the ease of being looked after."
+  ],
+  [
+   "ENERGY mind · chapter_domain.Social.grow",
+   "no-subject opener, reader not the subject",
+   "With friends, this chapter favours a long talk with someone wise over a noisy night, and the few people you lean on are the ones who see you clearly."
+  ],
+  [
+   "ENERGY mind · chapter_domain.Social.release",
+   "no-subject opener",
+   "With friends, this chapter favours making plans over mulling them over, and you are the one who books the table and turns up first."
+  ],
+  [
+   "ENERGY order · chapter_domain.Family.grow",
+   "reads-as",
+   "At home, this chapter favours set routines over loose ones, and what you decide becomes the way the household runs."
+  ],
+  [
+   "ENERGY order · chapter_domain.Social.grow",
+   "no-subject opener",
+   "With friends, this chapter favours people who turn up on time over people who keep you amused, and you gain standing in groups that have a purpose."
+  ],
+  [
+   "ENERGY order · chapter_domain.Social.release",
+   "no-subject opener",
+   "With friends, this chapter favours easy company over clubs with duties, and you recover from a demanding week among people who expect nothing formal of you."
+  ]
+ ],
+ "manual": [
+  [
+   "ENERGY action · chapter_manual.grow",
+   "short",
+   "This chapter rewards reaching. You gain most from the offers you take up and put to use straight away."
+  ]
+ ],
+ "chapter": [
+  [
+   "ENERGY body · chapter.year.grow.now",
+   "reads-as",
+   "Your Early Chapter carries {el}, your own energy, and your chart is the stronger for it. Since your first years children your age have pulled you into their games, where you learned to hold your own. You speak up for yourself in a crowd, and a friend who disagrees still stays a friend."
+  ]
+ ],
+ "decade": [
+  [
+   "ENERGY body · decade.grow.late.coming.b",
+   "system word",
+   "This decade brings {el} through old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece."
+  ],
+  [
+   "ENERGY order · decade.grow.lived.a",
+   "system word",
+   "These years brought {el} and a role with a title, a place in a structure that gave your days a shape. You kept your word to the people above you, and they noticed."
+  ]
+ ],
+ "year": [
+  [
+   "ENERGY order · year.grow",
+   "system word",
+   "{el} brings Order for a whole year, structure your chart welcomes. You take on a role with clear edges, the kind where others know what to bring you."
+  ],
+  [
+   "ENERGY order · year.need",
+   "system word",
+   "{el} brings Order for a whole year, a structure your chart runs short of. Your strength takes shape inside a clear role and fair rules, as people learn they can count on your word."
+  ]
+ ],
+ "landing": [
+  [
+   "TEMPLATED tpl_almanac · land.year.clash.hour",
+   "reader not the subject",
+   "Someone among the people after you changes course sharply this year, a move or a new direction, and staying close costs you effort."
+  ],
+  [
+   "TEMPLATED tpl_almanac · land.year.harm.day",
+   "reader not the subject",
+   "A small resentment grows at home this year without a word said, and the quiet costs you ease in the place you rest."
+  ],
+  [
+   "TEMPLATED tpl_almanac · land.year.harm.year",
+   "reader not the subject",
+   "A quiet coolness settles this year between you and an older relative, and each visit costs you an effort."
+  ]
+ ],
+ "ground": [
+  [
+   "TEMPLATED tpl_chapters · ground.drains.grow",
+   "no-subject opener",
+   "Under it runs {g}, which draws the {e} off, and you keep a thinner share of the gift."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.drains.grow.lived",
+   "no-subject opener",
+   "Under it ran {g}, which drew part of the {e} away, but you made good use of the share that stayed."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.drains.release",
+   "no-subject opener",
+   "Under it runs {g}, drawing the {e} away, and the share you carry lightens as it drains."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.drains.release.lived",
+   "no-subject opener, reader not the subject",
+   "Under it ran {g}, which slowly drew the {e} away, and year by year you carried less of it."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.feeds.grow",
+   "no-subject opener",
+   "Under it runs {g}, which feeds the {e} from below, and the supply you draw on keeps coming."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.feeds.grow.lived",
+   "no-subject opener",
+   "Under it ran {g}, feeding the {e} through those years, and what you drew on never ran short."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.feeds.release",
+   "no-subject opener",
+   "Under it runs {g}, which keeps feeding the {e}, and whatever you set down comes back."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.feeds.release.lived",
+   "no-subject opener",
+   "Under it ran {g}, which kept feeding the {e}, but you learned to set it down as fast as it returned."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.matches.grow",
+   "no-subject opener, system word, reader not the subject",
+   "Under it runs more {g}, the same energy at the root, and the gift reaches you whole."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.matches.grow.lived",
+   "no-subject opener",
+   "Under it ran {g} too, doubling the gift, and you had all of it to use."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.matches.release",
+   "no-subject opener, system word",
+   "Under it runs {g} as well, the same pull at the root, and you find no softer layer beneath it."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.matches.release.lived",
+   "no-subject opener",
+   "Under it ran {g} of the same kind, one pull from top to bottom, but you learned its shape by heart."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.presses.grow",
+   "no-subject opener",
+   "Under it runs {g}, which the {e} spends force holding down, and what you receive comes a little lighter."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.presses.grow.lived",
+   "no-subject opener",
+   "Under it ran {g}, held down by the {e}, and the gift you had came with work attached."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.presses.release",
+   "no-subject opener, reader not the subject",
+   "Under it runs {g}, kept down at a cost to the {e}, and what lands on you is lighter."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.presses.release.lived",
+   "no-subject opener",
+   "Under it ran {g}, kept down by the {e} at the price of its force, and you met less of it."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.resists.grow",
+   "no-subject opener",
+   "Under it runs {g}, which pushes back against the {e} at every step, and each share you get is worked for."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.resists.grow.lived",
+   "no-subject opener",
+   "Under it ran {g}, pushing back on the {e} at every turn, but you worked for what it gave and kept it."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.resists.release",
+   "no-subject opener",
+   "Under it runs {g}, checking the {e} as it goes, and what you meet from it loses some of its grip."
+  ],
+  [
+   "TEMPLATED tpl_chapters · ground.resists.release.lived",
+   "no-subject opener",
+   "Under it ran {g}, still pushing back at the {e}, and what you faced lost force while the two fought."
+  ]
+ ]
+}
