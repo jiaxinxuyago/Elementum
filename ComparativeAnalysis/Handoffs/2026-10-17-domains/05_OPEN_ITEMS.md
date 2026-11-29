@@ -95,6 +95,21 @@ On reading, the lines it still flags pass. The net does not count an imperative 
 
 **Reader-visible changes since the Gate 1 note**, for the design director's recapture: the three teasers (item 9); the 248 audit fixes (seat readings, domain beats, Blueprint state notes, season readings, rescue and bond lines, the no-hour label "gates", the Social note "your social life"); the depth station's apostrophes. No layout changed.
 
+## The sixteen AU rulings (owner AU-1 to AU-16 A, 2026-11-29): where they stand
+
+The owner's two answers on timing differ (all sixteen now in this session; AU-PLAN A in the coordinator session: AU-1, AU-3, AU-4, AU-10 now, the other twelve for Beta 1). Until the owner settles it, the coordinator's interim rule holds: land what both answers agree on.
+
+| Ruling | State | Where |
+|---|---|---|
+| AU-1 band | **Live** (0f66bfd) | `pairings.js` ruleStrength |
+| AU-3, AU-4 | **Live on every surface** (8e1355a): 198 units, 150 seat fields, 34 Domains units, 14 new bond versions; enforced in npm run check (`qa-domains-gate.mjs --au=3,4`, `qa-seat-gate.mjs --au34`) | station `__ore.retired_2026-11-29_au` |
+| AU-10 gap row | **Live** (1344914) | `depthResolve.js` |
+| AU-5, AU-8, AU-11, AU-14, AU-16, AU-7 engine | **Live** before the timing question arose (1344914, 419682b, 304c90a); the coordinator was told, and any the owner names can be reverted | |
+| AU-2, AU-6, AU-7 notes, AU-9, AU-12, AU-13 versions, the rest of AU-5 | **Drafted and gated, not landed.** One command lands them: `python3 ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/land.py`, then add `--au` to the Domains gate and drop `--au34` from the seat gate in npm run check | drafts `out-*.json`, worklists `w-*.json`, brief `BRIEF.md`, open questions `FOLLOWUPS.md`, all in that folder |
+| AU-15 | Kept as is (the ruling) | |
+
+With every draft laid over the station, the Domains gate (all AU rules) shows 2 problems, both AU-9 (one "first home" too many across Year Family beats; one "than you went in" in a TG_PATTERN line), and the seat gate passes all 650 units. `FOLLOWUPS.md` lists what the writers found outside their lists, the engine-only findings and the lines worth a second look.
+
 ## After Beta 1
 
 Nothing here needs this session. Every item above has its record in the repository, so this session can be closed after this note.
