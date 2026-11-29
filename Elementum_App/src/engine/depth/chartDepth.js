@@ -110,7 +110,7 @@ export function structureOf(chart, { hourUnknown = false, strength = null, luck 
   const gods = v2?.rescueGods || RESCUE_GODS[rescue];
   const rescueDecades = rescue ? luck.filter((l) => gods?.includes(l.stemTenGod?.zh)).map((l) => ({ god: l.stemTenGod.zh, startAge: l.startAge, startYear: l.startYear, endYear: l.endYear })) : [];
   const [zh, en] = STRUCTURE_NAME[key] || [key, key];
-  return { key, zh, en, rule, why, status, breaker, rescue, rescueDecades, ...(v2 ? { breakerId: v2.breakerId, source: v2.source } : {}) };
+  return { key, zh, en, rule, why, status, breaker, rescue, rescueDecades, ...(v2 ? { breakerId: v2.breakerId, source: v2.source, path: v2.path } : {}) };
 }
 
 /**
@@ -126,54 +126,55 @@ export function stateV2(key, chart, { hourUnknown = false, strength = null } = {
   const strong = /strong/.test(strength || ''); const weak = /weak/.test(strength || '');
   const dm = chart.pillars.day.stem; const mb = chart.pillars.month.branch;
   const OUT = ['食神', '伤官']; const SEAL = ['正印', '偏印']; const WEALTH = ['正财', '偏财']; const OFF = ['七杀', '正官']; const PEER = ['比肩', '劫财'];
-  const r = (status, breakerId, rescue = null, rescueGods = null, source = '') => ({ status, breakerId, breaker: breakerId, rescue, rescueGods, source });
+  // path (AU-7 A, owner 2026-11-29): which classical route reached a formed state, so its note can be keyed by the route
+  const r = (status, breakerId, rescue = null, rescueGods = null, source = '', path = null) => ({ status, breakerId, breaker: breakerId, rescue, rescueGods, source, path });
   const soften = (x, gods) => (x.status === 'broken' && !shows(...gods) ? { ...x, status: 'strained' } : x);
   switch (key) {
     case '正官':
-      if (has('伤官')) return has(...SEAL) ? r('formed', 'cured', null, null, '官逢伤而透印以解之') : soften(r('broken', 'virtuoso', 'seal', SEAL, '官逢伤克'), ['伤官']);
-      if (has('七杀')) return has('食神') || (weak && has(...SEAL)) ? r('formed', 'cured', null, null, '杂煞而制煞以清之 / 官杀化印') : r('strained', 'mixed', weak ? 'seal' : 'output', weak ? SEAL : ['食神'], '官杀混杂');
+      if (has('伤官')) return has(...SEAL) ? r('formed', 'cured', null, null, '官逢伤而透印以解之', 'seal') : soften(r('broken', 'virtuoso', 'seal', SEAL, '官逢伤克'), ['伤官']);
+      if (has('七杀')) return has('食神') || (weak && has(...SEAL)) ? r('formed', 'cured', null, null, '杂煞而制煞以清之 / 官杀化印', has('食神') ? 'output' : 'seal') : r('strained', 'mixed', weak ? 'seal' : 'output', weak ? SEAL : ['食神'], '官杀混杂');
       if (weak && !has(...SEAL)) return r('strained', 'heavy', 'seal', SEAL, '官重身轻，用印');
       return r('formed', 'none', null, null, '官逢财印');
     case '七杀':
-      if (has('正官')) return has(...OUT) || (weak && has(...SEAL)) ? r('formed', 'cured', null, null, '去官留杀 (伤官) / 食神制杀 / 官杀化印') : r('strained', 'mixed', weak ? 'seal' : 'output', weak ? SEAL : OUT, '官杀混杂');
+      if (has('正官')) return has(...OUT) || (weak && has(...SEAL)) ? r('formed', 'cured', null, null, '去官留杀 (伤官) / 食神制杀 / 官杀化印', has(...OUT) ? 'output' : 'seal') : r('strained', 'mixed', weak ? 'seal' : 'output', weak ? SEAL : OUT, '官杀混杂');
       if (!has(...OUT) && !has(...SEAL)) return has(...WEALTH) ? soften(r('broken', 'money', weak ? 'seal' : 'output', weak ? SEAL : ['食神'], '七杀逢财无制'), WEALTH)
         : weak ? r('broken', 'unchecked', 'seal', SEAL, '杀重身轻，无制无化') : r('strained', 'unchecked', 'output', ['食神'], '七杀无制');
       if (weak && !has(...SEAL)) return r('strained', 'heavy', 'seal', SEAL, '杀重身轻，以印化杀');
       if (has('食神') && has('偏印') && !has(...WEALTH)) return r('strained', 'alchemist', 'wealth', WEALTH, '七杀用食制，不要透印');
-      return r('formed', 'none', null, null, '七杀逢制 / 杀印相生');
+      return r('formed', 'none', null, null, '七杀逢制 / 杀印相生', has(...OUT) ? 'output' : 'seal');
     case '正财': case '偏财':
-      if (weak) return has(...SEAL) || has(...PEER) ? r('formed', 'cured', null, null, '财格佩印 / 比劫帮身') : r('strained', 'heavywealth', 'seal', SEAL, '财多身弱');
-      if (has(...PEER)) return has(...OFF) || has(...OUT) ? r('formed', 'cured', null, null, '财逢劫而透食以化之，生官以制之') : soften(r(strong ? 'broken' : 'strained', 'peers', 'officer', OFF, '财轻比重'), PEER);
-      if (has('七杀')) return has(...OUT) ? r('formed', 'cured', null, null, '财逢杀而食神制杀以生财 / 伤官驾杀') : r('strained', 'general', 'output', OUT, '财透七杀');
-      return r('formed', 'none', null, null, '财旺生官 / 财逢食生而身强');
+      if (weak) return has(...SEAL) || has(...PEER) ? r('formed', 'cured', null, null, '财格佩印 / 比劫帮身', has(...SEAL) ? 'seal' : 'peers') : r('strained', 'heavywealth', 'seal', SEAL, '财多身弱');
+      if (has(...PEER)) return has(...OFF) || has(...OUT) ? r('formed', 'cured', null, null, '财逢劫而透食以化之，生官以制之', 'guarded') : soften(r(strong ? 'broken' : 'strained', 'peers', 'officer', OFF, '财轻比重'), PEER);
+      if (has('七杀')) return has(...OUT) ? r('formed', 'cured', null, null, '财逢杀而食神制杀以生财 / 伤官驾杀', 'output') : r('strained', 'general', 'output', OUT, '财透七杀');
+      return r('formed', 'none', null, null, '财旺生官 / 财逢食生而身强', has(...OFF) ? 'officer' : has(...OUT) ? 'output' : null);
     case '正印': case '偏印':
       if (strong && !has(...WEALTH) && !has(...OUT)) return r('strained', 'excess', 'wealth', WEALTH, '印重身强，透财以抑太过');
-      if (!strong && has(...WEALTH)) return has(...PEER) || has(...OFF) ? r('formed', 'cured', null, null, '印逢财而劫财以解之 / 官以化财') : soften(r('strained', 'money', 'officer', OFF, '印轻逢财'), WEALTH);
+      if (!strong && has(...WEALTH)) return has(...PEER) || has(...OFF) ? r('formed', 'cured', null, null, '印逢财而劫财以解之 / 官以化财', has(...PEER) ? 'peers' : 'officer') : soften(r('strained', 'money', 'officer', OFF, '印轻逢财'), WEALTH);
       if (key === '偏印' && has('食神') && !has(...WEALTH) && !weak) return r('strained', 'starved', 'wealth', WEALTH, '枭神夺食');
-      return r('formed', 'none', null, null, '印轻逢杀 / 官印双全 / 身强透食');
+      return r('formed', 'none', null, null, '印轻逢杀 / 官印双全 / 身强透食', strong ? 'drained' : has(...OFF) ? 'officer' : null);
     case '食神':
-      if (has('偏印') && !has(...WEALTH)) return has('七杀') ? r('formed', 'cured', null, null, '食逢枭而就杀以成格') : weak ? r('formed', 'none', null, null, '身弱，枭印护身') : soften(r('broken', 'alchemist', 'wealth', WEALTH, '食神逢枭'), ['偏印']);
+      if (has('偏印') && !has(...WEALTH)) return has('七杀') ? r('formed', 'cured', null, null, '食逢枭而就杀以成格') : weak ? r('formed', 'none', null, null, '身弱，枭印护身', 'shielded') : soften(r('broken', 'alchemist', 'wealth', WEALTH, '食神逢枭'), ['偏印']);
       if (weak && !has(...SEAL) && !has(...PEER)) return r('strained', 'drained', 'seal', SEAL, '食神泄身太过');
-      return r('formed', 'none', null, null, '食神生财 / 食带煞而无财');
+      return r('formed', 'none', null, null, '食神生财 / 食带煞而无财', has(...WEALTH) ? 'wealth' : has('七杀') ? 'general' : null);
     case '伤官': {
       if (has('正官')) {
         const jinshui = /[庚辛]/.test(dm) && /[亥子丑]/.test(mb); const shuimu = /[壬癸]/.test(dm) && /[寅卯辰]/.test(mb);
-        if (jinshui) return r('formed', 'cured', null, null, '金水伤官要见官');
-        if ((shuimu && has(...WEALTH)) || has(...SEAL)) return r('formed', 'cured', null, null, shuimu ? '水木伤官，财官两见' : '伤官佩印');
+        if (jinshui) return r('formed', 'cured', null, null, '金水伤官要见官', 'jinshui');
+        if ((shuimu && has(...WEALTH)) || has(...SEAL)) return r('formed', 'cured', null, null, shuimu ? '水木伤官，财官两见' : '伤官佩印', shuimu && has(...WEALTH) ? 'shuimu' : 'seal');
         return soften(r('broken', 'magistrate', 'seal', SEAL, '伤官见官'), ['正官']);
       }
       if (strong && has(...SEAL) && !has(...WEALTH)) return r('strained', 'excess', 'wealth', WEALTH, '佩印而伤轻身旺');
       if (weak && !has(...SEAL) && !has(...PEER)) return r('strained', 'drained', 'seal', SEAL, '伤官泄身太过');
-      return r('formed', 'none', null, null, '伤官生财 / 伤官佩印');
+      return r('formed', 'none', null, null, '伤官生财 / 伤官佩印', has(...WEALTH) ? 'wealth' : has(...SEAL) ? 'seal' : null);
     }
     case '建禄': case '月劫': // 子平真诠 论建禄月劫: the self structures take their use from what shows on a stem (透官 / 透财 / 透煞)
-      if (shows('正官')) return r('formed', 'none', null, null, '透官而逢财印');
-      if (shows('七杀')) return has(...OUT) ? r('formed', 'none', null, null, '透煞而遇制') : r('strained', 'unchecked', 'output', ['食神'], '透煞而无制');
-      if (has(...WEALTH) || has(...OUT) || has(...OFF)) return r('formed', 'none', null, null, '透财而逢食伤 / 官杀在支');
+      if (shows('正官')) return r('formed', 'none', null, null, '透官而逢财印', 'officer');
+      if (shows('七杀')) return has(...OUT) ? r('formed', 'none', null, null, '透煞而遇制', 'general') : r('strained', 'unchecked', 'output', ['食神'], '透煞而无制');
+      if (has(...WEALTH) || has(...OUT) || has(...OFF)) return r('formed', 'none', null, null, '透财而逢食伤 / 官杀在支', has(...WEALTH) ? 'wealth' : 'branch');
       return r('strained', 'idle', 'officer', OFF, '无财官');
     case '月刃':
-      if (has(...OFF)) return r('formed', 'none', null, null, '阳刃用官杀');
-      if (has(...WEALTH) && has(...OUT)) return r('formed', 'none', null, null, '阳刃用财，食伤生财');
+      if (has(...OFF)) return r('formed', 'none', null, null, '阳刃用官杀', 'officer');
+      if (has(...WEALTH) && has(...OUT)) return r('formed', 'none', null, null, '阳刃用财，食伤生财', 'wealth');
       return r('strained', 'idle', 'officer', OFF, '刃无官杀');
     default:
       return r('formed', 'none');

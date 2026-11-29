@@ -223,7 +223,9 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const statusText2 = v2 ? (s.status === 'formed' ? (bId === 'cured' ? 'Something in your chart pulls against it, and something else in your chart answers it, and you can lean on it.' : 'Nothing in your chart pulls against it, and you can lean on it without a second thought.')
     : `It ${s.status === 'broken' ? 'is broken by' : 'holds, and feels the pull of'} ${BREAKER_V2[bId] || bId}, and you feel it most in the years that feed it.`) : statusText;
   const byStructure = `STRUCTURE ${STRUCT_ID[s.key]} · status.${s.status}.${bId}`;
-  const statusKey = UNITS[byStructure] || v2 ? byStructure : `STRUCTURE ${fam} · status.${s.status}.${bId}`;
+  // AU-7 A (owner 2026-11-29): a formed note keyed by the classical path that formed it, when that note is written
+  const byPath = v2 && s.path ? `${byStructure}.${s.path}` : null;
+  const statusKey = byPath && UNITS[byPath] ? byPath : UNITS[byStructure] || v2 ? byStructure : `STRUCTURE ${fam} · status.${s.status}.${bId}`;
   const statusUnit = fill(statusKey, { breakers: breakers.join(' and the '), stand: pl(breakers.length, 'stands', 'stand'), gods: P }, statusText2);
   const rel = (l) => (l === cur ? 'now' : cur && l.startYear === (luck[luck.indexOf(cur) + 1] || {}).startYear ? 'next' : l.endAge < age ? 'already lived' : 'later');
   const rescueDecs = s.rescueDecades.map((r) => luck.find((l) => l.startYear === r.startYear)).filter((l) => l && l.startAge <= DEC_MAX);

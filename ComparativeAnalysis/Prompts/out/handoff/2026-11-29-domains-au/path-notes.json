@@ -1,0 +1,296 @@
+[
+ {
+  "key": "STRUCTURE jianlu_ge · status.formed.none.branch",
+  "fallback": "STRUCTURE jianlu_ge · status.formed.none",
+  "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+  "source": "透财而逢食伤 / 官杀在支",
+  "n": 62
+ },
+ {
+  "key": "STRUCTURE jianlu_ge · status.formed.none.general",
+  "fallback": "STRUCTURE jianlu_ge · status.formed.none",
+  "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+  "source": "透煞而遇制",
+  "n": 74
+ },
+ {
+  "key": "STRUCTURE jianlu_ge · status.formed.none.officer",
+  "fallback": "STRUCTURE jianlu_ge · status.formed.none",
+  "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+  "source": "透官而逢财印",
+  "n": 185
+ },
+ {
+  "key": "STRUCTURE jianlu_ge · status.formed.none.wealth",
+  "fallback": "STRUCTURE jianlu_ge · status.formed.none",
+  "now": "Your strength is your own, and you finish what you start without waiting for anyone. You lean on yourself and on equals who work side by side with you.",
+  "source": "透财而逢食伤 / 官杀在支",
+  "n": 232
+ },
+ {
+  "key": "STRUCTURE piancai_ge · status.formed.cured.guarded",
+  "fallback": "STRUCTURE piancai_ge · status.formed.cured",
+  "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+  "source": "财逢劫而透食以化之，生官以制之",
+  "n": 75
+ },
+ {
+  "key": "STRUCTURE piancai_ge · status.formed.cured.output",
+  "fallback": "STRUCTURE piancai_ge · status.formed.cured",
+  "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+  "source": "财逢杀而食神制杀以生财 / 伤官驾杀",
+  "n": 2
+ },
+ {
+  "key": "STRUCTURE piancai_ge · status.formed.cured.peers",
+  "fallback": "STRUCTURE piancai_ge · status.formed.cured",
+  "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+  "source": "财格佩印 / 比劫帮身",
+  "n": 133
+ },
+ {
+  "key": "STRUCTURE piancai_ge · status.formed.cured.seal",
+  "fallback": "STRUCTURE piancai_ge · status.formed.cured",
+  "now": "One part of your chart tugs at the deals you chase, and another already brings them back within reach. You keep your reach wide, and what comes through a side door stays yours.",
+  "source": "财格佩印 / 比劫帮身",
+  "n": 430
+ },
+ {
+  "key": "STRUCTURE piancai_ge · status.formed.none.officer",
+  "fallback": "STRUCTURE piancai_ge · status.formed.none",
+  "now": "Chances reach you from well outside your usual circle, and the deals you strike in passing pay out. You lean on your range, because a new contact turns up whenever an old one closes.",
+  "source": "财旺生官 / 财逢食生而身强",
+  "n": 5
+ },
+ {
+  "key": "STRUCTURE pianyin_ge · status.formed.cured.officer",
+  "fallback": "STRUCTURE pianyin_ge · status.formed.cured",
+  "now": "Something in your chart pulls your mind off its own subject, and something else already brings your attention back. You keep the strange angle that makes your thinking yours.",
+  "source": "印逢财而劫财以解之 / 官以化财",
+  "n": 26
+ },
+ {
+  "key": "STRUCTURE pianyin_ge · status.formed.cured.peers",
+  "fallback": "STRUCTURE pianyin_ge · status.formed.cured",
+  "now": "Something in your chart pulls your mind off its own subject, and something else already brings your attention back. You keep the strange angle that makes your thinking yours.",
+  "source": "印逢财而劫财以解之 / 官以化财",
+  "n": 61
+ },
+ {
+  "key": "STRUCTURE pianyin_ge · status.formed.none.drained",
+  "fallback": "STRUCTURE pianyin_ge · status.formed.none",
+  "now": "Your unusual mind has somewhere to work, and the odd angle you take on a problem keeps paying off. What you lean on is your intuition, and a method nobody handed you.",
+  "source": "印轻逢杀 / 官印双全 / 身强透食",
+  "n": 352
+ },
+ {
+  "key": "STRUCTURE pianyin_ge · status.formed.none.officer",
+  "fallback": "STRUCTURE pianyin_ge · status.formed.none",
+  "now": "Your unusual mind has somewhere to work, and the odd angle you take on a problem keeps paying off. What you lean on is your intuition, and a method nobody handed you.",
+  "source": "印轻逢杀 / 官印双全 / 身强透食",
+  "n": 12
+ },
+ {
+  "key": "STRUCTURE qisha_ge · status.formed.cured.output",
+  "fallback": "STRUCTURE qisha_ge · status.formed.cured",
+  "now": "Something in your chart turns the pressure up, and something else in it already carries what tempers it. You still meet hard tests, but each one arrives with its answer close by.",
+  "source": "去官留杀 (伤官) / 食神制杀 / 官杀化印",
+  "n": 227
+ },
+ {
+  "key": "STRUCTURE qisha_ge · status.formed.cured.seal",
+  "fallback": "STRUCTURE qisha_ge · status.formed.cured",
+  "now": "Something in your chart turns the pressure up, and something else in it already carries what tempers it. You still meet hard tests, but each one arrives with its answer close by.",
+  "source": "去官留杀 (伤官) / 食神制杀 / 官杀化印",
+  "n": 63
+ },
+ {
+  "key": "STRUCTURE qisha_ge · status.formed.none.output",
+  "fallback": "STRUCTURE qisha_ge · status.formed.none",
+  "now": "The pressure in your chart has a handle on it, and each hard test turns into proof of what you can do. Your nerve is what you lean on when the stakes climb.",
+  "source": "七杀逢制 / 杀印相生",
+  "n": 180
+ },
+ {
+  "key": "STRUCTURE qisha_ge · status.formed.none.seal",
+  "fallback": "STRUCTURE qisha_ge · status.formed.none",
+  "now": "The pressure in your chart has a handle on it, and each hard test turns into proof of what you can do. Your nerve is what you lean on when the stakes climb.",
+  "source": "七杀逢制 / 杀印相生",
+  "n": 76
+ },
+ {
+  "key": "STRUCTURE shangguan_ge · status.formed.cured.jinshui",
+  "fallback": "STRUCTURE shangguan_ge · status.formed.cured",
+  "now": "Something in your chart pushes back against your voice, and your chart already has the reply. You keep your edge without paying for every sharp remark.",
+  "source": "金水伤官要见官",
+  "n": 36
+ },
+ {
+  "key": "STRUCTURE shangguan_ge · status.formed.cured.seal",
+  "fallback": "STRUCTURE shangguan_ge · status.formed.cured",
+  "now": "Something in your chart pushes back against your voice, and your chart already has the reply. You keep your edge without paying for every sharp remark.",
+  "source": "伤官佩印",
+  "n": 132
+ },
+ {
+  "key": "STRUCTURE shangguan_ge · status.formed.cured.shuimu",
+  "fallback": "STRUCTURE shangguan_ge · status.formed.cured",
+  "now": "Something in your chart pushes back against your voice, and your chart already has the reply. You keep your edge without paying for every sharp remark.",
+  "source": "水木伤官，财官两见",
+  "n": 22
+ },
+ {
+  "key": "STRUCTURE shangguan_ge · status.formed.none.seal",
+  "fallback": "STRUCTURE shangguan_ge · status.formed.none",
+  "now": "Your voice carries, and your talent opens doors on its own merits. You stand on your skill, since people pay for it whatever they think of your tone.",
+  "source": "伤官生财 / 伤官佩印",
+  "n": 54
+ },
+ {
+  "key": "STRUCTURE shangguan_ge · status.formed.none.wealth",
+  "fallback": "STRUCTURE shangguan_ge · status.formed.none",
+  "now": "Your voice carries, and your talent opens doors on its own merits. You stand on your skill, since people pay for it whatever they think of your tone.",
+  "source": "伤官生财 / 伤官佩印",
+  "n": 200
+ },
+ {
+  "key": "STRUCTURE shishen_ge · status.formed.none.general",
+  "fallback": "STRUCTURE shishen_ge · status.formed.none",
+  "now": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You lean on the pleasure you take in the work, and it shows in everything you hand over.",
+  "source": "食神生财 / 食带煞而无财",
+  "n": 34
+ },
+ {
+  "key": "STRUCTURE shishen_ge · status.formed.none.shielded",
+  "fallback": "STRUCTURE shishen_ge · status.formed.none",
+  "now": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You lean on the pleasure you take in the work, and it shows in everything you hand over.",
+  "source": "身弱，枭印护身",
+  "n": 29
+ },
+ {
+  "key": "STRUCTURE shishen_ge · status.formed.none.wealth",
+  "fallback": "STRUCTURE shishen_ge · status.formed.none",
+  "now": "Your ease has somewhere to go, and what you make reaches people without getting stuck on the way. You lean on the pleasure you take in the work, and it shows in everything you hand over.",
+  "source": "食神生财 / 食带煞而无财",
+  "n": 377
+ },
+ {
+  "key": "STRUCTURE yuejie_ge · status.formed.none.branch",
+  "fallback": "STRUCTURE yuejie_ge · status.formed.none",
+  "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+  "source": "透财而逢食伤 / 官杀在支",
+  "n": 33
+ },
+ {
+  "key": "STRUCTURE yuejie_ge · status.formed.none.general",
+  "fallback": "STRUCTURE yuejie_ge · status.formed.none",
+  "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+  "source": "透煞而遇制",
+  "n": 45
+ },
+ {
+  "key": "STRUCTURE yuejie_ge · status.formed.none.officer",
+  "fallback": "STRUCTURE yuejie_ge · status.formed.none",
+  "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+  "source": "透官而逢财印",
+  "n": 98
+ },
+ {
+  "key": "STRUCTURE yuejie_ge · status.formed.none.wealth",
+  "fallback": "STRUCTURE yuejie_ge · status.formed.none",
+  "now": "Your will to win has a fair field, and what you share with friends comes back to you through them. You lean on a crew that races you and backs you in equal measure.",
+  "source": "透财而逢食伤 / 官杀在支",
+  "n": 122
+ },
+ {
+  "key": "STRUCTURE yueren_ge · status.formed.none.officer",
+  "fallback": "STRUCTURE yueren_ge · status.formed.none",
+  "now": "Your hard edge is held in check, and your refusal to yield works for you rather than against you. You count on your nerve whenever something of yours needs guarding.",
+  "source": "阳刃用官杀",
+  "n": 169
+ },
+ {
+  "key": "STRUCTURE yueren_ge · status.formed.none.wealth",
+  "fallback": "STRUCTURE yueren_ge · status.formed.none",
+  "now": "Your hard edge is held in check, and your refusal to yield works for you rather than against you. You count on your nerve whenever something of yours needs guarding.",
+  "source": "阳刃用财，食伤生财",
+  "n": 42
+ },
+ {
+  "key": "STRUCTURE zhengcai_ge · status.formed.cured.guarded",
+  "fallback": "STRUCTURE zhengcai_ge · status.formed.cured",
+  "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+  "source": "财逢劫而透食以化之，生官以制之",
+  "n": 79
+ },
+ {
+  "key": "STRUCTURE zhengcai_ge · status.formed.cured.output",
+  "fallback": "STRUCTURE zhengcai_ge · status.formed.cured",
+  "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+  "source": "财逢杀而食神制杀以生财 / 伤官驾杀",
+  "n": 6
+ },
+ {
+  "key": "STRUCTURE zhengcai_ge · status.formed.cured.peers",
+  "fallback": "STRUCTURE zhengcai_ge · status.formed.cured",
+  "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+  "source": "财格佩印 / 比劫帮身",
+  "n": 134
+ },
+ {
+  "key": "STRUCTURE zhengcai_ge · status.formed.cured.seal",
+  "fallback": "STRUCTURE zhengcai_ge · status.formed.cured",
+  "now": "A pull on what you earn sits in your chart beside the lock that already holds it shut. What you have built stays put, whoever comes asking for it.",
+  "source": "财格佩印 / 比劫帮身",
+  "n": 329
+ },
+ {
+  "key": "STRUCTURE zhengcai_ge · status.formed.none.officer",
+  "fallback": "STRUCTURE zhengcai_ge · status.formed.none",
+  "now": "Earned money comes in on time and stays long enough to build on. You count on steady pay for steady work, and nobody reaches for it.",
+  "source": "财旺生官 / 财逢食生而身强",
+  "n": 3
+ },
+ {
+  "key": "STRUCTURE zhengguan_ge · status.formed.cured.output",
+  "fallback": "STRUCTURE zhengguan_ge · status.formed.cured",
+  "now": "Something in your chart argues with the order you keep, and something else in it settles the matter before it costs you the role. Your standing holds through the friction.",
+  "source": "杂煞而制煞以清之 / 官杀化印",
+  "n": 77
+ },
+ {
+  "key": "STRUCTURE zhengguan_ge · status.formed.cured.seal",
+  "fallback": "STRUCTURE zhengguan_ge · status.formed.cured",
+  "now": "Something in your chart argues with the order you keep, and something else in it settles the matter before it costs you the role. Your standing holds through the friction.",
+  "source": "杂煞而制煞以清之 / 官杀化印",
+  "n": 248
+ },
+ {
+  "key": "STRUCTURE zhengyin_ge · status.formed.cured.officer",
+  "fallback": "STRUCTURE zhengyin_ge · status.formed.cured",
+  "now": "The support behind you frays at the edges, and your chart already holds what mends it. Your backing stays in place while your study goes on.",
+  "source": "印逢财而劫财以解之 / 官以化财",
+  "n": 25
+ },
+ {
+  "key": "STRUCTURE zhengyin_ge · status.formed.cured.peers",
+  "fallback": "STRUCTURE zhengyin_ge · status.formed.cured",
+  "now": "The support behind you frays at the edges, and your chart already holds what mends it. Your backing stays in place while your study goes on.",
+  "source": "印逢财而劫财以解之 / 官以化财",
+  "n": 68
+ },
+ {
+  "key": "STRUCTURE zhengyin_ge · status.formed.none.drained",
+  "fallback": "STRUCTURE zhengyin_ge · status.formed.none",
+  "now": "Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes.",
+  "source": "印轻逢杀 / 官印双全 / 身强透食",
+  "n": 455
+ },
+ {
+  "key": "STRUCTURE zhengyin_ge · status.formed.none.officer",
+  "fallback": "STRUCTURE zhengyin_ge · status.formed.none",
+  "now": "Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes.",
+  "source": "印轻逢杀 / 官印双全 / 身强透食",
+  "n": 35
+ }
+]
