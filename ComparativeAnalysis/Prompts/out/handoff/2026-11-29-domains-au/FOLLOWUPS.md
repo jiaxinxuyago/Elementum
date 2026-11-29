@@ -29,6 +29,12 @@ Add these, then fix any unit they newly catch:
 - BC-012, BA-014: `punish.year_day` and `punish.year_hour` also carry the 寅巳申 and 丑戌未 trios. The engine needs its own key for the three-gate case.
 - BB-28: a label change on the bond row.
 - BB-23: a separate no-hour line for `bond.none_hard` would be a new engine key. The text now holds on a no-hour chart.
+- Engine-only findings the needs-and-notes writer left unchanged: `piancai_ge status.formed.none`, `pianyin_ge status.strained.money`, `qisha_ge status.strained.mixed`, `zhengguan_ge status.strained.mixed`. Read their findings in group BA/BB/BC and decide what code they need.
+- `zhengguan_ge status.formed.cured.seal` serves two routes (官逢伤而透印以解之 and 官杀化印); the note is written true for both. Split the path only if the two need different words.
+- `jianlu_ge` and `yuejie_ge status.formed.none.branch`: the engine also reaches the branch route when output shows on a stem. The notes no longer say "hidden". Either rename the route or narrow the engine.
+
+## Gate gaps (tools/domains-gate)
+- `STRUCTURE self · status.formed.none` is not matched (the key pattern needs `_ge`), so the gate prints "not a Domains or Blueprint unit this gate knows" and checks nothing. Widen the pattern.
 
 ## Consistency after landing
 - Bond tenses: the live Late Chapter lived siblings that were not on the bonds list use "you have …"; the new lived lines use the simple past. Bring them into one tense.
