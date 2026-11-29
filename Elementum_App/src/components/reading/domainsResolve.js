@@ -172,10 +172,11 @@ export function resolveDomains(chart, positions, content, opts = {}) {
     future.sort((a, b) => a.order - b.order);
     const laterSeat = seats.some((p) => (p.gateKey === 'day' && age < 48) || (p.gateKey === 'hour' && age < 48));
     const notes = [];
-    if (!laterSeat && seats.length && age < 48 && !(hourUnknown && HOUR_DOMAINS.has(d))) notes.push(`Your later gates hold no ${d} seat, so your decades set its course from here.`);
-    if (d === 'Love') notes.push(age < 35 ? 'Love has no decade of its own. It is read from your Day Gate alone.' : 'Love has no decade of its own. The pattern your Day Gate set is the one your love life keeps.');
-    else if (!future.length && !notes.length && seats.length) notes.push(age >= 48 ? `Your four gates have all opened, so ${OWN[d]} moves with your decades from here.` : `Your later gates hold no ${d} seat, so your decades set its course from here.`);
-    if (hourUnknown && HOUR_DOMAINS.has(d)) notes.push(seats.length ? 'Your Hour Gate is closed, and your Late Chapter opens once you add your birth hour.' : `Your Hour Gate can hold a ${d} seat, and your Late Chapter opens once you add your birth hour.`);
+    // the notes in plain words, no gate or seat inside a sentence (re-audit MINOR, owner AU-1 to AU-16 A, 2026-11-29)
+    if (!laterSeat && seats.length && age < 48 && !(hourUnknown && HOUR_DOMAINS.has(d))) notes.push(`Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`);
+    if (d === 'Love') notes.push(age < 35 ? 'Love has no decade of its own, and you read it from your Home Chapter alone.' : 'Love has no decade of its own, and the pattern of your Home Chapter is the one your love life keeps.');
+    else if (!future.length && !notes.length && seats.length) notes.push(age >= 48 ? `All four of your chapters have opened, so ${OWN[d]} moves with your decades from here.` : `Nothing in your later chapters rules ${OWN[d]}, so your decades set its course from here.`);
+    if (hourUnknown && HOUR_DOMAINS.has(d)) notes.push(seats.length ? 'Your Late Chapter opens once you add your birth hour.' : `Your Late Chapter, and what it holds for ${OWN[d]}, opens once you add your birth hour.`);
 
     const gates = [...new Set(seats.map((p) => GATES[p.gateKey].replace(' Gate', '')))];
     return {
