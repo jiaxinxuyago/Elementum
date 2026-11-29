@@ -1,0 +1,99 @@
+{
+"units": [
+{
+"kind": "energy",
+"key": "ENERGY action · day.need.a",
+"text": "{el} brings Action, an energy your chart runs short of. You notice a chance to earn or to go further today, and chasing it takes your own push."
+},
+{
+"kind": "energy",
+"key": "ENERGY order · day.heavy.a",
+"text": "{el} brings Order, a strain your chart would sooner be spared. You get demands from several sides at once, and each one wants its answer first."
+},
+{
+"kind": "energy",
+"key": "ENERGY mind · day.grow.a",
+"text": "{el} brings Mind, a support that strengthens your chart. You come back to a question you have carried for a while, and seeing it through takes patience."
+},
+{
+"kind": "energy",
+"key": "ENERGY expression · month.grow",
+"text": "{el} brings Expression this month, more of an outlet that serves your chart. You share more of what you make, and each reply wants more of your time."
+},
+{
+"kind": "energy",
+"key": "ENERGY order · month.need.b",
+"text": "{el} brings Order this month, a structure your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame."
+},
+{
+"kind": "ground",
+"key": "TEMPLATED tpl_almanac · ground.feeds",
+"text": "Under it runs {g}, which feeds the {e}. You get the energy's full pull from start to finish."
+},
+{
+"kind": "ground",
+"key": "TEMPLATED tpl_almanac · ground.presses",
+"text": "Under it runs {g}, which the {e} shapes. You take the two as one steady pressure."
+},
+{
+"kind": "land",
+"key": "TEMPLATED tpl_almanac · land.day.clash.month",
+"text": "A plan you settled at work comes loose, and someone asks you to defend it. You spend time and patience on the case that you had meant for other tasks."
+},
+{
+"kind": "land",
+"key": "TEMPLATED tpl_almanac · land.day.harm.year",
+"text": "A family remark lands wrong, though it was not meant unkindly. You carry the hurt longer than the words deserve, and the day gives you no quick way to put it down."
+},
+{
+"kind": "land",
+"key": "TEMPLATED tpl_almanac · land.month.punish.day",
+"text": "An old sore point at home keeps coming back this month, usually over who does what. You lose some patience each round, and the weeks give you little rest between them."
+},
+{
+"kind": "land",
+"key": "TEMPLATED tpl_almanac · land.month.bind.month",
+"text": "You tie your work closer to a colleague or a client this month through an agreement. Its terms take your care week by week."
+},
+{
+"kind": "land",
+"key": "TEMPLATED tpl_almanac · land.month.harm.month",
+"text": "Small slights pile up at work this month, a credit not given or a message left unread. You keep your own record straight through each one, and it costs you some calm."
+},
+{
+"kind": "echo",
+"key": "TEMPLATED tpl_almanac · echo.month",
+"text": "Today you meet the pressure the month has put on your work again, now at its sharpest."
+},
+{
+"kind": "land",
+"key": "TEMPLATED tpl_almanac · land.quiet",
+"text": "No strong pull lands on your chart this time. You meet the period at the pace its energy sets."
+},
+{
+"kind": "void",
+"key": "TEMPLATED tpl_almanac · land.void",
+"text": "Today falls in a gap in your chart that opens two days in every twelve. Check twice anything you start today, because it stands on thin ground."
+},
+{
+"kind": "pillar",
+"key": "TEMPLATED tpl_almanac · pillar.turned",
+"text": "Today mirrors the day you were born on, turned against it. Something settled at home gets questioned, while you are the one who answers for it."
+},
+{
+"kind": "star",
+"key": "STAR tianyi · day",
+"text": "You get help from someone with standing, an elder or a near stranger who owes you no favour. You pay for it with a little pride."
+},
+{
+"kind": "mark",
+"key": "TEMPLATED tpl_almanac · mark.month",
+"text": "A new month in your chart starts today, under a different energy. In the first days you notice which of your habits still fit."
+},
+{
+"kind": "land",
+"key": "TEMPLATED tpl_almanac · land.day.punish.month",
+"text": "Friction at work comes back, the same complaint from the same quarter as before. You put hours you had set aside for something fresh into the old answer."
+}
+]
+}

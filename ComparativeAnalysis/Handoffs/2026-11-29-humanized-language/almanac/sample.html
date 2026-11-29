@@ -1,0 +1,91 @@
+<title>Almanac Humanized Sample</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: one phone column; the counts, then 20 before/after rows, then the two rulings with the recommended option first. */
+:root{--bg:#f5f5f1;--panel:#fff;--ink:#1f2421;--mute:#66706a;--line:#dcdcd4;--old:#9a4b3c;--new:#2f6b4f;--recbg:#e3f0e8;--accent:#3c5a78;
+--serif:"Source Serif 4",Georgia,serif;--sans:"IBM Plex Sans",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#151816;--panel:#1e2220;--ink:#e6e7e2;--mute:#9ba39d;--line:#353b37;--old:#e59a88;--new:#8fd1ad;--recbg:#1d3328;--accent:#9dbbd9;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#151816;--panel:#1e2220;--ink:#e6e7e2;--mute:#9ba39d;--line:#353b37;--old:#e59a88;--new:#8fd1ad;--recbg:#1d3328;--accent:#9dbbd9;color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.55}
+.wrap{max-width:720px;margin:0 auto;padding-block:24px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:26px}
+h1{font-family:var(--serif);font-weight:600;font-size:27px;line-height:1.2;margin:0;text-wrap:balance}
+h2{font-family:var(--serif);font-weight:600;font-size:20px;margin:0;text-wrap:balance}
+p{margin:0} .mute{color:var(--mute)}
+.lbl{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.lbl.b{color:var(--old)} .lbl.a{color:var(--new)}
+section,header{display:grid;gap:10px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:10px 12px}
+.stat b{display:block;font-size:20px;font-variant-numeric:tabular-nums} .stat span{color:var(--mute);font-size:13px}
+.list{display:grid;gap:10px}
+.row{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 14px;display:grid;gap:8px;min-width:0}
+.k{font-size:13px} .kind{font-weight:600;color:var(--accent)} .key{color:var(--mute);font-family:ui-monospace,monospace;font-size:12px;overflow-wrap:anywhere}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:14px} .ba>div{min-width:0}
+@media (max-width:640px){.ba{grid-template-columns:1fr}}
+.ba p{font-family:var(--serif);font-size:15.5px}
+.opts{display:grid;gap:8px}
+.opt{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--panel)}
+.opt.rec{border-color:var(--new);background:var(--recbg)} .opt small{display:block;color:var(--new);font-weight:600;font-size:12px;letter-spacing:.04em;text-transform:uppercase}
+.code{font-weight:600;color:var(--accent);font-size:13px}
+.reply{background:var(--panel);border:1px dashed var(--line);border-radius:8px;padding:12px 14px}
+code{font-size:12.5px}
+</style>
+<div class="wrap">
+<header>
+  <div class="lbl">Your Almanac · humanized-language pass · sample · 29 November 2026</div>
+  <h1>Your Almanac in plainer words</h1>
+  <p class="mute">This applies H1 and H2 to the Today tab. Each line keeps its meaning and its one image, and the sentence is rebuilt around what you do. The five Function names stay, and so does the energy-first opener ("Fire brings Order, …"), which rounds 2 and 4 ruled. The second sentence now has you as the one acting.</p>
+  <div class="stats">
+    <div class="stat"><b>370</b><span>lines checked</span></div>
+    <div class="stat"><b>134</b><span>flagged by the checklist</span></div>
+    <div class="stat"><b>236</b><span>pass (headlines, favours, reminders)</span></div>
+    <div class="stat"><b>0</b><span>locked</span></div>
+  </div>
+  <p class="mute">Most of the flags come from test 1 (you are not the one acting): 133 lines. 14 come from test 5 (a system word such as gate, Void or "solar month"). The 19 Almanac year energy lines are never shown, because Life Chapters' year lines take their place, so they wait. Fire stands in for the energy below, and Wood for the energy under it.</p>
+</header>
+<section>
+  <h2>20 lines, before and after</h2>
+  <div class="list">
+<div class="row"><div class="k"><span class="kind">Energy line</span> <span class="key">action · day.need.a</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Fire brings Action, an energy your chart runs short of. A chance to earn or to go further appears today, and the strength to chase it has to come from you.</p></div><div><div class="lbl a">After</div><p>Fire brings Action, an energy your chart runs short of. You notice a chance to earn or to go further today, and chasing it takes your own push.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Energy line</span> <span class="key">order · day.heavy.a</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Fire brings Order, a strain your chart would sooner be spared. Demands arrive from several sides at once, and each one wants an answer from you first.</p></div><div><div class="lbl a">After</div><p>Fire brings Order, a strain your chart would sooner be spared. You get demands from several sides at once, and each one wants its answer first.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Energy line</span> <span class="key">mind · day.grow.a</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Fire brings Mind, a support that strengthens your chart. A question you have carried opens up today, though its answer takes patience from you.</p></div><div><div class="lbl a">After</div><p>Fire brings Mind, a support that strengthens your chart. You come back to a question you have carried for a while, and seeing it through takes patience.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Energy line</span> <span class="key">expression · month.grow</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Fire brings Expression this month, more of an outlet that serves your chart. Each piece you share gets an answer, and every answer wants more of your time.</p></div><div><div class="lbl a">After</div><p>Fire brings Expression this month, more of an outlet that serves your chart. You share more of what you make, and each reply wants more of your time.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Energy line</span> <span class="key">order · month.need.b</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Fire brings Order this month, a structure your chart runs short of. Someone above you draws clear lines, and your weeks gain a spine to work along.</p></div><div><div class="lbl a">After</div><p>Fire brings Order this month, a structure your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Ground line</span> <span class="key">ground.feeds</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Under it runs Wood, which feeds the Fire. It keeps that energy strong on you from start to finish.</p></div><div><div class="lbl a">After</div><p>Under it runs Wood, which feeds the Fire. You get the energy&#x27;s full pull from start to finish.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Ground line</span> <span class="key">ground.presses</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Under it runs Wood, which the Fire shapes. The two bear down on you as one steady pressure.</p></div><div><div class="lbl a">After</div><p>Under it runs Wood, which the Fire shapes. You take the two as one steady pressure.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Where it lands</span> <span class="key">land.day.clash.month</span></div><div class="ba"><div><div class="lbl b">Before</div><p>A plan you settled at work comes loose, and someone asks you to defend it. Time and patience you had meant for other tasks go into making your case.</p></div><div><div class="lbl a">After</div><p>A plan you settled at work comes loose, and someone asks you to defend it. You spend time and patience on the case that you had meant for other tasks.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Where it lands</span> <span class="key">land.day.harm.year</span></div><div class="ba"><div><div class="lbl b">Before</div><p>A family remark lands wrong, though nobody meant it unkindly. The hurt runs larger than the words, and the day gives you no quick way to set it down.</p></div><div><div class="lbl a">After</div><p>A family remark lands wrong, though it was not meant unkindly. You carry the hurt longer than the words deserve, and the day gives you no quick way to put it down.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Where it lands</span> <span class="key">land.month.punish.day</span></div><div class="ba"><div><div class="lbl b">Before</div><p>An old sore point at home keeps returning this month, usually over who does what. Each round eats into your patience, and the weeks give little rest between them.</p></div><div><div class="lbl a">After</div><p>An old sore point at home keeps coming back this month, usually over who does what. You lose some patience each round, and the weeks give you little rest between them.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Where it lands</span> <span class="key">land.month.bind.month</span></div><div class="ba"><div><div class="lbl b">Before</div><p>An agreement with a colleague or a client ties your work closer to theirs this month. Its terms want your care week by week.</p></div><div><div class="lbl a">After</div><p>You tie your work closer to a colleague or a client this month through an agreement. Its terms take your care week by week.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Where it lands</span> <span class="key">land.month.harm.month</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Small slights pile up at work this month, a credit not given or a message left unread. With each one, keeping your own record straight costs you some calm.</p></div><div><div class="lbl a">After</div><p>Small slights pile up at work this month, a credit not given or a message left unread. You keep your own record straight through each one, and it costs you some calm.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Echo</span> <span class="key">echo.month</span></div><div class="ba"><div><div class="lbl b">Before</div><p>The pressure the month has put on your work comes to a head today, because the day lands on the same gate.</p></div><div><div class="lbl a">After</div><p>Today you meet the pressure the month has put on your work again, now at its sharpest.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Where it lands</span> <span class="key">land.quiet</span></div><div class="ba"><div><div class="lbl b">Before</div><p>No bond at your gates is strong enough to lead this time. The energy above sets the tone of what you meet, at the pace it chooses.</p></div><div><div class="lbl a">After</div><p>No strong pull lands on your chart this time. You meet the period at the pace its energy sets.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Void day</span> <span class="key">land.void</span></div><div class="ba"><div><div class="lbl b">Before</div><p>The day falls in your Void, a gap in your chart that opens two days in every twelve. Anything you begin today rests on thin ground and needs checking.</p></div><div><div class="lbl a">After</div><p>Today falls in a gap in your chart that opens two days in every twelve. Check twice anything you start today, because it stands on thin ground.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Turned day</span> <span class="key">pillar.turned</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Today turns your own day over, its stem against yours and its branch striking your Day Gate. A settled matter at home is questioned, and the answering falls to you.</p></div><div><div class="lbl a">After</div><p>Today mirrors the day you were born on, turned against it. Something settled at home gets questioned, while you are the one who answers for it.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Star day</span> <span class="key">tianyi · day</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Help comes from someone with standing, an elder or a near stranger who owes you nothing. The price is your pride, which you set aside to accept it.</p></div><div><div class="lbl a">After</div><p>You get help from someone with standing, an elder or a near stranger who owes you no favour. You pay for it with a little pride.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">New month</span> <span class="key">mark.month</span></div><div class="ba"><div><div class="lbl b">Before</div><p>The solar month turns today, and a different energy takes over from the last. The first days show which of your habits still suit the change.</p></div><div><div class="lbl a">After</div><p>A new month in your chart starts today, under a different energy. In the first days you notice which of your habits still fit.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Where it lands</span> <span class="key">land.day.punish.month</span></div><div class="ba"><div><div class="lbl b">Before</div><p>Friction at work returns, the same complaint from the same quarter as before. Hours you had set for something fresh drain into the old answer.</p></div><div><div class="lbl a">After</div><p>Friction at work comes back, the same complaint from the same quarter as before. You put hours you had set aside for something fresh into the old answer.</p></div></div></div>
+<div class="row"><div class="k"><span class="kind">Engine clause</span> <span class="key">engine clause (code)</span></div><div class="ba"><div><div class="lbl b">Before</div><p>The day&#x27;s Wood strikes the Metal in your Hour Gate, the seat of the people after you.</p></div><div><div class="lbl a">After</div><p>The day&#x27;s Wood strikes the Metal in your Hour Gate, which stands for the people after you.</p></div></div></div>
+  </div>
+</section>
+<section>
+  <div class="code">ALM-H1</div>
+  <h2>Batch the rest this way?</h2>
+  <div class="opts">
+    <div class="opt rec"><b>A</b><div><small>Recommended</small>Yes. Rewrite all 134 flagged lines this way: you act in the second sentence, the energy-first opener stays, and system words go or get explained in passing. Each line goes through the station and the gate, with the old text kept in the ore.</div></div>
+    <div class="opt"><b>B</b><div>Only the landings, stars and markers. Keep the energy and ground lines as they are.</div></div>
+    <div class="opt"><b>C</b><div>Redo the sample. Tell me which lines miss.</div></div>
+  </div>
+</section>
+<section>
+  <div class="code">ALM-H2</div>
+  <h2>The engine clause and its Gate names</h2>
+  <p class="mute">The gate map right above this sentence labels the four Gates, so the name has a picture next to it.</p>
+  <div class="opts">
+    <div class="opt rec"><b>A</b><div><small>Recommended</small>Keep the Gate name, which matches the map, and drop "seat": "…in your Hour Gate, which stands for the people after you."</div></div>
+    <div class="opt"><b>B</b><div>Drop the Gate names from the sentence: "…strikes the Metal in your chart that stands for the people after you."</div></div>
+  </div>
+</section>
+<div class="reply">Reply in codes, for example: <b>ALM-H1 A, ALM-H2 A</b>.</div>
+</div>

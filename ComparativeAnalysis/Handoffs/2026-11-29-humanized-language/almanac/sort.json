@@ -560,8 +560,8 @@
   ]
  },
  "favours": {
-  "shown": 141,
-  "pass": 140,
+  "shown": 144,
+  "pass": 143,
   "fail": 1,
   "locked": 0,
   "fails": [
@@ -1072,6 +1072,91 @@
     "why": [
      "system word: stem",
      "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "other": {
+  "shown": 11,
+  "pass": 0,
+  "fail": 11,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · rule.action.grow",
+    "text": "Use your Action on the task that pays you back.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.action.release",
+    "text": "Use your Action to finish one task before you take another.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.body.grow",
+    "text": "Use your Body on the load only you can carry.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.body.release",
+    "text": "Use your Body to hand one load to someone else.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.even",
+    "text": "Use your {fn} at your usual pace.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.expression.grow",
+    "text": "Use your Expression to finish one thing and show it.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.expression.release",
+    "text": "Use your Expression on one thing said well, and hold the rest.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.mind.grow",
+    "text": "Use your Mind on one thing worth learning properly.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.mind.release",
+    "text": "Use your Mind to decide once, then stop reviewing.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.order.grow",
+    "text": "Use your Order to set one deadline and keep it.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.order.release",
+    "text": "Use your Order on the rules that matter, and let the rest go.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
     ]
    }
   ]
