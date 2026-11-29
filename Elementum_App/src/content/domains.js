@@ -1550,21 +1550,21 @@ export const DOMAINS_CONTENT = {
    "readings": {
     "Wealth": "You lose money most easily where you share it with friends and family, and you also find your safety net among those same people."
    },
-   "fused_line": "With your people and your money at one gate, you rarely own anything that is only yours."
+   "fused_line": "Your people and your money are so closely tied that you rarely own anything that is only yours."
   },
   "cai_guan_xiang_sheng": {
    "readings": {
     "Career": "Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you.",
     "Wealth": "You also turn money into position, feeling richer when a gain comes with respect than when it comes alone."
    },
-   "fused_line": "You keep money and rank at one gate, where each gain argues quietly for your next step up."
+   "fused_line": "Your money and your rank work together, so each gain you make quietly argues for your next step up."
   },
   "guan_yin_xiang_sheng": {
    "readings": {
     "Career": "You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way.",
     "Mind": "You also learn well inside a frame like a school or a discipline, studying on long after the course has ended."
    },
-   "fused_line": "You carry rank and learning at one gate, and neither grows in you without the other."
+   "fused_line": "Your rank and your learning grow together, and you don’t gain one without the other."
   },
   "sha_yin_xiang_sheng": {
    "readings": {
@@ -1572,34 +1572,34 @@ export const DOMAINS_CONTENT = {
     "Growth": "Underneath, you answer the years that weigh on you with study and the people who steady you, ending every heavy stretch more sure of who you are.",
     "Mind": "Underneath, you turn pressure into understanding, and the hardest years of your life are the ones that taught you how to think."
    },
-   "fused_line": "In you the two sit at one gate, and you rarely meet a pressure without learning from it."
+   "fused_line": "Pressure and learning are joined in you, so you rarely meet a strain without learning from it."
   },
   "shang_guan_jian_guan": {
    "readings": {
     "Career": "You also keep correcting the very structures you climb, doing your brightest work wherever the rules are loosest."
    },
-   "fused_line": "Your voice and your role share one gate, which leaves you arguing first with the position you hold."
+   "fused_line": "Your voice and your role are tied together, so the first thing you argue with is the position you hold."
   },
   "shang_guan_pei_yin": {
    "readings": {
     "Career": "Your boldest ideas and your patience for study also feed each other, with every qualification you earn making you braver in public.",
     "Mind": "You also learn best when you can show what you learn, turning every course you finish into something you can say out loud."
    },
-   "fused_line": "Your talent and your training sit at one gate, close enough that you rarely have to choose between them."
+   "fused_line": "Your talent and your training sit so close together that you rarely have to choose between them."
   },
   "shi_shang_sheng_cai": {
    "readings": {
     "Wealth": "What you make turns into money more easily for you than for most, and the work that feels like play is the work that pays you best.",
     "Career": "You also rise by making more rather than by climbing, as each piece of work you finish brings the next one to your door."
    },
-   "fused_line": "Because making and earning share a gate, you barely see a line between your craft and your income."
+   "fused_line": "Making and earning are so closely linked for you that you barely see a line between your craft and your income."
   },
   "shishen_zhi_sha": {
    "readings": {
     "Career": "Underneath, you do your calmest work closest to pressure, because the deadlines that grind other people turn into steady output in your hands.",
     "Health": "You find your protection in comfort, because good food and work with your hands turn pressure into something you can use."
    },
-   "fused_line": "With ease and pressure at one gate, you keep a firm hold on every strain that reaches you."
+   "fused_line": "Your ease sits right beside your pressure, so you keep a firm hold on every strain that reaches you."
   },
   "xiao_shen_duo_shi": {
    "readings": {
@@ -1607,7 +1607,7 @@ export const DOMAINS_CONTENT = {
     "Career": "You also polish your work in private until the moment to show it has passed, and you lose more chances by not finishing than by failing.",
     "Health": "You also forget to eat and sleep properly in your heaviest thinking seasons, with your body telling you before your mind admits it."
    },
-   "fused_line": "You hold thinking and making at one gate, and the thinking wins most of their arguments."
+   "fused_line": "Your thinking and your making pull against each other, and the thinking wins most of their arguments."
   }
  },
  "gaps": {
