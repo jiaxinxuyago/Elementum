@@ -91,3 +91,10 @@ Run by this session after the last done note:
 
 Stage 2, the design pass, starts now on the owner's standing instruction.
 
+## After Gate 1 · Domains' second done note (2026-11-29 22:15 UTC, commit 12f3d1f)
+
+- Its ten remaining items are closed: 70 never-shown `life_chapter` lines and 41 unshown depth units retired to `__ore`; three teasers rewritten; `tools/qa-domains-gate.mjs` in `npm run check`; the content in its own chunk (main 1.08 MB, content 1.23 MB); the language net fixed.
+- A sealed re-audit ran: eleven auditors, 472 pages, the seat readings for the first time. Mean B: Domains 3.44 (October 3.23), Blueprint 2.84 (2.68), seat readings 3.33. All 120 season readings match the source text. Findings: 44 MAJOR, 281 MINOR, 219 TWEAK. 248 fixes landed (42def1e, 3ab74e3).
+- With the owner: R4-1 to R4-15 (season rules, https://claude.ai/artifact/11eQHMmEXHe6VauefzpAge) and AU-1 to AU-16 (the re-audit's decisions, https://claude.ai/artifact/BkYQfBRiukVBC9yMZMMvym).
+- Reader-visible since the design director's last capture: the three teasers, the 248 audit fixes, straight apostrophes in the depth station.
+
