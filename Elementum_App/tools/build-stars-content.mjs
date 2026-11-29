@@ -10,7 +10,8 @@
 //   STAR <id> · reading.<year|month|day|hour>.<lived|now|coming>
 //   STAR <id> · arriving.decade.<now|coming> | arriving.year
 //   TEMPLATED tpl_stars · star_void.<help|test>
-//   node tools/build-stars-content.mjs --adopt <handoff dir>   gate, then write the station from the handoff
+//   node tools/build-stars-content.mjs --adopt <handoff dir> [--why <ruling>]   gate, then write the station from the handoff
+//        (approved.json, kept.json if present, out-*.json; replaced texts go to __ore)
 //   node tools/build-stars-content.mjs                          station → src/content/depthStars.js
 //   node tools/build-stars-content.mjs --check                  exit 1 if the module is stale
 // Texts the batch replaces (the round-9 samples, the round-8 templates) go to
@@ -27,7 +28,9 @@ const argv = process.argv.slice(2);
 
 if (argv[0] === '--adopt') {
   const dir = path.resolve(argv[1]); const today = new Date().toISOString().slice(0, 10);
-  const files = ['approved.json', ...fs.readdirSync(dir).filter((f) => /^out-.+\.json$/.test(f)).sort()];
+  const why = argv.includes('--why') ? argv[argv.indexOf('--why') + 1] : 'owner round 9 v5 all A (2026-11-14): P3, G0, the ruled names';
+  // a polish pass keeps the texts that already pass in kept.json; the rest are rewritten in out-*.json
+  const files = ['approved.json', ...(fs.existsSync(path.join(dir, 'kept.json')) ? ['kept.json'] : []), ...fs.readdirSync(dir).filter((f) => /^out-.+\.json$/.test(f)).sort()];
   execFileSync('node', [path.join(dir, 'gate.mjs'), ...files.map((f) => path.join(dir, f)), '--all'], { stdio: 'inherit' });
   const units = {};
   for (const f of files) for (const u of JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')).units) units[u.key] = u.text;
@@ -38,7 +41,7 @@ if (argv[0] === '--adopt') {
   for (const k of Object.keys(before)) if (!k.startsWith('STAR ')) delete before[k];
   if (fs.existsSync(OUT)) Object.assign(before, (await import(OUT + '?t=' + Date.now())).STAR_UNITS);
   Object.assign(before, prev?.candidates?.units || {});
-  const retired = Object.entries(before).filter(([k, t]) => units[k] !== t).map(([k, t]) => ({ key: k, text: t, replaced_by: units[k] ? 'batch ' + path.basename(dir) : '', why: 'owner round 9 v5 all A (2026-11-14): P3, G0, the ruled names', date: today }));
+  const retired = Object.entries(before).filter(([k, t]) => units[k] !== t).map(([k, t]) => ({ key: k, text: t, replaced_by: units[k] ? 'batch ' + path.basename(dir) : '', why, date: today }));
   const rel = path.relative(ROOT, dir);
   const doc = {
     $archetype: 'tpl_stars', axis: 'TEMPLATED', key: 'tpl_stars',
@@ -47,7 +50,7 @@ if (argv[0] === '--adopt') {
     candidate_note: 'Owner-ruled 2026-11-14 (round 9 v5: N0, G0, C0, N13, P3, L1, N1–N19, H1–H10, S1–S10 all A).',
     sources: ['ComparativeAnalysis/Handoffs/2026-10-19-stars-content/03_RULINGS.md', rel + '/BRIEF.md'],
     candidates: { units: sorted, __ore: { ...(prev?.candidates?.__ore || {}), retired: [...(prev?.candidates?.__ore?.retired || []), ...retired] } },
-    $provenance: [...(prev?.$provenance || []), { adopted_from: rel, files, count: Object.keys(sorted).length, retired: retired.length, date: today, ruling: 'owner round 9 v5 all A (2026-11-14)', gate: rel + '/gate.mjs --all PASS' }],
+    $provenance: [...(prev?.$provenance || []), { adopted_from: rel, files, count: Object.keys(sorted).length, retired: retired.length, date: today, ruling: why, gate: rel + '/gate.mjs --all PASS' }],
   };
   fs.writeFileSync(ST, JSON.stringify(doc, null, 2) + '\n');
   console.log(`station: wrote ${Object.keys(sorted).length} units to TEMPLATED/tpl_stars.json (${retired.length} earlier texts into __ore)`);

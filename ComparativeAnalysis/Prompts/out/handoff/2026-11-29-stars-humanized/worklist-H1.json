@@ -1,0 +1,190 @@
+{
+ "units": [
+  {
+   "key": "STAR tiande · arriving.year",
+   "kind": "star_arriving",
+   "page": "tiande",
+   "before": "A year with this guest turns hard news aside before it lands fully. That year you come through tight spots with little lasting harm."
+  },
+  {
+   "key": "STAR tiande · reading.day.lived",
+   "kind": "star_reading",
+   "page": "tiande",
+   "before": "Your Home Chapter weathered its hard seasons better than it had any right to. Quarrels and strains with a partner passed quickly, and some never got looked at closely. You still carry a calm that comes from knowing your home held."
+  },
+  {
+   "key": "STAR tiande · reading.day.now",
+   "kind": "star_reading",
+   "page": "tiande",
+   "before": "In your Home Chapter trouble comes to the door and leaves without much harm. The ease of it means the same strain returns to the household before anyone studies it. What you want here is safety, and you have more of it than you think."
+  },
+  {
+   "key": "STAR tiande · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "tiande",
+   "before": "From your late forties hard turns in your work lose their edge before they reach you. The cost is that the people after you learn little from storms you hardly felt. You pass the most on when you tell them how near each one came."
+  },
+  {
+   "key": "STAR tiande · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "tiande",
+   "before": "Your Late Chapter came through its rough patches lightly, and plans that wobbled found their feet again. Because so little went badly, few of those seasons taught you much. What you handed the people after you was a steady nerve."
+  },
+  {
+   "key": "STAR tiande · reading.month.coming",
+   "kind": "star_reading",
+   "page": "tiande",
+   "before": "Your Rising Chapter has a guard over it, and the mistakes of those working years cost less than they could. Getting off lightly leaves some lessons unlearned. You come out of these years stronger by studying the slips that did no harm."
+  },
+  {
+   "key": "STAR tianyi · arriving.year",
+   "kind": "star_arriving",
+   "page": "tianyi",
+   "before": "A year with this guest puts someone senior on your side at the moment of need. You gain most that year when you remember the name and return the favour later."
+  },
+  {
+   "key": "STAR tianyi · reading.day.coming",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "From your mid-thirties your home stands on backing from people who can speak up for you, and a partner's family is quick to take your side. The cost is a household that leans on outside favour instead of its own footing. You are at your best here when the help you receive becomes something the two of you built."
+  },
+  {
+   "key": "STAR tianyi · reading.day.lived",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "Your Home Chapter had a quiet backer behind it, someone senior who stood up for your household when it counted. That support let you settle faster than you could have alone, though it also spared you some of the building. You still carry the habit of thanking everyone who vouched for you."
+  },
+  {
+   "key": "STAR tianyi · reading.day.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "Through these home years someone with weight in the world keeps an eye on you and your partner. Their good word smooths the way for the life you are making together, and it tempts you to wait for it. What you raise with your own hands stands longer than what is handed over."
+  },
+  {
+   "key": "STAR tianyi · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "Your Late Chapter was lit by people of standing who backed you when little else did. Their help kept your later work moving, and at times you leaned on it more than on your own plans. What you passed on to the people after you was that same open door."
+  },
+  {
+   "key": "STAR tianyi · reading.month.coming",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "Your Rising Chapter holds backing from senior people at work and in study, given before you have shown them much. A manager or tutor is ready to speak for you, and that ease can stand in for effort. You grow fastest in these years when each favour rests on work you did yourself."
+  },
+  {
+   "key": "STAR tianyi · reading.month.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "In your Rising Chapter a senior colleague or tutor is in your corner, and their good opinion lands before your work does. That help is real, and it makes it easy to skip the slower proving. What you want most here is to be seen by someone who can open a door, and you are."
+  },
+  {
+   "key": "STAR tianyi · reading.year.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "Right now someone in your first home or at school stands up for you, sometimes before you have asked. That backing gives you a head start, and it is easy to let it do the work. You are strongest when your own effort sits alongside the help you are given."
+  },
+  {
+   "key": "STAR wenchang · arriving.year",
+   "kind": "star_arriving",
+   "page": "wenchang",
+   "before": "A year with this guest favours exams, applications and anything written. That year you think most clearly with a pen in your hand."
+  },
+  {
+   "key": "STAR wenchang · reading.day.coming",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "before": "From your mid-thirties your home fills with books, notes and long conversations, and you think through family questions on paper. A partner gets your sharpest reasoning and at times less of your attention than the page. You understand your home best when you talk it through instead of reading about it."
+  },
+  {
+   "key": "STAR wenchang · reading.day.lived",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "before": "Your Home Chapter was a time of study at the kitchen table, and words settled most of what came up between you and a partner. You wrote things down when talking felt harder. What you kept from those years is a clear head and a habit of explaining yourself well."
+  },
+  {
+   "key": "STAR wenchang · reading.day.now",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "before": "In your Home Chapter your mind stays bright and lettered, and you solve household problems by writing them out. The same habit pulls you into study when a partner wants you present. You do your best thinking here when the person across the table hears it first."
+  },
+  {
+   "key": "STAR wenchang · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "before": "From your late forties your gift for words becomes something you hand on. Letters, notes and lessons carry your thinking further than your presence does, though you can disappear into them. Your clearest work in these years is whatever the people after you can read and use."
+  },
+  {
+   "key": "STAR wenchang · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "before": "Your Late Chapter ran on reading and writing, and you found answers in study that others missed. Hours with the page came at the cost of hours with people. You left the people after you a way of thinking they still use."
+  },
+  {
+   "key": "STAR wenchang · reading.hour.now",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "before": "In your later years your mind stays quick on paper, and you put hard questions into words before anyone else does. The pull toward study keeps some company at a distance. What you write now is how the people after you remember your thinking."
+  },
+  {
+   "key": "STAR wenchang · reading.month.now",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "before": "In your Rising Chapter exams, reports and study come to you faster than to most around you. The cost is long evenings with books while friends move on without you. What you want here is to understand, and you get there through language."
+  },
+  {
+   "key": "STAR yuede · arriving.year",
+   "kind": "star_arriving",
+   "page": "yuede",
+   "before": "A year with this guest turns a bad patch into something you can use. That year you find the kindness you showed others coming back around."
+  },
+  {
+   "key": "STAR yuede · reading.day.coming",
+   "kind": "star_reading",
+   "page": "yuede",
+   "before": "From your mid-thirties your home is where broken things get fixed, from plans to quarrels. A partner leans on your patience, and the repairs pile up on your side of the table. You hold the household together best when the mending is shared."
+  },
+  {
+   "key": "STAR yuede · reading.day.lived",
+   "kind": "star_reading",
+   "page": "yuede",
+   "before": "Your Home Chapter had its breaks, and you turned each one into a better way of living together. Much of the mending fell to you, more than a partner noticed. You still see what a loss gave you before anyone else does."
+  },
+  {
+   "key": "STAR yuede · reading.day.now",
+   "kind": "star_reading",
+   "page": "yuede",
+   "before": "In your Home Chapter you mend what goes wrong without being asked, and kindness given there comes back to you. The cost is carrying a partner's repairs along with your own. What you want is a home made whole, and you are making one."
+  },
+  {
+   "key": "STAR yuede · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "yuede",
+   "before": "From your late forties your later work shows a gift for salvage, and failed plans become the ground for new ones. The people after you bring you what they broke, and the load is heavy. Your best years here come when they learn to mend it themselves."
+  },
+  {
+   "key": "STAR yuede · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "yuede",
+   "before": "Your Late Chapter made use of what went wrong, and losses in your work turned into fresh starts. You took on repairs for the people after you that were theirs to make. What you left them was a way of seeing value in what breaks."
+  },
+  {
+   "key": "STAR yuede · reading.month.coming",
+   "kind": "star_reading",
+   "page": "yuede",
+   "before": "Your Rising Chapter turns false starts at work into useful lessons, and goodwill you show colleagues returns. You end up fixing other people's mistakes as well as your own. You grow most in these years when the repair work you take on is yours."
+  },
+  {
+   "key": "STAR yuede · reading.month.now",
+   "kind": "star_reading",
+   "page": "yuede",
+   "before": "In your Rising Chapter a setback at work or in study becomes the next step for you. Kindness you show colleagues comes back, and so do their repairs. What you want is to make things whole, and you are good at it."
+  },
+  {
+   "key": "STAR tianyi · reading.hour.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "before": "In your later years help still finds you from people with reach, and a single introduction carries real weight. Leaning on it too long leaves your own late work thin. You are most yourself now when you hold doors for the people after you."
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "units": [
+  {
+   "key": "STAR huagai · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "huagai",
+   "before": "In your next decade your inner life deepens, and art or faith draws more of your time than the crowd does. The work you make in these years reaches fewer people, and you mind the quiet less than you thought you would."
+  },
+  {
+   "key": "STAR huagai · reading.day.coming",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "From your mid-thirties your home carries a deep inner life, with space set aside for art, belief or long thought. A partner shares the house more readily than the solitude. Your partnership holds best when your quiet hours are understood as part of you."
+  },
+  {
+   "key": "STAR huagai · reading.day.lived",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "From your mid-thirties your home held a quiet corner for art or faith, and a partner learned to live beside a part of you that worked alone. Some evenings felt distant even under one roof. You came through those years knowing your solitude and your closeness can live in one house."
+  },
+  {
+   "key": "STAR huagai · reading.day.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "In your Home Chapter your inner life asks for hours of its own, and a partner meets a depth they cannot always follow. The house runs quieter than a friend's, and some of what you make stays unexplained at home. You mind the solitude less than you once thought, and it keeps you whole."
+  },
+  {
+   "key": "STAR huagai · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "From your late forties, your inner life carries more weight than your outward work, and art or belief takes the lead. Fewer people around you follow it all the way down. You give the people after you an example of depth that needs no crowd."
+  },
+  {
+   "key": "STAR huagai · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "Your Late Chapter gave you the depth of a lifetime's art or belief, and the people after you saw a quieter side of you than they knew before. Fewer of them understood the work itself. You still keep the inner life those years opened, and it stays your own."
+  },
+  {
+   "key": "STAR huagai · reading.hour.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "In your Late Chapter your art or faith reaches its fullest depth, and the work grows quieter and more exact. The people after you understand only part of it, though they sense its weight. What you pass on is less an explanation than the example of a full inner life."
+  },
+  {
+   "key": "STAR huagai · reading.month.lived",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "Your Rising Chapter gave your work and study a serious, inward pull, and what you made in your twenties went deeper than the circles around you asked for. Fewer people understood it then. What you carry from those years is a body of work that still means something to you."
+  },
+  {
+   "key": "STAR huagai · reading.month.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "In your Rising Chapter your work leans toward art, belief or long study, and it reaches depth before it reaches an audience. Colleagues and friends follow only part of it, and the solitary streak shows. You do your best work in these years with the door closed."
+  },
+  {
+   "key": "STAR huagai · reading.year.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "before": "As a child you live a good part of the day inside your own head, with stories, pictures or big questions about why things are. At school fewer friends follow where your mind goes, and you are fine with more quiet than they are. Your inner world is already something you build on."
+  },
+  {
+   "key": "STAR taohua · arriving.year",
+   "kind": "star_arriving",
+   "page": "taohua",
+   "before": "A year with this guest gives you a warm, easy charm, and people seek your company. Part of that notice goes beyond what you wished, and you are clearer by its end about whose attention matters."
+  },
+  {
+   "key": "STAR taohua · reading.day.coming",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "From your mid-thirties your charm carries into your home, and a partnership forms around someone who finds you easy to love. Others go on noticing you as well. You decide who gets close, and that care keeps your household warm."
+  },
+  {
+   "key": "STAR taohua · reading.day.lived",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "From your mid-thirties your home drew admiration, and the charm that won a partner kept drawing others too. That extra attention asked more care of your partnership than you planned. You still carry the knack of being liked, and you know now where it belongs."
+  },
+  {
+   "key": "STAR taohua · reading.day.now",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "In your Home Chapter your charm stays bright, and people outside your home notice you as much as a partner does. That interest is more than you ask for, and it tests the closeness at home. What you keep close is chosen, and that choice is the gift at its best."
+  },
+  {
+   "key": "STAR taohua · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "From your late forties, your charm ripens rather than fades, and younger relatives seek you out. The attention runs wider than you ask. You give your warmth most freely to the few you have chosen."
+  },
+  {
+   "key": "STAR taohua · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "Your Late Chapter kept your charm alive, with the people after you and the friends of your later years seeking your company. The notice you drew went beyond what you wanted. You still carry an ease with people that starts conversations."
+  },
+  {
+   "key": "STAR taohua · reading.hour.now",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "In your Late Chapter your charm keeps people coming to you, and the people after you like being near you. Some notice comes from places you would rather it did not. What you hand on is the warmth itself, given to the people you choose."
+  },
+  {
+   "key": "STAR taohua · reading.month.coming",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "Your Rising Chapter carries a warm charm, and in study and first jobs you are liked before you have said much. Interest gathers around you faster than you want. You are at your clearest in those years when you choose who gets near."
+  },
+  {
+   "key": "STAR taohua · reading.month.lived",
+   "kind": "star_reading",
+   "page": "taohua",
+   "before": "Through your twenties you were sought out, at work and in the circles you moved in, and charm opened friendships quickly. More attention came your way than you asked for, and not all of it was kind. You came out of your Rising Chapter knowing who you let close."
+  },
+  {
+   "key": "STAR tianxi · arriving.year",
+   "kind": "star_arriving",
+   "page": "tianxi",
+   "before": "A year with this guest carries a festive pull, and good news gathers around you quickly. You set the tone at every gathering, though the ordinary weeks feel flatter than they are."
+  },
+  {
+   "key": "STAR tianxi · reading.day.lived",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "Your Home Chapter made your household the place where people gathered, and from your mid-thirties your home held more celebrations than most. A partner wanted some of the quieter evenings that the guests crowded out. What you kept from those years is a home that knows how to welcome people."
+  },
+  {
+   "key": "STAR tianxi · reading.day.now",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "Since your mid-thirties your home has become the place where friends bring their news. The cost lands on the quiet evenings, and a partner feels the guests eating into time meant for two. You are at ease here when the gatherings include the person you live with."
+  },
+  {
+   "key": "STAR tianxi · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "From your late forties, the people after you gather around your news and you gather around theirs. A house that lives for occasions finds the ordinary months slow. You give the younger ones a sense that joy is worth coming together for."
+  },
+  {
+   "key": "STAR tianxi · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "Your Late Chapter gave the people after you a reason to come back, and the family gatherings of your later years centred on you. Planning the next one filled the time between more than you meant. You still hold the knack of turning a plain day into an occasion."
+  },
+  {
+   "key": "STAR tianxi · reading.hour.now",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "In your Late Chapter the people after you bring their good news to you first, and your table is where the family meets. Waiting for the next occasion makes the slow weeks drag. What you pass on is the habit of marking small wins in company."
+  },
+  {
+   "key": "STAR tianxi · reading.month.coming",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "Your Rising Chapter holds a flair for celebration, and the circles of your study and first jobs form around shared good news. The draw of the next gathering pulls against the slow work that earns the news. You feel most at home in those years wherever people meet to mark something."
+  },
+  {
+   "key": "STAR tianxi · reading.month.lived",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "Your Rising Chapter ran on gatherings, and through your twenties you were the one who turned a result into a night out. Some of that energy went into planning the next celebration more than the work behind it. You still carry an easy sense of when a moment deserves marking."
+  },
+  {
+   "key": "STAR tianxi · reading.month.now",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "before": "In your Rising Chapter good news gathers around your work, and colleagues and friends bring their wins to you first. The cost is a restless eye on the next occasion, with the ordinary weeks between feeling thin. Your best work here comes from the circles you have already gathered."
+  },
+  {
+   "key": "STAR yima · arriving.year",
+   "kind": "star_arriving",
+   "page": "yima",
+   "before": "A year with this guest carries the urge to move, whether to a new address or a new line of work. The roots you planned to put down wait a little, and you end that year knowing more places that fit you."
+  },
+  {
+   "key": "STAR yima · reading.day.coming",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "From your mid-thirties your household carries a restless pull, and a partner lives with someone who wants new ground. Settling takes longer than you planned. You make a home out of motion itself, and it suits you better than standing still."
+  },
+  {
+   "key": "STAR yima · reading.day.now",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "In your Home Chapter your home stays on the move, with a partner and a household that change shape more often than most. The deep roots you hoped for grow slowly here. Your partnership holds best when you move together rather than apart."
+  },
+  {
+   "key": "STAR yima · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "From your late forties, your later work carries movement and new ground, and settling down keeps slipping further off. The people after you find you in more places than one. You stay curious and quick on your feet through these years."
+  },
+  {
+   "key": "STAR yima · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "Your Late Chapter kept you moving, and your later years took you to places and work you had not planned for. The people after you saw less of you than they wanted. You still carry the reach those years gave you."
+  },
+  {
+   "key": "STAR yima · reading.hour.now",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "In your Late Chapter you keep moving, into new places or new kinds of work, while others of your age stay put. The people after you catch you between moves. What you pass on is a readiness for new ground at any stage of life."
+  },
+  {
+   "key": "STAR yima · reading.month.coming",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "Your Rising Chapter carries a strong urge to move, and study or first jobs take you to new ground in quick succession. Each move leaves the settled life a little further off. You find your feet in a new place faster than the people around you."
+  },
+  {
+   "key": "STAR yima · reading.month.now",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "In your Rising Chapter work and study keep you on the move, and new cities or new teams come round faster than you planned. The roots you meant to put down stay shallow for now. You gain more from the motion than it takes from you."
+  },
+  {
+   "key": "STAR yima · reading.year.lived",
+   "kind": "star_reading",
+   "page": "yima",
+   "before": "Your Early Chapter moved you between houses, schools or the people who raised you, and the first home changed shape several times. You learned early to settle fast in a new place. What you carry from it is an ease with change that others have to build."
+  },
+  {
+   "key": "STAR huagai · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "huagai",
+   "before": "This decade turns you inward, toward art, belief or a long piece of thought that few around you follow. You find the solitude easier to carry than you feared, and the depth is yours to keep."
+  },
+  {
+   "key": "STAR taohua · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "taohua",
+   "before": "In your next decade your charm draws people in, and you are liked and sought out more than before. The attention comes faster than you can sort it, and you choose with care who gets close."
+  }
+ ]
+}

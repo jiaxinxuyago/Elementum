@@ -222,7 +222,7 @@ export function StarsPage({ S, tier, onUpgrade, Use }) {
   return (
     <>
       <div className="cardstock dp-head"><span className="laylab"><Use id="ico-spark" className="dp-labic" />YOUR STARS</span><span className="serifline el-teasetitle dp-title">{S.claim.text}</span>
-        <p className="body2" style={{ margin: 0 }}>The stars are an older, lighter layer of the reading, guests who visit your gates. Each one colours the gate it visits, and none of them overrides the characters in your seats.</p></div>
+        <p className="body2" style={{ margin: 0 }}>The stars are an older, lighter layer of your reading. Each one is a guest that colours one part of your life at certain ages, and none of them outweighs the rest of your chart.</p></div>
       {S.help.length > 0 && <><span className="dp-stepey dp-stephead">Guests who help</span>{S.help.map((s) => <StarCard key={s.id} s={s} kind="help" seeker={seeker} />)}</>}
       {S.test.length > 0 && <><span className="dp-stepey dp-stephead">Guests who test</span>{S.test.map((s) => <StarCard key={s.id} s={s} kind="test" seeker={seeker} />)}</>}
       {(S.arriving.length > 0 || years.length > 0) && <span className="dp-stepey dp-stephead">Guests on their way</span>}

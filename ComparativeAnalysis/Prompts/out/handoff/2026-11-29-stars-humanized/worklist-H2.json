@@ -1,0 +1,208 @@
+{
+ "units": [
+  {
+   "key": "STAR hongluan · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "hongluan",
+   "before": "Your next decade carries a strong pull of romance, and people are drawn to you with real warmth. Some of that attention arrives uninvited, and you decide who gets close."
+  },
+  {
+   "key": "STAR hongluan · arriving.year",
+   "kind": "star_arriving",
+   "page": "hongluan",
+   "before": "A year with this guest turns up the warmth in you, and attraction runs strongly both ways. That year love is easier to feel than to say, and you pick carefully whom you let near."
+  },
+  {
+   "key": "STAR hongluan · reading.day.coming",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "before": "From your mid-thirties your home carries a strong romantic current, and the bond with a partner runs warm. Feelings you keep to yourself build up quietly, and attention from beyond the home arrives unasked. You hold that warmth best when you say what you feel."
+  },
+  {
+   "key": "STAR hongluan · reading.day.lived",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "before": "Your Home Chapter ran warm, and the pull between you and a partner stayed strong for years. You kept tender feelings to yourself more than you needed to, and admirers came whether you wanted them or not. You still give your heart only where you have chosen."
+  },
+  {
+   "key": "STAR hongluan · reading.day.now",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "before": "In your Home Chapter romance runs strongly, and a partner feels the pull of you clearly. Attention you never asked for comes too, and some of your own feelings stay unsaid. What you want most here is to be loved, and you know exactly whom you let in."
+  },
+  {
+   "key": "STAR hongluan · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "before": "Your Late Chapter kept romance alive, and you drew affection from people who surprised you. Some of what you felt stayed private, and the people after you saw only part of it. You still carry a warmth that makes people want to be near you."
+  },
+  {
+   "key": "STAR hongluan · reading.month.coming",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "before": "Your Rising Chapter holds a strong current of attraction, and your twenties run warm with feeling. Interest you did not invite comes alongside the interest you want. You learn early in those years to sort the welcome from the unwelcome."
+  },
+  {
+   "key": "STAR hongluan · reading.month.now",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "before": "Your Rising Chapter runs warm with romance, and friends and colleagues feel your pull. You keep your strongest feelings quiet, while unwanted attention reaches you anyway. You are at ease in this chapter once you decide who earns your heart."
+  },
+  {
+   "key": "STAR jiangxing · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "jiangxing",
+   "before": "This decade gathers people around your lead, at work and among friends alike. The load of the whole group rests on you, and you keep it together more than you admit."
+  },
+  {
+   "key": "STAR jiangxing · arriving.year",
+   "kind": "star_arriving",
+   "page": "jiangxing",
+   "before": "A year this guest visits sets you at the front of a group that wants direction. That year people follow your call readily, and you feel the weight of every one of them."
+  },
+  {
+   "key": "STAR jiangxing · reading.day.lived",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "before": "Your Home Chapter made you the one the household rallied around. A partner leaned on your lead, and the weight of every family decision landed with you. You still hold groups together with a steadiness learned in those years."
+  },
+  {
+   "key": "STAR jiangxing · reading.day.now",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "before": "In your Home Chapter the household gathers around your lead, and a partner follows your direction more than they question it. Holding everyone together takes much of your strength. You lead best at home when you hand some of the weight back."
+  },
+  {
+   "key": "STAR jiangxing · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "before": "Your Late Chapter put you at the head of a group, and the people after you learned how to lead by following you. The weight of that place was heavy and constant. You still hold people together without needing to raise your voice."
+  },
+  {
+   "key": "STAR jiangxing · reading.month.coming",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "before": "Your Rising Chapter carries a natural command, and colleagues and friends fall in behind your plans. The group's weight lands on your shoulders early in your twenties. You grow into leading as you learn which loads are truly yours to carry."
+  },
+  {
+   "key": "STAR jiangxing · reading.month.now",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "before": "Your working years put you at the front, and colleagues gather around your plans without being asked. Most days the whole team leans its weight on you. What you want most here is to lead, and you do it well when the load is spread."
+  },
+  {
+   "key": "STAR jiangxing · reading.year.lived",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "before": "Your Early Chapter had other children following you at school and at play. Someone in your first home leaned on you to keep the younger ones in line, and you took that weight early. You still step forward when a group stalls."
+  },
+  {
+   "key": "STAR jinyu · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "jinyu",
+   "before": "Your next decade brings a gentler pace and a sharper eye for what is well made. People trust your taste in these years, and you find the softer life hard to push past."
+  },
+  {
+   "key": "STAR jinyu · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "jinyu",
+   "before": "This decade gives your life a smoother surface, with people ready to treat you well and good things within reach. The ease is real, and you lose some of your hunger for hard work inside it."
+  },
+  {
+   "key": "STAR jinyu · arriving.year",
+   "kind": "star_arriving",
+   "page": "jinyu",
+   "before": "A year with this guest brings grace to how you dress, speak and receive people. That year your manner carries you further than effort does, and you notice how little you have to push."
+  },
+  {
+   "key": "STAR jinyu · reading.day.coming",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "From your mid-thirties your home fills with good things chosen with care, and a partner relies on your eye. The softness of that life slows you down in ways you barely notice. You keep the grace best when some part of your week still asks real effort of you."
+  },
+  {
+   "key": "STAR jinyu · reading.day.lived",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "Your Home Chapter had a polished, gentle feel, and a partner came to trust your taste in almost everything. The ease of those years let some of your drive go slack. Your manner still smooths any household you walk into."
+  },
+  {
+   "key": "STAR jinyu · reading.day.now",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "Since your mid-thirties your home has carried a quiet polish, and guests relax the moment they arrive. A partner leans on your taste, though the easy pace can blunt your own ambitions. What you bring to this chapter is a grace that others find hard to copy."
+  },
+  {
+   "key": "STAR jinyu · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "Your Late Chapter was gracious and well kept, while the people after you learned style by watching you. That gentleness came at the price of the restless drive you once had. You still carry yourself with a polish that people remember."
+  },
+  {
+   "key": "STAR jinyu · reading.hour.now",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "In your Late Chapter good things reach you without much chasing, and people take care to treat you well. The people after you borrow your taste, though the ease can make new effort feel optional. You give the most in these years through the way you receive people."
+  },
+  {
+   "key": "STAR jinyu · reading.month.coming",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "Your Rising Chapter carries a polish that makes colleagues and friends warm to you quickly. The smoothness can leave your drive underused through your twenties. You do well in those years when grace and hard work arrive together."
+  },
+  {
+   "key": "STAR jinyu · reading.month.lived",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "Through your twenties your manner opened doors that effort alone would have taken longer to open. Colleagues trusted your taste, and the easy welcome softened your urge to push. You still know at a glance what makes a place feel right."
+  },
+  {
+   "key": "STAR jinyu · reading.month.now",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "before": "Your working years carry good clothes, good company and a manner people trust. The smooth path makes it easy to coast when you could be climbing. Your taste does the most for you in this chapter when your effort pulls the same way."
+  },
+  {
+   "key": "STAR lu · arriving.year",
+   "kind": "star_arriving",
+   "page": "lu",
+   "before": "A year with this guest pays you for what you already know how to do. Your work carries the weight that year, and you feel steadier for having earned it."
+  },
+  {
+   "key": "STAR lu · reading.day.lived",
+   "kind": "star_reading",
+   "page": "lu",
+   "before": "Your Home Chapter ran on your earning, and the household stood on skill nobody handed you. You found it hard to let a partner carry any of the load, even when they offered. You still measure a good week by what your hands produced."
+  },
+  {
+   "key": "STAR lu · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "lu",
+   "before": "From your late forties your living grows from your own skill more than from any employer. The work you know best keeps paying you, and the years you spent learning it start to show. You are at your strongest in these years when you work the craft you already have."
+  },
+  {
+   "key": "STAR lu · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "lu",
+   "before": "Your Late Chapter was paid for by the skill you had mastered, and it kept earning long after others had stopped learning theirs. You passed the method on to the people after you as your real gift. What you carry from those years is the plain pride of having earned it."
+  },
+  {
+   "key": "STAR lu · reading.hour.now",
+   "kind": "star_reading",
+   "page": "lu",
+   "before": "In your Late Chapter your living comes from skill you spent decades sharpening, and people seek you out by name. The people after you watch how you work more than they listen to what you say. You hold this part of life best when you let some of the work pass to younger hands."
+  },
+  {
+   "key": "STAR lu · reading.month.coming",
+   "kind": "star_reading",
+   "page": "lu",
+   "before": "In your Rising Chapter your first jobs show you that a skill of your own is worth more than any post you hold. You turn down help you could use, wanting to prove you did it unaided. You stand firmest in your twenties on work you can point to."
+  },
+  {
+   "key": "STAR lu · reading.year.lived",
+   "kind": "star_reading",
+   "page": "lu",
+   "before": "Your Early Chapter got you earning young, with small jobs and chores that made you proud. Someone in your first home showed you that work done well pays its way. You carried that into adult life, along with a stubborn dislike of being helped."
+  }
+ ]
+}

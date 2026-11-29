@@ -1,0 +1,611 @@
+{
+ "_note": "Texts that pass the humanized tests and stay as they are.",
+ "units": [
+  {
+   "key": "STAR guasu · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "guasu",
+   "text": "In this decade you spend long stretches alone and you stand firmer inside yourself. The cost is plain in the missed invitations and the evenings nobody calls, and you know better each season which people you want back."
+  },
+  {
+   "key": "STAR guasu · arriving.year",
+   "kind": "star_arriving",
+   "page": "guasu",
+   "text": "That year you keep more to yourself than usual, and the calm suits you. Some invitations go unanswered and the evenings stay still, and you finish the year knowing which friends you want near."
+  },
+  {
+   "key": "STAR guasu · line",
+   "kind": "star_line",
+   "page": "guasu",
+   "text": "Long seasons in your own company leave you steady and self-possessed."
+  },
+  {
+   "key": "STAR guasu · line.arriving",
+   "kind": "star_line",
+   "page": "guasu",
+   "text": "This decade gives you long quiet spells and a firmer hold on yourself."
+  },
+  {
+   "key": "STAR guasu · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "guasu",
+   "text": "From your late forties you keep long seasons of your own, and you need little from the crowd. The people after you call less when they find you so self-contained. You are clearest in these years about which of them you want close."
+  },
+  {
+   "key": "STAR guasu · reading.month.coming",
+   "kind": "star_reading",
+   "page": "guasu",
+   "text": "From your late teens you spend more time alone than your friends do, and you grow sure of yourself early. Many of the parties and trips of those years go on without you. You learn early which friends you want to go back to."
+  },
+  {
+   "key": "STAR guasu · reading.month.lived",
+   "kind": "star_reading",
+   "page": "guasu",
+   "text": "Through your twenties you kept long stretches for yourself, and your working years had a self-possessed calm. You turned down or missed many of the gatherings your circle built its ties on. You took from those years a clear view of the friends you missed most."
+  },
+  {
+   "key": "STAR guchen · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "guchen",
+   "text": "In this decade you need stretches of quiet even inside your closest ties, and you notice more than you say. A friend or partner takes that quiet as coldness, and you keep closest to the people who leave you space to watch."
+  },
+  {
+   "key": "STAR guchen · line",
+   "kind": "star_line",
+   "page": "guchen",
+   "text": "You keep an observer's eye and need quiet even inside closeness."
+  },
+  {
+   "key": "STAR guchen · line.arriving",
+   "kind": "star_line",
+   "page": "guchen",
+   "text": "This decade brings a need for quiet inside your closest ties."
+  },
+  {
+   "key": "STAR guchen · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "guchen",
+   "text": "From your late forties your eye rests on the people after you, steady and quiet, and you need time apart even from them. The younger ones read that reserve as a lack of interest. You give them most in the hours after you have had your quiet."
+  },
+  {
+   "key": "STAR guchen · reading.month.coming",
+   "kind": "star_reading",
+   "page": "guchen",
+   "text": "From your late teens you keep watch from the edge of every circle, at work and among friends. Colleagues read your quiet as distance and leave you out of the easy talk. You hold on to the friends who let you go quiet and still count you in."
+  },
+  {
+   "key": "STAR guchen · reading.month.lived",
+   "kind": "star_reading",
+   "page": "guchen",
+   "text": "Through your twenties you watched your circles more closely than you joined them, and you needed time apart even from good friends. Colleagues took that for coolness, and some ties thinned. You still carry the sharp eye those years trained in you."
+  },
+  {
+   "key": "STAR hongluan · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "hongluan",
+   "text": "This decade warms your heart and draws people toward you with a pull you can feel. What you feel mostly stays unspoken, and you hold more love inside than you show."
+  },
+  {
+   "key": "STAR hongluan · line",
+   "kind": "star_line",
+   "page": "hongluan",
+   "text": "You draw romance and feel attraction strongly."
+  },
+  {
+   "key": "STAR hongluan · line.arriving",
+   "kind": "star_line",
+   "page": "hongluan",
+   "text": "This decade carries a warm pull of romance toward you."
+  },
+  {
+   "key": "STAR hongluan · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "text": "From your late forties romance stays alive in you, and warmth draws people your way long after others assume it fades. The people after you learn how love is kept fresh by watching you. You give your heart in these years to the few you trust."
+  },
+  {
+   "key": "STAR hongluan · reading.hour.now",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "text": "In your later years attraction still runs warm in you, and people respond to it. The people after you see devotion in the way you love. You are open to being loved here, and you still decide who comes near."
+  },
+  {
+   "key": "STAR hongluan · reading.month.lived",
+   "kind": "star_reading",
+   "page": "hongluan",
+   "text": "Through your twenties romance pulled at you strongly, and attraction shaped much of how you spent your time. You hid feelings you wanted to show and drew attention you never chose. You came out of those years knowing whose closeness you value."
+  },
+  {
+   "key": "STAR huagai · line",
+   "kind": "star_line",
+   "page": "huagai",
+   "text": "A deep inner life that feeds art, faith and quiet work."
+  },
+  {
+   "key": "STAR huagai · line.arriving",
+   "kind": "star_line",
+   "page": "huagai",
+   "text": "This decade draws your attention inward, to art and solitary thought."
+  },
+  {
+   "key": "STAR huagai · reading.year.lived",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "As a child you had an inner world the first home did not always see, full of drawings, stories or questions about belief. That depth set you a little apart at school. You still carry the habit of making something whole by yourself."
+  },
+  {
+   "key": "STAR jiangxing · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "jiangxing",
+   "text": "Your next decade puts people behind you, and groups turn to you when they need a direction. You carry the weight of everyone who follows, and you hold steady under it."
+  },
+  {
+   "key": "STAR jiangxing · line",
+   "kind": "star_line",
+   "page": "jiangxing",
+   "text": "People rally to your lead and stay."
+  },
+  {
+   "key": "STAR jiangxing · line.arriving",
+   "kind": "star_line",
+   "page": "jiangxing",
+   "text": "This decade people gather behind your lead."
+  },
+  {
+   "key": "STAR jiangxing · reading.day.coming",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "text": "From your mid-thirties your household looks to you for direction, and a partner trusts your lead on the big decisions. You end up carrying more of the home's weight than you pass on. You hold a family together best when others lead the small things."
+  },
+  {
+   "key": "STAR jiangxing · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "text": "From your late forties the people after you look to you as the one who sets the course. Leading them asks you to carry plans that are no longer only yours. You are steadiest in these years when the group you hold has its own strength."
+  },
+  {
+   "key": "STAR jiangxing · reading.hour.now",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "text": "In your later years people still rally when you lead, with the people after you taking their cue from how you hold a group. Carrying everyone wears on you more than it once did. You gain the most in this chapter by training someone to lead beside you."
+  },
+  {
+   "key": "STAR jiangxing · reading.month.lived",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "text": "Through your twenties people followed your lead, in study and in your first jobs alike. You carried the group's problems as if they were your own, and that took more out of you than it showed. You keep a team together now with what you learned then."
+  },
+  {
+   "key": "STAR jiangxing · reading.year.now",
+   "kind": "star_reading",
+   "page": "jiangxing",
+   "text": "As a child you are the one others follow at school, and games go the way you call them. You feel answerable for the whole group, even for children who are not yours to mind. You lead most happily when the group is small and friendly."
+  },
+  {
+   "key": "STAR jiesha · line",
+   "kind": "star_line",
+   "page": "jiesha",
+   "text": "You take the chance before anyone else has decided."
+  },
+  {
+   "key": "STAR jiesha · line.arriving",
+   "kind": "star_line",
+   "page": "jiesha",
+   "text": "This decade quickens your hand on every chance that passes."
+  },
+  {
+   "key": "STAR jiesha · reading.month.lived",
+   "kind": "star_reading",
+   "page": "jiesha",
+   "text": "Through your twenties you took chances at work while friends and colleagues were still making up their minds. Some of your best early work went out without your name and came back as someone else's. You still carry that fast nerve, and you mark what you make now."
+  },
+  {
+   "key": "STAR jiesha · reading.year.now",
+   "kind": "star_reading",
+   "page": "jiesha",
+   "text": "At school and at home you spot a chance and take it before the others have decided. Classmates who speak first end up with credit for your ideas, and that stings. You are the first to move in your class, and that speed belongs to you."
+  },
+  {
+   "key": "STAR jinyu · line",
+   "kind": "star_line",
+   "page": "jinyu",
+   "text": "You carry good taste and a gentle, easy manner."
+  },
+  {
+   "key": "STAR jinyu · line.arriving",
+   "kind": "star_line",
+   "page": "jinyu",
+   "text": "This decade brings polish and people who treat you well."
+  },
+  {
+   "key": "STAR jinyu · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "text": "From your late forties life treats you gently, and the people after you come to you for your eye and your manners. The price is a slower pulse, with less hunger for the hard climb. You are well placed in these years to pass your taste on."
+  },
+  {
+   "key": "STAR jinyu · reading.year.now",
+   "kind": "star_reading",
+   "page": "jinyu",
+   "text": "As a child you are treated gently, and you already have a good eye for nice things. School comes easily when it is pleasant and harder when it is dull. You shine most when something gives you a reason to try for its own sake."
+  },
+  {
+   "key": "STAR kongwang · line.arriving",
+   "kind": "star_line",
+   "page": "kongwang",
+   "text": "This decade brings an empty seat that thins both gains and hardships."
+  },
+  {
+   "key": "STAR kongwang · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "kongwang",
+   "text": "From your late forties an empty seat stands near what you hope to hand on, and the reward of it comes slowly. The people after you take up less of your work than you planned, and waiting on them goes nowhere. You pass on most through the things you have already made."
+  },
+  {
+   "key": "STAR kuigang · line",
+   "kind": "star_line",
+   "page": "kuigang",
+   "text": "You decide fast and all the way, with no middle ground."
+  },
+  {
+   "key": "STAR lu · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "lu",
+   "text": "Your next decade brings your earning back to what your own hands can do. You stand straighter in these years on work nobody gave you and nobody can take back."
+  },
+  {
+   "key": "STAR lu · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "lu",
+   "text": "This decade ties your living to your skill, and each piece of work you finish adds to what you can ask for it. You find help hard to accept in these years, even when it is offered freely."
+  },
+  {
+   "key": "STAR lu · line",
+   "kind": "star_line",
+   "page": "lu",
+   "text": "You earn your living from a skill that is yours."
+  },
+  {
+   "key": "STAR lu · reading.day.coming",
+   "kind": "star_reading",
+   "page": "lu",
+   "text": "From your mid-thirties your home rests on what you earn with your own hands. A partner sees how much of your worth you tie to the work, and the hours it takes show at the table. What you build in these years holds because you made every part of it."
+  },
+  {
+   "key": "STAR lu · reading.month.lived",
+   "kind": "star_reading",
+   "page": "lu",
+   "text": "Through your twenties you earned your keep from what you could do, not from who you knew. That habit made you hard to help, and you worked longer hours than anyone asked of you. You still trust a skill learned slowly over any quick route."
+  },
+  {
+   "key": "STAR lu · reading.month.now",
+   "kind": "star_reading",
+   "page": "lu",
+   "text": "Your working years run on skill, and every job you take adds a little more to what you can do. You measure your worth in finished work, which makes slow weeks feel heavier than they are. You do your best earning here when the skill grows faster than the pay."
+  },
+  {
+   "key": "STAR lu · reading.year.now",
+   "kind": "star_reading",
+   "page": "lu",
+   "text": "As a child you already like having something that is yours because you made or earned it. School work you finish by yourself gives you more pride than praise does. You find asking for help harder than other children do, and you grow quickest when a grown-up lets you try first."
+  },
+  {
+   "key": "STAR taohua · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "taohua",
+   "text": "This decade makes you easy to like, and invitations and interest gather around you. More eyes turn your way than you wanted, and you learn which of them to answer."
+  },
+  {
+   "key": "STAR taohua · line",
+   "kind": "star_line",
+   "page": "taohua",
+   "text": "You draw people in with an easy, warm charm."
+  },
+  {
+   "key": "STAR taohua · line.arriving",
+   "kind": "star_line",
+   "page": "taohua",
+   "text": "This decade brings charm and a crowd of admirers."
+  },
+  {
+   "key": "STAR taohua · reading.year.lived",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "As a child you were easy to love, and the first home and the school around you made a fuss of you. The attention came before you knew what to do with it. You still read people fast and know when you are being charmed in return."
+  },
+  {
+   "key": "STAR taohua · reading.year.now",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "As a child you are the one others want to sit beside, and at school friends gather round you easily. Some of the attention arrives before you want it. You already know which friends you like best, and that knowing serves you well."
+  },
+  {
+   "key": "STAR tiande · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "tiande",
+   "text": "Your next decade carries a kind of quiet cover, and setbacks that reach you pass with less weight than they could. You come through its hard months with less damage than you braced for."
+  },
+  {
+   "key": "STAR tiande · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "tiande",
+   "text": "In this decade trouble touches you and then moves on, lighter than it first looked. You gain most from these years when you look back at what each close call showed you."
+  },
+  {
+   "key": "STAR tiande · line",
+   "kind": "star_line",
+   "page": "tiande",
+   "text": "Trouble reaches you, and passes over lightly."
+  },
+  {
+   "key": "STAR tiande · line.arriving",
+   "kind": "star_line",
+   "page": "tiande",
+   "text": "This decade softens the hard turns before they reach you."
+  },
+  {
+   "key": "STAR tiande · reading.day.coming",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "From your mid-thirties your home has a steady guard over it, and rough seasons in the household pass without leaving deep marks. Because trouble passes easily, you and a partner can skip the lesson inside it. You keep what matters most by talking through each scare after it has gone."
+  },
+  {
+   "key": "STAR tiande · reading.hour.now",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "In your later years setbacks brush past you and leave your work standing. That cover makes it easy to stop looking at what went wrong. You give the people after you something real when you show them how you came through."
+  },
+  {
+   "key": "STAR tiande · reading.month.lived",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "Through your twenties trouble kept missing you by a short distance, at work and among friends. You moved on fast each time and rarely asked why it went well. You still carry an easy steadiness in a crisis."
+  },
+  {
+   "key": "STAR tiande · reading.year.lived",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "As a child you came through the hard times in your first home with fewer marks than others did. Something kept the worst from reaching you, and you grew up without needing to learn why. You still trust that things come right in the end."
+  },
+  {
+   "key": "STAR tiande · reading.year.now",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "Right now hard days at school or in your first home pass you more gently than they pass others. Because they go so easily, you hardly stop to think about them. You come through rough weeks less shaken than you fear."
+  },
+  {
+   "key": "STAR tianxi · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "tianxi",
+   "text": "In your next decade you carry a knack for turning ordinary news into a reason to gather. The pull is toward the next party more than the plain days between, and you are happiest when the joy is shared with people you know well."
+  },
+  {
+   "key": "STAR tianxi · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "tianxi",
+   "text": "This decade gives your days a festive edge, and friends carry their glad tidings to you before anyone else. What you lose in quiet weeks you gain in a circle that knows how to celebrate."
+  },
+  {
+   "key": "STAR tianxi · line",
+   "kind": "star_line",
+   "page": "tianxi",
+   "text": "A gift for marking occasions, with good news that finds you."
+  },
+  {
+   "key": "STAR tianxi · line.arriving",
+   "kind": "star_line",
+   "page": "tianxi",
+   "text": "This decade carries gatherings, glad news and a festive mood."
+  },
+  {
+   "key": "STAR tianyi · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "tianyi",
+   "text": "Your next decade brings people of standing within reach, and a word from one of them carries further than your own record. You do best in it when you add your own work to every door they open."
+  },
+  {
+   "key": "STAR tianyi · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "tianyi",
+   "text": "In this decade older hands notice you early, and their backing arrives before your results do. What you build on top of that backing is the part that stays yours."
+  },
+  {
+   "key": "STAR tianyi · line",
+   "kind": "star_line",
+   "page": "tianyi",
+   "text": "Help from people of standing reaches you before you have proved yourself."
+  },
+  {
+   "key": "STAR tianyi · line.arriving",
+   "kind": "star_line",
+   "page": "tianyi",
+   "text": "This decade brings backing from someone with the power to vouch for you."
+  },
+  {
+   "key": "STAR tianyi · reading.month.lived",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "Through your twenties someone senior saw something in you and said so to the right people. That backing got you through doors your record alone could not open, and some of the climb was done for you. You still remember those names, and you pass the favour on."
+  },
+  {
+   "key": "STAR tianyi · reading.year.lived",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "As a child you had an older relative or a kind adult at school who took your side. Their backing gave you a start before you had done anything to earn it, and it left you slow to ask on your own. You still know how much one person's faith can do."
+  },
+  {
+   "key": "STAR wangshen · line",
+   "kind": "star_line",
+   "page": "wangshen",
+   "text": "You think several moves further than you show."
+  },
+  {
+   "key": "STAR wangshen · line.arriving",
+   "kind": "star_line",
+   "page": "wangshen",
+   "text": "This decade sharpens the strategy you keep behind your face."
+  },
+  {
+   "key": "STAR wangshen · reading.month.lived",
+   "kind": "star_reading",
+   "page": "wangshen",
+   "text": "Through your twenties you kept your real plans behind a calm face in your first jobs and your studies. Friends and colleagues heard what you meant to do only once it was done. You still carry that strategic streak, and you know who you let see past it."
+  },
+  {
+   "key": "STAR wangshen · reading.year.now",
+   "kind": "star_reading",
+   "page": "wangshen",
+   "text": "At school and at home your mind runs further than what you say, and you keep your plans quiet until they are ready. The adults around you hear about them late. You feel safest when not everything about you is on view."
+  },
+  {
+   "key": "STAR wenchang · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "wenchang",
+   "text": "Your next decade sharpens your way with words, and reading and writing come quicker than they did before. You get through its hard problems by putting them into sentences."
+  },
+  {
+   "key": "STAR wenchang · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "wenchang",
+   "text": "This decade gives your mind a lettered edge, and exams and close reading suit you well. You lean toward the page in these years more than toward the people near you."
+  },
+  {
+   "key": "STAR wenchang · line",
+   "kind": "star_line",
+   "page": "wenchang",
+   "text": "You have a quick, lettered mind that works best in words."
+  },
+  {
+   "key": "STAR wenchang · line.arriving",
+   "kind": "star_line",
+   "page": "wenchang",
+   "text": "This decade sharpens your reading, writing and command of language."
+  },
+  {
+   "key": "STAR wenchang · reading.month.lived",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "Through your twenties you were the one who read the brief properly and wrote it up well. Study came easily and became a place to hide from people at times. You still trust words to get you through a hard problem, and they do."
+  },
+  {
+   "key": "STAR wenchang · reading.year.lived",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "As a child you read early and wrote well, and school rewarded you for it. Books were easier company than some of the people in your first home. You still reach for words first when a problem gets hard."
+  },
+  {
+   "key": "STAR wenchang · reading.year.now",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "At school you read fast and write clearly, and tests suit you more than games do. Books feel easier to be with than most games or crowds. You understand things best once you put them into sentences of your own."
+  },
+  {
+   "key": "STAR yangren · line",
+   "kind": "star_line",
+   "page": "yangren",
+   "text": "You guard what is yours and refuse to bend."
+  },
+  {
+   "key": "STAR yangren · line.arriving",
+   "kind": "star_line",
+   "page": "yangren",
+   "text": "This decade hardens your will around the things you protect."
+  },
+  {
+   "key": "STAR yangren · reading.month.lived",
+   "kind": "star_reading",
+   "page": "yangren",
+   "text": "Through your twenties you held your ground at work and in study, and nobody moved you once you had decided. That firmness kept your own work safe, and it also pushed back friends and colleagues who wanted a say. You still carry the same grip, along with a sharper eye for when it helps."
+  },
+  {
+   "key": "STAR yangren · reading.year.now",
+   "kind": "star_reading",
+   "page": "yangren",
+   "text": "At home and at school you guard what you see as yours, and you refuse to give way once you dig in. Other children and the grown-ups at home feel that push. You are strongest when the thing you defend is a friend or a fair turn."
+  },
+  {
+   "key": "STAR yima · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "yima",
+   "text": "In your next decade you carry a restless, moving energy, and fresh towns and lines of work pull you onward. You settle less than you planned, but you come away richer in places and people."
+  },
+  {
+   "key": "STAR yima · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "yima",
+   "text": "This decade keeps you moving, between places, roles or the people you work with. Each move costs a little of the steady life you had in mind, and you gain ground you did not have before."
+  },
+  {
+   "key": "STAR yima · line",
+   "kind": "star_line",
+   "page": "yima",
+   "text": "You carry a restless gift for new ground and movement."
+  },
+  {
+   "key": "STAR yima · line.arriving",
+   "kind": "star_line",
+   "page": "yima",
+   "text": "This decade sets you moving toward new places and new work."
+  },
+  {
+   "key": "STAR yima · reading.day.lived",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "From your mid-thirties your home moved with you, and the household you built with a partner changed address or rhythm more than you planned. The settled years you wanted arrived in shorter pieces. You kept a home that travels well, and you still carry that ease."
+  },
+  {
+   "key": "STAR yima · reading.year.now",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "As a child you carry a restless streak, and the first home or the school around you shifts more than other children's do. Settling in takes you less time than it takes most. You are quick to find your footing wherever you land."
+  },
+  {
+   "key": "STAR yuede · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "yuede",
+   "text": "Your next decade gives you a knack for mending, and what breaks around you finds a use in your hands. You find the gain inside each loss, though you also carry repairs that belong to others."
+  },
+  {
+   "key": "STAR yuede · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "yuede",
+   "text": "This decade turns your setbacks into material, and kindness you gave out years ago comes back to you. You carry more of other people's mending than is fair in these years."
+  },
+  {
+   "key": "STAR yuede · line",
+   "kind": "star_line",
+   "page": "yuede",
+   "text": "You turn a bad turn into something useful, quietly."
+  },
+  {
+   "key": "STAR yuede · line.arriving",
+   "kind": "star_line",
+   "page": "yuede",
+   "text": "This decade helps you mend what breaks and keep the gain."
+  },
+  {
+   "key": "STAR yuede · reading.hour.now",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "In your later years you see the use in a setback before others finish counting the cost. Younger people come to you to fix what they broke, and you carry it. You give the people after you the most by showing them the good hidden in a loss."
+  },
+  {
+   "key": "STAR yuede · reading.month.lived",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "Through your twenties you made something of every setback, at work and among friends. People brought you their messes, and you mended more than your part. You still turn a loss into material without thinking about it."
+  },
+  {
+   "key": "STAR yuede · reading.year.lived",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "As a child you were the one who smoothed things over in your first home. You learned early to find something good in a hard week, and you carried others' upsets too. You still mend before you complain."
+  },
+  {
+   "key": "STAR yuede · reading.year.now",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "At school and at home you turn a bad day into a lesson worth keeping. You patch up quarrels between friends, and that work is heavy for someone so young. You find the good inside a loss faster than most people around you."
+  }
+ ]
+}
