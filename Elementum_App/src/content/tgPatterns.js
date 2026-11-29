@@ -24,7 +24,7 @@ export const TG_PATTERNS = [
     targets: ['Career', 'Health'],
     line: 'Your chart holds a rare pairing, in which your ease keeps your pressure in check. Stress that grinds other people down becomes production in you, and your calmest work happens close to the deadline.',
     reading: 'Stress reaches you already half handled, which is rare. Deadlines that wear other people down turn into output in your hands, and you are at your calmest when the pressure is closest. You produce that composure, and it costs you energy. Protect the rest, the craft, and the small pleasures it comes from, and pressure keeps working for you.',
-    fused_line: 'Your ease sits right beside your pressure, so you keep a firm hold on every strain that reaches you.',
+    fused_line: 'You keep your ease right beside your pressure and hold firm against every strain that reaches you.',
   },
   {
     key: 'shang_guan_pei_yin', zh: '伤官配印', en: 'The Virtuoso harnessed by the Sage',
@@ -48,7 +48,7 @@ export const TG_PATTERNS = [
     targets: ['Career'],
     line: 'Your chart carries an old clash between brilliance and rank. Your talent chafes exactly where your career climbs. Work runs smoothest when that talent has a stage inside the structure, under a title with some give in it.',
     reading: 'You keep correcting the very structures you are climbing. Under close supervision you dim and chafe, and you do your brightest work where you are given the most freedom. Choose settings that permit your candor, such as your own practice, your own desk, or a title that bends a little. Then your urge to correct turns into reform.',
-    fused_line: 'Your voice and your role are tied together, so the first thing you argue with is the position you hold.',
+    fused_line: 'You keep your voice and your role tied together, which makes the position you hold your first argument.',
   },
   {
     key: 'sha_yin_xiang_sheng', zh: '杀印相生', en: 'Pressure feeds the Sage',
@@ -56,7 +56,7 @@ export const TG_PATTERNS = [
     targets: ['Career', 'Growth', 'Mind'],
     line: 'Pressure and protection feed each other in your chart. Your hard chapters keep making you wiser and more senior. What tests you also promotes you, and this grows stronger as you age.',
     reading: 'Hardship keeps turning into wisdom and rank for you, and that pull is strong. You have come out of each heavy chapter promoted, qualified, or deeper as a person, and usually all three. It strengthens with age. Treat a heavy load as a ladder you are climbing. Rest between climbs, because turning strain into growth uses you up.',
-    fused_line: 'Pressure and learning are joined in you, so you rarely meet a strain without learning from it.',
+    fused_line: 'You learn from pressure and rarely meet a strain without taking something from it.',
   },
   {
     key: 'bi_jie_duo_cai', zh: '比劫夺财', en: 'The peers contest the purse',
@@ -72,7 +72,7 @@ export const TG_PATTERNS = [
     targets: ['Wealth', 'Career'],
     line: 'The things you create become income with rare ease, because making feeds earning directly in your chart. Build one channel where creating flows straight to earning, and keep it yours.',
     reading: 'What you make turns into money with unusual ease. The work that feels like play earns you more than the work that feels like duty, and this improves with age. Keep one channel where creating flows straight to earning, and protect your appetite to make things. Your income depends on it.',
-    fused_line: 'Making and earning are so closely linked for you that you barely see a line between your craft and your income.',
+    fused_line: 'You link making and earning so closely that you barely see a line between your craft and your income.',
   },
   {
     key: 'cai_guan_xiang_sheng', zh: '财官相生', en: 'Wealth underwrites rank',
@@ -80,7 +80,7 @@ export const TG_PATTERNS = [
     targets: ['Career', 'Wealth'],
     line: 'Your earnings feed your standing. Your hard work turns into titles and your resources into reputation, and you rise by being worth promoting. Negotiate rank as deliberately as you earn.',
     reading: 'What you earn keeps turning into standing, steadily, like an engine running in the background. When you bank results, people offer you titles, and through your middle decades your property and your position strengthen each other. Your one weak point is asking for too little. Negotiate rank as deliberately as you earn it, and make sure someone senior sees what you have delivered.',
-    fused_line: 'Your money and your rank work together, so each gain you make quietly argues for your next step up.',
+    fused_line: 'You keep money and rank working together, and each gain you make argues quietly for your next step up.',
   },
   {
     key: 'guan_yin_xiang_sheng', zh: '官印相生', en: 'Rank shelters the scholar',
@@ -88,6 +88,6 @@ export const TG_PATTERNS = [
     targets: ['Career', 'Mind'],
     line: 'In your chart, structure supports learning. Organisations treat you well, and you find mentors inside them. You rise steadily, one step after another.',
     reading: 'You travel a protected road. The structures you work inside keep teaching you, and the positions you hold keep sheltering you. You find mentors within hierarchies, you are promoted without scandal, and your name gains weight slowly and durably. Your one risk is staying in a structure after it has stopped being worth it. Review the ladder you are on every few years, then keep climbing.',
-    fused_line: 'Your rank and your learning grow together, and you don’t gain one without the other.',
+    fused_line: 'You grow in rank and in learning together, gaining little of one without the other.',
   },
 ];

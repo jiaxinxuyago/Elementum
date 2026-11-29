@@ -55,11 +55,11 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 |---|---|---|---|---|---|---|
 | Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A (2026-11-29) | 495 lines landed 2026-11-29. Ten "Your nature" paragraphs with the owner |
 | Domains | 803 | 772 | 31 | 0 | After DOM-P2 and DOM-FW2 land | |
-| Seat readings | 790 | 89 | 561 | 140 | same | |
+| Seat readings | 790 | 89 | 561 | 140 | After DOM-P2 and DOM-FW2 land | Not started. Its `domain_readings` (160 lines, `positions.js`) are Domains' and are not the `k2_domain_readings` this session rewrote |
 | Energy Blueprint | 429 | 284 | 145 | | same | |
-| Life Chapters | no count yet | | | | | |
-| Stars | 283 | about 102 | about 181 | 20 (19 guest names, the page title) | With the owner: STAR-HS1, HS2, HS3, HP1, HT (https://claude.ai/artifact/JqKtR2LQhTnnJX9QP4ALpW; commit fceb231) | |
-| Your Almanac | 370 | 236 | 134 | 0 | With the owner (ALM-H1, ALM-H2) | |
+| Life Chapters | 484 | 421 after the frame | 63, plus 368 openings on the energy-first frame (owner F A) | 0 | 21-line sample with the owner: LC-S1, S2, S3 (https://claude.ai/artifact/2PCCQdSJHH8bw1K51oyxgB) | Not started |
+| Stars | 283 | about 102 | about 181 | 20 | Ruled HS1–HS3 A, HP1 A, T1–T24 A (HS1 is for Stars only) | Landed 2026-11-29: 182 texts (aa1541f). Next: its section audit (R3) |
+| Your Almanac | 370 | 236 | 134 | 0 | Ruled ALM-H1 A, ALM-H2 A | Landed 2026-11-29: 119 units (a2ea74f, 4edd30f). Nothing open |
 
 Domains' figures are its own (`humanized-language/domains/COUNTS.md`, commit 8075ac9).
 

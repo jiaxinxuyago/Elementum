@@ -1557,14 +1557,14 @@ export const DOMAINS_CONTENT = {
     "Career": "Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you.",
     "Wealth": "You also turn money into position, feeling richer when a gain comes with respect than when it comes alone."
    },
-   "fused_line": "Your money and your rank work together, so each gain you make quietly argues for your next step up."
+   "fused_line": "You keep money and rank working together, and each gain you make argues quietly for your next step up."
   },
   "guan_yin_xiang_sheng": {
    "readings": {
     "Career": "You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way.",
     "Mind": "You also learn well inside a frame like a school or a discipline, studying on long after the course has ended."
    },
-   "fused_line": "Your rank and your learning grow together, and you don’t gain one without the other."
+   "fused_line": "You grow in rank and in learning together, gaining little of one without the other."
   },
   "sha_yin_xiang_sheng": {
    "readings": {
@@ -1572,13 +1572,13 @@ export const DOMAINS_CONTENT = {
     "Growth": "Underneath, you answer the years that weigh on you with study and the people who steady you, ending every heavy stretch more sure of who you are.",
     "Mind": "Underneath, you turn pressure into understanding, and the hardest years of your life are the ones that taught you how to think."
    },
-   "fused_line": "Pressure and learning are joined in you, so you rarely meet a strain without learning from it."
+   "fused_line": "You learn from pressure and rarely meet a strain without taking something from it."
   },
   "shang_guan_jian_guan": {
    "readings": {
     "Career": "You also keep correcting the very structures you climb, doing your brightest work wherever the rules are loosest."
    },
-   "fused_line": "Your voice and your role are tied together, so the first thing you argue with is the position you hold."
+   "fused_line": "You keep your voice and your role tied together, which makes the position you hold your first argument."
   },
   "shang_guan_pei_yin": {
    "readings": {
@@ -1592,14 +1592,14 @@ export const DOMAINS_CONTENT = {
     "Wealth": "What you make turns into money more easily for you than for most, and the work that feels like play is the work that pays you best.",
     "Career": "You also rise by making more rather than by climbing, as each piece of work you finish brings the next one to your door."
    },
-   "fused_line": "Making and earning are so closely linked for you that you barely see a line between your craft and your income."
+   "fused_line": "You link making and earning so closely that you barely see a line between your craft and your income."
   },
   "shishen_zhi_sha": {
    "readings": {
     "Career": "Underneath, you do your calmest work closest to pressure, because the deadlines that grind other people turn into steady output in your hands.",
     "Health": "You find your protection in comfort, because good food and work with your hands turn pressure into something you can use."
    },
-   "fused_line": "Your ease sits right beside your pressure, so you keep a firm hold on every strain that reaches you."
+   "fused_line": "You keep your ease right beside your pressure and hold firm against every strain that reaches you."
   },
   "xiao_shen_duo_shi": {
    "readings": {

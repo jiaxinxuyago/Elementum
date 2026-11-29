@@ -7,7 +7,7 @@
         "id": "shishen_zhi_sha",
         "key": "食神制杀",
         "canonical_name": "The Artisan checks the General",
-        "value": "Your ease sits right beside your pressure, so you keep a firm hold on every strain that reaches you."
+        "value": "You keep your ease right beside your pressure and hold firm against every strain that reaches you."
       },
       {
         "id": "shang_guan_pei_yin",
@@ -25,13 +25,13 @@
         "id": "shang_guan_jian_guan",
         "key": "伤官见官",
         "canonical_name": "The Virtuoso confronts the Magistrate",
-        "value": "Your voice and your role are tied together, so the first thing you argue with is the position you hold."
+        "value": "You keep your voice and your role tied together, which makes the position you hold your first argument."
       },
       {
         "id": "sha_yin_xiang_sheng",
         "key": "杀印相生",
         "canonical_name": "Pressure feeds the Sage",
-        "value": "Pressure and learning are joined in you, so you rarely meet a strain without learning from it."
+        "value": "You learn from pressure and rarely meet a strain without taking something from it."
       },
       {
         "id": "bi_jie_duo_cai",
@@ -43,19 +43,19 @@
         "id": "shi_shang_sheng_cai",
         "key": "食伤生财",
         "canonical_name": "The maker’s economy",
-        "value": "Making and earning are so closely linked for you that you barely see a line between your craft and your income."
+        "value": "You link making and earning so closely that you barely see a line between your craft and your income."
       },
       {
         "id": "cai_guan_xiang_sheng",
         "key": "财官相生",
         "canonical_name": "Wealth underwrites rank",
-        "value": "Your money and your rank work together, so each gain you make quietly argues for your next step up."
+        "value": "You keep money and rank working together, and each gain you make argues quietly for your next step up."
       },
       {
         "id": "guan_yin_xiang_sheng",
         "key": "官印相生",
         "canonical_name": "Rank shelters the scholar",
-        "value": "Your rank and your learning grow together, and you don’t gain one without the other."
+        "value": "You grow in rank and in learning together, gaining little of one without the other."
       }
     ]
   }
