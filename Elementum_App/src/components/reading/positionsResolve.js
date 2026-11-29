@@ -20,6 +20,8 @@ import { ELEMENT_TO_PIGMENT } from '../../styles/elementPigments.js';
 import { TG_PERSONA } from '../../content/index.js';
 import { SLOTS, GATES, CHAPTERS, positionTerm, positionZh, POSITION_READINGS } from '../../content/positions.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
+import { pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/pairings.js';
+import { structureOf } from '../../engine/depth/index.js';
 
 const GOD_ID = {
   '比肩': 'bijian', '劫财': 'jiecai', '食神': 'shishen', '伤官': 'shangguan',
@@ -71,9 +73,12 @@ export function resolvePositions(chart, hourUnknown = false) {
   // sharing one pillar (the strongest classical trigger — 偏印+食神 in
   // one pillar MUST reveal 印枭夺食) appends the fused line.
   const present = new Set(out.map((x) => x.god));
+  // AU-1 A (owner 2026-11-29): the seat card weaves a pairing in only under the same classical condition the Blueprint
+  // and the Domains pages use (R2 A), read with the band the reader is shown.
+  const pctx = pairingContext(chart, out, { structure: structureOf(chart, { strength: ruleStrength(chart), hourUnknown }).key });
   for (const tp of TG_PATTERNS) {
     const [a, b] = tp.gods;
-    if (a.some((g) => present.has(g)) && b.some((g) => present.has(g))) {
+    if (a.some((g) => present.has(g)) && b.some((g) => present.has(g)) && pairingHolds(tp.key, pctx)) {
       const fused = ['year', 'month', 'hour'].some((gk) => {
         const atGate = out.filter((x) => x.gateKey === gk);
         return atGate.some((x) => a.includes(x.god)) && atGate.some((x) => b.includes(x.god));

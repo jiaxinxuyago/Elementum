@@ -22,7 +22,7 @@ import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { GATES } from '../../content/positions.js';
 import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2 } from './domainsResolve.js';
-import { pairingContext, pairingHolds, STATE_PAIRING } from '../../engine/depth/pairings.js';
+import { pairingContext, pairingHolds, STATE_PAIRING, ruleStrength } from '../../engine/depth/pairings.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf, STRUCTURE_NAME } from '../../engine/depth/index.js';
 import { relationOf } from '../../engine/index.js';
 // Life Chapters, energy first (owner 2026-10-21, L1–L10 A, live): its own resolver; the round-1 path retired (A4)
@@ -202,7 +202,7 @@ export function resolveBlueprint(chart, positions, opts = {}) {
   const dm = chart.pillars.day.stem; const dmEl = STEM_EL[dm];
   // 1 · the structure
   const v2 = opts.bpRules ?? DEPTH_RULES_V2;
-  const s = structureOf(chart, { strength: chart.dayMaster?.strength, hourUnknown: hu, luck: chart.luckPillars, rules: v2 ? 'v2' : 'v1' });
+  const s = structureOf(chart, { strength: ruleStrength(chart), hourUnknown: hu, luck: chart.luckPillars, rules: v2 ? 'v2' : 'v1' });
   const sGod = STRUCT_GOD[s.key] || s.key; const P = persona(sGod);
   const reading = unit(`STRUCTURE ${STRUCT_ID[s.key]} · reading`, `Your chart is built around the ${P}, and its ${GLOSS[sGod]} organises the rest of your reading.`);
   const w = s.why; const holder = persona(w.holder);

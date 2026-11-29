@@ -24,7 +24,7 @@ import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { periodOf } from '../../engine/almanac/index.js';
 import { structureOf } from '../../engine/depth/chartDepth.js';
-import { pairingContext, pairingHolds } from '../../engine/depth/pairings.js';
+import { pairingContext, pairingHolds, ruleStrength } from '../../engine/depth/pairings.js';
 import { BLUEPRINT_RULES_LIVE } from '../../liveFlags.js';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 
@@ -83,7 +83,7 @@ export function resolveDomains(chart, positions, content, opts = {}) {
   const who = readerAge(chart, opts.year, opts.today) || { age: 30, birthYear: null, nowYear: null };
   const { age, birthYear } = who;
   const rulesV2 = opts.bpRules ?? DEPTH_RULES_V2;
-  const pctx = rulesV2 ? pairingContext(chart, positions, { structure: structureOf(chart, { strength: chart.dayMaster?.strength, hourUnknown }).key }) : null;
+  const pctx = rulesV2 ? pairingContext(chart, positions, { structure: structureOf(chart, { strength: ruleStrength(chart), hourUnknown }).key }) : null;
   const cur = gateIdx(age);
   const yearAt = (a) => (birthYear == null ? null : birthYear + a);
   const S = content?.seats || {}; const D = content?.decades || {};

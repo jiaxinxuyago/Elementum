@@ -9,6 +9,7 @@
 // ctx: { has(...gods), shows(...gods), strong, weak, dm, mb, structure }
 // ===================================================================
 
+import { buildEnergyChart } from '../buildEnergyChart.js';
 export const PAIRING_RULES = {
   shishen_zhi_sha: {
     when: (c) => !c.shows('偏印', '正印') && !c.shows('偏财', '正财'),
@@ -60,10 +61,18 @@ export const PAIRING_RULES = {
 // a pairing the STATE already names is not printed again (R2 A, audit X-007)
 export const STATE_PAIRING = { virtuoso: 'shang_guan_jian_guan', magistrate: 'shang_guan_jian_guan', alchemist: 'xiao_shen_duo_shi', starved: 'xiao_shen_duo_shi', peers: 'bi_jie_duo_cai' };
 
+// AU-1 A (owner 2026-11-29): the depth rules read the band the reader is shown, not the raw strength word. A "moderate"
+// chart with one other energy dominant reads Overfueled or Underfueled on the page (energyRoles.resolveBand); the
+// structure states and the pairings follow it, so no page names a pairing or a state its own band contradicts.
+const BAND_STRENGTH = { concentrated: 'strong', open: 'weak', balanced: 'moderate' };
+export function ruleStrength(chart) {
+  try { return BAND_STRENGTH[buildEnergyChart(chart).band] || chart.dayMaster?.strength || ''; } catch { return chart.dayMaster?.strength || ''; }
+}
+
 /** The context a pairing is read in: what the chart seats (stems and branches' main stems), what shows on a stem, the strength. */
-export function pairingContext(chart, positions, { structure = null } = {}) {
+export function pairingContext(chart, positions, { structure = null, strength = null } = {}) {
   const S = new Set(positions.map((p) => p.god)); const T = new Set(positions.filter((p) => p.kind === 'stem').map((p) => p.god));
-  const st = chart.dayMaster?.strength || '';
+  const st = strength ?? ruleStrength(chart);
   return { has: (...g) => g.some((x) => S.has(x)), shows: (...g) => g.some((x) => T.has(x)), strong: /strong/.test(st), weak: /weak/.test(st), dm: chart.pillars.day.stem, mb: chart.pillars.month.branch, structure };
 }
 
