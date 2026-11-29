@@ -40,3 +40,16 @@ M2–M9 are no longer open: tracker row 14 is out of date.
 ## Blocking the compile
 
 Nothing. If the owner rules N3 A, about 27 lines change through the station before the language pass starts.
+
+## Update, 2026-11-29: the owner ruled everything A
+
+- **Applied:**
+  - N3, 27 lines through the station.
+  - M1R, the engine luck start. `ENGINE_VERSION` 5 moves the decades of about 9% of charts, on every section: about 2% by ten years and 7% by one.
+- **For the design director, with the compile (N5 A):** the Life Chapters page keeps every line for now. The proposed shorter view:
+  - the current chapter in full;
+  - the current and next decade with their lines;
+  - other decades as labels with the lift meter;
+  - lived chapters keep their energy line.
+- **Nothing in Life Chapters waits on the owner now.** The language-pass sample is next.
+

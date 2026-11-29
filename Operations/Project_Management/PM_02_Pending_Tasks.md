@@ -131,10 +131,8 @@ Session "Elementum Life Chapters reading content" (session_01LKbtNcH4nTofFBwRv1H
 - **Code:** `src/components/reading/chaptersResolve.js` and `src/components/journey/ChaptersViews.jsx` with `chapters.css`. The switch is `CHAPTERS_ENERGY = true`, on both sites since 2026-10-21. The seat sheet's chapter line (W5) swapped with it. The old `DecadePage.jsx` route is retired (A4, 2026-11-14): the decade tile opens Life Chapters and an old `#app-decade` link lands on Your reading.
 - **Audit:** `node ComparativeAnalysis/Prompts/audit/pages.mjs --surface chapters --out <dir>`.
 - **Section audit (2026-10-21):** report https://claude.ai/artifact/FkWXmmASh6EeMP9N4YR3cc. The owner ruled M1–M9 A and MINOR A on 2026-11-14. The polish round landed (`ea3c04c`), then a sealed re-audit (report https://claude.ai/artifact/C5mHHAkiuw8htbNWvVy3SW): every ruled check holds, mean B 3.11. Its TWEAKs are in, and 29 of its 65 MINORs were adopted under PM_04 D2 (ledger `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/life-chapters/reaudit/minors/LEDGER.md`). The section is not frozen.
-- **Waiting on the owner (PM_04 §3):**
-  - LC-N1 to LC-N6, the re-audit MAJORs: reader-last year and landing lines, joints, scarcity words, one carrier family per function, page length, heavy year closes. The other 30 MINORs wait on them.
-  - LC-M1R (engine): with `EXACT_TERMS` on, births on a solar-term day still start their decades about ten years off (about 2% of charts), because the start-age count compares dates, not instants.
-  - LC-P1: whether the 72 chapter lines with age frames ("Since your late forties") follow the Domains ruling DOM-P1. The recommendation is to keep them.
+- **Ruled 2026-11-29 (all A):** N3 applied (27 grow lines, welcome words); M1R applied in the calculator (the luck start counts from the birth instant, ENGINE_VERSION 5); P1 keeps the age frames; N1, N2, N4, N6 and F are rules for the language pass; N5 keeps every line and hands the view to the design director.
+- **The language pass (H1 A):** steps 1 and 2 done (`ComparativeAnalysis/Evaluations/humanized-2026-11-29/life-chapters/STEP1.md`); the sample next.
 - **Next:** Your Almanac's Year page reads the shared year lines (L9 A; note in `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/04_FROM_LIFE_CHAPTERS.md`).
 
 ## DM — the Day Master diagnosis and the merged "Your reading" (owner 2026-10-17 →)

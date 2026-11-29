@@ -28,11 +28,11 @@
 | `units.ENERGY action · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Action, though your chart leans away from it. Since your late forties there has been a steady pull to manage, to keep accounts and settle what the people after you ask for. You keep a walk before the day's requests begin, and that quiet hour holds the rest together. |
 | `units.ENERGY action · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Action, and your chart is ready to use it. From your late teens there is work within reach and money you earn yourself, while the first things you try pay their way. You find out early that a plan only counts once you start it. |
 | `units.ENERGY action · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Action, and your chart welcomed every bit of it. From your late teens to your mid-thirties there was always something within reach, a chance to earn or a door that opened when you pushed. You came out of those years sure of your own hands. |
-| `units.ENERGY action · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Action, and your chart has been waiting for it. Since your late teens, work and study have kept handing you things to take hold of, a first wage or a venture that pays its way. You reach a little further each year, and the misses teach as much as the catches. |
+| `units.ENERGY action · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Action, and your chart puts it to good use. Since your late teens, work and study have kept handing you things to take hold of, a first wage or a venture that pays its way. You reach a little further each year, and the misses teach as much as the catches. |
 | `units.ENERGY action · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Action, and your chart works against it. From your late teens there are offers on every side, and each wants your time and a share of what you earn. You do best saying no more often than yes, and finishing one thing before the next. |
 | `units.ENERGY action · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Action, and your chart wanted less of it. Between your late teens and your mid-thirties work came with too many openings at once, each one asking for a piece of you. A friend with a level head steadied you, and from them you learned which chances to let pass. |
 | `units.ENERGY action · chapter.month.release.now` | Your Rising Chapter carries {el}, the energy of Action, more than your chart can use. Since your late teens there has been more to chase than you could catch, offers and side ventures and people who want a share. You get through by finishing what you started before saying yes to the next thing. |
-| `units.ENERGY action · chapter.year.grow.lived` | Your Early Chapter carried {el}, the energy of Action, and your chart was hungry for it. The home you grew up in gave you things to do and things to reach for. You learned young that effort gets you what you want. |
+| `units.ENERGY action · chapter.year.grow.lived` | Your Early Chapter carried {el}, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort gets you what you want. |
 | `units.ENERGY action · chapter.year.grow.now` | Your Early Chapter carries {el}, the energy of Action, and your chart takes to it gladly. Since your first years you have wanted to do things rather than watch them, building, fixing and saving up for what you want. You learn by trying, and each thing you finish shows you what your hands can do. |
 | `units.ENERGY action · chapter.year.release.lived` | Your Early Chapter carried {el}, the energy of Action, into a chart that did better without it. Your first home was busy with getting and keeping, and the grown-ups around you counted every effort. You grew up restless, and an older relative's patience taught you to slow your reach. |
 | `units.ENERGY action · chapter.year.release.now` | Your Early Chapter carries {el}, the energy of Action, and your chart does better without it. Since your first years there has always been something more to want, with a new thing to chase each week. You slow down when an older relative sits with you until one plan is finished. |
@@ -65,7 +65,7 @@
 | `units.ENERGY action · decade.grow.late.now` | This decade brings {el} and the Action your chart wants, with plans for the house that come together and money that goes where you send it. What you built keeps its value. You take on the projects you choose and see each one through. |
 | `units.ENERGY action · decade.grow.lived.a` | These years brought {el} and a job that paid for effort. You learned to handle money, and it stayed handled. |
 | `units.ENERGY action · decade.grow.lived.b` | These years brought {el} as a stretch of ventures and practical wins. You took hold of chances others passed over, and several of them paid. |
-| `units.ENERGY action · decade.grow.now` | This decade brings {el}, the Action your chart is hungry for, with work that pays and chances you can take hold of. Money comes in at a steady pace and practical life gets easier. Each year your reach goes a little further, and most of what you gain stays yours. |
+| `units.ENERGY action · decade.grow.now` | This decade brings {el}, the Action your chart welcomes, with work that pays and chances you can take hold of. Money comes in at a steady pace and practical life gets easier. Each year your reach goes a little further, and most of what you gain stays yours. |
 | `units.ENERGY action · decade.release.coming.a` | This decade brings {el} as demands that pull you in several directions at once. You keep your footing by taking one task at a time and finishing it. |
 | `units.ENERGY action · decade.release.coming.b` | This decade brings {el} with more to earn and more to spend, and every gain costs an hour. Choosing a slower pace carries you, and you turn down offers that cost more than they give. |
 | `units.ENERGY action · decade.release.early.a` | These years brought {el} as clubs, plans and errands that pulled you different ways at once. With a close friend beside you, you learned to choose one thing at a time. |
@@ -103,22 +103,22 @@
 | `units.ENERGY action · year.need` | {el} brings Action for a whole year, a reach your chart runs short of. Each effort you make comes back as something you can hold, an offer, a payment or a plan that moves. |
 | `units.ENERGY action · year.need.b` | {el} brings Action for a second year running, a reach your chart wants. What you opened last year turns into steady gains, with more of each one staying in your hands. |
 | `units.ENERGY body · chapter.day.grow.coming` | Your Home Chapter carries {el}, your own energy, after years in which your chart went without it. From your mid-thirties, a partner stands with you on level ground and the household gives your strength a base. You meet the years of home on firmer feet, and the floor under you is your own. |
-| `units.ENERGY body · chapter.day.grow.lived` | Your Home Chapter carried {el}, your own energy, when your chart ran short of it. From your mid-thirties to your late forties a partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice. |
-| `units.ENERGY body · chapter.day.grow.now` | Your Home Chapter carries {el}, your own energy, and your chart is short of it. Since your mid-thirties, a partner has backed you as a true equal and home has become the place your strength gathers. You walk out of your own door each morning surer of where you stand. |
+| `units.ENERGY body · chapter.day.grow.lived` | Your Home Chapter carried {el}, your own energy, and your chart was the better for it. From your mid-thirties to your late forties a partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice. |
+| `units.ENERGY body · chapter.day.grow.now` | Your Home Chapter carries {el}, your own energy, and your chart takes it in gladly. Since your mid-thirties, a partner has backed you as a true equal and home has become the place your strength gathers. You walk out of your own door each morning surer of where you stand. |
 | `units.ENERGY body · chapter.day.release.coming` | Your Home Chapter carries {el}, your own energy, though your chart is already flush with it. From your mid-thirties two strong wills share one household, and a partner who feels like an equal is also a rival. With an evening to yourself each week to cool off, you get further at home by giving way first. |
 | `units.ENERGY body · chapter.day.release.lived` | Your Home Chapter carried {el}, your own energy, to a chart that held too much of it. Between your mid-thirties and late forties home was a place of strong wills and long standoffs, and you rarely backed down first. You got through on an hour's walk before each row set hard, and on cooling off before you spoke. |
 | `units.ENERGY body · chapter.day.release.now` | Your Home Chapter carries {el}, your own energy, in a chart that is already crowded with it. Since your mid-thirties, the household has felt like a contest of wills, and you rarely give way first. Time apart for your own interests cools it down, and you are learning that yielding at home costs you little. |
-| `units.ENERGY body · chapter.hour.grow.coming` | Your Late Chapter carries {el}, your own energy, with a chart that has long gone without it. From your late forties the people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with every year of it. |
-| `units.ENERGY body · chapter.hour.grow.now` | Your Late Chapter carries {el}, your own energy, and your chart has been hungry for it. Since your late forties, the people after you have stood behind you and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide. |
+| `units.ENERGY body · chapter.hour.grow.coming` | Your Late Chapter carries {el}, your own energy, and your chart takes to it gladly. From your late forties the people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with every year of it. |
+| `units.ENERGY body · chapter.hour.grow.now` | Your Late Chapter carries {el}, your own energy, and your chart makes good use of it. Since your late forties, the people after you have stood behind you and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide. |
 | `units.ENERGY body · chapter.hour.release.coming` | Your Late Chapter carries {el}, your own energy, on top of a chart already heavy with it. From your late forties you hold tight to what you have built, and the people after you want a hand on it too. Once you say no to the small fights, you keep your strength for the few that count. |
 | `units.ENERGY body · chapter.hour.release.now` | Your Late Chapter carries {el}, your own energy, when your chart already overflows with it. Since your late forties you have guarded what you built closely, even from the people after you who want a hand in it. Passing the work into younger hands spends that strength well, and you are finding that a lighter grip holds more. |
-| `units.ENERGY body · chapter.month.grow.coming` | Your Rising Chapter carries {el}, your own energy, just when your chart runs short of it. From your late teens, friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first. |
-| `units.ENERGY body · chapter.month.grow.lived` | Your Rising Chapter carried {el}, your own energy, the strength your chart had always lacked. From your late teens to your mid-thirties study and work put you among equals, and friends lent you the nerve you had been missing. You left that chapter able to stand up for yourself. |
-| `units.ENERGY body · chapter.month.grow.now` | Your Rising Chapter carries {el}, your own energy, at a time your chart is low on it. Since your late teens, friends and peers have stood beside you, and every rival has made you stronger rather than smaller. You stand your ground without first checking who agrees. |
+| `units.ENERGY body · chapter.month.grow.coming` | Your Rising Chapter carries {el}, your own energy, and your chart is ready for it. From your late teens, friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first. |
+| `units.ENERGY body · chapter.month.grow.lived` | Your Rising Chapter carried {el}, your own energy, a strength your chart made good use of. From your late teens to your mid-thirties study and work put you among equals, and friends lent you the nerve you had been missing. You left that chapter able to stand up for yourself. |
+| `units.ENERGY body · chapter.month.grow.now` | Your Rising Chapter carries {el}, your own energy, and your chart thrives on it. Since your late teens, friends and peers have stood beside you, and every rival has made you stronger rather than smaller. You stand your ground without first checking who agrees. |
 | `units.ENERGY body · chapter.month.release.coming` | Your Rising Chapter carries {el}, your own energy, though your chart has plenty already. From your late teens, every class and every job turns into a contest, with friends who are also rivals. You win more by choosing your fights, and an evening on your own each week keeps your temper cool. |
 | `units.ENERGY body · chapter.month.release.lived` | Your Rising Chapter carried {el}, your own energy, for a chart already brimming with it. Between your late teens and mid-thirties friends doubled as rivals and you competed for every piece of work. With time alone at the end of each hard week, you grew tougher and choosier about your fights. |
 | `units.ENERGY body · chapter.month.release.now` | Your Rising Chapter carries {el}, your own energy, into a chart that already runs over with it. Since your late teens, work has asked you to prove yourself, and you push harder than any job needs. On the one slow day you keep each week, you learn where that strength is worth spending. |
-| `units.ENERGY body · chapter.year.grow.lived` | Your Early Chapter carried {el}, your own energy, when your chart was thin on it. Up to fifteen, children your age gave you someone to keep up with, in games you had to push your way into. You came out of that first home steadier on your own feet than you began. |
+| `units.ENERGY body · chapter.year.grow.lived` | Your Early Chapter carried {el}, your own energy, and your chart grew stronger with it. Up to fifteen, children your age gave you someone to keep up with, in games you had to push your way into. You came out of that first home steadier on your own feet than you began. |
 | `units.ENERGY body · chapter.year.grow.now` | Your Early Chapter carries {el}, your own energy, and your chart is the stronger for it. Since your first years children your age have pulled you into their games, where you learned to hold your own. You speak up for yourself in a crowd, and a friend who disagrees still stays a friend. |
 | `units.ENERGY body · chapter.year.release.lived` | Your Early Chapter carried {el}, more of your own energy than your chart could hold. Through your school years you fought for your place among the children around you and rarely gave an inch. With an older relative who listened when you dug in, you learned to stand alone without standing against everyone. |
 | `units.ENERGY body · chapter.year.release.now` | Your Early Chapter carries {el}, your own energy, which your chart already holds in plenty. Since your first years you have wanted to win every game and have the last word at home. After an afternoon on your own, you come back easier with the children around you. |
@@ -138,20 +138,20 @@
 | `units.ENERGY body · chapter_domain.Social.release` | With friends, this chapter favours a shared meal over a friendly contest, and what you give up in winning comes back as company. |
 | `units.ENERGY body · chapter_domain.Wealth.grow` | In Wealth, this chapter favours money you can say you made over money that comes as a gift, and the sums you trust are the ones you can trace to your own effort. |
 | `units.ENERGY body · chapter_domain.Wealth.release` | In Wealth, this chapter favours an account in your own name over a pot shared with friends, but you keep more when no one else can draw on it. |
-| `units.ENERGY body · chapter_manual.grow` | This chapter tops up a strength your chart has always run short of. You get the most from it among equals, in teams and contests where you can measure yourself. |
+| `units.ENERGY body · chapter_manual.grow` | This chapter adds to a strength your chart welcomes. You get the most from it among equals, in teams and contests where you can measure yourself. |
 | `units.ENERGY body · chapter_manual.release` | This chapter fills you with more of your own strength than you can store. You do best when you spend it, on hard work and on people who need what you know. |
 | `units.ENERGY body · decade.grow.coming.a` | This decade brings {el} and a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you. |
 | `units.ENERGY body · decade.grow.coming.b` | This decade brings {el} through friends and rivals who keep you sharp. You compete in the open and win more often than you lose. |
-| `units.ENERGY body · decade.grow.early.a` | These years brought {el}, a strength your chart was short of, with games and teams at school. You learned early that you could hold your own among other children. |
+| `units.ENERGY body · decade.grow.early.a` | These years brought {el}, a strength your chart was glad of, with games and teams at school. You learned early that you could hold your own among other children. |
 | `units.ENERGY body · decade.grow.early.b` | These years brought {el} through classmates who wanted the same place and the same turn. You learned to stand up for your share, and you never quite stopped. |
 | `units.ENERGY body · decade.grow.late.coming.a` | This decade brings {el} as stamina you can build, a daily walk that grows longer by the month. You hold your own on the hill and in an argument. |
 | `units.ENERGY body · decade.grow.late.coming.b` | This decade brings {el} through old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece. |
-| `units.ENERGY body · decade.grow.late.lived.a` | These years brought {el} into your stride and your say, a strength your chart had wanted. You walked further and took on what others had always done for you. |
+| `units.ENERGY body · decade.grow.late.lived.a` | These years brought {el} into your stride and your say, a strength your chart welcomed. You walked further and took on what others had always done for you. |
 | `units.ENERGY body · decade.grow.late.lived.b` | These years brought {el} through friends your own age who kept pace with you. You held your place at the table among equals and spoke up when it counted. |
-| `units.ENERGY body · decade.grow.late.now` | This decade brings {el}, the backbone your chart has wanted, felt in a steadier stride. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close. |
-| `units.ENERGY body · decade.grow.lived.a` | These years brought {el} and the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself that had been missing before. |
+| `units.ENERGY body · decade.grow.late.now` | This decade brings {el}, a backbone your chart welcomes, felt in a steadier stride. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close. |
+| `units.ENERGY body · decade.grow.lived.a` | These years brought {el} and the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself and kept it. |
 | `units.ENERGY body · decade.grow.lived.b` | These years brought {el}, a stretch when you stopped waiting for permission. You struck out on your own terms and held your position against people who doubted you. |
-| `units.ENERGY body · decade.grow.now` | This decade brings {el}, your own energy, and your chart has gone short of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, and it is a price worth paying. |
+| `units.ENERGY body · decade.grow.now` | This decade brings {el}, your own energy, and your chart is glad of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, and it is a price worth paying. |
 | `units.ENERGY body · decade.release.coming.a` | This decade brings {el} beyond what your chart needs, a grip that holds on harder than the moment asks. You spend the surplus on a long walk each evening, before it can turn into a quarrel. |
 | `units.ENERGY body · decade.release.coming.b` | This decade brings {el} with a habit of holding on to your own way at home. You find a slower answer eases it, and a draw is worth more to you than a win. |
 | `units.ENERGY body · decade.release.early.a` | These years brought more {el} than a child could hold, and every game turned into a contest. Hours outdoors on your own burned off the surplus, and you learned to win without a fight. |
@@ -198,7 +198,7 @@
 | `units.ENERGY expression · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Expression, more than your chart can use. Since your late forties you have spent freely on pleasures and told the people after you exactly what you think. With a night between a thought and its saying, you find your words carry further when there are fewer of them. |
 | `units.ENERGY expression · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Expression, and your chart is ready to be heard. From your late teens, the things you make and say find people who want more of them. You find your own way of saying things, and people start to quote it back to you. |
 | `units.ENERGY expression · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Expression, and your chart came alive with it. From your late teens to your mid-thirties you made things, spoke up and found friends who liked your work. You came out of that chapter with a voice people recognised. |
-| `units.ENERGY expression · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Expression, and your chart has been waiting for exactly this. Since your late teens, what you make has found listeners at work and among friends who ask what comes next. You show your work before it is perfect, and it lands anyway. |
+| `units.ENERGY expression · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Expression, and your chart comes alive with it. Since your late teens, what you make has found listeners at work and among friends who ask what comes next. You show your work before it is perfect, and it lands anyway. |
 | `units.ENERGY expression · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Expression, and your chart pushes against it. From your late teens you want to say everything and try everything, and those in charge do not always welcome it. You do your best talking after a walk on your own, when the first heat has gone. |
 | `units.ENERGY expression · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Expression, against the grain of your chart. Between your late teens and mid-thirties you spoke first, spent freely and chafed at every rule you had not written. Finishing one thing before you started the next carried you, and you left those years knowing which fights deserved your voice. |
 | `units.ENERGY expression · chapter.month.release.now` | Your Rising Chapter carries {el}, the energy of Expression, and your chart has more than it can spend. Since your late teens your voice has outrun your position, and the people in charge have not always enjoyed it. You are learning that finished work speaks louder than talk, and that a day of silence before you object keeps your place. |
@@ -222,9 +222,9 @@
 | `units.ENERGY expression · chapter_domain.Social.release` | With friends, this chapter favours a long walk with one person over a big night with many, but you are trusted more when you share less. |
 | `units.ENERGY expression · chapter_domain.Wealth.grow` | In Wealth, this chapter favours earning from a skill over earning by the hour, and what you enjoy doing starts to pay. |
 | `units.ENERGY expression · chapter_domain.Wealth.release` | In Wealth, this chapter favours buying once over buying often, but you keep more when a treat waits until the end of the month. |
-| `units.ENERGY expression · chapter_manual.grow` | This chapter opens an outlet your chart has long been short of. You gain most when you finish what you start and let other people see it. |
+| `units.ENERGY expression · chapter_manual.grow` | This chapter opens an outlet your chart enjoys. You gain most when you finish what you start and let other people see it. |
 | `units.ENERGY expression · chapter_manual.release` | This chapter loosens your tongue and your appetite more than your chart can use. Your words land harder the fewer you use, and that keeps your standing. |
-| `units.ENERGY expression · decade.grow.coming.a` | This decade brings {el}, the outlet your chart is short of. You say what you think at the moment you think it, and the words come out whole. |
+| `units.ENERGY expression · decade.grow.coming.a` | This decade brings {el}, an outlet your chart welcomes. You say what you think at the moment you think it, and the words come out whole. |
 | `units.ENERGY expression · decade.grow.coming.b` | This decade brings {el} and a skill ready to be shown, with people keen to learn it from you. You teach, make or perform, and you are paid in attention as well as thanks. |
 | `units.ENERGY expression · decade.grow.early.a` | These years brought {el}, with drawing, music or games you made up yourself. You found something you were good at and showed it to anyone who would look. |
 | `units.ENERGY expression · decade.grow.early.b` | These years brought {el} and a louder voice at school, in class and among friends. Someone in your first home enjoyed your stories, and you kept telling them. |
@@ -232,10 +232,10 @@
 | `units.ENERGY expression · decade.grow.late.coming.b` | This decade brings {el} as an appetite for new tastes, new places and an evening out without a reason. You say yes to the invitation and come home with a story to tell. |
 | `units.ENERGY expression · decade.grow.late.lived.a` | These years brought {el} as time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away. |
 | `units.ENERGY expression · decade.grow.late.lived.b` | These years brought {el} in long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name. |
-| `units.ENERGY expression · decade.grow.late.now` | This decade brings {el} as hours to cook, sew and make, a voice your chart has wanted. The work of your hands finds people who want it, and your stories hold the table. You enjoy what you make without needing it to be perfect. |
+| `units.ENERGY expression · decade.grow.late.now` | This decade brings {el} as hours to cook, sew and make, a voice your chart is glad of. The work of your hands finds people who want it, and your stories hold the table. You enjoy what you make without needing it to be perfect. |
 | `units.ENERGY expression · decade.grow.lived.a` | These years brought {el} and work that let you make things your own way. You found your style, and people began to ask for it. |
 | `units.ENERGY expression · decade.grow.lived.b` | These years brought {el}, a lighter stretch of good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first. |
-| `units.ENERGY expression · decade.grow.now` | This decade brings {el}, the Expression your chart has waited for, with ideas that turn into finished things. Food tastes better and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first. |
+| `units.ENERGY expression · decade.grow.now` | This decade brings {el}, the Expression your chart welcomes, with ideas that turn into finished things. Food tastes better and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first. |
 | `units.ENERGY expression · decade.release.coming.a` | This decade brings {el} with a voice that runs faster than your patience. You keep your standing by sleeping on the reply and sending the shorter version. |
 | `units.ENERGY expression · decade.release.coming.b` | This decade brings {el} with ideas you want to say aloud before they are ready. What carries you is time alone with each idea, until it can stand without you defending it. |
 | `units.ENERGY expression · decade.release.early.a` | These years brought {el} in a rush, with a quick tongue that got you into trouble in class. You learned to ask before you argued, and the trouble grew rarer. |
@@ -283,7 +283,7 @@
 | `units.ENERGY mind · chapter.hour.release.coming` | Your Late Chapter carries {el}, the energy of Mind, against the pull of your chart. From your late forties, the people after you fuss over you more than you need and quiet days pile up. You stay sharp on a morning walk and one job finished before noon. |
 | `units.ENERGY mind · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Mind, and your chart holds more than it can use. Since your late forties you have been looked after and advised from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs done at your own pace. |
 | `units.ENERGY mind · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Mind, and your chart opens its doors to it. From your late teens, people who know more than you take an interest, and what you study turns into something you can use. You find the people worth learning from, and they find you too. |
-| `units.ENERGY mind · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Mind, and your chart was thirsty for it. Between your late teens and your mid-thirties a teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of those years well taught and well backed. |
+| `units.ENERGY mind · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Mind, and your chart took it in gladly. Between your late teens and your mid-thirties a teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of those years well taught and well backed. |
 | `units.ENERGY mind · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Mind, and your chart welcomes every bit of it. Since your late teens, mentors and courses have found you at the right moments, and study has turned into standing. You learn in step with what you need, and nothing you study sits unused. |
 | `units.ENERGY mind · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Mind, and your chart would rather go without it. From your late teens there is always one more course to finish and one more opinion to ask before you begin. You get going by trying things half prepared, and they work more often than you think. |
 | `units.ENERGY mind · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Mind, into a chart that pulled the other way. From your late teens to your mid-thirties you studied long and waited longer, with more support around you than push. Once a friend asked what you were waiting for, you started to use what you knew. |
@@ -318,10 +318,10 @@
 | `units.ENERGY mind · decade.grow.late.coming.b` | This decade brings {el} through friends and younger relatives who call by and stay for tea. You accept their care easily, and the house feels fuller for it. |
 | `units.ENERGY mind · decade.grow.late.lived.a` | These years brought {el} as time to read and think about your own life. You understood old choices better and forgave a few of them. |
 | `units.ENERGY mind · decade.grow.late.lived.b` | These years brought {el} through people who looked out for you, a friend at the door and help that came before you asked. You took the care you were given and slept better for it. |
-| `units.ENERGY mind · decade.grow.late.now` | This decade brings {el}, a Mind your chart runs short of, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks. |
+| `units.ENERGY mind · decade.grow.late.now` | This decade brings {el}, a Mind your chart welcomes, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks. |
 | `units.ENERGY mind · decade.grow.lived.a` | These years brought {el} through study, a course or a training that finally fitted. You gained a way of thinking that you still use. |
 | `units.ENERGY mind · decade.grow.lived.b` | These years brought {el}, a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you nothing. |
-| `units.ENERGY mind · decade.grow.now` | This decade brings {el}, the Mind your chart has gone without, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology. |
+| `units.ENERGY mind · decade.grow.now` | This decade brings {el}, the Mind your chart welcomes, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology. |
 | `units.ENERGY mind · decade.release.coming.a` | This decade brings {el} as advice you never asked for, from people who mean well. You trust your own reading of things after a walk alone clears the noise. |
 | `units.ENERGY mind · decade.release.coming.b` | This decade brings {el} with endless reading and plans that stall before they start. You get unstuck by closing one small task before you plan another. |
 | `units.ENERGY mind · decade.release.early.a` | These years brought {el}, more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try before you felt sure. |
@@ -370,7 +370,7 @@
 | `units.ENERGY order · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Order, and your chart wants less of it. Since your late forties you have been the one held responsible, for what you built and for how the people after you turn out. You turn down the smaller claims, and there is freedom in no longer having the final word. |
 | `units.ENERGY order · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Order, and your chart stands taller for it. From your late teens, study and work bring clear tasks and someone older who backs you once you prove reliable. You keep your word, and before long people trust you with more. |
 | `units.ENERGY order · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Order, and your chart took to it at once. Between your late teens and your mid-thirties you found roles that fitted, with standards to meet and someone senior who noticed. You left those years with a name people trusted. |
-| `units.ENERGY order · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Order, and your chart is short of it. Since your late teens, work and study have given you titles to earn and people who hold you to account. You answer to them well, and each role you take on makes you more yourself. |
+| `units.ENERGY order · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Order, and your chart takes to it. Since your late teens, work and study have given you titles to earn and people who hold you to account. You answer to them well, and each role you take on makes you more yourself. |
 | `units.ENERGY order · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Order, and your chart pushes back against it. From your late teens, people in charge watch your work closely and the calendar seldom clears. You stay yourself on the evenings you spend with an old friend, far from any title. |
 | `units.ENERGY order · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Order, and your chart chafed against it. From your late teens to your mid-thirties work came with tight rules and managers who watched closely, and bending to fit cost you more than you showed. With loyal friends to keep you level, you came out able to stand firm under pressure. |
 | `units.ENERGY order · chapter.month.release.now` | Your Rising Chapter carries {el}, the energy of Order, and your chart already strains under it. Since your late teens you have answered to managers, tutors and deadlines that rarely let up. With friends who knew you before any of it, you keep a part of yourself no role can claim. |
@@ -407,7 +407,7 @@
 | `units.ENERGY order · decade.grow.late.now` | This decade brings {el} to your place in the family and among friends, the Order your chart wants. People count on you to keep things fair and on time, and the role gives your days a frame. You take the duty seriously and find it asks something of you every week. |
 | `units.ENERGY order · decade.grow.lived.a` | These years brought {el} and a role with a title, a place in a structure that gave your days a shape. You kept your word to the people above you, and they noticed. |
 | `units.ENERGY order · decade.grow.lived.b` | These years brought {el}, a stretch of reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight. |
-| `units.ENERGY order · decade.grow.now` | This decade brings {el}, the Order your chart runs short of. It gives your strength a shape, with a clear role and people who rely on you to keep it. You take on more than you planned, and the weight steadies you. |
+| `units.ENERGY order · decade.grow.now` | This decade brings {el}, the Order your chart welcomes. It gives your strength a shape, with a clear role and people who rely on you to keep it. You take on more than you planned, and the weight steadies you. |
 | `units.ENERGY order · decade.release.coming.a` | This decade brings {el} as deadlines that stack up and people above you who want more. A quiet home and real rest carry you, and you meet the pressure fresher than those around you. |
 | `units.ENERGY order · decade.release.coming.b` | This decade brings {el} under a brighter spotlight, with your name on things and people watching how you handle them. What sees you through is saying no to the jobs that are not yours. |
 | `units.ENERGY order · decade.release.early.a` | These years brought {el} as strict rules and grown-ups who were quick to correct you. You kept a corner of calm for yourself, a quiet place no one else entered. |
@@ -2520,3 +2520,138 @@
 | `retired[402].replaced_by` | polish out-minors.json |
 | `retired[402].why` | re-audit MINORs adopted under PM_04 D2 (2026-11-14); finding ids in out-minors.json |
 | `retired[402].date` | 2026-11-14 |
+| `retired[403].key` | ENERGY action · chapter.month.grow.now |
+| `retired[403].text` | Your Rising Chapter carries {el}, the energy of Action, and your chart has been waiting for it. Since your late teens, work and study have kept handing you things to take hold of, a first wage or a venture that pays its way. You reach a little further each year, and the misses teach as much as the catches. |
+| `retired[403].replaced_by` | polish out-n3.json |
+| `retired[403].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[403].date` | 2026-11-29 |
+| `retired[404].key` | ENERGY action · chapter.year.grow.lived |
+| `retired[404].text` | Your Early Chapter carried {el}, the energy of Action, and your chart was hungry for it. The home you grew up in gave you things to do and things to reach for. You learned young that effort gets you what you want. |
+| `retired[404].replaced_by` | polish out-n3.json |
+| `retired[404].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[404].date` | 2026-11-29 |
+| `retired[405].key` | ENERGY action · decade.grow.now |
+| `retired[405].text` | This decade brings {el}, the Action your chart is hungry for, with work that pays and chances you can take hold of. Money comes in at a steady pace and practical life gets easier. Each year your reach goes a little further, and most of what you gain stays yours. |
+| `retired[405].replaced_by` | polish out-n3.json |
+| `retired[405].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[405].date` | 2026-11-29 |
+| `retired[406].key` | ENERGY body · chapter.day.grow.lived |
+| `retired[406].text` | Your Home Chapter carried {el}, your own energy, when your chart ran short of it. From your mid-thirties to your late forties a partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice. |
+| `retired[406].replaced_by` | polish out-n3.json |
+| `retired[406].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[406].date` | 2026-11-29 |
+| `retired[407].key` | ENERGY body · chapter.day.grow.now |
+| `retired[407].text` | Your Home Chapter carries {el}, your own energy, and your chart is short of it. Since your mid-thirties, a partner has backed you as a true equal and home has become the place your strength gathers. You walk out of your own door each morning surer of where you stand. |
+| `retired[407].replaced_by` | polish out-n3.json |
+| `retired[407].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[407].date` | 2026-11-29 |
+| `retired[408].key` | ENERGY body · chapter.hour.grow.coming |
+| `retired[408].text` | Your Late Chapter carries {el}, your own energy, with a chart that has long gone without it. From your late forties the people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with every year of it. |
+| `retired[408].replaced_by` | polish out-n3.json |
+| `retired[408].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[408].date` | 2026-11-29 |
+| `retired[409].key` | ENERGY body · chapter.hour.grow.now |
+| `retired[409].text` | Your Late Chapter carries {el}, your own energy, and your chart has been hungry for it. Since your late forties, the people after you have stood behind you and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide. |
+| `retired[409].replaced_by` | polish out-n3.json |
+| `retired[409].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[409].date` | 2026-11-29 |
+| `retired[410].key` | ENERGY body · chapter.month.grow.coming |
+| `retired[410].text` | Your Rising Chapter carries {el}, your own energy, just when your chart runs short of it. From your late teens, friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first. |
+| `retired[410].replaced_by` | polish out-n3.json |
+| `retired[410].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[410].date` | 2026-11-29 |
+| `retired[411].key` | ENERGY body · chapter.month.grow.lived |
+| `retired[411].text` | Your Rising Chapter carried {el}, your own energy, the strength your chart had always lacked. From your late teens to your mid-thirties study and work put you among equals, and friends lent you the nerve you had been missing. You left that chapter able to stand up for yourself. |
+| `retired[411].replaced_by` | polish out-n3.json |
+| `retired[411].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[411].date` | 2026-11-29 |
+| `retired[412].key` | ENERGY body · chapter.month.grow.now |
+| `retired[412].text` | Your Rising Chapter carries {el}, your own energy, at a time your chart is low on it. Since your late teens, friends and peers have stood beside you, and every rival has made you stronger rather than smaller. You stand your ground without first checking who agrees. |
+| `retired[412].replaced_by` | polish out-n3.json |
+| `retired[412].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[412].date` | 2026-11-29 |
+| `retired[413].key` | ENERGY body · chapter.year.grow.lived |
+| `retired[413].text` | Your Early Chapter carried {el}, your own energy, when your chart was thin on it. Up to fifteen, children your age gave you someone to keep up with, in games you had to push your way into. You came out of that first home steadier on your own feet than you began. |
+| `retired[413].replaced_by` | polish out-n3.json |
+| `retired[413].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[413].date` | 2026-11-29 |
+| `retired[414].key` | ENERGY body · chapter_manual.grow |
+| `retired[414].text` | This chapter tops up a strength your chart has always run short of. You get the most from it among equals, in teams and contests where you can measure yourself. |
+| `retired[414].replaced_by` | polish out-n3.json |
+| `retired[414].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[414].date` | 2026-11-29 |
+| `retired[415].key` | ENERGY body · decade.grow.early.a |
+| `retired[415].text` | These years brought {el}, a strength your chart was short of, with games and teams at school. You learned early that you could hold your own among other children. |
+| `retired[415].replaced_by` | polish out-n3.json |
+| `retired[415].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[415].date` | 2026-11-29 |
+| `retired[416].key` | ENERGY body · decade.grow.late.lived.a |
+| `retired[416].text` | These years brought {el} into your stride and your say, a strength your chart had wanted. You walked further and took on what others had always done for you. |
+| `retired[416].replaced_by` | polish out-n3.json |
+| `retired[416].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[416].date` | 2026-11-29 |
+| `retired[417].key` | ENERGY body · decade.grow.late.now |
+| `retired[417].text` | This decade brings {el}, the backbone your chart has wanted, felt in a steadier stride. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close. |
+| `retired[417].replaced_by` | polish out-n3.json |
+| `retired[417].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[417].date` | 2026-11-29 |
+| `retired[418].key` | ENERGY body · decade.grow.lived.a |
+| `retired[418].text` | These years brought {el} and the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself that had been missing before. |
+| `retired[418].replaced_by` | polish out-n3.json |
+| `retired[418].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[418].date` | 2026-11-29 |
+| `retired[419].key` | ENERGY body · decade.grow.now |
+| `retired[419].text` | This decade brings {el}, your own energy, and your chart has gone short of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, and it is a price worth paying. |
+| `retired[419].replaced_by` | polish out-n3.json |
+| `retired[419].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[419].date` | 2026-11-29 |
+| `retired[420].key` | ENERGY expression · chapter.month.grow.now |
+| `retired[420].text` | Your Rising Chapter carries {el}, the energy of Expression, and your chart has been waiting for exactly this. Since your late teens, what you make has found listeners at work and among friends who ask what comes next. You show your work before it is perfect, and it lands anyway. |
+| `retired[420].replaced_by` | polish out-n3.json |
+| `retired[420].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[420].date` | 2026-11-29 |
+| `retired[421].key` | ENERGY expression · chapter_manual.grow |
+| `retired[421].text` | This chapter opens an outlet your chart has long been short of. You gain most when you finish what you start and let other people see it. |
+| `retired[421].replaced_by` | polish out-n3.json |
+| `retired[421].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[421].date` | 2026-11-29 |
+| `retired[422].key` | ENERGY expression · decade.grow.coming.a |
+| `retired[422].text` | This decade brings {el}, the outlet your chart is short of. You say what you think at the moment you think it, and the words come out whole. |
+| `retired[422].replaced_by` | polish out-n3.json |
+| `retired[422].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[422].date` | 2026-11-29 |
+| `retired[423].key` | ENERGY expression · decade.grow.late.now |
+| `retired[423].text` | This decade brings {el} as hours to cook, sew and make, a voice your chart has wanted. The work of your hands finds people who want it, and your stories hold the table. You enjoy what you make without needing it to be perfect. |
+| `retired[423].replaced_by` | polish out-n3.json |
+| `retired[423].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[423].date` | 2026-11-29 |
+| `retired[424].key` | ENERGY expression · decade.grow.now |
+| `retired[424].text` | This decade brings {el}, the Expression your chart has waited for, with ideas that turn into finished things. Food tastes better and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first. |
+| `retired[424].replaced_by` | polish out-n3.json |
+| `retired[424].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[424].date` | 2026-11-29 |
+| `retired[425].key` | ENERGY mind · chapter.month.grow.lived |
+| `retired[425].text` | Your Rising Chapter carried {el}, the energy of Mind, and your chart was thirsty for it. Between your late teens and your mid-thirties a teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of those years well taught and well backed. |
+| `retired[425].replaced_by` | polish out-n3.json |
+| `retired[425].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[425].date` | 2026-11-29 |
+| `retired[426].key` | ENERGY mind · decade.grow.late.now |
+| `retired[426].text` | This decade brings {el}, a Mind your chart runs short of, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks. |
+| `retired[426].replaced_by` | polish out-n3.json |
+| `retired[426].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[426].date` | 2026-11-29 |
+| `retired[427].key` | ENERGY mind · decade.grow.now |
+| `retired[427].text` | This decade brings {el}, the Mind your chart has gone without, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology. |
+| `retired[427].replaced_by` | polish out-n3.json |
+| `retired[427].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[427].date` | 2026-11-29 |
+| `retired[428].key` | ENERGY order · chapter.month.grow.now |
+| `retired[428].text` | Your Rising Chapter carries {el}, the energy of Order, and your chart is short of it. Since your late teens, work and study have given you titles to earn and people who hold you to account. You answer to them well, and each role you take on makes you more yourself. |
+| `retired[428].replaced_by` | polish out-n3.json |
+| `retired[428].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[428].date` | 2026-11-29 |
+| `retired[429].key` | ENERGY order · decade.grow.now |
+| `retired[429].text` | This decade brings {el}, the Order your chart runs short of. It gives your strength a shape, with a clear role and people who rely on you to keep it. You take on more than you planned, and the weight steadies you. |
+| `retired[429].replaced_by` | polish out-n3.json |
+| `retired[429].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
+| `retired[429].date` | 2026-11-29 |

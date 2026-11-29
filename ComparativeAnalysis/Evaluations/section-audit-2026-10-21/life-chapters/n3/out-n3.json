@@ -1,0 +1,139 @@
+{
+ "units": [
+  {
+   "key": "ENERGY action · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "text": "Your Rising Chapter carries {el}, the energy of Action, and your chart puts it to good use. Since your late teens, work and study have kept handing you things to take hold of, a first wage or a venture that pays its way. You reach a little further each year, and the misses teach as much as the catches."
+  },
+  {
+   "key": "ENERGY action · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Your Early Chapter carried {el}, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort gets you what you want."
+  },
+  {
+   "key": "ENERGY action · decade.grow.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el}, the Action your chart welcomes, with work that pays and chances you can take hold of. Money comes in at a steady pace and practical life gets easier. Each year your reach goes a little further, and most of what you gain stays yours."
+  },
+  {
+   "key": "ENERGY body · chapter.day.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Your Home Chapter carried {el}, your own energy, and your chart was the better for it. From your mid-thirties to your late forties a partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice."
+  },
+  {
+   "key": "ENERGY body · chapter.day.grow.now",
+   "kind": "chapter_energy",
+   "text": "Your Home Chapter carries {el}, your own energy, and your chart takes it in gladly. Since your mid-thirties, a partner has backed you as a true equal and home has become the place your strength gathers. You walk out of your own door each morning surer of where you stand."
+  },
+  {
+   "key": "ENERGY body · chapter.hour.grow.coming",
+   "kind": "chapter_energy",
+   "text": "Your Late Chapter carries {el}, your own energy, and your chart takes to it gladly. From your late forties the people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with every year of it."
+  },
+  {
+   "key": "ENERGY body · chapter.hour.grow.now",
+   "kind": "chapter_energy",
+   "text": "Your Late Chapter carries {el}, your own energy, and your chart makes good use of it. Since your late forties, the people after you have stood behind you and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide."
+  },
+  {
+   "key": "ENERGY body · chapter.month.grow.coming",
+   "kind": "chapter_energy",
+   "text": "Your Rising Chapter carries {el}, your own energy, and your chart is ready for it. From your late teens, friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first."
+  },
+  {
+   "key": "ENERGY body · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Your Rising Chapter carried {el}, your own energy, a strength your chart made good use of. From your late teens to your mid-thirties study and work put you among equals, and friends lent you the nerve you had been missing. You left that chapter able to stand up for yourself."
+  },
+  {
+   "key": "ENERGY body · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "text": "Your Rising Chapter carries {el}, your own energy, and your chart thrives on it. Since your late teens, friends and peers have stood beside you, and every rival has made you stronger rather than smaller. You stand your ground without first checking who agrees."
+  },
+  {
+   "key": "ENERGY body · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Your Early Chapter carried {el}, your own energy, and your chart grew stronger with it. Up to fifteen, children your age gave you someone to keep up with, in games you had to push your way into. You came out of that first home steadier on your own feet than you began."
+  },
+  {
+   "key": "ENERGY body · chapter_manual.grow",
+   "kind": "manual",
+   "text": "This chapter adds to a strength your chart welcomes. You get the most from it among equals, in teams and contests where you can measure yourself."
+  },
+  {
+   "key": "ENERGY body · decade.grow.early.a",
+   "kind": "decade_energy",
+   "text": "These years brought {el}, a strength your chart was glad of, with games and teams at school. You learned early that you could hold your own among other children."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.lived.a",
+   "kind": "decade_energy",
+   "text": "These years brought {el} into your stride and your say, a strength your chart welcomed. You walked further and took on what others had always done for you."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el}, a backbone your chart welcomes, felt in a steadier stride. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close."
+  },
+  {
+   "key": "ENERGY body · decade.grow.lived.a",
+   "kind": "decade_energy",
+   "text": "These years brought {el} and the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself and kept it."
+  },
+  {
+   "key": "ENERGY body · decade.grow.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el}, your own energy, and your chart is glad of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, and it is a price worth paying."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "text": "Your Rising Chapter carries {el}, the energy of Expression, and your chart comes alive with it. Since your late teens, what you make has found listeners at work and among friends who ask what comes next. You show your work before it is perfect, and it lands anyway."
+  },
+  {
+   "key": "ENERGY expression · chapter_manual.grow",
+   "kind": "manual",
+   "text": "This chapter opens an outlet your chart enjoys. You gain most when you finish what you start and let other people see it."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade brings {el}, an outlet your chart welcomes. You say what you think at the moment you think it, and the words come out whole."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el} as hours to cook, sew and make, a voice your chart is glad of. The work of your hands finds people who want it, and your stories hold the table. You enjoy what you make without needing it to be perfect."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el}, the Expression your chart welcomes, with ideas that turn into finished things. Food tastes better and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Your Rising Chapter carried {el}, the energy of Mind, and your chart took it in gladly. Between your late teens and your mid-thirties a teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of those years well taught and well backed."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.late.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el}, a Mind your chart welcomes, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el}, the Mind your chart welcomes, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology."
+  },
+  {
+   "key": "ENERGY order · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "text": "Your Rising Chapter carries {el}, the energy of Order, and your chart takes to it. Since your late teens, work and study have given you titles to earn and people who hold you to account. You answer to them well, and each role you take on makes you more yourself."
+  },
+  {
+   "key": "ENERGY order · decade.grow.now",
+   "kind": "decade_now",
+   "text": "This decade brings {el}, the Order your chart welcomes. It gives your strength a shape, with a clear role and people who rely on you to keep it. You take on more than you planned, and the weight steadies you."
+  }
+ ]
+}

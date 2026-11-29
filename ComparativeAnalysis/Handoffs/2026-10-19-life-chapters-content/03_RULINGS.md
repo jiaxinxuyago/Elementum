@@ -150,3 +150,17 @@ Page: https://claude.ai/artifact/W7bquTC5UEmboefxFd3sdF.
 - **The rows put to the owner:** N3, N1, POL (N2, N4 and N6), N5, P1 and M1R. They cover PM_04 LC-N1 to LC-N6, LC-M1R and LC-P1.
 - **The 7-day default is not applied.** It would have taken the old option A on the MAJOR rows. The new options instead defer the polish findings to the language pass (H1 A).
 - **Note to the coordinator:** `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/FROM_LIFE_CHAPTERS.md`.
+
+## Owner rulings 2026-11-29: "N3 A, N1 A, POL A, N5 A, P1 A, M1R A, F A"
+
+- **N3 A:** 27 grow lines that claimed a lack ("short of", "hungry for", "gone without", "waited for") now use welcome words. Gate --all PASS. Records: `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/life-chapters/n3/`; old texts in `__ore`.
+- **M1R A:** `calculator.js` counts the luck start from the birth's local solar time to the exact 节 instant when `EXACT_TERMS` is on. `qa/qiyun.mjs`: 3,000 of 3,000 agree with the classical count (was 2,718: 63 about ten years off, 219 a year off). `ENGINE_VERSION` 5, so cached charts recompute. `npm run check` passes, the engine golden is unchanged.
+- **P1 A:** the age frames ("Since your late forties") stay.
+- **N1 A, POL A (N2, N4, N6), F A:** the rules the language pass writes Life Chapters to:
+  - the shared year and landing lines on a "You" spine, never how it ends;
+  - "but" only for a real turn;
+  - one carry family per function;
+  - no possession tails;
+  - the energy named first, the sentence rewritten around the reader.
+- **N5 A:** every line stays; the shorter view goes to the design director with the compile (note in `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/FROM_LIFE_CHAPTERS.md`).
+
