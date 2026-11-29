@@ -76,6 +76,25 @@ On reading, the lines it still flags pass. The net does not count an imperative 
     - The coordinator's checklist could say so.
 12. **The Blueprint's 30 season-need lines** pass test 5 through their labels. They remain the page's most compressed text, so the design pass could judge them on the phone.
 
+## Status after the owner's "Do the ten remaining items now" (2026-11-29, later the same day)
+
+| # | Item | Now |
+|---|---|---|
+| 1 | Voice-audit bans | Still open, as before: added once every section is clean. |
+| 2 | Hidden `life_chapter` lines | **Done.** All 70 retired to `__ore.retired_2026-11-29_unshown` (no screen shows them: the chapter energy line replaced them, W5); station field null; `positions.js` entries removed; REA_16 row RETIRED (70afc17). |
+| 3 | Absolutes | **Closed by the owner:** shorthand, not law. The coordinator corrected the checklist (986d8d2). |
+| 4 | Re-audit | **Done.** Eleven sealed auditors on 472 pages; mean B Domains 3.44 (3.23), Blueprint 2.84 (2.68), seat readings 3.33 (first audit); 44 MAJOR, 281 MINOR, 219 TWEAK. 248 TWEAK changes landed through the station (42def1e, 3ab74e3). Sixteen rulings for the owner: AU-1 to AU-16, https://claude.ai/artifact/BkYQfBRiukVBC9yMZMMvym. Record: `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/`. |
+| 5 | The Stars line | **Closed, no change:** STAR-HS1 A rules ages into Stars' sentences. |
+| 6 | R4 doubtful cases | **With the owner:** fifteen cases (not six), R4-1 to R4-15, https://claude.ai/artifact/11eQHMmEXHe6VauefzpAge. The re-audit adds one (BC-029: 戊寅 庚 half coded), which belongs with R4-15. |
+| 7 | Domains gates in `npm run check` | **Done.** `tools/qa-domains-gate.mjs` runs the rulings gate (`tools/domains-gate/`) over 1,030 units (5dadbc1). |
+| 8 | Bundle | **Done.** The content ships in its own chunk: main 1.08 MB, content 1.23 MB; route sweep clean (5dadbc1). |
+| 9 | Three overlapping seats | **Done.** The three teasers rewritten (5dadbc1). |
+| 10 | Unshown depth units | **Done.** 41 retired: GOD year_line ×7, GOD chapter_decade ×7, POSITION chapter ×9, and the 18 STAR units `depthStars.js` overrides (70afc17). |
+| 11 | The language net | **Done.** It counts imperatives, reads "is the" with the reader, passes plain senses; 4 of 2,008 lines flagged, each passing on reading (d99cf86). |
+| 12 | Season-need lines | **With the design pass** (P6), and now also AU-6. |
+
+**Reader-visible changes since the Gate 1 note**, for the design director's recapture: the three teasers (item 9); the 248 audit fixes (seat readings, domain beats, Blueprint state notes, season readings, rescue and bond lines, the no-hour label "gates", the Social note "your social life"); the depth station's apostrophes. No layout changed.
+
 ## After Beta 1
 
 Nothing here needs this session. Every item above has its record in the repository, so this session can be closed after this note.
