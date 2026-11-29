@@ -25,7 +25,9 @@ Add these, then fix any unit they newly catch:
 - AU-9: "first home" sits in 4 Year Family lived beats, limit 3: bijian_year_branch, piancai_year_stem, zhengcai_year_stem, zhengguan_year_branch. One has to drop it. (`--only` hides this domain-level line.)
 
 ## Code or engine, not text
-- DB-003: domainsResolve should keep the two beats of one gate from repeating or contradicting each other.
+- DB-003: domainsResolve should keep the two beats of one gate from repeating or contradicting each other. At the Hour Gate it shows on `piancai_hour_branch` and `zhengcai_hour_stem` `Wealth.lived` (two pasts for the same years).
+- DC-018: a separate Hour lived version for readers aged 48 and 49 (the Late Chapter has only just opened). Resolver work.
+- AU-2's counter treats "late" and "through" as content words, so "In your Late Chapter" spends one of the two shared words on pages whose How you are says "late". Add them to the stop list.
 - BC-012, BA-014: `punish.year_day` and `punish.year_hour` also carry the 寅巳申 and 丑戌未 trios. The engine needs its own key for the three-gate case.
 - BB-28: a label change on the bond row.
 - BB-23: a separate no-hour line for `bond.none_hard` would be a new engine key. The text now holds on a no-hour chart.
