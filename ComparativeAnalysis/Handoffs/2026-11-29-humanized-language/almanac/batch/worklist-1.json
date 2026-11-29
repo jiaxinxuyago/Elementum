@@ -1,0 +1,521 @@
+{
+ "worklist": 1,
+ "units": [
+  {
+   "key": "ENERGY action · day.even.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Action, a share of work that suits your chart. Effort and earnings balance today, while no job takes more from you than it returns.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · day.even.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Action, an even measure your chart carries without strain. Jobs arrive one by one today, and each pays back in step with your effort.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · day.grow.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Action, a push your chart welcomes. Your effort travels further than it did yesterday, while each task wants a little more of your drive.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · day.grow.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Action, more of an energy that serves your chart. Useful work turns up today, though the choice of where your effort goes is yours.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · day.heavy.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Action, an energy your chart does better without. Offers and demands stack up past what you can handle, as each one takes strength you need elsewhere.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · day.heavy.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Action, more effort and drive than your chart can use. Every gain costs more of your strength today than it gives back.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · day.need.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Action, the drive your chart wants. Ways to earn show up today, though each one waits on your first move.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · day.core_even.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings more Body, a measure of strength that fits you well. Nothing pulls you off centre today, as your effort matches each task you meet.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · day.core_under.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings more Body, fresh strength for a chart that runs thin. Stamina builds in stages through the hours, though each exchange puts your resolve to a test.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · day.core_under.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings more Body, an energy your chart runs low on. A tired will finds new strength today, while every encounter tests how firmly you stand your ground.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · day.even.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Expression, at a level that neither lifts nor tires you. Conversation moves easily today, and your voice works without effort.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · day.grow.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Expression, an outlet that does your chart good. Your hands and words work fast today, while something worth showing begins to form.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · day.grow.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Expression, a gift your chart is glad of. Jokes and sketches come quickly today, though only you decide which ones to share.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · day.heavy.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Expression, an outlet your chart does better without. Words leave you before you weigh them, while a careless remark costs you some goodwill.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · day.heavy.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Expression, more output than your chart can use. Chatter and small chores claim your energy today, a little at a time.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · day.need.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Expression, an outlet your chart runs short of. Something you make or say today looks for a listener, though only you can let it out.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · day.need.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Expression, a voice your chart wants. Words come easily today, while what you have held back pushes to be said.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · day.even.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Mind, neither more than you need nor less. A calm hour comes and goes without fuss, while your attention stays your own.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · day.grow.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Mind, backing that builds you up. Reading and study come easily today, though what you take in needs your full attention.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · day.heavy.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Mind, a support that weighs on your chart today. Thoughts circle without landing, while the hours you meant for doing slip past you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · day.need.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Mind, a support your chart runs short of. A clear thought or a kind word comes your way today, and taking it in is up to you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · day.need.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Mind, the energy that nourishes you and one your chart wants. Someone backs you unprompted today, while your thoughts gain firmer footing.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · day.even.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Order, a mild dose of structure your chart takes calmly. The hours hold their form without strain, while requests come to you at a sensible rate.",
+   "why": [
+    "system word: structure",
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · day.even.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Order, an even pull that neither tightens nor loosens you. Rules stay in the background today, and they take little of your attention.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · day.grow.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Order, structure your chart puts to good use. One firm request or clear rule sets your course today, though carrying it out falls to you.",
+   "why": [
+    "system word: structure",
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · day.grow.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Order, a discipline your chart benefits from. A standard you hold yourself to gets checked today, and the care behind your work has to show.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · day.heavy.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Order, more weight than your chart wants. A deadline tightens or a rule bites, and the same result takes more of your effort.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · day.need.a",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Order, a structure your chart runs short of. It lends your strength a clear line today, though finishing what you start is down to you.",
+   "why": [
+    "system word: structure",
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · day.need.b",
+   "kind": "energy",
+   "field": "energy.day",
+   "now": "{el} brings Order, an energy your chart wants. Rules and deadlines put a frame around your effort today, while each task waits for you to see it through.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · month.even",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Action this month, in a measure your chart takes without strain. Each week wants your normal hours of effort, and pay keeps step with them.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · month.grow",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Action this month, more of an energy that serves your chart. Jobs arrive week by week, and each one claims a share of your hours.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · month.grow.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Action for a whole month, a drive your chart takes gladly. Trade and paid work pick up pace, while each fresh deal needs your hours.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · month.heavy",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Action for a whole month, a pull your chart would rather set down. Demands scatter across too many fronts, and by the third week your effort is spread thin.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · month.heavy.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Action this month, more than your chart can use. Every offer and errand pulls on your hours, until your days have no slack left in them.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · month.need",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Action for a whole month, an energy your chart runs short of. New openings turn up at work and in trade, and each one needs you to go after it.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY action · month.need.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Action this month, a drive your chart wants. Chances to earn open up in unfamiliar places, though none of them waits for you to decide.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · month.core_even",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings more Body this month, a measure your balanced chart takes in calmly. Your stamina runs an even course from the first week to the last.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · month.core_over",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings more Body for a whole month, more force than your chart can use. Your will sets hard and meets each small push with a bigger one of your own.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · month.core_over.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings more Body this month, an energy your chart does better without. Stubbornness grows week on week, and small disagreements turn into stand-offs you keep alive.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · month.core_under",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings more Body this month, a strength your chart runs short of. Week by week your will gathers weight, and bigger loads come to you to carry.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY body · month.core_under.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings more Body for a whole month, a support your chart welcomes. Stamina returns to legs and lungs, though the extra force wants an outlet in your days.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · month.even",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Expression this month, sitting evenly in your chart. Speech and craft keep their usual shape, at a pace that suits you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · month.even.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Expression for a whole month, a share your chart carries comfortably. What you write and make goes out at your normal rate.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · month.grow.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Expression for a whole month, a flow your chart is glad of. Words and handiwork go out to more people, while the making of them fills your evenings.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · month.heavy.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Expression this month, an outlet your chart does better without. Chatter and display eat into your days, until little of your energy is left for yourself.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · month.need",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Expression for a whole month, an outlet your chart runs short of. Ideas leave your head and land on the page, where they wait for you to show them.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY expression · month.need.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Expression this month, a voice your chart wants. Unspoken thoughts find their words, and listeners turn up who want to hear you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · month.even",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Mind this month, at a level your chart takes in its stride. Study and rest divide your weeks in their normal measure.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · month.even.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Mind for a whole month, an even supply of support for your chart. Support and learning turn up on schedule, at no extra cost to your days.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · month.grow",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Mind this month, more of a support that serves your chart. Advice and new ideas come your way, while study and rest want clear hours in your week.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · month.grow.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Mind for a whole month, a comfort your chart is pleased to have. Calm evenings open up between busy days, though they help you only if you rest.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · month.heavy.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Mind this month, more comfort than your chart can use. Plans stay on paper for weeks, as each one gets another round of thought from you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY mind · month.need.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Mind this month, a support your chart wants. Help turns up from an unexpected side, and taking it in costs you a slower week.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · month.even",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Order this month, a fair measure of duty for your chart. Deadlines come at a sensible pace, and each one fits the effort you usually give.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · month.even.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Order for a whole month, an even portion of rules and deadlines. Duties land in amounts your normal week can hold.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · month.grow.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines give your weeks clear edges, though keeping to them costs you some freedom.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "ENERGY order · month.heavy.b",
+   "kind": "energy",
+   "field": "energy.month",
+   "now": "{el} brings Order this month, more control than your chart can use. Checks and demands come from above, until your days answer to someone else.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  }
+ ]
+}

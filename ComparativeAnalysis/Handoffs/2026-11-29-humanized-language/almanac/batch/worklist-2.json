@@ -1,0 +1,315 @@
+{
+ "worklist": 2,
+ "units": [
+  {
+   "key": "TEMPLATED tpl_almanac · echo.day",
+   "kind": "echo",
+   "field": "echo",
+   "now": "The day lands on the same gate the month presses, while your home carries both loads at once.",
+   "why": [
+    "system word: gate",
+    "who acts: \"you\" leads 0 of 1 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · echo.hour",
+   "kind": "echo",
+   "field": "echo",
+   "now": "Your plans for later and the young people near you carry the month's pull and the day's at once, on the same gate.",
+   "why": [
+    "system word: gate",
+    "who acts: \"you\" leads 0 of 1 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · echo.year",
+   "kind": "echo",
+   "field": "echo",
+   "now": "The month's strain on the family you grew up in meets the day's, and the two fall on you together.",
+   "why": [
+    "who acts: \"you\" leads 0 of 1 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.bind.day",
+   "kind": "land",
+   "field": "land.day",
+   "now": "A small plan with a partner or the people you live with takes shape today. Your evening at home is spoken for, before the errands you had lined up.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.bind.hour",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Someone younger seeks you out today, for help or simply to be near you. A plan for later firms up as well, and it asks for your word.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.bind.month",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Work pulls together today, and a colleague comes over to your side of a task. By afternoon a stalled job is moving again, at a pace you have to match.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.bind.year",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Someone from the home you grew up in gets in touch, with a message, a visit or an old family joke. An hour of your day goes to the reply, as does a little of your guard.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.clash.year",
+   "kind": "land",
+   "field": "land.day",
+   "now": "News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. The rearranging takes a slice of your day.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.frame.hour",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Younger people take up your ideas, and an aim for the years to come picks up speed. Something you set going earlier now asks for your steering.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.frame.year",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Relatives from your first home come together in person or by message, and old ties pull tight again. Much of their planning lands on you, with a share of the work attached.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.harm.day",
+   "kind": "land",
+   "field": "land.day",
+   "now": "A look or a tone of yours is taken the wrong way, by a partner or whoever you live with. The evening loses some of its ease while the doubt sits with you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.harm.hour",
+   "kind": "land",
+   "field": "land.day",
+   "now": "A young person you spend time with goes quiet, or a plan for later loses a little of its shine. The shift is easy to miss, and catching it costs you time you meant for yourself.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.harm.month",
+   "kind": "land",
+   "field": "land.day",
+   "now": "A colleague hears a word of yours as a slight, and the air at work cools a little. A plain conversation you would rather skip is the price of clearing it.",
+   "why": [
+    "noun \"is the / reads as\"",
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.punish.day",
+   "kind": "land",
+   "field": "land.day",
+   "now": "The usual argument comes round again with whoever you live with, or a chore refuses to stay done. Another evening goes to it, along with some of your patience.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.punish.year",
+   "kind": "land",
+   "field": "land.day",
+   "now": "An old disagreement from your first home stirs again, over the same small point as before. It wears down a patience you had saved for other things.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.repeat.hour",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Something meant for later comes back in nearly its first form, or a young person puts the same question twice. Your answer costs you time, and it has to be clearer than the last one.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.repeat.month",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Work brings back a task you thought was finished, or a meeting that covers familiar points. The same steps take fresh hours, while your newer work waits behind them.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.day.repeat.year",
+   "kind": "land",
+   "field": "land.day",
+   "now": "Your family tells a familiar tale once more, the way it always does. One part of it now points back at you, and hearing it costs you some of your calm.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.bind.day",
+   "kind": "land",
+   "field": "land.month",
+   "now": "The ties at home tighten this month, around a shared plan with a partner or the people you live with. Each evening asks for a little more of your time and care.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.bind.hour",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Bonds with the people after you deepen this month, a child, a younger relative or someone you train. Small gestures of care pass between you, and they ask for your time in return.",
+   "why": [
+    "system word: Bonds",
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.bind.year",
+   "kind": "land",
+   "field": "land.month",
+   "now": "The family you grew up in pulls you in this month, through visits, old recipes or a shared decision. Their claims on your time grow along with the closeness.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.clash.day",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Your home life is shaken up this month, in the furniture, the plans or the shape of a shared week. Old habits with the people closest to you stop working, and new ones cost you effort to build.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.clash.hour",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Long projects come apart and take new shapes this month, while the young people around you change course. Some hopes you counted on are lost along the way, and tracking the rest takes your attention.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.clash.month",
+   "kind": "land",
+   "field": "land.month",
+   "now": "A role or a routine at work gives way this month and has to be rebuilt in a new shape. The rebuilding costs you weeks of steady footing.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.clash.year",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Something settled in the family you grew up in shifts this month, a role among siblings or who looks after whom. Your old place moves under you, and the new one is not yet clear.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.frame.day",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Life at home gains strength this month, with a partner or the people you live with backing the same plan. Over the weeks, your share of the work behind it grows.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.frame.hour",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Things you mean to build gather support this month, as young people around you bring fresh energy to them. Demands on your time grow as a long project takes on weight.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.frame.month",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Work builds speed this month, with new people joining and tasks falling into place. The momentum adds to your load beyond what you had planned.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.frame.year",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Your wider family pulls together this month around an event or a shared need. Their call on your strength comes often, and answering it fills your weekends.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.harm.day",
+   "kind": "land",
+   "field": "land.month",
+   "now": "Little misreadings gather at home this month, with a partner or the people you live with. Each one is small, though together they wear on your evenings.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.harm.hour",
+   "kind": "land",
+   "field": "land.month",
+   "now": "This month a quiet gap opens between you and someone you teach or look after. Words do little to close it, and it asks for your time instead.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.harm.year",
+   "kind": "land",
+   "field": "land.month",
+   "now": "A coolness creeps into the family you grew up in this month, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.punish.month",
+   "kind": "land",
+   "field": "land.month",
+   "now": "The same friction at work keeps coming back all month, a process that jams or a rule nobody likes. Week after week, your effort goes into the way round it.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.month.punish.year",
+   "kind": "land",
+   "field": "land.month",
+   "now": "A family grievance from years back stays alive through this month, raised at each visit or call. Every mention reopens it, and its weight stays with you in between.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  }
+ ]
+}

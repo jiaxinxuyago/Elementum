@@ -1,0 +1,87 @@
+{
+ "worklist": 3,
+ "units": [
+  {
+   "key": "STAR taohua · day",
+   "kind": "star",
+   "field": "star",
+   "now": "Attraction is strong today, and people notice you more than usual. Glances and easy talk find you, along with attention you did not ask for.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "STAR yima · day",
+   "kind": "star",
+   "field": "star",
+   "now": "The day moves you, with travel, an errand across town or a change of place. Your plans stretch to fit the distance.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "STAR yuede · day",
+   "kind": "star",
+   "field": "star",
+   "now": "A setback today carries something useful inside it. Reaching it takes your own work.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · ground.drains",
+   "kind": "ground",
+   "field": "ground",
+   "now": "Under it runs {g}, which the {e} feeds. Part of its force drains away before it gets to you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · ground.resists",
+   "kind": "ground",
+   "field": "ground",
+   "now": "Under it runs {g}, which shapes the {e}. The two pull you in different directions.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · mark.decade",
+   "kind": "mark",
+   "field": "mark",
+   "now": "Your next long cycle begins around this birthday and runs until the following one takes over. The years inside it each read against this new backdrop for you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · mark.gate",
+   "kind": "mark",
+   "field": "mark",
+   "now": "Around this time of year, one ten-year stretch of your life gives way to the next. A fresh part of you comes into its own, carrying the years behind you.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · mark.year",
+   "kind": "mark",
+   "field": "mark",
+   "now": "A new year opens today, and its energy runs until next February. The turn reaches you before you can name it.",
+   "why": [
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · pillar.return",
+   "kind": "pillar",
+   "field": "pillar",
+   "now": "Today repeats your birth day in the sixty-day count, as it does six times a year. What you began two months back comes up for a second look.",
+   "why": [
+    "system word: sixty-day count",
+    "who acts: \"you\" leads 0 of 2 sentences"
+   ]
+  }
+ ]
+}

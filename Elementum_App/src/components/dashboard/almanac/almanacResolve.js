@@ -83,7 +83,7 @@ function landing(ctx, r, hor) {
   const L = r.lead; const who = { day: "The day's", month: "The month's", year: "The year's" }[hor];
   if (L.gate) {
     const seat = ctx.gates[L.gate];
-    const clause = `${who} ${r.energy.gel} ${VERB[L.kind]} the ${seat.el} in your ${GATES[L.gate]}, the seat of ${GATE_LIFE[L.gate]}.`;
+    const clause = `${who} ${r.energy.gel} ${VERB[L.kind]} the ${seat.el} in your ${GATES[L.gate]}, which stands for ${GATE_LIFE[L.gate]}.`;
     const body = hor === 'year'
       ? chapterUnit(`TEMPLATED tpl_almanac · land.year.${L.kind}.${L.gate}`, depthUnit(`TEMPLATED tpl_depth · year_bond.${BOND_KEY_DEPTH[L.kind]}.${L.gate}`, `This year ${GATE_LIFE[L.gate]} ${LAND_PHRASE[L.kind]}.`))
       : unit(`TEMPLATED tpl_almanac · land.${hor}.${L.kind}.${L.gate}`, null);
