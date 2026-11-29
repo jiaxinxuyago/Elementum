@@ -42,7 +42,7 @@ Found by scanning the station's `field_status`, null candidates and `draft_` fie
 | 9 | The energy pages on the ladder's five rungs | Day Master | Done, live (CC4 A) | 5 functions × the page top | Yes, on the old wording |
 | 10 | REA_16 §2c PLANNED rows: `dm_mechanism`, `self_card` presence, the K2 energy-card face and 50 register bodies | Day Master | Retired (CC5 A) | about 60 | No. Decide: write or drop |
 | 11 | The legacy archetype texts (`archetypeSource.js` card data, the ten-god card data) | Day Master | Done (CC6 A): the unread 94% retired from the inventory; two Self-Report fields go to the language pass | whole corpus | Partly; which fields are still read is not checked |
-| 12 | DOM-P2: 51 "ahead" beats and 7 empty-seat lines; the 7 "luck" rewrites | Domains | Waiting on the owner | 65 | Yes |
+| 12 | DOM-P2: 51 "ahead" beats and 7 empty-seat lines; the 7 "luck" rewrites | Domains | Done: DOM-P2 A and DOM-FW2 A landed 2026-11-29 (5c96e97) | 65 | Yes |
 | 13 | ALM-AR1: one action rule per energy | Your Almanac | 11 lines drafted, waiting on the owner | 11 | No |
 | 14 | Life Chapters M2–M9 and one polish round | Life Chapters | Waiting on the owner; no note from its session | 8 rulings | Yes |
 | 15 | Stars section audit | Stars | In progress in its session | | Yes |
@@ -54,10 +54,10 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 | Section | Shown lines | Pass | Flagged | Locked | Sample to the owner | Batch |
 |---|---|---|---|---|---|---|
 | Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A, YN1 A (2026-11-29) | Landed: 495 lines and the ten "Your nature" paragraphs. Left: ST1, the text inside screens |
-| Domains | 803 | 772 | 31 | 0 | After DOM-P2 and DOM-FW2 land | |
-| Seat readings | 790 | 89 | 561 | 140 | After DOM-P2 and DOM-FW2 land | Not started. Its `domain_readings` (160 lines, `positions.js`) are Domains' and are not the `k2_domain_readings` this session rewrote |
-| Energy Blueprint | 429 | 284 | 145 | | same | |
-| Life Chapters | 484 | 421 after the frame | 63, plus 368 openings on the energy-first frame (owner F A) | 0 | 21-line sample with the owner: LC-S1, S2, S3 (https://claude.ai/artifact/2PCCQdSJHH8bw1K51oyxgB) | Not started |
+| Domains | 803 | 772 | 31 | 0 | Ruled DOM-H1–H6 A, DOM-L1–L19 A (2026-11-29, in the coordinator session; L14 as corrected in sample version 2) | Running: 624 lines on 12 worklists (13572a2) |
+| Seat readings | 790 | 89 | 561 | 140 | same ruling | Running with the Domains batch |
+| Energy Blueprint | 429 | 284 | 145 | | same ruling | Running with the Domains batch |
+| Life Chapters | 484 | 421 after the frame | 63, plus 368 openings on the energy-first frame (owner F A) | 0 | Ruled S1 A, S2 A, S3 A (2026-11-29, in the coordinator session) | Running |
 | Stars | 283 | about 102 | about 181 | 20 | Ruled HS1–HS3 A, HP1 A, T1–T24 A (HS1 is for Stars only) | Landed 2026-11-29: 182 texts (aa1541f). Next: its section audit (R3) |
 | Your Almanac | 370 | 236 | 134 | 0 | Ruled ALM-H1 A, ALM-H2 A | Landed 2026-11-29: 119 units (a2ea74f, 4edd30f). Nothing open |
 
