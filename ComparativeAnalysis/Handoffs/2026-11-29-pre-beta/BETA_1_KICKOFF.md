@@ -53,3 +53,11 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 9. The Month ribbon's "loud days" wording and the legacy `dailyGuidance.js` (AI consultant context only) were left as is.
 10. The "Use it" line has minimal styling (design).
 
+### Stars · detail in `Operations/Project_Management/PM_02_Pending_Tasks.md` (STAR-1)
+1. The Stars section audit (R3) is not run: sealed auditors on assembled pages, and each derivation against the classical tables (`section-audit-2026-10-21/BRIEF.md`; tables in `Handoffs/2026-10-17-domains/research/shensha-rules.md`). Stars has no surface in `Prompts/audit/pages.mjs` yet.
+2. Engine question, not ruled: year stars take the year pillar from the calendar year (`depthResolve.js` `resolveStars`), while the year turns at 立春 (about 4 February).
+3. School variants kept as alternates and not shown: the yin-stem Ram Warrior, 庚's Noble Helper on 寅午, the season-based 天喜, the year-stem bases (`engine/depth/stars.js`; owner I1, W7, W8, W13).
+4. The round-8 STAR units sit unused in `TEMPLATED/tpl_depth.json` and `src/content/depth.js` (superseded): retire them when that file is next regenerated.
+5. `tools/build-depth-samples.mjs` serves no section and can be deleted.
+6. `STAR * · reading.hour.lived` exists for readers past 120 (births from 1900); rare by design.
+
