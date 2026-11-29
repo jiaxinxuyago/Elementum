@@ -21,9 +21,20 @@ for f in sorted(glob.glob(HERE + 'out-*.json')):
     for u in json.load(open(f, encoding='utf8'))['units']: OUT[u['key']] = u['text'].strip()
 missing = [k for k in WL if k not in OUT]; extra = [k for k in OUT if k not in WL]
 if missing or extra: sys.exit(f'not landed: {len(missing)} worklist lines unwritten {missing[:5]}, {len(extra)} keys on no worklist {extra[:5]}')
+# --au34 (the coordinator's interim rule, 2026-11-29, while the owner settles when the other twelve rulings run): land only
+# the units whose live text breaks AU-3 or AU-4 (marriage, spouse, in-laws, children or heirs as fact, the fixed people
+# list, death, estate or lifespan); hold the rest. The gates then run over exactly what lands.
+AU34 = re.compile(r'\(AU-3\)|\(AU-4\)|the fixed people list')
+if '--au34' in sys.argv:
+    OUT = {k: t for k, t in OUT.items() if any(AU34.search(p) for p in WL[k][1].get('gate_problems', []))}
+    sub = HERE + '.au34/'; os.makedirs(sub, exist_ok=True); seat_outs, dom_outs = [sub + 'seat.json'], [sub + 'dom.json']
+    json.dump({'units': [{'key': k, 'text': t} for k, t in OUT.items() if k.startswith('POSITION') and ' · domain_climb.' not in k]}, open(seat_outs[0], 'w'), ensure_ascii=False)
+    json.dump({'units': [{'key': k, 'text': t} for k, t in OUT.items() if not (k.startswith('POSITION') and ' · domain_climb.' not in k)]}, open(dom_outs[0], 'w'), ensure_ascii=False)
+    print(f'--au34: {len(OUT)} units break AU-3 or AU-4 today and land now; the rest wait for the owner\'s word on timing')
 def gate(cmd):
     r = subprocess.run(cmd, cwd=ROOT + 'Elementum_App', capture_output=True, text=True); print(r.stdout.strip().split('\n')[-1]); return r.returncode == 0
-ok = gate(['node', 'tools/qa-seat-gate.mjs', '--with', ','.join(seat_outs)]) & gate(['node', 'tools/qa-domains-gate.mjs', '--with', ','.join(dom_outs)])
+only = ['--only'] if '--au34' in sys.argv else []  # with only part landing, the held units still fail the new rules
+ok = gate(['node', 'tools/qa-seat-gate.mjs', '--with', ','.join(seat_outs)] + only) & gate(['node', 'tools/qa-domains-gate.mjs', '--with', ','.join(dom_outs)] + only)
 if not ok: sys.exit('not landed: a gate failed (run it without --only to see every problem)')
 curl = lambda t: re.sub(r"(s)'(\s|[.,!?]|$)", r'\1’\2', re.sub(r"(\w)'(\w)", r'\1’\2', t))
 files = {}; js = open(JS, encoding='utf8').read(); n = jsn = new = same = 0
