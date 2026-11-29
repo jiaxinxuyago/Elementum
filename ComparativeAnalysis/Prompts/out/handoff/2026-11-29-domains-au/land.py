@@ -24,9 +24,12 @@ if missing or extra: sys.exit(f'not landed: {len(missing)} worklist lines unwrit
 # --au34 (the coordinator's interim rule, 2026-11-29, while the owner settles when the other twelve rulings run): land only
 # the units whose live text breaks AU-3 or AU-4 (marriage, spouse, in-laws, children or heirs as fact, the fixed people
 # list, death, estate or lifespan); hold the rest. The gates then run over exactly what lands.
-AU34 = re.compile(r'\(AU-3\)|\(AU-4\)|the fixed people list')
+AU34 = re.compile(r'\bAU-[34]\b|the fixed people list')
+# au34-extra.json: units the worklists' gate problems do not flag but whose live text breaks AU-3 or AU-4 (the bond
+# versions that replace a base line stating a partner or children as fact, a teaser that takes a partner as given)
+EXTRA = json.load(open(HERE + 'au34-extra.json', encoding='utf8')) if os.path.exists(HERE + 'au34-extra.json') else {}
 if '--au34' in sys.argv:
-    OUT = {k: t for k, t in OUT.items() if any(AU34.search(p) for p in WL[k][1].get('gate_problems', []))}
+    OUT = {k: t for k, t in OUT.items() if k in EXTRA or any(AU34.search(p) for p in WL[k][1].get('gate_problems', []))}
     sub = HERE + '.au34/'; os.makedirs(sub, exist_ok=True); seat_outs, dom_outs = [sub + 'seat.json'], [sub + 'dom.json']
     json.dump({'units': [{'key': k, 'text': t} for k, t in OUT.items() if k.startswith('POSITION') and ' · domain_climb.' not in k]}, open(seat_outs[0], 'w'), ensure_ascii=False)
     json.dump({'units': [{'key': k, 'text': t} for k, t in OUT.items() if not (k.startswith('POSITION') and ' · domain_climb.' not in k)]}, open(dom_outs[0], 'w'), ensure_ascii=False)

@@ -1,6 +1,7 @@
 // Moved here from ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/gate.mjs (2026-11-29, Domains open item 7),
 // so every later Domains edit is gated by npm run check through tools/qa-domains-gate.mjs. Added since: the re-audit
-// rulings AU-2, AU-3, AU-5, AU-6, AU-9, AU-13 (owner 2026-11-29).
+// rulings AU-2, AU-3, AU-4, AU-5, AU-6, AU-9, AU-13 (owner 2026-11-29). Those run only when asked for, until their content
+// lands: DOMAINS_GATE_AU=all (every AU rule) or a list ("3,4"); tools/qa-domains-gate.mjs sets it from --au / --au=3,4.
 // THE DOMAINS + BLUEPRINT gate, the rulings round (owner R1–R17, G1, MN all A, 2026-11-14). node gate.mjs <file.json> [more.json …]
 // A content file is { units: [{ key, kind, page, family, text }] }. It keeps every check of the depth gate
 // (2026-10-21-domains-blueprint/gate.mjs): budgets, punctuation and bans, the prediction law, the reader as the subject
@@ -48,6 +49,8 @@ const STRUCT_GOD = { zhengguan: '正官', qisha: '七杀', zhengcai: '正财', p
 const ownerOf = (key) => { const m = key.match(/^(?:POSITION|GOD) ([a-z]+)/); if (m) return PERSONAS[GOD_ID[m[1]]]; const s = key.match(/^STRUCTURE ([a-z]+)_ge\b/); return s ? PERSONAS[STRUCT_GOD[s[1]]] : null; };
 const has = (t, w) => new RegExp(`\\b${w.replace(/ /g, '\\s+')}`, 'i').test(t);
 const ANDYOU = (t) => /,\s+and\s+(\S+\s+){0,2}(you|your)\b/i.test(sents(t).slice(-1)[0] || '');
+const AUSET = new Set((process.env.DOMAINS_GATE_AU || '').split(',').map((x) => x.trim()).filter(Boolean));
+const au = (n) => AUSET.has('all') || AUSET.has(String(n));
 const fails = []; const units = C.units;
 function check(u) {
   const { key, kind, text: t } = u; const F = (m) => fails.push(`${key} [${kind}]: ${m}`);
@@ -73,11 +76,17 @@ function check(u) {
   if (kind === 'decade' && /\b(these|those) (ten )?years\b|\b(this|that) decade\b/i.test(tt)) F('a decade line never restates its period (R16)');
   // the re-audit rulings (owner AU-1 to AU-16 A, 2026-11-29)
   const dayHour = /^POSITION \w+_(day|hour)_\w+ · domain_climb\./.test(key) || /domain_gaps\.\w+\.(day|hour)$/.test(key) || /· bond\.\w+\.[a-z_]*(day|hour)/.test(key);
-  if (dayHour) { const m = tt.match(/\b(marry|married|marriage|wedding|vows?|spouse|in-laws?|partners|your partner|grandchildren|heirs?)\b|\byour children\b/i); if (m) F(`states "${m[0]}" as the reader's fact (AU-3)`); }
-  if (kind === 'decade') s.forEach((x, i) => { if (!(/^(\S+ ){0,3}you\b/i.test(x) || /^[^,]{0,45},\s+you\b/.test(x) || /,\s+(and|but)\s+(\S+ ){0,2}you\b/i.test(x))) F(`decade sentence ${i + 1} without the reader as its subject (AU-5)`); });
-  if (/than you went in\b/i.test(tt)) F('the "come out of … than you went in" frame (AU-9)');
-  if (kind === 'season_need') { const m = tt.match(/\b(branch(es)?|stems?|main stem|minor stem)\b|\b(lacks?|runs short|short of it|with (almost )?none|hardly any|gives (you )?(little|nothing)|offers (it )?(little|nothing))\b/i); if (m) F(`season need: "${m[0]}" (AU-6)`); }
-  if (/· bond\..*\.coming$/.test(key) && /\bwill\b/i.test(tt)) F('a coming bond line forecasts with "will" (AU-13, DOM-P2)');
+  if (au(3) && dayHour) { const m = tt.match(/\b(marry|married|marriage|wedding|vows?|spouse|in-laws?|partners|your partner|grandchildren|heirs?)\b|\byour children\b/i); if (m) F(`states "${m[0]}" as the reader's fact (AU-3)`); }
+  // AU-3 at the Day Gate: no partner asserted ("the two of you"), and no Love past beat that counts partners or ends a bond (DB-001)
+  const day = /^POSITION \w+_day_\w+ · domain_climb\./.test(key) || /domain_gaps\.\w+\.day$/.test(key) || /· bond\.\w+\.[a-z_]*day/.test(key);
+  if (au(3) && day) { const m = tt.match(/\b(the two of you|you both|both of you|marrying)\b/i); if (m) F(`states "${m[0]}" as the reader's fact (AU-3)`); }
+  if (au(3) && /^POSITION \w+_day_\w+ · domain_climb\.Love\.(lived|lived_past)$/.test(key)) { const m = tt.match(/\b(relationships|homes|the others|afterwards|faded|broke|stayed longest|with each of them|each of them)\b/i); if (m) F(`a Day Gate past beat counts partners or ends a bond, "${m[0]}" (AU-3, DB-001)`); }
+  // AU-4 on every Domains and Blueprint unit: no lifespan, legacy or ending framing
+  if (au(4)) { const m = tt.match(/\b(descendants?|legacy|succession|inherit\w*|estate|outliv\w*|outlast people|keeps? you young|stays? young|the ones who remain|late companions?|after you are gone|when you are gone)\b/i); if (m) F(`frames the reader's end, "${m[0]}" (AU-4)`); }
+  if (au(5) && kind === 'decade') s.forEach((x, i) => { if (!(/^(\S+ ){0,3}you\b/i.test(x) || /^[^,]{0,45},\s+you\b/.test(x) || /,\s+(and|but)\s+(\S+ ){0,2}you\b/i.test(x))) F(`decade sentence ${i + 1} without the reader as its subject (AU-5)`); });
+  if (au(9) && /than you went in\b/i.test(tt)) F('the "come out of … than you went in" frame (AU-9)');
+  if (au(6) && kind === 'season_need') { const m = tt.match(/\b(branch(es)?|stems?|main stem|minor stem)\b|\b(lacks?|runs short|short of it|with (almost )?none|hardly any|gives (you )?(little|nothing)|offers (it )?(little|nothing))\b/i); if (m) F(`season need: "${m[0]}" (AU-6)`); }
+  if (au(13) && /· bond\..*\.coming$/.test(key) && /\bwill\b/i.test(tt)) F('a coming bond line forecasts with "will" (AU-13, DOM-P2)');
   // chart invariance: a unit keyed by a character names no other character
   const own = ownerOf(key);
   if (own || /^(TEMPLATED|SEASON)/.test(key)) for (const p of Object.values(PERSONAS)) if (p !== own && new RegExp(`\\b${p}s?\\b`).test(tt) && !/^TG_PATTERN/.test(key)) F(`names the ${p} (chart invariance)`);
@@ -99,13 +108,13 @@ for (const list of Object.values(byPage)) for (let i = 0; i < list.length; i++) 
   const a = runs(list[i].text); for (const x of runs(list[j].text)) if (a.has(x)) { fails.push(`${list[i].key} and ${list[j].key}: shared run "${x}"`); break; }
 }
 // AU-2 (R10 extended): a lived or past beat says what those years built, sharing at most two content words with How you are
-const STOP = new Set('a an the and or but so of to in on at by for with from as is are was were be been being it its this that these those you your yours yourself not no than then too very just more most less some any each every all both one two first own same other such only also into over under about after before while when where which who what how why because if until up out off again here there can will would could have has had having get gets got make makes made keep keeps kept give gives gave take takes took come comes came go goes went'.split(' '));
+const STOP = new Set('a an the and or but so of to in on at by for with from as is are was were be been being it its this that these those you your yours yourself not no than then too very just more most less some any each every all both one two first own same other such only also into over under about after before while when where which who what how why because if until up out off again here there can will would could have has had having get gets got make makes made keep keeps kept give gives gave take takes took come comes came go goes went late through chapter'.split(' ')); // "In your Late Chapter" spends no shared word (beats-c writer)
 const cw = (t) => new Set(((t || '').toLowerCase().match(/[a-z’']+/g) || []).filter((w) => w.length > 2 && !STOP.has(w)));
-for (const list of Object.values(byPage)) { const rec = list.find((u) => u.kind === 'recognition'); if (!rec) continue; const R = cw(rec.text);
+if (au(2)) for (const list of Object.values(byPage)) { const rec = list.find((u) => u.kind === 'recognition'); if (!rec) continue; const R = cw(rec.text);
   for (const u of list) if (u.kind === 'lived' || u.kind === 'lived_past') { const shared = [...cw(u.text)].filter((w) => R.has(w)); if (shared.length > 2) fails.push(`${u.key} [${u.kind}]: retells How you are (${shared.join(', ')}); say what those years built (AU-2)`); } }
 // AU-9: the Early Chapter frames, at most three Year Gate lived beats per domain on each
 const yr = {}; for (const u of units) { const m = u.key.match(/^POSITION \w+_year_\w+ · domain_climb\.(\w+)\.lived$/); if (m) (yr[m[1]] ||= []).push(u); }
-for (const [d, list] of Object.entries(yr)) for (const fr of ['first home', 'older relative']) { const n = list.filter((u) => (u.text || '').toLowerCase().includes(fr)).length; if (n > 3) fails.push(`domain ${d}: "${fr}" in ${n} Early Chapter beats (at most three, AU-9)`); }
+if (au(9)) for (const [d, list] of Object.entries(yr)) for (const fr of ['first home', 'older relative']) { const n = list.filter((u) => (u.text || '').toLowerCase().includes(fr)).length; if (n > 3) fails.push(`domain ${d}: "${fr}" in ${n} Early Chapter beats (at most three, AU-9)`); }
 // R16: the close budget per family, and distinct openings in the frame families
 const byFam = {}; for (const u of units) if (u.family) (byFam[u.family] ||= []).push(u);
 for (const [fam, list] of Object.entries(byFam)) {

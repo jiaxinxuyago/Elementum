@@ -308,7 +308,7 @@
       "STRUCTURE zhengyin_ge · status.strained.money": "Money pulls at your learning, and study keeps losing out to whatever pays this month. You trade mentors and courses for earnings, while the shelter behind you wears thinner.",
       "TEMPLATED tpl_depth · bond.bind.day_hour": "Your home with a partner pulls the younger people in your life close, and that household anchors your later years.",
       "TEMPLATED tpl_depth · bond.bind.day_hour.coming": "In your later years, you will find the household you make with a partner drawing the younger ones around you inside it.",
-      "TEMPLATED tpl_depth · bond.bind.day_hour.lived": "By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years.",
+      "TEMPLATED tpl_depth · bond.bind.day_hour.lived": "In your Late Chapter, you drew the young people around you into the home you made with a partner, and that household became the centre of your later years.",
       "TEMPLATED tpl_depth · bond.bind.month_day": "Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin.",
       "TEMPLATED tpl_depth · bond.bind.month_hour": "You carry the people and skills of your working life into your later years, keeping close the circle you build at work.",
       "TEMPLATED tpl_depth · bond.bind.month_hour.coming": "Your later life will hold on to the people and crafts of your rising years, with that working circle staying beside you.",
@@ -790,7 +790,8 @@
         "units.GOD qisha · missing.open": "The first three gates of your chart hold no General, though the Hour Gate is a door your birth time has yet to open. On what the chart shows, you keep an easy pace and meet a hard test only when someone sets one.",
         "units.GOD zhengguan · missing.open": "No Magistrate appears in the gates that can be read without your birth time, and the Hour Gate is the one place it could still be. For the moment you take your rules from the job and settle once someone else sets the terms.",
         "units.GOD pianyin · missing.open": "The Alchemist is not among the stems and branches your birth date gives, and whether the Hour Gate holds it waits on your birth time. In the meantime you take what you are taught at face value and act on it before any doubt arrives.",
-        "units.GOD zhengyin · missing.open": "Your chart can read three gates, and none of them holds the Sage, though the Hour Gate could. For now you talk yourself through hard stretches and trust help most when it comes unasked."
+        "units.GOD zhengyin · missing.open": "Your chart can read three gates, and none of them holds the Sage, though the Hour Gate could. For now you talk yourself through hard stretches and trust help most when it comes unasked.",
+        "units.TEMPLATED tpl_depth · bond.bind.day_hour.lived": "By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years."
       }
     }
   },
@@ -3177,6 +3178,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-11 A (2026-11-29): a forward seat beat gives way to the same character's heavy decade in the same years"
+    },
+    {
+      "field": "units.TEMPLATED tpl_depth · bond.bind.day_hour.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-bp-bonds.json",
+      "date": "2026-11-29",
+      "ruling": "PM_04 D2 TWEAK, the station law R10 (no five-word run shared on one page): \"home with a partner and\" was shared with bond.selfpunish.year_day once the gate read the bond versions; the bonds writer's line"
     }
   ]
 }

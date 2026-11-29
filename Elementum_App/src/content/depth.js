@@ -298,7 +298,7 @@ export const DEPTH_UNITS = {
  "STRUCTURE zhengyin_ge · status.strained.money": "Money pulls at your learning, and study keeps losing out to whatever pays this month. You trade mentors and courses for earnings, while the shelter behind you wears thinner.",
  "TEMPLATED tpl_depth · bond.bind.day_hour": "Your home with a partner pulls the younger people in your life close, and that household anchors your later years.",
  "TEMPLATED tpl_depth · bond.bind.day_hour.coming": "In your later years, you will find the household you make with a partner drawing the younger ones around you inside it.",
- "TEMPLATED tpl_depth · bond.bind.day_hour.lived": "By your Late Chapter, you had built a home with a partner, and it drew in the young people around you and became the centre of your later years.",
+ "TEMPLATED tpl_depth · bond.bind.day_hour.lived": "In your Late Chapter, you drew the young people around you into the home you made with a partner, and that household became the centre of your later years.",
  "TEMPLATED tpl_depth · bond.bind.month_day": "Your job and your home draw on the same circle of people, a partner met through work or your parents' friends, and the line between them stays thin.",
  "TEMPLATED tpl_depth · bond.bind.month_hour": "You carry the people and skills of your working life into your later years, keeping close the circle you build at work.",
  "TEMPLATED tpl_depth · bond.bind.month_hour.coming": "Your later life will hold on to the people and crafts of your rising years, with that working circle staying beside you.",

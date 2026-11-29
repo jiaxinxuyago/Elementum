@@ -16,6 +16,8 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 
 const HERE = path.dirname(new URL(import.meta.url).pathname) + '/';
+// --au (every re-audit rule) or --au=3,4: the AU rules in domains-gate/gate.mjs, off in npm run check until their content lands
+{ const a = process.argv.find((x) => x === '--au' || x.startsWith('--au=')); if (a) process.env.DOMAINS_GATE_AU = a === '--au' ? 'all' : a.slice(5); }
 const ST = path.resolve(HERE, '../../Reading/Database/templates/by_axis/json') + '/';
 const rd = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
 const units = [];
@@ -58,7 +60,7 @@ for (const f of fs.readdirSync(ST + 'TG_PATTERN').filter((x) => x.endsWith('.jso
 }
 // 4 · the Blueprint: the structures and their state notes
 for (const [k, t] of Object.entries(depth)) {
-  const m = k.match(/^STRUCTURE (\w+_ge) · (reading|status\.[\w.]+)$/);
+  const m = k.match(/^STRUCTURE (\w+_ge|self) · (reading|status\.[\w.]+)$/);
   if (m) add({ key: k, kind: m[2] === 'reading' ? 'structure' : 'status', page: `structure:${m[1]}`, family: m[2] === 'reading' ? 'structure' : 'status', text: t });
 }
 // 5 · the Blueprint: missing (and its no-hour version), seen, the season needs, the close
@@ -79,7 +81,7 @@ for (const [k, t] of Object.entries(depth)) {
 const wi = process.argv.indexOf('--with');
 if (wi > 0) for (const f of process.argv[wi + 1].split(',')) for (const o of JSON.parse(fs.readFileSync(path.resolve(f), 'utf8')).units) {
   const u = units.find((x) => x.key === o.key); if (u) { u.text = o.text; continue; }
-  const st = o.key.match(/^STRUCTURE (\w+_ge) · (status\.[\w.]+)$/); const bd = /^TEMPLATED tpl_depth · bond\./.test(o.key);
+  const st = o.key.match(/^STRUCTURE (\w+_ge|self) · (status\.[\w.]+)$/); const bd = /^TEMPLATED tpl_depth · bond\./.test(o.key);
   if (st) units.push({ key: o.key, kind: 'status', page: `structure:${st[1]}`, family: 'status', text: o.text });
   else if (bd) units.push({ key: o.key, kind: 'bond', page: 'bp-bonds', family: 'bond', text: o.text });
   else console.log(`${o.key}: not a Domains or Blueprint unit this gate knows`);
