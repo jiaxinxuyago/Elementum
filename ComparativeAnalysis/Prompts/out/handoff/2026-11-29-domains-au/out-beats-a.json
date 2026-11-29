@@ -1,0 +1,276 @@
+{
+ "units": [
+  {
+   "key": "POSITION bijian_month_branch · domain_climb.Growth.lived",
+   "text": "Since your late teens you have made a handful of skills fully your own, each one carried past a plateau by a peer as stubborn as you. You owe those few peers more thanks than you have given them."
+  },
+  {
+   "key": "POSITION bijian_month_branch · domain_climb.Growth.lived_past",
+   "text": "Through your Rising Chapter you made a handful of skills fully your own, each one carried past a plateau by a peer as stubborn as you. You left those years owing more thanks than you ever gave to the few peers who got you moving."
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_climb.Career.lived",
+   "text": "Since your late teens you have been handed the tasks nobody else would see through on their own, and you have built a record of carrying them over the line. You have moved to a new team each time someone else took the credit for what you did."
+  },
+  {
+   "key": "POSITION bijian_month_stem · domain_climb.Career.lived_past",
+   "text": "From sixteen to your mid-thirties you were handed the tasks nobody else would see through on their own, and you built a record of carrying them over the line. You moved to a new team each time someone else took the credit for what you did."
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_climb.Family.recognition",
+   "text": "You do your part in the family before anyone thinks to ask, and you expect nothing back. Because your first home rewarded self-reliance, you call your relatives when there is something to offer, rarely when there is something to ask. You stay quieter with them than they want, though you mean the quiet as a kindness."
+  },
+  {
+   "key": "POSITION bijian_year_stem · domain_climb.Family.lived",
+   "text": "Someone you looked up to at home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Career.recognition",
+   "text": "You come alive when the score is public, a sales board or a ranking or a race for one target. Because beating the people beside you is how you know you are good, you push hardest in the weeks a colleague pulls level. You make your boldest moves with a partner who shares the risk and lose most when nobody does."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Wealth.recognition",
+   "text": "You earn alongside the people around you, chasing the same bonus or backing the same venture as your friends. Because keeping up is how you show you belong, you match their spending before you count your own. You save less than you mean to in good years and lean ones alike, because each win goes on keeping pace."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Wealth.lived",
+   "text": "Since your late teens your income has climbed and dipped along with your circle's, and most of each gain has been spent on staying level with them. You have built a secure place in the race and a thin reserve behind it."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Wealth.lived_past",
+   "text": "From your late teens to your mid-thirties your income climbed and dipped along with your circle's, and most of each gain went on staying level with them. You came away with a secure place in the race and a thin reserve behind it."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Social.lived",
+   "text": "Since your late teens your friendships have been tested by the ventures you went into together and the sums you pooled. You have come away with a few people who stood by you when a venture failed, worth more to you than anything the good deals paid."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_climb.Social.lived_past",
+   "text": "From sixteen to your mid-thirties your friendships were tested by the ventures you went into together and the sums you pooled. You came away with a few people who stood by you when a venture failed, worth more to you than anything the good deals paid."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Career.lived",
+   "text": "Since your late teens your hardest rivals at work have also been your partners on joint bids and shared clients. After deals that soured over a loose split, you have learned to settle who gets what before a job begins."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Career.lived_past",
+   "text": "From sixteen to your mid-thirties your hardest rivals at work were also your partners on joint bids and shared clients. After deals that soured over a loose split, you learned to settle who got what before a job began."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Social.lived",
+   "text": "From your late teens you have made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You have built a habit of sharing the prize with whoever came second, and those rivals are the friends who have stayed."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_climb.Social.lived_past",
+   "text": "Across your Rising Chapter you made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You built a habit of sharing the prize with whoever came second, and those rivals were the friends who stayed."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_climb.Family.lived",
+   "text": "When you were small, clothes and attention were divided among several children, and you learned early to stand up for your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_climb.Wealth.recognition",
+   "text": "You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. You grow your own money slowly while the family's claims stay open, which leaves you generous and short at once."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_climb.Wealth.lived",
+   "text": "Growing up you watched cash pass from hand to hand among your relatives, and little of it was ever written down. By fifteen you had given away more than you could spare and learned which of them repaid what they borrowed."
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_climb.Career.lived_past",
+   "text": "From your late teens to your mid-thirties your best jobs were the ones where you could spot a trend first, in trading or sales or putting the right people together. With every move you widened your range of contacts, until chances reached you before they were announced."
+  },
+  {
+   "key": "POSITION piancai_month_branch · domain_climb.Wealth.lived",
+   "text": "What you have earned since your late teens has followed your instinct, with strong runs and lean spells in turn. By now you know how your own streaks behave, a lesson paid for with the gains of fat years spent chasing better ones."
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_climb.Wealth.recognition",
+   "text": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into a new venture or a move. You spend as fast as you spot a bargain, and in a quiet season you are rich in plans."
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_climb.Wealth.lived",
+   "text": "Since your late teens flush years and thin ones have followed each other, with cash arriving in lumps. You have put each windfall into a change of city or a side project before setting any aside, and those choices have widened your range more than your balance."
+  },
+  {
+   "key": "POSITION piancai_month_stem · domain_climb.Wealth.lived_past",
+   "text": "From your late teens to your mid-thirties flush years and thin ones followed each other, with cash arriving in lumps. You put each windfall into a change of city or a side project before setting any aside, and those choices widened your range more than your balance."
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_climb.Family.lived",
+   "text": "In your first years your family was spread out, and visits and phone calls did the work of living nearby. You grew up able to go months without seeing a relative and pick up exactly where you left off."
+  },
+  {
+   "key": "POSITION piancai_year_branch · domain_climb.Wealth.lived",
+   "text": "When you were young, the things that excited you came from somewhere else, a visitor from far off or news of work in another town. You looked past your own streets for every chance, and a coin from a distance pleased you more than any from next door."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · domain_climb.Growth.lived",
+   "text": "Since your late teens you have studied, tested and changed direction while your friends settled into one track. Most of the skills you rely on now, you taught yourself in those years."
+  },
+  {
+   "key": "POSITION pianyin_month_stem · domain_climb.Career.recognition",
+   "text": "Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. Because your value lies in unusual knowledge, you choose a narrow speciality over a broad ladder, and you lose interest in work anyone could do. You build a name that travels further than your rank, though it travels slowly."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_climb.Family.headline",
+   "text": "You love your family through ideas more than fuss."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_climb.Family.lived",
+   "text": "Instead of the usual fuss you got books, questions and hours of silence from an adult in the house who lived in their own head. What you took from it was the habit of working out your own puzzles before you thought to ask anyone else."
+  },
+  {
+   "key": "POSITION pianyin_year_branch · domain_climb.Growth.lived",
+   "text": "The adults who taught you most as a child stood outside the usual line, a neighbour or relative with offbeat interests who took you seriously. By fifteen you had grown in directions your family could not follow, and had stopped waiting for anyone to catch up."
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_climb.Career.lived",
+   "text": "You have asked for the hard assignment since your late teens, the failing project or the client nobody else could handle. You have won more trust with each crisis, until the hardest work reaches you first."
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_climb.Career.lived",
+   "text": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the deal rescued. You have been promoted after the worst weeks, each time for the cool head you kept when the work was close to collapse."
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_climb.Social.recognition",
+   "text": "You size up new people by how they act when something goes wrong, and you warm to anyone who stays steady. Because you rely only on what has held under pressure, you find light talk at a party a waste of your evening. You keep a few serious friends, and loyalty under strain is all you ask of them."
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_climb.Family.lived",
+   "text": "In your first years you quietly took on burdens most children never meet, heavy demands and worries beyond your age. By your teens you were the person your household turned to in a bad week, holding firm when others gave way."
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_climb.Growth.lived",
+   "text": "Each tough season of your childhood left you more capable than the last, at school or at home or in a sport. By your teens you trusted a challenge more than a smooth ride, and went looking for one."
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_climb.Health.recognition",
+   "text": "Your body keeps pushing under strain, long after most people would stop. Because you learned as a child to hide how tired you were, you notice you are worn out only when your sleep gets short and your temper with it. You recover well once you finally stop, and the stop comes late every time."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Social.lived",
+   "text": "As a child you were the one other children looked to in a fight or a dare, and you did not give way easily. By your teens you ran with a crowd as tough as you, kept everyone else at a distance and picked up diplomacy slowly."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Career.headline",
+   "text": "Hard tests keep finding you, and you rise through them."
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Career.lived",
+   "text": "Pressure beyond your age reached you in your first years, a job at home or a team to lead or younger children to mind. You carried it young and grew tougher than most of your friends."
+  },
+  {
+   "key": "POSITION shangguan_month_stem · domain_climb.Career.recognition",
+   "text": "You do your strongest work where people see you doing it, pitching or performing or leading from the front. Because you need honest credit to stay interested, a desk job under close supervision drains you within months. You win the meeting with your sharpest ideas, though the work you finish decides how far they take you."
+  },
+  {
+   "key": "POSITION shangguan_year_stem · domain_climb.Mind.lived",
+   "text": "At school you were done with the set tasks before anyone else, and you went looking for something harder or for trouble when nothing harder came. By your teens you were teaching yourself subjects well beyond your class and hiding how bored you were."
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Career.lived",
+   "text": "Since your late teens you have learned a craft quietly, through practice more than ambition, in jobs where you made or tended something. You have heard people call it a gift, although you built it one day at a time."
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Career.lived_past",
+   "text": "From sixteen to your mid-thirties you learned a craft quietly, through practice more than ambition, in jobs where you made or tended something. You heard people call it a gift, although you had built it one day at a time."
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Health.lived",
+   "text": "From sixteen on you have built a daily routine and kept to it, with fixed hours for eating and an early bedtime before any big day. You have leaned on that routine through crowded weeks far more than on willpower."
+  },
+  {
+   "key": "POSITION shishen_month_branch · domain_climb.Health.lived_past",
+   "text": "From sixteen to your mid-thirties you built a daily routine and kept to it, with fixed hours for eating and an early bedtime before any big day. You leaned on that routine through crowded weeks far more than on willpower."
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Career.lived",
+   "text": "From your late teens on, a parent or a first boss has mistaken your ease for a lack of drive. You have answered each doubt with something finished, and a craft of your own has grown out of the jobs you enjoyed."
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Career.lived_past",
+   "text": "From sixteen to your mid-thirties a parent or a first boss mistook your ease for a lack of drive. You answered each doubt with something finished, and a craft of your own grew out of the jobs you enjoyed."
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Social.lived",
+   "text": "Since your late teens your closest friends at work have grown out of shared breaks and long evenings, the colleagues you ate with. You have kept many of them after the job ended and still see them over a meal more than anywhere else."
+  },
+  {
+   "key": "POSITION shishen_year_branch · domain_climb.Family.lived",
+   "text": "When you were small, food and warmth were on hand every day, given before anyone thought to ask. By your teens you judged every home by how it felt to walk into."
+  },
+  {
+   "key": "POSITION shishen_year_stem · domain_climb.Health.lived",
+   "text": "You ate well and slept soundly in your first years, and eating at home was a joy more than a rule. By your teens you loved a good meal more than most of your friends and treated a full table as part of staying healthy."
+  },
+  {
+   "key": "POSITION zhengcai_month_branch · domain_climb.Wealth.recognition",
+   "text": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. You stay safe through caution, and a good year feels to you like relief more than joy."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_climb.Wealth.recognition",
+   "text": "You earn a regular income and build on it month by month, with raises won through steady work. Because predictability makes you feel safe, you distrust any money that comes too easily. You grow your money in a straight line, the shape you like best."
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_climb.Wealth.lived",
+   "text": "Since your late teens you have counted on a salary, raised a step at a time and known well in advance. You have built a habit of planning each year before it starts and keeping to the plan in lean months and good ones."
+  },
+  {
+   "key": "POSITION zhengcai_year_branch · domain_climb.Wealth.lived",
+   "text": "As a child you kept your coins and small earnings tucked away, and nobody had to tell you to. By your teens you knew that money kept quietly was money that stayed."
+  },
+  {
+   "key": "POSITION zhengcai_year_stem · domain_climb.Wealth.lived",
+   "text": "At home every coin was counted and spent with care, and you learned what things cost before most children do. By your teens you would wait weeks for something you wanted while your friends spent on the spot."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.lived",
+   "text": "Since your late teens you have put one formal step after another behind you, each qualification finished and each rank reached. You have done best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.lived_past",
+   "text": "From sixteen to your mid-thirties you put one formal step after another behind you, each qualification finished and each rank reached. You did best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Social.lived_past",
+   "text": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_climb.Career.lived",
+   "text": "Since your late teens your record has spoken for you, each role carried out to the letter and each title kept clean. You have been promoted on schedule and have rarely had to ask for it."
+  },
+  {
+   "key": "POSITION zhengguan_month_stem · domain_climb.Career.lived_past",
+   "text": "Through your Rising Chapter your record spoke for you, each role carried out to the letter and each title kept clean. You were promoted on schedule and rarely had to ask for it."
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_climb.Growth.lived",
+   "text": "Through your first school years you made steady progress, each year finished strongly and responsibilities taken on early. By fifteen you held a role that the adults in charge had trusted you with, measuring your growth by the stages behind you."
+  },
+  {
+   "key": "POSITION zhengguan_year_stem · domain_climb.Family.lived",
+   "text": "Rules at home were spoken aloud when you were small, and someone older made sure everyone kept them. By your teens you knew exactly what was expected of you and met most of it, keeping a few doubts to yourself."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_climb.Mind.lived",
+   "text": "Since your late teens you have collected qualifications, helped along by teachers who took an interest in you. You have built a base of knowledge that keeps you calmer than most people around you."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_climb.Growth.lived",
+   "text": "From your late teens you have grown in sheltered stages, under teachers and seniors who prepared you well. You have managed every move better than you feared, standing on the base those mentors gave you."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_climb.Growth.lived",
+   "text": "As a child you tried new things when someone you trusted stood close by, and you hung back when nobody did. By your teens you were slower than your friends to venture out, because the house felt like the safest place you knew."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_climb.Health.lived",
+   "text": "Whenever you were run down as a child, someone at home made you slow down and kept a watchful eye on you. By your teens you had learned that being looked after was part of getting strong again, and letting others do it came easily."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_climb.Family.lived",
+   "text": "When you were small, a gentle adult watched over you and helped with your schoolwork. By your teens you had picked up their manners and their love of learning, and people outside the house saw it in you."
+  }
+ ]
+}
