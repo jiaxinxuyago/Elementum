@@ -58,7 +58,7 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 | Seat readings | 790 | 89 | 561 | 140 | same | |
 | Energy Blueprint | 429 | 284 | 145 | | same | |
 | Life Chapters | no count yet | | | | | |
-| Stars | no count yet | | | | | |
+| Stars | 283 | about 102 | about 181 | 20 (19 guest names, the page title) | With the owner: STAR-HS1, HS2, HS3, HP1, HT (https://claude.ai/artifact/JqKtR2LQhTnnJX9QP4ALpW; commit fceb231) | |
 | Your Almanac | 370 | 236 | 134 | 0 | With the owner (ALM-H1, ALM-H2) | |
 
 Domains' figures are its own (`humanized-language/domains/COUNTS.md`, commit 8075ac9).

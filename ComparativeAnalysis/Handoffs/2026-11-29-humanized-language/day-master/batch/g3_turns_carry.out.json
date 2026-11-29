@@ -67,7 +67,7 @@
  {
   "id": "ELEMENT_PAIR/土_土::mechanism_yin.friction_turn",
   "text": "Run heavy, the ground packs hard: so much steadiness nothing new can root, stillness sealed into immobility. Till the field. Even good soil is improved by weather.",
-  "new": "When your Earth runs too strong, you become so steady that new things find no way in, and your calm turns into not moving. Let something stir you up. Even good soil is improved by weather."
+  "new": "When your Earth runs too strong, you grow so steady that little new gets in, and your calm turns into not moving. Let something stir you up. Even good soil is improved by weather."
  },
  {
   "id": "ELEMENT_PAIR/土_木::mechanism.catalyst_turn",
@@ -157,7 +157,7 @@
  {
   "id": "ELEMENT_PAIR/土_水::mechanism.friction_turn",
   "text": "More Water moves in you than the ground can hold. The river spreads wider than its banks, and the ground washes away under everything it chases. Keep one weekend free of anything new.",
-  "new": "More Water moves in you than you are able to hold. Like a river wider than its banks, you chase too much and your footing wears away. Keep one weekend free of anything new."
+  "new": "More Water moves in you than your ground holds. Like a river wider than its banks, you chase too much and your footing wears away. Keep one weekend free of anything new."
  },
  {
   "id": "ELEMENT_PAIR/土_水::carry.catalyst.clause",
@@ -222,7 +222,7 @@
  {
   "id": "ELEMENT_PAIR/土_水::carry.excess.clause",
   "text": "Too much Water for the ground to bank, and what should water the field washes it away.",
-  "new": "You have more Water than your ground holds, and what should water the field washes it away."
+  "new": "You have more Water than your banks hold, and what should water the field washes it away."
  },
  {
   "id": "ELEMENT_PAIR/土_水::carry.excess.remedy",
@@ -602,7 +602,7 @@
  {
   "id": "ELEMENT_PAIR/木_水::mechanism.catalyst_turn",
   "text": "With too little Water, the forest grows on thin rain, every new leaf paid from the trunk's own store. Learn the whole thing before you take a step.",
-  "new": "With too little Water, you grow on thin rain, and you pay for every new leaf from your own store. Learn the whole thing before you take a step."
+  "new": "With too little Water, you grow on thin rain and pay for every new leaf from your own store. Learn the whole thing before you take a step."
  },
  {
   "id": "ELEMENT_PAIR/木_水::mechanism.friction_turn",
@@ -702,17 +702,17 @@
  {
   "id": "ELEMENT_PAIR/木_水::mechanism_yin.catalyst_turn",
   "text": "Run thin, the vine outpaces the rain: ambition still reaching while the soil dries. Your chart asks you to feed the water table. Rest, read, go quiet and refill.",
-  "new": "On too little Water, you outpace the rain, and your ambition keeps reaching while the soil dries. Your chart asks you to top up your reserves. Rest, read, go quiet and refill."
+  "new": "Starved of Water, you outpace the rain, and your ambition keeps reaching while the soil dries. Your chart asks you to top up your reserves. Rest, read, go quiet and refill."
  },
  {
   "id": "ELEMENT_PAIR/木_水::mechanism_yin.friction_turn",
   "text": "Run heavy, the ground floods: roots soaked past drinking, growth postponed for one more season of preparation. Drain a little. Vines also need sun.",
-  "new": "When Water runs too strong, your ground floods. You soak up more than you use and put off growing for one more season of preparation. Drain a little. Vines also need sun."
+  "new": "When Water runs too strong, the ground under you floods. You soak up more than you use and put off growing for one more season of preparation. Drain a little. Vines also need sun."
  },
  {
   "id": "ELEMENT_PAIR/木_火::mechanism.catalyst_turn",
   "text": "With too little Fire, the wood piles up unlit, growth stacked with no flame to turn it into light. What you make stays inside the trunk. Show one rough thing before it feels finished.",
-  "new": "With too little Fire, you pile up wood and leave it unlit. You grow a great deal and what you make stays inside you. Show one rough thing before it feels finished."
+  "new": "With too little Fire, you pile up wood and leave it unlit. You grow plenty and what you make stays inside you. Show one rough thing before it feels finished."
  },
  {
   "id": "ELEMENT_PAIR/木_火::mechanism.friction_turn",
@@ -752,7 +752,7 @@
  {
   "id": "ELEMENT_PAIR/木_火::carry.missing.clause",
   "text": "No flame in the wood at all, growth with nowhere to show and no warmth given off.",
-  "new": "There is no flame in your wood, so your growth has nowhere to show and gives off no warmth."
+  "new": "There is no flame in your wood, so your growth has nowhere to show and gives no warmth."
  },
  {
   "id": "ELEMENT_PAIR/木_火::carry.missing.remedy",
@@ -772,7 +772,7 @@
  {
   "id": "ELEMENT_PAIR/木_火::carry.thin.clause",
   "text": "A small flame on thin wood, enough to warm the house and too small to eat the tree.",
-  "new": "A small flame burns on thin wood, enough to warm the house and too small to eat the tree."
+  "new": "Your small flame on thin wood warms the house and is too small to eat the tree."
  },
  {
   "id": "ELEMENT_PAIR/木_火::carry.thin.remedy",
@@ -807,7 +807,7 @@
  {
   "id": "ELEMENT_PAIR/木_金::mechanism.friction_turn",
   "text": "With too much Metal, the knife outruns the tree and every new shoot meets the edge. Nothing stands long enough to bear. Let one thing grow a season before anyone judges it.",
-  "new": "With too much Metal, you get cut back faster than you grow, so little of yours stands long enough to bear fruit. Let one thing grow a season before anyone judges it."
+  "new": "With too much Metal, you get cut back as fast as you grow, so little of yours stands long enough to bear fruit. Let one thing grow a season before anyone judges it."
  },
  {
   "id": "ELEMENT_PAIR/木_金::carry.catalyst.clause",
@@ -822,7 +822,7 @@
  {
   "id": "ELEMENT_PAIR/木_金::carry.friction.clause",
   "text": "the knife outruns the tree and every new shoot meets the edge",
-  "new": "you get cut back faster than you grow"
+  "new": "you get cut back as fast as you grow"
  },
  {
   "id": "ELEMENT_PAIR/木_金::carry.friction.remedy",
@@ -862,7 +862,7 @@
  {
   "id": "ELEMENT_PAIR/木_金::carry.thin.clause",
   "text": "A small knife at a big tree, enough to shape it and never enough to cut it back.",
-  "new": "A small knife works on a big tree, enough to shape it and too small to cut it back."
+  "new": "A small knife works on a big tree, shaping it without cutting it back."
  },
  {
   "id": "ELEMENT_PAIR/木_金::carry.thin.remedy",
@@ -882,7 +882,7 @@
  {
   "id": "ELEMENT_PAIR/木_金::mechanism_yin.friction_turn",
   "text": "Run heavy, the cutting never stops: cut after cut until growing feels like a fault. Too much knife leaves no vine. Step back from blades that prune for pruning's sake.",
-  "new": "Under too much Metal, you take cut after cut until growing itself feels like a fault. A vine pruned this hard has little left. Step back from people who find fault just to find fault."
+  "new": "Under too much Metal, cut follows cut until growing itself feels like a fault to you. A vine pruned this hard has little left. Step back from people who find fault just to find fault."
  },
  {
   "id": "ELEMENT_PAIR/水_土::mechanism.catalyst_turn",
@@ -1077,7 +1077,7 @@
  {
   "id": "ELEMENT_PAIR/水_木::carry.excess.remedy",
   "text": "Start nothing new for a month. Rest and let yourself fill up.",
-  "new": "Hold off on new starts for a month. Rest and fill back up."
+  "new": "Start no new projects this month. Rest and fill back up."
  },
  {
   "id": "ELEMENT_PAIR/水_水::mechanism.catalyst_turn",
@@ -1237,7 +1237,7 @@
  {
   "id": "ELEMENT_PAIR/水_火::carry.excess.clause",
   "text": "So much fire that the water itself runs hot, steaming away into every bright thing it meets.",
-  "new": "You have so much Fire that you run hot and steam away into every bright thing you meet."
+  "new": "Your Fire is so strong that you run hot and steam away into every bright thing you meet."
  },
  {
   "id": "ELEMENT_PAIR/水_火::carry.excess.remedy",
@@ -1357,7 +1357,7 @@
  {
   "id": "ELEMENT_PAIR/水_金::mechanism_yin.friction_turn",
   "text": "Run heavy, the rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation. Pour something out. Rain proves itself by falling.",
-  "new": "When this runs too strong, your care turns rigid. You keep refining a feeling and it stays unsaid. Let something out before it is perfect. People only know what you feel once you share it."
+  "new": "When this runs too strong, your care turns rigid. You keep refining a feeling and it stays unsaid. Let something out while it is rough. People only know what you feel once you share it."
  },
  {
   "id": "ELEMENT_PAIR/火_土::mechanism.catalyst_turn",
@@ -1392,7 +1392,7 @@
  {
   "id": "ELEMENT_PAIR/火_土::carry.wide.clause",
   "text": "You have plenty of Earth, the ground your fire was always meant to warm.",
-  "new": "You have plenty of Earth, the ground your fire was always meant to warm."
+  "new": "You have plenty of Earth, the ground your fire was meant to warm."
  },
  {
   "id": "ELEMENT_PAIR/火_土::carry.wide.remedy",
@@ -1572,7 +1572,7 @@
  {
   "id": "ELEMENT_PAIR/火_水::carry.spared.clause",
   "text": "No rain falls on this low flame, and better so: nothing is pressing the light out.",
-  "new": "No rain falls on this low flame, and that is better, since no rule is pressing the light out."
+  "new": "No rain falls on this low flame, which is better, since no rule presses the light out."
  },
  {
   "id": "ELEMENT_PAIR/火_水::carry.spared.remedy",
@@ -1592,7 +1592,7 @@
  {
   "id": "ELEMENT_PAIR/火_水::carry.excess.clause",
   "text": "Water this deep puts a low fire out: so many rules answered that the light itself goes dark.",
-  "new": "Water this deep puts a low fire out. You answer so many rules that your own light goes dark."
+  "new": "Water this deep puts a low fire out. You answer so many rules that your light goes dark."
  },
  {
   "id": "ELEMENT_PAIR/火_水::carry.excess.remedy",
@@ -1632,7 +1632,7 @@
  {
   "id": "ELEMENT_PAIR/火_火::carry.unrooted.clause",
   "text": "No fire of your own under the day: warmth borrowed from whoever stands nearest.",
-  "new": "You have no fire of your own, so you borrow warmth from whoever stands nearest."
+  "new": "You have no fire of your own, and you borrow warmth from whoever stands nearest."
  },
  {
   "id": "ELEMENT_PAIR/火_火::carry.unrooted.remedy",
@@ -1677,7 +1677,7 @@
  {
   "id": "ELEMENT_PAIR/火_火::mechanism_yin.friction_turn",
   "text": "Run heavy, the flame takes the whole table: so much light up close that nothing else at it is visible, warmth that outshines the people it warms. Dim deliberately sometimes. Leave the far corners dark.",
-  "new": "When your Fire runs too strong, you take the whole table. You shine so brightly up close that you outshine the people you warm. Dim yourself on purpose sometimes. Leave the far corners dark."
+  "new": "When your Fire burns too strongly, you take the whole table. You shine so brightly up close that you outshine the people you warm. Dim yourself on purpose sometimes. Leave the far corners dark."
  },
  {
   "id": "ELEMENT_PAIR/火_金::mechanism.catalyst_turn",
@@ -1862,7 +1862,7 @@
  {
   "id": "ELEMENT_PAIR/金_土::carry_yin.excess.clause",
   "text": "Too much earth buries the metal: talent that never surfaces, thought that never becomes a cut.",
-  "new": "Too much earth buries your metal, so your talent stays under the surface and your thinking stays uncut."
+  "new": "Too much earth buries your metal, so your talent stays hidden and your thinking stays uncut."
  },
  {
   "id": "ELEMENT_PAIR/金_土::carry_yin.excess.remedy",
@@ -1882,7 +1882,7 @@
  {
   "id": "ELEMENT_PAIR/金_木::mechanism.catalyst_turn",
   "text": "With too little Wood, the blade has nothing to work on: all that edge and no timber. The force turns on whatever is nearest. Start one thing you can finish with your hands.",
-  "new": "With too little Wood, you are a sharp blade with no timber to work on, and you turn your force on whatever is nearest. Start one thing and finish it with your hands."
+  "new": "With too little Wood, you are a sharp blade with no timber to work on, and you turn your force on whatever is nearest. Start one thing to finish with your own hands."
  },
  {
   "id": "ELEMENT_PAIR/金_木::mechanism.friction_turn",
@@ -1897,7 +1897,7 @@
  {
   "id": "ELEMENT_PAIR/金_木::carry.catalyst.remedy",
   "text": "Start one thing you can finish with your hands.",
-  "new": "Start one thing and finish it with your hands."
+  "new": "Start one thing to finish with your own hands."
  },
  {
   "id": "ELEMENT_PAIR/金_木::carry.friction.clause",
@@ -2067,7 +2067,7 @@
  {
   "id": "ELEMENT_PAIR/金_水::carry.excess.clause",
   "text": "Too much water sinks the metal: so much poured out that the edge goes under.",
-  "new": "Too much water sinks the metal. You pour out so much that your edge goes under."
+  "new": "Too much water sinks the metal. You pour so much out that your edge goes under."
  },
  {
   "id": "ELEMENT_PAIR/金_水::carry.excess.remedy",
@@ -2292,7 +2292,7 @@
  {
   "id": "ELEMENT_PAIR/金_金::carry_yin.friction.clause",
   "text": "The setting seals itself in: so much certainty that nothing else gets past it.",
-  "new": "You seal yourself in with so much certainty that no other view gets past it."
+  "new": "You shut yourself in with so much certainty that no other view gets past it."
  },
  {
   "id": "ELEMENT_PAIR/金_金::mechanism_yin.catalyst_turn",
@@ -2302,6 +2302,6 @@
  {
   "id": "ELEMENT_PAIR/金_金::mechanism_yin.friction_turn",
   "text": "Run heavy, the setting seals itself in: so much certainty that nothing else gets past it. Honor the standard, and let one trusted voice through.",
-  "new": "When Metal runs too strong in you, you seal yourself in with so much certainty that no other view gets past it. Honor the standard, and let one trusted voice through."
+  "new": "When Metal runs too strong in you, you shut yourself in with so much certainty that no other view gets past it. Honor the standard, and let one trusted voice through."
  }
 ]
