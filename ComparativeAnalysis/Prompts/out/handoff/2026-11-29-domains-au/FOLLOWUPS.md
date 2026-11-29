@@ -12,6 +12,15 @@ Add these, then fix any unit they newly catch:
 - Advice inside relations lines ("State that condition", "Collect them", "Forgive the ones") is caught only at a sentence start. The mid-sentence check above covers it.
 - From the Alchemist's writer: "Be the one who…" passes (no "Be" on the list); "so explain the difference early" and "so trust the strange teachers" pass (mid-sentence). The US-spelling check `labor\w*` catches "laboratory": narrow it to `labor(s|ed|ing|er|ers)?\b`.
 
+## The worklist builder's missed findings (found by the Rival's writer)
+`make-worklists.py` reads keys with one prefix each, so an audit cell that lists several keys after one "POSITION" ("POSITION a · x / · y · b · z") attached the finding only to the first. A wider parse (scratchpad `au-missed/missed.py`) finds 13 finding-and-line pairs left off: SA-003 on three Rival and three Horizon lines, SA-005 on seven teasers' lines (two of them the Sage's), BB-02 on `piancai_ge status.strained.peers`. Checked against the drafts: the Rival's writer applied SA-003 on its own; the Horizon's three Wealth lines keep to windfalls and side doors; the five finished teasers all say what the reader does; BB-02 is the engine finding AU-1 already fixed. The Sage's writer was sent SA-005 while still running.
+
+## Lines a writer asked to be looked at again (fix in the cleanup pass)
+- `POSITION qisha_day_branch · teaser` (unchanged, passes): "Your love holds when you both turn that pressure outward" takes a partner as given. AU-3 asks for "a partner" with nothing assumed.
+- `POSITION zhengguan_year_stem · shadow_line` (unchanged, passes): "an audience of ancestors". Not the reader's own death, so AU-4 does not bar it; keep unless the read-through says otherwise.
+- `POSITION pianyin_day_branch · domain_readings.Love`: the claim moved to "you fall for a mind before a face" so it no longer repeats the teaser. Mention in the done note.
+- `POSITION pianyin_hour_branch · teaser` (locked set, passes): its "inner library" sits near the Sage's library image; every other Alchemist field dropped library images.
+
 ## Notes for the done note
 - The Steward's writer rewrote six of seven teasers. The station's 2026-08-19 lock covers the corpus shape; AU-12 A ("teasers say what the reader does") is the later ruling that reopens the teasers. No owner question needed.
 - The gate reads "inherit" as AU-4 even for a family temper; writers rephrased ("the steadiness you grew up with"). Keep the strict reading.
