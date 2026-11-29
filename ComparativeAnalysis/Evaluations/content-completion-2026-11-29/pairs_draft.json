@@ -1,272 +1,272 @@
 {
-  "甲": {
-    "name": "The Oak",
-    "cells": {
-      "Water": {
-        "relation": "feeds",
-        "head": "Water feeds {the archetype}",
-        "story": "The Oak stands beside a slow river, and its deep roots draw the water up into every new leaf."
-      },
-      "Wood": {
-        "relation": "own",
-        "head": "Wood shelters {the archetype}",
-        "story": "The Oak grows in a stand of other trees, and their trunks break the wind before it reaches the crown."
-      },
-      "Metal": {
-        "relation": "controls",
-        "head": "Metal prunes {the archetype}",
-        "story": "The Oak meets the pruning saw in winter, and each dead limb it loses sends next year's growth straight up."
-      },
-      "Earth": {
-        "relation": "controlled_by_me",
-        "head": "Earth is bound by {the archetype}",
-        "story": "The Oak drives its roots down through the slope, and the loose soil knits together around them and stays put."
-      },
-      "Fire": {
-        "relation": "fed_by_me",
-        "head": "Fire is fed by {the archetype}",
-        "story": "The Oak drops its dry branches each autumn, and they become the logs that keep a hearth burning all winter."
-      }
-    }
-  },
-  "乙": {
-    "name": "The Vine",
-    "cells": {
-      "Water": {
-        "relation": "feeds",
-        "head": "Water wakes {the archetype}",
-        "story": "The Vine drinks the morning mist off the garden fence, and by noon a fresh tendril has curled one hand higher."
-      },
-      "Wood": {
-        "relation": "own",
-        "head": "Wood lifts {the archetype}",
-        "story": "The Vine winds up the trunk of an old tree, and the borrowed height carries its leaves into open light."
-      },
-      "Metal": {
-        "relation": "controls",
-        "head": "Metal trims {the archetype}",
-        "story": "The Vine is cut back by the shears each winter, and the few stems that are left fruit twice as heavily."
-      },
-      "Earth": {
-        "relation": "controlled_by_me",
-        "head": "Earth is opened by {the archetype}",
-        "story": "The Vine spreads across an old stone wall, and its small roots work into the mortar and widen every crack."
-      },
-      "Fire": {
-        "relation": "fed_by_me",
-        "head": "Fire catches from {the archetype}",
-        "story": "The Vine dries on the trellis in late autumn, and its brittle stems are the kindling that starts the evening stove."
-      }
-    }
-  },
-  "丙": {
-    "name": "The Sun",
-    "cells": {
-      "Wood": {
-        "relation": "feeds",
-        "head": "Wood rises for {the archetype}",
-        "story": "The Sun comes up over a forest, and a million leaves turn to face it and give its light a reason."
-      },
-      "Fire": {
-        "relation": "own",
-        "head": "Fire brightens {the archetype}",
-        "story": "The Sun burns through the last of the morning haze, and the whole sky fills with one clear, steady blaze."
-      },
-      "Water": {
-        "relation": "controls",
-        "head": "Water softens {the archetype}",
-        "story": "The Sun shines through a passing shower, and the falling drops break its white glare into a full rainbow."
-      },
-      "Metal": {
-        "relation": "controlled_by_me",
-        "head": "Metal is heated by {the archetype}",
-        "story": "The Sun beats down on a tin roof at midday, and the metal grows too hot for a bare hand."
-      },
-      "Earth": {
-        "relation": "fed_by_me",
-        "head": "Earth is baked by {the archetype}",
-        "story": "The Sun dries the wet clay of a riverbank all afternoon, and by evening the mud has set into firm ground."
-      }
-    }
-  },
-  "丁": {
-    "name": "The Candle",
-    "cells": {
-      "Wood": {
-        "relation": "feeds",
-        "head": "Wood feeds {the archetype}",
-        "story": "The Candle burns on its wick, a twist of plant fibre that gives the small flame a steady place to feed."
-      },
-      "Fire": {
-        "relation": "own",
-        "head": "Fire joins {the archetype}",
-        "story": "The Candle stands in a row of others along the table, and their shared glow carries to the far wall."
-      },
-      "Water": {
-        "relation": "controls",
-        "head": "Water tests {the archetype}",
-        "story": "The Candle sputters as a raindrop from the open window strikes it, and the flame shrinks low and then recovers."
-      },
-      "Metal": {
-        "relation": "controlled_by_me",
-        "head": "Metal glows under {the archetype}",
-        "story": "The Candle is held to the tip of a sewing needle, and the steel turns red and comes away clean."
-      },
-      "Earth": {
-        "relation": "fed_by_me",
-        "head": "Earth is warmed by {the archetype}",
-        "story": "The Candle sits inside a clay lantern, and the walls drink in its heat and stay warm to the hand."
-      }
-    }
-  },
-  "戊": {
-    "name": "The Mountain",
-    "cells": {
-      "Fire": {
-        "relation": "feeds",
-        "head": "Fire builds {the archetype}",
-        "story": "The Mountain rises where a volcano once poured out, and each layer of cooled lava adds to its height."
-      },
-      "Earth": {
-        "relation": "own",
-        "head": "Earth braces {the archetype}",
-        "story": "The Mountain stands in a long range, and the peaks on either side shoulder the storms along with it."
-      },
-      "Wood": {
-        "relation": "controls",
-        "head": "Wood grips {the archetype}",
-        "story": "The Mountain wears a pine forest on its flank, and the roots pin its loose scree in place through the thaw."
-      },
-      "Water": {
-        "relation": "controlled_by_me",
-        "head": "Water is steered by {the archetype}",
-        "story": "The Mountain catches the snowmelt in its valleys, and every stream runs down the line its ridges set."
-      },
-      "Metal": {
-        "relation": "fed_by_me",
-        "head": "Metal grows inside {the archetype}",
-        "story": "The Mountain keeps a vein of silver deep in its rock, and a miner's lamp finds it glinting in the dark."
-      }
-    }
-  },
-  "己": {
-    "name": "The Field",
-    "cells": {
-      "Fire": {
-        "relation": "feeds",
-        "head": "Fire enriches {the archetype}",
-        "story": "The Field is burned off after harvest, and the ash sinks in and darkens the soil for next year's seed."
-      },
-      "Earth": {
-        "relation": "own",
-        "head": "Earth deepens {the archetype}",
-        "story": "The Field takes a cartload of compost each spring, and the dark loam spreads out and thickens its top layer."
-      },
-      "Wood": {
-        "relation": "controls",
-        "head": "Wood loosens {the archetype}",
-        "story": "The Field is sown with clover, and the fine roots break up its hard crust and let the air in."
-      },
-      "Water": {
-        "relation": "controlled_by_me",
-        "head": "Water is held by {the archetype}",
-        "story": "The Field is flooded for rice, and its low mud walls keep the water still and shallow around the shoots."
-      },
-      "Metal": {
-        "relation": "fed_by_me",
-        "head": "Metal surfaces from {the archetype}",
-        "story": "The Field turns red where iron lies in its clay, and the plough brings small dark stones of it up."
-      }
-    }
-  },
-  "辛": {
-    "name": "The Jewel",
-    "cells": {
-      "Earth": {
-        "relation": "feeds",
-        "head": "Earth cradles {the archetype}",
-        "story": "The Jewel forms in a pocket of clay far underground, and the slow weight of the earth grows its crystal."
-      },
-      "Metal": {
-        "relation": "own",
-        "head": "Metal sets {the archetype}",
-        "story": "The Jewel sits in a gold ring, and the metal claws lift it up to where the light reaches it."
-      },
-      "Fire": {
-        "relation": "controls",
-        "head": "Fire clears {the archetype}",
-        "story": "The Jewel goes into the jeweller's flame, and the heat burns off its cloudy film and leaves it bright."
-      },
-      "Wood": {
-        "relation": "controlled_by_me",
-        "head": "Wood is engraved by {the archetype}",
-        "story": "The Jewel is fixed to the tip of an engraver's tool, and its hard point cuts fine lines into a walnut box."
-      },
-      "Water": {
-        "relation": "fed_by_me",
-        "head": "Water springs from {the archetype}",
-        "story": "The Jewel lies in a seam of wet rock, and a thread of cold spring water seeps out past it."
-      }
-    }
-  },
-  "壬": {
-    "name": "The Ocean",
-    "cells": {
-      "Metal": {
-        "relation": "feeds",
-        "head": "Metal seasons {the archetype}",
-        "story": "The Ocean takes in rivers that have run over bare rock, and the minerals they carry give it its salt."
-      },
-      "Water": {
-        "relation": "own",
-        "head": "Water widens {the archetype}",
-        "story": "The Ocean meets another current off the cape, and the two join into one broader, faster stream."
-      },
-      "Earth": {
-        "relation": "controls",
-        "head": "Earth shapes {the archetype}",
-        "story": "The Ocean reaches a long line of cliffs, and the rock turns each wave back and gives the sea its edge."
-      },
-      "Fire": {
-        "relation": "controlled_by_me",
-        "head": "Fire is cooled by {the archetype}",
-        "story": "The Ocean meets a river of lava at the shore, and the glowing rock cracks and turns black in the surf."
-      },
-      "Wood": {
-        "relation": "fed_by_me",
-        "head": "Wood grows in {the archetype}",
-        "story": "The Ocean feeds a kelp forest in its shallows, and the long green stalks climb through it toward the surface."
-      }
-    }
-  },
-  "癸": {
-    "name": "The Rain",
-    "cells": {
-      "Metal": {
-        "relation": "feeds",
-        "head": "Metal gathers {the archetype}",
-        "story": "The Rain forms where warm air meets a cold peak of bare rock, and the drops collect there and fall."
-      },
-      "Water": {
-        "relation": "own",
-        "head": "Water joins {the archetype}",
-        "story": "The Rain falls into a puddle already on the path, and drop by drop it spreads into a pond."
-      },
-      "Earth": {
-        "relation": "controls",
-        "head": "Earth channels {the archetype}",
-        "story": "The Rain lands on a dirt road, and the wheel ruts catch it and lead it downhill in thin streams."
-      },
-      "Fire": {
-        "relation": "controlled_by_me",
-        "head": "Fire is quieted by {the archetype}",
-        "story": "The Rain falls on the last embers of a campfire, and they hiss and go dark under a curl of steam."
-      },
-      "Wood": {
-        "relation": "fed_by_me",
-        "head": "Wood drinks {the archetype}",
-        "story": "The Rain soaks a dry garden overnight, and by morning the bean shoots have pushed up through the soil."
-      }
-    }
+ "甲": {
+  "name": "The Oak",
+  "cells": {
+   "Water": {
+    "relation": "feeds",
+    "head": "Water feeds {the archetype}",
+    "story": "The Oak stands beside a slow river, and its deep roots draw the water up into every new leaf."
+   },
+   "Wood": {
+    "relation": "own",
+    "head": "Wood shelters {the archetype}",
+    "story": "The Oak grows in a stand of other trees, and their trunks break the wind before it reaches the crown."
+   },
+   "Metal": {
+    "relation": "controls",
+    "head": "Metal prunes {the archetype}",
+    "story": "The Oak meets the pruning saw in winter, and each dead limb it loses sends next year's growth straight up."
+   },
+   "Earth": {
+    "relation": "controlled_by_me",
+    "head": "Earth is bound by {the archetype}",
+    "story": "The Oak drives its roots down through the slope, and the loose soil knits together around them and stays put."
+   },
+   "Fire": {
+    "relation": "fed_by_me",
+    "head": "Fire is fed by {the archetype}",
+    "story": "The Oak drops its dry branches each autumn, and they become the logs that keep a hearth burning all winter."
+   }
   }
+ },
+ "乙": {
+  "name": "The Vine",
+  "cells": {
+   "Water": {
+    "relation": "feeds",
+    "head": "Water wakes {the archetype}",
+    "story": "The Vine drinks the morning mist off the garden fence, and by noon a fresh tendril has curled one hand higher."
+   },
+   "Wood": {
+    "relation": "own",
+    "head": "Wood lifts {the archetype}",
+    "story": "The Vine winds up the trunk of an old tree, and the borrowed height carries its leaves into open light."
+   },
+   "Metal": {
+    "relation": "controls",
+    "head": "Metal trims {the archetype}",
+    "story": "The Vine is cut back by the shears each winter, and the few stems that are left fruit twice as heavily."
+   },
+   "Earth": {
+    "relation": "controlled_by_me",
+    "head": "Earth is opened by {the archetype}",
+    "story": "The Vine spreads across an old stone wall, and its small roots work into the mortar and widen every crack."
+   },
+   "Fire": {
+    "relation": "fed_by_me",
+    "head": "Fire catches from {the archetype}",
+    "story": "The Vine dries on the trellis in late autumn, and its brittle stems are the kindling that starts the evening stove."
+   }
+  }
+ },
+ "丙": {
+  "name": "The Sun",
+  "cells": {
+   "Wood": {
+    "relation": "feeds",
+    "head": "Wood rises for {the archetype}",
+    "story": "The Sun comes up over a forest, and a million leaves open to catch its light and carry it down."
+   },
+   "Fire": {
+    "relation": "own",
+    "head": "Fire brightens {the archetype}",
+    "story": "The Sun burns through the last of the morning haze, and the whole sky fills with one clear, steady blaze."
+   },
+   "Water": {
+    "relation": "controls",
+    "head": "Water softens {the archetype}",
+    "story": "The Sun shines through a passing shower, and the falling drops break its white glare into a full rainbow."
+   },
+   "Metal": {
+    "relation": "controlled_by_me",
+    "head": "Metal is heated by {the archetype}",
+    "story": "The Sun beats down on a tin roof at midday, and the metal grows too hot for a bare hand."
+   },
+   "Earth": {
+    "relation": "fed_by_me",
+    "head": "Earth is baked by {the archetype}",
+    "story": "The Sun dries the wet clay of a riverbank all afternoon, and by evening the mud has set into firm ground."
+   }
+  }
+ },
+ "丁": {
+  "name": "The Candle",
+  "cells": {
+   "Wood": {
+    "relation": "feeds",
+    "head": "Wood feeds {the archetype}",
+    "story": "The Candle burns on its wick, a twist of plant fibre that gives the small flame a steady place to feed."
+   },
+   "Fire": {
+    "relation": "own",
+    "head": "Fire joins {the archetype}",
+    "story": "The Candle stands in a row of others along the table, and their shared glow carries to the far wall."
+   },
+   "Water": {
+    "relation": "controls",
+    "head": "Water tests {the archetype}",
+    "story": "The Candle sputters as a raindrop from the open window strikes it, and the flame shrinks low and then recovers."
+   },
+   "Metal": {
+    "relation": "controlled_by_me",
+    "head": "Metal glows under {the archetype}",
+    "story": "The Candle is held to the tip of a sewing needle, and the steel turns red and comes away clean."
+   },
+   "Earth": {
+    "relation": "fed_by_me",
+    "head": "Earth is warmed by {the archetype}",
+    "story": "The Candle sits inside a clay lantern, and the walls drink in its heat and stay warm to the hand."
+   }
+  }
+ },
+ "戊": {
+  "name": "The Mountain",
+  "cells": {
+   "Fire": {
+    "relation": "feeds",
+    "head": "Fire builds {the archetype}",
+    "story": "The Mountain rises where a volcano once poured out, and each layer of cooled lava adds to its height."
+   },
+   "Earth": {
+    "relation": "own",
+    "head": "Earth braces {the archetype}",
+    "story": "The Mountain stands in a long range, and the peaks on either side shoulder the storms along with it."
+   },
+   "Wood": {
+    "relation": "controls",
+    "head": "Wood grips {the archetype}",
+    "story": "The Mountain wears a pine forest on its flank, and the roots pin its loose scree in place through the thaw."
+   },
+   "Water": {
+    "relation": "controlled_by_me",
+    "head": "Water is steered by {the archetype}",
+    "story": "The Mountain catches the snowmelt in its valleys, and every stream runs down the line its ridges set."
+   },
+   "Metal": {
+    "relation": "fed_by_me",
+    "head": "Metal grows inside {the archetype}",
+    "story": "The Mountain keeps a vein of silver deep in its rock, and a miner's lamp finds it glinting in the dark."
+   }
+  }
+ },
+ "己": {
+  "name": "The Field",
+  "cells": {
+   "Fire": {
+    "relation": "feeds",
+    "head": "Fire enriches {the archetype}",
+    "story": "The Field is burned off after harvest, and the ash sinks in and darkens the soil for next year's seed."
+   },
+   "Earth": {
+    "relation": "own",
+    "head": "Earth deepens {the archetype}",
+    "story": "The Field takes a cartload of compost each spring, and the dark loam spreads out and thickens its top layer."
+   },
+   "Wood": {
+    "relation": "controls",
+    "head": "Wood loosens {the archetype}",
+    "story": "The Field is sown with clover, and the fine roots break up its hard crust and let the air in."
+   },
+   "Water": {
+    "relation": "controlled_by_me",
+    "head": "Water is held by {the archetype}",
+    "story": "The Field is flooded for rice, and its low mud walls keep the water still and shallow around the shoots."
+   },
+   "Metal": {
+    "relation": "fed_by_me",
+    "head": "Metal surfaces from {the archetype}",
+    "story": "The Field turns red where iron lies in its clay, and the plough brings small dark stones of it up."
+   }
+  }
+ },
+ "辛": {
+  "name": "The Jewel",
+  "cells": {
+   "Earth": {
+    "relation": "feeds",
+    "head": "Earth cradles {the archetype}",
+    "story": "The Jewel forms in a pocket of clay far underground, and the slow weight of the earth grows its crystal."
+   },
+   "Metal": {
+    "relation": "own",
+    "head": "Metal sets {the archetype}",
+    "story": "The Jewel sits in a gold ring, and the metal claws lift it up to where the light reaches it."
+   },
+   "Fire": {
+    "relation": "controls",
+    "head": "Fire clears {the archetype}",
+    "story": "The Jewel goes into the jeweller's flame, and the heat burns off its cloudy film and leaves it bright."
+   },
+   "Wood": {
+    "relation": "controlled_by_me",
+    "head": "Wood is engraved by {the archetype}",
+    "story": "The Jewel is fixed to the tip of an engraver's tool, and its hard point cuts fine lines into a walnut box."
+   },
+   "Water": {
+    "relation": "fed_by_me",
+    "head": "Water springs from {the archetype}",
+    "story": "The Jewel lies in a seam of wet rock, and a thread of cold spring water seeps out past it."
+   }
+  }
+ },
+ "壬": {
+  "name": "The Ocean",
+  "cells": {
+   "Metal": {
+    "relation": "feeds",
+    "head": "Metal seasons {the archetype}",
+    "story": "The Ocean takes in rivers that have run over bare rock, and the minerals they carry give it its salt."
+   },
+   "Water": {
+    "relation": "own",
+    "head": "Water widens {the archetype}",
+    "story": "The Ocean meets another current off the cape, and the two join into one broader, faster stream."
+   },
+   "Earth": {
+    "relation": "controls",
+    "head": "Earth shapes {the archetype}",
+    "story": "The Ocean reaches a long line of cliffs, and the rock turns each wave back and gives the sea its edge."
+   },
+   "Fire": {
+    "relation": "controlled_by_me",
+    "head": "Fire is cooled by {the archetype}",
+    "story": "The Ocean meets a river of lava at the shore, and the glowing rock cracks and turns black in the surf."
+   },
+   "Wood": {
+    "relation": "fed_by_me",
+    "head": "Wood grows in {the archetype}",
+    "story": "The Ocean feeds a kelp forest in its shallows, and the long green stalks climb through it toward the surface."
+   }
+  }
+ },
+ "癸": {
+  "name": "The Rain",
+  "cells": {
+   "Metal": {
+    "relation": "feeds",
+    "head": "Metal gathers {the archetype}",
+    "story": "The Rain forms where warm air meets a cold peak of bare rock, and the drops collect there and fall."
+   },
+   "Water": {
+    "relation": "own",
+    "head": "Water swells {the archetype}",
+    "story": "The Rain falls into a puddle already on the path, and drop by drop it spreads into a pond."
+   },
+   "Earth": {
+    "relation": "controls",
+    "head": "Earth channels {the archetype}",
+    "story": "The Rain lands on a dirt road, and the wheel ruts catch it and lead it downhill in thin streams."
+   },
+   "Fire": {
+    "relation": "controlled_by_me",
+    "head": "Fire is quieted by {the archetype}",
+    "story": "The Rain falls on the last embers of a campfire, and they hiss and go dark under a curl of steam."
+   },
+   "Wood": {
+    "relation": "fed_by_me",
+    "head": "Wood drinks {the archetype}",
+    "story": "The Rain soaks a dry garden overnight, and by morning the bean shoots have pushed up through the soil."
+   }
+  }
+ }
 }
