@@ -2,7 +2,7 @@
  "units": [
   {
    "key": "POSITION shishen_day_branch · teaser",
-   "text": "You make a warm table the centre of your home, and a gentle partner who shares that ease feeds you in more ways than one."
+   "text": "You make a warm table the centre of your home, and a gentle partner who shares it with you feeds you in more ways than one."
   },
   {
    "key": "POSITION shishen_day_branch · reading",
@@ -38,7 +38,7 @@
   },
   {
    "key": "POSITION shishen_day_branch · domain_readings.Health",
-   "text": "You stay healthiest when home life goes well and you feel loved in plain, everyday ways. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your household routines carry more of your wellbeing than your calendar shows, so busy months wear on you when they slip."
+   "text": "You stay healthiest when home life goes well and you feel loved in plain, everyday ways. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your household routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside."
   },
   {
    "key": "POSITION shishen_hour_branch · teaser",
@@ -46,7 +46,7 @@
   },
   {
    "key": "POSITION shishen_hour_branch · reading",
-   "text": "In your Late Chapter your home fills with younger people and old friends. You have always shown care through a good meal and a warm bed, so you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for everything before, and it becomes your one risk when you stop making plans."
+   "text": "In your Late Chapter you fill your home with younger people and old friends. You have always shown care through a good meal and a warm bed, so you keep feeding whoever turns up, from a younger cousin to the apprentice you are training. You treat ease as your reward for everything before, and it becomes your one risk when you stop making plans."
   },
   {
    "key": "POSITION shishen_hour_branch · relations",
@@ -74,7 +74,7 @@
   },
   {
    "key": "POSITION shishen_hour_branch · domain_readings.Health",
-   "text": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. In your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, and you recover as soon as it returns."
+   "text": "As you age your sleep improves and your appetite steadies, and you take comfort at last without guilt. Through your Late Chapter you stay well on rhythm more than effort, keeping regular hours for sleep and meals. When the routine slips you feel it within days, and you recover as soon as it returns."
   },
   {
    "key": "POSITION shishen_hour_stem · teaser",
@@ -118,11 +118,11 @@
   },
   {
    "key": "POSITION shishen_month_branch · reading",
-   "text": "In your Rising Chapter you put your best energy into learning a craft properly, at work or in your studies. Because making things puts you at ease, you practise for the enjoyment of it more than for anyone's praise. You pay for it in time with friends and family, because practice takes the evenings they hoped to share with you."
+   "text": "In your Rising Chapter you put your best energy into learning a craft properly, at work or in your studies. Because making things settles you, you practise for the enjoyment of it more than for anyone's praise. You pay for it in time with friends and family, because practice takes the evenings they hoped to share with you."
   },
   {
    "key": "POSITION shishen_month_branch · relations",
-   "text": "You work best among fellow makers and colleagues who respect craft. Mentors teach you by hand, and in time younger people come to watch yours. Part of what you make has been for your family all along, and they are the first to see it finished."
+   "text": "You work best among fellow makers and colleagues who respect craft. Mentors teach you by hand, and in time younger people come to watch yours. Your family learns to look for you wherever the work is, and part of what you make has been for them all along."
   },
   {
    "key": "POSITION shishen_month_branch · turn_catalyst",
@@ -190,11 +190,11 @@
   },
   {
    "key": "POSITION shishen_year_branch · reading",
-   "text": "Because ease came to you early, before you had to earn it, you trust simple pleasures and take them without apology. Whatever else your first home held, you took a store of warmth from the people who raised you and drew on it in every hard season since. You pay for that ease when a task offers no comfort at all, because you put such work off longer than you mean to."
+   "text": "Because ease came to you early, before you had to earn it, you trust simple pleasures and take them without apology. Whatever else your first home held, you took a store of warmth from the people who raised you and drew on it in every hard season since. You feel the cost when a task offers no comfort at all, and you put such work off longer than you mean to."
   },
   {
    "key": "POSITION shishen_year_branch · relations",
-   "text": "You draw on your grandparents and the older cooks in your family, and their love reached you through whoever kept the family fed. You carry their recipes and their names in the way you look after people. You pass that care on, and it grows each time you host."
+   "text": "You draw on your grandparents and the older cooks in your family, and their love reached you through whoever kept the family fed. You carry their recipes and their names into every meal you make for others. You pass it on, and it grows each time you host."
   },
   {
    "key": "POSITION shishen_year_branch · turn_catalyst",
@@ -250,11 +250,11 @@
   },
   {
    "key": "POSITION shishen_year_stem · domain_readings.Social",
-   "text": "People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your social credit grows each time you host, introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest."
+   "text": "People relax when they meet you and remember how it felt, and that first impression has worked for you since childhood. Your social credit rises whenever you introduce people or put them at ease. You spend it generously, and the circles you warm give the warmth back with interest."
   },
   {
    "key": "POSITION shishen_year_stem · domain_readings.Health",
-   "text": "You started life with an easy constitution, and you keep it by enjoying things at a steady pace. You wear yourself down with too much socialising, and a busy month of hosting tires you before you notice it. You recover best on quiet days at home between the busy ones."
+   "text": "You started life with an easy constitution, and you keep it by enjoying things at a steady pace. You wear yourself down with too much socialising, and a busy month of parties and visits tires you before you notice it. You recover best on quiet days at home between the busy ones."
   }
  ]
 }
