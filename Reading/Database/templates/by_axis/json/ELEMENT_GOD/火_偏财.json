@@ -13,7 +13,7 @@
     "structural_interaction": "Water directing Fire broadly — depth ranging across warmth as distributed material",
     "dm_element": "Water",
     "k2_overview": "Your Fire moves as the Horizon: light that spends itself gladly. Opportunity finds you at gatherings, doors open for your laugh, and money arrives in blazes and leaves by the same door. You are the guest every host wants at the table. Learn to pocket the bread, and the feast never really ends.",
-    "k2_functional": "You seize chances at speed, brilliant in windows, bored in pipelines.",
+    "k2_functional": "You grab chances fast. You shine when the opening is brief, and you get bored by long, steady processes.",
     "adj_chips": {
       "catalyst": [
         "Sees chances early",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Opportunity": "Chances come to you socially: the tip at the table, the partner met at the party. Keep circulating, it is genuinely your economy. Just write things down before the candles burn out.",
-      "Ventures": "Your ventures shine at launch: openings, campaigns, anything with a lit fuse and a crowd. Pair every firework with a caretaker who loves the quiet part. That partnership is where the gain stays.",
-      "Father": "The father-thread flickers warm and irregular: a paternal figure of charisma, generosity, or absence in flares. You inherited the shine and the volatility. Spend the first, insure against the second."
+      "Opportunity": "Chances come to you through people, as a tip over dinner or a partner you met at a party. Keep circulating, because that is honestly how you earn. Write things down before the evening ends.",
+      "Ventures": "Your ventures are at their best at launch, at an opening or a campaign with a crowd watching. Pair each bright start with a caretaker who loves the quiet part afterward. That partnership is where you keep your gains.",
+      "Father": "Whoever played the father for you was warm and irregular, with charisma, generosity, or absence arriving in bursts. You inherited his shine and his volatility. Spend the first freely, and insure yourself against the second."
     },
     "k2_card": {
       "face": null,
@@ -585,12 +585,24 @@
       "ruling": "owner 2026-11-14: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A)",
       "replaced": "That partnership is your fortune.",
       "with": "That partnership is where the gain stays."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-14_fw1": {
       "candidates.k2_overview": "Your Fire moves as the Horizon: light that spends itself gladly. Opportunity finds you at gatherings, luck likes your laugh, and money arrives in blazes and leaves by the same door. You are fortune’s favorite dinner guest. Learn to pocket the bread, and the feast never really ends.",
       "candidates.k2_domain_readings.Ventures": "Your ventures shine at launch: openings, campaigns, anything with a lit fuse and a crowd. Pair every firework with a caretaker who loves the quiet part. That partnership is your fortune."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You seize chances at speed, brilliant in windows, bored in pipelines.",
+      "k2_domain_readings.Opportunity": "Chances come to you socially: the tip at the table, the partner met at the party. Keep circulating, it is genuinely your economy. Just write things down before the candles burn out.",
+      "k2_domain_readings.Ventures": "Your ventures shine at launch: openings, campaigns, anything with a lit fuse and a crowd. Pair every firework with a caretaker who loves the quiet part. That partnership is where the gain stays.",
+      "k2_domain_readings.Father": "The father-thread flickers warm and irregular: a paternal figure of charisma, generosity, or absence in flares. You inherited the shine and the volatility. Spend the first, insure against the second."
     }
   }
 }

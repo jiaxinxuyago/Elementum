@@ -18,5 +18,5 @@
 |---|---|
 | `relation_noun` | Drive |
 | `shadow_noun` | Grind |
-| `family_line` | What you reach for and hold — your reward, ambition, and desire. |
+| `family_line` | This is what you reach for and hold. It is your reward, your ambition and what you want. |
 | `family_key` | wealth |

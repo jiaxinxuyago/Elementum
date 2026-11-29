@@ -13,7 +13,7 @@
     "structural_interaction": "Wood generating Fire same-polarity — reach as fuel sustaining warmth",
     "dm_element": "Fire",
     "k2_overview": "Your Wood moves as the Alchemist: knowledge grown rather than gathered. Understanding grafts onto you slowly and lives, ideas cross-pollinating in ways textbooks never planned. Your learning is a garden with strange hybrids. Tend it privately as you must, then let people taste the fruit. It is stranger and better than you think.",
-    "k2_functional": "You think by grafting: splicing distant ideas until something new takes root.",
+    "k2_functional": "You think by grafting. You join ideas from far apart until something new takes hold and starts to grow.",
     "adj_chips": {
       "catalyst": [
         "Senses it first",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Learning": "You learn like an ecosystem: slowly, laterally, everything connecting to everything. Formal courses feel like pots. Give yourself wild ground, mixed sources, and the hybrids will astonish.",
-      "Intuition": "Your intuition grows on the underside of awareness: a slow mycelium that suddenly fruits an answer. Give questions dormancy. What you cannot force overnight arrives by spring.",
-      "Solitude": "Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. A garden is for walking in."
+      "Learning": "You learn slowly and sideways, linking each new thing to what you already know. Formal courses feel too small for you, like a pot around a plant. Let yourself roam across mixed sources, and the combinations you come up with will surprise people.",
+      "Intuition": "Your intuition works below your awareness for a long while and then hands you an answer all at once. Let a question rest. An answer you are unable to force overnight comes to you in its own season.",
+      "Solitude": "Time alone is your greenhouse, where ideas get protected warmth before they meet the weather. Take that seclusion without guilt. Then bring your finished thoughts out to where other people get to walk among them."
     },
     "k2_card": {
       "face": null,
@@ -604,11 +604,23 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
       "replaced": "see __ore.retired_2026-11-29_fw3"
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-29_fw3": {
       "candidates.k2_domain_readings.Solitude": "Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. Gardens are meant to be walked in."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You think by grafting: splicing distant ideas until something new takes root.",
+      "k2_domain_readings.Learning": "You learn like an ecosystem: slowly, laterally, everything connecting to everything. Formal courses feel like pots. Give yourself wild ground, mixed sources, and the hybrids will astonish.",
+      "k2_domain_readings.Intuition": "Your intuition grows on the underside of awareness: a slow mycelium that suddenly fruits an answer. Give questions dormancy. What you cannot force overnight arrives by spring.",
+      "k2_domain_readings.Solitude": "Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. A garden is for walking in."
     }
   }
 }

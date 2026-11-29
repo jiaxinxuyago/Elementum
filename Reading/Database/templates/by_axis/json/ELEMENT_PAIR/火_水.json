@@ -16,8 +16,8 @@
     "mechanism": {
       "classic": "眾勝寡，故水勝火",
       "base": "Water ends fire, the old texts say: the many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.",
-      "catalyst_turn": "With too little Water, the blaze meets nothing that can stop it: every plan catches, no fire gets put out, and the heat runs wherever it likes. Take on one deadline someone else sets.",
-      "friction_turn": "With too much Water, the rain keeps falling on a small flame: every rule weighs more than it should, and the light shrinks to stay lit. Keep one evening a week with nothing due."
+      "catalyst_turn": "With too little Water, you meet no limit that stops you. Every plan of yours catches, and your energy runs wherever it likes. Take on one deadline someone else sets.",
+      "friction_turn": "With too much Water, you are a small flame under steady rain. Every rule weighs more than it should, and you shrink to stay lit. Keep one evening a week free of deadlines."
     },
     "function": {
       "primary": "order",
@@ -31,31 +31,31 @@
     "cta_verdict": "You take a rule in quietly and keep it for years, and you would rather answer to a standard you chose than to a voice raised at you.",
     "carry": {
       "catalyst": {
-        "clause": "the blaze meets nothing that can stop it",
+        "clause": "you meet no limit that stops you",
         "remedy": "Take on one deadline someone else sets."
       },
       "friction": {
         "clause": "the rain keeps falling on a small flame",
-        "remedy": "Keep one evening a week with nothing due."
+        "remedy": "Keep one evening a week free of deadlines."
       },
       "wide": {
         "clause": "There is no shortage of Water in you, the rain that keeps the blaze its right size.",
         "remedy": "Use it. Take the deadline and meet it."
       },
       "missing": {
-        "clause": "No rain anywhere near the blaze: nothing outside you says when enough is enough.",
-        "remedy": "Borrow rules: one person above you, one date you did not pick."
+        "clause": "No rain falls near your blaze, so no one outside you says when enough is enough.",
+        "remedy": "Borrow rules from someone senior and a date you did not pick."
       },
       "spared": {
-        "clause": "No rain falls on this low flame, and better so: nothing is pressing the light out.",
-        "remedy": "Nothing to ease here. Build the fire up first."
+        "clause": "No rain falls on this low flame, which is better, since no rule presses the light out.",
+        "remedy": "You have no pressure to ease here. Build the fire up first."
       },
       "thin": {
         "clause": "Only a little rain reaches this flame, and the light holds its heat under it.",
         "remedy": "Keep it small. Take rules as they come, one at a time."
       },
       "excess": {
-        "clause": "Water this deep puts a low fire out: so many rules answered that the light itself goes dark.",
+        "clause": "Water this deep puts a low fire out. You answer so many rules that your light goes dark.",
         "remedy": "Answer fewer demands. Add fuel before the next one."
       }
     },
@@ -71,7 +71,18 @@
       "action": "A cool deadline focuses your flame: pressure quiets the flicker and points the heat."
     },
     "retired_v3_definition_catalyst": "Water is your Order, and as a catalyst, it is the cool check your intensity needs: reviews, budgets, one person whose calm questions slow you down before the leap. Your best decisions have all survived a night of doubt.\n\nBold, quick, better with a counterweight. The friend who asks what could go wrong, the budget that will not flex, the rule about sleeping on it: each has quietly saved you more than once, and you know it.\n\nDiscipline, for you, is imported, so import it well. Sleep on anything irreversible. Keep a reviewer you cannot charm and show them everything big. Put a cool number on every hot plan before saying yes.",
-    "retired_v3_definition_friction": "Water is your Order, and as a friction, it is caution soaking through everything: every plan reviewed until the moment passes, every spark second-guessed into a maybe. The checking now costs more than the mistakes would.\n\nCareful, considered, dimmed. The idea gets run past four people and survives none of them, the window closes during the third review, and enthusiasm has learned to arrive pre-apologized.\n\nPrudence past its dose becomes fear with a clipboard. Give small decisions a five-minute timer. Reserve real review for the truly irreversible. Once a month, act on a warm impulse the same day it arrives and audit the result later."
+    "retired_v3_definition_friction": "Water is your Order, and as a friction, it is caution soaking through everything: every plan reviewed until the moment passes, every spark second-guessed into a maybe. The checking now costs more than the mistakes would.\n\nCareful, considered, dimmed. The idea gets run past four people and survives none of them, the window closes during the third review, and enthusiasm has learned to arrive pre-apologized.\n\nPrudence past its dose becomes fear with a clipboard. Give small decisions a five-minute timer. Reserve real review for the truly irreversible. Once a month, act on a warm impulse the same day it arrives and audit the result later.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Water, the blaze meets nothing that can stop it: every plan catches, no fire gets put out, and the heat runs wherever it likes. Take on one deadline someone else sets.",
+      "mechanism.friction_turn": "With too much Water, the rain keeps falling on a small flame: every rule weighs more than it should, and the light shrinks to stay lit. Keep one evening a week with nothing due.",
+      "carry.catalyst.clause": "the blaze meets nothing that can stop it",
+      "carry.friction.remedy": "Keep one evening a week with nothing due.",
+      "carry.missing.clause": "No rain anywhere near the blaze: nothing outside you says when enough is enough.",
+      "carry.missing.remedy": "Borrow rules: one person above you, one date you did not pick.",
+      "carry.spared.clause": "No rain falls on this low flame, and better so: nothing is pressing the light out.",
+      "carry.spared.remedy": "Nothing to ease here. Build the fire up first.",
+      "carry.excess.clause": "Water this deep puts a low fire out: so many rules answered that the light itself goes dark."
+    }
   },
   "$provenance": [
     {
@@ -353,6 +364,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR and only a few MINOR; the round-3 Minor fixes under the standing rulings (A3 and settled items excluded)",
       "finding": "R3 water:W-014",
       "replaced": "Seek Wood, the Mind energy. Wood is fuel that grows: it drinks the rain and turns it into something a fire can burn. Let it use what Water pours on you. You take every rule to heart faster than you take anything in. Begin one thing this month that is only yours. Keep it off every list."
+    },
+    {
+      "field": "carry, mechanism",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "9 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

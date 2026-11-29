@@ -25,9 +25,9 @@
       "Career",
       "Mind"
     ],
-    "line": "Your officer star feeds your seal: structure flows into learning, position into protection. Institutions treat you kindly and mentors appear inside them. Steady ascent is the wiring.",
-    "reading": "A protected road runs underneath: structure keeps converting into learning for you, and position into shelter. Mentors appear inside hierarchies, promotions arrive without scandal, and your name gathers weight the slow, durable way. The only hazard is staying past a frame’s worth. Audit the ladder every few years, then climb on.",
-    "fused_line": "You carry rank and learning at one gate, and neither grows in you without the other.",
+    "line": "In your chart, structure supports learning. Organisations treat you well, and you find mentors inside them. You rise steadily, one step after another.",
+    "reading": "You travel a protected road. The structures you work inside keep teaching you, and the positions you hold keep sheltering you. You find mentors within hierarchies, you are promoted without scandal, and your name gains weight slowly and durably. Your one risk is staying in a structure after it has stopped being worth it. Review the ladder you are on every few years, then keep climbing.",
+    "fused_line": "Your rank and your learning grow together, and you don’t gain one without the other.",
     "domain_lines": {
       "Career": "You also find your mentors inside the structures you join, where your name gathers weight the slow and lasting way.",
       "Mind": "You also learn well inside a frame like a school or a discipline, studying on long after the course has ended."
@@ -102,6 +102,19 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-TPL.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "fused_line, line, reading",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "line": "Your officer star feeds your seal: structure flows into learning, position into protection. Institutions treat you kindly and mentors appear inside them. Steady ascent is the wiring.",
+      "reading": "A protected road runs underneath: structure keeps converting into learning for you, and position into shelter. Mentors appear inside hierarchies, promotions arrive without scandal, and your name gathers weight the slow, durable way. The only hazard is staying past a frame’s worth. Audit the ladder every few years, then climb on.",
+      "fused_line": "You carry rank and learning at one gate, and neither grows in you without the other."
+    }
+  }
 }

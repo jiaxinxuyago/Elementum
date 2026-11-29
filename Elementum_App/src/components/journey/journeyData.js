@@ -124,11 +124,11 @@ export const APPROACH = { concentrated: 'Channel', balanced: null, open: 'Refill
 
 // §5c definition lines (mandatory on first surfacing)
 export const DEFLINE = {
-  Overfueled: 'More fuel comes in than your core burns — the surplus wants somewhere to go. Built into your chart, not today’s mood.',
-  Balanced: 'Intake and burn hold each other — the condition the other two work toward.',
-  Underfueled: 'Your core burns more than it takes in — the right intake is what your chart asks for. Built in, not a mood.',
-  Channel: 'Give your extra force a place to go — aim it, don’t store it. The two lists below are where it goes.',
-  Refill: 'Take in what feeds you — intake isn’t a crutch, it’s your engine. The two lists below are where it comes from.',
+  Overfueled: 'You take in more energy than you use, so the extra needs somewhere to go. This is how your chart is built. It is not a passing mood.',
+  Balanced: 'What you take in and what you use stay about even. The other two conditions work toward this one.',
+  Underfueled: 'You use more energy than you take in, so your chart asks for the right kind of support. This is how you are built. It is not a passing mood.',
+  Channel: 'Give your extra strength somewhere to go. Aim it at something instead of storing it. The two lists below show where it goes.',
+  Refill: 'Take in what feeds you. Support is what you run on, and leaning on it is not a weakness. The two lists below show where it comes from.',
 };
 
 // THE CONDITION READING (owner 2026-10-18: "the how am I running section
@@ -230,11 +230,11 @@ export const CONDITION_READING = {
 // minimal-card ruling (owner 2026-09-01); preserved here as Codex ore
 // for the family-relations chapter.
 export const FAMILY_LINE = {
-  self: 'This energy is you — your identity and your footing among equals.',
-  resource: 'What feeds and backs you — the support and learning you run on.',
-  wealth: 'What you reach for and hold — your reward, ambition, and desire.',
-  output: 'What you put out — your expression, talent, and voice.',
-  officer: 'What tests and shapes you — the pressure and duty you answer to.',
+  self: 'This energy is you. It is your identity and how you stand among equals.',
+  resource: 'This is what feeds and backs you. It is the support and learning you run on.',
+  wealth: 'This is what you reach for and hold. It is your reward, your ambition and what you want.',
+  output: 'This is what you put out. It is your expression, your talent and your voice.',
+  officer: 'This is what tests and shapes you. It is the pressure and the duties you answer to.',
 };
 
 // §4b adjective chips (v3 register), role-conditioned: catalyst-pole for

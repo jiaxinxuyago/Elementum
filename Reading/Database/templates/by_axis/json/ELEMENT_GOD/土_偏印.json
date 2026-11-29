@@ -13,7 +13,7 @@
     "structural_interaction": "Earth generating Metal same-polarity — stability as quiet source of precision",
     "dm_element": "Metal",
     "k2_overview": "Your Earth carries the Alchemist’s current: nourishment that arrives as understanding rather than comfort. This is ground that reads before it feeds, soil that turns experience over slowly until it becomes insight. It shelters you the way a library shelters, quiet, stocked, slightly apart, and it asks one rent: time alone to do the turning.",
-    "k2_functional": "Thinking runs deep and sideways. You digest slowly, connect strangely, and surface with conclusions no straight line could have reached.",
+    "k2_functional": "You think slowly and by side routes. You link things other people keep apart and reach conclusions straight logic misses.",
     "adj_chips": {
       "catalyst": [
         "Self-taught",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Learning": "Learning is where this Earth feeds you best. Not the classroom kind so much as the deep private kind: the obsession studied at midnight, the field entered through the side door. Give it one strange subject at a time. What you learn that way tends to outlast anything you learned for a grade.",
-      "Intuition": "The hunch arrives before the reason does, and for you it is usually load-bearing. Treat the sudden knowing as a first draft: trust it enough to write it down, doubt it enough to check the math by morning.",
-      "Solitude": "Time alone is this energy’s rent, and it collects whether you schedule it or not. Taken on purpose, solitude turns into your best material. Taken by accident, it curdles into distance from the people who were waiting outside the study."
+      "Learning": "This Earth feeds you best through learning, and the private kind more than the classroom kind. You study an obsession at midnight or enter a field by the side door. Take one strange subject at a time. What you learn this way outlasts what you learned for a grade.",
+      "Intuition": "Your hunch shows up before your reasons do, and it usually turns out to be holding up the whole decision. Treat that sudden knowing as a first draft. Trust it enough to write it down, and doubt it enough to check the math by morning.",
+      "Solitude": "You need time alone, and you end up taking it whether you plan it or not. When you choose it, your best material comes out of it. When it just happens, you drift away from the people who were waiting for you outside the study."
     },
     "k2_card": {
       "face": null,
@@ -904,6 +904,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 earth:E5-09",
       "replaced": "Your best thinking happens alone, and you go off to it without saying how long. Thinking best out of reach, you let the solo hours run on and lose track of the clock. The people waiting on you never know when to expect you back."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Thinking runs deep and sideways. You digest slowly, connect strangely, and surface with conclusions no straight line could have reached.",
+      "k2_domain_readings.Learning": "Learning is where this Earth feeds you best. Not the classroom kind so much as the deep private kind: the obsession studied at midnight, the field entered through the side door. Give it one strange subject at a time. What you learn that way tends to outlast anything you learned for a grade.",
+      "k2_domain_readings.Intuition": "The hunch arrives before the reason does, and for you it is usually load-bearing. Treat the sudden knowing as a first draft: trust it enough to write it down, doubt it enough to check the math by morning.",
+      "k2_domain_readings.Solitude": "Time alone is this energy’s rent, and it collects whether you schedule it or not. Taken on purpose, solitude turns into your best material. Taken by accident, it curdles into distance from the people who were waiting outside the study."
+    }
+  }
 }

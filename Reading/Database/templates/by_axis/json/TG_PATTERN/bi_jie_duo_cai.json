@@ -25,9 +25,9 @@
     "target_domains": [
       "Wealth"
     ],
-    "line": "Self stars and wealth stars share your pillars, the classic contested purse. Money does best held plainly in your name: partnerships loosen it, lending blurs it, and generosity deserves its own budget line.",
-    "reading": "One law runs underneath your money: it attracts company. Friends with ventures, family with needs, partners with opinions, and it thins wherever ownership blurs. The same people would also carry you through droughts no bank would. So formalize every shared asset, price your generosity yearly, and keep one account whose shape nobody knows.",
-    "fused_line": "With your people and your money at one gate, you rarely own anything that is only yours.",
+    "line": "Your money and the people beside you are tied together in your chart, so other people often claim a share. Keep money plainly in your own name. Partnerships loosen it, lending blurs it, and generosity deserves its own budget line.",
+    "reading": "Your money attracts company. Friends bring ventures, family bring needs, partners bring opinions, and you lose some wherever it is unclear who owns what. These same people would carry you through hard stretches when no bank would. So put every shared asset in writing, decide once a year how much you will give away, and keep one account that only you know about.",
+    "fused_line": "Your people and your money are so closely tied that you rarely own anything that is only yours.",
     "domain_lines": {
       "Wealth": "You lose money most easily where you share it with friends and family, and you also find your safety net among those same people."
     },
@@ -75,6 +75,19 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-TPL.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "fused_line, line, reading",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "line": "Self stars and wealth stars share your pillars, the classic contested purse. Money does best held plainly in your name: partnerships loosen it, lending blurs it, and generosity deserves its own budget line.",
+      "reading": "One law runs underneath your money: it attracts company. Friends with ventures, family with needs, partners with opinions, and it thins wherever ownership blurs. The same people would also carry you through droughts no bank would. So formalize every shared asset, price your generosity yearly, and keep one account whose shape nobody knows.",
+      "fused_line": "With your people and your money at one gate, you rarely own anything that is only yours."
+    }
+  }
 }

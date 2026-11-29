@@ -429,31 +429,31 @@
         "id": "overfueled",
         "key": "身强",
         "canonical_name": "Overfueled",
-        "value": "More fuel comes in than your core burns — the surplus wants somewhere to go. Built into your chart, not today’s mood."
+        "value": "You take in more energy than you use, so the extra needs somewhere to go. This is how your chart is built. It is not a passing mood."
       },
       {
         "id": "balanced",
         "key": "中和",
         "canonical_name": "Balanced",
-        "value": "Intake and burn hold each other — the condition the other two work toward."
+        "value": "What you take in and what you use stay about even. The other two conditions work toward this one."
       },
       {
         "id": "underfueled",
         "key": "身弱",
         "canonical_name": "Underfueled",
-        "value": "Your core burns more than it takes in — the right intake is what your chart asks for. Built in, not a mood."
+        "value": "You use more energy than you take in, so your chart asks for the right kind of support. This is how you are built. It is not a passing mood."
       },
       {
         "id": "channel",
         "key": "克泄耗",
         "canonical_name": "Channel",
-        "value": "Give your extra force a place to go — aim it, don’t store it. The two lists below are where it goes."
+        "value": "Give your extra strength somewhere to go. Aim it at something instead of storing it. The two lists below show where it goes."
       },
       {
         "id": "refill",
         "key": "生助",
         "canonical_name": "Refill",
-        "value": "Take in what feeds you — intake isn’t a crutch, it’s your engine. The two lists below are where it comes from."
+        "value": "Take in what feeds you. Support is what you run on, and leaning on it is not a weakness. The two lists below show where it comes from."
       }
     ]
   }

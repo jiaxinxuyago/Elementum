@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "剛勝柔，故金勝木",
       "base": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it: timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
-      "catalyst_turn": "With too little Wood, the blade has nothing to work on: all that edge and no timber. The force turns on whatever is nearest. Start one thing you can finish with your hands.",
-      "friction_turn": "With too much Wood, the blade goes blunt before the timber is through: every log begun, none of them split. Sleep before you start the next one."
+      "catalyst_turn": "With too little Wood, you are a sharp blade with no timber to work on, and you turn your force on whatever is nearest. Start one thing to finish with your own hands.",
+      "friction_turn": "With too much Wood, you go blunt before the timber is through. You begin every log and split none of them. Sleep before you start the next one."
     },
     "function": {
       "primary": "action",
@@ -32,11 +32,11 @@
     "cta_verdict": "You want something to build more than something to be given, so you stay with what you made long after a gift would have bored you.",
     "carry": {
       "catalyst": {
-        "clause": "The blade has nothing to work on: all that edge and no timber.",
-        "remedy": "Start one thing you can finish with your hands."
+        "clause": "You are a sharp blade with no timber to work on.",
+        "remedy": "Start one thing to finish with your own hands."
       },
       "friction": {
-        "clause": "The blade goes blunt before the timber is through: every log begun, none of them split.",
+        "clause": "You go blunt before the timber is through, with every log begun and none split.",
         "remedy": "Sleep before you start the next one."
       },
       "wide": {
@@ -44,28 +44,28 @@
         "remedy": "Use it. Pick one log and split it today."
       },
       "missing": {
-        "clause": "No timber for the blade at all: the edge stays clean and nothing gets made.",
-        "remedy": "Borrow timber: another person's project, one job you did not pick."
+        "clause": "You have no timber for the blade, so your edge stays clean and you make little.",
+        "remedy": "Borrow timber. Join a project or job you did not pick."
       },
       "spared": {
-        "clause": "No timber pulling at a thin edge: nothing drains what the core needs to keep.",
+        "clause": "No timber pulls at your thin edge, so you keep the strength you need for yourself.",
         "remedy": "Keep it that way. Rest the edge before you look for work."
       },
       "thin": {
-        "clause": "A little Wood suits a thin blade: small jobs, each finished before the next.",
+        "clause": "A little Wood suits a thin blade, and you finish each small job before the next.",
         "remedy": "Keep the jobs small and sleep between them."
       },
       "excess": {
-        "clause": "Wood this hard chips the blade: the more timber there is, the less edge survives the work.",
-        "remedy": "Eat, sleep, then one log at a time."
+        "clause": "Wood this hard chips the blade. The more timber you take on, the less edge survives the work.",
+        "remedy": "Eat and sleep, then take one log at a time."
       }
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "The point has nothing to work: skill idling without a piece worth it."
+        "clause": "Your skill sits idle because you have no piece worth working on."
       },
       "friction": {
-        "clause": "The cutting never stops: trays of half-set stones, a facet worn on material that never ends.",
+        "clause": "You keep cutting without a break, filling trays with half-set stones and wearing yourself down.",
         "remedy": "Cut fewer stones, and finish them."
       },
       "wide": {
@@ -75,8 +75,8 @@
     },
     "mechanism_yin": {
       "base": "The hard prevails over the soft, the classics say, and so metal governs wood. The engraver's point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin: rough stock becomes inlay, bramble becomes orchard, under a point that knows what to spare.",
-      "catalyst_turn": "Run thin, the point has nothing to work: skill idling without a piece worth it. Your chart asks you to claim material. Pick one living ambition and start cutting.",
-      "friction_turn": "Run heavy, the cutting never stops: trays of half-set pieces, a point worn on material that never ends. The fine tool dulls on quantity. Cut fewer pieces, and finish them."
+      "catalyst_turn": "With Wood running thin, your skill sits idle because you have no piece worth working on. Your chart asks you to claim material. Pick one living ambition and start cutting.",
+      "friction_turn": "When Wood runs heavy for you, you keep cutting without a break and fill trays with half-set pieces. A fine tool dulls on quantity. Cut fewer pieces, and finish them."
     },
     "head": "Wood is shaped by {the archetype}",
     "head_yin": "Wood is engraved by {the archetype}",
@@ -91,6 +91,23 @@
     "retired_v3_definition_friction": "Wood is your Action, and as a friction, it is too many builds drawing on too little fuel: every open project takes a daily cut of attention whether you touch it or not. Progress spreads thin across all of them.\n\nAmbitious, capable, scattered. The list of half-done things is long and each one carries a little guilt, and somehow starting a new project still feels easier than finishing an old one. Momentum keeps restarting from zero and calling it a fresh start.\n\nFinishing is a deeper form of ambition than starting ever was. List everything open, close or complete the bottom half, and give one thing your best. One in, one out from now on. Count your weeks by completions.",
     "backlog_dips_tg_pattern": {
       "order": "What you grow becomes structure: the timber you raise ends up framing the rules you live in."
+    },
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Wood, the blade has nothing to work on: all that edge and no timber. The force turns on whatever is nearest. Start one thing you can finish with your hands.",
+      "mechanism.friction_turn": "With too much Wood, the blade goes blunt before the timber is through: every log begun, none of them split. Sleep before you start the next one.",
+      "carry.catalyst.clause": "The blade has nothing to work on: all that edge and no timber.",
+      "carry.catalyst.remedy": "Start one thing you can finish with your hands.",
+      "carry.friction.clause": "The blade goes blunt before the timber is through: every log begun, none of them split.",
+      "carry.missing.clause": "No timber for the blade at all: the edge stays clean and nothing gets made.",
+      "carry.missing.remedy": "Borrow timber: another person's project, one job you did not pick.",
+      "carry.spared.clause": "No timber pulling at a thin edge: nothing drains what the core needs to keep.",
+      "carry.thin.clause": "A little Wood suits a thin blade: small jobs, each finished before the next.",
+      "carry.excess.clause": "Wood this hard chips the blade: the more timber there is, the less edge survives the work.",
+      "carry.excess.remedy": "Eat, sleep, then one log at a time.",
+      "carry_yin.catalyst.clause": "The point has nothing to work: skill idling without a piece worth it.",
+      "carry_yin.friction.clause": "The cutting never stops: trays of half-set stones, a facet worn on material that never ends.",
+      "mechanism_yin.catalyst_turn": "Run thin, the point has nothing to work: skill idling without a piece worth it. Your chart asks you to claim material. Pick one living ambition and start cutting.",
+      "mechanism_yin.friction_turn": "Run heavy, the cutting never stops: trays of half-set pieces, a point worn on material that never ends. The fine tool dulls on quantity. Cut fewer pieces, and finish them."
     }
   },
   "$provenance": [
@@ -573,6 +590,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR and only a few MINOR; the round-3 Minor fixes under the standing rulings (A3 and settled items excluded)",
       "finding": "R3 cross:X3-01",
       "replaced": "Your Action is what you go and build, claim and provide. Wood makes it grow, so what you build adds up. In balance, what you take on matches the strength you have to carry it. Your hunger and your stamina keep the same pace."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "15 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

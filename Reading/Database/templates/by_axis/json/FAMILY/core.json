@@ -11,7 +11,20 @@
   "candidates": {
     "relation_noun": "Core",
     "shadow_noun": "Bubble",
-    "family_line": "This energy is you — your identity and your footing among equals.",
+    "family_line": "This energy is you. It is your identity and how you stand among equals.",
     "family_key": "self"
-  }
+  },
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "family_line": "This energy is you — your identity and your footing among equals."
+    }
+  },
+  "$provenance": [
+    {
+      "field": "family_line",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "1 line(s), see __ore.retired_2026-11-29_humanized"
+    }
+  ]
 }

@@ -17,14 +17,14 @@
     "mechanism": {
       "classic": "少陰之氣，銷金為水",
       "base": "Metal feeds water, as the old texts have it: dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.",
-      "catalyst_turn": "With too little Water, the blade stays dry: everything is judged and nothing is said. The work of the edge never leaves the hand. Say one unfinished thing out loud this week.",
-      "friction_turn": "With too much Water, the edge washes away: every thought spoken the moment it forms, until nothing hard is left to speak from. Listen to the whole answer before you add yours."
+      "catalyst_turn": "With too little Water, you judge a great deal and say very little of it. Your sharpest work stays in your own hands. Say one unfinished thing out loud this week.",
+      "friction_turn": "With too much Water, you speak each thought the moment it forms, and it washes your edge away until no firm view is left. Listen to the whole answer before you add yours."
     },
     "function": {
       "primary": "expression",
-      "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. As a catalyst, the flow runs short. Your kindness and wit pour out fast and then run dry.",
-      "definition_friction": "Your Expression is the gate where inner work becomes outer fact. Water pours it out until nothing stays in. As a friction, the gate never shuts, and more goes out of you than comes back. You run empty long before you run quiet.",
-      "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. In balance, the water finds its level. You reach people in good time and keep enough for yourself.",
+      "definition_catalyst": "Your Expression is how what is inside you gets out. Water makes it flow, and what you feel comes out. Water does your chart good, though it runs short. Your kindness and wit pour out fast and then run dry.",
+      "definition_friction": "Your Expression is how what is inside you gets out. Water pours it out until none of it stays in. The cost falls on you, since you keep pouring and more goes out of you than comes back. You run empty long before you run quiet.",
+      "definition_balanced": "Your Expression is how what is inside you gets out. Water makes it flow, and what you feel comes out. Here you are steady, like water that has found its level. You reach people in good time and keep enough for yourself.",
       "advise_catalyst": "What you have to give runs short, and it counts for nothing until someone hears it. Tell one person a story with no lesson in it. Ask them what they took from it, and hear their whole answer.",
       "advise_friction": "Seek Earth, the Mind energy. Earth is the ground under the water, the bank that stills it until it clears. Let it hold what Water pours. You let it all out as it comes, and it leaves before it settles. Keep one piece of news to yourself for a week. Stick with one plan for a whole month.",
       "advise_balanced": "What you feel comes out freely, and the flow holds while you take in as much as you give. Tell one person a story with no lesson in it. Ask them what they took from it, and hear their whole answer."
@@ -32,11 +32,11 @@
     "cta_verdict": "You say one true thing rather than ten pleasant ones, so you say as much by staying quiet as by speaking.",
     "carry": {
       "catalyst": {
-        "clause": "The blade stays dry: everything is judged and nothing is said.",
+        "clause": "You judge a great deal and say very little of it.",
         "remedy": "Say one unfinished thing out loud this week."
       },
       "friction": {
-        "clause": "The edge washes away: every thought spoken the moment it forms.",
+        "clause": "You speak each thought the moment it forms, and it washes your edge away.",
         "remedy": "Listen to the whole answer before you add yours."
       },
       "wide": {
@@ -44,25 +44,25 @@
         "remedy": "Use it. Say the thing, send the page."
       },
       "missing": {
-        "clause": "No dew on the blade: everything judged correctly and none of it ever said.",
-        "remedy": "Borrow a voice: write it down, read it to one person."
+        "clause": "You judge things correctly and keep all of it to yourself.",
+        "remedy": "Borrow a voice. Write it down and read it to one person."
       },
       "spared": {
         "clause": "No water to wash the edge away, and the edge is better for it.",
         "remedy": "Keep it so. Speak when something is finished."
       },
       "thin": {
-        "clause": "Only a little water on the steel, enough to say what is done.",
+        "clause": "Only a little water sits on the steel, enough to say what is done.",
         "remedy": "Keep it small. Let most thoughts stay unsaid."
       },
       "excess": {
-        "clause": "Too much water sinks the metal: so much poured out that the edge goes under.",
+        "clause": "Too much water sinks the metal. You pour so much out that your edge goes under.",
         "remedy": "Pour less. Take in one slow thing a day."
       }
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "This channel shows as pressure without release: much polished, little said.",
+        "clause": "You feel pressure with no release, because you polish a lot and say little.",
         "remedy": "Writing, speaking, sharing work early lets the stone breathe."
       },
       "wide": {
@@ -72,8 +72,8 @@
     },
     "mechanism_yin": {
       "base": "In the old reckoning water is metal's child: cold silver beads the morning dew, and metal, melted, runs bright as any river. The hard thing does not stay hard. At its finest facet it turns liquid, and what was fixed begins to flow, the clear stream carrying the stone's brightness out into the world.",
-      "catalyst_turn": "Run thin, this channel shows as pressure without release: much polished, little said. That is why your chart asks you to feed it. Writing, speaking, sharing work early lets the stone breathe.",
-      "friction_turn": "Run heavy, the flow turns to flood: output for its own sake, saying instead of shaping. The flood drinks the stone that feeds it. Cut the noise and the water clears."
+      "catalyst_turn": "When Water runs thin, you feel pressure with no release. You polish a lot and say little, so your chart asks you to feed it. Writing, speaking and sharing work early lets the stone breathe.",
+      "friction_turn": "With too much of this, your flow turns to flood. You produce output just to produce it and talk instead of shaping, which wears you down. Cut the noise and the water clears."
     },
     "head": "Water draws from {the archetype}",
     "head_yin": "Water springs from {the archetype}",
@@ -88,6 +88,22 @@
     "retired_v3_definition_friction": "Water is your Expression, and as a friction, it is output running ahead of your reserves: you keep producing, posting, and explaining while the energy behind it thins. The work still looks effortless, which is exactly why you miss the cost.\n\nGenerous with words, reliable on every thread, the one who always answers. Lately the conversations that used to feed you leave you emptied, and there is a widening gap between how fluent you sound and how much is actually left behind the fluency.\n\nQuiet is where your voice refills, so ration it like income. Cut the channels to one for a month. Check that you have eaten and slept before agreeing to explain anything. And keep one thought a day entirely yours, on purpose.",
     "backlog_dips_tg_pattern": {
       "mind": "Speaking is how your thinking finishes: an idea is not done until it has been said."
+    },
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Water, the blade stays dry: everything is judged and nothing is said. The work of the edge never leaves the hand. Say one unfinished thing out loud this week.",
+      "mechanism.friction_turn": "With too much Water, the edge washes away: every thought spoken the moment it forms, until nothing hard is left to speak from. Listen to the whole answer before you add yours.",
+      "function.definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. As a catalyst, the flow runs short. Your kindness and wit pour out fast and then run dry.",
+      "function.definition_friction": "Your Expression is the gate where inner work becomes outer fact. Water pours it out until nothing stays in. As a friction, the gate never shuts, and more goes out of you than comes back. You run empty long before you run quiet.",
+      "function.definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. In balance, the water finds its level. You reach people in good time and keep enough for yourself.",
+      "carry.catalyst.clause": "The blade stays dry: everything is judged and nothing is said.",
+      "carry.friction.clause": "The edge washes away: every thought spoken the moment it forms.",
+      "carry.missing.clause": "No dew on the blade: everything judged correctly and none of it ever said.",
+      "carry.missing.remedy": "Borrow a voice: write it down, read it to one person.",
+      "carry.thin.clause": "Only a little water on the steel, enough to say what is done.",
+      "carry.excess.clause": "Too much water sinks the metal: so much poured out that the edge goes under.",
+      "carry_yin.catalyst.clause": "This channel shows as pressure without release: much polished, little said.",
+      "mechanism_yin.catalyst_turn": "Run thin, this channel shows as pressure without release: much polished, little said. That is why your chart asks you to feed it. Writing, speaking, sharing work early lets the stone breathe.",
+      "mechanism_yin.friction_turn": "Run heavy, the flow turns to flood: output for its own sake, saying instead of shaping. The flood drinks the stone that feeds it. Cut the noise and the water clears."
     }
   },
   "$provenance": [
@@ -594,6 +610,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1, A3 excluded; \"1A 2A 3A, then run round 5\"",
       "finding": "R5 cross:X5-01",
       "replaced": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. In balance, what goes out of you keeps pace with what comes back in. Your kindness and wit flow freely and still refill."
+    },
+    {
+      "field": "carry, carry_yin, function, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "14 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

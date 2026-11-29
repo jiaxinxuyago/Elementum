@@ -13,7 +13,7 @@
     "structural_interaction": "Earth directing Water broadly — stability ranging across depth as distributed material",
     "dm_element": "Earth",
     "k2_overview": "Your Water moves as the Horizon: current that finds every sea. Opportunity reaches you through flow, conversations, crossings, currents of information arriving before the news does. Your wealth is distributive: many streams, wide deltas, money that moves. Dam a portion. Deltas are rich and hard to hold.",
-    "k2_functional": "You move liquidly between chances, in early, out clean, rarely anchored.",
+    "k2_functional": "You move easily from one chance to the next. You get in early, leave cleanly, and rarely stay tied to one.",
     "adj_chips": {
       "catalyst": [
         "Sees it coming",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Opportunity": "Your chances arrive by water: distant markets, moving information, the current nobody else has felt yet. Act while it is early. Your edge is timing, and timing evaporates.",
-      "Ventures": "Your ventures should float: trade, media, logistics, anything that moves. Portfolios over monuments. Keep each light enough to steer and honest enough to dock anywhere.",
-      "Father": "The father-thread flows distant or briny: a paternal figure of travel, commerce, or currents that carried him elsewhere. From him, your range. The mooring you may have to build yourself."
+      "Opportunity": "Your chances reach you from far off, through distant markets, information on the move, and a shift no one else has felt yet. Act while it is early. Your advantage is timing, and it does not last.",
+      "Ventures": "Choose ventures that move, such as trade, media, and logistics. Hold a portfolio of them in preference to one monument. Keep each one light enough to steer and honest enough to be welcome in any port.",
+      "Father": "Your father, or the figure who stood there, was distant or hard to reach, a man of travel or trade whom life carried elsewhere. You get your range from him. A place to tie up and stay is often yours to build."
     },
     "k2_card": {
       "face": null,
@@ -609,12 +609,24 @@
       "ruling": "owner 2026-11-14: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A)",
       "replaced": "Around you, a bit of good fortune turns into a party for everyone.",
       "with": "Around you, a good week turns into a party for everyone."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-14_fw1": {
       "candidates.k2_overview": "Your Water moves as the Horizon: current that finds every sea. Opportunity reaches you through flow, conversations, crossings, currents of information arriving before the news does. Your fortune is distributive: many streams, wide deltas, wealth that moves. Dam a portion. Deltas are rich and hard to hold.",
       "candidates.fn_reading.catalyst.ledger.[2].angles.drive": "You share what comes to you as easily as it came. You would rather share a windfall out than put it away. Around you, a bit of good fortune turns into a party for everyone."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You move liquidly between chances, in early, out clean, rarely anchored.",
+      "k2_domain_readings.Opportunity": "Your chances arrive by water: distant markets, moving information, the current nobody else has felt yet. Act while it is early. Your edge is timing, and timing evaporates.",
+      "k2_domain_readings.Ventures": "Your ventures should float: trade, media, logistics, anything that moves. Portfolios over monuments. Keep each light enough to steer and honest enough to dock anywhere.",
+      "k2_domain_readings.Father": "The father-thread flows distant or briny: a paternal figure of travel, commerce, or currents that carried him elsewhere. From him, your range. The mooring you may have to build yourself."
     }
   }
 }

@@ -13,7 +13,7 @@
     "structural_interaction": "Metal generating Water same-polarity — precision as natural source of flowing depth",
     "dm_element": "Metal",
     "k2_overview": "Your Water moves as the Artisan: a spring that feeds everything downstream. Your output flows, words, ideas, comfort, care, without visible effort, and people drink from it more than you notice. You nourish by permeating: the right thing said gently, the mood eased, the story that waters a dry week.",
-    "k2_functional": "Your expression pours: fluent, warm, endlessly refilled. Writing and talk both come as flow.",
+    "k2_functional": "You express yourself fluently and warmly, and you don’t run out. Writing and talking both come to you easily.",
     "adj_chips": {
       "catalyst": [
         "Giving",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Expression": "Your expression is the stream itself: writing, conversation, comfort flowing daily. Volume is natural to you, so add channels: publish, record, send. Water that reaches others is what turns gift to harvest.",
-      "Enjoyment": "You enjoy in gentle currents: long baths, slow music, conversation into the night. Honor these as necessities. A spring that is never let pool goes brackish.",
-      "Children": "With the young you nourish invisibly: the listening, the softening, the words that raise them without their noticing. They will quote you for life, usually without knowing whom they are quoting."
+      "Expression": "Writing, conversation, and comfort come out of you daily, like a stream. Producing a lot is natural to you, so give it outlets. Publish it, record it, send it. Your gift pays off once it reaches other people.",
+      "Enjoyment": "You enjoy gentle things, like a long bath, slow music, and talk that runs into the night. Treat these as necessities. Without time to be still, you turn stale, like a spring that is not allowed to pool.",
+      "Children": "You raise the young in ways they do not see, by listening, softening things, and choosing words that shape them without their noticing. They quote you for life, usually without knowing whose words they are."
     },
     "k2_card": {
       "face": null,
@@ -859,6 +859,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 water:WA5-13",
       "replaced": "As a catalyst, what flows out of you is a thin stream. It runs toward whoever needs it most and lands as care."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Your expression pours: fluent, warm, endlessly refilled. Writing and talk both come as flow.",
+      "k2_domain_readings.Expression": "Your expression is the stream itself: writing, conversation, comfort flowing daily. Volume is natural to you, so add channels: publish, record, send. Water that reaches others is what turns gift to harvest.",
+      "k2_domain_readings.Enjoyment": "You enjoy in gentle currents: long baths, slow music, conversation into the night. Honor these as necessities. A spring that is never let pool goes brackish.",
+      "k2_domain_readings.Children": "With the young you nourish invisibly: the listening, the softening, the words that raise them without their noticing. They will quote you for life, usually without knowing whom they are quoting."
+    }
+  }
 }

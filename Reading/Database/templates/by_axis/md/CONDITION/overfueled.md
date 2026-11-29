@@ -18,7 +18,7 @@
 |---|---|
 | `term` | Overfueled |
 | `zh` | 身强 |
-| `defline` | More fuel comes in than your core burns — the surplus wants somewhere to go. Built into your chart, not today’s mood. |
+| `defline` | You take in more energy than you use, so the extra needs somewhere to go. This is how your chart is built. It is not a passing mood. |
 | `cond_tail` | more comes in than it burns. |
 | `fold_verdict` | channel the surplus. |
 | `reading.status` | ruled |

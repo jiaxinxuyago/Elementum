@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "金居石依山，津潤而生",
       "base": "Old texts have it that metal keeps to the stone and is born where the ground stays damp. Ore does not form in the open. It waits under the hill, pressed by rock and fed by slow water, for longer than anything struck from it lasts. Earth gives the blade its substance first and its patience second, and a blade that forgets the ground it came from loses the second gift first.",
-      "catalyst_turn": "With too little Earth, the edge stands on thin ground and every judgment is struck before it has settled. Let one hard question sit overnight and answer it tomorrow.",
-      "friction_turn": "With too much Earth, the ore sits in the ground long after it is ready and no edge gets struck from it. Make one thing and let it leave the house."
+      "catalyst_turn": "With too little Earth, you stand on thin ground and make each judgment before it has settled. Let one hard question sit overnight and answer it tomorrow.",
+      "friction_turn": "With too much Earth, you sit on your ideas long after they are ready, like ore left in the ground. Make one thing and let it leave the house."
     },
     "function": {
       "primary": "mind",
@@ -32,11 +32,11 @@
     "cta_verdict": "Because you would rather understand a thing than be quick about it, you keep only the answers you gave time to.",
     "carry": {
       "catalyst": {
-        "clause": "the edge stands on thin ground and every judgment is struck before it has settled",
+        "clause": "you stand on thin ground and make each judgment before it has settled",
         "remedy": "Let one hard question sit overnight and answer it tomorrow."
       },
       "friction": {
-        "clause": "the ore sits in the ground long after it is ready and no edge gets struck from it",
+        "clause": "you sit on your ideas long after they are ready, like ore left in the ground",
         "remedy": "Make one thing and let it leave the house."
       },
       "wide": {
@@ -44,7 +44,7 @@
         "remedy": "Use it. Settle one question you already know enough about."
       },
       "missing": {
-        "clause": "Nothing feeds the metal here, so each judgment comes out with no time in the ground behind it.",
+        "clause": "No Earth feeds your metal, so each judgment comes out with no slow thinking behind it.",
         "remedy": "Borrow it from someone older, one slow conversation at a time."
       },
       "spared": {
@@ -56,28 +56,28 @@
         "remedy": "Keep it that small. Study only what you will use."
       },
       "excess": {
-        "clause": "Earth piles past what the metal uses, so the edge stalls where it lies and nothing gets struck.",
+        "clause": "Earth piles past what the metal uses, so your edge stalls where it lies and you produce little.",
         "remedy": "Put one thing out this month, rough as it is."
       }
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "The mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms.",
+        "clause": "Your mine goes unfed, and you spend your brilliance faster than it forms.",
         "remedy": "Rest and study are the polishing, not stalling."
       },
       "friction": {
-        "clause": "The setting closes over the stone: so much preparation that the jewel never leaves the box.",
+        "clause": "You prepare so much that the jewel stays in its box.",
         "remedy": "Take it out and wear it somewhere real."
       },
       "excess": {
-        "clause": "Too much earth buries the metal: talent that never surfaces, thought that never becomes a cut.",
+        "clause": "Too much earth buries your metal, so your talent stays hidden and your thinking stays uncut.",
         "remedy": "Take it out of the box. Cut one thing."
       }
     },
     "mechanism_yin": {
       "base": "Metal is born of earth, the old texts say: it lies in the mountain, gathered in stone, grown by slow pressure and the moisture of deep ground. Nothing hurries it. The mountain holds the ore for ages before any stone is cut from it, and every jewel remembers the patience of the rock that made it.",
-      "catalyst_turn": "Run thin, the mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms. Your chart asks you to feed the ground. Rest and study are the polishing, not stalling.",
-      "friction_turn": "Run heavy, the setting closes over the stone: so much preparation that the jewel never leaves the box. Comfort begins to bury what it formed. Take it out and wear it somewhere real."
+      "catalyst_turn": "When Earth is thin, your mine goes unfed, and you spend your brilliance faster than it forms. Your chart asks you to feed the ground. Rest and study are the polishing, not stalling.",
+      "friction_turn": "With Earth this heavy, you prepare so much that the jewel stays in its box. Your comfort starts to bury what it helped you form. Take it out and wear it somewhere real."
     },
     "head": "Earth feeds {the archetype}",
     "head_yin": "Earth cradles {the archetype}",
@@ -91,6 +91,19 @@
     "retired_v3_definition_friction": "Earth is your Mind, and as a friction, it is intake with no off switch: more courses, more research, more preparing, while the doing keeps waiting. Absorbing starts to feel like progress, and it is the safest way to stand still.\n\nSeventeen open tabs and no draft. A shelf of notebooks with three pages used. Advice collected from everyone and acted on from no one. Careful has quietly become cautious, cautious has become stuck, and the next step has been known for a while now.\n\nAt some point more learning is just fear with a syllabus. Trade study for evidence: for every hour in, one thing out that someone else can see. Give the thing you keep researching a decision date. Finish one old course before any new one gets your card.",
     "backlog_dips_tg_pattern": {
       "body": "Real rest is part of the studying: sleep and routine are where the layers set."
+    },
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Earth, the edge stands on thin ground and every judgment is struck before it has settled. Let one hard question sit overnight and answer it tomorrow.",
+      "mechanism.friction_turn": "With too much Earth, the ore sits in the ground long after it is ready and no edge gets struck from it. Make one thing and let it leave the house.",
+      "carry.catalyst.clause": "the edge stands on thin ground and every judgment is struck before it has settled",
+      "carry.friction.clause": "the ore sits in the ground long after it is ready and no edge gets struck from it",
+      "carry.missing.clause": "Nothing feeds the metal here, so each judgment comes out with no time in the ground behind it.",
+      "carry.excess.clause": "Earth piles past what the metal uses, so the edge stalls where it lies and nothing gets struck.",
+      "carry_yin.catalyst.clause": "The mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms.",
+      "carry_yin.friction.clause": "The setting closes over the stone: so much preparation that the jewel never leaves the box.",
+      "carry_yin.excess.clause": "Too much earth buries the metal: talent that never surfaces, thought that never becomes a cut.",
+      "mechanism_yin.catalyst_turn": "Run thin, the mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms. Your chart asks you to feed the ground. Rest and study are the polishing, not stalling.",
+      "mechanism_yin.friction_turn": "Run heavy, the setting closes over the stone: so much preparation that the jewel never leaves the box. Comfort begins to bury what it formed. Take it out and wear it somewhere real."
     }
   },
   "$provenance": [
@@ -581,6 +594,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 earth:E4-15",
       "replaced": "Your Mind is where the world soaks in and becomes yours. Earth makes it steady, so what you learn sinks in. In balance, what you take in settles at a steady pace. You trust what you learn and still let new things in."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "11 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

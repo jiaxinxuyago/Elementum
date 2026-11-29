@@ -23,9 +23,9 @@
 | `trigger_gods[0].1` | 偏财 |
 | `trigger_gods[1].0` | 正官 |
 | `target_domains` | Career · Wealth |
-| `line` | Your wealth stars feed your officer star: diligence converts into title, resources into standing. You rise by being worth promoting. Negotiate rank as deliberately as you earn. |
-| `reading` | A steady engine runs underneath: what you earn keeps converting into standing. Results banked become titles offered, and property and position reinforce each other through your middle decades. The one flaw is under-asking. Negotiate rank as deliberately as you earn it, and make sure someone senior sees the ledger. |
-| `fused_line` | You keep money and rank at one gate, where each gain argues quietly for your next step up. |
+| `line` | Your earnings feed your standing. Your hard work turns into titles and your resources into reputation, and you rise by being worth promoting. Negotiate rank as deliberately as you earn. |
+| `reading` | What you earn keeps turning into standing, steadily, like an engine running in the background. When you bank results, people offer you titles, and through your middle decades your property and your position strengthen each other. Your one weak point is asking for too little. Negotiate rank as deliberately as you earn it, and make sure someone senior sees what you have delivered. |
+| `fused_line` | Your money and your rank work together, so each gain you make quietly argues for your next step up. |
 | `domain_lines.Career` | Underneath, you turn each result into standing, though you rarely ask for the title it has already earned you. |
 | `domain_lines.Wealth` | You also turn money into position, feeling richer when a gain comes with respect than when it comes alone. |
 

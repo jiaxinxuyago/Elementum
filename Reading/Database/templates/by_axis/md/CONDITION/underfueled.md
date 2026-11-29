@@ -18,7 +18,7 @@
 |---|---|
 | `term` | Underfueled |
 | `zh` | 身弱 |
-| `defline` | Your core burns more than it takes in — the right intake is what your chart asks for. Built in, not a mood. |
+| `defline` | You use more energy than you take in, so your chart asks for the right kind of support. This is how you are built. It is not a passing mood. |
 | `cond_tail` | it burns more than it takes in. |
 | `fold_verdict` | refill the tank. |
 | `reading.status` | ruled |

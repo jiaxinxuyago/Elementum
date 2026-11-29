@@ -83,8 +83,8 @@
 
 | Archetype | Key | Value |
 |---|---|---|
-| **Overfueled** | 身强 | More fuel comes in than your core burns — the surplus wants somewhere to go. Built into your chart, not today’s mood. |
-| **Balanced** | 中和 | Intake and burn hold each other — the condition the other two work toward. |
-| **Underfueled** | 身弱 | Your core burns more than it takes in — the right intake is what your chart asks for. Built in, not a mood. |
-| **Channel** | 克泄耗 | Give your extra force a place to go — aim it, don’t store it. The two lists below are where it goes. |
-| **Refill** | 生助 | Take in what feeds you — intake isn’t a crutch, it’s your engine. The two lists below are where it comes from. |
+| **Overfueled** | 身强 | You take in more energy than you use, so the extra needs somewhere to go. This is how your chart is built. It is not a passing mood. |
+| **Balanced** | 中和 | What you take in and what you use stay about even. The other two conditions work toward this one. |
+| **Underfueled** | 身弱 | You use more energy than you take in, so your chart asks for the right kind of support. This is how you are built. It is not a passing mood. |
+| **Channel** | 克泄耗 | Give your extra strength somewhere to go. Aim it at something instead of storing it. The two lists below show where it goes. |
+| **Refill** | 生助 | Take in what feeds you. Support is what you run on, and leaning on it is not a weakness. The two lists below show where it comes from. |

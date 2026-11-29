@@ -18,8 +18,8 @@
     "mechanism": {
       "classic": "實勝虛，故土勝水",
       "base": "Earth gives water its shape, the old texts say. Banks on either side, a bed beneath, and the river goes somewhere instead of everywhere. Without ground to press against, water spreads thin across the land and soaks away into nothing. The bank pushes, and the current answers by running deeper. That pressure turns a flood into a river, and a river into a road that reaches the sea.",
-      "catalyst_turn": "With too little Earth, the water has no banks to push against. It spreads wide and shallow and arrives nowhere. Answer to one deadline you did not set, and keep it.",
-      "friction_turn": "With too much Earth, the banks press in until the water barely moves. Every rule you meet turns into a judge of you. Read one slow book before the next demand."
+      "catalyst_turn": "With too little Earth, you have no banks to push against. You spread wide and shallow and do not arrive anywhere. Answer to one deadline you did not set, and keep it.",
+      "friction_turn": "With too much Earth, you are hemmed in like water between tight banks. Every rule you meet turns into a judge of you. Read one slow book before the next demand."
     },
     "function": {
       "primary": "order",
@@ -45,7 +45,7 @@
         "remedy": "Use the banks. Take on one hard deadline and meet it."
       },
       "missing": {
-        "clause": "No bank anywhere, and the water goes wherever the ground tips and settles nowhere.",
+        "clause": "You have no bank anywhere, so you go wherever the ground tips and settle nowhere.",
         "remedy": "Borrow Earth from someone above you, and a date you cannot move."
       },
       "spared": {
@@ -63,10 +63,10 @@
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "Nothing catches you: rain spreading wide and soaking in nowhere, freedom without force."
+        "clause": "No one catches you, so you spread wide like rain and soak in nowhere."
       },
       "friction": {
-        "clause": "The gutters take it all: rain routed into a schedule until it forgets where it wanted to fall.",
+        "clause": "You are routed into a schedule like rain into gutters, until you forget where you wanted to fall.",
         "remedy": "Rain is meant to wander."
       },
       "wide": {
@@ -76,8 +76,8 @@
     },
     "mechanism_yin": {
       "base": "The solid prevails over the flowing, and so earth contains water: banks make the stream, walls make the well, and rain without a vessel is only weather. Contained, rain becomes current, direction, force. The old texts do not call the banks a prison. They call them the reason the stream arrives.",
-      "catalyst_turn": "Run thin, nothing catches you: rain spreading wide and soaking in nowhere, freedom without force. Your chart asks for structure. Accept the role, the rhythm, the walls that aim you.",
-      "friction_turn": "Run heavy, the gutters take it all: rain routed into a schedule until it forgets where it wanted to fall. Widen the channel. Rain is meant to wander."
+      "catalyst_turn": "With Earth this thin, you spread wide like rain and soak in nowhere, free and without force. Your chart asks for structure. Accept the role, the rhythm and the limits that aim you.",
+      "friction_turn": "When Earth is too strong, you are routed into a schedule like rain into gutters, until you forget where you wanted to fall. Loosen the schedule. Rain is meant to wander."
     },
     "head": "Earth shapes {the archetype}",
     "head_yin": "Earth channels {the archetype}",
@@ -91,7 +91,16 @@
       "action": "Structure converts you to force: the same depth that idles in the open drives turbines in a channel."
     },
     "retired_v3_definition_catalyst": "Earth is your Order, and as a catalyst, it is the structure that turns your depth into force: fixed roles, steady schedules, commitments that do not move with your moods. You are most creative inside walls you chose.\n\nFreeform by temperament, best in a frame. The standing deadline produced more than the free year did, the fixed morning routine made the afternoons deeper, and every fertile period of your life had a rhythm someone could set a clock by.\n\nChoose your structure and the rest takes care of itself. Anchor the week with three fixed blocks, same day, same hour, and let everything fluid arrange around them. Accept the role with the schedule. Keep the routine two weeks past the urge to quit.",
-    "retired_v3_definition_friction": "Earth is your Order, and as a friction, it is structure tightening past usefulness: a calendar with no slack, roles held from duty long after they stopped fitting, routine squeezing out the responsiveness you actually run on.\n\nReliable, scheduled, subtly suffocating. Every hour is spoken for, the role fits like a uniform two sizes small, and the spontaneity that used to be your intelligence now needs an appointment.\n\nA schedule should hold your life, never replace it. Leave one afternoon a week unscheduled and guard the emptiness. Renegotiate the obligation you dread most. Each quarter, drop one commitment that survives on habit alone."
+    "retired_v3_definition_friction": "Earth is your Order, and as a friction, it is structure tightening past usefulness: a calendar with no slack, roles held from duty long after they stopped fitting, routine squeezing out the responsiveness you actually run on.\n\nReliable, scheduled, subtly suffocating. Every hour is spoken for, the role fits like a uniform two sizes small, and the spontaneity that used to be your intelligence now needs an appointment.\n\nA schedule should hold your life, never replace it. Leave one afternoon a week unscheduled and guard the emptiness. Renegotiate the obligation you dread most. Each quarter, drop one commitment that survives on habit alone.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Earth, the water has no banks to push against. It spreads wide and shallow and arrives nowhere. Answer to one deadline you did not set, and keep it.",
+      "mechanism.friction_turn": "With too much Earth, the banks press in until the water barely moves. Every rule you meet turns into a judge of you. Read one slow book before the next demand.",
+      "carry.missing.clause": "No bank anywhere, and the water goes wherever the ground tips and settles nowhere.",
+      "carry_yin.catalyst.clause": "Nothing catches you: rain spreading wide and soaking in nowhere, freedom without force.",
+      "carry_yin.friction.clause": "The gutters take it all: rain routed into a schedule until it forgets where it wanted to fall.",
+      "mechanism_yin.catalyst_turn": "Run thin, nothing catches you: rain spreading wide and soaking in nowhere, freedom without force. Your chart asks for structure. Accept the role, the rhythm, the walls that aim you.",
+      "mechanism_yin.friction_turn": "Run heavy, the gutters take it all: rain routed into a schedule until it forgets where it wanted to fall. Widen the channel. Rain is meant to wander."
+    }
   },
   "$provenance": [
     {
@@ -389,6 +398,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R3 earth:E3-15",
       "replaced": "Seek Metal, the Mind energy. Metal is the clear line that sorts a demand into what is asked and what is feared. Let it hold what Earth presses on you. You take each demand as a judgement on yourself. Check each new demand against what was actually said. Ask what is needed, then do that much and stop."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "7 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

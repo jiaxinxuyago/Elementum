@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "剛勝柔，故金勝木",
       "base": "The hard overcomes the soft, the old texts say, and so metal has its way with wood. Left alone a tree grows every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and all the tree becomes passes through it.",
-      "catalyst_turn": "With too little Metal, the tree grows every way at once and nothing prunes it into a shape. Height comes without a finish. Take on one rule you did not write and keep it.",
-      "friction_turn": "With too much Metal, the knife outruns the tree and every new shoot meets the edge. Nothing stands long enough to bear. Let one thing grow a season before anyone judges it."
+      "catalyst_turn": "With too little Metal, you grow every way at once and no one prunes you into shape. You gain height without finishing. Take on one rule you did not write and keep it.",
+      "friction_turn": "With too much Metal, you get cut back as fast as you grow, so little of yours stands long enough to bear fruit. Let one thing grow a season before anyone judges it."
     },
     "function": {
       "primary": "order",
@@ -32,11 +32,11 @@
     "cta_verdict": "You grow best with a line to grow against, and you finish more under someone else's rule than under your own plan.",
     "carry": {
       "catalyst": {
-        "clause": "the tree grows every way at once and nothing prunes it into a shape",
+        "clause": "you grow every way at once and no one prunes you into shape",
         "remedy": "Take on one rule you did not write and keep it."
       },
       "friction": {
-        "clause": "the knife outruns the tree and every new shoot meets the edge",
+        "clause": "you get cut back as fast as you grow",
         "remedy": "Let one thing grow a season before anyone judges it."
       },
       "wide": {
@@ -44,25 +44,25 @@
         "remedy": "Use it. Finish one thing to the line this month."
       },
       "missing": {
-        "clause": "No knife near the tree, so growth goes wherever it likes and nothing gets finished.",
+        "clause": "No knife comes near your tree, so you grow wherever you like and finish little.",
         "remedy": "Borrow a rule, a deadline or someone above you."
       },
       "spared": {
-        "clause": "No knife at the tree, and the tree is better for it, free to take its own shape.",
+        "clause": "No knife touches your tree, and it is better for it, free to take its own shape.",
         "remedy": "Keep it so. Set your own rules and keep them."
       },
       "thin": {
-        "clause": "A small knife at a big tree, enough to shape it and never enough to cut it back.",
+        "clause": "A small knife works on a big tree, shaping it without cutting it back.",
         "remedy": "Keep it small. One rule, kept, is plenty."
       },
       "excess": {
-        "clause": "Too much knife at a young tree, and the trunk is cut through before it can stand.",
+        "clause": "You are a young tree under too much knife, cut through before you are able to stand.",
         "remedy": "Put the knife down. Rest, read, let the trunk regrow."
       }
     },
     "mechanism_yin": {
       "base": "The hard prevails over the soft, and so metal comes for wood: the shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.",
-      "friction_turn": "Run heavy, the cutting never stops: cut after cut until growing feels like a fault. Too much knife leaves no vine. Step back from blades that prune for pruning's sake."
+      "friction_turn": "Under too much Metal, cut follows cut until growing itself feels like a fault to you. A vine pruned this hard has little left. Step back from people who find fault just to find fault."
     },
     "head": "Metal prunes {the archetype}",
     "head_yin": "Metal trims {the archetype}",
@@ -76,7 +76,18 @@
       "action": "A hard rule concentrates you: given clean constraints, your growth goes vertical."
     },
     "retired_v3_definition_catalyst": "Metal is your Order, and as a catalyst, it is the standard that shapes your growth: editors, coaches, reviews, rules you chose on purpose. You improve fastest under exacting eyes.\n\nCoachable, honest about your own work, better every year that someone demanding stays close. The teacher who marked hard, the friend who says the draft is not there yet: those are the people your progress is made of.\n\nGrowth loves resistance it respects. Put your work in front of one demanding person on a schedule, monthly at least. Ask for the harshest note first. Treat every review on the calendar as training, never as threat.",
-    "retired_v3_definition_friction": "Metal is your Order, and as a friction, it is correction landing harder than you can absorb: every rule met, every critique taken, until standards stop shaping you and start shrinking you.\n\nDiligent, deferential, increasingly small. The inbox of feedback gets read twice, the harsh voice gets memorized, and somewhere along the way the growing itself started asking permission. Rules that were meant to support have become fencing.\n\nStandards should serve the thing growing, never the other way around. Keep the two judges whose notes make you better and mute the rest. Answer critique after a night, never in the hour. Break one harmless rule a month to remember you can."
+    "retired_v3_definition_friction": "Metal is your Order, and as a friction, it is correction landing harder than you can absorb: every rule met, every critique taken, until standards stop shaping you and start shrinking you.\n\nDiligent, deferential, increasingly small. The inbox of feedback gets read twice, the harsh voice gets memorized, and somewhere along the way the growing itself started asking permission. Rules that were meant to support have become fencing.\n\nStandards should serve the thing growing, never the other way around. Keep the two judges whose notes make you better and mute the rest. Answer critique after a night, never in the hour. Break one harmless rule a month to remember you can.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Metal, the tree grows every way at once and nothing prunes it into a shape. Height comes without a finish. Take on one rule you did not write and keep it.",
+      "mechanism.friction_turn": "With too much Metal, the knife outruns the tree and every new shoot meets the edge. Nothing stands long enough to bear. Let one thing grow a season before anyone judges it.",
+      "carry.catalyst.clause": "the tree grows every way at once and nothing prunes it into a shape",
+      "carry.friction.clause": "the knife outruns the tree and every new shoot meets the edge",
+      "carry.missing.clause": "No knife near the tree, so growth goes wherever it likes and nothing gets finished.",
+      "carry.spared.clause": "No knife at the tree, and the tree is better for it, free to take its own shape.",
+      "carry.thin.clause": "A small knife at a big tree, enough to shape it and never enough to cut it back.",
+      "carry.excess.clause": "Too much knife at a young tree, and the trunk is cut through before it can stand.",
+      "mechanism_yin.friction_turn": "Run heavy, the cutting never stops: cut after cut until growing feels like a fault. Too much knife leaves no vine. Step back from blades that prune for pruning's sake."
+    }
   },
   "$provenance": [
     {
@@ -350,6 +361,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R3 metal:MT3-10",
       "replaced": "Seek Water, the Mind energy. Water feeds the tree from below, and growth returns faster than the knife takes it. Let it heal what Metal cuts. You answer to more rules than anyone has set you. Give one evening a week to learning something nobody grades. Take one whole day this month with no plan and no messages."
+    },
+    {
+      "field": "carry, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "9 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

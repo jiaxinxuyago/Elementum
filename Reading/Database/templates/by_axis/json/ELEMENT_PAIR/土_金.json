@@ -17,14 +17,14 @@
     "mechanism": {
       "classic": "金居石依山，津潤而生",
       "base": "Ore grows in the ground, in the dark of the stone and the wet that the stone holds. The earth does not pour it out. It gives up a little of its own weight, and what comes loose is harder and brighter than anything the ground was by itself. Metal is what the soil makes that can hold a point, and say in one clean line what the hillside spent an age holding.",
-      "catalyst_turn": "With too little Metal, the ground keeps every bit of its ore, all that weight and patience and nothing coming out with a finished shape. Say one thing plainly before it is perfect.",
-      "friction_turn": "With too much Metal, the hill is hollowed out by its own ore, every thought coming out finished and pointed while the ground under it thins. Keep one opinion back and sleep on it."
+      "catalyst_turn": "With too little Metal, you keep what you know in the ground like unmined ore. For all your patience, little comes out finished. Say one thing plainly before it is perfect.",
+      "friction_turn": "With too much Metal, you turn every thought into a finished, pointed statement, and you hollow yourself out doing it. Keep one opinion back and sleep on it."
     },
     "function": {
       "primary": "expression",
-      "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. As a catalyst, little gets through the gate and what does is made with care. A piece goes out only when it meets your own standard.",
-      "definition_friction": "Your Expression is the gate where inner work becomes outer fact. Metal gives it a hard finish, nothing left half done. As a friction, more goes out through the gate than comes back in, and it drains what holds you up. You wear yourself thin on getting it right.",
-      "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. In balance, the gate opens when a piece is ready and closes when you need to rest. You come to each new piece fresh.",
+      "definition_catalyst": "Your Expression is how what is inside you gets out. Metal makes it exact, each thing finished before it leaves you. This Metal helps your chart, and you release only a little, made with care. A piece goes out only when it meets your own standard.",
+      "definition_friction": "Your Expression is how what is inside you gets out. Metal gives it a hard finish, with no piece left half done. Here it costs you, because you give out more than you get back, and that drains what holds you up. You wear yourself thin on getting it right.",
+      "definition_balanced": "Your Expression is how what is inside you gets out. Metal makes it exact, each thing finished before it leaves you. This is steady in your chart. You release a piece once it is finished, and you stop when you need to rest, so you come to each new piece fresh.",
       "advise_catalyst": "Your standard is high enough that little ever leaves your hands. Give one thing you made to someone this month, as it is. Cut one draft in half and send the shorter one. Sign one piece of work.",
       "advise_friction": "Seek Fire, the Mind energy. Fire is warmth that goes in before anything comes out, the heat that softens what has gone hard and lets it bend. Let it warm what Metal has hardened. You give out faster than you refill. Enjoy one evening of music without judging a single note. Accept the next compliment with a plain thank you.",
       "advise_balanced": "Your Expression stays even while what you finish and what you keep back are both chosen with care. Cut one draft in half and send the shorter one. Sign one piece of work."
@@ -44,7 +44,7 @@
         "remedy": "Use it. Make something and give it away."
       },
       "missing": {
-        "clause": "No ore comes out of this ground, so what you know stays known and never said.",
+        "clause": "No ore comes out of this ground, so what you know stays known and goes unsaid.",
         "remedy": "Borrow an ending. Set a date and hand over the rough draft."
       },
       "spared": {
@@ -52,17 +52,17 @@
         "remedy": "Leave it. Take things in before you put them out."
       },
       "thin": {
-        "clause": "A thin seam of ore, a small drain on ground that needs its weight.",
+        "clause": "You have a thin seam of ore, a small drain on ground that needs its weight.",
         "remedy": "Keep it small. Say less and settle more."
       },
       "excess": {
-        "clause": "More ore than the ground can grow, and the soil that made it turns into something else.",
+        "clause": "You mine more ore than your ground grows back, and the soil that made it becomes something else.",
         "remedy": "Dig less. Let the ground lie still and take in."
       }
     },
     "carry_yin": {
       "friction": {
-        "clause": "The mining never stops: everything minted, the topsoil stripped for output."
+        "clause": "You keep mining without a pause, and you strip your own topsoil to keep the output coming."
       },
       "wide": {
         "clause": "You have plenty of Metal, the ore your soil was keeping.",
@@ -71,7 +71,7 @@
     },
     "mechanism_yin": {
       "base": "Metal is born of earth: it gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it.",
-      "friction_turn": "Run heavy, the mining never stops: everything minted, the topsoil stripped for output. Leave some ore in the ground. Your silence is part of the deposit."
+      "friction_turn": "When Metal runs heavy in you, you keep mining without a pause and strip your own topsoil for output. Leave some ore in the ground. Your silence is part of the deposit."
     },
     "head": "Metal grows inside {the archetype}",
     "head_yin": "Metal surfaces from {the archetype}",
@@ -86,7 +86,19 @@
       "mind": "Writing sharpens your slow thinking: the sentence is where your ground finds its edge."
     },
     "retired_v3_definition_catalyst": "Metal is your Expression, and as a catalyst, it is your patience surfacing as precision: the exact word, the finished piece, the standard people quote after you leave. You speak rarely and it lands.\n\nThe two-line email that settles a week of debate, the tool everyone borrows, the sentence colleagues repeat as policy: your quiet compounds into a reputation for saying true things well.\n\nScarcity is part of your signal, and shipping is the other part. Ship one polished thing a month, small is fine, finished is the point. Keep a file of your exact sentences. Volunteer the summary when talk runs long.",
-    "retired_v3_definition_friction": "Metal is your Expression, and as a friction, it is output demanded from reserves that fill slowly: more deliverables, more opinions, more polish than your quiet depth can supply. Producing is starting to hollow you.\n\nAsked for takes, drained by takes. Every meeting wants your read, every doc wants your pass, and the well-chosen words that used to feel like craft now feel like quota.\n\nA slow well serves best when it is pumped rarely. Halve your output commitments for a quarter. Let the remaining work carry your full standard. Answer fewer threads, and let silence do some of your talking again."
+    "retired_v3_definition_friction": "Metal is your Expression, and as a friction, it is output demanded from reserves that fill slowly: more deliverables, more opinions, more polish than your quiet depth can supply. Producing is starting to hollow you.\n\nAsked for takes, drained by takes. Every meeting wants your read, every doc wants your pass, and the well-chosen words that used to feel like craft now feel like quota.\n\nA slow well serves best when it is pumped rarely. Halve your output commitments for a quarter. Let the remaining work carry your full standard. Answer fewer threads, and let silence do some of your talking again.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Metal, the ground keeps every bit of its ore, all that weight and patience and nothing coming out with a finished shape. Say one thing plainly before it is perfect.",
+      "mechanism.friction_turn": "With too much Metal, the hill is hollowed out by its own ore, every thought coming out finished and pointed while the ground under it thins. Keep one opinion back and sleep on it.",
+      "function.definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. As a catalyst, little gets through the gate and what does is made with care. A piece goes out only when it meets your own standard.",
+      "function.definition_friction": "Your Expression is the gate where inner work becomes outer fact. Metal gives it a hard finish, nothing left half done. As a friction, more goes out through the gate than comes back in, and it drains what holds you up. You wear yourself thin on getting it right.",
+      "function.definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. In balance, the gate opens when a piece is ready and closes when you need to rest. You come to each new piece fresh.",
+      "carry.missing.clause": "No ore comes out of this ground, so what you know stays known and never said.",
+      "carry.thin.clause": "A thin seam of ore, a small drain on ground that needs its weight.",
+      "carry.excess.clause": "More ore than the ground can grow, and the soil that made it turns into something else.",
+      "carry_yin.friction.clause": "The mining never stops: everything minted, the topsoil stripped for output.",
+      "mechanism_yin.friction_turn": "Run heavy, the mining never stops: everything minted, the topsoil stripped for output. Leave some ore in the ground. Your silence is part of the deposit."
+    }
   },
   "$provenance": [
     {
@@ -384,6 +396,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1, A3 excluded; \"1A 2A 3A, then run round 5\"",
       "finding": "R5 cross:X5-01",
       "replaced": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. In balance, the gate opens when a piece is ready and closes when you need to rest. You give out no faster than you refill."
+    },
+    {
+      "field": "carry, carry_yin, function, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "10 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

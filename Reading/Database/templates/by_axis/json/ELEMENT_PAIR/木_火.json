@@ -17,14 +17,14 @@
     "mechanism": {
       "classic": "木性溫暖，火伏其中",
       "base": "Fire sleeps inside wood, the old texts say, and the warmth sits in the grain long before any spark finds it. Dry branches ask to be lit. When the flame takes, the tree gives back in one bright hour what it spent whole seasons building. That is the bargain between them. Growth becomes light and timber becomes warmth, a thing grown quietly in the dark of the trunk and shown to everyone at once.",
-      "catalyst_turn": "With too little Fire, the wood piles up unlit, growth stacked with no flame to turn it into light. What you make stays inside the trunk. Show one rough thing before it feels finished.",
-      "friction_turn": "With too much Fire, the flame draws on green wood, taking sap the tree needs for growing. Everything said costs something unbuilt. Take one quiet evening in for every loud thing out."
+      "catalyst_turn": "With too little Fire, you pile up wood and leave it unlit. You grow plenty and what you make stays inside you. Show one rough thing before it feels finished.",
+      "friction_turn": "With too much Fire, you burn green wood, spending sap you need for growing. What you say costs you something unbuilt. Take one quiet evening in for every loud thing out."
     },
     "function": {
       "primary": "expression",
-      "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. As a catalyst, the light runs short. Your warmth and wit show in the moment and then fade, and little of it lasts once the evening is over.",
-      "definition_friction": "Your Expression is the gate where inner work becomes outer fact. Lit by Fire, it runs warm, so nothing you feel waits. As a friction, the gate never shuts, because everything in you wants out at once. You spend yourself on each moment and keep little for the work ahead.",
-      "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. In balance, the flame stays bright without burning out. Your warmth and wit reach people at the moment they count.",
+      "definition_catalyst": "Your Expression is how what is inside you gets out. Fire lights it, and what you do can be seen. Fire is good for your chart, but you have only a little of it. Your warmth and wit show in the moment and then fade, and little of it lasts once the evening is over.",
+      "definition_friction": "Your Expression is how what is inside you gets out. With Fire behind it, it runs warm, so you say what you feel as you feel it. Right now it runs too freely, because so much in you wants out at once. You pour yourself into each moment and keep little back for the work ahead.",
+      "definition_balanced": "Your Expression is how what is inside you gets out. Fire lights it, and what you do can be seen. Your Fire is steady here, and you stay bright without burning out. Your warmth and wit reach people at the moment they count.",
       "advise_catalyst": "Your light runs short, and little of what you make lasts past the moment. Let the rough version out. Play an unfinished song to one friend. Post the drawing with the mistake left in. Bring one thing you made to the next gathering of friends.",
       "advise_friction": "Seek Water, the Mind energy. Water is rain on the roots, cool and patient, and it turns the flame down low until the wood grows back. Let it feed the wood that Fire burns. You give out faster than you take in. Listen to one album from start to finish. Wait three days before you share your next idea.",
       "advise_balanced": "Your light reaches people when it counts, and it stays bright while you keep letting work out. Play an unfinished song to one friend. Bring one thing you made to the next gathering of friends."
@@ -44,16 +44,16 @@
         "remedy": "Use it. Say the thing, show the work, let it be seen."
       },
       "missing": {
-        "clause": "No flame in the wood at all, growth with nowhere to show and no warmth given off.",
-        "remedy": "Borrow a flame, one listener and one thing shown."
+        "clause": "There is no flame in your wood, so your growth has nowhere to show and gives no warmth.",
+        "remedy": "Borrow a flame. Find one listener and show one thing."
       },
       "spared": {
-        "clause": "Nothing burns the wood, and a thin trunk keeps all its sap for itself.",
+        "clause": "No fire burns the wood, and a thin trunk keeps all its sap for itself.",
         "remedy": "Leave it unlit. Grow first, show later."
       },
       "thin": {
-        "clause": "A small flame on thin wood, enough to warm the house and too small to eat the tree.",
-        "remedy": "Keep it small. One thing out for every two in."
+        "clause": "Your small flame on thin wood warms the house and is too small to eat the tree.",
+        "remedy": "Keep it small, one thing out for every two in."
       },
       "excess": {
         "clause": "The fire outgrows the wood that feeds it, and the whole tree burns away as light.",
@@ -62,12 +62,12 @@
     },
     "carry_yin": {
       "friction": {
-        "clause": "The burning outruns the growing: everything lit the moment it grows, no tendril left on the wall."
+        "clause": "You burn faster than you grow, lighting each new shoot the moment it appears."
       }
     },
     "mechanism_yin": {
       "base": "Wood is warm by nature, the classics say, and fire sleeps inside it: strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.",
-      "friction_turn": "Run heavy, the burning outruns the growing: everything lit the moment it grows, no tendril left on the wall. The flame eats its own hedge. Bank the fire and let some growth stand."
+      "friction_turn": "When Fire runs heavy, you burn faster than you grow, lighting each new shoot the moment it appears. You end up using yourself as fuel. Bank the fire and let some growth stand."
     },
     "head": "Fire is fed by {the archetype}",
     "head_yin": "Fire catches from {the archetype}",
@@ -88,7 +88,21 @@
       "mind": "You discover what you think by saying it while it burns."
     },
     "retired_v3_definition_catalyst": "Fire is your Expression, and as a catalyst, it is where what you have built becomes visible: presenting, hosting, putting your name on the work. Visibility feeds you more than you expect.\n\nWarm in front of people, warmer after. The demo day, the dinner table, the post that finally goes up: each one returns more energy than it cost, and the weeks you hid your work were the weeks it got heavy.\n\nLight is part of how work finishes. Show one finished thing a week, publicly and on purpose. Say yes to the toast, the talk, the intro. When something stalls, share it half-done and let being seen restart it.",
-    "retired_v3_definition_friction": "Fire is your Expression, and as a friction, it is visibility outrunning capacity: announcing early, performing energy you do not have, saying yes on stage and paying for it offstage.\n\nCharismatic, obliging, quietly overdrawn. The launch is announced before the build, the calendar fills with appearances, and the gap between the public energy and the private reserve gets covered with performance nobody can bill.\n\nAn audience is a loan against tomorrow. Borrow less: pull the launch dates back by half, decline one appearance a month, and let the next thing be seen only when it is done. Practice being unimpressive in safe company."
+    "retired_v3_definition_friction": "Fire is your Expression, and as a friction, it is visibility outrunning capacity: announcing early, performing energy you do not have, saying yes on stage and paying for it offstage.\n\nCharismatic, obliging, quietly overdrawn. The launch is announced before the build, the calendar fills with appearances, and the gap between the public energy and the private reserve gets covered with performance nobody can bill.\n\nAn audience is a loan against tomorrow. Borrow less: pull the launch dates back by half, decline one appearance a month, and let the next thing be seen only when it is done. Practice being unimpressive in safe company.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Fire, the wood piles up unlit, growth stacked with no flame to turn it into light. What you make stays inside the trunk. Show one rough thing before it feels finished.",
+      "mechanism.friction_turn": "With too much Fire, the flame draws on green wood, taking sap the tree needs for growing. Everything said costs something unbuilt. Take one quiet evening in for every loud thing out.",
+      "function.definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. As a catalyst, the light runs short. Your warmth and wit show in the moment and then fade, and little of it lasts once the evening is over.",
+      "function.definition_friction": "Your Expression is the gate where inner work becomes outer fact. Lit by Fire, it runs warm, so nothing you feel waits. As a friction, the gate never shuts, because everything in you wants out at once. You spend yourself on each moment and keep little for the work ahead.",
+      "function.definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. In balance, the flame stays bright without burning out. Your warmth and wit reach people at the moment they count.",
+      "carry.missing.clause": "No flame in the wood at all, growth with nowhere to show and no warmth given off.",
+      "carry.missing.remedy": "Borrow a flame, one listener and one thing shown.",
+      "carry.spared.clause": "Nothing burns the wood, and a thin trunk keeps all its sap for itself.",
+      "carry.thin.clause": "A small flame on thin wood, enough to warm the house and too small to eat the tree.",
+      "carry.thin.remedy": "Keep it small. One thing out for every two in.",
+      "carry_yin.friction.clause": "The burning outruns the growing: everything lit the moment it grows, no tendril left on the wall.",
+      "mechanism_yin.friction_turn": "Run heavy, the burning outruns the growing: everything lit the moment it grows, no tendril left on the wall. The flame eats its own hedge. Bank the fire and let some growth stand."
+    }
   },
   "$provenance": [
     {
@@ -394,6 +408,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1, A3 excluded; \"1A 2A 3A, then run round 5\"",
       "finding": "R5 cross:X5-01",
       "replaced": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. In balance, what you make and what you show keep the same pace. Your warmth and wit reach people at the moment they count."
+    },
+    {
+      "field": "carry, carry_yin, function, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "12 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

@@ -11,7 +11,20 @@
   "candidates": {
     "relation_noun": "Voice",
     "shadow_noun": "Echo",
-    "family_line": "What you put out — your expression, talent, and voice.",
+    "family_line": "This is what you put out. It is your expression, your talent and your voice.",
     "family_key": "output"
-  }
+  },
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "family_line": "What you put out — your expression, talent, and voice."
+    }
+  },
+  "$provenance": [
+    {
+      "field": "family_line",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "1 line(s), see __ore.retired_2026-11-29_humanized"
+    }
+  ]
 }

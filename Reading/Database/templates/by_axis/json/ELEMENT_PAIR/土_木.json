@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "專勝散，故木勝土",
       "base": "Wood takes hold of earth by going into it. The old texts say the concentrated wins over the scattered, and a root is exactly that, one living line driven through loose ground until the ground stops sliding. The hillside loses nothing to the tree. It gains a shape, a grip, a reason to stay where it is. Soil left to itself spreads and settles flat, and a forest teaches it to stand.",
-      "catalyst_turn": "With too little Wood, nothing grows through the ground to hold it, and soil without roots spreads wherever it is pushed. Take on one demand with a date on it.",
-      "friction_turn": "With too much Wood, the roots draw more than the ground can feed, and the slope gives way under the trees it carries. Turn down the next demand and rest a week."
+      "catalyst_turn": "With too little Wood, you have few outside demands holding you in place, and like soil without roots you shift wherever you are pushed. Take on one demand with a date on it.",
+      "friction_turn": "With too much Wood, the demands on you take more than you have to give, and you start to give way under them. Turn down the next demand and rest a week."
     },
     "function": {
       "primary": "order",
@@ -32,11 +32,11 @@
     "cta_verdict": "You make the rules you live by part of yourself, so over the years you value your standing as much as your work.",
     "carry": {
       "catalyst": {
-        "clause": "nothing grows through the ground to hold it",
+        "clause": "you have few outside demands holding you in place",
         "remedy": "Take on one demand with a date on it."
       },
       "friction": {
-        "clause": "the roots draw more than the ground can feed",
+        "clause": "the demands on you take more than you have to give",
         "remedy": "Turn down the next demand and rest a week."
       },
       "wide": {
@@ -44,7 +44,7 @@
         "remedy": "Use it. Say yes to the demand you have been avoiding."
       },
       "missing": {
-        "clause": "Open hillside, not a tree on it, and the soil shifts under every plan you set down.",
+        "clause": "You are an open hillside with no trees, and the soil shifts under every plan you set down.",
         "remedy": "Join one thing that keeps its own hours."
       },
       "spared": {
@@ -52,8 +52,8 @@
         "remedy": "Leave it empty. Set your own pace."
       },
       "thin": {
-        "clause": "A few roots in the ground, enough to grip and not enough to split it.",
-        "remedy": "Keep it small. One rule you chose, no more."
+        "clause": "A few roots hold your ground, enough to grip and not enough to split it.",
+        "remedy": "Keep it small, with one rule you chose and no more."
       },
       "excess": {
         "clause": "Wood has outgrown the ground that feeds it, and the whole hillside slides.",
@@ -80,7 +80,16 @@
       "action": "A living deadline moves you: you work hardest when something planted depends on it."
     },
     "retired_v3_definition_catalyst": "Wood is your Order, and as a catalyst, it is living obligation that keeps you growing: family, teams, mentees, commitments that grow back each season and ask you to grow with them. Care is your discipline.\n\nThe garden, the godchild, the junior you did not have to take on: what depends on you organizes you, and the years shaped by a growing responsibility have been your best years so far.\n\nSome people are structured by rules. You are structured by what you tend. Take on one responsibility that develops over years and let its calendar anchor yours. Show up on its schedule especially when you do not feel like it.",
-    "retired_v3_definition_friction": "Wood is your Order, and as a friction, it is obligations multiplying past your ground: everyone rooted in you, nothing rooted for you, care extracted faster than it regrows.\n\nGodparent to everyone, patient of no one. Four groups depend on your steadiness, the calendar is other people’s growth, and the requests keep arriving because you have never once let a season lapse.\n\nCare that never rests its fields goes barren. List who actually needs you this season and hand one standing duty back, kindly and completely. Say a full yes to fewer things. Plant something that feeds you and give it the best hour."
+    "retired_v3_definition_friction": "Wood is your Order, and as a friction, it is obligations multiplying past your ground: everyone rooted in you, nothing rooted for you, care extracted faster than it regrows.\n\nGodparent to everyone, patient of no one. Four groups depend on your steadiness, the calendar is other people’s growth, and the requests keep arriving because you have never once let a season lapse.\n\nCare that never rests its fields goes barren. List who actually needs you this season and hand one standing duty back, kindly and completely. Say a full yes to fewer things. Plant something that feeds you and give it the best hour.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Wood, nothing grows through the ground to hold it, and soil without roots spreads wherever it is pushed. Take on one demand with a date on it.",
+      "mechanism.friction_turn": "With too much Wood, the roots draw more than the ground can feed, and the slope gives way under the trees it carries. Turn down the next demand and rest a week.",
+      "carry.catalyst.clause": "nothing grows through the ground to hold it",
+      "carry.friction.clause": "the roots draw more than the ground can feed",
+      "carry.missing.clause": "Open hillside, not a tree on it, and the soil shifts under every plan you set down.",
+      "carry.thin.clause": "A few roots in the ground, enough to grip and not enough to split it.",
+      "carry.thin.remedy": "Keep it small. One rule you chose, no more."
+    }
   },
   "$provenance": [
     {
@@ -370,6 +379,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 wood:W4-T12",
       "replaced": "Your Order is the rules you answer to and the rank you hold by them. Wood makes it grow, a standard rising with you. In balance, what is asked of you fits the life you are building. You meet each new demand at a steady pace."
+    },
+    {
+      "field": "carry, mechanism",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "7 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

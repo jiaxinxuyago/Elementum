@@ -23,9 +23,9 @@
 | `trigger_gods[1].0` | 偏印 |
 | `trigger_gods[1].1` | 正印 |
 | `target_domains` | Career · Growth · Mind |
-| `line` | Pressure and shelter feed each other in your chart: hard chapters keep converting into wisdom and rank. What tests you also promotes you, and the pattern strengthens with age. |
-| `reading` | A stronger current runs underneath: hardship keeps converting into wisdom and rank for you. Each heavy chapter has left you promoted, certified, or deeper, usually all three, and the pattern strengthens with age. Trust weight to be a ladder. Just rest between climbs, because the converter needs cooling. |
-| `fused_line` | In you the two sit at one gate, and you rarely meet a pressure without learning from it. |
+| `line` | Pressure and protection feed each other in your chart. Your hard chapters keep making you wiser and more senior. What tests you also promotes you, and this grows stronger as you age. |
+| `reading` | Hardship keeps turning into wisdom and rank for you, and that pull is strong. You have come out of each heavy chapter promoted, qualified, or deeper as a person, and usually all three. It strengthens with age. Treat a heavy load as a ladder you are climbing. Rest between climbs, because turning strain into growth uses you up. |
+| `fused_line` | Pressure and learning are joined in you, so you rarely meet a strain without learning from it. |
 | `domain_lines.Career` | Underneath, you come out of every hard stretch at work more senior than you went in, and the pattern grows stronger with age. |
 | `domain_lines.Growth` | Underneath, you answer the years that weigh on you with study and the people who steady you, ending every heavy stretch more sure of who you are. |
 | `domain_lines.Mind` | Underneath, you turn pressure into understanding, and the hardest years of your life are the ones that taught you how to think. |

@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Rivalry": "Rivalry is your whetstone: you improve fastest with a named competitor in view. Choose rivals worth becoming, because you will absorb their shape. And retire each rivalry the day it stops sharpening and starts nicking.",
-      "Shared stakes": "You bet alongside people easily: ventures, splits, loans between friends. Metal keeps clean edges, so keep clean papers. The partnerships that survive you are the ones with terms as sharp as the trust.",
-      "Boldness": "Your nerve is surgical: boldest when the cut is clear. Practice sizing the wager to the blade. Full force is for openings that deserve it, not for every glinting chance."
+      "Rivalry": "You sharpen yourself on a rival, and you improve fastest with a named competitor in view. Pick rivals worth becoming, because you take on their shape. End each rivalry the day it stops sharpening you and starts to chip you.",
+      "Shared stakes": "You put money in alongside people easily, in ventures, splits, and loans between friends. You like clean edges, so keep clean paperwork. Your partnerships last when you make the terms as clear-cut as the trust.",
+      "Boldness": "Your nerve is a surgeon’s, and you are boldest when the cut is clear. Practice matching the size of the bet to the opening. Use full force on a chance that deserves it, not on each one that glints."
     },
     "k2_card": {
       "face": null,
@@ -939,6 +939,19 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR and only a few MINOR; the round-3 Minor fixes under the standing rulings (A3 and settled items excluded)",
       "finding": "R3 metal:MT3-08",
       "replaced": "For you, competing with a friend is taking them seriously. You raise the stakes out of wanting someone worth beating more than someone easy to keep. Your friends rarely get a game with you that is only a game."
+    },
+    {
+      "field": "k2_domain_readings",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_domain_readings.Rivalry": "Rivalry is your whetstone: you improve fastest with a named competitor in view. Choose rivals worth becoming, because you will absorb their shape. And retire each rivalry the day it stops sharpening and starts nicking.",
+      "k2_domain_readings.Shared stakes": "You bet alongside people easily: ventures, splits, loans between friends. Metal keeps clean edges, so keep clean papers. The partnerships that survive you are the ones with terms as sharp as the trust.",
+      "k2_domain_readings.Boldness": "Your nerve is surgical: boldest when the cut is clear. Practice sizing the wager to the blade. Full force is for openings that deserve it, not for every glinting chance."
+    }
+  }
 }

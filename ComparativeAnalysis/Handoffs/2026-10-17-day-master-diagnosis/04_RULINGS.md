@@ -455,3 +455,9 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 - **CC5:** `STEM.who`, `tpl_presence_frames`, `tpl_pattern_conclusion` and the PLANNED register rows are retired.
 - **CC6:** the unread 94% of the legacy card file is retired from the unruled inventory (REA_16). The Self-Report's element introduction and archetype label go into the language pass.
 
+**Ruled 2026-11-29 · HS1 A, HS2 A, HS3 A · the humanized-language pass on the Day Master section** (sample https://claude.ai/artifact/NzvE6GRKXx7pBw7EqFBpkZ; checklist `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST.md`).
+- **HS1 A, batched:** 495 lines rewritten through the station (old text in each file's `__ore.retired_2026-11-29_humanized`): `ELEMENT_GOD.k2_functional` 47 of 50, `.k2_domain_readings` 149 of 150, `ELEMENT_PAIR.mechanism` turns and `carry` lines 236 of 461 (the rest already read plainly), `TG_PATTERN` 27, the "gate" lines in `fn_reading` and `function` 26, and ten definitions (`DEFLINE` ×5, `FAMILY_LINE` ×5). Working files: `humanized-language/day-master/batch/`.
+- **Left out on purpose:** `k2_overview` ×50 (no screen reads it); `mechanism.base` (third person by the owner's ruling of 2026-09-02, treated like HS2).
+- **HS2 A:** the 50 nature stories and the ten "The sign" paragraphs stay.
+- **HS3 A:** the ten `STEM.yourNature_desc` paragraphs are drafted (`batch/g7_your_nature.out.json`) and go to the owner before they ship.
+

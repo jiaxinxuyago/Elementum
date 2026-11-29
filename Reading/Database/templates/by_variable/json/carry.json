@@ -17,11 +17,11 @@
             "remedy": "Give one thing a hard deadline and finish it."
           },
           "unrooted": {
-            "clause": "Wood with no root under it, a trunk on borrowed ground, upright only while the weather holds.",
+            "clause": "Your Wood has no root under it, so you stay upright only while the weather holds.",
             "remedy": "Borrow roots. Keep one routine and one early bedtime."
           },
           "excess": {
-            "clause": "So much Wood that nothing bends it, and only a fire would ever soften the stubborn grain.",
+            "clause": "You have so much Wood that little bends you, and only a fire softens the stubborn grain.",
             "remedy": "Set it alight. Make one thing and give it away."
           },
           "thin": {
@@ -48,16 +48,16 @@
             "remedy": "Use it. Say the thing, show the work, let it be seen."
           },
           "missing": {
-            "clause": "No flame in the wood at all, growth with nowhere to show and no warmth given off.",
-            "remedy": "Borrow a flame, one listener and one thing shown."
+            "clause": "There is no flame in your wood, so your growth has nowhere to show and gives no warmth.",
+            "remedy": "Borrow a flame. Find one listener and show one thing."
           },
           "spared": {
-            "clause": "Nothing burns the wood, and a thin trunk keeps all its sap for itself.",
+            "clause": "No fire burns the wood, and a thin trunk keeps all its sap for itself.",
             "remedy": "Leave it unlit. Grow first, show later."
           },
           "thin": {
-            "clause": "A small flame on thin wood, enough to warm the house and too small to eat the tree.",
-            "remedy": "Keep it small. One thing out for every two in."
+            "clause": "Your small flame on thin wood warms the house and is too small to eat the tree.",
+            "remedy": "Keep it small, one thing out for every two in."
           },
           "excess": {
             "clause": "The fire outgrows the wood that feeds it, and the whole tree burns away as light.",
@@ -71,11 +71,11 @@
         "canonical_name": "Wood core × Earth — the Drive",
         "value": {
           "catalyst": {
-            "clause": "The roots have nothing to grip: all growth and no ground to claim.",
+            "clause": "Your roots have no ground to grip, so you grow without claiming anything.",
             "remedy": "Pick one thing worth owning and get it."
           },
           "friction": {
-            "clause": "The ground outweighs the roots: more to hold than one trunk carries.",
+            "clause": "You hold more ground than one trunk is built to carry.",
             "remedy": "Rest before you take on more ground."
           },
           "wide": {
@@ -83,19 +83,19 @@
             "remedy": "Use it. Claim one plot and work it to the end."
           },
           "missing": {
-            "clause": "No ground for the roots to take: growth that lands nowhere and claims nothing.",
-            "remedy": "Borrow ground: a budget, a lease, one thing paid off."
+            "clause": "Your roots find no ground to take, so your growth lands nowhere and claims little.",
+            "remedy": "Borrow ground with a budget, a lease or one thing paid off."
           },
           "spared": {
-            "clause": "No Earth weighing on the roots, and the trunk stands straighter for it.",
-            "remedy": "Keep it that way: own little, carry less."
+            "clause": "No Earth weighs on your roots, and the trunk stands straighter for it.",
+            "remedy": "Keep it that way by owning little and carrying less."
           },
           "thin": {
-            "clause": "A little ground on the roots, light enough to hold without bending.",
-            "remedy": "Keep the load this size. Add nothing to it."
+            "clause": "A little ground sits on your roots, light enough to hold without bending.",
+            "remedy": "Keep the load this size and add no more to it."
           },
           "excess": {
-            "clause": "Earth piled past what roots can hold: the soil wins, and the trunk snaps under the weight.",
+            "clause": "You have piled on more Earth than your roots hold, and the trunk snaps under the weight.",
             "remedy": "Set most of it down. Sleep, then lift one thing."
           }
         }
@@ -106,11 +106,11 @@
         "canonical_name": "Wood core × Metal — the Duty",
         "value": {
           "catalyst": {
-            "clause": "the tree grows every way at once and nothing prunes it into a shape",
+            "clause": "you grow every way at once and no one prunes you into shape",
             "remedy": "Take on one rule you did not write and keep it."
           },
           "friction": {
-            "clause": "the knife outruns the tree and every new shoot meets the edge",
+            "clause": "you get cut back as fast as you grow",
             "remedy": "Let one thing grow a season before anyone judges it."
           },
           "wide": {
@@ -118,19 +118,19 @@
             "remedy": "Use it. Finish one thing to the line this month."
           },
           "missing": {
-            "clause": "No knife near the tree, so growth goes wherever it likes and nothing gets finished.",
+            "clause": "No knife comes near your tree, so you grow wherever you like and finish little.",
             "remedy": "Borrow a rule, a deadline or someone above you."
           },
           "spared": {
-            "clause": "No knife at the tree, and the tree is better for it, free to take its own shape.",
+            "clause": "No knife touches your tree, and it is better for it, free to take its own shape.",
             "remedy": "Keep it so. Set your own rules and keep them."
           },
           "thin": {
-            "clause": "A small knife at a big tree, enough to shape it and never enough to cut it back.",
+            "clause": "A small knife works on a big tree, shaping it without cutting it back.",
             "remedy": "Keep it small. One rule, kept, is plenty."
           },
           "excess": {
-            "clause": "Too much knife at a young tree, and the trunk is cut through before it can stand.",
+            "clause": "You are a young tree under too much knife, cut through before you are able to stand.",
             "remedy": "Put the knife down. Rest, read, let the trunk regrow."
           }
         }
@@ -141,11 +141,11 @@
         "canonical_name": "Wood core × Water — the Root",
         "value": {
           "catalyst": {
-            "clause": "the forest grows on thin rain, every new leaf paid from the trunk's own store",
+            "clause": "you grow on thin rain and pay for every new leaf from your own store",
             "remedy": "Learn the whole thing before you take a step."
           },
           "friction": {
-            "clause": "the ground goes soft under the tree and the roots drink past the point of growing",
+            "clause": "your ground goes soft and you keep taking in long after it stops helping you grow",
             "remedy": "Set one plan on firm ground and build it."
           },
           "wide": {
@@ -154,19 +154,19 @@
           },
           "missing": {
             "clause": "No rain reaches the roots, so the tree grows on whatever the air gives it.",
-            "remedy": "Borrow rain. A teacher, a library card, one quiet hour."
+            "remedy": "Borrow rain from a teacher, a library card or one quiet hour."
           },
           "spared": {
             "clause": "No rain falls on this tree, and it stands drier and steadier for it.",
             "remedy": "Leave it dry. Act on what you already know."
           },
           "thin": {
-            "clause": "A little rain and no more, enough to keep the leaves from curling.",
-            "remedy": "Keep it small. One read, one decision."
+            "clause": "You get a little rain and no more, enough to keep the leaves from curling.",
+            "remedy": "Keep it small, with one read and then one decision."
           },
           "excess": {
-            "clause": "Too much water lifts the tree off its ground, fed past rooting, drifting where the current goes.",
-            "remedy": "Drain it. Less thinking, one thing built."
+            "clause": "Too much Water lifts you off your ground, and you drift where the current goes.",
+            "remedy": "Drain it. Think less and build one thing."
           }
         }
       },
@@ -176,7 +176,7 @@
         "canonical_name": "Fire core × Wood — the Root",
         "value": {
           "catalyst": {
-            "clause": "The fire has nothing long to feed on, a bright start that drops to embers.",
+            "clause": "Your fire has no slow fuel to feed on, so you start bright and drop to embers.",
             "remedy": "Keep one slow book going beside the fast ones."
           },
           "friction": {
@@ -184,23 +184,23 @@
             "remedy": "Finish one small thing before you read another word."
           },
           "wide": {
-            "clause": "Wood is one thing you never run short of, the fuel laid ready for your fire.",
+            "clause": "Wood is one thing you have in good supply, the fuel laid ready for your fire.",
             "remedy": "Light something with it this week."
           },
           "missing": {
-            "clause": "Nothing dry to put on the fire, so it lives on quick scraps and goes out early.",
+            "clause": "You have no dry wood for the fire, so it lives on quick scraps and goes out early.",
             "remedy": "Ask someone older for the long version once a week."
           },
           "spared": {
-            "clause": "No Wood to pile on, and the fire is brighter for the open air.",
+            "clause": "You have no Wood to pile on, and the fire is brighter for the open air.",
             "remedy": "Act on what you already know."
           },
           "thin": {
-            "clause": "A little Wood in the fire, enough to catch and not enough to smother it.",
-            "remedy": "Keep it small. One book at a time."
+            "clause": "A little Wood feeds the fire, enough to catch and not enough to smother it.",
+            "remedy": "Keep it small, one book at a time."
           },
           "excess": {
-            "clause": "Wood piled past use and the fire blazes past its task, all flare and no lasting warmth.",
+            "clause": "With Wood piled past use, your fire blazes past its task, a flare with no lasting warmth.",
             "remedy": "Take in less. Put one idea to work."
           }
         }
@@ -211,23 +211,23 @@
         "canonical_name": "Fire core × Fire — the Core",
         "value": {
           "catalyst": {
-            "clause": "the flame runs on its own fuel with no second light to borrow warmth from",
+            "clause": "you run on your own fuel with no second light to borrow warmth from",
             "remedy": "Rest beside someone else's fire once a week."
           },
           "friction": {
-            "clause": "the blaze outgrows its hearth and every light nearby reads as a rival for the same air",
+            "clause": "you outgrow your hearth and treat every bright person nearby as a rival for the same air",
             "remedy": "Finish one thing before lighting the next."
           },
           "unrooted": {
-            "clause": "No fire of your own under the day: warmth borrowed from whoever stands nearest.",
-            "remedy": "Build one small hearth: a habit that is only yours."
+            "clause": "You have no fire of your own, and you borrow warmth from whoever stands nearest.",
+            "remedy": "Build one small hearth, a habit that is only yours."
           },
           "excess": {
-            "clause": "Fire past its task: a blaze that needs ground under it before it has anything left to warm.",
-            "remedy": "Give it earth: one slow and solid job, finished."
+            "clause": "Your Fire burns past its task and needs ground under it to have anything left to warm.",
+            "remedy": "Give it earth. Finish one slow and solid job."
           },
           "thin": {
-            "clause": "Fire kept low, and rightly: a small flame that lights the day without eating it.",
+            "clause": "Your Fire is kept low, and rightly, a small flame that lights the day without eating it.",
             "remedy": "Keep it small. Feed it only what it asks."
           }
         }
@@ -243,26 +243,26 @@
           },
           "friction": {
             "clause": "The ground piles up and dims the fire.",
-            "remedy": "Make nothing for a week and take something in."
+            "remedy": "Stop making for a week and take something in."
           },
           "wide": {
-            "clause": "You have plenty of Earth, the ground your fire was always meant to warm.",
+            "clause": "You have plenty of Earth, the ground your fire was meant to warm.",
             "remedy": "Build on it. Finish something that outlasts the week."
           },
           "missing": {
-            "clause": "The fire finds nothing to warm into shape, so what you feel stays feeling.",
+            "clause": "Your fire finds no material to warm into shape, so what you feel stays feeling.",
             "remedy": "Take Earth on loan. Make one plain thing and hand it over."
           },
           "spared": {
-            "clause": "No Earth drawing on the fire, so the light keeps its warmth for itself.",
+            "clause": "No Earth draws on the fire, so the light keeps its warmth for itself.",
             "remedy": "Leave it. Spend your warmth where it feeds you."
           },
           "thin": {
-            "clause": "Only a little Earth on the fire, enough to make something without dimming the light.",
-            "remedy": "Keep it small. One made thing at a time."
+            "clause": "Only a little Earth sits on the fire, enough to make something without dimming the light.",
+            "remedy": "Keep it small, one made thing at a time."
           },
           "excess": {
-            "clause": "So much Earth that the fire can hardly be seen, a light buried under what it made.",
+            "clause": "So much Earth covers your fire that the light is buried under what it made.",
             "remedy": "Clear the ash. Make less and rest more."
           }
         }
@@ -273,11 +273,11 @@
         "canonical_name": "Fire core × Metal — the Drive",
         "value": {
           "catalyst": {
-            "clause": "the fire has nothing hard to work: heat spent on open air, light with no iron under it",
+            "clause": "your Fire has no solid material to work on",
             "remedy": "Pick one solid thing and finish it this month."
           },
           "friction": {
-            "clause": "the ore crowds the forge: more iron than the fire can soften, and the flame goes dim",
+            "clause": "you have more iron in the forge than your Fire softens, and the flame goes dim",
             "remedy": "Set most of it aside and feed the fire first."
           },
           "wide": {
@@ -285,19 +285,19 @@
             "remedy": "Work it. Shape one real thing at a time."
           },
           "missing": {
-            "clause": "No Metal in reach of the fire: light burning on the air, nothing hard to shape or keep.",
-            "remedy": "Borrow iron: one order to fill, one thing handed over finished."
+            "clause": "No Metal is within reach, so you burn on open air and have no solid work to shape.",
+            "remedy": "Borrow iron. Fill one order and hand one thing over finished."
           },
           "spared": {
             "clause": "No Metal to drain the fire, and the warmth stays with the one who carries it.",
             "remedy": "Leave it. Keep the fire fed before taking on more."
           },
           "thin": {
-            "clause": "Only a little Metal, one small piece of iron that the fire softens without going out.",
+            "clause": "You have only a little Metal, one small piece of iron the fire softens without going out.",
             "remedy": "Keep it small. Finish what is in hand first."
           },
           "excess": {
-            "clause": "Too much metal puts the fire out: more to shape than the heat can ever soften.",
+            "clause": "Too much metal puts the fire out, because you have more to shape than your heat softens.",
             "remedy": "Put most of it down. Fuel the fire before the work."
           }
         }
@@ -308,31 +308,31 @@
         "canonical_name": "Fire core × Water — the Duty",
         "value": {
           "catalyst": {
-            "clause": "the blaze meets nothing that can stop it",
+            "clause": "you meet no limit that stops you",
             "remedy": "Take on one deadline someone else sets."
           },
           "friction": {
             "clause": "the rain keeps falling on a small flame",
-            "remedy": "Keep one evening a week with nothing due."
+            "remedy": "Keep one evening a week free of deadlines."
           },
           "wide": {
             "clause": "There is no shortage of Water in you, the rain that keeps the blaze its right size.",
             "remedy": "Use it. Take the deadline and meet it."
           },
           "missing": {
-            "clause": "No rain anywhere near the blaze: nothing outside you says when enough is enough.",
-            "remedy": "Borrow rules: one person above you, one date you did not pick."
+            "clause": "No rain falls near your blaze, so no one outside you says when enough is enough.",
+            "remedy": "Borrow rules from someone senior and a date you did not pick."
           },
           "spared": {
-            "clause": "No rain falls on this low flame, and better so: nothing is pressing the light out.",
-            "remedy": "Nothing to ease here. Build the fire up first."
+            "clause": "No rain falls on this low flame, which is better, since no rule presses the light out.",
+            "remedy": "You have no pressure to ease here. Build the fire up first."
           },
           "thin": {
             "clause": "Only a little rain reaches this flame, and the light holds its heat under it.",
             "remedy": "Keep it small. Take rules as they come, one at a time."
           },
           "excess": {
-            "clause": "Water this deep puts a low fire out: so many rules answered that the light itself goes dark.",
+            "clause": "Water this deep puts a low fire out. You answer so many rules that your light goes dark.",
             "remedy": "Answer fewer demands. Add fuel before the next one."
           }
         }
@@ -343,11 +343,11 @@
         "canonical_name": "Earth core × Wood — the Duty",
         "value": {
           "catalyst": {
-            "clause": "nothing grows through the ground to hold it",
+            "clause": "you have few outside demands holding you in place",
             "remedy": "Take on one demand with a date on it."
           },
           "friction": {
-            "clause": "the roots draw more than the ground can feed",
+            "clause": "the demands on you take more than you have to give",
             "remedy": "Turn down the next demand and rest a week."
           },
           "wide": {
@@ -355,7 +355,7 @@
             "remedy": "Use it. Say yes to the demand you have been avoiding."
           },
           "missing": {
-            "clause": "Open hillside, not a tree on it, and the soil shifts under every plan you set down.",
+            "clause": "You are an open hillside with no trees, and the soil shifts under every plan you set down.",
             "remedy": "Join one thing that keeps its own hours."
           },
           "spared": {
@@ -363,8 +363,8 @@
             "remedy": "Leave it empty. Set your own pace."
           },
           "thin": {
-            "clause": "A few roots in the ground, enough to grip and not enough to split it.",
-            "remedy": "Keep it small. One rule you chose, no more."
+            "clause": "A few roots hold your ground, enough to grip and not enough to split it.",
+            "remedy": "Keep it small, with one rule you chose and no more."
           },
           "excess": {
             "clause": "Wood has outgrown the ground that feeds it, and the whole hillside slides.",
@@ -390,7 +390,7 @@
             "remedy": "Use it. Start what you keep studying."
           },
           "missing": {
-            "clause": "Without fire there is no ash, and this ground has nothing new to grow from.",
+            "clause": "Without fire there is no ash, and your ground has little that is new to grow from.",
             "remedy": "Stay close to people who love what they learn."
           },
           "spared": {
@@ -417,20 +417,20 @@
             "remedy": "Sleep and eat before you decide anything."
           },
           "friction": {
-            "clause": "the ground packs down on itself until nothing moves across it and nothing new comes up",
+            "clause": "you settle so firmly that you stop moving and stop taking in anything new",
             "remedy": "Say yes to one deadline you did not set."
           },
           "unrooted": {
-            "clause": "No Earth of your own under the whole structure, so every stand you take is on borrowed footing.",
+            "clause": "You have no Earth of your own under you, so every stand you take is on borrowed footing.",
             "remedy": "Make your own footing from routine, the same bed and meals daily."
           },
           "excess": {
-            "clause": "Ground heaped on ground past any use, a mass only Metal can shape into something useful.",
+            "clause": "You carry more Earth than you have a use for, and only Metal shapes it into something useful.",
             "remedy": "Spend it through Metal. Finish one exact thing today."
           },
           "thin": {
-            "clause": "Earth kept small, a floor under you and never a wall around you.",
-            "remedy": "Keep it that size. Rest on it, nothing more."
+            "clause": "Your Earth is small, a floor under you and not a wall around you.",
+            "remedy": "Keep it that size, and use it only to rest on."
           }
         }
       },
@@ -452,7 +452,7 @@
             "remedy": "Use it. Make something and give it away."
           },
           "missing": {
-            "clause": "No ore comes out of this ground, so what you know stays known and never said.",
+            "clause": "No ore comes out of this ground, so what you know stays known and goes unsaid.",
             "remedy": "Borrow an ending. Set a date and hand over the rough draft."
           },
           "spared": {
@@ -460,11 +460,11 @@
             "remedy": "Leave it. Take things in before you put them out."
           },
           "thin": {
-            "clause": "A thin seam of ore, a small drain on ground that needs its weight.",
+            "clause": "You have a thin seam of ore, a small drain on ground that needs its weight.",
             "remedy": "Keep it small. Say less and settle more."
           },
           "excess": {
-            "clause": "More ore than the ground can grow, and the soil that made it turns into something else.",
+            "clause": "You mine more ore than your ground grows back, and the soil that made it becomes something else.",
             "remedy": "Dig less. Let the ground lie still and take in."
           }
         }
@@ -491,15 +491,15 @@
             "remedy": "Borrow the flow from a partner, a deadline, one small venture."
           },
           "spared": {
-            "clause": "There is no Water in you, and the ground never washes out from under you.",
+            "clause": "There is no Water in you, so your ground does not wash out from under you.",
             "remedy": "Leave it out. Keep to the ground you already have."
           },
           "thin": {
             "clause": "Water is a trickle in you, and the banks take it without strain.",
-            "remedy": "Keep it small. One open chance at a time."
+            "remedy": "Keep it small, one open chance at a time."
           },
           "excess": {
-            "clause": "Too much Water for the ground to bank, and what should water the field washes it away.",
+            "clause": "You have more Water than your banks hold, and what should water the field washes it away.",
             "remedy": "Bank it. Finish one thing before you start another."
           }
         }
@@ -510,11 +510,11 @@
         "canonical_name": "Metal core × Wood — the Drive",
         "value": {
           "catalyst": {
-            "clause": "The blade has nothing to work on: all that edge and no timber.",
-            "remedy": "Start one thing you can finish with your hands."
+            "clause": "You are a sharp blade with no timber to work on.",
+            "remedy": "Start one thing to finish with your own hands."
           },
           "friction": {
-            "clause": "The blade goes blunt before the timber is through: every log begun, none of them split.",
+            "clause": "You go blunt before the timber is through, with every log begun and none split.",
             "remedy": "Sleep before you start the next one."
           },
           "wide": {
@@ -522,20 +522,20 @@
             "remedy": "Use it. Pick one log and split it today."
           },
           "missing": {
-            "clause": "No timber for the blade at all: the edge stays clean and nothing gets made.",
-            "remedy": "Borrow timber: another person's project, one job you did not pick."
+            "clause": "You have no timber for the blade, so your edge stays clean and you make little.",
+            "remedy": "Borrow timber. Join a project or job you did not pick."
           },
           "spared": {
-            "clause": "No timber pulling at a thin edge: nothing drains what the core needs to keep.",
+            "clause": "No timber pulls at your thin edge, so you keep the strength you need for yourself.",
             "remedy": "Keep it that way. Rest the edge before you look for work."
           },
           "thin": {
-            "clause": "A little Wood suits a thin blade: small jobs, each finished before the next.",
+            "clause": "A little Wood suits a thin blade, and you finish each small job before the next.",
             "remedy": "Keep the jobs small and sleep between them."
           },
           "excess": {
-            "clause": "Wood this hard chips the blade: the more timber there is, the less edge survives the work.",
-            "remedy": "Eat, sleep, then one log at a time."
+            "clause": "Wood this hard chips the blade. The more timber you take on, the less edge survives the work.",
+            "remedy": "Eat and sleep, then take one log at a time."
           }
         }
       },
@@ -545,7 +545,7 @@
         "canonical_name": "Metal core × Fire — the Duty",
         "value": {
           "catalyst": {
-            "clause": "The steel never reaches the forge and stays hard, cold and unshaped.",
+            "clause": "The steel does not reach the forge and stays hard, cold and unshaped.",
             "remedy": "Take on one deadline you did not set."
           },
           "friction": {
@@ -553,24 +553,24 @@
             "remedy": "Sleep on the next demand before you answer it."
           },
           "wide": {
-            "clause": "Fire is one thing you never run short of, the forge the steel is shaped in.",
+            "clause": "Fire is one thing you do not run short of, the forge the steel is shaped in.",
             "remedy": "Use it. Take the job that has a judge."
           },
           "missing": {
-            "clause": "No forge anywhere near the steel, so nothing ever tests the edge or gives it a shape.",
-            "remedy": "Borrow heat. A coach, a deadline, someone allowed to say no."
+            "clause": "No forge is near your steel, so no one tests your edge or gives it a shape.",
+            "remedy": "Borrow heat from a coach, a deadline or someone who says no."
           },
           "spared": {
-            "clause": "No fire near the steel, and better so, since nothing presses a thin edge out of shape.",
+            "clause": "No fire is near the steel, which suits you, since no pressure bends a thin edge.",
             "remedy": "Leave it cold. Set your own standards for now."
           },
           "thin": {
-            "clause": "A small fire by the steel, enough to warm it and not enough to soften the edge.",
-            "remedy": "Keep it small. One standard at a time."
+            "clause": "A small fire burns by the steel, enough to warm it and not enough to soften the edge.",
+            "remedy": "Keep it small, one standard at a time."
           },
           "excess": {
-            "clause": "Too much fire for this much metal, so the edge melts before it takes a shape.",
-            "remedy": "Step back from the heat. Fewer judges, more sleep."
+            "clause": "You have too much fire for this much metal, so the edge melts before it takes a shape.",
+            "remedy": "Step back from the pressure. Ask fewer opinions and sleep more."
           }
         }
       },
@@ -580,11 +580,11 @@
         "canonical_name": "Metal core × Earth — the Root",
         "value": {
           "catalyst": {
-            "clause": "the edge stands on thin ground and every judgment is struck before it has settled",
+            "clause": "you stand on thin ground and make each judgment before it has settled",
             "remedy": "Let one hard question sit overnight and answer it tomorrow."
           },
           "friction": {
-            "clause": "the ore sits in the ground long after it is ready and no edge gets struck from it",
+            "clause": "you sit on your ideas long after they are ready, like ore left in the ground",
             "remedy": "Make one thing and let it leave the house."
           },
           "wide": {
@@ -592,7 +592,7 @@
             "remedy": "Use it. Settle one question you already know enough about."
           },
           "missing": {
-            "clause": "Nothing feeds the metal here, so each judgment comes out with no time in the ground behind it.",
+            "clause": "No Earth feeds your metal, so each judgment comes out with no slow thinking behind it.",
             "remedy": "Borrow it from someone older, one slow conversation at a time."
           },
           "spared": {
@@ -604,7 +604,7 @@
             "remedy": "Keep it that small. Study only what you will use."
           },
           "excess": {
-            "clause": "Earth piles past what the metal uses, so the edge stalls where it lies and nothing gets struck.",
+            "clause": "Earth piles past what the metal uses, so your edge stalls where it lies and you produce little.",
             "remedy": "Put one thing out this month, rough as it is."
           }
         }
@@ -619,16 +619,16 @@
             "remedy": "Sleep before you decide anything."
           },
           "friction": {
-            "clause": "The blade grinds on itself with nothing to cut.",
+            "clause": "The blade grinds on itself for lack of real work.",
             "remedy": "Hand the edge one real job this week."
           },
           "unrooted": {
-            "clause": "The self stands without roots: an edge with nothing under it, form held on will alone.",
+            "clause": "You stand without roots and hold your form on will alone.",
             "remedy": "Feed the self. Borrow ground and practice."
           },
           "excess": {
-            "clause": "Metal this heavy needs water to take the point off, or the edge cuts everything the same.",
-            "remedy": "Let it flow out: one thing said, one thing shipped."
+            "clause": "Metal this heavy needs water to take the point off, or your edge cuts whatever it meets.",
+            "remedy": "Let it flow out. Say one thing and ship one thing."
           },
           "thin": {
             "clause": "Metal is a small thing in you, an edge kept short and used only where it counts.",
@@ -642,11 +642,11 @@
         "canonical_name": "Metal core × Water — the Voice",
         "value": {
           "catalyst": {
-            "clause": "The blade stays dry: everything is judged and nothing is said.",
+            "clause": "You judge a great deal and say very little of it.",
             "remedy": "Say one unfinished thing out loud this week."
           },
           "friction": {
-            "clause": "The edge washes away: every thought spoken the moment it forms.",
+            "clause": "You speak each thought the moment it forms, and it washes your edge away.",
             "remedy": "Listen to the whole answer before you add yours."
           },
           "wide": {
@@ -654,19 +654,19 @@
             "remedy": "Use it. Say the thing, send the page."
           },
           "missing": {
-            "clause": "No dew on the blade: everything judged correctly and none of it ever said.",
-            "remedy": "Borrow a voice: write it down, read it to one person."
+            "clause": "You judge things correctly and keep all of it to yourself.",
+            "remedy": "Borrow a voice. Write it down and read it to one person."
           },
           "spared": {
             "clause": "No water to wash the edge away, and the edge is better for it.",
             "remedy": "Keep it so. Speak when something is finished."
           },
           "thin": {
-            "clause": "Only a little water on the steel, enough to say what is done.",
+            "clause": "Only a little water sits on the steel, enough to say what is done.",
             "remedy": "Keep it small. Let most thoughts stay unsaid."
           },
           "excess": {
-            "clause": "Too much water sinks the metal: so much poured out that the edge goes under.",
+            "clause": "Too much water sinks the metal. You pour so much out that your edge goes under.",
             "remedy": "Pour less. Take in one slow thing a day."
           }
         }
@@ -677,7 +677,7 @@
         "canonical_name": "Water core × Wood — the Voice",
         "value": {
           "catalyst": {
-            "clause": "The rain has nothing to raise and pools where it lands.",
+            "clause": "The rain has no plants to raise and pools where it lands.",
             "remedy": "Say one true thing out loud every day."
           },
           "friction": {
@@ -689,7 +689,7 @@
             "remedy": "Use it. Make one thing a week and show it."
           },
           "missing": {
-            "clause": "No green rises from your water, and the days pass with nothing new to show for them.",
+            "clause": "No green rises from your water, and the days pass with little new to show for them.",
             "remedy": "Borrow it. Sit in on a class or make beside a friend."
           },
           "spared": {
@@ -702,7 +702,7 @@
           },
           "excess": {
             "clause": "Wood grows thick while the water under it sinks lower with each thing you start.",
-            "remedy": "Start nothing new for a month. Rest and let yourself fill up."
+            "remedy": "Start no new projects this month. Rest and fill back up."
           }
         }
       },
@@ -712,11 +712,11 @@
         "canonical_name": "Water core × Fire — the Drive",
         "value": {
           "catalyst": {
-            "clause": "all that water and no flame under it to make it move",
+            "clause": "you are deep water with no flame under it to make it move",
             "remedy": "Pick one opening this month and see it through."
           },
           "friction": {
-            "clause": "The rain goes up in steam, and each venture you light spends some of the deep",
+            "clause": "You go up in steam, and each venture you start spends some of your depth",
             "remedy": "Keep half of what every chase brings home."
           },
           "wide": {
@@ -724,19 +724,19 @@
             "remedy": "Spend it on one venture at a time."
           },
           "missing": {
-            "clause": "No flame anywhere under the deep, where nothing warms and nothing gets claimed.",
+            "clause": "You have no flame under your depth, so you stay cold and leave chances unclaimed.",
             "remedy": "Borrow warmth from a friend who starts things."
           },
           "spared": {
-            "clause": "Nothing here to boil the water off, and the deep keeps what it has.",
+            "clause": "No fire is here to boil the water off, and your depth keeps what it has.",
             "remedy": "Leave it unlit. Let the water stay cool."
           },
           "thin": {
-            "clause": "A small flame only, not enough to heat the water through.",
+            "clause": "You have a small flame only, not enough to heat the water through.",
             "remedy": "Keep it small and let it warm, not boil."
           },
           "excess": {
-            "clause": "So much fire that the water itself runs hot, steaming away into every bright thing it meets.",
+            "clause": "Your Fire is so strong that you run hot and steam away into every bright thing you meet.",
             "remedy": "Cool it. Take one chance a season and decline the rest."
           }
         }
@@ -759,7 +759,7 @@
             "remedy": "Use the banks. Take on one hard deadline and meet it."
           },
           "missing": {
-            "clause": "No bank anywhere, and the water goes wherever the ground tips and settles nowhere.",
+            "clause": "You have no bank anywhere, so you go wherever the ground tips and settle nowhere.",
             "remedy": "Borrow Earth from someone above you, and a date you cannot move."
           },
           "spared": {
@@ -782,7 +782,7 @@
         "canonical_name": "Water core × Metal — the Root",
         "value": {
           "catalyst": {
-            "clause": "Nothing cold stands over the water, so no drop gathers",
+            "clause": "Your thoughts have no cool surface to gather on",
             "remedy": "Take one thing in before you pass it on."
           },
           "friction": {
@@ -794,20 +794,20 @@
             "remedy": "Use what has settled. Decide from it."
           },
           "missing": {
-            "clause": "The water has no cold to gather on, and what you give out is never put back.",
+            "clause": "The water has no cold to gather on, and what you give out is not put back.",
             "remedy": "Borrow it from someone who has already tested it."
           },
           "spared": {
-            "clause": "No Metal over the water, and the water runs clearer for it.",
+            "clause": "No Metal sits over the water, and the water runs clearer for it.",
             "remedy": "Keep it out. Act on what you already know."
           },
           "thin": {
-            "clause": "Only a little Metal feeds the water, a thin cold that never clouds it.",
-            "remedy": "Leave it small. One check, then move."
+            "clause": "Only a little Metal feeds the water, a thin cold that does not cloud it.",
+            "remedy": "Leave it small. Check once, then move."
           },
           "excess": {
             "clause": "Metal piled past use muddies what it feeds, and the current turns cloudy and slow.",
-            "remedy": "Pour something out, one decision and no more checking."
+            "remedy": "Pour something out. Make one decision and stop checking."
           }
         }
       },
@@ -825,15 +825,15 @@
             "remedy": "Pick one task and pour it all there."
           },
           "unrooted": {
-            "clause": "No spring of your own, so every current you ride is borrowed from somewhere else.",
-            "remedy": "Borrow depth: rest, and keep one steady friend close."
+            "clause": "You have no spring of your own, so every current you ride is borrowed from somewhere else.",
+            "remedy": "Borrow depth. Rest, and keep one steady friend close."
           },
           "excess": {
-            "clause": "Water piled past its banks goes stale: the depth needs something growing to drain into.",
+            "clause": "Water piled past its banks goes stale, so your depth needs something growing to drain into.",
             "remedy": "Drain it into something growing. Build, plant, start."
           },
           "thin": {
-            "clause": "Little Water of your own, and no loss in that: nothing pools long enough to weigh on you.",
+            "clause": "You have little Water, and that is fine, because it does not pool and weigh on you.",
             "remedy": "Keep it small and keep it moving."
           }
         }

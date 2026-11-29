@@ -13,7 +13,7 @@
     "structural_interaction": "Wood pressing Earth same-polarity — the destabilising reach that roots break stone",
     "dm_element": "Earth",
     "k2_overview": "Your Wood moves as the General: growth under discipline. Your ambition climbs like bamboo, fast, segmented, unstoppable, turning pressure into height. You command by growing first, taking the arrows meant for everyone behind you. Just remember trees also bend. The rigid campaign is the one that snaps.",
-    "k2_functional": "Your discipline is a strict coach: cut the extras, keep the goal, hold the line for years.",
+    "k2_functional": "You discipline yourself like a strict coach. You cut the extras, keep the goal, and hold to it for years.",
     "adj_chips": {
       "catalyst": [
         "Clear under pressure",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Pressure": "Pressure accelerates your growth: deadlines, competition, expectation all read as sunlight. Choose pressures that build height, and shed the ones that only strip bark.",
-      "Command": "You command by example and altitude: first up, most exposed, setting pace. It inspires and it isolates. Grow lieutenants deliberately so the canopy is not one tree.",
-      "Crisis": "In crisis you are the tree others shelter under: bending, holding, regrowing what storms take. After each one, tend your own roots first. Shelter has a maintenance cost."
+      "Pressure": "Pressure makes you grow faster, and deadlines, competition, and expectations work on you the way sunlight works on a plant. Pick the pressures that build you up, and drop the ones that only wear you down.",
+      "Command": "You lead from the front, where you are first up, most exposed, and setting the pace. That inspires people and it also leaves you alone out there. Bring on deputies on purpose so the whole effort does not rest on you.",
+      "Crisis": "When a crisis hits, you are the tree people shelter under. You bend, you hold, and you grow back what the storm took. After each one, look after yourself before anyone else, because giving shelter costs you something."
     },
     "k2_card": {
       "face": null,
@@ -649,6 +649,20 @@
       "ruling": "Owner 2026-10-17: \"X5-02 B\" (rename the older chip; the passages stay)",
       "finding": "R5 cross:X5-02",
       "replaced": "Never switches off"
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Your discipline is a strict coach: cut the extras, keep the goal, hold the line for years.",
+      "k2_domain_readings.Pressure": "Pressure accelerates your growth: deadlines, competition, expectation all read as sunlight. Choose pressures that build height, and shed the ones that only strip bark.",
+      "k2_domain_readings.Command": "You command by example and altitude: first up, most exposed, setting pace. It inspires and it isolates. Grow lieutenants deliberately so the canopy is not one tree.",
+      "k2_domain_readings.Crisis": "In crisis you are the tree others shelter under: bending, holding, regrowing what storms take. After each one, tend your own roots first. Shelter has a maintenance cost."
+    }
+  }
 }

@@ -13,7 +13,7 @@
     "structural_interaction": "Metal directing Wood broadly — precision ranging across living material",
     "dm_element": "Metal",
     "k2_overview": "Your Wood moves as the Horizon: growth that reaches for distant light. Opportunity, for you, is territory: new markets, new cities, branches extended where no one from home has grown. You expand naturally and prune reluctantly. What you gain comes through the reaching. Roots decide how much of it you keep.",
-    "k2_functional": "You grow toward opportunity steadily, extending reach every season without retreating.",
+    "k2_functional": "You move toward opportunity steadily. Each season you reach a little further, and you don’t give ground back.",
     "adj_chips": {
       "catalyst": [
         "Spots openings",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Opportunity": "Opportunities appear to you as open land: markets unplanted, niches unclaimed. You see fertile ground others call wilderness. Scout it, but check the soil before transplanting everything.",
-      "Ventures": "Your ventures grow in groves: several trunks sharing a root system of skills and contacts. Let each mature before seeding the next. Orchards fail from planting fever, not planting.",
-      "Father": "The father-thread runs green and rangy: reach, enterprise, restlessness, wherever a paternal figure stood. Where that reaching shaped you, keep it. Where it left no roots, plant them yourself."
+      "Opportunity": "You see opportunity where a market is unplanted or a niche is unclaimed, and what others call wilderness looks like fertile ground to you. Go and scout it. Test the soil before you move your whole life there.",
+      "Ventures": "Your ventures grow in a cluster, several of them feeding off the same skills and contacts. Let each one mature before you start the next. You get into trouble by starting too many too fast, not by starting.",
+      "Father": "The man who fathered you, or filled that place, was reaching, enterprising, and restless. Keep the reach wherever it shaped you. If it left you without firm footing, put that down yourself."
     },
     "k2_card": {
       "face": null,
@@ -994,11 +994,23 @@
       "ruling": "owner 2026-11-14: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A)",
       "replaced": "Fortune arrives through the reaching.",
       "with": "What you gain comes through the reaching."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-14_fw1": {
       "candidates.k2_overview": "Your Wood moves as the Horizon: growth that reaches for distant light. Opportunity, for you, is territory: new markets, new cities, branches extended where no one from home has grown. You expand naturally and prune reluctantly. Fortune arrives through the reaching. Roots decide how much of it you keep."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You grow toward opportunity steadily, extending reach every season without retreating.",
+      "k2_domain_readings.Opportunity": "Opportunities appear to you as open land: markets unplanted, niches unclaimed. You see fertile ground others call wilderness. Scout it, but check the soil before transplanting everything.",
+      "k2_domain_readings.Ventures": "Your ventures grow in groves: several trunks sharing a root system of skills and contacts. Let each mature before seeding the next. Orchards fail from planting fever, not planting.",
+      "k2_domain_readings.Father": "The father-thread runs green and rangy: reach, enterprise, restlessness, wherever a paternal figure stood. Where that reaching shaped you, keep it. Where it left no roots, plant them yourself."
     }
   }
 }

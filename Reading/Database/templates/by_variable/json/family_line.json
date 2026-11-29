@@ -7,31 +7,31 @@
         "id": "core",
         "key": "比劫",
         "canonical_name": "Core",
-        "value": "This energy is you — your identity and your footing among equals."
+        "value": "This energy is you. It is your identity and how you stand among equals."
       },
       {
         "id": "root",
         "key": "印",
         "canonical_name": "Root",
-        "value": "What feeds and backs you — the support and learning you run on."
+        "value": "This is what feeds and backs you. It is the support and learning you run on."
       },
       {
         "id": "drive",
         "key": "财",
         "canonical_name": "Drive",
-        "value": "What you reach for and hold — your reward, ambition, and desire."
+        "value": "This is what you reach for and hold. It is your reward, your ambition and what you want."
       },
       {
         "id": "voice",
         "key": "食伤",
         "canonical_name": "Voice",
-        "value": "What you put out — your expression, talent, and voice."
+        "value": "This is what you put out. It is your expression, your talent and your voice."
       },
       {
         "id": "duty",
         "key": "官杀",
         "canonical_name": "Duty",
-        "value": "What tests and shapes you — the pressure and duty you answer to."
+        "value": "This is what tests and shapes you. It is the pressure and the duties you answer to."
       }
     ]
   }

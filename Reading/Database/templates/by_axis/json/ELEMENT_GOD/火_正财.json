@@ -13,7 +13,7 @@
     "structural_interaction": "Water directing Fire cross-polarity — depth shaping illumination into structured purpose",
     "dm_element": "Water",
     "k2_overview": "Your Fire moves as the Steward: a hearth, not a bonfire. You keep warmth the way households keep flame, fed regularly, banked at night, never wasted on show. Your providing glows: steady income, warm table, festivals on schedule. It is the rarest fire, the kind that lasts.",
-    "k2_functional": "You work in sustainable heat: consistent output that never needs rescue.",
+    "k2_functional": "You keep your work at a heat you are able to sustain. Your output stays consistent, and it doesn’t need rescuing.",
     "adj_chips": {
       "catalyst": [
         "Keeps it going",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Wealth": "Your wealth is hearth-warm: earned brightly, spent on the household’s glow, kept steady over spectacular. Fund the gatherings and the securities both. A warm home is your portfolio’s purpose.",
-      "Savings": "You save for warmth: reserves that keep winters kind. Automate them so celebration cannot raid the woodpile. A banked fire relights fast. An empty grate does not.",
-      "Steady love": "You love like kept flame: daily warmth, faithful attention, romance on the calendar and off it. Your constancy is the gift. Add sparks deliberately so the hearth never assumes."
+      "Wealth": "You earn brightly, spend on the warmth of your household, and prefer steady to spectacular. Pay for the gatherings and for the investments. A warm home is what your money is for.",
+      "Savings": "You save for warmth, building a reserve that keeps the winters kind. Make it automatic so a celebration does not raid the woodpile. You recover fast when you have something banked, and slowly when the grate is empty.",
+      "Steady love": "You love like a kept flame, with daily warmth, faithful attention, and romance on the calendar and off it. Your constancy is the gift. Add a spark on purpose now and then, so neither of you takes the warmth for granted."
     },
     "k2_card": {
       "face": null,
@@ -683,6 +683,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 fire:F5-05",
       "replaced": "As a catalyst, what little warmth there is gets guarded close. It reaches a few people and stays with them."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You work in sustainable heat: consistent output that never needs rescue.",
+      "k2_domain_readings.Wealth": "Your wealth is hearth-warm: earned brightly, spent on the household’s glow, kept steady over spectacular. Fund the gatherings and the securities both. A warm home is your portfolio’s purpose.",
+      "k2_domain_readings.Savings": "You save for warmth: reserves that keep winters kind. Automate them so celebration cannot raid the woodpile. A banked fire relights fast. An empty grate does not.",
+      "k2_domain_readings.Steady love": "You love like kept flame: daily warmth, faithful attention, romance on the calendar and off it. Your constancy is the gift. Add sparks deliberately so the hearth never assumes."
+    }
+  }
 }

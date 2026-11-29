@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "少陰之氣，銷金為水",
       "base": "Water comes out of metal, as the old texts have it. The cold of the blade draws the damp from the air, and dew gathers along the steel where nothing was poured. The air gives up what it was holding. The hard thing gives the soft thing a surface to begin on, one clear drop at a time, and the whole tide below begins in drops this small.",
-      "catalyst_turn": "With too little Metal, less goes in than comes out. Nothing cold stands over the water, so no drop gathers and you answer on the spot. Take one thing in before you pass it on.",
-      "friction_turn": "With too much Metal, more settles in you than you pour out. The ore clouds the water it feeds, and each clear thought waits on one more check. Say one unfinished thing out loud."
+      "catalyst_turn": "With too little Metal, you take in less than you give. Your thoughts have no cool surface to gather on, so you answer on the spot. Take one thing in before you pass it on.",
+      "friction_turn": "With too much Metal, more settles in you than you pour out. It clouds your thinking, and you hold each clear thought back for one more check. Say one unfinished thing out loud."
     },
     "function": {
       "primary": "mind",
@@ -32,7 +32,7 @@
     "cta_verdict": "You trust what you have tested rather than what you were told, so you learn slowly and keep it for good.",
     "carry": {
       "catalyst": {
-        "clause": "Nothing cold stands over the water, so no drop gathers",
+        "clause": "Your thoughts have no cool surface to gather on",
         "remedy": "Take one thing in before you pass it on."
       },
       "friction": {
@@ -44,29 +44,29 @@
         "remedy": "Use what has settled. Decide from it."
       },
       "missing": {
-        "clause": "The water has no cold to gather on, and what you give out is never put back.",
+        "clause": "The water has no cold to gather on, and what you give out is not put back.",
         "remedy": "Borrow it from someone who has already tested it."
       },
       "spared": {
-        "clause": "No Metal over the water, and the water runs clearer for it.",
+        "clause": "No Metal sits over the water, and the water runs clearer for it.",
         "remedy": "Keep it out. Act on what you already know."
       },
       "thin": {
-        "clause": "Only a little Metal feeds the water, a thin cold that never clouds it.",
-        "remedy": "Leave it small. One check, then move."
+        "clause": "Only a little Metal feeds the water, a thin cold that does not cloud it.",
+        "remedy": "Leave it small. Check once, then move."
       },
       "excess": {
         "clause": "Metal piled past use muddies what it feeds, and the current turns cloudy and slow.",
-        "remedy": "Pour something out, one decision and no more checking."
+        "remedy": "Pour something out. Make one decision and stop checking."
       }
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "The cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers."
+        "clause": "You draw on your intuition without refilling it, and spend feeling faster than it gathers."
       },
       "friction": {
-        "clause": "The rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation.",
-        "remedy": "Rain proves itself by falling."
+        "clause": "Your care turns rigid, and you keep refining a feeling while it stays unsaid.",
+        "remedy": "People only know what you feel once you share it."
       },
       "wide": {
         "clause": "You have plenty of Metal, the cold air that gathers the rain.",
@@ -75,8 +75,8 @@
     },
     "mechanism_yin": {
       "base": "Water is metal's child, the old reckoning says: dew beads on cold iron, molten metal runs like a river, and the exact hard thing releases the flowing one. So clarity feeds depth. What the whetted edge concentrates, the rain inherits, sharpness dissolved into drops and carried further than any blade could reach.",
-      "catalyst_turn": "Run thin, the cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers. Your chart asks for metal. Study something exact and drink from it.",
-      "friction_turn": "Run heavy, the rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation. Pour something out. Rain proves itself by falling."
+      "catalyst_turn": "When Metal is scarce, you draw on your intuition without refilling it, and spend feeling faster than it gathers. Your chart asks for metal. Study something exact and drink from it.",
+      "friction_turn": "When this runs too strong, your care turns rigid. You keep refining a feeling and it stays unsaid. Let something out while it is rough. People only know what you feel once you share it."
     },
     "head": "Metal seasons {the archetype}",
     "head_yin": "Metal gathers {the archetype}",
@@ -90,7 +90,22 @@
       "body": "Ordered spaces and clean inputs are how your body refills its depth."
     },
     "retired_v3_definition_catalyst": "Metal is your Mind, and as a catalyst, it is precision feeding your depth: exact teachers, rigorous methods, clean tools that turn vague knowing into usable clarity. You think better with structure than with more input.\n\nIntuitive first, exact second, formidable when both. The notation learned properly, the method drilled until invisible, the one rigorous teacher: each has turned a year of vague sensing into something you can actually wield.\n\nStructure is what makes your depth spendable. Learn one exact discipline properly, notation, code, a method, and let it organize everything else you know. Write definitions for the words you use most. Choose teachers stricter than your mood.",
-    "retired_v3_definition_friction": "Metal is your Mind, and as a friction, it is rigor calcifying: frameworks collected, systems perfected, understanding organized so thoroughly it never gets used. The structure is displacing the thinking.\n\nA note system with better architecture than the ideas inside it. Templates for everything, tags on the tags, and the strange truth that the clearest thinking lately happened away from the entire apparatus.\n\nMethod is scaffolding, and scaffolding is meant to come down. Skip the new framework this month. Take what you already know and apply it somewhere messy. Once a week, think on paper with no system at all and see what you actually believe."
+    "retired_v3_definition_friction": "Metal is your Mind, and as a friction, it is rigor calcifying: frameworks collected, systems perfected, understanding organized so thoroughly it never gets used. The structure is displacing the thinking.\n\nA note system with better architecture than the ideas inside it. Templates for everything, tags on the tags, and the strange truth that the clearest thinking lately happened away from the entire apparatus.\n\nMethod is scaffolding, and scaffolding is meant to come down. Skip the new framework this month. Take what you already know and apply it somewhere messy. Once a week, think on paper with no system at all and see what you actually believe.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Metal, less goes in than comes out. Nothing cold stands over the water, so no drop gathers and you answer on the spot. Take one thing in before you pass it on.",
+      "mechanism.friction_turn": "With too much Metal, more settles in you than you pour out. The ore clouds the water it feeds, and each clear thought waits on one more check. Say one unfinished thing out loud.",
+      "carry.catalyst.clause": "Nothing cold stands over the water, so no drop gathers",
+      "carry.missing.clause": "The water has no cold to gather on, and what you give out is never put back.",
+      "carry.spared.clause": "No Metal over the water, and the water runs clearer for it.",
+      "carry.thin.clause": "Only a little Metal feeds the water, a thin cold that never clouds it.",
+      "carry.thin.remedy": "Leave it small. One check, then move.",
+      "carry.excess.remedy": "Pour something out, one decision and no more checking.",
+      "carry_yin.catalyst.clause": "The cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers.",
+      "carry_yin.friction.clause": "The rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation.",
+      "carry_yin.friction.remedy": "Rain proves itself by falling.",
+      "mechanism_yin.catalyst_turn": "Run thin, the cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers. Your chart asks for metal. Study something exact and drink from it.",
+      "mechanism_yin.friction_turn": "Run heavy, the rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation. Pour something out. Rain proves itself by falling."
+    }
   },
   "$provenance": [
     {
@@ -380,6 +395,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 metal:MR4-12",
       "replaced": "Your Mind is where the world soaks in and becomes yours. Metal turns it exact, and what you take in is tested before it is kept. In balance, the test is fair and it ends. What passes it settles in, and you trust it enough to use it."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "13 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

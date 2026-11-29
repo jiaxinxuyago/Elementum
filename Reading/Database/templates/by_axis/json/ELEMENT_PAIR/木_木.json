@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "方以類聚，物以群分",
       "base": "Wood beside wood makes a forest, the old texts say, and like gathers with like. A trunk that stands alone grows wide, and a trunk among others grows tall, because every tree reaches for the same light and drinks from the same ground. The one beside it is shelter and competition. Nothing is handed out in a forest. Height is taken, a season's growth at a time, by whoever reaches first.",
-      "catalyst_turn": "With too little Wood, the trunk is thin for the height it carries, and every reach is paid out of the next season's growth. Rest and eat before you reach again.",
-      "friction_turn": "With too much Wood, the trunk thickens past any use for it, and growth that nothing shaped bends for no one. Give one thing a hard deadline and finish it."
+      "catalyst_turn": "With too little Wood, you are a thin trunk carrying a lot of height, and you pay for each reach out of next season's growth. Rest and eat before you reach again.",
+      "friction_turn": "With too much Wood, you grow thicker than you have any use for, and because no one shaped that growth, you bend for no one. Give one thing a hard deadline and finish it."
     },
     "function": {
       "primary": "body",
@@ -40,11 +40,11 @@
         "remedy": "Give one thing a hard deadline and finish it."
       },
       "unrooted": {
-        "clause": "Wood with no root under it, a trunk on borrowed ground, upright only while the weather holds.",
+        "clause": "Your Wood has no root under it, so you stay upright only while the weather holds.",
         "remedy": "Borrow roots. Keep one routine and one early bedtime."
       },
       "excess": {
-        "clause": "So much Wood that nothing bends it, and only a fire would ever soften the stubborn grain.",
+        "clause": "You have so much Wood that little bends you, and only a fire softens the stubborn grain.",
         "remedy": "Set it alight. Make one thing and give it away."
       },
       "thin": {
@@ -54,17 +54,17 @@
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "The vine doubts itself: direction borrowed, growth waiting for permission."
+        "clause": "You doubt yourself, borrow your direction and wait for permission to grow."
       },
       "friction": {
-        "clause": "The vine covers the wall: growth so dense no other light gets in, growth for growth’s own sake.",
+        "clause": "You cover the wall like a vine so dense that no other light gets in.",
         "remedy": "Thin the tendrils and let the wall breathe."
       }
     },
     "mechanism_yin": {
       "base": "Things gather by kind, the Book of Changes says, and so wood stands with wood: one hedge sharing one root system, every vine raising the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade.",
-      "catalyst_turn": "Run thin, the vine doubts itself: direction borrowed, growth waiting for permission. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
-      "friction_turn": "Run heavy, the vine covers the wall: growth so dense no other light gets in, growth for growth's own sake. Thin the tendrils and let the wall breathe."
+      "catalyst_turn": "When your Wood is thin, you doubt yourself. You borrow your direction and wait for permission to grow. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
+      "friction_turn": "With Wood this strong, you cover the wall like a vine so dense that no other light gets in. You grow only to keep growing. Thin the tendrils and let the wall breathe."
     },
     "head": "Wood shelters {the archetype}",
     "head_yin": "Wood lifts {the archetype}",
@@ -79,7 +79,17 @@
       "action": "You decide by starting: the sapling planted teaches you whether the plan was right."
     },
     "retired_v3_definition_catalyst": "Wood is your Body, and running thin, it is the growth reserve your whole system draws on: appetite, stamina, the will to start things. When it dips you feel it as flatness before you feel it as fatigue.\n\nLively by design, lately muted. Meals get skipped without hunger noticing, weekends pass without anything begun, and the person who used to start things watches other people start them instead. Nothing is wrong exactly. There is just less of you available than there used to be.\n\nVitality is grown, never summoned. Get daylight before noon, move every day even briefly, keep green things and green places near you. Protect one truly free evening a week. Start one small thing and let finishing it feed the next.",
-    "retired_v3_definition_friction": "Wood is your Body, and running over, it is more growing force than your life gives outlets: restlessness, overcommitment, energy that starts five things just to spend itself.\n\nExpansive, eager, impossible to keep still. Every idea becomes a signup, every free hour becomes a plan, and the body hums at bedtime like something still mid-sprint. Unspent growth does not wait politely. It turns on its owner as agitation.\n\nForce without direction becomes pressure on the vessel. Spend it hard and on purpose: train until tired, walk far, build with your hands. Cap active projects at two. When restlessness spikes, exercise before you commit to anything new."
+    "retired_v3_definition_friction": "Wood is your Body, and running over, it is more growing force than your life gives outlets: restlessness, overcommitment, energy that starts five things just to spend itself.\n\nExpansive, eager, impossible to keep still. Every idea becomes a signup, every free hour becomes a plan, and the body hums at bedtime like something still mid-sprint. Unspent growth does not wait politely. It turns on its owner as agitation.\n\nForce without direction becomes pressure on the vessel. Spend it hard and on purpose: train until tired, walk far, build with your hands. Cap active projects at two. When restlessness spikes, exercise before you commit to anything new.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Wood, the trunk is thin for the height it carries, and every reach is paid out of the next season's growth. Rest and eat before you reach again.",
+      "mechanism.friction_turn": "With too much Wood, the trunk thickens past any use for it, and growth that nothing shaped bends for no one. Give one thing a hard deadline and finish it.",
+      "carry.unrooted.clause": "Wood with no root under it, a trunk on borrowed ground, upright only while the weather holds.",
+      "carry.excess.clause": "So much Wood that nothing bends it, and only a fire would ever soften the stubborn grain.",
+      "carry_yin.catalyst.clause": "The vine doubts itself: direction borrowed, growth waiting for permission.",
+      "carry_yin.friction.clause": "The vine covers the wall: growth so dense no other light gets in, growth for growth’s own sake.",
+      "mechanism_yin.catalyst_turn": "Run thin, the vine doubts itself: direction borrowed, growth waiting for permission. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
+      "mechanism_yin.friction_turn": "Run heavy, the vine covers the wall: growth so dense no other light gets in, growth for growth's own sake. Thin the tendrils and let the wall breathe."
+    }
   },
   "$provenance": [
     {
@@ -345,6 +355,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1; advice budget 60 words",
       "finding": "R4 wood:W4-M1",
       "replaced": "Seek Metal, the Order energy. Metal is the line that holds, a rule you did not write and a date you cannot move. Let it shape what Wood keeps growing. Without a line from outside, you rarely stop at all. Close one open project this week and say it is done. Let someone else set the end point for one plan."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "8 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

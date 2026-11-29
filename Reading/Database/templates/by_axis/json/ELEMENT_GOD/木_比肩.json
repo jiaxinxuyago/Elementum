@@ -13,7 +13,7 @@
     "structural_interaction": "Reach amplifying reach — developmental instinct without definition or counterforce",
     "dm_element": "Wood",
     "k2_overview": "Your Wood moves as the Twin: growth that stands beside others without leaning on them. You rise the way two trees share a hillside, close enough to shelter each other, rooted enough to stand alone. Ambition, for you, is upward and personal. You measure yourself against your own last season, and quietly against the tree beside you.",
-    "k2_functional": "Your stamina is vegetal: quiet, continuous, renewed by daylight and outdoor air.",
+    "k2_functional": "You have a plant’s kind of stamina, quiet and continuous, and you renew it with daylight and outdoor air.",
     "adj_chips": {
       "catalyst": [
         "Does it alone",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Peers": "Your peers are the grove: people growing the same direction at their own speeds. Comparison is your fertilizer and your poison, so use the grove for shade and shelter, and race only your own rings.",
-      "Independence": "Wood independence is having your own soil: your plot, your craft, your income no one else waters. Secure it early. You bend badly when planted in someone else’s garden.",
-      "Self-reliance": "You hold yourself up through storms that flatten louder people, and you rarely mention the wind afterward. Let someone stake you when you are newly transplanted. It is not dependence. It is horticulture."
+      "Peers": "Your peers are a grove of people growing in the same direction, each at a different speed. Comparing yourself with them feeds you and poisons you. Lean on the group for shelter, and measure your growth only against your own last year.",
+      "Independence": "Independence for you means having your own soil, a plot, a craft, and an income that depends on no one else. Secure it early. You do badly when you have to grow in someone else’s garden.",
+      "Self-reliance": "You stay upright through storms that flatten louder people, and afterward you rarely mention the wind. When you have just moved or started over, let someone prop you up. A gardener stakes a new tree, and accepting that is not dependence."
     },
     "k2_card": {
       "face": null,
@@ -635,6 +635,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 wood:W4-T1",
       "replaced": "You hold people at a distance that feels polite from your side. Being left alone matters more than being reached for, and your friends stay at the door. With that distance, you cost them a friend they could have reached."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Your stamina is vegetal: quiet, continuous, renewed by daylight and outdoor air.",
+      "k2_domain_readings.Peers": "Your peers are the grove: people growing the same direction at their own speeds. Comparison is your fertilizer and your poison, so use the grove for shade and shelter, and race only your own rings.",
+      "k2_domain_readings.Independence": "Wood independence is having your own soil: your plot, your craft, your income no one else waters. Secure it early. You bend badly when planted in someone else’s garden.",
+      "k2_domain_readings.Self-reliance": "You hold yourself up through storms that flatten louder people, and you rarely mention the wind afterward. Let someone stake you when you are newly transplanted. It is not dependence. It is horticulture."
+    }
+  }
 }

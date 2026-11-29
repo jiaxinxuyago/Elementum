@@ -18,7 +18,7 @@
 |---|---|
 | `term` | Balanced |
 | `zh` | 中和 |
-| `defline` | Intake and burn hold each other — the condition the other two work toward. |
+| `defline` | What you take in and what you use stay about even. The other two conditions work toward this one. |
 | `cond_tail` | intake and burn hold each other. |
 | `fold_verdict` | keep the mix. |
 | `reading.status` | ruled |

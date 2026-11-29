@@ -23,9 +23,9 @@
         "canonical_name": "Wood core × Fire — the Voice",
         "value": {
           "primary": "expression",
-          "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. As a catalyst, the light runs short. Your warmth and wit show in the moment and then fade, and little of it lasts once the evening is over.",
-          "definition_friction": "Your Expression is the gate where inner work becomes outer fact. Lit by Fire, it runs warm, so nothing you feel waits. As a friction, the gate never shuts, because everything in you wants out at once. You spend yourself on each moment and keep little for the work ahead.",
-          "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. In balance, the flame stays bright without burning out. Your warmth and wit reach people at the moment they count.",
+          "definition_catalyst": "Your Expression is how what is inside you gets out. Fire lights it, and what you do can be seen. Fire is good for your chart, but you have only a little of it. Your warmth and wit show in the moment and then fade, and little of it lasts once the evening is over.",
+          "definition_friction": "Your Expression is how what is inside you gets out. With Fire behind it, it runs warm, so you say what you feel as you feel it. Right now it runs too freely, because so much in you wants out at once. You pour yourself into each moment and keep little back for the work ahead.",
+          "definition_balanced": "Your Expression is how what is inside you gets out. Fire lights it, and what you do can be seen. Your Fire is steady here, and you stay bright without burning out. Your warmth and wit reach people at the moment they count.",
           "advise_catalyst": "Your light runs short, and little of what you make lasts past the moment. Let the rough version out. Play an unfinished song to one friend. Post the drawing with the mistake left in. Bring one thing you made to the next gathering of friends.",
           "advise_friction": "Seek Water, the Mind energy. Water is rain on the roots, cool and patient, and it turns the flame down low until the wood grows back. Let it feed the wood that Fire burns. You give out faster than you take in. Listen to one album from start to finish. Wait three days before you share your next idea.",
           "advise_balanced": "Your light reaches people when it counts, and it stays bright while you keep letting work out. Play an unfinished song to one friend. Bring one thing you made to the next gathering of friends."
@@ -107,12 +107,12 @@
         "canonical_name": "Fire core × Earth — the Voice",
         "value": {
           "primary": "expression",
-          "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Earth makes it slow and solid, made to last. As a catalyst, the gate sticks and only a little of what you have gets out. Much of your talent stays unseen.",
-          "definition_friction": "Your Expression is the gate where inner work becomes outer fact. What you give, Earth settles into a shape that holds. As a friction, the gate never shuts, and more goes out of you than comes in. You end up running on empty.",
-          "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Earth makes it slow and solid, made to last. In balance, the gate opens at its own steady pace. You let each piece ripen, and it is worth the wait.",
+          "definition_catalyst": "Your Expression is how what is inside you gets out. Earth makes it slow and solid, made to last. Earth works for you, yet it holds back most of what you have, and only a little gets out. Much of your talent stays unseen.",
+          "definition_friction": "Your Expression is how what is inside you gets out. What you give, Earth settles into a shape that holds. It takes a toll, because you keep giving and more goes out of you than comes in. You end up running on empty.",
+          "definition_balanced": "Your Expression is how what is inside you gets out. Earth makes it slow and solid, made to last. Your Earth holds level, and you work at a steady pace of your own. You let each piece ripen, and it is worth the wait.",
           "advise_catalyst": "What you keep inside does not count as finished. Finish one piece of work a week that someone else can hold. Tend one plant or patch of soil through the whole month. Keep a box for the things you have made and open it at the end of the year.",
           "advise_friction": "Seek Wood, the Mind energy. Wood is slow growth, roots holding ground and leaves fed by rain, something in you before anything comes out. Let it take in what Earth keeps handing out. Whatever you feel or think leaves you before it has had time to grow. Plant one seed in a pot. Hold each new idea for a week.",
-          "advise_balanced": "Your gate stays steady while what you finish keeps pace with what you feel. Tend one plant or patch of soil through the whole month. Keep a box for the things you have made and open it at the end of the year."
+          "advise_balanced": "Your Expression stays steady while what you finish keeps pace with what you feel. Look after one plant or patch of soil through the whole month. Keep a box for the things you have made and open it at the end of the year."
         }
       },
       {
@@ -191,9 +191,9 @@
         "canonical_name": "Earth core × Metal — the Voice",
         "value": {
           "primary": "expression",
-          "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. As a catalyst, little gets through the gate and what does is made with care. A piece goes out only when it meets your own standard.",
-          "definition_friction": "Your Expression is the gate where inner work becomes outer fact. Metal gives it a hard finish, nothing left half done. As a friction, more goes out through the gate than comes back in, and it drains what holds you up. You wear yourself thin on getting it right.",
-          "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. In balance, the gate opens when a piece is ready and closes when you need to rest. You come to each new piece fresh.",
+          "definition_catalyst": "Your Expression is how what is inside you gets out. Metal makes it exact, each thing finished before it leaves you. This Metal helps your chart, and you release only a little, made with care. A piece goes out only when it meets your own standard.",
+          "definition_friction": "Your Expression is how what is inside you gets out. Metal gives it a hard finish, with no piece left half done. Here it costs you, because you give out more than you get back, and that drains what holds you up. You wear yourself thin on getting it right.",
+          "definition_balanced": "Your Expression is how what is inside you gets out. Metal makes it exact, each thing finished before it leaves you. This is steady in your chart. You release a piece once it is finished, and you stop when you need to rest, so you come to each new piece fresh.",
           "advise_catalyst": "Your standard is high enough that little ever leaves your hands. Give one thing you made to someone this month, as it is. Cut one draft in half and send the shorter one. Sign one piece of work.",
           "advise_friction": "Seek Fire, the Mind energy. Fire is warmth that goes in before anything comes out, the heat that softens what has gone hard and lets it bend. Let it warm what Metal has hardened. You give out faster than you refill. Enjoy one evening of music without judging a single note. Accept the next compliment with a plain thank you.",
           "advise_balanced": "Your Expression stays even while what you finish and what you keep back are both chosen with care. Cut one draft in half and send the shorter one. Sign one piece of work."
@@ -275,9 +275,9 @@
         "canonical_name": "Metal core × Water — the Voice",
         "value": {
           "primary": "expression",
-          "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. As a catalyst, the flow runs short. Your kindness and wit pour out fast and then run dry.",
-          "definition_friction": "Your Expression is the gate where inner work becomes outer fact. Water pours it out until nothing stays in. As a friction, the gate never shuts, and more goes out of you than comes back. You run empty long before you run quiet.",
-          "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. In balance, the water finds its level. You reach people in good time and keep enough for yourself.",
+          "definition_catalyst": "Your Expression is how what is inside you gets out. Water makes it flow, and what you feel comes out. Water does your chart good, though it runs short. Your kindness and wit pour out fast and then run dry.",
+          "definition_friction": "Your Expression is how what is inside you gets out. Water pours it out until none of it stays in. The cost falls on you, since you keep pouring and more goes out of you than comes back. You run empty long before you run quiet.",
+          "definition_balanced": "Your Expression is how what is inside you gets out. Water makes it flow, and what you feel comes out. Here you are steady, like water that has found its level. You reach people in good time and keep enough for yourself.",
           "advise_catalyst": "What you have to give runs short, and it counts for nothing until someone hears it. Tell one person a story with no lesson in it. Ask them what they took from it, and hear their whole answer.",
           "advise_friction": "Seek Earth, the Mind energy. Earth is the ground under the water, the bank that stills it until it clears. Let it hold what Water pours. You let it all out as it comes, and it leaves before it settles. Keep one piece of news to yourself for a week. Stick with one plan for a whole month.",
           "advise_balanced": "What you feel comes out freely, and the flow holds while you take in as much as you give. Tell one person a story with no lesson in it. Ask them what they took from it, and hear their whole answer."
@@ -289,9 +289,9 @@
         "canonical_name": "Water core × Wood — the Voice",
         "value": {
           "primary": "expression",
-          "definition_catalyst": "Your Expression is the gate where inner work becomes outer fact. Wood makes it grow, so what you let out keeps building. As a catalyst, the growth runs short. Your warmth and your boldest ideas reach people early, and little comes after to carry them further.",
-          "definition_friction": "Your Expression is the gate where inner work becomes outer fact. Wood sets it growing, and whatever you say keeps reaching. As a friction, the gate never gets to close. You spend yourself on how the moment feels, and little is left over for later.",
-          "definition_balanced": "Your Expression is the gate where inner work becomes outer fact. Wood makes it grow, so what you let out keeps building. In balance, the gate opens at your pace. Your warmth and your ideas take root and grow, and enough stays inside to feed what comes next.",
+          "definition_catalyst": "Your Expression is how what is inside you gets out. Wood makes it grow, so what you let out keeps building. Wood is a help to you, but your supply is thin. Your warmth and your boldest ideas reach people early, and little comes after to carry them further.",
+          "definition_friction": "Your Expression is how what is inside you gets out. Wood sets it growing, and whatever you say keeps reaching. For you this is a drain, because you don’t stop giving out. You spend yourself on how the moment feels, and little is left over for later.",
+          "definition_balanced": "Your Expression is how what is inside you gets out. Wood makes it grow, so what you let out keeps building. This part of you is in balance, and you share at your own pace. Your warmth and your ideas take root and grow, and enough stays inside to feed what comes next.",
           "advise_catalyst": "Much of what you make never leaves your hands, and the slow work behind it stays hidden. Take one idea you dropped last year one step further. Tell one person about a plan you have kept quiet. Let one small project grow for a month before you judge it.",
           "advise_friction": "Seek Metal, the Mind energy. Metal is the blade that trims a growing thing, and the strength returns to its root. Let it prune what Wood spreads. Nothing you let out will fill you back up. Bring one piece to its end before you begin the next. Drop one plan this month for good.",
           "advise_balanced": "Your work reaches people at a steady pace, and it keeps that pace while each new piece grows out of the one before. Take one idea you dropped last year one step further. Let one small project grow for a month before you judge it."

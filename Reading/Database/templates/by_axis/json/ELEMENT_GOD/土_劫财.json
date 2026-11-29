@@ -13,7 +13,7 @@
     "structural_interaction": "Stability meeting stability cross-polarity — ground competing with ground",
     "dm_element": "Earth",
     "k2_overview": "Your Earth moves as the Rival: ground that expands by wager. You bet acreage where others bet coins, patient about the campaign, bold about the claim. Shared land, family stakes, and joint holdings follow you through life. You win them by daring and keep them by the paperwork you almost skipped.",
-    "k2_functional": "Your energy is heavy machinery: slow to start, formidable engaged, needing scheduled idle.",
+    "k2_functional": "You run like heavy machinery. You start slowly, you are formidable once engaged, and you need scheduled idle time.",
     "adj_chips": {
       "catalyst": [
         "Better with rivals",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Rivalry": "Your rivalries are territorial and patient: the competing shop, the sibling’s acreage, the slow contest of estates. Compete by building better rather than holding harder. Ground won by improvement stays won.",
-      "Shared stakes": "Everything significant you own will at some point be co-owned: family land, joint ventures, marriages of assets. Survey early, deed clearly, and revisit the map annually. Your wealth grows in shared soil.",
-      "Boldness": "Your daring moves mountains occasionally: the land bought unseen, the advantage taken calmly. Because your bets are heavy, space them. Earth recovers slowly from the ones that slide."
+      "Rivalry": "You compete over territory and you take your time, whether it is a competing shop or a sibling’s share of land. Win by building something better, not by gripping harder what you have. What you gain by improving it stays yours.",
+      "Shared stakes": "Each significant thing you own ends up shared with someone at some point, through family land, a joint venture, or a marriage. Agree early on who holds what, put it in writing, and go over it together once a year. Your wealth grows best where it is shared.",
+      "Boldness": "Once in a while you make a daring move that shifts a great deal, like buying land unseen or calmly taking an advantage. Your bets are heavy, so leave time between them. You recover slowly from the ones that go wrong."
     },
     "k2_card": {
       "face": null,
@@ -642,11 +642,23 @@
       "ruling": "owner 2026-11-14: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A)",
       "replaced": "Your fortune lives in shared soil.",
       "with": "Your wealth grows in shared soil."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-14_fw1": {
       "candidates.k2_domain_readings.Shared stakes": "Everything significant you own will at some point be co-owned: family land, joint ventures, marriages of assets. Survey early, deed clearly, and revisit the map annually. Your fortune lives in shared soil."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Your energy is heavy machinery: slow to start, formidable engaged, needing scheduled idle.",
+      "k2_domain_readings.Rivalry": "Your rivalries are territorial and patient: the competing shop, the sibling’s acreage, the slow contest of estates. Compete by building better rather than holding harder. Ground won by improvement stays won.",
+      "k2_domain_readings.Shared stakes": "Everything significant you own will at some point be co-owned: family land, joint ventures, marriages of assets. Survey early, deed clearly, and revisit the map annually. Your wealth grows in shared soil.",
+      "k2_domain_readings.Boldness": "Your daring moves mountains occasionally: the land bought unseen, the advantage taken calmly. Because your bets are heavy, space them. Earth recovers slowly from the ones that slide."
     }
   }
 }

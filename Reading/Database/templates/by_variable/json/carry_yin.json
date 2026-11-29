@@ -9,10 +9,10 @@
         "canonical_name": "Wood core × Wood — the Core",
         "value": {
           "catalyst": {
-            "clause": "The vine doubts itself: direction borrowed, growth waiting for permission."
+            "clause": "You doubt yourself, borrow your direction and wait for permission to grow."
           },
           "friction": {
-            "clause": "The vine covers the wall: growth so dense no other light gets in, growth for growth’s own sake.",
+            "clause": "You cover the wall like a vine so dense that no other light gets in.",
             "remedy": "Thin the tendrils and let the wall breathe."
           }
         }
@@ -23,7 +23,7 @@
         "canonical_name": "Wood core × Fire — the Voice",
         "value": {
           "friction": {
-            "clause": "The burning outruns the growing: everything lit the moment it grows, no tendril left on the wall."
+            "clause": "You burn faster than you grow, lighting each new shoot the moment it appears."
           }
         }
       },
@@ -33,8 +33,8 @@
         "canonical_name": "Wood core × Earth — the Drive",
         "value": {
           "friction": {
-            "clause": "The holding never stops: every wall claimed, every trellis taken, roots spread past what the vine can feed.",
-            "remedy": "Hold less wall, hold it deeper."
+            "clause": "You claim every wall and every trellis, and your roots spread past what the vine feeds.",
+            "remedy": "Hold less wall, and hold it deeper."
           }
         }
       },
@@ -44,7 +44,7 @@
         "canonical_name": "Wood core × Water — the Root",
         "value": {
           "catalyst": {
-            "clause": "The vine outpaces the rain: ambition still reaching while the soil dries."
+            "clause": "You outpace the rain, and your ambition keeps reaching while the soil dries."
           },
           "friction": {
             "remedy": "Vines also need sun."
@@ -61,7 +61,7 @@
         "canonical_name": "Fire core × Fire — the Core",
         "value": {
           "friction": {
-            "clause": "The flame takes the whole table: so much light up close that nothing else at it is visible.",
+            "clause": "You take the whole table, shining so brightly up close that no one else at it is visible.",
             "remedy": "Leave the far corners dark."
           }
         }
@@ -72,7 +72,7 @@
         "canonical_name": "Earth core × Fire — the Root",
         "value": {
           "catalyst": {
-            "clause": "The field goes gray: duties held on cold ground, nothing warm coming in."
+            "clause": "Your field goes gray when you keep up your duties and take in no warmth."
           }
         }
       },
@@ -92,7 +92,7 @@
         "canonical_name": "Earth core × Metal — the Voice",
         "value": {
           "friction": {
-            "clause": "The mining never stops: everything minted, the topsoil stripped for output."
+            "clause": "You keep mining without a pause, and you strip your own topsoil to keep the output coming."
           },
           "wide": {
             "clause": "You have plenty of Metal, the ore your soil was keeping.",
@@ -106,10 +106,10 @@
         "canonical_name": "Metal core × Wood — the Drive",
         "value": {
           "catalyst": {
-            "clause": "The point has nothing to work: skill idling without a piece worth it."
+            "clause": "Your skill sits idle because you have no piece worth working on."
           },
           "friction": {
-            "clause": "The cutting never stops: trays of half-set stones, a facet worn on material that never ends.",
+            "clause": "You keep cutting without a break, filling trays with half-set stones and wearing yourself down.",
             "remedy": "Cut fewer stones, and finish them."
           },
           "wide": {
@@ -124,10 +124,10 @@
         "canonical_name": "Metal core × Fire — the Duty",
         "value": {
           "catalyst": {
-            "clause": "Nothing tests you: a stone that keeps its first cut and calls it character."
+            "clause": "No one tests you, so you keep your first cut and call it character."
           },
           "friction": {
-            "clause": "The wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves.",
+            "clause": "You stay on the wheel under constant pressure, and the polishing wears you thin.",
             "remedy": "Step off the wheel long enough to keep a facet."
           },
           "wide": {
@@ -142,15 +142,15 @@
         "canonical_name": "Metal core × Earth — the Root",
         "value": {
           "catalyst": {
-            "clause": "The mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms.",
+            "clause": "Your mine goes unfed, and you spend your brilliance faster than it forms.",
             "remedy": "Rest and study are the polishing, not stalling."
           },
           "friction": {
-            "clause": "The setting closes over the stone: so much preparation that the jewel never leaves the box.",
+            "clause": "You prepare so much that the jewel stays in its box.",
             "remedy": "Take it out and wear it somewhere real."
           },
           "excess": {
-            "clause": "Too much earth buries the metal: talent that never surfaces, thought that never becomes a cut.",
+            "clause": "Too much earth buries your metal, so your talent stays hidden and your thinking stays uncut.",
             "remedy": "Take it out of the box. Cut one thing."
           }
         }
@@ -161,11 +161,11 @@
         "canonical_name": "Metal core × Metal — the Core",
         "value": {
           "catalyst": {
-            "clause": "The facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last.",
+            "clause": "You waver, borrow your opinions and bend your standards for whoever held you last.",
             "remedy": "Practice your craft alone until it shines."
           },
           "friction": {
-            "clause": "The setting seals itself in: so much certainty that nothing else gets past it."
+            "clause": "You shut yourself in with so much certainty that no other view gets past it."
           }
         }
       },
@@ -175,7 +175,7 @@
         "canonical_name": "Metal core × Water — the Voice",
         "value": {
           "catalyst": {
-            "clause": "This channel shows as pressure without release: much polished, little said.",
+            "clause": "You feel pressure with no release, because you polish a lot and say little.",
             "remedy": "Writing, speaking, sharing work early lets the stone breathe."
           },
           "wide": {
@@ -190,10 +190,10 @@
         "canonical_name": "Water core × Earth — the Duty",
         "value": {
           "catalyst": {
-            "clause": "Nothing catches you: rain spreading wide and soaking in nowhere, freedom without force."
+            "clause": "No one catches you, so you spread wide like rain and soak in nowhere."
           },
           "friction": {
-            "clause": "The gutters take it all: rain routed into a schedule until it forgets where it wanted to fall.",
+            "clause": "You are routed into a schedule like rain into gutters, until you forget where you wanted to fall.",
             "remedy": "Rain is meant to wander."
           },
           "wide": {
@@ -208,11 +208,11 @@
         "canonical_name": "Water core × Metal — the Root",
         "value": {
           "catalyst": {
-            "clause": "The cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers."
+            "clause": "You draw on your intuition without refilling it, and spend feeling faster than it gathers."
           },
           "friction": {
-            "clause": "The rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation.",
-            "remedy": "Rain proves itself by falling."
+            "clause": "Your care turns rigid, and you keep refining a feeling while it stays unsaid.",
+            "remedy": "People only know what you feel once you share it."
           },
           "wide": {
             "clause": "You have plenty of Metal, the cold air that gathers the rain.",
@@ -226,10 +226,10 @@
         "canonical_name": "Water core × Water — the Core",
         "value": {
           "catalyst": {
-            "clause": "The rain doubts what it felt: perception discounted, knowing deferred to louder instruments."
+            "clause": "You doubt what you felt, discount your own perception and defer to louder voices."
           },
           "friction": {
-            "clause": "The mist never lifts: so much felt and so little said that nothing ever gets checked.",
+            "clause": "You feel so much and say so little that your impressions go unchecked.",
             "remedy": "Rain still needs ground to land on."
           }
         }

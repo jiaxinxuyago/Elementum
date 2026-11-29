@@ -13,7 +13,7 @@
     "structural_interaction": "Metal directing Wood cross-polarity — precision shaping reach toward structured outcomes",
     "dm_element": "Metal",
     "k2_overview": "Your Wood moves as the Steward: growth banked in rings. You build worth the way orchards do, planted early, tended patiently, harvested honestly, replanted always. Assets in your care grow. So do people. What you build is cumulative and alive, and it pays you for the seasons you refuse to rush.",
-    "k2_functional": "You build annually: steady deposits of effort that quietly become an estate.",
+    "k2_functional": "You build year by year. Your steady effort adds up quietly until it has become an estate.",
     "adj_chips": {
       "catalyst": [
         "Patient builder",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Wealth": "Your wealth is orchard-shaped: productive assets, patient growth, income in seasons. You like what grows on its own, a skill, a plot, a stake left alone, and you let time do the heaviest lifting. It intends to.",
-      "Savings": "You save like a granary: harvests stored against winters. Rotate the stock, reinvest the surplus, and remember granaries exist so that planting can be brave.",
-      "Steady love": "You love agriculturally: devotion planted deep, tended daily, expected to fruit for decades. Choose a fellow gardener. Then keep courting through every season, even the mud ones."
+      "Wealth": "Your wealth works like an orchard, with assets that produce, patient growth, and income that comes in seasons. You like what grows by itself, such as a skill, a plot, or a stake left alone, and you let time do the heaviest lifting.",
+      "Savings": "You save like someone filling a granary, putting harvests aside for the winters. Use the oldest of it first and reinvest what is left over. You keep a store so that you have the nerve to plant boldly.",
+      "Steady love": "You love the way a farmer works land, planting devotion deep, looking after it daily, and expecting it to bear for decades. Choose a partner who gardens the same way. Then keep courting them through each season, including the muddy ones."
     },
     "k2_card": {
       "face": null,
@@ -1010,11 +1010,23 @@
       "ruling": "owner 2026-11-14: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A)",
       "replaced": "Your fortune is cumulative and alive, and it rewards the seasons you refuse to rush.",
       "with": "What you build is cumulative and alive, and it pays you for the seasons you refuse to rush."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-14_fw1": {
       "candidates.k2_overview": "Your Wood moves as the Steward: growth banked in rings. You build worth the way orchards do, planted early, tended patiently, harvested honestly, replanted always. Assets in your care grow. So do people. Your fortune is cumulative and alive, and it rewards the seasons you refuse to rush."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You build annually: steady deposits of effort that quietly become an estate.",
+      "k2_domain_readings.Wealth": "Your wealth is orchard-shaped: productive assets, patient growth, income in seasons. You like what grows on its own, a skill, a plot, a stake left alone, and you let time do the heaviest lifting. It intends to.",
+      "k2_domain_readings.Savings": "You save like a granary: harvests stored against winters. Rotate the stock, reinvest the surplus, and remember granaries exist so that planting can be brave.",
+      "k2_domain_readings.Steady love": "You love agriculturally: devotion planted deep, tended daily, expected to fruit for decades. Choose a fellow gardener. Then keep courting through every season, even the mud ones."
     }
   }
 }

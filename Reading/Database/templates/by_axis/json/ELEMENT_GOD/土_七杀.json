@@ -13,7 +13,7 @@
     "structural_interaction": "Earth pressing Water same-polarity — the dam blocking depth without permission",
     "dm_element": "Water",
     "k2_overview": "Your Earth moves as the General: mass mobilized. Your authority is siege-grade, patient, inevitable, built of logistics and will. You do not charge. You surround, supply, and wait, and what you press eventually yields. People obey your stillness more than others’ shouting. Use that gravity on real fortresses.",
-    "k2_functional": "Your order is a fortress code: few gates, hard walls, and zero exceptions after dark.",
+    "k2_functional": "You keep a small number of firm rules, and you don’t make exceptions when you are tired or under pressure.",
     "adj_chips": {
       "catalyst": [
         "Calm under pressure",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Pressure": "You metabolize pressure into foundation: loads that flatten others become your footing. The watch-point is accumulation. Mountains crack invisibly first, so audit the strain you call normal.",
-      "Command": "You command through immovability: the standard that does not shift, the decision that stays decided. It builds empires of order. Leave one gate for appeals, or the fortress becomes a wall.",
-      "Crisis": "In crisis you are the ground itself: unshaken, absorbing, the place others stand. Afterward the ground deserves surveying too. Even bedrock records every earthquake somewhere."
+      "Pressure": "You turn pressure into something to stand on, and loads that flatten other people steady you. The risk is how much you let pile up. Like a mountain, you crack first where it doesn’t show, so check the strain you have started calling normal.",
+      "Command": "You lead by not moving. Your standard holds and a decision you have made stays made, which builds a great deal of order around you. Keep one way open for people to ask you to reconsider, or your firmness turns into a wall that shuts them out.",
+      "Crisis": "When things fall apart you stay steady, take the shock, and give other people somewhere to stand. Once it is over, look at what it cost you as well. Even solid ground keeps a record of each quake, and so do you."
     },
     "k2_card": {
       "face": null,
@@ -649,6 +649,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 earth:E4-26",
       "replaced": "In your tight ship everyone has a job, and the people at home get theirs from you. You need things to run like a team, and your requests land as orders. You get what you ask for and rarely hear their ideas."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Your order is a fortress code: few gates, hard walls, and zero exceptions after dark.",
+      "k2_domain_readings.Pressure": "You metabolize pressure into foundation: loads that flatten others become your footing. The watch-point is accumulation. Mountains crack invisibly first, so audit the strain you call normal.",
+      "k2_domain_readings.Command": "You command through immovability: the standard that does not shift, the decision that stays decided. It builds empires of order. Leave one gate for appeals, or the fortress becomes a wall.",
+      "k2_domain_readings.Crisis": "In crisis you are the ground itself: unshaken, absorbing, the place others stand. Afterward the ground deserves surveying too. Even bedrock records every earthquake somewhere."
+    }
+  }
 }

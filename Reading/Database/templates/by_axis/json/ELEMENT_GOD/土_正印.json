@@ -13,7 +13,7 @@
     "structural_interaction": "Earth generating Metal cross-polarity — stability nourishing precision and opening direction",
     "dm_element": "Metal",
     "k2_overview": "Your Earth moves as the Sage: mother ground, nurture in its home element, doubled. You hold people the way land holds houses, unconditionally, for generations, without once mentioning the load. Wisdom settles in you and stays. The whole village builds on your patience. Somewhere in the acreage, keep a field that feeds only you.",
-    "k2_functional": "You think in generational wisdom: what held the family, what will hold it next.",
+    "k2_functional": "You think across generations. You ask what held the family together before and what will hold it together next.",
     "adj_chips": {
       "catalyst": [
         "Calming presence",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Knowledge": "Your knowledge is settled sediment: practical wisdom layered by years, the kind villages consult. You know what actually works. Write the almanac down. Ground should not be the only copy.",
-      "Shelter": "Your shelter is the family land itself: people return to you between every attempt at the world. Being home is holy work with no clock. Post seasons. Even land lies fallow.",
-      "Nurture": "The nourishing thread is bedrock here. Where care came early, you draw on it without thinking. Where it was missing, you became the ground yourself. Keep one plot for you."
+      "Knowledge": "What you know has settled in over years, the practical kind of wisdom a whole village comes to ask about. You know what actually works. Write it down, so that you are not the only copy.",
+      "Shelter": "You are the home people come back to between each attempt they make at the world. Being that home is sacred work with no closing time. Tell people when you are available and when you are not, because you need rest the way a field needs a fallow year.",
+      "Nurture": "The care you were given sits underneath all you do. If it came early, you draw on it without thinking. If it was missing, you became the steady one yourself. Keep one part of your life that is only for you."
     },
     "k2_card": {
       "face": null,
@@ -961,6 +961,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 earth:E4-13",
       "replaced": "You teach a thing a third time with the patience of the first. Needing the person to get there, you teach at their pace instead of your own. Whatever someone learns from you, they learn without shame."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You think in generational wisdom: what held the family, what will hold it next.",
+      "k2_domain_readings.Knowledge": "Your knowledge is settled sediment: practical wisdom layered by years, the kind villages consult. You know what actually works. Write the almanac down. Ground should not be the only copy.",
+      "k2_domain_readings.Shelter": "Your shelter is the family land itself: people return to you between every attempt at the world. Being home is holy work with no clock. Post seasons. Even land lies fallow.",
+      "k2_domain_readings.Nurture": "The nourishing thread is bedrock here. Where care came early, you draw on it without thinking. Where it was missing, you became the ground yourself. Keep one plot for you."
+    }
+  }
 }

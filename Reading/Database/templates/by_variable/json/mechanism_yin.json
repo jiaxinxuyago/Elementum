@@ -9,8 +9,8 @@
         "canonical_name": "Wood core × Wood — the Core",
         "value": {
           "base": "Things gather by kind, the Book of Changes says, and so wood stands with wood: one hedge sharing one root system, every vine raising the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade.",
-          "catalyst_turn": "Run thin, the vine doubts itself: direction borrowed, growth waiting for permission. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
-          "friction_turn": "Run heavy, the vine covers the wall: growth so dense no other light gets in, growth for growth's own sake. Thin the tendrils and let the wall breathe."
+          "catalyst_turn": "When your Wood is thin, you doubt yourself. You borrow your direction and wait for permission to grow. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
+          "friction_turn": "With Wood this strong, you cover the wall like a vine so dense that no other light gets in. You grow only to keep growing. Thin the tendrils and let the wall breathe."
         }
       },
       {
@@ -19,7 +19,7 @@
         "canonical_name": "Wood core × Fire — the Voice",
         "value": {
           "base": "Wood is warm by nature, the classics say, and fire sleeps inside it: strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.",
-          "friction_turn": "Run heavy, the burning outruns the growing: everything lit the moment it grows, no tendril left on the wall. The flame eats its own hedge. Bank the fire and let some growth stand."
+          "friction_turn": "When Fire runs heavy, you burn faster than you grow, lighting each new shoot the moment it appears. You end up using yourself as fuel. Bank the fire and let some growth stand."
         }
       },
       {
@@ -28,7 +28,7 @@
         "canonical_name": "Wood core × Earth — the Drive",
         "value": {
           "base": "The concentrated prevails over the scattered, and so wood governs earth: the root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden, land worth naming.",
-          "friction_turn": "Run heavy, the holding never stops: every wall claimed, every trellis taken, roots spread past what the vine can feed. Hold less wall, hold it deeper."
+          "friction_turn": "When you run heavy on Earth, you claim every wall and every trellis, and your roots spread past what the vine feeds. Hold less wall, and hold it deeper."
         }
       },
       {
@@ -37,7 +37,7 @@
         "canonical_name": "Wood core × Metal — the Duty",
         "value": {
           "base": "The hard prevails over the soft, and so metal comes for wood: the shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.",
-          "friction_turn": "Run heavy, the cutting never stops: cut after cut until growing feels like a fault. Too much knife leaves no vine. Step back from blades that prune for pruning's sake."
+          "friction_turn": "Under too much Metal, cut follows cut until growing itself feels like a fault to you. A vine pruned this hard has little left. Step back from people who find fault just to find fault."
         }
       },
       {
@@ -46,8 +46,8 @@
         "canonical_name": "Wood core × Water — the Root",
         "value": {
           "base": "Water gives life to wood, the old texts say, because it moistens: rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.",
-          "catalyst_turn": "Run thin, the vine outpaces the rain: ambition still reaching while the soil dries. Your chart asks you to feed the water table. Rest, read, go quiet and refill.",
-          "friction_turn": "Run heavy, the ground floods: roots soaked past drinking, growth postponed for one more season of preparation. Drain a little. Vines also need sun."
+          "catalyst_turn": "Starved of Water, you outpace the rain, and your ambition keeps reaching while the soil dries. Your chart asks you to top up your reserves. Rest, read, go quiet and refill.",
+          "friction_turn": "When Water runs too strong, the ground under you floods. You soak up more than you use and put off growing for one more season of preparation. Drain a little. Vines also need sun."
         }
       },
       {
@@ -63,8 +63,8 @@
         "key": "火_火",
         "canonical_name": "Fire core × Fire — the Core",
         "value": {
-          "catalyst_turn": "Run thin, the flame apologizes for shining: warmth dialed down, light waiting to be invited. Your chart asks you to feed the self. Take the seat at the table you keep declining.",
-          "friction_turn": "Run heavy, the flame takes the whole table: so much light up close that nothing else at it is visible, warmth that outshines the people it warms. Dim deliberately sometimes. Leave the far corners dark."
+          "catalyst_turn": "Short on Fire, you apologize for shining, dial your warmth down and wait to be invited. Your chart asks you to feed the self. Take the place at the table you keep declining.",
+          "friction_turn": "When your Fire burns too strongly, you take the whole table. You shine so brightly up close that you outshine the people you warm. Dim yourself on purpose sometimes. Leave the far corners dark."
         }
       },
       {
@@ -81,7 +81,7 @@
         "canonical_name": "Earth core × Fire — the Root",
         "value": {
           "base": "Ash is earth, the old texts say: everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest.",
-          "catalyst_turn": "Run thin, the field goes gray: duties held on cold ground, nothing warm coming in. Your chart asks you to feed the fire that feeds you. Accept warmth. Attend the feast."
+          "catalyst_turn": "When Fire runs thin, your field goes gray, with duties kept up and no warmth coming in. Your chart asks you to feed the fire that feeds you. Accept warmth when it is offered."
         }
       },
       {
@@ -90,7 +90,7 @@
         "canonical_name": "Earth core × Earth — the Core",
         "value": {
           "base": "Thick virtue carries all things, the Book of Changes says of earth: ground laid upon ground, bedrock under soil, the one element whose nature is simply to hold. Nothing reacts here. Ground settles onto ground, and the stillness deepens until whole harvests stand on it without complaint. What everything else moves through, earth remains.",
-          "friction_turn": "Run heavy, the ground packs hard: so much steadiness nothing new can root, stillness sealed into immobility. Till the field. Even good soil is improved by weather."
+          "friction_turn": "When your Earth runs too strong, you grow so steady that little new gets in, and your calm turns into not moving. Let something stir you up. Even good soil is improved by weather."
         }
       },
       {
@@ -99,7 +99,7 @@
         "canonical_name": "Earth core × Metal — the Voice",
         "value": {
           "base": "Metal is born of earth: it gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it.",
-          "friction_turn": "Run heavy, the mining never stops: everything minted, the topsoil stripped for output. Leave some ore in the ground. Your silence is part of the deposit."
+          "friction_turn": "When Metal runs heavy in you, you keep mining without a pause and strip your own topsoil for output. Leave some ore in the ground. Your silence is part of the deposit."
         }
       },
       {
@@ -108,8 +108,8 @@
         "canonical_name": "Metal core × Wood — the Drive",
         "value": {
           "base": "The hard prevails over the soft, the classics say, and so metal governs wood. The engraver's point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin: rough stock becomes inlay, bramble becomes orchard, under a point that knows what to spare.",
-          "catalyst_turn": "Run thin, the point has nothing to work: skill idling without a piece worth it. Your chart asks you to claim material. Pick one living ambition and start cutting.",
-          "friction_turn": "Run heavy, the cutting never stops: trays of half-set pieces, a point worn on material that never ends. The fine tool dulls on quantity. Cut fewer pieces, and finish them."
+          "catalyst_turn": "With Wood running thin, your skill sits idle because you have no piece worth working on. Your chart asks you to claim material. Pick one living ambition and start cutting.",
+          "friction_turn": "When Wood runs heavy for you, you keep cutting without a break and fill trays with half-set pieces. A fine tool dulls on quantity. Cut fewer pieces, and finish them."
         }
       },
       {
@@ -118,8 +118,8 @@
         "canonical_name": "Metal core × Fire — the Duty",
         "value": {
           "base": "The refined prevails over the stubborn: fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.",
-          "catalyst_turn": "Run thin, nothing tests you: a stone that keeps its first cut and calls it character. Your chart asks for heat. Take the demanding role, the audit, the arena.",
-          "friction_turn": "Run heavy, the wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves. Step off the wheel long enough to keep a facet."
+          "catalyst_turn": "Without enough Fire, no one tests you, so you keep your first cut and call it character. Your chart asks for heat. Take the demanding role, the audit or the public test.",
+          "friction_turn": "With Fire running heavy, you stay on the wheel under constant pressure with no time on the bench, and the polishing wears you thin. Step off the wheel long enough to keep a facet."
         }
       },
       {
@@ -128,8 +128,8 @@
         "canonical_name": "Metal core × Earth — the Root",
         "value": {
           "base": "Metal is born of earth, the old texts say: it lies in the mountain, gathered in stone, grown by slow pressure and the moisture of deep ground. Nothing hurries it. The mountain holds the ore for ages before any stone is cut from it, and every jewel remembers the patience of the rock that made it.",
-          "catalyst_turn": "Run thin, the mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms. Your chart asks you to feed the ground. Rest and study are the polishing, not stalling.",
-          "friction_turn": "Run heavy, the setting closes over the stone: so much preparation that the jewel never leaves the box. Comfort begins to bury what it formed. Take it out and wear it somewhere real."
+          "catalyst_turn": "When Earth is thin, your mine goes unfed, and you spend your brilliance faster than it forms. Your chart asks you to feed the ground. Rest and study are the polishing, not stalling.",
+          "friction_turn": "With Earth this heavy, you prepare so much that the jewel stays in its box. Your comfort starts to bury what it helped you form. Take it out and wear it somewhere real."
         }
       },
       {
@@ -138,8 +138,8 @@
         "canonical_name": "Metal core × Metal — the Core",
         "value": {
           "base": "Like answers like, the classics say: the same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.",
-          "catalyst_turn": "Run thin, the facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last. Your chart asks you to feed the self. Practice your craft alone until it shines.",
-          "friction_turn": "Run heavy, the setting seals itself in: so much certainty that nothing else gets past it. Honor the standard, and let one trusted voice through."
+          "catalyst_turn": "When your Metal is low, you waver, borrow your opinions and bend your standards for whoever held you last. Your chart asks you to feed the self. Practice your craft alone until it shines.",
+          "friction_turn": "When Metal runs too strong in you, you shut yourself in with so much certainty that no other view gets past it. Honor the standard, and let one trusted voice through."
         }
       },
       {
@@ -148,8 +148,8 @@
         "canonical_name": "Metal core × Water — the Voice",
         "value": {
           "base": "In the old reckoning water is metal's child: cold silver beads the morning dew, and metal, melted, runs bright as any river. The hard thing does not stay hard. At its finest facet it turns liquid, and what was fixed begins to flow, the clear stream carrying the stone's brightness out into the world.",
-          "catalyst_turn": "Run thin, this channel shows as pressure without release: much polished, little said. That is why your chart asks you to feed it. Writing, speaking, sharing work early lets the stone breathe.",
-          "friction_turn": "Run heavy, the flow turns to flood: output for its own sake, saying instead of shaping. The flood drinks the stone that feeds it. Cut the noise and the water clears."
+          "catalyst_turn": "When Water runs thin, you feel pressure with no release. You polish a lot and say little, so your chart asks you to feed it. Writing, speaking and sharing work early lets the stone breathe.",
+          "friction_turn": "With too much of this, your flow turns to flood. You produce output just to produce it and talk instead of shaping, which wears you down. Cut the noise and the water clears."
         }
       },
       {
@@ -158,8 +158,8 @@
         "canonical_name": "Water core × Earth — the Duty",
         "value": {
           "base": "The solid prevails over the flowing, and so earth contains water: banks make the stream, walls make the well, and rain without a vessel is only weather. Contained, rain becomes current, direction, force. The old texts do not call the banks a prison. They call them the reason the stream arrives.",
-          "catalyst_turn": "Run thin, nothing catches you: rain spreading wide and soaking in nowhere, freedom without force. Your chart asks for structure. Accept the role, the rhythm, the walls that aim you.",
-          "friction_turn": "Run heavy, the gutters take it all: rain routed into a schedule until it forgets where it wanted to fall. Widen the channel. Rain is meant to wander."
+          "catalyst_turn": "With Earth this thin, you spread wide like rain and soak in nowhere, free and without force. Your chart asks for structure. Accept the role, the rhythm and the limits that aim you.",
+          "friction_turn": "When Earth is too strong, you are routed into a schedule like rain into gutters, until you forget where you wanted to fall. Loosen the schedule. Rain is meant to wander."
         }
       },
       {
@@ -168,8 +168,8 @@
         "canonical_name": "Water core × Metal — the Root",
         "value": {
           "base": "Water is metal's child, the old reckoning says: dew beads on cold iron, molten metal runs like a river, and the exact hard thing releases the flowing one. So clarity feeds depth. What the whetted edge concentrates, the rain inherits, sharpness dissolved into drops and carried further than any blade could reach.",
-          "catalyst_turn": "Run thin, the cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers. Your chart asks for metal. Study something exact and drink from it.",
-          "friction_turn": "Run heavy, the rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation. Pour something out. Rain proves itself by falling."
+          "catalyst_turn": "When Metal is scarce, you draw on your intuition without refilling it, and spend feeling faster than it gathers. Your chart asks for metal. Study something exact and drink from it.",
+          "friction_turn": "When this runs too strong, your care turns rigid. You keep refining a feeling and it stays unsaid. Let something out while it is rough. People only know what you feel once you share it."
         }
       },
       {
@@ -178,8 +178,8 @@
         "canonical_name": "Water core × Water — the Core",
         "value": {
           "base": "Nothing moistens all things like water, the Book of Changes says: depth joined to depth, clouds feeding the rain that returns as cloud. There is no reaction here, only gathering. Still water clarifies, soft rain remembers, and the same softness that yields to every stone eventually wears the stone away.",
-          "catalyst_turn": "Run thin, the rain doubts what it felt: perception discounted, knowing deferred to louder instruments. Your chart asks you to feed the self. Trust one read all the way through.",
-          "friction_turn": "Run heavy, the mist never lifts: so much felt and so little said that nothing ever gets checked. Say the read aloud. Rain still needs ground to land on."
+          "catalyst_turn": "Low on Water, you doubt what you felt, discount your own perception and defer to louder voices. Your chart asks you to feed the self. Trust one read all the way through.",
+          "friction_turn": "When your Water runs heavy, you live in a mist. You feel so much and say so little that your impressions go unchecked. Say the read aloud. Rain still needs ground to land on."
         }
       }
     ]

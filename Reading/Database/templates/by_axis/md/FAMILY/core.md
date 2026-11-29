@@ -18,5 +18,5 @@
 |---|---|
 | `relation_noun` | Core |
 | `shadow_noun` | Bubble |
-| `family_line` | This energy is you — your identity and your footing among equals. |
+| `family_line` | This energy is you. It is your identity and how you stand among equals. |
 | `family_key` | self |

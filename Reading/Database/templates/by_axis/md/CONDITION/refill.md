@@ -18,6 +18,6 @@
 |---|---|
 | `term` | Refill |
 | `zh` | 生助 |
-| `defline` | Take in what feeds you — intake isn’t a crutch, it’s your engine. The two lists below are where it comes from. |
+| `defline` | Take in what feeds you. Support is what you run on, and leaning on it is not a weakness. The two lists below show where it comes from. |
 | `appr_tail` | take in what feeds you. |
 | `kind` | remedy verb |

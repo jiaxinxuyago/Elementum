@@ -11,7 +11,20 @@
   "candidates": {
     "relation_noun": "Root",
     "shadow_noun": "Cage",
-    "family_line": "What feeds and backs you — the support and learning you run on.",
+    "family_line": "This is what feeds and backs you. It is the support and learning you run on.",
     "family_key": "resource"
-  }
+  },
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "family_line": "What feeds and backs you — the support and learning you run on."
+    }
+  },
+  "$provenance": [
+    {
+      "field": "family_line",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "1 line(s), see __ore.retired_2026-11-29_humanized"
+    }
+  ]
 }

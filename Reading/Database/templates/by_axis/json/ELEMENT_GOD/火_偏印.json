@@ -13,7 +13,7 @@
     "structural_interaction": "Fire generating Earth same-polarity — warmth as activation source for stability",
     "dm_element": "Earth",
     "k2_overview": "Your Fire moves as the Alchemist: illumination in a closed vessel. Your insight comes in flashes, sudden clarity that lights a whole cavern, then dims while you sketch what you saw. You understand things sideways, by vision rather than proof. Keep notebooks. The flashes are real, and unrecorded lightning teaches no one.",
-    "k2_functional": "You think in flashes: whole answers arriving lit, proofs assembled after.",
+    "k2_functional": "You think in flashes. The whole answer arrives at once, and you work out the proof afterward.",
     "adj_chips": {
       "catalyst": [
         "Sees it whole",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Learning": "You learn by ignition: nothing for weeks, then a spark takes and you consume a field in days. Honor the cycle. Keep fuel stacked for when the flash comes.",
-      "Intuition": "Your intuition arrives as vision: sudden, whole, and correct more often than you can justify. Note it immediately. The flash fades faster than the truth it showed.",
-      "Solitude": "Your solitude is the dark that makes flashes visible: crowds wash out your signal. Reserve real darkness, evenings unplugged, questions held alone. Then carry the light out."
+      "Learning": "You learn in bursts. For weeks you take in little, then a spark catches and you get through a whole field in days. Respect that cycle. Keep material stacked and ready for when the spark comes.",
+      "Intuition": "Your intuition comes as a vision, sudden and whole, and it is right more often than you know how to explain. Write it down at once. You lose the picture faster than the truth in it stops being true.",
+      "Solitude": "You need to be alone to see your own flashes of insight, because a crowd washes them out. Set aside real darkness, with evenings unplugged and questions you hold alone. Then carry what you saw back out to people."
     },
     "k2_card": {
       "face": null,
@@ -515,6 +515,20 @@
       "ruling": "Owner 2026-10-17: round-2 majors R2-3 (the reader's need as the cause) and R2-4 (neutral people) approved; the round-2 Minor fixes (A3 excluded)",
       "finding": "R2 fire:F2-12+R2-4",
       "replaced": "Working something out, you go quiet on everyone around you. Because you think best alone rather than with others, you leave the people beside you on their own. Your partner and friends get days of silence with no word on why."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You think in flashes: whole answers arriving lit, proofs assembled after.",
+      "k2_domain_readings.Learning": "You learn by ignition: nothing for weeks, then a spark takes and you consume a field in days. Honor the cycle. Keep fuel stacked for when the flash comes.",
+      "k2_domain_readings.Intuition": "Your intuition arrives as vision: sudden, whole, and correct more often than you can justify. Note it immediately. The flash fades faster than the truth it showed.",
+      "k2_domain_readings.Solitude": "Your solitude is the dark that makes flashes visible: crowds wash out your signal. Reserve real darkness, evenings unplugged, questions held alone. Then carry the light out."
+    }
+  }
 }

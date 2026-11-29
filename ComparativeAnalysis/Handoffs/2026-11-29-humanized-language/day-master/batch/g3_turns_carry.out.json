@@ -1082,7 +1082,7 @@
  {
   "id": "ELEMENT_PAIR/水_水::mechanism.catalyst_turn",
   "text": "When your own Water runs low, the spring thins and every current slows to a trickle, and each effort draws on a source nothing is refilling. Rest first, then decide.",
-  "new": "When your own Water runs low, you are like a spring that has thinned out. Each effort draws on a reserve that isn't being refilled. Rest first, then decide."
+  "new": "When your own Water runs low, you are like a spring that has thinned out. Each effort takes from a supply that isn't being refilled. Rest first, then decide."
  },
  {
   "id": "ELEMENT_PAIR/水_水::mechanism.friction_turn",

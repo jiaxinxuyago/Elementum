@@ -13,7 +13,7 @@
     "structural_interaction": "Water setting standard for Fire cross-polarity — depth asking whether warmth is sustainable",
     "dm_element": "Fire",
     "k2_overview": "Your Water moves as the Magistrate: navigable law, order that flows. You govern the way good rivers govern valleys, setting course without shouting, adjusting to terrain while staying a river. Your rules bend around cases and still arrive at the sea. It is the subtlest authority, and people obey it thinking they chose to.",
-    "k2_functional": "Your order runs like a canal: dug once with care, then carrying everyone’s traffic for decades.",
+    "k2_functional": "Your sense of order works like a canal. You dig it once with care, and it carries other people’s traffic for decades.",
     "adj_chips": {
       "catalyst": [
         "Follows through",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Career": "Your career advances by navigation: reading currents, timing passages, arriving at rank without visible strain. Diplomacy, coordination, the harbor-master roles. Your course is quiet and it compounds.",
-      "Status": "Your standing spreads like watershed reputation: carried by word of mouth into places you have never been. Tend the source. Everything downstream tastes of it.",
-      "Order": "Your order is current-shaped: rules that adapt to terrain yet keep direction. People experience your governance as ease. Document the channel, or it evaporates when you do."
+      "Career": "You move up in a career by navigating. You read the currents, time your moves, and reach rank without visible strain. Diplomacy, coordination, and harbor-master roles suit you. Your progress is quiet and it compounds.",
+      "Status": "Your reputation travels by word of mouth into places you have not been, the way water runs downstream. Look after the source, meaning how you actually behave. What people hear about you later carries the taste of it.",
+      "Order": "The rules you set bend to the situation and still keep their direction. People find being managed by you easy. Write down how you do it, or the method disappears when you leave."
     },
     "k2_card": {
       "face": null,
@@ -609,6 +609,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 water:W4-13",
       "replaced": "Slowly earned trust is the only trust you believe. You would rather earn trust over a year than win it in a day, since quick trust feels false. Work that needed you this month goes to someone with an easier smile."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Your order runs like a canal: dug once with care, then carrying everyone’s traffic for decades.",
+      "k2_domain_readings.Career": "Your career advances by navigation: reading currents, timing passages, arriving at rank without visible strain. Diplomacy, coordination, the harbor-master roles. Your course is quiet and it compounds.",
+      "k2_domain_readings.Status": "Your standing spreads like watershed reputation: carried by word of mouth into places you have never been. Tend the source. Everything downstream tastes of it.",
+      "k2_domain_readings.Order": "Your order is current-shaped: rules that adapt to terrain yet keep direction. People experience your governance as ease. Document the channel, or it evaporates when you do."
+    }
+  }
 }

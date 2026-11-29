@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "同聲相應，同氣相求",
       "base": "Metal answers metal, the old texts say: strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
-      "catalyst_turn": "With too little Metal, the edge has no weight behind it and every cut costs more than it takes. The line goes thin in the middle. Sleep before you decide anything.",
-      "friction_turn": "With too much Metal, the blade grinds on itself with nothing to cut and every argument becomes a test of who holds the harder line. Hand the edge one real job this week."
+      "catalyst_turn": "With too little Metal, you have no weight behind your edge, and every cut costs you more than it gains. Your resolve thins out halfway through. Sleep before you decide anything.",
+      "friction_turn": "With too much Metal, you grind on yourself for lack of real work, and you turn every argument into a test of who holds the harder line. Hand the edge one real job this week."
     },
     "function": {
       "primary": "body",
@@ -36,16 +36,16 @@
         "remedy": "Sleep before you decide anything."
       },
       "friction": {
-        "clause": "The blade grinds on itself with nothing to cut.",
+        "clause": "The blade grinds on itself for lack of real work.",
         "remedy": "Hand the edge one real job this week."
       },
       "unrooted": {
-        "clause": "The self stands without roots: an edge with nothing under it, form held on will alone.",
+        "clause": "You stand without roots and hold your form on will alone.",
         "remedy": "Feed the self. Borrow ground and practice."
       },
       "excess": {
-        "clause": "Metal this heavy needs water to take the point off, or the edge cuts everything the same.",
-        "remedy": "Let it flow out: one thing said, one thing shipped."
+        "clause": "Metal this heavy needs water to take the point off, or your edge cuts whatever it meets.",
+        "remedy": "Let it flow out. Say one thing and ship one thing."
       },
       "thin": {
         "clause": "Metal is a small thing in you, an edge kept short and used only where it counts.",
@@ -54,17 +54,17 @@
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "The facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last.",
+        "clause": "You waver, borrow your opinions and bend your standards for whoever held you last.",
         "remedy": "Practice your craft alone until it shines."
       },
       "friction": {
-        "clause": "The setting seals itself in: so much certainty that nothing else gets past it."
+        "clause": "You shut yourself in with so much certainty that no other view gets past it."
       }
     },
     "mechanism_yin": {
       "base": "Like answers like, the classics say: the same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.",
-      "catalyst_turn": "Run thin, the facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last. Your chart asks you to feed the self. Practice your craft alone until it shines.",
-      "friction_turn": "Run heavy, the setting seals itself in: so much certainty that nothing else gets past it. Honor the standard, and let one trusted voice through."
+      "catalyst_turn": "When your Metal is low, you waver, borrow your opinions and bend your standards for whoever held you last. Your chart asks you to feed the self. Practice your craft alone until it shines.",
+      "friction_turn": "When Metal runs too strong in you, you shut yourself in with so much certainty that no other view gets past it. Honor the standard, and let one trusted voice through."
     },
     "head": "Metal strengthens {the archetype}",
     "head_yin": "Metal sets {the archetype}",
@@ -79,6 +79,18 @@
     "backlog_dips_tg_pattern": {
       "mind": "Your judgment holds like your frame does: conclusions struck once and kept, worth re-testing on a schedule.",
       "action": "Decisions become motion fast in you: once judged, a thing is already being done."
+    },
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Metal, the edge has no weight behind it and every cut costs more than it takes. The line goes thin in the middle. Sleep before you decide anything.",
+      "mechanism.friction_turn": "With too much Metal, the blade grinds on itself with nothing to cut and every argument becomes a test of who holds the harder line. Hand the edge one real job this week.",
+      "carry.friction.clause": "The blade grinds on itself with nothing to cut.",
+      "carry.unrooted.clause": "The self stands without roots: an edge with nothing under it, form held on will alone.",
+      "carry.excess.clause": "Metal this heavy needs water to take the point off, or the edge cuts everything the same.",
+      "carry.excess.remedy": "Let it flow out: one thing said, one thing shipped.",
+      "carry_yin.catalyst.clause": "The facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last.",
+      "carry_yin.friction.clause": "The setting seals itself in: so much certainty that nothing else gets past it.",
+      "mechanism_yin.catalyst_turn": "Run thin, the facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last. Your chart asks you to feed the self. Practice your craft alone until it shines.",
+      "mechanism_yin.friction_turn": "Run heavy, the setting seals itself in: so much certainty that nothing else gets past it. Honor the standard, and let one trusted voice through."
     }
   },
   "$provenance": [
@@ -465,6 +477,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1 (\"Approve all other fixes besides the four system-level items\"), A3 excluded",
       "finding": "R4 metal:MR4-02",
       "replaced": "Seek Fire, the Order energy. Fire is heat with a deadline that gives your force a direction and a judge. Let it soften what Metal hardens. With no outside measure in view, you answer only to yourself. Set one goal with a date others can see, and meet it. Help one newcomer find their feet in their own way."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "10 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

@@ -13,7 +13,7 @@
     "structural_interaction": "Fire generating Earth same-polarity — warmth as natural source of stable deposits",
     "dm_element": "Fire",
     "k2_overview": "Your Earth moves as the Artisan: ground that sets a table. Nourishment is your native act, the meal made, the household provisioned, the comfort arranged before anyone asked. You produce abundance the way fields do, reliably and without spectacle. People leave your care fed in ways they cannot fully name.",
-    "k2_functional": "You express through provision more than proclamation. The full pantry is your love letter.",
+    "k2_functional": "You show love by providing more than by announcing it. A full pantry is how you tell people you care.",
     "adj_chips": {
       "catalyst": [
         "Gives first",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Expression": "Your expression is the kept table: cooking, homemaking, the craft of comfort itself. It looks humble and it is foundational. Whole families run on exactly what you make daily.",
-      "Enjoyment": "You enjoy the settled pleasures: harvest meals, familiar comforts, the deep satisfaction of enough. Let abundance be enjoyed, not only stored. A pantry is for feasts as well as winters.",
-      "Children": "Children grow sturdy in your keeping: fed on time, held warmly, raised on rhythm. Yours is the house they bring their own children back to. Build it knowing that."
+      "Expression": "You express yourself by keeping a good table and a comfortable home, through cooking and the craft of looking after people. It looks humble, and whole families run on what you make each day.",
+      "Enjoyment": "You like the settled pleasures, such as a harvest meal, familiar comforts, and the deep satisfaction of having enough. Enjoy what you have gathered as well as storing it. You filled the pantry for feasts as much as for winters.",
+      "Children": "Children grow sturdy in your care because you feed them on time, hold them warmly, and raise them on a steady rhythm. They bring their own children back to your house one day. Build it with that in mind."
     },
     "k2_card": {
       "face": null,
@@ -63,7 +63,7 @@
     },
     "fn_reading": {
       "catalyst": {
-        "define": "As a catalyst, the gate opens only a crack and little comes through at once. The little that does is modest and useful and asks for no audience.",
+        "define": "This energy is on your side, and it comes out a little at a time. What you share is modest and useful, and you ask for no audience.",
         "ledger": [
           {
             "word": "Gives first",
@@ -92,7 +92,7 @@
         ]
       },
       "friction": {
-        "define": "As a friction, the gate stays open for anyone in need. Being needed feels like home, but your own plans wait while the supply runs down.",
+        "define": "Here the energy takes more from you than it gives. You keep giving to anyone in need, and being needed feels like home. Meanwhile your own plans wait and your reserves run down.",
         "ledger": [
           {
             "word": "Never stops giving",
@@ -641,6 +641,22 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 earth:E5-07",
       "replaced": "Being unhurried means your work takes the time it takes. Enjoying the making matters more to you than the deadline, and faster hands get their work out first. Some of the credit goes to them."
+    },
+    {
+      "field": "fn_reading, k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "6 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You express through provision more than proclamation. The full pantry is your love letter.",
+      "k2_domain_readings.Expression": "Your expression is the kept table: cooking, homemaking, the craft of comfort itself. It looks humble and it is foundational. Whole families run on exactly what you make daily.",
+      "k2_domain_readings.Enjoyment": "You enjoy the settled pleasures: harvest meals, familiar comforts, the deep satisfaction of enough. Let abundance be enjoyed, not only stored. A pantry is for feasts as well as winters.",
+      "k2_domain_readings.Children": "Children grow sturdy in your keeping: fed on time, held warmly, raised on rhythm. Yours is the house they bring their own children back to. Build it knowing that.",
+      "fn_reading.catalyst.define": "As a catalyst, the gate opens only a crack and little comes through at once. The little that does is modest and useful and asks for no audience.",
+      "fn_reading.friction.define": "As a friction, the gate stays open for anyone in need. Being needed feels like home, but your own plans wait while the supply runs down."
+    }
+  }
 }

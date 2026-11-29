@@ -11,7 +11,7 @@
   "candidates": {
     "term": "Underfueled",
     "zh": "身弱",
-    "defline": "Your core burns more than it takes in — the right intake is what your chart asks for. Built in, not a mood.",
+    "defline": "You use more energy than you take in, so your chart asks for the right kind of support. This is how you are built. It is not a passing mood.",
     "cond_tail": "it burns more than it takes in.",
     "fold_verdict": "refill the tank.",
     "reading": {
@@ -61,5 +61,18 @@
     "run_short": "RULED 2026-11-29 (owner CC2 A)",
     "run_headline": "RULED 2026-11-29 (owner CC2 A)",
     "reading": "RULED 2026-10-20 (owner, last round Q1–Q10): O1 kept as drafted, the balance diagram dropped (Q2), row 2 one line plus a Codex link (Q3), three gifts and three costs with no heading (Q4, Q5), three scenes (Q6: the fourth dropped), the Channel/Refill/Keep line plus the function rows (Q7); Underfueled and Balanced follow sentence for sentence (Q8); Balanced costs mild as drafted (Q9); live with the merge build (Q10)."
-  }
+  },
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "defline": "Your core burns more than it takes in — the right intake is what your chart asks for. Built in, not a mood."
+    }
+  },
+  "$provenance": [
+    {
+      "field": "defline",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "1 line(s), see __ore.retired_2026-11-29_humanized"
+    }
+  ]
 }

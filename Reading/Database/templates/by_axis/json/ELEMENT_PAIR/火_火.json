@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "同明相照，同類相求",
       "base": "Fire meets fire and neither has to fight the other for air, the old texts say: like lights shine on each other, and like seeks like. One flame set beside another takes nothing from it. Each feeds on what it was given and both grow brighter for the company, until the shared heat outruns what any single hearth can hold. Fire is the one element fed by its own kind and spent by it.",
-      "catalyst_turn": "With too little Fire, the flame runs on its own fuel with no second light to borrow warmth from, and the day costs more than it returns. Rest beside someone else's fire once a week.",
-      "friction_turn": "With too much Fire, the blaze outgrows its hearth and every light nearby reads as a rival for the same air. Warmth meant for company turns to glare. Finish one thing before lighting the next."
+      "catalyst_turn": "With too little Fire, you run on your own fuel with no second light to borrow warmth from, and each day costs you more than it returns. Rest beside someone else's fire once a week.",
+      "friction_turn": "With too much Fire, you outgrow your hearth and treat every bright person nearby as a rival for the same air. Your warmth turns to glare. Finish one thing before lighting the next."
     },
     "function": {
       "primary": "body",
@@ -32,35 +32,35 @@
     "cta_verdict": "You are your own engine and your own company, so you do your best work beside an equal rather than under anyone's wing.",
     "carry": {
       "catalyst": {
-        "clause": "the flame runs on its own fuel with no second light to borrow warmth from",
+        "clause": "you run on your own fuel with no second light to borrow warmth from",
         "remedy": "Rest beside someone else's fire once a week."
       },
       "friction": {
-        "clause": "the blaze outgrows its hearth and every light nearby reads as a rival for the same air",
+        "clause": "you outgrow your hearth and treat every bright person nearby as a rival for the same air",
         "remedy": "Finish one thing before lighting the next."
       },
       "unrooted": {
-        "clause": "No fire of your own under the day: warmth borrowed from whoever stands nearest.",
-        "remedy": "Build one small hearth: a habit that is only yours."
+        "clause": "You have no fire of your own, and you borrow warmth from whoever stands nearest.",
+        "remedy": "Build one small hearth, a habit that is only yours."
       },
       "excess": {
-        "clause": "Fire past its task: a blaze that needs ground under it before it has anything left to warm.",
-        "remedy": "Give it earth: one slow and solid job, finished."
+        "clause": "Your Fire burns past its task and needs ground under it to have anything left to warm.",
+        "remedy": "Give it earth. Finish one slow and solid job."
       },
       "thin": {
-        "clause": "Fire kept low, and rightly: a small flame that lights the day without eating it.",
+        "clause": "Your Fire is kept low, and rightly, a small flame that lights the day without eating it.",
         "remedy": "Keep it small. Feed it only what it asks."
       }
     },
     "carry_yin": {
       "friction": {
-        "clause": "The flame takes the whole table: so much light up close that nothing else at it is visible.",
+        "clause": "You take the whole table, shining so brightly up close that no one else at it is visible.",
         "remedy": "Leave the far corners dark."
       }
     },
     "mechanism_yin": {
-      "catalyst_turn": "Run thin, the flame apologizes for shining: warmth dialed down, light waiting to be invited. Your chart asks you to feed the self. Take the seat at the table you keep declining.",
-      "friction_turn": "Run heavy, the flame takes the whole table: so much light up close that nothing else at it is visible, warmth that outshines the people it warms. Dim deliberately sometimes. Leave the far corners dark."
+      "catalyst_turn": "Short on Fire, you apologize for shining, dial your warmth down and wait to be invited. Your chart asks you to feed the self. Take the place at the table you keep declining.",
+      "friction_turn": "When your Fire burns too strongly, you take the whole table. You shine so brightly up close that you outshine the people you warm. Dim yourself on purpose sometimes. Leave the far corners dark."
     },
     "head": "Fire brightens {the archetype}",
     "head_yin": "Fire joins {the archetype}",
@@ -75,7 +75,21 @@
       "action": "Conviction moves you instantly: the moment you see it, you are already lit."
     },
     "retired_v3_definition_catalyst": "Fire is your Body, and running thin, it is the energy behind your warmth: sociability, drive, the lift that makes mornings possible. Yours runs in bursts, so depletion shows as dimness with people you love.\n\nBright in public, flat at home. The laugh still performs, the plans still get made, and the people closest to you get whatever is left, which lately is not much. Warmth on an empty tank comes out as effort.\n\nA light that never recharges becomes an act. Schedule recovery like meetings: real breaks between social blocks, daylight before screens, one morning a week with no one to perform for. Cancel something small today and feel what returns.",
-    "retired_v3_definition_friction": "Fire is your Body, and running over, it is more heat than your days can spend: sleep that will not come, intensity leaking into every conversation, rest that feels like a punishment.\n\nMagnetic, exhausting, on at all hours. The group chat gets voice notes at midnight, small plans become productions, and stillness itches so badly that even holidays get scheduled like campaigns.\n\nHeat needs somewhere honest to go or it goes everywhere. Train to actual sweat most days. Keep one evening a week completely unplanned and endure it. Put the phone down an hour before bed and let the engine actually idle."
+    "retired_v3_definition_friction": "Fire is your Body, and running over, it is more heat than your days can spend: sleep that will not come, intensity leaking into every conversation, rest that feels like a punishment.\n\nMagnetic, exhausting, on at all hours. The group chat gets voice notes at midnight, small plans become productions, and stillness itches so badly that even holidays get scheduled like campaigns.\n\nHeat needs somewhere honest to go or it goes everywhere. Train to actual sweat most days. Keep one evening a week completely unplanned and endure it. Put the phone down an hour before bed and let the engine actually idle.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Fire, the flame runs on its own fuel with no second light to borrow warmth from, and the day costs more than it returns. Rest beside someone else's fire once a week.",
+      "mechanism.friction_turn": "With too much Fire, the blaze outgrows its hearth and every light nearby reads as a rival for the same air. Warmth meant for company turns to glare. Finish one thing before lighting the next.",
+      "carry.catalyst.clause": "the flame runs on its own fuel with no second light to borrow warmth from",
+      "carry.friction.clause": "the blaze outgrows its hearth and every light nearby reads as a rival for the same air",
+      "carry.unrooted.clause": "No fire of your own under the day: warmth borrowed from whoever stands nearest.",
+      "carry.unrooted.remedy": "Build one small hearth: a habit that is only yours.",
+      "carry.excess.clause": "Fire past its task: a blaze that needs ground under it before it has anything left to warm.",
+      "carry.excess.remedy": "Give it earth: one slow and solid job, finished.",
+      "carry.thin.clause": "Fire kept low, and rightly: a small flame that lights the day without eating it.",
+      "carry_yin.friction.clause": "The flame takes the whole table: so much light up close that nothing else at it is visible.",
+      "mechanism_yin.catalyst_turn": "Run thin, the flame apologizes for shining: warmth dialed down, light waiting to be invited. Your chart asks you to feed the self. Take the seat at the table you keep declining.",
+      "mechanism_yin.friction_turn": "Run heavy, the flame takes the whole table: so much light up close that nothing else at it is visible, warmth that outshines the people it warms. Dim deliberately sometimes. Leave the far corners dark."
+    }
   },
   "$provenance": [
     {
@@ -349,6 +363,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1, A3 excluded; \"1A 2A 3A, then run round 5\"",
       "finding": "R5 cross:X5-01",
       "replaced": "Your Body is the strength the whole of you stands on. Fire makes it warm, so you recover by doing. In balance, the warmth holds steady and you spend no faster than you refill. Peers and contests feed you as fast as they tire you."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "12 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

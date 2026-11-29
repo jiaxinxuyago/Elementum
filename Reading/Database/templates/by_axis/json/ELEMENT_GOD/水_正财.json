@@ -13,7 +13,7 @@
     "structural_interaction": "Earth directing Water cross-polarity — stability containing depth into productive form",
     "dm_element": "Earth",
     "k2_overview": "Your Water moves as the Steward: current disciplined into irrigation. You manage flows, income streams, schedules, family logistics, with the calm of a well-run canal. Nothing floods, nothing dries. It is unglamorous mastery, and every life around you runs smoother because your channels hold.",
-    "k2_functional": "You administer gracefully: systems, budgets, routines that run without drought.",
+    "k2_functional": "You run things gracefully. Your systems, budgets, and routines keep working without running dry.",
     "adj_chips": {
       "catalyst": [
         "Saves first",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Wealth": "Your wealth is flow-managed: salaries channeled, streams diversified, leaks found early. You prosper by routing, not risking. Map the canals once a year and the money keeps reaching where you sent it.",
-      "Savings": "You save in reservoirs: automatic diversions filling quiet pools. Name each pool’s purpose, storm, harvest, joy, and the discipline becomes drinkable.",
-      "Steady love": "You love in reliable supply: presence delivered daily, needs anticipated, storms weathered by good infrastructure. Choose someone who notices plumbing. Then surprise the schedule occasionally. Even canals enjoy weather."
+      "Wealth": "You manage wealth as a flow. You direct your salary, spread your income across several streams, and find leaks early. You prosper by routing money, not by risking it. Review where it all goes once a year, and it keeps arriving where you sent it.",
+      "Savings": "You save by setting up automatic transfers that quietly fill separate pools. Give each pool a purpose, such as a storm, a harvest, or a joy. Once you do, your discipline becomes something you get to drink from.",
+      "Steady love": "You love by being a reliable supply. You show up daily, see needs coming, and get through storms because you prepared. Choose someone who notices that quiet work. Then break your own schedule with a surprise from time to time."
     },
     "k2_card": {
       "face": null,
@@ -92,7 +92,7 @@
         ]
       },
       "friction": {
-        "define": "As a friction, more comes at you than feels safe and you close the gate on it. Chances pass by before the water settles.",
+        "define": "This energy wears on you. More comes at you than feels safe, so you shut it out, and chances pass you by before you feel settled enough to take them.",
         "ledger": [
           {
             "word": "Holds it back",
@@ -586,11 +586,24 @@
       "ruling": "owner 2026-11-14: FW1 A (fate words rewritten as how to use what the reader has; BIZ_07 pillar 3, PL2 A)",
       "replaced": "Map the canals once a year and fortune stays irrigated.",
       "with": "Map the canals once a year and the money keeps reaching where you sent it."
+    },
+    {
+      "field": "fn_reading, k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "5 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-14_fw1": {
       "candidates.k2_domain_readings.Wealth": "Your wealth is flow-managed: salaries channeled, streams diversified, leaks found early. You prosper by routing, not risking. Map the canals once a year and fortune stays irrigated."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You administer gracefully: systems, budgets, routines that run without drought.",
+      "k2_domain_readings.Wealth": "Your wealth is flow-managed: salaries channeled, streams diversified, leaks found early. You prosper by routing, not risking. Map the canals once a year and the money keeps reaching where you sent it.",
+      "k2_domain_readings.Savings": "You save in reservoirs: automatic diversions filling quiet pools. Name each pool’s purpose, storm, harvest, joy, and the discipline becomes drinkable.",
+      "k2_domain_readings.Steady love": "You love in reliable supply: presence delivered daily, needs anticipated, storms weathered by good infrastructure. Choose someone who notices plumbing. Then surprise the schedule occasionally. Even canals enjoy weather.",
+      "fn_reading.friction.define": "As a friction, more comes at you than feels safe and you close the gate on it. Chances pass by before the water settles."
     }
   }
 }

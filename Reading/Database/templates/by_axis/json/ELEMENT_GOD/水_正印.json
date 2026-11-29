@@ -13,7 +13,7 @@
     "structural_interaction": "Water generating Wood cross-polarity — depth nourishing reach and opening form",
     "dm_element": "Wood",
     "k2_overview": "Your Water moves as the Sage: the source spring, nourishment that never announces itself. Care flows from you the way aquifers feed valleys, invisibly, constantly, taken for granted precisely because it never fails. You absorb others’ storms and hand back calm. Watch your own water table. Springs fail silently first.",
-    "k2_functional": "You think in absorbed understanding: knowledge soaked up whole, recalled as instinct.",
+    "k2_functional": "You learn by soaking knowledge up whole. Later it comes back to you as instinct.",
     "adj_chips": {
       "catalyst": [
         "Calming presence",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Knowledge": "Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Let people find the spring.",
-      "Shelter": "Your shelter is stillness: people pour out their storms and you hand back a level surface. That absorption has a cost curve. Drain what you take in somewhere safe.",
-      "Nurture": "The nourishing thread runs like groundwater. Where care came early, you draw on it without thinking. You refill it where it ran dry."
+      "Knowledge": "You soak up what you know from each source you touch, more than you study it. You know more than your credentials show. Let it come to the surface where people will find it.",
+      "Shelter": "People pour out their storms to you and you hand them back calm. Taking all that in costs more the longer you do it. Find somewhere safe to let out what you have absorbed.",
+      "Nurture": "Care runs under your life like groundwater. If you were looked after early, you use that supply without thinking. In the places it ran dry, you do the refilling yourself."
     },
     "k2_card": {
       "face": null,
@@ -687,11 +687,23 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
       "replaced": "see __ore.retired_2026-11-29_fw3"
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "__ore": {
     "retired_2026-11-29_fw3": {
       "candidates.k2_domain_readings.Knowledge": "Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Springs are meant to be found."
+    },
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You think in absorbed understanding: knowledge soaked up whole, recalled as instinct.",
+      "k2_domain_readings.Knowledge": "Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Let people find the spring.",
+      "k2_domain_readings.Shelter": "Your shelter is stillness: people pour out their storms and you hand back a level surface. That absorption has a cost curve. Drain what you take in somewhere safe.",
+      "k2_domain_readings.Nurture": "The nourishing thread runs like groundwater. Where care came early, you draw on it without thinking. You refill it where it ran dry."
     }
   }
 }

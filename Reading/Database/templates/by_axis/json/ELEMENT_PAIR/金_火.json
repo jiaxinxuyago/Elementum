@@ -19,8 +19,8 @@
     "mechanism": {
       "classic": "精勝堅，故火勝金",
       "base": "Fire tames metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
-      "catalyst_turn": "With too little Fire, the steel never reaches the forge and stays hard, cold and unshaped. Strength that answers to no one never gets its shape. Take on one deadline you did not set.",
-      "friction_turn": "With too much Fire, the forge runs hotter than the blade can take, and the edge softens under every demand until nothing holds a line. Sleep on the next demand before you answer it."
+      "catalyst_turn": "With too little Fire, you are steel that has not been through the forge. Your strength answers to no one, so it stays unshaped. Take on one deadline you did not set.",
+      "friction_turn": "With too much Fire, you face more heat than you are built for, and you soften with every demand until you stop holding your line. Sleep on the next demand before you answer it."
     },
     "function": {
       "primary": "order",
@@ -34,7 +34,7 @@
     "cta_verdict": "You work harder for a standard someone else set than for one of your own, and you usually go looking for one.",
     "carry": {
       "catalyst": {
-        "clause": "The steel never reaches the forge and stays hard, cold and unshaped.",
+        "clause": "The steel does not reach the forge and stays hard, cold and unshaped.",
         "remedy": "Take on one deadline you did not set."
       },
       "friction": {
@@ -42,32 +42,32 @@
         "remedy": "Sleep on the next demand before you answer it."
       },
       "wide": {
-        "clause": "Fire is one thing you never run short of, the forge the steel is shaped in.",
+        "clause": "Fire is one thing you do not run short of, the forge the steel is shaped in.",
         "remedy": "Use it. Take the job that has a judge."
       },
       "missing": {
-        "clause": "No forge anywhere near the steel, so nothing ever tests the edge or gives it a shape.",
-        "remedy": "Borrow heat. A coach, a deadline, someone allowed to say no."
+        "clause": "No forge is near your steel, so no one tests your edge or gives it a shape.",
+        "remedy": "Borrow heat from a coach, a deadline or someone who says no."
       },
       "spared": {
-        "clause": "No fire near the steel, and better so, since nothing presses a thin edge out of shape.",
+        "clause": "No fire is near the steel, which suits you, since no pressure bends a thin edge.",
         "remedy": "Leave it cold. Set your own standards for now."
       },
       "thin": {
-        "clause": "A small fire by the steel, enough to warm it and not enough to soften the edge.",
-        "remedy": "Keep it small. One standard at a time."
+        "clause": "A small fire burns by the steel, enough to warm it and not enough to soften the edge.",
+        "remedy": "Keep it small, one standard at a time."
       },
       "excess": {
-        "clause": "Too much fire for this much metal, so the edge melts before it takes a shape.",
-        "remedy": "Step back from the heat. Fewer judges, more sleep."
+        "clause": "You have too much fire for this much metal, so the edge melts before it takes a shape.",
+        "remedy": "Step back from the pressure. Ask fewer opinions and sleep more."
       }
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "Nothing tests you: a stone that keeps its first cut and calls it character."
+        "clause": "No one tests you, so you keep your first cut and call it character."
       },
       "friction": {
-        "clause": "The wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves.",
+        "clause": "You stay on the wheel under constant pressure, and the polishing wears you thin.",
         "remedy": "Step off the wheel long enough to keep a facet."
       },
       "wide": {
@@ -77,8 +77,8 @@
     },
     "mechanism_yin": {
       "base": "The refined prevails over the stubborn: fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.",
-      "catalyst_turn": "Run thin, nothing tests you: a stone that keeps its first cut and calls it character. Your chart asks for heat. Take the demanding role, the audit, the arena.",
-      "friction_turn": "Run heavy, the wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves. Step off the wheel long enough to keep a facet."
+      "catalyst_turn": "Without enough Fire, no one tests you, so you keep your first cut and call it character. Your chart asks for heat. Take the demanding role, the audit or the public test.",
+      "friction_turn": "With Fire running heavy, you stay on the wheel under constant pressure with no time on the bench, and the polishing wears you thin. Step off the wheel long enough to keep a facet."
     },
     "head": "Fire forges {the archetype}",
     "head_yin": "Fire clears {the archetype}",
@@ -92,6 +92,23 @@
     "retired_v3_definition_friction": "Fire is your Order, and as a friction, it is pressure landing on reserves that are already low: every demand feels urgent, so you answer all of them and recover from none.\n\nResponsible to a fault, respected, quietly clenched. The calendar fills with other people’s emergencies, the jaw stays tight through dinner, and the standards keep getting met at costs nobody around you sees. Saying no still feels more dangerous than being drained does.\n\nEvery demand you absorb is a choice wearing a disguise. Choose openly instead: name the two obligations that pay you back and practice a slow no on the rest. Build one pressure-free hour into every day. Before accepting anything new, say what it replaces.",
     "backlog_dips_tg_pattern": {
       "action": "Under real pressure you act cleaner: crisis burns off your hesitation."
+    },
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Fire, the steel never reaches the forge and stays hard, cold and unshaped. Strength that answers to no one never gets its shape. Take on one deadline you did not set.",
+      "mechanism.friction_turn": "With too much Fire, the forge runs hotter than the blade can take, and the edge softens under every demand until nothing holds a line. Sleep on the next demand before you answer it.",
+      "carry.catalyst.clause": "The steel never reaches the forge and stays hard, cold and unshaped.",
+      "carry.wide.clause": "Fire is one thing you never run short of, the forge the steel is shaped in.",
+      "carry.missing.clause": "No forge anywhere near the steel, so nothing ever tests the edge or gives it a shape.",
+      "carry.missing.remedy": "Borrow heat. A coach, a deadline, someone allowed to say no.",
+      "carry.spared.clause": "No fire near the steel, and better so, since nothing presses a thin edge out of shape.",
+      "carry.thin.clause": "A small fire by the steel, enough to warm it and not enough to soften the edge.",
+      "carry.thin.remedy": "Keep it small. One standard at a time.",
+      "carry.excess.clause": "Too much fire for this much metal, so the edge melts before it takes a shape.",
+      "carry.excess.remedy": "Step back from the heat. Fewer judges, more sleep.",
+      "carry_yin.catalyst.clause": "Nothing tests you: a stone that keeps its first cut and calls it character.",
+      "carry_yin.friction.clause": "The wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves.",
+      "mechanism_yin.catalyst_turn": "Run thin, nothing tests you: a stone that keeps its first cut and calls it character. Your chart asks for heat. Take the demanding role, the audit, the arena.",
+      "mechanism_yin.friction_turn": "Run heavy, the wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves. Step off the wheel long enough to keep a facet."
     }
   },
   "$provenance": [
@@ -590,6 +607,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 fire:F4-11",
       "replaced": "Your Order is the rules you answer to and the rank you hold by them. Fire lights it, so standards reach you. As a friction, pressure piles up faster than you rest, and every demand feels like yours to meet. You end up tired and doubting yourself."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "15 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

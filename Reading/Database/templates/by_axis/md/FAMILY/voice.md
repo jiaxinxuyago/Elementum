@@ -18,5 +18,5 @@
 |---|---|
 | `relation_noun` | Voice |
 | `shadow_noun` | Echo |
-| `family_line` | What you put out — your expression, talent, and voice. |
+| `family_line` | This is what you put out. It is your expression, your talent and your voice. |
 | `family_key` | output |

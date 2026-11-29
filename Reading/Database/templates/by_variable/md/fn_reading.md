@@ -72,7 +72,7 @@
 
 | Field | Value |
 |---|---|
-| `catalyst.define` | As a catalyst, little passes the gate. Each piece has to be worth it, and your care goes into the few you let go. |
+| `catalyst.define` | This energy does you good, and it keeps you selective. You let few pieces go, each has to be worth it, and your care goes into those few. |
 | `catalyst.ledger[0].word` | Loves the craft |
 | `catalyst.ledger[0].angles.drive` | You love the craft for its own sake, whatever the thing you are making. Shaping something with care is where you feel most at home, and the hours pass without your counting them. What you make shows that it was enjoyed in the making. |
 | `catalyst.ledger[0].angles.cost_self` | Loving the craft draws you back to the work above almost anything else. You need part of every day to go into making something, and other plans wait their turn. Friends and sleep get whatever evenings the craft leaves over. |
@@ -85,7 +85,7 @@
 | `catalyst.ledger[2].angles.drive` | Showing how a thing is done comes more easily to you than explaining it. You trust your hands over your words, and teach by doing it next to someone rather than telling them. Learners leave you with the feel of the craft in their fingers. |
 | `catalyst.ledger[2].angles.cost_self` | Teaching by doing takes your time twice, since you would rather do a thing beside someone than write it down. You teach that way even where a note would do. Whole afternoons of your own work go to lessons a page could carry. |
 | `catalyst.ledger[2].angles.cost_others` | You teach whoever learns from you by doing the whole thing yourself. Your own way is the one you know works, so you teach it rather than let them try another. You send them off with a method that holds, learned at your side. |
-| `friction.define` | As a friction, the gate stays wide open, since making is how you feel real. Your strength runs out through your hands faster than it comes back. |
+| `friction.define` | You pay for this energy. You keep making without a pause, since making is how you feel real, and your strength leaves through your hands faster than it comes back. |
 | `friction.ledger[0].word` | Hard to please |
 | `friction.ledger[0].angles.drive` | Pleasing you takes exactness. A thing has to be right in every detail before it pleases you, and you check the small part rather than enjoy the whole. You are allowed to be pleased by a thing that is nearly right. |
 | `friction.ledger[0].angles.cost_self` | Being hard to please costs you the pleasure. Since your pleasure has to be earned, you hold it back rather than enjoy what is only nice. You never get back an evening spent waiting to be pleased. |
@@ -103,7 +103,7 @@
 
 | Field | Value |
 |---|---|
-| `catalyst.define` | As a catalyst, the gate opens rarely and what does come out is sharp. Your finest work waits for a moment with an audience. |
+| `catalyst.define` | Your chart gains from this energy, though you use it rarely. What you put out is sharp, and you save your finest work for a moment with an audience. |
 | `catalyst.ledger[0].word` | Says it straight |
 | `catalyst.ledger[0].angles.drive` | Saying it straight is the only way you know. A softened truth feels like a lie with manners to you, and you name what is wrong rather than smoothing it over. Whoever asks your view walks away with the real one. |
 | `catalyst.ledger[0].angles.cost_self` | Being straight costs you the welcome. Because being right out loud matters more than comfort to you, you say the unsaid thing and lose a few invitations. What you want is a circle where honesty counts as a kindness. |
@@ -116,7 +116,7 @@
 | `catalyst.ledger[2].angles.drive` | Being watched brings out your best work. A thing done unseen feels half real to you, and you perform with someone watching rather than practice alone. Anyone in the seats gets years of your craft in a single hour. |
 | `catalyst.ledger[2].angles.cost_self` | Your best needs a witness. With no one there to rise for, you let the private hours go slack rather than drill them, and the talent that grows unseen stays small. Applause is what you are after, and an empty hall gives none. |
 | `catalyst.ledger[2].angles.cost_others` | You save your best for an audience. A crowd feels more worth rising for than one person, and you perform for strangers over the people nearest you. Those closest to you get you after the show, the shine already spent. |
-| `friction.define` | As a friction, the gate stays wide open, since being exact is how you feel safe. Your edge comes out before your warmth, and closeness pays for it. |
+| `friction.define` | This one comes at a price. You hold very little back, since being exact is how you feel safe. People meet your edge before your warmth, and closeness pays for it. |
 | `friction.ledger[0].word` | Too direct |
 | `friction.ledger[0].angles.drive` | Direct is the only setting you have for the truth. A softened answer feels like a lie you would have to keep up, so you say it exactly rather than gently. You only ever wanted to be believed, and the hurt was never the point. |
 | `friction.ledger[0].angles.cost_self` | Direct talk costs you people who would have stayed. Being right counts for more with you than a welcome, so you say the hard thing and lose easy company. You lose the company you came for each time you say it that directly. |
@@ -382,7 +382,7 @@
 
 | Field | Value |
 |---|---|
-| `catalyst.define` | As a catalyst, the gate opens only a crack and little comes through at once. The little that does is modest and useful and asks for no audience. |
+| `catalyst.define` | This energy is on your side, and it comes out a little at a time. What you share is modest and useful, and you ask for no audience. |
 | `catalyst.ledger[0].word` | Gives first |
 | `catalyst.ledger[0].angles.drive` | Giving comes to you before the question does. Being useful is how you feel you belong, so you give first rather than wait to be asked. The people around you are looked after before they feel the lack. |
 | `catalyst.ledger[0].angles.cost_self` | Before the asking, you have usually already given. Because the gift comes before the need, you never learn whether you were wanted or only useful. Underneath, you want to be wanted for more than what you bring. |
@@ -395,7 +395,7 @@
 | `catalyst.ledger[2].angles.drive` | Enough is a place you can live in. Being happy with what is here comes easier than wanting, so you enjoy what you have rather than chase what you lack. There is a peace in your home that money rarely buys. |
 | `catalyst.ledger[2].angles.cost_self` | Being happy with enough spares you a lot of chasing. Because contentment feels like wisdom, you settle for what is here instead of asking for more. Chances you never pushed for go to people who did. |
 | `catalyst.ledger[2].angles.cost_others` | At home, enough is the mood you set. Since you are content with enough, you let others rest rather than push them harder. Those close to you live free of the itch of always wanting more. |
-| `friction.define` | As a friction, the gate stays open for anyone in need. Being needed feels like home, but your own plans wait while the supply runs down. |
+| `friction.define` | Here the energy takes more from you than it gives. You keep giving to anyone in need, and being needed feels like home. Meanwhile your own plans wait and your reserves run down. |
 | `friction.ledger[0].word` | Never stops giving |
 | `friction.ledger[0].angles.drive` | Giving is the one thing you never run out of. Since being useful feels more like you than being rested, you keep giving after the supply behind it goes quiet. You are free to stop before you have nothing left to give. |
 | `friction.ledger[0].angles.cost_self` | Giving without stopping is how you avoid asking what you need. Because running low feels better than asking, you give the rest you needed to whoever is next in line. You go without the rest the giving runs on. |
@@ -413,7 +413,7 @@
 
 | Field | Value |
 |---|---|
-| `catalyst.define` | As a catalyst, the gate opens late. Nothing of yours comes through until it is ready, and then it comes out blunt and complete. |
+| `catalyst.define` | This energy helps you, and it is slow to start. You hold your work back until it is ready, and then you deliver it whole and without softening. |
 | `catalyst.ledger[0].word` | Proves it |
 | `catalyst.ledger[0].angles.drive` | Proving a point matters more to you than making it. Because a finished thing argues better than you could out loud, you would rather prove an idea than pitch it. Your work arrives whole, and it answers the doubters by itself. |
 | `catalyst.ledger[0].angles.cost_self` | Proving it is the only kind of winning you trust. Since you prove rather than pitch, you let the chances that needed a quick yes go by. Ideas that were yours first end up with other people's names on them. |
@@ -426,7 +426,7 @@
 | `catalyst.ledger[2].angles.drive` | Rules read to you as first drafts. Since you would rather fix a bad rule than follow it, you rewrite it in the doing and in plain sight. The people who come after you inherit a rule that works. |
 | `catalyst.ledger[2].angles.cost_self` | Rewriting a rule is your answer to one that makes no sense. Each time you choose to fix it rather than obey it, you lose the credit that following it would earn. On paper, you look like trouble. |
 | `catalyst.ledger[2].angles.cost_others` | When a rule stops making sense, you rewrite it with people still standing on it. Since you fix it rather than keep the peace, you change the footing with no warning. The rule you found pointless was somebody's floor. |
-| `friction.define` | As a friction, the gate stays open and anything held in feels false to you. Your strength drains into more than each moment needs. |
+| `friction.define` | This energy costs you, because holding something in feels false to you and so it all comes out. You put more of your strength into each moment than it needs. |
 | `friction.ledger[0].word` | Pushes back |
 | `friction.ledger[0].angles.drive` | Pushing back is your first reply to almost anything. Because agreeing feels like giving something up, you push against a plan rather than check if you mind it. You are allowed to say yes and lose nothing of yourself. |
 | `friction.ledger[0].angles.cost_self` | Pushing back is how you keep hold of yourself in a group. Since giving in feels like disappearing, you push against help as much as against orders. You end up pushing away the help you most needed. |
@@ -1033,7 +1033,7 @@
 
 | Field | Value |
 |---|---|
-| `catalyst.define` | As a catalyst, little comes through the gate, and what does get through is sharp. Your few words cut where many would not. |
+| `catalyst.define` | This energy supports your chart, and it makes you sparing. You say little, and the little you say is sharp. A few of your words cut where many would not. |
 | `catalyst.ledger[0].word` | Quick-witted |
 | `catalyst.ledger[0].angles.drive` | Your wit answers before your care does, and mostly you let it. Since being quick is how you know you are awake, you put the quick answer ahead of the careful one. Talk turns lively the moment you join it. |
 | `catalyst.ledger[0].angles.cost_self` | When talk gets hard, you reach the witty line before the honest one. You stay quick rather than get caught feeling something, until your wit lands where plain words belonged. Underneath the jokes, you want to be known as well as enjoyed. |
@@ -1108,7 +1108,7 @@
 | `catalyst.ledger[2].angles.drive` | You show up every day the same way, noticed or not. You value being counted on over being exciting, and you show up on dull days too. Whole teams quietly lean on you without saying so. |
 | `catalyst.ledger[2].angles.cost_self` | Showing up daily is your way of staying sure of someone. You keep the routine over your rest, since a missed day feels like a crack. Your own plans wait for a gap in a week that has none. |
 | `catalyst.ledger[2].angles.cost_others` | What you give the ones you love is that you keep showing up. You hand them presence rather than surprise, and you let them know each day's shape in advance. Life with you is steady and seldom brings anything unexpected. |
-| `friction.define` | As a friction, more comes at you than feels safe and you close the gate on it. Chances pass by before the water settles. |
+| `friction.define` | This energy wears on you. More comes at you than feels safe, so you shut it out, and chances pass you by before you feel settled enough to take them. |
 | `friction.ledger[0].word` | Holds it back |
 | `friction.ledger[0].angles.drive` | You hold money back long after holding it back makes sense. Having it in the pool feels safer than having it out, so you hold it rather than use it. Remember that you were after the safety more than the money. |
 | `friction.ledger[0].angles.cost_self` | Holding back keeps the floor from dropping. You hold money rather than using it even on things you need, because a smaller balance feels like danger. You pay for holding back with the things you needed and never bought. |

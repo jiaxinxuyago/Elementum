@@ -18,5 +18,5 @@
 |---|---|
 | `relation_noun` | Root |
 | `shadow_noun` | Cage |
-| `family_line` | What feeds and backs you — the support and learning you run on. |
+| `family_line` | This is what feeds and backs you. It is the support and learning you run on. |
 | `family_key` | resource |

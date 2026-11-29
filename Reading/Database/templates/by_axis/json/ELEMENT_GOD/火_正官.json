@@ -13,7 +13,7 @@
     "structural_interaction": "Fire setting standard for Metal cross-polarity — the forge that refines and grants recognition",
     "dm_element": "Metal",
     "k2_overview": "Your Fire moves as the Magistrate: civic light, authority that illuminates. You carry rules the way lighthouses carry flame, visibly, warmly, for everyone’s navigation. People follow your lead because it brightens rather than binds. Office becomes you. Keep the light public and tended, and rank will keep arriving on its own.",
-    "k2_functional": "You carry order like a lantern: visible standards others steer by, kept lit at personal cost.",
+    "k2_functional": "You carry your standards like a lantern. Other people steer by them, and keeping them lit costs you personally.",
     "adj_chips": {
       "catalyst": [
         "Keeps every promise",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Career": "Your career runs on visible service: roles where leading and lighting are the same act. Teaching, governance, the public face of good systems. Seek podiums attached to substance.",
-      "Status": "Your standing is luminous and watched: warmth draws the credit and the scrutiny together. Live as if lit, because you are. The honest glow survives every inspection.",
-      "Order": "Your order is inspirational: people comply because you made the rule glow with purpose. That is rare governance. Write things down too. Light needs a lamp when you leave."
+      "Career": "Your career runs on service people get to see, in roles where leading and shedding light are the same act. Teaching, governance, and being the public face of a good system all fit. Look for a platform with real substance behind it.",
+      "Status": "Your standing is bright and it is watched, because your warmth draws credit and scrutiny together. Live as if you were lit up, because you are. If your glow is honest, it survives being inspected.",
+      "Order": "People follow your rules because you showed them the purpose behind each one. Few people govern that way. Write the rules down as well, so they still work when you are gone."
     },
     "k2_card": {
       "face": null,
@@ -977,6 +977,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1 (\"Approve all other fixes besides the four system-level items\"), A3 excluded",
       "finding": "R4 cross:X4-06",
       "replaced": "A rule you learned once stays in force after it stops helping. The rules that steady you also hold you in, until you keep the correct one over the useful one. You wrote most of these rules yourself and are free to retire them."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You carry order like a lantern: visible standards others steer by, kept lit at personal cost.",
+      "k2_domain_readings.Career": "Your career runs on visible service: roles where leading and lighting are the same act. Teaching, governance, the public face of good systems. Seek podiums attached to substance.",
+      "k2_domain_readings.Status": "Your standing is luminous and watched: warmth draws the credit and the scrutiny together. Live as if lit, because you are. The honest glow survives every inspection.",
+      "k2_domain_readings.Order": "Your order is inspirational: people comply because you made the rule glow with purpose. That is rare governance. Write things down too. Light needs a lamp when you leave."
+    }
+  }
 }

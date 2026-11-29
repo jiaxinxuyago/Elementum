@@ -27,8 +27,8 @@
       ]
     },
     "k2_domain_readings": {
-      "Expression": "Your expression bears fruit: gardens, meals, projects that people can taste and hold. Make output a rhythm rather than an event. An orchard produces because producing is simply what it does.",
-      "Enjoyment": "You enjoy abundance in its natural forms: tables full, gardens loud, seasons honored with their own pleasures. Guard the fallow time too. Delight, like soil, needs its resting years.",
+      "Expression": "What you express ends up as something people get to taste and hold, like a garden, a meal, or a finished project. Make producing a rhythm, not an occasion. An orchard bears because bearing is what it does.",
+      "Enjoyment": "You enjoy plenty in its natural forms, a full table, a noisy garden, each season marked with its own pleasures. Protect your quiet stretches as well. Your delight needs rest between crops, the way soil does.",
       "Children": "You are patient with children and students. You feed them, give them space, and let them grow at their own speed rather than yours, and you enjoy the raising more than the results."
     },
     "k2_card": {
@@ -632,6 +632,18 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 wood:W5-T4",
       "replaced": "You put comfort first for those in your care too. You would rather see them happy now than stretched, and you pick the easy choice over the useful one. You trade the effort they would grow on for an hour of ease."
+    },
+    {
+      "field": "k2_domain_readings",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "2 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_domain_readings.Expression": "Your expression bears fruit: gardens, meals, projects that people can taste and hold. Make output a rhythm rather than an event. An orchard produces because producing is simply what it does.",
+      "k2_domain_readings.Enjoyment": "You enjoy abundance in its natural forms: tables full, gardens loud, seasons honored with their own pleasures. Guard the fallow time too. Delight, like soil, needs its resting years."
+    }
+  }
 }

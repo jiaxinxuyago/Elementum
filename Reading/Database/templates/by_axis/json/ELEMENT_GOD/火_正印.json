@@ -13,7 +13,7 @@
     "structural_interaction": "Fire generating Earth cross-polarity — warmth nourishing stability and opening movement",
     "dm_element": "Earth",
     "k2_overview": "Your Fire moves as the Sage: hearth-wisdom, knowledge kept warm for others. You learned at somebody’s fireside, or built the fireside you never had, and now people gather at yours, fed soup and stories and courage. Your teaching glows rather than lectures. Keep logs aside for your own cold nights too.",
-    "k2_functional": "You think in warm stories: knowledge kept as tales that teach without lecturing.",
+    "k2_functional": "You think in warm stories. You keep what you know as tales, and they teach people without a lecture.",
     "adj_chips": {
       "catalyst": [
         "Good listener",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Knowledge": "Your knowledge lives as story: wisdom kept warm and passed mouth to mouth. You remember what mattered, not what was footnoted. Tell it often. Stories die refrigerated.",
-      "Shelter": "Your shelter is firelight: people arrive cold and leave believing in themselves. That rekindling is rare medicine. Notice who only visits to warm their hands, and bank accordingly.",
-      "Nurture": "The nourishing thread glows in you. Where care came early, you draw on it without thinking. Where the hearth was cold, you lit your own. Let someone tend you for once."
+      "Knowledge": "You keep what you know as stories, and you pass them on by telling them. You remember what mattered, not what was in the footnotes. Tell them often, because a story left untold goes cold.",
+      "Shelter": "People come to you cold and leave believing in themselves, as if they had sat by a fire. That is a rare thing to give. Notice who only visits to warm their hands, and ration your warmth to match.",
+      "Nurture": "The nourishing you received glows in you. When it arrived early, you rely on it without a thought. If the home you grew up in was cold, you lit your own fire. Let someone look after you for once."
     },
     "k2_card": {
       "face": null,
@@ -643,6 +643,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1 (\"Approve all other fixes besides the four system-level items\"), A3 excluded",
       "finding": "R4 fire:F4-04",
       "replaced": "Keeping the home as it is matters to you, even when the people you shelter want a change. Leaving things comfortable seems gentler to you than any plan that unsettles them. Just as your people are ready to move, you keep them in place."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You think in warm stories: knowledge kept as tales that teach without lecturing.",
+      "k2_domain_readings.Knowledge": "Your knowledge lives as story: wisdom kept warm and passed mouth to mouth. You remember what mattered, not what was footnoted. Tell it often. Stories die refrigerated.",
+      "k2_domain_readings.Shelter": "Your shelter is firelight: people arrive cold and leave believing in themselves. That rekindling is rare medicine. Notice who only visits to warm their hands, and bank accordingly.",
+      "k2_domain_readings.Nurture": "The nourishing thread glows in you. Where care came early, you draw on it without thinking. Where the hearth was cold, you lit your own. Let someone tend you for once."
+    }
+  }
 }

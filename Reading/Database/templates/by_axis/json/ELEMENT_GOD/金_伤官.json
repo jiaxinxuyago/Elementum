@@ -13,7 +13,7 @@
     "structural_interaction": "Earth generating Metal cross-polarity — precision that structurally exceeds its container",
     "dm_element": "Earth",
     "k2_overview": "Your Metal moves as the Virtuoso: an edge that performs. You cut with style, argue like a fencing match, and produce work so sharp it draws blood and applause in the same stroke. Standards bore you unless you set them. Authority irritates you unless it earned itself. The world calls it attitude. It is precision refusing dullness.",
-    "k2_functional": "Your wit cuts clean and quotable. People fear your reviews and collect them.",
+    "k2_functional": "Your wit is sharp and easy to quote. People fear your reviews, and they collect them too.",
     "adj_chips": {
       "catalyst": [
         "Says it straight",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Talent": "Your talent is the brilliant edge: work with finish other people cannot reach. Sign it, show it, price it properly. Metal brilliance that stays sheathed reads as arrogance without the receipts.",
-      "Performance": "You perform with precision: the flawless delivery, the duel won in public. Choose stages where exactness shines, competitions, critiques, crafts. Applause for sharpness is the kind you can actually live on.",
-      "Defiance": "Your defiance is the refusal to dull: standards no supervisor can lower, corners you will not round. Aim it at shoddiness rather than at every hand holding a clipboard. Rebellion with a portfolio wins."
+      "Talent": "Your gift is a level of finish other people are unable to reach. Sign your work, show it, and price it properly. If you keep that brilliance hidden, people read it as arrogance with no proof behind it.",
+      "Performance": "You perform with precision, in a flawless delivery or a contest won in front of people. Choose stages that reward exactness, such as competitions, critiques, and crafts. Applause for being sharp is the kind that pays your way.",
+      "Defiance": "Your defiance shows up as standards you won’t lower, whoever is asking. Aim it at careless work, not at every person in charge. When you push back, bring the work that proves your point."
     },
     "k2_card": {
       "face": null,
@@ -63,7 +63,7 @@
     },
     "fn_reading": {
       "catalyst": {
-        "define": "As a catalyst, the gate opens rarely and what does come out is sharp. Your finest work waits for a moment with an audience.",
+        "define": "Your chart gains from this energy, though you use it rarely. What you put out is sharp, and you save your finest work for a moment with an audience.",
         "ledger": [
           {
             "word": "Says it straight",
@@ -92,7 +92,7 @@
         ]
       },
       "friction": {
-        "define": "As a friction, the gate stays wide open, since being exact is how you feel safe. Your edge comes out before your warmth, and closeness pays for it.",
+        "define": "This one comes at a price. You hold very little back, since being exact is how you feel safe. People meet your edge before your warmth, and closeness pays for it.",
         "ledger": [
           {
             "word": "Too direct",
@@ -619,6 +619,22 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 metal:MR4-03",
       "replaced": "As a catalyst, little leaves the gate and what does come out is sharp. Your finest work waits for a moment with an audience."
+    },
+    {
+      "field": "fn_reading, k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "6 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "Your wit cuts clean and quotable. People fear your reviews and collect them.",
+      "k2_domain_readings.Talent": "Your talent is the brilliant edge: work with finish other people cannot reach. Sign it, show it, price it properly. Metal brilliance that stays sheathed reads as arrogance without the receipts.",
+      "k2_domain_readings.Performance": "You perform with precision: the flawless delivery, the duel won in public. Choose stages where exactness shines, competitions, critiques, crafts. Applause for sharpness is the kind you can actually live on.",
+      "k2_domain_readings.Defiance": "Your defiance is the refusal to dull: standards no supervisor can lower, corners you will not round. Aim it at shoddiness rather than at every hand holding a clipboard. Rebellion with a portfolio wins.",
+      "fn_reading.catalyst.define": "As a catalyst, the gate opens rarely and what does come out is sharp. Your finest work waits for a moment with an audience.",
+      "fn_reading.friction.define": "As a friction, the gate stays wide open, since being exact is how you feel safe. Your edge comes out before your warmth, and closeness pays for it."
+    }
+  }
 }

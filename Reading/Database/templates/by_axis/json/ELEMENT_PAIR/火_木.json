@@ -16,8 +16,8 @@
     "mechanism": {
       "classic": "木性溫暖，火伏其中",
       "base": "Wood is what a fire is made of before it is a fire. The warmth sits in the grain of a dry branch for years, waiting on one spark, and once the branch takes the flame has its shape and its hours. Fed on green wood a fire smokes and sulks, and fed on seasoned wood it burns steady into the night and leaves embers hot enough to start the morning.",
-      "catalyst_turn": "With too little Wood, the fire has nothing long to feed on, a bright start that drops to embers before the work is done. Keep one slow book going beside the fast ones.",
-      "friction_turn": "With too much Wood, the logs are stacked higher than the flame can climb, so much to take in that nothing gets lit. Finish one small thing before you read another word."
+      "catalyst_turn": "With too little Wood, you have no slow fuel to feed on, so you start bright and drop to embers before the work is done. Keep one slow book going beside the fast ones.",
+      "friction_turn": "With too much Wood, you stack the logs higher than your flame climbs, and with so much to take in you light none of it. Finish one small thing before you read another word."
     },
     "function": {
       "primary": "mind",
@@ -31,7 +31,7 @@
     "cta_verdict": "You learn by growing an idea rather than collecting it, so you understand late and keep it for good.",
     "carry": {
       "catalyst": {
-        "clause": "The fire has nothing long to feed on, a bright start that drops to embers.",
+        "clause": "Your fire has no slow fuel to feed on, so you start bright and drop to embers.",
         "remedy": "Keep one slow book going beside the fast ones."
       },
       "friction": {
@@ -39,23 +39,23 @@
         "remedy": "Finish one small thing before you read another word."
       },
       "wide": {
-        "clause": "Wood is one thing you never run short of, the fuel laid ready for your fire.",
+        "clause": "Wood is one thing you have in good supply, the fuel laid ready for your fire.",
         "remedy": "Light something with it this week."
       },
       "missing": {
-        "clause": "Nothing dry to put on the fire, so it lives on quick scraps and goes out early.",
+        "clause": "You have no dry wood for the fire, so it lives on quick scraps and goes out early.",
         "remedy": "Ask someone older for the long version once a week."
       },
       "spared": {
-        "clause": "No Wood to pile on, and the fire is brighter for the open air.",
+        "clause": "You have no Wood to pile on, and the fire is brighter for the open air.",
         "remedy": "Act on what you already know."
       },
       "thin": {
-        "clause": "A little Wood in the fire, enough to catch and not enough to smother it.",
-        "remedy": "Keep it small. One book at a time."
+        "clause": "A little Wood feeds the fire, enough to catch and not enough to smother it.",
+        "remedy": "Keep it small, one book at a time."
       },
       "excess": {
-        "clause": "Wood piled past use and the fire blazes past its task, all flare and no lasting warmth.",
+        "clause": "With Wood piled past use, your fire blazes past its task, a flare with no lasting warmth.",
         "remedy": "Take in less. Put one idea to work."
       }
     },
@@ -93,7 +93,18 @@
       "body": "Green time restores the thinker: gardens, walks, and living things refill your fuel."
     },
     "retired_v3_definition_catalyst": "Wood is your Mind, and as a catalyst, it is how your fuel accumulates: skills stacked, books finished, friendships tended, people learned from over years. What you gather quietly becomes what you later spend as brilliance.\n\nCurious, collecting, in it for the long arc. The bookshelf is a biography, the mentors are chosen carefully, and the flash of insight that impresses everyone was in fact ten quiet years arriving on time.\n\nBrilliance is mostly patience with good storage. Keep one slow project that grows monthly, a course, a craft, a language, and refuse to rush it. Finish books. Choose one person to learn from properly this year and stay teachable.",
-    "retired_v3_definition_friction": "Wood is your Mind, and as a friction, it is gathering as a way of postponing: one more certification, one more plan, readiness that keeps moving its own finish line.\n\nPrepared, credentialed, still waiting. The folder of plans is immaculate, the qualifications outnumber the attempts, and every new course quietly buys another season of not being tested. Somewhere the learning stopped being fuel and became shelter.\n\nReadiness is proven only in the open. Book the thing you have been training for, this month, at whatever level you are. Let one plan ship at eighty percent. When the urge to prepare rises, ask what it is protecting you from."
+    "retired_v3_definition_friction": "Wood is your Mind, and as a friction, it is gathering as a way of postponing: one more certification, one more plan, readiness that keeps moving its own finish line.\n\nPrepared, credentialed, still waiting. The folder of plans is immaculate, the qualifications outnumber the attempts, and every new course quietly buys another season of not being tested. Somewhere the learning stopped being fuel and became shelter.\n\nReadiness is proven only in the open. Book the thing you have been training for, this month, at whatever level you are. Let one plan ship at eighty percent. When the urge to prepare rises, ask what it is protecting you from.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Wood, the fire has nothing long to feed on, a bright start that drops to embers before the work is done. Keep one slow book going beside the fast ones.",
+      "mechanism.friction_turn": "With too much Wood, the logs are stacked higher than the flame can climb, so much to take in that nothing gets lit. Finish one small thing before you read another word.",
+      "carry.catalyst.clause": "The fire has nothing long to feed on, a bright start that drops to embers.",
+      "carry.wide.clause": "Wood is one thing you never run short of, the fuel laid ready for your fire.",
+      "carry.missing.clause": "Nothing dry to put on the fire, so it lives on quick scraps and goes out early.",
+      "carry.spared.clause": "No Wood to pile on, and the fire is brighter for the open air.",
+      "carry.thin.clause": "A little Wood in the fire, enough to catch and not enough to smother it.",
+      "carry.thin.remedy": "Keep it small. One book at a time.",
+      "carry.excess.clause": "Wood piled past use and the fire blazes past its task, all flare and no lasting warmth."
+    }
   },
   "$provenance": [
     {
@@ -383,6 +394,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1 (\"Approve all other fixes besides the four system-level items\"), A3 excluded",
       "finding": "R4 wood:W4-M7",
       "replaced": "Your Mind is where the world soaks in and becomes yours. Wood makes it grow. As a catalyst, less comes in than you need, whether new thought or a safe place to think it. You run dry long before you feel full again."
+    },
+    {
+      "field": "carry, mechanism",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "9 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

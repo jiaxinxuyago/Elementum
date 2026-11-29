@@ -17,8 +17,8 @@
     "mechanism": {
       "classic": "因水潤而能生",
       "base": "Water is the forest's first food, the old texts say. Rain comes down through the leaves and sinks to the roots, and the tree drinks what it cannot see. Nothing grows on dry ground. A season of steady rain raises the whole wood a hand higher, while a season of flood loosens the soil and sets the trunk adrift. The tree is only ever as tall as the water under it allows.",
-      "catalyst_turn": "With too little Water, the forest grows on thin rain, every new leaf paid from the trunk's own store. Learn the whole thing before you take a step.",
-      "friction_turn": "With too much Water, the ground goes soft under the tree and the roots drink past the point of growing. Set one plan on firm ground and build it."
+      "catalyst_turn": "With too little Water, you grow on thin rain and pay for every new leaf from your own store. Learn the whole thing before you take a step.",
+      "friction_turn": "With too much Water, your ground goes soft and you keep taking in long after it stops helping you grow. Set one plan on firm ground and build it."
     },
     "function": {
       "primary": "mind",
@@ -32,11 +32,11 @@
     "cta_verdict": "You understand things by soaking in them rather than studying them, and your best decisions come after a night's sleep instead of a second search.",
     "carry": {
       "catalyst": {
-        "clause": "the forest grows on thin rain, every new leaf paid from the trunk's own store",
+        "clause": "you grow on thin rain and pay for every new leaf from your own store",
         "remedy": "Learn the whole thing before you take a step."
       },
       "friction": {
-        "clause": "the ground goes soft under the tree and the roots drink past the point of growing",
+        "clause": "your ground goes soft and you keep taking in long after it stops helping you grow",
         "remedy": "Set one plan on firm ground and build it."
       },
       "wide": {
@@ -45,24 +45,24 @@
       },
       "missing": {
         "clause": "No rain reaches the roots, so the tree grows on whatever the air gives it.",
-        "remedy": "Borrow rain. A teacher, a library card, one quiet hour."
+        "remedy": "Borrow rain from a teacher, a library card or one quiet hour."
       },
       "spared": {
         "clause": "No rain falls on this tree, and it stands drier and steadier for it.",
         "remedy": "Leave it dry. Act on what you already know."
       },
       "thin": {
-        "clause": "A little rain and no more, enough to keep the leaves from curling.",
-        "remedy": "Keep it small. One read, one decision."
+        "clause": "You get a little rain and no more, enough to keep the leaves from curling.",
+        "remedy": "Keep it small, with one read and then one decision."
       },
       "excess": {
-        "clause": "Too much water lifts the tree off its ground, fed past rooting, drifting where the current goes.",
-        "remedy": "Drain it. Less thinking, one thing built."
+        "clause": "Too much Water lifts you off your ground, and you drift where the current goes.",
+        "remedy": "Drain it. Think less and build one thing."
       }
     },
     "carry_yin": {
       "catalyst": {
-        "clause": "The vine outpaces the rain: ambition still reaching while the soil dries."
+        "clause": "You outpace the rain, and your ambition keeps reaching while the soil dries."
       },
       "friction": {
         "remedy": "Vines also need sun."
@@ -74,8 +74,8 @@
     },
     "mechanism_yin": {
       "base": "Water gives life to wood, the old texts say, because it moistens: rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.",
-      "catalyst_turn": "Run thin, the vine outpaces the rain: ambition still reaching while the soil dries. Your chart asks you to feed the water table. Rest, read, go quiet and refill.",
-      "friction_turn": "Run heavy, the ground floods: roots soaked past drinking, growth postponed for one more season of preparation. Drain a little. Vines also need sun."
+      "catalyst_turn": "Starved of Water, you outpace the rain, and your ambition keeps reaching while the soil dries. Your chart asks you to top up your reserves. Rest, read, go quiet and refill.",
+      "friction_turn": "When Water runs too strong, the ground under you floods. You soak up more than you use and put off growing for one more season of preparation. Drain a little. Vines also need sun."
     },
     "head": "Water feeds {the archetype}",
     "head_yin": "Water wakes {the archetype}",
@@ -89,7 +89,21 @@
       "body": "Deep sleep is your classroom too: the rest that soaks you is what growth drinks."
     },
     "retired_v3_definition_catalyst": "Water is your Mind, and as a catalyst, it is how you refill: quiet intake, reading, long conversations, time alone that lets impressions settle into understanding. Your thinking improves in direct proportion to your rest.\n\nReflective, absorbent, better after silence. The best ideas surface in the shower, on the walk, in the hour nobody needed anything, and a rushed week leaves you strangely stupid in ways sleep alone does not fix.\n\nUnderstanding arrives on its own schedule and only through an open door. Hold one screen-free hour before bed. Take the walk before the decision. Keep a note of what surfaces there, because it will be the truest thinking you do.",
-    "retired_v3_definition_friction": "Water is your Mind, and as a friction, it is intake past the point of use: one more book, one more opinion, reflection turning into stalling. More input now costs you clarity instead of adding it.\n\nThoughtful to the point of drowning in it. Podcasts on double speed, three browsers of research, friends polled until their answers cancel out, and the decision still standing exactly where it stood a month ago.\n\nA mind can also overwater. Close the intake and let what you know settle: set a decision date and honor it, act on the last book before opening the next, and take one full day a week with nothing new coming in."
+    "retired_v3_definition_friction": "Water is your Mind, and as a friction, it is intake past the point of use: one more book, one more opinion, reflection turning into stalling. More input now costs you clarity instead of adding it.\n\nThoughtful to the point of drowning in it. Podcasts on double speed, three browsers of research, friends polled until their answers cancel out, and the decision still standing exactly where it stood a month ago.\n\nA mind can also overwater. Close the intake and let what you know settle: set a decision date and honor it, act on the last book before opening the next, and take one full day a week with nothing new coming in.",
+    "retired_2026-11-29_humanized": {
+      "mechanism.catalyst_turn": "With too little Water, the forest grows on thin rain, every new leaf paid from the trunk's own store. Learn the whole thing before you take a step.",
+      "mechanism.friction_turn": "With too much Water, the ground goes soft under the tree and the roots drink past the point of growing. Set one plan on firm ground and build it.",
+      "carry.catalyst.clause": "the forest grows on thin rain, every new leaf paid from the trunk's own store",
+      "carry.friction.clause": "the ground goes soft under the tree and the roots drink past the point of growing",
+      "carry.missing.remedy": "Borrow rain. A teacher, a library card, one quiet hour.",
+      "carry.thin.clause": "A little rain and no more, enough to keep the leaves from curling.",
+      "carry.thin.remedy": "Keep it small. One read, one decision.",
+      "carry.excess.clause": "Too much water lifts the tree off its ground, fed past rooting, drifting where the current goes.",
+      "carry.excess.remedy": "Drain it. Less thinking, one thing built.",
+      "carry_yin.catalyst.clause": "The vine outpaces the rain: ambition still reaching while the soil dries.",
+      "mechanism_yin.catalyst_turn": "Run thin, the vine outpaces the rain: ambition still reaching while the soil dries. Your chart asks you to feed the water table. Rest, read, go quiet and refill.",
+      "mechanism_yin.friction_turn": "Run heavy, the ground floods: roots soaked past drinking, growth postponed for one more season of preparation. Drain a little. Vines also need sun."
+    }
   },
   "$provenance": [
     {
@@ -371,6 +385,12 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; MINOR fixes approved as in round 1, A3 excluded; \"1A 2A 3A, then run round 5\"",
       "finding": "R5 cross:X5-01",
       "replaced": "Your Mind is where the world soaks in and becomes yours. Water makes it flow, and what goes in comes back later as instinct. In balance, what comes in and what goes out keep the same pace. Your instinct is ready when a choice arrives."
+    },
+    {
+      "field": "carry, carry_yin, mechanism, mechanism_yin",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "12 line(s), see __ore.retired_2026-11-29_humanized"
     }
   ],
   "field_status": {

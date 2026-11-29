@@ -13,7 +13,7 @@
     "structural_interaction": "Metal generating Water cross-polarity — precision nourishing and opening intelligence",
     "dm_element": "Water",
     "k2_overview": "Your Metal moves as the Sage: tempered care, nurture with a fine edge of standards. You were shaped by teachings that held you to something, and you shelter others the same way, protection that also sharpens. Knowledge in your keeping stays true. Let some care through unpolished. Warmth needs no proofing.",
-    "k2_functional": "You think in tested doctrine: knowledge kept because it held under strikes.",
+    "k2_functional": "You think in tested principles. You keep a piece of knowledge because it held up when it was struck.",
     "adj_chips": {
       "catalyst": [
         "Keeps a confidence",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Knowledge": "Your knowledge is armory-grade: fewer books, deeply proofed, instantly deployable. You trust what survived testing. Curate hard, and reread the masters yearly. Your edge is depth.",
-      "Shelter": "Your shelter is a forge-side bench: people come to you and leave straightened. You protect by tempering. Remember some visitors need only warmth. Not everything cracked wants rework.",
-      "Nurture": "The nourishing thread runs steel-true. Where care came early, you draw on it without thinking. Where it was missing, you set your own standard. Keep the precision, soften the grading."
+      "Knowledge": "You keep fewer books than most people, and you have tested each of them until it is ready to use at once. You trust what has survived testing. Be strict about what you keep, and reread the masters yearly. Depth is your advantage.",
+      "Shelter": "People arrive at your bench bent out of shape and leave straightened. You protect them by making them stronger. Remember that some visitors need only warmth, and that not every crack is asking you to fix it.",
+      "Nurture": "What you were given in care holds true in you like steel. Given early, it is a supply you draw from freely. If you went without, you set a standard of your own. Keep your precision, and grade yourself and others more gently."
     },
     "k2_card": {
       "face": null,
@@ -657,6 +657,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 metal:MR5-08",
       "replaced": "You learn a thing properly or not at all. A trusted teacher and a subject that holds still feel like shelter to you, and you stay with both until it is whole. Your knowledge survives hard questions because it runs all the way down."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You think in tested doctrine: knowledge kept because it held under strikes.",
+      "k2_domain_readings.Knowledge": "Your knowledge is armory-grade: fewer books, deeply proofed, instantly deployable. You trust what survived testing. Curate hard, and reread the masters yearly. Your edge is depth.",
+      "k2_domain_readings.Shelter": "Your shelter is a forge-side bench: people come to you and leave straightened. You protect by tempering. Remember some visitors need only warmth. Not everything cracked wants rework.",
+      "k2_domain_readings.Nurture": "The nourishing thread runs steel-true. Where care came early, you draw on it without thinking. Where it was missing, you set your own standard. Keep the precision, soften the grading."
+    }
+  }
 }

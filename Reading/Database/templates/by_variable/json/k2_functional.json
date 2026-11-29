@@ -7,7 +7,7 @@
         "id": "金_比肩",
         "key": "金_比肩",
         "canonical_name": "The Twin",
-        "value": "Your energy is tempered and even: slow to tire, slow to bend, restored by solitary work."
+        "value": "Your energy is even and tempered. You are slow to tire and slow to bend, and working alone restores you."
       },
       {
         "id": "金_劫财",
@@ -25,115 +25,115 @@
         "id": "金_伤官",
         "key": "金_伤官",
         "canonical_name": "The Virtuoso",
-        "value": "Your wit cuts clean and quotable. People fear your reviews and collect them."
+        "value": "Your wit is sharp and easy to quote. People fear your reviews, and they collect them too."
       },
       {
         "id": "金_偏财",
         "key": "金_偏财",
         "canonical_name": "The Horizon",
-        "value": "You strike opportunities with timing others envy: measured approach, decisive cut."
+        "value": "You have a sense of timing that other people envy. You approach an opportunity with care and then act decisively."
       },
       {
         "id": "金_正财",
         "key": "金_正财",
         "canonical_name": "The Steward",
-        "value": "You execute with clean precision: zero waste, nothing reworked, every screw accounted for."
+        "value": "You do the work with clean precision. You waste no material, redo no work, and account for every screw."
       },
       {
         "id": "金_七杀",
         "key": "金_七杀",
         "canonical_name": "The General",
-        "value": "Your rules are field orders: few, absolute, and enforced first on your own conduct."
+        "value": "Your rules are few and firm, like orders in the field. You apply them to your own conduct first."
       },
       {
         "id": "金_正官",
         "key": "金_正官",
         "canonical_name": "The Magistrate",
-        "value": "You are the measure others calibrate to: exact, upright, and honest about your own tolerances."
+        "value": "You are the measure other people set themselves by. You are exact and upright, and honest about your own limits."
       },
       {
         "id": "金_偏印",
         "key": "金_偏印",
         "canonical_name": "The Alchemist",
-        "value": "You think by refinement: melt the claim, pour off error, keep the metal."
+        "value": "You think by refining. You test an idea, throw out what is wrong in it, and keep what holds."
       },
       {
         "id": "金_正印",
         "key": "金_正印",
         "canonical_name": "The Sage",
-        "value": "You think in tested doctrine: knowledge kept because it held under strikes."
+        "value": "You think in tested principles. You keep a piece of knowledge because it held up when it was struck."
       },
       {
         "id": "土_比肩",
         "key": "土_比肩",
         "canonical_name": "The Twin",
-        "value": "Your energy is bedrock steady: unhurried, unshakable through long loads, renewed by routine."
+        "value": "Your energy is steady like bedrock. You stay unhurried under long loads, and a regular routine restores you."
       },
       {
         "id": "土_劫财",
         "key": "土_劫财",
         "canonical_name": "The Rival",
-        "value": "Your energy is heavy machinery: slow to start, formidable engaged, needing scheduled idle."
+        "value": "You run like heavy machinery. You start slowly, you are formidable once engaged, and you need scheduled idle time."
       },
       {
         "id": "土_食神",
         "key": "土_食神",
         "canonical_name": "The Artisan",
-        "value": "You express through provision more than proclamation. The full pantry is your love letter."
+        "value": "You show love by providing more than by announcing it. A full pantry is how you tell people you care."
       },
       {
         "id": "土_伤官",
         "key": "土_伤官",
         "canonical_name": "The Virtuoso",
-        "value": "You express in built things: the model, the prototype, the standing proof."
+        "value": "You express yourself by building. You would rather show people a working model than tell them about the idea."
       },
       {
         "id": "土_偏财",
         "key": "土_偏财",
         "canonical_name": "The Horizon",
-        "value": "You acquire deliberately: surveyed chances, patient closings, ownership that sticks."
+        "value": "You go after things carefully. You study the chance, close the deal slowly, and keep what you get."
       },
       {
         "id": "土_正财",
         "key": "土_正财",
         "canonical_name": "The Steward",
-        "value": "You maintain relentlessly: the fixed fence, the paid tax, the kept schedule."
+        "value": "You keep things in repair without a break. You mend the fence, pay the tax on time, and stick to the schedule."
       },
       {
         "id": "土_七杀",
         "key": "土_七杀",
         "canonical_name": "The General",
-        "value": "Your order is a fortress code: few gates, hard walls, and zero exceptions after dark."
+        "value": "You keep a small number of firm rules, and you don’t make exceptions when you are tired or under pressure."
       },
       {
         "id": "土_正官",
         "key": "土_正官",
         "canonical_name": "The Magistrate",
-        "value": "You are the standing wall others build against: order is less your duty than your substance."
+        "value": "You are the wall other people build against. Keeping order is less a duty you perform than part of who you are."
       },
       {
         "id": "土_偏印",
         "key": "土_偏印",
         "canonical_name": "The Alchemist",
-        "value": "Thinking runs deep and sideways. You digest slowly, connect strangely, and surface with conclusions no straight line could have reached."
+        "value": "You think slowly and by side routes. You link things other people keep apart and reach conclusions straight logic misses."
       },
       {
         "id": "土_正印",
         "key": "土_正印",
         "canonical_name": "The Sage",
-        "value": "You think in generational wisdom: what held the family, what will hold it next."
+        "value": "You think across generations. You ask what held the family together before and what will hold it together next."
       },
       {
         "id": "木_比肩",
         "key": "木_比肩",
         "canonical_name": "The Twin",
-        "value": "Your stamina is vegetal: quiet, continuous, renewed by daylight and outdoor air."
+        "value": "You have a plant’s kind of stamina, quiet and continuous, and you renew it with daylight and outdoor air."
       },
       {
         "id": "木_劫财",
         "key": "木_劫财",
         "canonical_name": "The Rival",
-        "value": "Your energy feeds on contest and outdoor motion, and sours in idle shade."
+        "value": "You get your energy from competition and from moving outdoors, and you turn sour when you sit idle."
       },
       {
         "id": "木_食神",
@@ -145,163 +145,163 @@
         "id": "木_伤官",
         "key": "木_伤官",
         "canonical_name": "The Virtuoso",
-        "value": "You express organically and abundantly, ideas leafing faster than any format can hold."
+        "value": "You express yourself freely and in quantity. Your ideas come faster than any one format has space for."
       },
       {
         "id": "木_偏财",
         "key": "木_偏财",
         "canonical_name": "The Horizon",
-        "value": "You grow toward opportunity steadily, extending reach every season without retreating."
+        "value": "You move toward opportunity steadily. Each season you reach a little further, and you don’t give ground back."
       },
       {
         "id": "木_正财",
         "key": "木_正财",
         "canonical_name": "The Steward",
-        "value": "You build annually: steady deposits of effort that quietly become an estate."
+        "value": "You build year by year. Your steady effort adds up quietly until it has become an estate."
       },
       {
         "id": "木_七杀",
         "key": "木_七杀",
         "canonical_name": "The General",
-        "value": "Your discipline is a strict coach: cut the extras, keep the goal, hold the line for years."
+        "value": "You discipline yourself like a strict coach. You cut the extras, keep the goal, and hold to it for years."
       },
       {
         "id": "木_正官",
         "key": "木_正官",
         "canonical_name": "The Magistrate",
-        "value": "Order is your native climate: you grow straight inside good structure and warp without it."
+        "value": "Order suits you the way a good climate suits a tree. You grow straight inside a sound structure and warp without one."
       },
       {
         "id": "木_偏印",
         "key": "木_偏印",
         "canonical_name": "The Alchemist",
-        "value": "You think by grafting: splicing distant ideas until something new takes root."
+        "value": "You think by grafting. You join ideas from far apart until something new takes hold and starts to grow."
       },
       {
         "id": "木_正印",
         "key": "木_正印",
         "canonical_name": "The Sage",
-        "value": "You think in growth arcs: what this person could become with the right seasons."
+        "value": "You think about how people grow. You look at someone and picture who they would become given the right seasons."
       },
       {
         "id": "水_比肩",
         "key": "水_比肩",
         "canonical_name": "The Twin",
-        "value": "Your energy runs in currents: even output for weeks, then a quiet season to refill the source."
+        "value": "Your energy runs like a current. You put out even work for weeks, then you need a quiet season to refill."
       },
       {
         "id": "水_劫财",
         "key": "水_劫财",
         "canonical_name": "The Rival",
-        "value": "Your energy ebbs and floods: read your own tide chart and schedule accordingly."
+        "value": "Your energy rises and falls like a tide. Learn your own pattern and plan your weeks around it."
       },
       {
         "id": "水_食神",
         "key": "水_食神",
         "canonical_name": "The Artisan",
-        "value": "Your expression pours: fluent, warm, endlessly refilled. Writing and talk both come as flow."
+        "value": "You express yourself fluently and warmly, and you don’t run out. Writing and talking both come to you easily."
       },
       {
         "id": "水_伤官",
         "key": "水_伤官",
         "canonical_name": "The Virtuoso",
-        "value": "Your expression flows subversive and quotable, satire and insight braided into one current."
+        "value": "You express yourself in ways that unsettle and get quoted. You mix satire and insight until they are hard to tell apart."
       },
       {
         "id": "水_偏财",
         "key": "水_偏财",
         "canonical_name": "The Horizon",
-        "value": "You move liquidly between chances, in early, out clean, rarely anchored."
+        "value": "You move easily from one chance to the next. You get in early, leave cleanly, and rarely stay tied to one."
       },
       {
         "id": "水_正财",
         "key": "水_正财",
         "canonical_name": "The Steward",
-        "value": "You administer gracefully: systems, budgets, routines that run without drought."
+        "value": "You run things gracefully. Your systems, budgets, and routines keep working without running dry."
       },
       {
         "id": "水_七杀",
         "key": "水_七杀",
         "canonical_name": "The General",
-        "value": "Your discipline moves like a cold current: quiet, total, and felt only when someone crosses it."
+        "value": "Your discipline is quiet and complete, like a cold current. People only feel it when they cross you."
       },
       {
         "id": "水_正官",
         "key": "水_正官",
         "canonical_name": "The Magistrate",
-        "value": "Your order runs like a canal: dug once with care, then carrying everyone’s traffic for decades."
+        "value": "Your sense of order works like a canal. You dig it once with care, and it carries other people’s traffic for decades."
       },
       {
         "id": "水_偏印",
         "key": "水_偏印",
         "canonical_name": "The Alchemist",
-        "value": "You think in solution: everything dissolved together until the pattern precipitates."
+        "value": "You think by dissolving things together. You let the pieces mix until a pattern settles out."
       },
       {
         "id": "水_正印",
         "key": "水_正印",
         "canonical_name": "The Sage",
-        "value": "You think in absorbed understanding: knowledge soaked up whole, recalled as instinct."
+        "value": "You learn by soaking knowledge up whole. Later it comes back to you as instinct."
       },
       {
         "id": "火_比肩",
         "key": "火_比肩",
         "canonical_name": "The Twin",
-        "value": "Your energy burns bright and social: fed by activity, drained by standing in another’s shadow."
+        "value": "Your energy is bright and social. Activity feeds you, and standing in someone else’s shadow drains you."
       },
       {
         "id": "火_劫财",
         "key": "火_劫财",
         "canonical_name": "The Rival",
-        "value": "Your energy flares with company and stakes, then needs true dark to recover."
+        "value": "Your energy flares up when you have company and something at stake. Afterward you need real darkness to recover."
       },
       {
         "id": "火_食神",
         "key": "火_食神",
         "canonical_name": "The Artisan",
-        "value": "You express in performances of warmth: stories, meals, toasts that leave everyone lit."
+        "value": "You express yourself through warm performances. Your stories, meals, and toasts leave the people around you glowing."
       },
       {
         "id": "火_伤官",
         "key": "火_伤官",
         "canonical_name": "The Virtuoso",
-        "value": "You express in fireworks: dazzling, loud, unforgettable, occasionally singeing the front seats."
+        "value": "You express yourself like fireworks, dazzling, loud, and hard to forget. Now and then you singe the people sitting closest."
       },
       {
         "id": "火_偏财",
         "key": "火_偏财",
         "canonical_name": "The Horizon",
-        "value": "You seize chances at speed, brilliant in windows, bored in pipelines."
+        "value": "You grab chances fast. You shine when the opening is brief, and you get bored by long, steady processes."
       },
       {
         "id": "火_正财",
         "key": "火_正财",
         "canonical_name": "The Steward",
-        "value": "You work in sustainable heat: consistent output that never needs rescue."
+        "value": "You keep your work at a heat you are able to sustain. Your output stays consistent, and it doesn’t need rescuing."
       },
       {
         "id": "火_七杀",
         "key": "火_七杀",
         "canonical_name": "The General",
-        "value": "Your order is fire discipline: absolute at the front, enforced on yourself before anyone else feels it."
+        "value": "You hold strict discipline where the pressure is highest, and you enforce it on yourself before anyone else feels it."
       },
       {
         "id": "火_正官",
         "key": "火_正官",
         "canonical_name": "The Magistrate",
-        "value": "You carry order like a lantern: visible standards others steer by, kept lit at personal cost."
+        "value": "You carry your standards like a lantern. Other people steer by them, and keeping them lit costs you personally."
       },
       {
         "id": "火_偏印",
         "key": "火_偏印",
         "canonical_name": "The Alchemist",
-        "value": "You think in flashes: whole answers arriving lit, proofs assembled after."
+        "value": "You think in flashes. The whole answer arrives at once, and you work out the proof afterward."
       },
       {
         "id": "火_正印",
         "key": "火_正印",
         "canonical_name": "The Sage",
-        "value": "You think in warm stories: knowledge kept as tales that teach without lecturing."
+        "value": "You think in warm stories. You keep what you know as tales, and they teach people without a lecture."
       }
     ]
   }

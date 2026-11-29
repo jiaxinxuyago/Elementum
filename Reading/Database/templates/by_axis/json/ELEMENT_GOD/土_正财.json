@@ -13,7 +13,7 @@
     "structural_interaction": "Wood directing Earth cross-polarity — reach shaping stability into structured cultivation",
     "dm_element": "Wood",
     "k2_overview": "Your Earth moves as the Steward: ground that keeps. This is stewardship in its home element, doubled: holdings maintained, households provisioned, value settled into soil. What enters your care appreciates. The risk is weight for its own sake. Keep the estate serving the family, not the family serving the estate.",
-    "k2_functional": "You maintain relentlessly: the fixed fence, the paid tax, the kept schedule.",
+    "k2_functional": "You keep things in repair without a break. You mend the fence, pay the tax on time, and stick to the schedule.",
     "adj_chips": {
       "catalyst": [
         "Makes things last",
@@ -27,9 +27,9 @@
       ]
     },
     "k2_domain_readings": {
-      "Wealth": "Your wealth is literal ground: property, durables, enterprises with deeds. In your element, holdings hold. Diversify just enough that one bad season cannot take the whole farm.",
-      "Savings": "You save geologically: layers on layers, bedrock reserves. The craft is knowing enough. Set the number, then let the surplus fund life above ground.",
-      "Steady love": "You love in permanence: home built, name shared, decades assumed. It is the marrying ground itself. Bring the assumption out loud sometimes. Even bedrock likes being chosen again."
+      "Wealth": "Your wealth sits in solid things like property, goods that last, and businesses you hold the deeds to. This suits you, and what you hold stays held. Spread it just enough that one bad season does not take the whole farm.",
+      "Savings": "You save the way rock forms, one layer on top of another, until the reserve is deep. The hard part for you is knowing when you have enough. Set that number, then let what comes in above it pay for the life you are living now.",
+      "Steady love": "You love for good, in the way that leads to marriage. You build the home, share the name, and assume the decades ahead. Say that assumption out loud now and then, because your partner likes to be chosen again."
     },
     "k2_card": {
       "face": null,
@@ -723,6 +723,20 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 earth:E5-05",
       "replaced": "Being loyal costs you less than leaving ever would. Old ties are what you trust most, and you stay with the people you chose instead of looking for new ones. The people you stand by know exactly where to find you."
+    },
+    {
+      "field": "k2_domain_readings, k2_functional",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
+      "replaced": "4 line(s), see __ore.retired_2026-11-29_humanized"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_humanized": {
+      "k2_functional": "You maintain relentlessly: the fixed fence, the paid tax, the kept schedule.",
+      "k2_domain_readings.Wealth": "Your wealth is literal ground: property, durables, enterprises with deeds. In your element, holdings hold. Diversify just enough that one bad season cannot take the whole farm.",
+      "k2_domain_readings.Savings": "You save geologically: layers on layers, bedrock reserves. The craft is knowing enough. Set the number, then let the surplus fund life above ground.",
+      "k2_domain_readings.Steady love": "You love in permanence: home built, name shared, decades assumed. It is the marrying ground itself. Bring the assumption out loud sometimes. Even bedrock likes being chosen again."
+    }
+  }
 }

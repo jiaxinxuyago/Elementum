@@ -139,7 +139,7 @@
         "canonical_name": "The Artisan",
         "value": {
           "catalyst": {
-            "define": "As a catalyst, little passes the gate. Each piece has to be worth it, and your care goes into the few you let go.",
+            "define": "This energy does you good, and it keeps you selective. You let few pieces go, each has to be worth it, and your care goes into those few.",
             "ledger": [
               {
                 "word": "Loves the craft",
@@ -168,7 +168,7 @@
             ]
           },
           "friction": {
-            "define": "As a friction, the gate stays wide open, since making is how you feel real. Your strength runs out through your hands faster than it comes back.",
+            "define": "You pay for this energy. You keep making without a pause, since making is how you feel real, and your strength leaves through your hands faster than it comes back.",
             "ledger": [
               {
                 "word": "Hard to please",
@@ -204,7 +204,7 @@
         "canonical_name": "The Virtuoso",
         "value": {
           "catalyst": {
-            "define": "As a catalyst, the gate opens rarely and what does come out is sharp. Your finest work waits for a moment with an audience.",
+            "define": "Your chart gains from this energy, though you use it rarely. What you put out is sharp, and you save your finest work for a moment with an audience.",
             "ledger": [
               {
                 "word": "Says it straight",
@@ -233,7 +233,7 @@
             ]
           },
           "friction": {
-            "define": "As a friction, the gate stays wide open, since being exact is how you feel safe. Your edge comes out before your warmth, and closeness pays for it.",
+            "define": "This one comes at a price. You hold very little back, since being exact is how you feel safe. People meet your edge before your warmth, and closeness pays for it.",
             "ledger": [
               {
                 "word": "Too direct",
@@ -789,7 +789,7 @@
         "canonical_name": "The Artisan",
         "value": {
           "catalyst": {
-            "define": "As a catalyst, the gate opens only a crack and little comes through at once. The little that does is modest and useful and asks for no audience.",
+            "define": "This energy is on your side, and it comes out a little at a time. What you share is modest and useful, and you ask for no audience.",
             "ledger": [
               {
                 "word": "Gives first",
@@ -818,7 +818,7 @@
             ]
           },
           "friction": {
-            "define": "As a friction, the gate stays open for anyone in need. Being needed feels like home, but your own plans wait while the supply runs down.",
+            "define": "Here the energy takes more from you than it gives. You keep giving to anyone in need, and being needed feels like home. Meanwhile your own plans wait and your reserves run down.",
             "ledger": [
               {
                 "word": "Never stops giving",
@@ -854,7 +854,7 @@
         "canonical_name": "The Virtuoso",
         "value": {
           "catalyst": {
-            "define": "As a catalyst, the gate opens late. Nothing of yours comes through until it is ready, and then it comes out blunt and complete.",
+            "define": "This energy helps you, and it is slow to start. You hold your work back until it is ready, and then you deliver it whole and without softening.",
             "ledger": [
               {
                 "word": "Proves it",
@@ -883,7 +883,7 @@
             ]
           },
           "friction": {
-            "define": "As a friction, the gate stays open and anything held in feels false to you. Your strength drains into more than each moment needs.",
+            "define": "This energy costs you, because holding something in feels false to you and so it all comes out. You put more of your strength into each moment than it needs.",
             "ledger": [
               {
                 "word": "Pushes back",
@@ -2154,7 +2154,7 @@
         "canonical_name": "The Virtuoso",
         "value": {
           "catalyst": {
-            "define": "As a catalyst, little comes through the gate, and what does get through is sharp. Your few words cut where many would not.",
+            "define": "This energy supports your chart, and it makes you sparing. You say little, and the little you say is sharp. A few of your words cut where many would not.",
             "ledger": [
               {
                 "word": "Quick-witted",
@@ -2313,7 +2313,7 @@
             ]
           },
           "friction": {
-            "define": "As a friction, more comes at you than feels safe and you close the gate on it. Chances pass by before the water settles.",
+            "define": "This energy wears on you. More comes at you than feels safe, so you shut it out, and chances pass you by before you feel settled enough to take them.",
             "ledger": [
               {
                 "word": "Holds it back",

@@ -53,7 +53,7 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 
 | Section | Shown lines | Pass | Flagged | Locked | Sample to the owner | Batch |
 |---|---|---|---|---|---|---|
-| Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A (2026-11-29) | In progress |
+| Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A (2026-11-29) | 495 lines landed 2026-11-29. Ten "Your nature" paragraphs with the owner |
 | Domains | 803 | 772 | 31 | 0 | After DOM-P2 and DOM-FW2 land | |
 | Seat readings | 790 | 89 | 561 | 140 | same | |
 | Energy Blueprint | 429 | 284 | 145 | | same | |

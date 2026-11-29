@@ -8,8 +8,8 @@
 
 | Archetype | Key | Value |
 |---|---|---|
-| **Core** | 比劫 | This energy is you — your identity and your footing among equals. |
-| **Root** | 印 | What feeds and backs you — the support and learning you run on. |
-| **Drive** | 财 | What you reach for and hold — your reward, ambition, and desire. |
-| **Voice** | 食伤 | What you put out — your expression, talent, and voice. |
-| **Duty** | 官杀 | What tests and shapes you — the pressure and duty you answer to. |
+| **Core** | 比劫 | This energy is you. It is your identity and how you stand among equals. |
+| **Root** | 印 | This is what feeds and backs you. It is the support and learning you run on. |
+| **Drive** | 财 | This is what you reach for and hold. It is your reward, your ambition and what you want. |
+| **Voice** | 食伤 | This is what you put out. It is your expression, your talent and your voice. |
+| **Duty** | 官杀 | This is what tests and shapes you. It is the pressure and the duties you answer to. |

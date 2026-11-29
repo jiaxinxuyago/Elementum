@@ -18,6 +18,6 @@
 |---|---|
 | `term` | Channel |
 | `zh` | 克泄耗 |
-| `defline` | Give your extra force a place to go — aim it, don’t store it. The two lists below are where it goes. |
+| `defline` | Give your extra strength somewhere to go. Aim it at something instead of storing it. The two lists below show where it goes. |
 | `appr_tail` | aim the surplus, don’t add to it. |
 | `kind` | remedy verb |

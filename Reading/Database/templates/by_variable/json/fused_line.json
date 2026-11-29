@@ -7,55 +7,55 @@
         "id": "shishen_zhi_sha",
         "key": "食神制杀",
         "canonical_name": "The Artisan checks the General",
-        "value": "With ease and pressure at one gate, you keep a firm hold on every strain that reaches you."
+        "value": "Your ease sits right beside your pressure, so you keep a firm hold on every strain that reaches you."
       },
       {
         "id": "shang_guan_pei_yin",
         "key": "伤官配印",
         "canonical_name": "The Virtuoso harnessed by the Sage",
-        "value": "Your talent and your training sit at one gate, close enough that you rarely have to choose between them."
+        "value": "Your talent and your training sit so close together that you rarely have to choose between them."
       },
       {
         "id": "xiao_shen_duo_shi",
         "key": "枭神夺食",
         "canonical_name": "The Alchemist starves the Artisan",
-        "value": "You hold thinking and making at one gate, and the thinking wins most of their arguments."
+        "value": "Your thinking and your making pull against each other, and the thinking wins most of their arguments."
       },
       {
         "id": "shang_guan_jian_guan",
         "key": "伤官见官",
         "canonical_name": "The Virtuoso confronts the Magistrate",
-        "value": "Your voice and your role share one gate, which leaves you arguing first with the position you hold."
+        "value": "Your voice and your role are tied together, so the first thing you argue with is the position you hold."
       },
       {
         "id": "sha_yin_xiang_sheng",
         "key": "杀印相生",
         "canonical_name": "Pressure feeds the Sage",
-        "value": "In you the two sit at one gate, and you rarely meet a pressure without learning from it."
+        "value": "Pressure and learning are joined in you, so you rarely meet a strain without learning from it."
       },
       {
         "id": "bi_jie_duo_cai",
         "key": "比劫夺财",
         "canonical_name": "The peers contest the purse",
-        "value": "With your people and your money at one gate, you rarely own anything that is only yours."
+        "value": "Your people and your money are so closely tied that you rarely own anything that is only yours."
       },
       {
         "id": "shi_shang_sheng_cai",
         "key": "食伤生财",
         "canonical_name": "The maker’s economy",
-        "value": "Because making and earning share a gate, you barely see a line between your craft and your income."
+        "value": "Making and earning are so closely linked for you that you barely see a line between your craft and your income."
       },
       {
         "id": "cai_guan_xiang_sheng",
         "key": "财官相生",
         "canonical_name": "Wealth underwrites rank",
-        "value": "You keep money and rank at one gate, where each gain argues quietly for your next step up."
+        "value": "Your money and your rank work together, so each gain you make quietly argues for your next step up."
       },
       {
         "id": "guan_yin_xiang_sheng",
         "key": "官印相生",
         "canonical_name": "Rank shelters the scholar",
-        "value": "You carry rank and learning at one gate, and neither grows in you without the other."
+        "value": "Your rank and your learning grow together, and you don’t gain one without the other."
       }
     ]
   }

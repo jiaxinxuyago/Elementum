@@ -22,9 +22,9 @@
 | `trigger_gods[0].0` | 伤官 |
 | `trigger_gods[1].0` | 正官 |
 | `target_domains` | Career |
-| `line` | Your chart carries the old collision of brilliance and rank: the Virtuoso chafes exactly where the Magistrate climbs. Careers run smoothest when your talent gets a stage inside the structure, under a title with some give in it. |
-| `reading` | One friction runs underneath: you keep correcting the very structures you climb. Under close supervision you dim and chafe, and your brightest work appears wherever the leash is longest. Choose formats that license your candor, your own practice, your own desk, a title with give in it, and the friction becomes reform. |
-| `fused_line` | Your voice and your role share one gate, which leaves you arguing first with the position you hold. |
+| `line` | Your chart carries an old clash between brilliance and rank. Your talent chafes exactly where your career climbs. Work runs smoothest when that talent has a stage inside the structure, under a title with some give in it. |
+| `reading` | You keep correcting the very structures you are climbing. Under close supervision you dim and chafe, and you do your brightest work where you are given the most freedom. Choose settings that permit your candor, such as your own practice, your own desk, or a title that bends a little. Then your urge to correct turns into reform. |
+| `fused_line` | Your voice and your role are tied together, so the first thing you argue with is the position you hold. |
 | `domain_lines.Career` | You also keep correcting the very structures you climb, doing your brightest work wherever the rules are loosest. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
