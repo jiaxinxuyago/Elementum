@@ -1,0 +1,1846 @@
+[
+ {
+  "id": "ELEMENT_PAIR/土_土::mechanism.catalyst_turn",
+  "text": "With too little Earth, the ground under you is shallow, and every load goes straight through to your knees. Nothing stays put without a push from outside. Sleep and eat before you decide anything."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::mechanism.friction_turn",
+  "text": "With too much Earth, the ground packs down on itself until nothing moves across it and nothing new comes up. Every opinion settles into bedrock. Say yes to one deadline you did not set."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.catalyst.clause",
+  "text": "the ground under you is shallow, and every load goes straight through to your knees"
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.catalyst.remedy",
+  "text": "Sleep and eat before you decide anything."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.friction.clause",
+  "text": "the ground packs down on itself until nothing moves across it and nothing new comes up"
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.friction.remedy",
+  "text": "Say yes to one deadline you did not set."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.unrooted.clause",
+  "text": "No Earth of your own under the whole structure, so every stand you take is on borrowed footing."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.unrooted.remedy",
+  "text": "Make your own footing from routine, the same bed and meals daily."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.excess.clause",
+  "text": "Ground heaped on ground past any use, a mass only Metal can shape into something useful."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.excess.remedy",
+  "text": "Spend it through Metal. Finish one exact thing today."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.thin.clause",
+  "text": "Earth kept small, a floor under you and never a wall around you."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry.thin.remedy",
+  "text": "Keep it that size. Rest on it, nothing more."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::carry_yin.friction.remedy",
+  "text": "Even good soil is improved by weather."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_土::mechanism_yin.friction_turn",
+  "text": "Run heavy, the ground packs hard: so much steadiness nothing new can root, stillness sealed into immobility. Till the field. Even good soil is improved by weather."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::mechanism.catalyst_turn",
+  "text": "With too little Wood, nothing grows through the ground to hold it, and soil without roots spreads wherever it is pushed. Take on one demand with a date on it."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::mechanism.friction_turn",
+  "text": "With too much Wood, the roots draw more than the ground can feed, and the slope gives way under the trees it carries. Turn down the next demand and rest a week."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.catalyst.clause",
+  "text": "nothing grows through the ground to hold it"
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.catalyst.remedy",
+  "text": "Take on one demand with a date on it."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.friction.clause",
+  "text": "the roots draw more than the ground can feed"
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.friction.remedy",
+  "text": "Turn down the next demand and rest a week."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.wide.clause",
+  "text": "Wood is easy for you to reach, the roots that keep your ground from sliding."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.wide.remedy",
+  "text": "Use it. Say yes to the demand you have been avoiding."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.missing.clause",
+  "text": "Open hillside, not a tree on it, and the soil shifts under every plan you set down."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.missing.remedy",
+  "text": "Join one thing that keeps its own hours."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.spared.clause",
+  "text": "No trees stand on this ground, and the soil keeps all of itself."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.spared.remedy",
+  "text": "Leave it empty. Set your own pace."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.thin.clause",
+  "text": "A few roots in the ground, enough to grip and not enough to split it."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.thin.remedy",
+  "text": "Keep it small. One rule you chose, no more."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.excess.clause",
+  "text": "Wood has outgrown the ground that feeds it, and the whole hillside slides."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_木::carry.excess.remedy",
+  "text": "Rest first. Drop every demand you did not choose."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::mechanism.catalyst_turn",
+  "text": "You carry little Water. The ground has banks and no river between them, and plans stay drawn while fields go dry. Start one thing this month and let it run."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::mechanism.friction_turn",
+  "text": "More Water moves in you than the ground can hold. The river spreads wider than its banks, and the ground washes away under everything it chases. Keep one weekend free of anything new."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.catalyst.clause",
+  "text": "The ground has banks and no river between them"
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.catalyst.remedy",
+  "text": "Start one thing this month and let it run."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.friction.clause",
+  "text": "The river spreads wider than its banks"
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.friction.remedy",
+  "text": "Keep one weekend free of anything new."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.wide.clause",
+  "text": "There is no shortage of Water in you, the river already running where you stand."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.wide.remedy",
+  "text": "Use the current. Start the thing you keep describing."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.missing.clause",
+  "text": "The ground is dug and ready, and no spring rises to fill the well."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.missing.remedy",
+  "text": "Borrow the flow from a partner, a deadline, one small venture."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.spared.clause",
+  "text": "There is no Water in you, and the ground never washes out from under you."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.spared.remedy",
+  "text": "Leave it out. Keep to the ground you already have."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.thin.clause",
+  "text": "Water is a trickle in you, and the banks take it without strain."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.thin.remedy",
+  "text": "Keep it small. One open chance at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.excess.clause",
+  "text": "Too much Water for the ground to bank, and what should water the field washes it away."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_水::carry.excess.remedy",
+  "text": "Bank it. Finish one thing before you start another."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::mechanism.catalyst_turn",
+  "text": "With too little Fire, the ground goes cold under the seed, and the soil feeds on an old harvest. Take in one warm thing a week, a teacher or a book."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::mechanism.friction_turn",
+  "text": "With too much Fire, the soil bakes to a hard dry crust over the seed, and nothing planted in it comes up. Make one thing from all you took in and hand it over."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.catalyst.clause",
+  "text": "The ground goes cold under the seed."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.catalyst.remedy",
+  "text": "Take in one warm thing a week, a teacher or a book."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.friction.clause",
+  "text": "The soil bakes to a hard dry crust over the seed."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.friction.remedy",
+  "text": "Make one thing from all you took in and hand it over."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.wide.clause",
+  "text": "You were given plenty of Fire, the warmth every harvest starts from."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.wide.remedy",
+  "text": "Use it. Start what you keep studying."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.missing.clause",
+  "text": "Without fire there is no ash, and this ground has nothing new to grow from."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.missing.remedy",
+  "text": "Stay close to people who love what they learn."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.spared.clause",
+  "text": "No fire reaches this soil, and it keeps its water the better for it."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.spared.remedy",
+  "text": "Leave it unlit and build with what you have."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.thin.clause",
+  "text": "A small fire warms this ground without drying it, the right size for the soil."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.thin.remedy",
+  "text": "Keep it small, one lamp at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.excess.clause",
+  "text": "Fire past its use scorches the very ground it was lit to feed."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry.excess.remedy",
+  "text": "Stop adding. Let the ground cool before you learn more."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::carry_yin.catalyst.clause",
+  "text": "The field goes gray: duties held on cold ground, nothing warm coming in."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_火::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the field goes gray: duties held on cold ground, nothing warm coming in. Your chart asks you to feed the fire that feeds you. Accept warmth. Attend the feast."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::mechanism.catalyst_turn",
+  "text": "With too little Metal, the ground keeps every bit of its ore, all that weight and patience and nothing coming out with a finished shape. Say one thing plainly before it is perfect."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::mechanism.friction_turn",
+  "text": "With too much Metal, the hill is hollowed out by its own ore, every thought coming out finished and pointed while the ground under it thins. Keep one opinion back and sleep on it."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.catalyst.clause",
+  "text": "The ground keeps every bit of its ore."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.catalyst.remedy",
+  "text": "Say one thing plainly before it is perfect."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.friction.clause",
+  "text": "The hill is hollowed out by its own ore."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.friction.remedy",
+  "text": "Keep one opinion back and sleep on it."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.wide.clause",
+  "text": "You are well supplied with Metal, and the finished thing comes off you without strain."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.wide.remedy",
+  "text": "Use it. Make something and give it away."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.missing.clause",
+  "text": "No ore comes out of this ground, so what you know stays known and never said."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.missing.remedy",
+  "text": "Borrow an ending. Set a date and hand over the rough draft."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.spared.clause",
+  "text": "No ore leaves this ground, and the ground keeps its whole weight for itself."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.spared.remedy",
+  "text": "Leave it. Take things in before you put them out."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.thin.clause",
+  "text": "A thin seam of ore, a small drain on ground that needs its weight."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.thin.remedy",
+  "text": "Keep it small. Say less and settle more."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.excess.clause",
+  "text": "More ore than the ground can grow, and the soil that made it turns into something else."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry.excess.remedy",
+  "text": "Dig less. Let the ground lie still and take in."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry_yin.friction.clause",
+  "text": "The mining never stops: everything minted, the topsoil stripped for output."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry_yin.wide.clause",
+  "text": "You have plenty of Metal, the ore your soil was keeping."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::carry_yin.wide.remedy",
+  "text": "Ship the piece that is already finished."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::mechanism_yin.friction_turn",
+  "text": "Run heavy, the mining never stops: everything minted, the topsoil stripped for output. Leave some ore in the ground. Your silence is part of the deposit."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::mechanism.catalyst_turn",
+  "text": "With too little Earth, the roots have nothing to grip: all growth and no ground to claim, so the reach goes up and little stays yours. Pick one thing worth owning and get it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::mechanism.friction_turn",
+  "text": "With too much Earth, the ground outweighs the roots: more to hold than one trunk carries, and it bends toward breaking while still saying yes. Rest before you take on more ground."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.catalyst.clause",
+  "text": "The roots have nothing to grip: all growth and no ground to claim."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.catalyst.remedy",
+  "text": "Pick one thing worth owning and get it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.friction.clause",
+  "text": "The ground outweighs the roots: more to hold than one trunk carries."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.friction.remedy",
+  "text": "Rest before you take on more ground."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.wide.clause",
+  "text": "Earth is all around you, the ground your roots were made for."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.wide.remedy",
+  "text": "Use it. Claim one plot and work it to the end."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.missing.clause",
+  "text": "No ground for the roots to take: growth that lands nowhere and claims nothing."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.missing.remedy",
+  "text": "Borrow ground: a budget, a lease, one thing paid off."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.spared.clause",
+  "text": "No Earth weighing on the roots, and the trunk stands straighter for it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.spared.remedy",
+  "text": "Keep it that way: own little, carry less."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.thin.clause",
+  "text": "A little ground on the roots, light enough to hold without bending."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.thin.remedy",
+  "text": "Keep the load this size. Add nothing to it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.excess.clause",
+  "text": "Earth piled past what roots can hold: the soil wins, and the trunk snaps under the weight."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry.excess.remedy",
+  "text": "Set most of it down. Sleep, then lift one thing."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry_yin.friction.clause",
+  "text": "The holding never stops: every wall claimed, every trellis taken, roots spread past what the vine can feed."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::carry_yin.friction.remedy",
+  "text": "Hold less wall, hold it deeper."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_土::mechanism_yin.friction_turn",
+  "text": "Run heavy, the holding never stops: every wall claimed, every trellis taken, roots spread past what the vine can feed. Hold less wall, hold it deeper."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::mechanism.catalyst_turn",
+  "text": "With too little Wood, the trunk is thin for the height it carries, and every reach is paid out of the next season's growth. Rest and eat before you reach again."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::mechanism.friction_turn",
+  "text": "With too much Wood, the trunk thickens past any use for it, and growth that nothing shaped bends for no one. Give one thing a hard deadline and finish it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.catalyst.clause",
+  "text": "The trunk is thin for the height it carries."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.catalyst.remedy",
+  "text": "Rest and eat before you reach again."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.friction.clause",
+  "text": "The trunk thickens past any use for it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.friction.remedy",
+  "text": "Give one thing a hard deadline and finish it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.unrooted.clause",
+  "text": "Wood with no root under it, a trunk on borrowed ground, upright only while the weather holds."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.unrooted.remedy",
+  "text": "Borrow roots. Keep one routine and one early bedtime."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.excess.clause",
+  "text": "So much Wood that nothing bends it, and only a fire would ever soften the stubborn grain."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.excess.remedy",
+  "text": "Set it alight. Make one thing and give it away."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.thin.clause",
+  "text": "Only a little Wood shows, a thin trunk the ground holds easily."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry.thin.remedy",
+  "text": "Keep it small and spend what it grows."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry_yin.catalyst.clause",
+  "text": "The vine doubts itself: direction borrowed, growth waiting for permission."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry_yin.friction.clause",
+  "text": "The vine covers the wall: growth so dense no other light gets in, growth for growth’s own sake."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::carry_yin.friction.remedy",
+  "text": "Thin the tendrils and let the wall breathe."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the vine doubts itself: direction borrowed, growth waiting for permission. Your chart asks you to feed the self. Start something and let it grow visibly yours."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_木::mechanism_yin.friction_turn",
+  "text": "Run heavy, the vine covers the wall: growth so dense no other light gets in, growth for growth's own sake. Thin the tendrils and let the wall breathe."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::mechanism.catalyst_turn",
+  "text": "With too little Water, the forest grows on thin rain, every new leaf paid from the trunk's own store. Learn the whole thing before you take a step."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::mechanism.friction_turn",
+  "text": "With too much Water, the ground goes soft under the tree and the roots drink past the point of growing. Set one plan on firm ground and build it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.catalyst.clause",
+  "text": "the forest grows on thin rain, every new leaf paid from the trunk's own store"
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.catalyst.remedy",
+  "text": "Learn the whole thing before you take a step."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.friction.clause",
+  "text": "the ground goes soft under the tree and the roots drink past the point of growing"
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.friction.remedy",
+  "text": "Set one plan on firm ground and build it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.wide.clause",
+  "text": "There is no shortage of Water in you, the rain the whole forest drinks from."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.wide.remedy",
+  "text": "Drink from it. Learn one thing all the way down."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.missing.clause",
+  "text": "No rain reaches the roots, so the tree grows on whatever the air gives it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.missing.remedy",
+  "text": "Borrow rain. A teacher, a library card, one quiet hour."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.spared.clause",
+  "text": "No rain falls on this tree, and it stands drier and steadier for it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.spared.remedy",
+  "text": "Leave it dry. Act on what you already know."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.thin.clause",
+  "text": "A little rain and no more, enough to keep the leaves from curling."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.thin.remedy",
+  "text": "Keep it small. One read, one decision."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.excess.clause",
+  "text": "Too much water lifts the tree off its ground, fed past rooting, drifting where the current goes."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry.excess.remedy",
+  "text": "Drain it. Less thinking, one thing built."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry_yin.catalyst.clause",
+  "text": "The vine outpaces the rain: ambition still reaching while the soil dries."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry_yin.friction.remedy",
+  "text": "Vines also need sun."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry_yin.wide.clause",
+  "text": "Water is already here in plenty, the rain the whole vine drinks from."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::carry_yin.wide.remedy",
+  "text": "Stop refilling. Grow something from what you already know."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the vine outpaces the rain: ambition still reaching while the soil dries. Your chart asks you to feed the water table. Rest, read, go quiet and refill."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_水::mechanism_yin.friction_turn",
+  "text": "Run heavy, the ground floods: roots soaked past drinking, growth postponed for one more season of preparation. Drain a little. Vines also need sun."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::mechanism.catalyst_turn",
+  "text": "With too little Fire, the wood piles up unlit, growth stacked with no flame to turn it into light. What you make stays inside the trunk. Show one rough thing before it feels finished."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::mechanism.friction_turn",
+  "text": "With too much Fire, the flame draws on green wood, taking sap the tree needs for growing. Everything said costs something unbuilt. Take one quiet evening in for every loud thing out."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.catalyst.clause",
+  "text": "The wood piles up unlit, growth stacked with no flame to turn it into light."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.catalyst.remedy",
+  "text": "Show one rough thing before it feels finished."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.friction.clause",
+  "text": "The flame draws on green wood, taking sap the tree needs for growing."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.friction.remedy",
+  "text": "Take one quiet evening in for every loud thing out."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.wide.clause",
+  "text": "Fire is easy for you to reach, the light every season of growing was for."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.wide.remedy",
+  "text": "Use it. Say the thing, show the work, let it be seen."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.missing.clause",
+  "text": "No flame in the wood at all, growth with nowhere to show and no warmth given off."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.missing.remedy",
+  "text": "Borrow a flame, one listener and one thing shown."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.spared.clause",
+  "text": "Nothing burns the wood, and a thin trunk keeps all its sap for itself."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.spared.remedy",
+  "text": "Leave it unlit. Grow first, show later."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.thin.clause",
+  "text": "A small flame on thin wood, enough to warm the house and too small to eat the tree."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.thin.remedy",
+  "text": "Keep it small. One thing out for every two in."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.excess.clause",
+  "text": "The fire outgrows the wood that feeds it, and the whole tree burns away as light."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry.excess.remedy",
+  "text": "Stop feeding it. Rest, read, let the wood come back."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::carry_yin.friction.clause",
+  "text": "The burning outruns the growing: everything lit the moment it grows, no tendril left on the wall."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::mechanism_yin.friction_turn",
+  "text": "Run heavy, the burning outruns the growing: everything lit the moment it grows, no tendril left on the wall. The flame eats its own hedge. Bank the fire and let some growth stand."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::mechanism.catalyst_turn",
+  "text": "With too little Metal, the tree grows every way at once and nothing prunes it into a shape. Height comes without a finish. Take on one rule you did not write and keep it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::mechanism.friction_turn",
+  "text": "With too much Metal, the knife outruns the tree and every new shoot meets the edge. Nothing stands long enough to bear. Let one thing grow a season before anyone judges it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.catalyst.clause",
+  "text": "the tree grows every way at once and nothing prunes it into a shape"
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.catalyst.remedy",
+  "text": "Take on one rule you did not write and keep it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.friction.clause",
+  "text": "the knife outruns the tree and every new shoot meets the edge"
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.friction.remedy",
+  "text": "Let one thing grow a season before anyone judges it."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.wide.clause",
+  "text": "There is no shortage of Metal in you, the knife a growing tree needs to take its shape."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.wide.remedy",
+  "text": "Use it. Finish one thing to the line this month."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.missing.clause",
+  "text": "No knife near the tree, so growth goes wherever it likes and nothing gets finished."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.missing.remedy",
+  "text": "Borrow a rule, a deadline or someone above you."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.spared.clause",
+  "text": "No knife at the tree, and the tree is better for it, free to take its own shape."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.spared.remedy",
+  "text": "Keep it so. Set your own rules and keep them."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.thin.clause",
+  "text": "A small knife at a big tree, enough to shape it and never enough to cut it back."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.thin.remedy",
+  "text": "Keep it small. One rule, kept, is plenty."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.excess.clause",
+  "text": "Too much knife at a young tree, and the trunk is cut through before it can stand."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::carry.excess.remedy",
+  "text": "Put the knife down. Rest, read, let the trunk regrow."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_金::mechanism_yin.friction_turn",
+  "text": "Run heavy, the cutting never stops: cut after cut until growing feels like a fault. Too much knife leaves no vine. Step back from blades that prune for pruning's sake."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::mechanism.catalyst_turn",
+  "text": "With too little Earth, the water has no banks to push against. It spreads wide and shallow and arrives nowhere. Answer to one deadline you did not set, and keep it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::mechanism.friction_turn",
+  "text": "With too much Earth, the banks press in until the water barely moves. Every rule you meet turns into a judge of you. Read one slow book before the next demand."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.catalyst.clause",
+  "text": "the water has no banks to push against"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.catalyst.remedy",
+  "text": "Answer to one deadline you did not set, and keep it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.friction.clause",
+  "text": "the banks press in until the water barely moves"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.friction.remedy",
+  "text": "Read one slow book before the next demand."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.wide.clause",
+  "text": "You were given plenty of Earth, the ground that gives your water a path."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.wide.remedy",
+  "text": "Use the banks. Take on one hard deadline and meet it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.missing.clause",
+  "text": "No bank anywhere, and the water goes wherever the ground tips and settles nowhere."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.missing.remedy",
+  "text": "Borrow Earth from someone above you, and a date you cannot move."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.spared.clause",
+  "text": "No Earth presses on the water here, and the current keeps its own depth."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.spared.remedy",
+  "text": "Leave it absent. Set your own pace and keep it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.thin.clause",
+  "text": "Only a little Earth touches the water, a low bank the current clears with ease."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.thin.remedy",
+  "text": "Keep it that small. Answer to few rules, chosen by you."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.excess.clause",
+  "text": "Earth piles onto the water until the river chokes on mud and stops moving."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry.excess.remedy",
+  "text": "Clear the mud. Drop two duties, keep one, and rest."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry_yin.catalyst.clause",
+  "text": "Nothing catches you: rain spreading wide and soaking in nowhere, freedom without force."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry_yin.friction.clause",
+  "text": "The gutters take it all: rain routed into a schedule until it forgets where it wanted to fall."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry_yin.friction.remedy",
+  "text": "Rain is meant to wander."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry_yin.wide.clause",
+  "text": "You are well supplied with Earth, the ground that turns rain into a harvest."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::carry_yin.wide.remedy",
+  "text": "Keep the role you have. Let it aim you."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::mechanism_yin.catalyst_turn",
+  "text": "Run thin, nothing catches you: rain spreading wide and soaking in nowhere, freedom without force. Your chart asks for structure. Accept the role, the rhythm, the walls that aim you."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_土::mechanism_yin.friction_turn",
+  "text": "Run heavy, the gutters take it all: rain routed into a schedule until it forgets where it wanted to fall. Widen the channel. Rain is meant to wander."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::mechanism.catalyst_turn",
+  "text": "With too little Wood, the rain has nothing to raise and pools where it lands. What you feel and know stays under the surface. Say one true thing out loud every day."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::mechanism.friction_turn",
+  "text": "With too much Wood, the forest drinks faster than the rain can fall, and every word you give away leaves you drier. Sleep on one thing you meant to say."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.catalyst.clause",
+  "text": "The rain has nothing to raise and pools where it lands."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.catalyst.remedy",
+  "text": "Say one true thing out loud every day."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.friction.clause",
+  "text": "The forest drinks faster than the rain can fall."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.friction.remedy",
+  "text": "Sleep on one thing you meant to say."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.wide.clause",
+  "text": "Wood is easy for you to reach, and the rain in you keeps it growing."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.wide.remedy",
+  "text": "Use it. Make one thing a week and show it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.missing.clause",
+  "text": "No green rises from your water, and the days pass with nothing new to show for them."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.missing.remedy",
+  "text": "Borrow it. Sit in on a class or make beside a friend."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.spared.clause",
+  "text": "No green draws on the water, and the source stays full for you."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.spared.remedy",
+  "text": "Keep it so. Take in before you give out."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.thin.clause",
+  "text": "Wood stays small in you, a few shoots the water can afford to feed."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.thin.remedy",
+  "text": "Keep it small. One thing made a month is enough."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.excess.clause",
+  "text": "Wood grows thick while the water under it sinks lower with each thing you start."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::carry.excess.remedy",
+  "text": "Start nothing new for a month. Rest and let yourself fill up."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::mechanism.catalyst_turn",
+  "text": "When your own Water runs low, the spring thins and every current slows to a trickle, and each effort draws on a source nothing is refilling. Rest first, then decide."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::mechanism.friction_turn",
+  "text": "With too much Water, the tide rises with no shore to meet, and depth becomes weight: the same thoughts circling and never landing. Pick one task and pour it all there."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.catalyst.clause",
+  "text": "the spring thins and every current slows to a trickle"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.catalyst.remedy",
+  "text": "Rest first, then decide."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.friction.clause",
+  "text": "the tide rises with no shore to meet"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.friction.remedy",
+  "text": "Pick one task and pour it all there."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.unrooted.clause",
+  "text": "No spring of your own, so every current you ride is borrowed from somewhere else."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.unrooted.remedy",
+  "text": "Borrow depth: rest, and keep one steady friend close."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.excess.clause",
+  "text": "Water piled past its banks goes stale: the depth needs something growing to drain into."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.excess.remedy",
+  "text": "Drain it into something growing. Build, plant, start."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.thin.clause",
+  "text": "Little Water of your own, and no loss in that: nothing pools long enough to weigh on you."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry.thin.remedy",
+  "text": "Keep it small and keep it moving."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry_yin.catalyst.clause",
+  "text": "The rain doubts what it felt: perception discounted, knowing deferred to louder instruments."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry_yin.friction.clause",
+  "text": "The mist never lifts: so much felt and so little said that nothing ever gets checked."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::carry_yin.friction.remedy",
+  "text": "Rain still needs ground to land on."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the rain doubts what it felt: perception discounted, knowing deferred to louder instruments. Your chart asks you to feed the self. Trust one read all the way through."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_水::mechanism_yin.friction_turn",
+  "text": "Run heavy, the mist never lifts: so much felt and so little said that nothing ever gets checked. Say the read aloud. Rain still needs ground to land on."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::mechanism.catalyst_turn",
+  "text": "With too little Fire, nothing warms the deep: all that water and no flame under it to make it move, and the chance goes unclaimed. Pick one opening this month and see it through."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::mechanism.friction_turn",
+  "text": "There is more Fire than your water can put out. The rain goes up in steam, and each venture you light spends some of the deep. Keep half of what every chase brings home."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.catalyst.clause",
+  "text": "all that water and no flame under it to make it move"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.catalyst.remedy",
+  "text": "Pick one opening this month and see it through."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.friction.clause",
+  "text": "The rain goes up in steam, and each venture you light spends some of the deep"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.friction.remedy",
+  "text": "Keep half of what every chase brings home."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.wide.clause",
+  "text": "There is no shortage of Fire in you, the warmth that gets the deep moving."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.wide.remedy",
+  "text": "Spend it on one venture at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.missing.clause",
+  "text": "No flame anywhere under the deep, where nothing warms and nothing gets claimed."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.missing.remedy",
+  "text": "Borrow warmth from a friend who starts things."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.spared.clause",
+  "text": "Nothing here to boil the water off, and the deep keeps what it has."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.spared.remedy",
+  "text": "Leave it unlit. Let the water stay cool."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.thin.clause",
+  "text": "A small flame only, not enough to heat the water through."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.thin.remedy",
+  "text": "Keep it small and let it warm, not boil."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.excess.clause",
+  "text": "So much fire that the water itself runs hot, steaming away into every bright thing it meets."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_火::carry.excess.remedy",
+  "text": "Cool it. Take one chance a season and decline the rest."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::mechanism.catalyst_turn",
+  "text": "With too little Metal, less goes in than comes out. Nothing cold stands over the water, so no drop gathers and you answer on the spot. Take one thing in before you pass it on."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::mechanism.friction_turn",
+  "text": "With too much Metal, more settles in you than you pour out. The ore clouds the water it feeds, and each clear thought waits on one more check. Say one unfinished thing out loud."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.catalyst.clause",
+  "text": "Nothing cold stands over the water, so no drop gathers"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.catalyst.remedy",
+  "text": "Take one thing in before you pass it on."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.friction.clause",
+  "text": "The ore clouds the water it feeds"
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.friction.remedy",
+  "text": "Say one unfinished thing out loud."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.wide.clause",
+  "text": "You are well supplied with Metal, the cold surface the water gathers on."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.wide.remedy",
+  "text": "Use what has settled. Decide from it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.missing.clause",
+  "text": "The water has no cold to gather on, and what you give out is never put back."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.missing.remedy",
+  "text": "Borrow it from someone who has already tested it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.spared.clause",
+  "text": "No Metal over the water, and the water runs clearer for it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.spared.remedy",
+  "text": "Keep it out. Act on what you already know."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.thin.clause",
+  "text": "Only a little Metal feeds the water, a thin cold that never clouds it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.thin.remedy",
+  "text": "Leave it small. One check, then move."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.excess.clause",
+  "text": "Metal piled past use muddies what it feeds, and the current turns cloudy and slow."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry.excess.remedy",
+  "text": "Pour something out, one decision and no more checking."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry_yin.catalyst.clause",
+  "text": "The cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry_yin.friction.clause",
+  "text": "The rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry_yin.friction.remedy",
+  "text": "Rain proves itself by falling."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry_yin.wide.clause",
+  "text": "You have plenty of Metal, the cold air that gathers the rain."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::carry_yin.wide.remedy",
+  "text": "Use the exact sources you already have."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers. Your chart asks for metal. Study something exact and drink from it."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_金::mechanism_yin.friction_turn",
+  "text": "Run heavy, the rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation. Pour something out. Rain proves itself by falling."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::mechanism.catalyst_turn",
+  "text": "With too little Earth, the light has no ground to land on. What you make stays heat and never becomes something a person can hold. Finish one small thing and give it away."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::mechanism.friction_turn",
+  "text": "With too much Earth, the ground piles up and dims the fire. So much gets made that the light goes dull under its own harvest. Make nothing for a week and take something in."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.catalyst.clause",
+  "text": "The light has no ground to land on."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.catalyst.remedy",
+  "text": "Finish one small thing and give it away."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.friction.clause",
+  "text": "The ground piles up and dims the fire."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.friction.remedy",
+  "text": "Make nothing for a week and take something in."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.wide.clause",
+  "text": "You have plenty of Earth, the ground your fire was always meant to warm."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.wide.remedy",
+  "text": "Build on it. Finish something that outlasts the week."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.missing.clause",
+  "text": "The fire finds nothing to warm into shape, so what you feel stays feeling."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.missing.remedy",
+  "text": "Take Earth on loan. Make one plain thing and hand it over."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.spared.clause",
+  "text": "No Earth drawing on the fire, so the light keeps its warmth for itself."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.spared.remedy",
+  "text": "Leave it. Spend your warmth where it feeds you."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.thin.clause",
+  "text": "Only a little Earth on the fire, enough to make something without dimming the light."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.thin.remedy",
+  "text": "Keep it small. One made thing at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.excess.clause",
+  "text": "So much Earth that the fire can hardly be seen, a light buried under what it made."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::carry.excess.remedy",
+  "text": "Clear the ash. Make less and rest more."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::mechanism.catalyst_turn",
+  "text": "With too little Wood, the fire has nothing long to feed on, a bright start that drops to embers before the work is done. Keep one slow book going beside the fast ones."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::mechanism.friction_turn",
+  "text": "With too much Wood, the logs are stacked higher than the flame can climb, so much to take in that nothing gets lit. Finish one small thing before you read another word."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.catalyst.clause",
+  "text": "The fire has nothing long to feed on, a bright start that drops to embers."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.catalyst.remedy",
+  "text": "Keep one slow book going beside the fast ones."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.friction.clause",
+  "text": "The logs are stacked higher than the flame can climb."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.friction.remedy",
+  "text": "Finish one small thing before you read another word."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.wide.clause",
+  "text": "Wood is one thing you never run short of, the fuel laid ready for your fire."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.wide.remedy",
+  "text": "Light something with it this week."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.missing.clause",
+  "text": "Nothing dry to put on the fire, so it lives on quick scraps and goes out early."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.missing.remedy",
+  "text": "Ask someone older for the long version once a week."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.spared.clause",
+  "text": "No Wood to pile on, and the fire is brighter for the open air."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.spared.remedy",
+  "text": "Act on what you already know."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.thin.clause",
+  "text": "A little Wood in the fire, enough to catch and not enough to smother it."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.thin.remedy",
+  "text": "Keep it small. One book at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.excess.clause",
+  "text": "Wood piled past use and the fire blazes past its task, all flare and no lasting warmth."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_木::carry.excess.remedy",
+  "text": "Take in less. Put one idea to work."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::mechanism.catalyst_turn",
+  "text": "With too little Water, the blaze meets nothing that can stop it: every plan catches, no fire gets put out, and the heat runs wherever it likes. Take on one deadline someone else sets."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::mechanism.friction_turn",
+  "text": "With too much Water, the rain keeps falling on a small flame: every rule weighs more than it should, and the light shrinks to stay lit. Keep one evening a week with nothing due."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.catalyst.clause",
+  "text": "the blaze meets nothing that can stop it"
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.catalyst.remedy",
+  "text": "Take on one deadline someone else sets."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.friction.clause",
+  "text": "the rain keeps falling on a small flame"
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.friction.remedy",
+  "text": "Keep one evening a week with nothing due."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.wide.clause",
+  "text": "There is no shortage of Water in you, the rain that keeps the blaze its right size."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.wide.remedy",
+  "text": "Use it. Take the deadline and meet it."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.missing.clause",
+  "text": "No rain anywhere near the blaze: nothing outside you says when enough is enough."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.missing.remedy",
+  "text": "Borrow rules: one person above you, one date you did not pick."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.spared.clause",
+  "text": "No rain falls on this low flame, and better so: nothing is pressing the light out."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.spared.remedy",
+  "text": "Nothing to ease here. Build the fire up first."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.thin.clause",
+  "text": "Only a little rain reaches this flame, and the light holds its heat under it."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.thin.remedy",
+  "text": "Keep it small. Take rules as they come, one at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.excess.clause",
+  "text": "Water this deep puts a low fire out: so many rules answered that the light itself goes dark."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_水::carry.excess.remedy",
+  "text": "Answer fewer demands. Add fuel before the next one."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::mechanism.catalyst_turn",
+  "text": "With too little Fire, the flame runs on its own fuel with no second light to borrow warmth from, and the day costs more than it returns. Rest beside someone else's fire once a week."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::mechanism.friction_turn",
+  "text": "With too much Fire, the blaze outgrows its hearth and every light nearby reads as a rival for the same air. Warmth meant for company turns to glare. Finish one thing before lighting the next."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.catalyst.clause",
+  "text": "the flame runs on its own fuel with no second light to borrow warmth from"
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.catalyst.remedy",
+  "text": "Rest beside someone else's fire once a week."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.friction.clause",
+  "text": "the blaze outgrows its hearth and every light nearby reads as a rival for the same air"
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.friction.remedy",
+  "text": "Finish one thing before lighting the next."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.unrooted.clause",
+  "text": "No fire of your own under the day: warmth borrowed from whoever stands nearest."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.unrooted.remedy",
+  "text": "Build one small hearth: a habit that is only yours."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.excess.clause",
+  "text": "Fire past its task: a blaze that needs ground under it before it has anything left to warm."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.excess.remedy",
+  "text": "Give it earth: one slow and solid job, finished."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.thin.clause",
+  "text": "Fire kept low, and rightly: a small flame that lights the day without eating it."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry.thin.remedy",
+  "text": "Keep it small. Feed it only what it asks."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry_yin.friction.clause",
+  "text": "The flame takes the whole table: so much light up close that nothing else at it is visible."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::carry_yin.friction.remedy",
+  "text": "Leave the far corners dark."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the flame apologizes for shining: warmth dialed down, light waiting to be invited. Your chart asks you to feed the self. Take the seat at the table you keep declining."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_火::mechanism_yin.friction_turn",
+  "text": "Run heavy, the flame takes the whole table: so much light up close that nothing else at it is visible, warmth that outshines the people it warms. Dim deliberately sometimes. Leave the far corners dark."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::mechanism.catalyst_turn",
+  "text": "With too little Metal, the fire has nothing hard to work: heat spent on open air, light with no iron under it. Pick one solid thing and finish it this month."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::mechanism.friction_turn",
+  "text": "With too much Metal, the ore crowds the forge: more iron than the fire can soften, and the flame goes dim under the load. Set most of it aside and feed the fire first."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.catalyst.clause",
+  "text": "the fire has nothing hard to work: heat spent on open air, light with no iron under it"
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.catalyst.remedy",
+  "text": "Pick one solid thing and finish it this month."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.friction.clause",
+  "text": "the ore crowds the forge: more iron than the fire can soften, and the flame goes dim"
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.friction.remedy",
+  "text": "Set most of it aside and feed the fire first."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.wide.clause",
+  "text": "You have plenty of Metal, enough iron to keep the fire busy for years."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.wide.remedy",
+  "text": "Work it. Shape one real thing at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.missing.clause",
+  "text": "No Metal in reach of the fire: light burning on the air, nothing hard to shape or keep."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.missing.remedy",
+  "text": "Borrow iron: one order to fill, one thing handed over finished."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.spared.clause",
+  "text": "No Metal to drain the fire, and the warmth stays with the one who carries it."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.spared.remedy",
+  "text": "Leave it. Keep the fire fed before taking on more."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.thin.clause",
+  "text": "Only a little Metal, one small piece of iron that the fire softens without going out."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.thin.remedy",
+  "text": "Keep it small. Finish what is in hand first."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.excess.clause",
+  "text": "Too much metal puts the fire out: more to shape than the heat can ever soften."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_金::carry.excess.remedy",
+  "text": "Put most of it down. Fuel the fire before the work."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::mechanism.catalyst_turn",
+  "text": "With too little Earth, the edge stands on thin ground and every judgment is struck before it has settled. Let one hard question sit overnight and answer it tomorrow."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::mechanism.friction_turn",
+  "text": "With too much Earth, the ore sits in the ground long after it is ready and no edge gets struck from it. Make one thing and let it leave the house."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.catalyst.clause",
+  "text": "the edge stands on thin ground and every judgment is struck before it has settled"
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.catalyst.remedy",
+  "text": "Let one hard question sit overnight and answer it tomorrow."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.friction.clause",
+  "text": "the ore sits in the ground long after it is ready and no edge gets struck from it"
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.friction.remedy",
+  "text": "Make one thing and let it leave the house."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.wide.clause",
+  "text": "There is no shortage of Earth in you, the slow ground the metal grows from."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.wide.remedy",
+  "text": "Use it. Settle one question you already know enough about."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.missing.clause",
+  "text": "Nothing feeds the metal here, so each judgment comes out with no time in the ground behind it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.missing.remedy",
+  "text": "Borrow it from someone older, one slow conversation at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.spared.clause",
+  "text": "There is no Earth here to pile on the metal, and the metal is lighter for it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.spared.remedy",
+  "text": "Leave it be. Keep deciding at your own speed."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.thin.clause",
+  "text": "Only a little Earth sits on the metal, enough to steady it and not enough to slow it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.thin.remedy",
+  "text": "Keep it that small. Study only what you will use."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.excess.clause",
+  "text": "Earth piles past what the metal uses, so the edge stalls where it lies and nothing gets struck."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry.excess.remedy",
+  "text": "Put one thing out this month, rough as it is."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry_yin.catalyst.clause",
+  "text": "The mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry_yin.catalyst.remedy",
+  "text": "Rest and study are the polishing, not stalling."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry_yin.friction.clause",
+  "text": "The setting closes over the stone: so much preparation that the jewel never leaves the box."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry_yin.friction.remedy",
+  "text": "Take it out and wear it somewhere real."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry_yin.excess.clause",
+  "text": "Too much earth buries the metal: talent that never surfaces, thought that never becomes a cut."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::carry_yin.excess.remedy",
+  "text": "Take it out of the box. Cut one thing."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the mine goes hungry: a fine stone with nothing behind it, brilliance spent faster than it forms. Your chart asks you to feed the ground. Rest and study are the polishing, not stalling."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_土::mechanism_yin.friction_turn",
+  "text": "Run heavy, the setting closes over the stone: so much preparation that the jewel never leaves the box. Comfort begins to bury what it formed. Take it out and wear it somewhere real."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::mechanism.catalyst_turn",
+  "text": "With too little Wood, the blade has nothing to work on: all that edge and no timber. The force turns on whatever is nearest. Start one thing you can finish with your hands."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::mechanism.friction_turn",
+  "text": "With too much Wood, the blade goes blunt before the timber is through: every log begun, none of them split. Sleep before you start the next one."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.catalyst.clause",
+  "text": "The blade has nothing to work on: all that edge and no timber."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.catalyst.remedy",
+  "text": "Start one thing you can finish with your hands."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.friction.clause",
+  "text": "The blade goes blunt before the timber is through: every log begun, none of them split."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.friction.remedy",
+  "text": "Sleep before you start the next one."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.wide.clause",
+  "text": "You have plenty of Wood, timber stacked as far as the blade reaches."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.wide.remedy",
+  "text": "Use it. Pick one log and split it today."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.missing.clause",
+  "text": "No timber for the blade at all: the edge stays clean and nothing gets made."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.missing.remedy",
+  "text": "Borrow timber: another person's project, one job you did not pick."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.spared.clause",
+  "text": "No timber pulling at a thin edge: nothing drains what the core needs to keep."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.spared.remedy",
+  "text": "Keep it that way. Rest the edge before you look for work."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.thin.clause",
+  "text": "A little Wood suits a thin blade: small jobs, each finished before the next."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.thin.remedy",
+  "text": "Keep the jobs small and sleep between them."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.excess.clause",
+  "text": "Wood this hard chips the blade: the more timber there is, the less edge survives the work."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry.excess.remedy",
+  "text": "Eat, sleep, then one log at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry_yin.catalyst.clause",
+  "text": "The point has nothing to work: skill idling without a piece worth it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry_yin.friction.clause",
+  "text": "The cutting never stops: trays of half-set stones, a facet worn on material that never ends."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry_yin.friction.remedy",
+  "text": "Cut fewer stones, and finish them."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry_yin.wide.clause",
+  "text": "Wood is already here in plenty, the material the wheel is for."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::carry_yin.wide.remedy",
+  "text": "Cut what is already in front of you. Finish it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the point has nothing to work: skill idling without a piece worth it. Your chart asks you to claim material. Pick one living ambition and start cutting."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_木::mechanism_yin.friction_turn",
+  "text": "Run heavy, the cutting never stops: trays of half-set pieces, a point worn on material that never ends. The fine tool dulls on quantity. Cut fewer pieces, and finish them."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::mechanism.catalyst_turn",
+  "text": "With too little Water, the blade stays dry: everything is judged and nothing is said. The work of the edge never leaves the hand. Say one unfinished thing out loud this week."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::mechanism.friction_turn",
+  "text": "With too much Water, the edge washes away: every thought spoken the moment it forms, until nothing hard is left to speak from. Listen to the whole answer before you add yours."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.catalyst.clause",
+  "text": "The blade stays dry: everything is judged and nothing is said."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.catalyst.remedy",
+  "text": "Say one unfinished thing out loud this week."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.friction.clause",
+  "text": "The edge washes away: every thought spoken the moment it forms."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.friction.remedy",
+  "text": "Listen to the whole answer before you add yours."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.wide.clause",
+  "text": "Water is easy for you to reach, the dew your edge draws from the cold air."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.wide.remedy",
+  "text": "Use it. Say the thing, send the page."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.missing.clause",
+  "text": "No dew on the blade: everything judged correctly and none of it ever said."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.missing.remedy",
+  "text": "Borrow a voice: write it down, read it to one person."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.spared.clause",
+  "text": "No water to wash the edge away, and the edge is better for it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.spared.remedy",
+  "text": "Keep it so. Speak when something is finished."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.thin.clause",
+  "text": "Only a little water on the steel, enough to say what is done."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.thin.remedy",
+  "text": "Keep it small. Let most thoughts stay unsaid."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.excess.clause",
+  "text": "Too much water sinks the metal: so much poured out that the edge goes under."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry.excess.remedy",
+  "text": "Pour less. Take in one slow thing a day."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry_yin.catalyst.clause",
+  "text": "This channel shows as pressure without release: much polished, little said."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry_yin.catalyst.remedy",
+  "text": "Writing, speaking, sharing work early lets the stone breathe."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry_yin.wide.clause",
+  "text": "There is no shortage of Water in you, the channel that lets the stone breathe."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::carry_yin.wide.remedy",
+  "text": "Say it while it is fresh. Ship the draft."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::mechanism_yin.catalyst_turn",
+  "text": "Run thin, this channel shows as pressure without release: much polished, little said. That is why your chart asks you to feed it. Writing, speaking, sharing work early lets the stone breathe."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::mechanism_yin.friction_turn",
+  "text": "Run heavy, the flow turns to flood: output for its own sake, saying instead of shaping. The flood drinks the stone that feeds it. Cut the noise and the water clears."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::mechanism.catalyst_turn",
+  "text": "With too little Fire, the steel never reaches the forge and stays hard, cold and unshaped. Strength that answers to no one never gets its shape. Take on one deadline you did not set."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::mechanism.friction_turn",
+  "text": "With too much Fire, the forge runs hotter than the blade can take, and the edge softens under every demand until nothing holds a line. Sleep on the next demand before you answer it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.catalyst.clause",
+  "text": "The steel never reaches the forge and stays hard, cold and unshaped."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.catalyst.remedy",
+  "text": "Take on one deadline you did not set."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.friction.clause",
+  "text": "The forge runs hotter than the blade can take."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.friction.remedy",
+  "text": "Sleep on the next demand before you answer it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.wide.clause",
+  "text": "Fire is one thing you never run short of, the forge the steel is shaped in."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.wide.remedy",
+  "text": "Use it. Take the job that has a judge."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.missing.clause",
+  "text": "No forge anywhere near the steel, so nothing ever tests the edge or gives it a shape."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.missing.remedy",
+  "text": "Borrow heat. A coach, a deadline, someone allowed to say no."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.spared.clause",
+  "text": "No fire near the steel, and better so, since nothing presses a thin edge out of shape."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.spared.remedy",
+  "text": "Leave it cold. Set your own standards for now."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.thin.clause",
+  "text": "A small fire by the steel, enough to warm it and not enough to soften the edge."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.thin.remedy",
+  "text": "Keep it small. One standard at a time."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.excess.clause",
+  "text": "Too much fire for this much metal, so the edge melts before it takes a shape."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry.excess.remedy",
+  "text": "Step back from the heat. Fewer judges, more sleep."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry_yin.catalyst.clause",
+  "text": "Nothing tests you: a stone that keeps its first cut and calls it character."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry_yin.friction.clause",
+  "text": "The wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry_yin.friction.remedy",
+  "text": "Step off the wheel long enough to keep a facet."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry_yin.wide.clause",
+  "text": "Fire is easy for you to reach, the fire that finishes the stone."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::carry_yin.wide.remedy",
+  "text": "Take the pressure you have. Let it sharpen you."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::mechanism_yin.catalyst_turn",
+  "text": "Run thin, nothing tests you: a stone that keeps its first cut and calls it character. Your chart asks for heat. Take the demanding role, the audit, the arena."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_火::mechanism_yin.friction_turn",
+  "text": "Run heavy, the wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves. Step off the wheel long enough to keep a facet."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::mechanism.catalyst_turn",
+  "text": "With too little Metal, the edge has no weight behind it and every cut costs more than it takes. The line goes thin in the middle. Sleep before you decide anything."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::mechanism.friction_turn",
+  "text": "With too much Metal, the blade grinds on itself with nothing to cut and every argument becomes a test of who holds the harder line. Hand the edge one real job this week."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.catalyst.clause",
+  "text": "The edge has no weight behind it and every cut costs more than it takes."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.catalyst.remedy",
+  "text": "Sleep before you decide anything."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.friction.clause",
+  "text": "The blade grinds on itself with nothing to cut."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.friction.remedy",
+  "text": "Hand the edge one real job this week."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.unrooted.clause",
+  "text": "The self stands without roots: an edge with nothing under it, form held on will alone."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.unrooted.remedy",
+  "text": "Feed the self. Borrow ground and practice."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.excess.clause",
+  "text": "Metal this heavy needs water to take the point off, or the edge cuts everything the same."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.excess.remedy",
+  "text": "Let it flow out: one thing said, one thing shipped."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.thin.clause",
+  "text": "Metal is a small thing in you, an edge kept short and used only where it counts."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry.thin.remedy",
+  "text": "Keep it that size. Spend the rest elsewhere."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry_yin.catalyst.clause",
+  "text": "The facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry_yin.catalyst.remedy",
+  "text": "Practice your craft alone until it shines."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::carry_yin.friction.clause",
+  "text": "The setting seals itself in: so much certainty that nothing else gets past it."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::mechanism_yin.catalyst_turn",
+  "text": "Run thin, the facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last. Your chart asks you to feed the self. Practice your craft alone until it shines."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_金::mechanism_yin.friction_turn",
+  "text": "Run heavy, the setting seals itself in: so much certainty that nothing else gets past it. Honor the standard, and let one trusted voice through."
+ }
+]

@@ -1,0 +1,106 @@
+[
+ {
+  "id": "ELEMENT_GOD/土_伤官::fn_reading.catalyst.define",
+  "text": "As a catalyst, the gate opens late. Nothing of yours comes through until it is ready, and then it comes out blunt and complete."
+ },
+ {
+  "id": "ELEMENT_GOD/土_伤官::fn_reading.friction.define",
+  "text": "As a friction, the gate stays open and anything held in feels false to you. Your strength drains into more than each moment needs."
+ },
+ {
+  "id": "ELEMENT_GOD/土_食神::fn_reading.catalyst.define",
+  "text": "As a catalyst, the gate opens only a crack and little comes through at once. The little that does is modest and useful and asks for no audience."
+ },
+ {
+  "id": "ELEMENT_GOD/土_食神::fn_reading.friction.define",
+  "text": "As a friction, the gate stays open for anyone in need. Being needed feels like home, but your own plans wait while the supply runs down."
+ },
+ {
+  "id": "ELEMENT_GOD/水_伤官::fn_reading.catalyst.define",
+  "text": "As a catalyst, little comes through the gate, and what does get through is sharp. Your few words cut where many would not."
+ },
+ {
+  "id": "ELEMENT_GOD/水_正财::fn_reading.friction.define",
+  "text": "As a friction, more comes at you than feels safe and you close the gate on it. Chances pass by before the water settles."
+ },
+ {
+  "id": "ELEMENT_GOD/金_伤官::fn_reading.catalyst.define",
+  "text": "As a catalyst, the gate opens rarely and what does come out is sharp. Your finest work waits for a moment with an audience."
+ },
+ {
+  "id": "ELEMENT_GOD/金_伤官::fn_reading.friction.define",
+  "text": "As a friction, the gate stays wide open, since being exact is how you feel safe. Your edge comes out before your warmth, and closeness pays for it."
+ },
+ {
+  "id": "ELEMENT_GOD/金_食神::fn_reading.catalyst.define",
+  "text": "As a catalyst, little passes the gate. Each piece has to be worth it, and your care goes into the few you let go."
+ },
+ {
+  "id": "ELEMENT_GOD/金_食神::fn_reading.friction.define",
+  "text": "As a friction, the gate stays wide open, since making is how you feel real. Your strength runs out through your hands faster than it comes back."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::function.definition_catalyst",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. As a catalyst, little gets through the gate and what does is made with care. A piece goes out only when it meets your own standard."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::function.definition_friction",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Metal gives it a hard finish, nothing left half done. As a friction, more goes out through the gate than comes back in, and it drains what holds you up. You wear yourself thin on getting it right."
+ },
+ {
+  "id": "ELEMENT_PAIR/土_金::function.definition_balanced",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Metal makes it exact, each thing finished before it leaves you. In balance, the gate opens when a piece is ready and closes when you need to rest. You come to each new piece fresh."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::function.definition_catalyst",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. As a catalyst, the light runs short. Your warmth and wit show in the moment and then fade, and little of it lasts once the evening is over."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::function.definition_friction",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Lit by Fire, it runs warm, so nothing you feel waits. As a friction, the gate never shuts, because everything in you wants out at once. You spend yourself on each moment and keep little for the work ahead."
+ },
+ {
+  "id": "ELEMENT_PAIR/木_火::function.definition_balanced",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Fire lights it, and what you do can be seen. In balance, the flame stays bright without burning out. Your warmth and wit reach people at the moment they count."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::function.definition_catalyst",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Wood makes it grow, so what you let out keeps building. As a catalyst, the growth runs short. Your warmth and your boldest ideas reach people early, and little comes after to carry them further."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::function.definition_friction",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Wood sets it growing, and whatever you say keeps reaching. As a friction, the gate never gets to close. You spend yourself on how the moment feels, and little is left over for later."
+ },
+ {
+  "id": "ELEMENT_PAIR/水_木::function.definition_balanced",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Wood makes it grow, so what you let out keeps building. In balance, the gate opens at your pace. Your warmth and your ideas take root and grow, and enough stays inside to feed what comes next."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::function.definition_catalyst",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Earth makes it slow and solid, made to last. As a catalyst, the gate sticks and only a little of what you have gets out. Much of your talent stays unseen."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::function.definition_friction",
+  "text": "Your Expression is the gate where inner work becomes outer fact. What you give, Earth settles into a shape that holds. As a friction, the gate never shuts, and more goes out of you than comes in. You end up running on empty."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::function.definition_balanced",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Earth makes it slow and solid, made to last. In balance, the gate opens at its own steady pace. You let each piece ripen, and it is worth the wait."
+ },
+ {
+  "id": "ELEMENT_PAIR/火_土::function.advise_balanced",
+  "text": "Your gate stays steady while what you finish keeps pace with what you feel. Tend one plant or patch of soil through the whole month. Keep a box for the things you have made and open it at the end of the year."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::function.definition_catalyst",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. As a catalyst, the flow runs short. Your kindness and wit pour out fast and then run dry."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::function.definition_friction",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Water pours it out until nothing stays in. As a friction, the gate never shuts, and more goes out of you than comes back. You run empty long before you run quiet."
+ },
+ {
+  "id": "ELEMENT_PAIR/金_水::function.definition_balanced",
+  "text": "Your Expression is the gate where inner work becomes outer fact. Water makes it flow, and what you feel comes out. In balance, the water finds its level. You reach people in good time and keep enough for yourself."
+ }
+]
