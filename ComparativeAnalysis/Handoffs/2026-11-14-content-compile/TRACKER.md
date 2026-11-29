@@ -10,7 +10,7 @@
 |---|---|---|---|---|---|---|---|
 | Domains | session_0157BD3MBKbov3jAMoKYj2nT | Rulings round live; P0 rewrite of `positions.js` (22 sentences) done; DOM-P1 A done: 48 lived beats and 6 Blueprint bond lines open on the chapter, not the age; DOM-P2 A and DOM-FW2 A landed 2026-11-29 (60 forward lines open on the chapter; the 7 "luck" lines shipped). No open content ruling | 2026-11-29 (note) | f1fe36b, aa0e475, cc52796, 5bda279, 5c96e97 | live, no flag | 0%; R16 breaks on 0.4% of pages (Domains' figure) | Owner: its language sample (about 20 lines), to come through the coordinator |
 | Blueprint | Domains | Rules R1, R2 live | 2026-11-14 | 4f9bcc8 | `BLUEPRINT_RULES_LIVE = true` | 0% | none reported |
-| Life Chapters | session_01LKbtNcH4nTofFBwRv1HdHf | No note yet | | | | 0% (coordinator's run) | |
+| Life Chapters | session_01LKbtNcH4nTofFBwRv1HdHf | GATE 1 DONE (its done note, 2026-11-29): rulings landed (engine luck start from the exact instant, ENGINE_VERSION 5), language batch landed (404 units), checks clean. Session can be closed | 2026-11-29 (`GATE1_LIFE_CHAPTERS.md`) | aeeb979, f5d9989, ac5895a, bb6a6c3 | | 0% (coordinator's run) | Nothing. 10 open items for Beta 1 in `ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/04_OPEN_ITEMS.md` |
 | Stars | session_01MspmFFbcsCTE5ZhyTBhyBN | GATE 1 DONE (its done note, 2026-11-29): content ruled, language batch landed (182 texts), generated file in sync, checks clean. Session can be closed | 2026-11-14 (done note) | 0224920, 4e9e0d4, a95940b, 80a68ee, d8314c6 | live (`DEPTH_LIVE`), no dev-only flag | 0% | Nothing. 6 open items for Beta 1 in PM_02 STAR-1 |
 | Your Almanac | session_01CtFpHCUsMdTUYosYF5mHoy | GATE 1 DONE (its done note, 2026-11-29): content ruled, language batch landed (119 units), generated files in sync, checks clean. Session can be closed | 2026-11-29 (note) | see its note, 845dfc6 | `ALMANAC_LIVE = true`; reminders off (`ALMANAC_PUSH`) | 0% (its run, 1,203 charts × 6 dates) | Nothing. 10 open items for Beta 1 in `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/08_OPEN_ITEMS.md` |
 | Day Master surfaces | this session | The Elementum Type, the Day Master page and the revelation on the ladder are live. BR1, BC1, FW1, EF1 applied | 2026-11-14 | e48a66df, 627963b4, and the BR1 commit | `TYPE_LIVE = true`, `RS_LIVE = true` | 0% on the ladder rows, the stem lines, how you run and the type (added to the sweep 2026-11-14). Not measured: the merged-journey fallbacks and band paragraphs, which are not flagged as drafts in code | Owner: fate words batch 2 (to be shown) |
@@ -53,11 +53,11 @@ Checklist: `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST
 
 | Section | Shown lines | Pass | Flagged | Locked | Sample to the owner | Batch |
 |---|---|---|---|---|---|---|
-| Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A, YN1 A (2026-11-29) | Landed: 495 lines and the ten "Your nature" paragraphs. Left: ST1, the text inside screens |
+| Day Master | about 2,900 | about 1,500 | about 600 real candidates | | Ruled HS1 A, HS2 A, HS3 A, YN1 A (2026-11-29) | Landed: 495 lines and the ten "Your nature" paragraphs. ST2–ST4 A done (d657ff4): three features into the station, the fixed Patterns line removed |
 | Domains | 803 | 772 | 31 | 0 | Ruled DOM-H1–H6 A, DOM-L1–L19 A (2026-11-29, in the coordinator session; L14 as corrected in sample version 2) | Running: 624 lines on 12 worklists (13572a2) |
 | Seat readings | 790 | 89 | 561 | 140 | same ruling | Running with the Domains batch |
 | Energy Blueprint | 429 | 284 | 145 | | same ruling | Running with the Domains batch |
-| Life Chapters | 484 | 421 after the frame | 63, plus 368 openings on the energy-first frame (owner F A) | 0 | Ruled S1 A, S2 A, S3 A (2026-11-29, in the coordinator session) | Running |
+| Life Chapters | 484 | 421 after the frame | 63, plus 368 openings | 0 | Ruled S1 A, S2 A, S3 A (2026-11-29) | Landed 2026-11-29: 404 units (bb6a6c3) |
 | Stars | 283 | about 102 | about 181 | 20 | Ruled HS1–HS3 A, HP1 A, T1–T24 A (HS1 is for Stars only) | Landed 2026-11-29: 182 texts (aa1541f). Next: its section audit (R3) |
 | Your Almanac | 370 | 236 | 134 | 0 | Ruled ALM-H1 A, ALM-H2 A | Landed 2026-11-29: 119 units (a2ea74f, 4edd30f). Nothing open |
 

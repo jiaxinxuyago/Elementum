@@ -69,3 +69,15 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 5. The birth chart screen's "Patterns" layer is empty (the fixed filler line was removed, owner ST3 A). A real per-chart line needs the combination-pattern detection.
 6. 45 explainer strings (the Codex, onboarding hints) and about 185 interface strings live in the screens by design; 20 explainer and about 90 resolver reading strings still carry dashes.
 
+### Life Chapters · detail in `ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/04_OPEN_ITEMS.md`
+1. The shorter page (owner N5 A): a view change for the design pass.
+2. No sealed audit has run since the humanized batch.
+3. A ground or landing line repeated on one page needs a `.b` variant (resolver and 56 lines).
+4. M6 extension: favours also skip a coming chapter's domains.
+5. The domain chips "In Career," and "In Love," read as places; a design ruling if changed.
+6. Decade labels are accurate to about a year against the exact handover (交运).
+7. `ENGINE_VERSION` 5 moved about 9% of readers' decades on every section (2% by ten years, 7% by one).
+8. The Almanac's own 19 year energy lines never show: retire or keep as the fallback (same as the Almanac's item 4).
+9. Batch judgement calls: two Action carries, the Year-Gate `.late` family wording, one trimmed sample line.
+10. `PLATE_BG.decade` is an unused asset.
+
