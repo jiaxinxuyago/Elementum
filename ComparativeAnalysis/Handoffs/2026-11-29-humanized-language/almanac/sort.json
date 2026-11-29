@@ -1,0 +1,1079 @@
+{
+ "energy.day": {
+  "shown": 38,
+  "pass": 6,
+  "fail": 32,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "ENERGY action · day.even.a",
+    "text": "{el} brings Action, a share of work that suits your chart. Effort and earnings balance today, while no job takes more from you than it returns.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · day.even.b",
+    "text": "{el} brings Action, an even measure your chart carries without strain. Jobs arrive one by one today, and each pays back in step with your effort.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · day.grow.a",
+    "text": "{el} brings Action, a push your chart welcomes. Your effort travels further than it did yesterday, while each task wants a little more of your drive.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · day.grow.b",
+    "text": "{el} brings Action, more of an energy that serves your chart. Useful work turns up today, though the choice of where your effort goes is yours.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · day.heavy.a",
+    "text": "{el} brings Action, an energy your chart does better without. Offers and demands stack up past what you can handle, as each one takes strength you need elsewhere.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · day.heavy.b",
+    "text": "{el} brings Action, more effort and drive than your chart can use. Every gain costs more of your strength today than it gives back.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · day.need.a",
+    "text": "{el} brings Action, an energy your chart runs short of. A chance to earn or to go further appears today, and the strength to chase it has to come from you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · day.need.b",
+    "text": "{el} brings Action, the drive your chart wants. Ways to earn show up today, though each one waits on your first move.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · day.core_even.b",
+    "text": "{el} brings more Body, a measure of strength that fits you well. Nothing pulls you off centre today, as your effort matches each task you meet.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · day.core_under.a",
+    "text": "{el} brings more Body, fresh strength for a chart that runs thin. Stamina builds in stages through the hours, though each exchange puts your resolve to a test.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · day.core_under.b",
+    "text": "{el} brings more Body, an energy your chart runs low on. A tired will finds new strength today, while every encounter tests how firmly you stand your ground.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · day.even.b",
+    "text": "{el} brings Expression, at a level that neither lifts nor tires you. Conversation moves easily today, and your voice works without effort.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · day.grow.a",
+    "text": "{el} brings Expression, an outlet that does your chart good. Your hands and words work fast today, while something worth showing begins to form.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · day.grow.b",
+    "text": "{el} brings Expression, a gift your chart is glad of. Jokes and sketches come quickly today, though only you decide which ones to share.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · day.heavy.a",
+    "text": "{el} brings Expression, an outlet your chart does better without. Words leave you before you weigh them, while a careless remark costs you some goodwill.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · day.heavy.b",
+    "text": "{el} brings Expression, more output than your chart can use. Chatter and small chores claim your energy today, a little at a time.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · day.need.a",
+    "text": "{el} brings Expression, an outlet your chart runs short of. Something you make or say today looks for a listener, though only you can let it out.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · day.need.b",
+    "text": "{el} brings Expression, a voice your chart wants. Words come easily today, while what you have held back pushes to be said.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · day.even.b",
+    "text": "{el} brings Mind, neither more than you need nor less. A calm hour comes and goes without fuss, while your attention stays your own.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · day.grow.a",
+    "text": "{el} brings Mind, a support that strengthens your chart. A question you have carried opens up today, though its answer takes patience from you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · day.grow.b",
+    "text": "{el} brings Mind, backing that builds you up. Reading and study come easily today, though what you take in needs your full attention.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · day.heavy.a",
+    "text": "{el} brings Mind, a support that weighs on your chart today. Thoughts circle without landing, while the hours you meant for doing slip past you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · day.need.a",
+    "text": "{el} brings Mind, a support your chart runs short of. A clear thought or a kind word comes your way today, and taking it in is up to you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · day.need.b",
+    "text": "{el} brings Mind, the energy that nourishes you and one your chart wants. Someone backs you unprompted today, while your thoughts gain firmer footing.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.even.a",
+    "text": "{el} brings Order, a mild dose of structure your chart takes calmly. The hours hold their form without strain, while requests come to you at a sensible rate.",
+    "why": [
+     "system word: structure",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.even.b",
+    "text": "{el} brings Order, an even pull that neither tightens nor loosens you. Rules stay in the background today, and they take little of your attention.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.grow.a",
+    "text": "{el} brings Order, structure your chart puts to good use. One firm request or clear rule sets your course today, though carrying it out falls to you.",
+    "why": [
+     "system word: structure",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.grow.b",
+    "text": "{el} brings Order, a discipline your chart benefits from. A standard you hold yourself to gets checked today, and the care behind your work has to show.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.heavy.a",
+    "text": "{el} brings Order, a strain your chart would sooner be spared. Demands arrive from several sides at once, and each one wants an answer from you first.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.heavy.b",
+    "text": "{el} brings Order, more weight than your chart wants. A deadline tightens or a rule bites, and the same result takes more of your effort.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.need.a",
+    "text": "{el} brings Order, a structure your chart runs short of. It lends your strength a clear line today, though finishing what you start is down to you.",
+    "why": [
+     "system word: structure",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · day.need.b",
+    "text": "{el} brings Order, an energy your chart wants. Rules and deadlines put a frame around your effort today, while each task waits for you to see it through.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "energy.month": {
+  "shown": 38,
+  "pass": 8,
+  "fail": 30,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "ENERGY action · month.even",
+    "text": "{el} brings Action this month, in a measure your chart takes without strain. Each week wants your normal hours of effort, and pay keeps step with them.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · month.grow",
+    "text": "{el} brings Action this month, more of an energy that serves your chart. Jobs arrive week by week, and each one claims a share of your hours.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · month.grow.b",
+    "text": "{el} brings Action for a whole month, a drive your chart takes gladly. Trade and paid work pick up pace, while each fresh deal needs your hours.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · month.heavy",
+    "text": "{el} brings Action for a whole month, a pull your chart would rather set down. Demands scatter across too many fronts, and by the third week your effort is spread thin.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · month.heavy.b",
+    "text": "{el} brings Action this month, more than your chart can use. Every offer and errand pulls on your hours, until your days have no slack left in them.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · month.need",
+    "text": "{el} brings Action for a whole month, an energy your chart runs short of. New openings turn up at work and in trade, and each one needs you to go after it.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · month.need.b",
+    "text": "{el} brings Action this month, a drive your chart wants. Chances to earn open up in unfamiliar places, though none of them waits for you to decide.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · month.core_even",
+    "text": "{el} brings more Body this month, a measure your balanced chart takes in calmly. Your stamina runs an even course from the first week to the last.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · month.core_over",
+    "text": "{el} brings more Body for a whole month, more force than your chart can use. Your will sets hard and meets each small push with a bigger one of your own.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · month.core_over.b",
+    "text": "{el} brings more Body this month, an energy your chart does better without. Stubbornness grows week on week, and small disagreements turn into stand-offs you keep alive.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · month.core_under",
+    "text": "{el} brings more Body this month, a strength your chart runs short of. Week by week your will gathers weight, and bigger loads come to you to carry.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · month.core_under.b",
+    "text": "{el} brings more Body for a whole month, a support your chart welcomes. Stamina returns to legs and lungs, though the extra force wants an outlet in your days.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · month.even",
+    "text": "{el} brings Expression this month, sitting evenly in your chart. Speech and craft keep their usual shape, at a pace that suits you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · month.even.b",
+    "text": "{el} brings Expression for a whole month, a share your chart carries comfortably. What you write and make goes out at your normal rate.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · month.grow",
+    "text": "{el} brings Expression this month, more of an outlet that serves your chart. Each piece you share gets an answer, and every answer wants more of your time.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · month.grow.b",
+    "text": "{el} brings Expression for a whole month, a flow your chart is glad of. Words and handiwork go out to more people, while the making of them fills your evenings.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · month.heavy.b",
+    "text": "{el} brings Expression this month, an outlet your chart does better without. Chatter and display eat into your days, until little of your energy is left for yourself.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · month.need",
+    "text": "{el} brings Expression for a whole month, an outlet your chart runs short of. Ideas leave your head and land on the page, where they wait for you to show them.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · month.need.b",
+    "text": "{el} brings Expression this month, a voice your chart wants. Unspoken thoughts find their words, and listeners turn up who want to hear you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · month.even",
+    "text": "{el} brings Mind this month, at a level your chart takes in its stride. Study and rest divide your weeks in their normal measure.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · month.even.b",
+    "text": "{el} brings Mind for a whole month, an even supply of support for your chart. Support and learning turn up on schedule, at no extra cost to your days.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · month.grow",
+    "text": "{el} brings Mind this month, more of a support that serves your chart. Advice and new ideas come your way, while study and rest want clear hours in your week.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · month.grow.b",
+    "text": "{el} brings Mind for a whole month, a comfort your chart is pleased to have. Calm evenings open up between busy days, though they help you only if you rest.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · month.heavy.b",
+    "text": "{el} brings Mind this month, more comfort than your chart can use. Plans stay on paper for weeks, as each one gets another round of thought from you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · month.need.b",
+    "text": "{el} brings Mind this month, a support your chart wants. Help turns up from an unexpected side, and taking it in costs you a slower week.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · month.even",
+    "text": "{el} brings Order this month, a fair measure of duty for your chart. Deadlines come at a sensible pace, and each one fits the effort you usually give.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · month.even.b",
+    "text": "{el} brings Order for a whole month, an even portion of rules and deadlines. Duties land in amounts your normal week can hold.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · month.grow.b",
+    "text": "{el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines give your weeks clear edges, though keeping to them costs you some freedom.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · month.heavy.b",
+    "text": "{el} brings Order this month, more control than your chart can use. Checks and demands come from above, until your days answer to someone else.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · month.need.b",
+    "text": "{el} brings Order this month, a structure your chart runs short of. Someone above you draws clear lines, and your weeks gain a spine to work along.",
+    "why": [
+     "system word: structure",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "energy.year": {
+  "shown": 19,
+  "pass": 5,
+  "fail": 14,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "ENERGY action · year.even",
+    "text": "{el} brings Action for a whole year, a steady current through your working life. Each season sets the usual pace for your effort and your earnings.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · year.grow",
+    "text": "{el} brings Action for a whole year, more of an energy that serves your chart. A fresh field opens with every season, and each one calls for harder effort from you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · year.heavy",
+    "text": "{el} brings Action for a whole year, more drive than your chart can use. Chances pull at you from every side, and each one takes a share of your strength.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY action · year.need",
+    "text": "{el} brings Action for a whole year, an energy your chart runs short of. Your efforts stretch into new places, where you have to build something that lasts.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · year.core_even",
+    "text": "{el} brings more Body for a whole year, a measured flow of your own energy. Your pace stays even from spring to winter.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · year.core_over",
+    "text": "{el} brings more Body for a whole year, a strength that weighs on your chart. Others give way to you often, while the year shows where your force stops helping.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY body · year.core_under",
+    "text": "{el} brings more Body for a whole year, a strength your chart runs short of. Your footing grows firmer as the seasons turn, while the year wants you on your own feet.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · year.grow",
+    "text": "{el} brings Expression for a whole year, more of an outlet that serves your chart. Craft grows sharper with use, while each season wants more hours from your hands.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · year.heavy",
+    "text": "{el} brings Expression for a whole year, an outlet your chart does better without. Pleasure and talk fill your calendar, while they use up strength you need for yourself.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY expression · year.need",
+    "text": "{el} brings Expression for a whole year, an outlet your chart runs short of. Through the seasons your voice grows bolder, while new places wait to hear what you think.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · year.grow",
+    "text": "{el} brings Mind for a whole year, a support your chart welcomes. Learning comes your way each season, and each lesson wants patient hours from you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY mind · year.need",
+    "text": "{el} brings Mind for a whole year, a support your chart runs short of. Teachers, books and quiet hours appear, while each of them wants your time.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · year.grow",
+    "text": "{el} brings Order for a whole year, more of a pressure that serves your chart. Responsibility gathers around you season by season, and each new duty claims part of your evenings.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "ENERGY order · year.heavy",
+    "text": "{el} brings Order for a whole year, pressure that works against your chart. Demands come from more sides than you can answer, and they test your patience often.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "favours": {
+  "shown": 141,
+  "pass": 140,
+  "fail": 1,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "GOD piancai · favours.day.Social.heavy",
+    "text": "A short guest list|every invitation",
+    "why": [
+     "system word: guest"
+    ]
+   }
+  ]
+ },
+ "push": {
+  "shown": 15,
+  "pass": 15,
+  "fail": 0,
+  "locked": 0,
+  "fails": []
+ },
+ "star": {
+  "shown": 5,
+  "pass": 1,
+  "fail": 4,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "STAR taohua · day",
+    "text": "Attraction is strong today, and people notice you more than usual. Glances and easy talk find you, along with attention you did not ask for.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "STAR tianyi · day",
+    "text": "Help comes from someone with standing, an elder or a near stranger who owes you nothing. The price is your pride, which you set aside to accept it.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "STAR yima · day",
+    "text": "The day moves you, with travel, an errand across town or a change of place. Your plans stretch to fit the distance.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "STAR yuede · day",
+    "text": "A setback today carries something useful inside it. Reaching it takes your own work.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "echo": {
+  "shown": 4,
+  "pass": 0,
+  "fail": 4,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · echo.day",
+    "text": "The day lands on the same gate the month presses, while your home carries both loads at once.",
+    "why": [
+     "system word: gate",
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · echo.hour",
+    "text": "Your plans for later and the young people near you carry the month's pull and the day's at once, on the same gate.",
+    "why": [
+     "system word: gate",
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · echo.month",
+    "text": "The pressure the month has put on your work comes to a head today, because the day lands on the same gate.",
+    "why": [
+     "system word: gate",
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · echo.year",
+    "text": "The month's strain on the family you grew up in meets the day's, and the two fall on you together.",
+    "why": [
+     "who acts: \"you\" leads 0 of 1 sentences"
+    ]
+   }
+  ]
+ },
+ "ground": {
+  "shown": 5,
+  "pass": 1,
+  "fail": 4,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · ground.drains",
+    "text": "Under it runs {g}, which the {e} feeds. Part of its force drains away before it gets to you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · ground.feeds",
+    "text": "Under it runs {g}, which feeds the {e}. It keeps that energy strong on you from start to finish.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · ground.presses",
+    "text": "Under it runs {g}, which the {e} shapes. The two bear down on you as one steady pressure.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · ground.resists",
+    "text": "Under it runs {g}, which shapes the {e}. The two pull you in different directions.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "head.energy": {
+  "shown": 15,
+  "pass": 15,
+  "fail": 0,
+  "locked": 0,
+  "fails": []
+ },
+ "head.land": {
+  "shown": 37,
+  "pass": 37,
+  "fail": 0,
+  "locked": 0,
+  "fails": []
+ },
+ "land.day": {
+  "shown": 24,
+  "pass": 6,
+  "fail": 18,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.bind.day",
+    "text": "A small plan with a partner or the people you live with takes shape today. Your evening at home is spoken for, before the errands you had lined up.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.bind.hour",
+    "text": "Someone younger seeks you out today, for help or simply to be near you. A plan for later firms up as well, and it asks for your word.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.bind.month",
+    "text": "Work pulls together today, and a colleague comes over to your side of a task. By afternoon a stalled job is moving again, at a pace you have to match.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.bind.year",
+    "text": "Someone from the home you grew up in gets in touch, with a message, a visit or an old family joke. An hour of your day goes to the reply, as does a little of your guard.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.clash.month",
+    "text": "A plan you settled at work comes loose, and someone asks you to defend it. Time and patience you had meant for other tasks go into making your case.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.clash.year",
+    "text": "News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. The rearranging takes a slice of your day.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.frame.hour",
+    "text": "Younger people take up your ideas, and an aim for the years to come picks up speed. Something you set going earlier now asks for your steering.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.frame.year",
+    "text": "Relatives from your first home come together in person or by message, and old ties pull tight again. Much of their planning lands on you, with a share of the work attached.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.harm.day",
+    "text": "A look or a tone of yours is taken the wrong way, by a partner or whoever you live with. The evening loses some of its ease while the doubt sits with you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.harm.hour",
+    "text": "A young person you spend time with goes quiet, or a plan for later loses a little of its shine. The shift is easy to miss, and catching it costs you time you meant for yourself.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.harm.month",
+    "text": "A colleague hears a word of yours as a slight, and the air at work cools a little. A plain conversation you would rather skip is the price of clearing it.",
+    "why": [
+     "noun \"is the / reads as\"",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.harm.year",
+    "text": "A family remark lands wrong, though nobody meant it unkindly. The hurt runs larger than the words, and the day gives you no quick way to set it down.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.punish.day",
+    "text": "The usual argument comes round again with whoever you live with, or a chore refuses to stay done. Another evening goes to it, along with some of your patience.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.punish.month",
+    "text": "Friction at work returns, the same complaint from the same quarter as before. Hours you had set for something fresh drain into the old answer.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.punish.year",
+    "text": "An old disagreement from your first home stirs again, over the same small point as before. It wears down a patience you had saved for other things.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.repeat.hour",
+    "text": "Something meant for later comes back in nearly its first form, or a young person puts the same question twice. Your answer costs you time, and it has to be clearer than the last one.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.repeat.month",
+    "text": "Work brings back a task you thought was finished, or a meeting that covers familiar points. The same steps take fresh hours, while your newer work waits behind them.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.repeat.year",
+    "text": "Your family tells a familiar tale once more, the way it always does. One part of it now points back at you, and hearing it costs you some of your calm.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "land.month": {
+  "shown": 20,
+  "pass": 1,
+  "fail": 19,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.bind.day",
+    "text": "The ties at home tighten this month, around a shared plan with a partner or the people you live with. Each evening asks for a little more of your time and care.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.bind.hour",
+    "text": "Bonds with the people after you deepen this month, a child, a younger relative or someone you train. Small gestures of care pass between you, and they ask for your time in return.",
+    "why": [
+     "system word: Bonds",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.bind.month",
+    "text": "An agreement with a colleague or a client ties your work closer to theirs this month. Its terms want your care week by week.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.bind.year",
+    "text": "The family you grew up in pulls you in this month, through visits, old recipes or a shared decision. Their claims on your time grow along with the closeness.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.clash.day",
+    "text": "Your home life is shaken up this month, in the furniture, the plans or the shape of a shared week. Old habits with the people closest to you stop working, and new ones cost you effort to build.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.clash.hour",
+    "text": "Long projects come apart and take new shapes this month, while the young people around you change course. Some hopes you counted on are lost along the way, and tracking the rest takes your attention.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.clash.month",
+    "text": "A role or a routine at work gives way this month and has to be rebuilt in a new shape. The rebuilding costs you weeks of steady footing.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.clash.year",
+    "text": "Something settled in the family you grew up in shifts this month, a role among siblings or who looks after whom. Your old place moves under you, and the new one is not yet clear.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.frame.day",
+    "text": "Life at home gains strength this month, with a partner or the people you live with backing the same plan. Over the weeks, your share of the work behind it grows.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.frame.hour",
+    "text": "Things you mean to build gather support this month, as young people around you bring fresh energy to them. Demands on your time grow as a long project takes on weight.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.frame.month",
+    "text": "Work builds speed this month, with new people joining and tasks falling into place. The momentum adds to your load beyond what you had planned.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.frame.year",
+    "text": "Your wider family pulls together this month around an event or a shared need. Their call on your strength comes often, and answering it fills your weekends.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.harm.day",
+    "text": "Little misreadings gather at home this month, with a partner or the people you live with. Each one is small, though together they wear on your evenings.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.harm.hour",
+    "text": "This month a quiet gap opens between you and someone you teach or look after. Words do little to close it, and it asks for your time instead.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.harm.month",
+    "text": "Small slights pile up at work this month, a credit not given or a message left unread. With each one, keeping your own record straight costs you some calm.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.harm.year",
+    "text": "A coolness creeps into the family you grew up in this month, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.punish.day",
+    "text": "An old sore point at home keeps returning this month, usually over who does what. Each round eats into your patience, and the weeks give little rest between them.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.punish.month",
+    "text": "The same friction at work keeps coming back all month, a process that jams or a rule nobody likes. Week after week, your effort goes into the way round it.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.punish.year",
+    "text": "A family grievance from years back stays alive through this month, raised at each visit or call. Every mention reopens it, and its weight stays with you in between.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "quiet": {
+  "shown": 1,
+  "pass": 0,
+  "fail": 1,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.quiet",
+    "text": "No bond at your gates is strong enough to lead this time. The energy above sets the tone of what you meet, at the pace it chooses.",
+    "why": [
+     "system word: bond",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "void": {
+  "shown": 1,
+  "pass": 0,
+  "fail": 1,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.void",
+    "text": "The day falls in your Void, a gap in your chart that opens two days in every twelve. Anything you begin today rests on thin ground and needs checking.",
+    "why": [
+     "system word: Void",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "mark": {
+  "shown": 5,
+  "pass": 1,
+  "fail": 4,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · mark.decade",
+    "text": "Your next long cycle begins around this birthday and runs until the following one takes over. The years inside it each read against this new backdrop for you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · mark.gate",
+    "text": "Around this time of year, one ten-year stretch of your life gives way to the next. A fresh part of you comes into its own, carrying the years behind you.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · mark.month",
+    "text": "The solar month turns today, and a different energy takes over from the last. The first days show which of your habits still suit the change.",
+    "why": [
+     "system word: solar month",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · mark.year",
+    "text": "A new year opens today, and its energy runs until next February. The turn reaches you before you can name it.",
+    "why": [
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ },
+ "pillar": {
+  "shown": 2,
+  "pass": 0,
+  "fail": 2,
+  "locked": 0,
+  "fails": [
+   {
+    "key": "TEMPLATED tpl_almanac · pillar.return",
+    "text": "Today repeats your birth day in the sixty-day count, as it does six times a year. What you began two months back comes up for a second look.",
+    "why": [
+     "system word: sixty-day count",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · pillar.turned",
+    "text": "Today turns your own day over, its stem against yours and its branch striking your Day Gate. A settled matter at home is questioned, and the answering falls to you.",
+    "why": [
+     "system word: stem",
+     "who acts: \"you\" leads 0 of 2 sentences"
+    ]
+   }
+  ]
+ }
+}

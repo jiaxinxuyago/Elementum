@@ -183,6 +183,15 @@ export function readPeriod(ctx, period, opts = {}) {
     // (that pair is 自刑 or nothing, 三命通会; section audit 2026-10-21, F03 / Y-M1)
     .map((b) => ({ kind: BOND_KIND[b.type], type: b.type, gate: b.gates.find((g) => g !== 'now' && (!/合$/.test(b.type) || b.type === '六合' || ctx.gates[g]?.branch !== branch)), branches: b.branches }))
     .filter((b) => b.gate && GATE_KEYS.includes(b.gate));
+  // YR2 A (owner, 2026-11-29): a month or year that repeats one of the reader's pillars exactly (伏吟, same stem and
+  // branch) leads as a punish at that gate; it replaces any plain repeat the branch alone produced there.
+  if (kind !== 'day') for (const g of Object.keys(ctx.gates)) {
+    const p = ctx.chart.pillars[g];
+    if (p?.stem === stem && p?.branch === branch) {
+      for (let i = bonds.length - 1; i >= 0; i--) if (bonds[i].gate === g && bonds[i].kind === 'repeat') bonds.splice(i, 1);
+      bonds.push({ kind: 'punish', type: '伏吟', gate: g, branches: [branch, branch] });
+    }
+  }
   // the echo: a day hits, hard, the gate the month already hits hard
   let monthHard = new Set();
   if (kind === 'day') { const mp = periodOf('month', day); monthHard = new Set(branchBonds(ctx.chart, { hourUnknown: ctx.hourUnknown, extra: { label: 'now', branch: mp.branch } }).filter((b) => KIND[BOND_KIND[b.type]][2] < 0).flatMap((b) => b.gates)); }

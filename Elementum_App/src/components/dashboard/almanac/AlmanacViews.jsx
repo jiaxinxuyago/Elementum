@@ -186,6 +186,7 @@ function EnergyCard({ m, who }) {
       <Meter lift={m.lift} />
       <T u={m.line} />
       <T u={m.ground} />
+      {m.rule?.text ? <div className="al-use"><div className="al-l"><span>Use it</span></div><T u={m.rule} className="al-t al-use-t" /></div> : null}
     </div>
   );
 }

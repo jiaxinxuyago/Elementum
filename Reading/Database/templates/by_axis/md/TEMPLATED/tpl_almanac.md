@@ -265,6 +265,9 @@
 | `units.TEMPLATED tpl_almanac · favours_land.clash.month` | One clear reason\|three defences |
 | `units.TEMPLATED tpl_almanac · favours_land.clash.year` | A steady word with family\|reacting to the news |
 | `units.TEMPLATED tpl_almanac · favours_land.frame.day` | A shared home project\|separate weekends |
+| `units.TEMPLATED tpl_almanac · favours_land.frame.hour` | Group plans for the future\|private dreams |
+| `units.TEMPLATED tpl_almanac · favours_land.frame.month` | Joining a strong team effort\|a solo project |
+| `units.TEMPLATED tpl_almanac · favours_land.frame.year` | A family gathering\|private visits |
 | `units.TEMPLATED tpl_almanac · favours_land.harm.day` | A small kind gesture\|keeping score |
 | `units.TEMPLATED tpl_almanac · favours_land.harm.hour` | A ready ear\|a talking-to |
 | `units.TEMPLATED tpl_almanac · favours_land.harm.month` | Checking what was meant\|guessing at motives |
@@ -387,3 +390,14 @@
 | `units.TEMPLATED tpl_almanac · mark.year` | A new year opens today, and its energy runs until next February. The turn reaches you before you can name it. |
 | `units.TEMPLATED tpl_almanac · pillar.return` | Today repeats your birth day in the sixty-day count, as it does six times a year. What you began two months back comes up for a second look. |
 | `units.TEMPLATED tpl_almanac · pillar.turned` | Today turns your own day over, its stem against yours and its branch striking your Day Gate. A settled matter at home is questioned, and the answering falls to you. |
+| `units.TEMPLATED tpl_almanac · rule.action.grow` | Use your Action on the task that pays you back. |
+| `units.TEMPLATED tpl_almanac · rule.action.release` | Use your Action to finish one task before you take another. |
+| `units.TEMPLATED tpl_almanac · rule.body.grow` | Use your Body on the load only you can carry. |
+| `units.TEMPLATED tpl_almanac · rule.body.release` | Use your Body to hand one load to someone else. |
+| `units.TEMPLATED tpl_almanac · rule.even` | Use your {fn} at your usual pace. |
+| `units.TEMPLATED tpl_almanac · rule.expression.grow` | Use your Expression to finish one thing and show it. |
+| `units.TEMPLATED tpl_almanac · rule.expression.release` | Use your Expression on one thing said well, and hold the rest. |
+| `units.TEMPLATED tpl_almanac · rule.mind.grow` | Use your Mind on one thing worth learning properly. |
+| `units.TEMPLATED tpl_almanac · rule.mind.release` | Use your Mind to decide once, then stop reviewing. |
+| `units.TEMPLATED tpl_almanac · rule.order.grow` | Use your Order to set one deadline and keep it. |
+| `units.TEMPLATED tpl_almanac · rule.order.release` | Use your Order on the rules that matter, and let the rest go. |

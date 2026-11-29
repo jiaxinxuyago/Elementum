@@ -381,7 +381,21 @@
     "ENERGY order · month.even.b": "polish round two out-2.json, gated (owner AP1–AP5 A, 2026-11-14)",
     "ENERGY order · month.grow.b": "polish round two out-2.json, gated (owner AP1–AP5 A, 2026-11-14)",
     "ENERGY order · month.heavy.b": "polish round two out-2.json, gated (owner AP1–AP5 A, 2026-11-14)",
-    "ENERGY order · month.need.b": "polish round two out-2.json, gated (owner AP1–AP5 A, 2026-11-14)"
+    "ENERGY order · month.need.b": "polish round two out-2.json, gated (owner AP1–AP5 A, 2026-11-14)",
+    "TEMPLATED tpl_almanac · rule.body.grow": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.body.release": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.mind.grow": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.mind.release": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.expression.grow": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.expression.release": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.action.grow": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.action.release": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.order.grow": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.order.release": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · rule.even": "ALM-AR1 A (owner, 2026-11-29): one action rule per energy, adopted as drafted (06_ACTION_RULES_DRAFT.md)",
+    "TEMPLATED tpl_almanac · favours_land.frame.year": "restored from __ore 2026-11-29: YR2 A made it reachable (a frame bond now picks the favours row where a plain repeat used to)",
+    "TEMPLATED tpl_almanac · favours_land.frame.month": "restored from __ore 2026-11-29: YR2 A made it reachable (a frame bond now picks the favours row where a plain repeat used to)",
+    "TEMPLATED tpl_almanac · favours_land.frame.hour": "restored from __ore 2026-11-29: YR2 A made it reachable (a frame bond now picks the favours row where a plain repeat used to)"
   },
   "candidates": {
     "units": {
@@ -633,6 +647,9 @@
       "TEMPLATED tpl_almanac · favours_land.clash.month": "One clear reason|three defences",
       "TEMPLATED tpl_almanac · favours_land.clash.year": "A steady word with family|reacting to the news",
       "TEMPLATED tpl_almanac · favours_land.frame.day": "A shared home project|separate weekends",
+      "TEMPLATED tpl_almanac · favours_land.frame.hour": "Group plans for the future|private dreams",
+      "TEMPLATED tpl_almanac · favours_land.frame.month": "Joining a strong team effort|a solo project",
+      "TEMPLATED tpl_almanac · favours_land.frame.year": "A family gathering|private visits",
       "TEMPLATED tpl_almanac · favours_land.harm.day": "A small kind gesture|keeping score",
       "TEMPLATED tpl_almanac · favours_land.harm.hour": "A ready ear|a talking-to",
       "TEMPLATED tpl_almanac · favours_land.harm.month": "Checking what was meant|guessing at motives",
@@ -754,7 +771,18 @@
       "TEMPLATED tpl_almanac · mark.month": "The solar month turns today, and a different energy takes over from the last. The first days show which of your habits still suit the change.",
       "TEMPLATED tpl_almanac · mark.year": "A new year opens today, and its energy runs until next February. The turn reaches you before you can name it.",
       "TEMPLATED tpl_almanac · pillar.return": "Today repeats your birth day in the sixty-day count, as it does six times a year. What you began two months back comes up for a second look.",
-      "TEMPLATED tpl_almanac · pillar.turned": "Today turns your own day over, its stem against yours and its branch striking your Day Gate. A settled matter at home is questioned, and the answering falls to you."
+      "TEMPLATED tpl_almanac · pillar.turned": "Today turns your own day over, its stem against yours and its branch striking your Day Gate. A settled matter at home is questioned, and the answering falls to you.",
+      "TEMPLATED tpl_almanac · rule.action.grow": "Use your Action on the task that pays you back.",
+      "TEMPLATED tpl_almanac · rule.action.release": "Use your Action to finish one task before you take another.",
+      "TEMPLATED tpl_almanac · rule.body.grow": "Use your Body on the load only you can carry.",
+      "TEMPLATED tpl_almanac · rule.body.release": "Use your Body to hand one load to someone else.",
+      "TEMPLATED tpl_almanac · rule.even": "Use your {fn} at your usual pace.",
+      "TEMPLATED tpl_almanac · rule.expression.grow": "Use your Expression to finish one thing and show it.",
+      "TEMPLATED tpl_almanac · rule.expression.release": "Use your Expression on one thing said well, and hold the rest.",
+      "TEMPLATED tpl_almanac · rule.mind.grow": "Use your Mind on one thing worth learning properly.",
+      "TEMPLATED tpl_almanac · rule.mind.release": "Use your Mind to decide once, then stop reviewing.",
+      "TEMPLATED tpl_almanac · rule.order.grow": "Use your Order to set one deadline and keep it.",
+      "TEMPLATED tpl_almanac · rule.order.release": "Use your Order on the rules that matter, and let the rest go."
     }
   },
   "__ore": {

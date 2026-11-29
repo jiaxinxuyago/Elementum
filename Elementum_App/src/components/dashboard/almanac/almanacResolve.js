@@ -69,6 +69,12 @@ function energyLine(r, hor) {
   if (u.draft && hor === 'month' && v) u = unit(key.slice(0, -2), draft); // a yin variant not yet written reads its base
   return { ...u, text: u.text.replace(/\{el\}/g, e.el) };
 }
+// ALM-AR1 A: one action rule per energy, by the reader's direction (grow, release or even)
+function ruleLine(r) {
+  const e = r.energy; const dir = e.sign > 0 ? 'grow' : e.sign < 0 ? 'release' : null;
+  const u = dir ? unit(`TEMPLATED tpl_almanac · rule.${lc(e.fn)}.${dir}`, `Use your ${e.fn} as it comes.`) : unit('TEMPLATED tpl_almanac · rule.even', `Use your ${e.fn} at your usual pace.`);
+  return { ...u, text: u.text.replace(/\{fn\}/g, e.fn) };
+}
 function groundLine(r) {
   const e = r.energy; const u = unit(`TEMPLATED tpl_almanac · ground.${e.ground}`, `Under it runs ${GROUND[e.ground]}.`);
   return { ...u, text: u.text.replace(/\{g\}/g, e.gel).replace(/\{e\}/g, e.el) };
@@ -114,7 +120,7 @@ function common(ctx, r, hor, presence) {
   return {
     kind: hor, period: r.period, stem: r.stem, branch: r.branch, energy: r.energy, mix: r.mix,
     lift: { ...r.lift, word: LIFT_WORD[r.lift.step] }, loud: r.loud, rarity: r.rarity, lead: r.lead, bonds: r.bonds, isVoid: r.isVoid,
-    head: headline(r), line: energyLine(r, hor), ground: groundLine(r), landing: landing(ctx, r, hor),
+    head: headline(r), line: energyLine(r, hor), ground: groundLine(r), rule: ruleLine(r), landing: landing(ctx, r, hor),
     chartToday: { presence, add, sign: ctx.sign }, gates: ctx.gates, live: r.live, age: r.age,
   };
 }
