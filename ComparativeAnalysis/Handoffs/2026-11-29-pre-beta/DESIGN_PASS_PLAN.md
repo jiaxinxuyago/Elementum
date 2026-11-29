@@ -84,3 +84,24 @@ Not needed: the 50 pair paintings in the old queue. The fifty scroll strips (app
 ## 5 · For `BETA_1_KICKOFF.md`
 
 At the end of the pass this file is replaced by: the final brief per section (what was built, with screens), the slots still unpainted with their prompts, the rescored table, and the build order for what remains.
+
+
+## 6 · Progress log
+
+**2026-11-29, after Gate 1 (the pass started).**
+
+Built and on main, decided by the design director as inside the design laws (no step added or removed, no words changed):
+- **P1 Onboarding:** the ten Day Master plates on the welcome screen; a four-pillar strip (Year, Month, Day, Hour) on birth steps 1 to 4 with a red ring on the Day pillar. A welcome screen already existed, so no screen is added.
+- **P3 Energy sheet:** the stem's scroll strip in place of the older painting (PB-A1 A).
+- **P7 Life Chapters:** the shorter page (N5 A) with a switch back to every line. 3,902px against 5,399px on the golden chart with Advisor on.
+- **P5 Your Almanac:** "Use it" takes the app's action box.
+
+Painted, not wired: eight test paintings, one per new set, in `Design/Assets/DesignPass/`.
+
+Rulings with the coordinator: DP-ART1 (the eight tests), DP-OB1 (the welcome line), DP-OB2 (the plates), DP-AL1 (the album's order). Pages: https://claude.ai/artifact/1WSy4o61B2FwgH9sFuHYog and https://claude.ai/artifact/AbmC5q3mMZkn8y5wgAhgtC.
+
+Withdrawn: five of the six flow rulings in §2. The energy sub-pages, the Almanac's gates and compatibility keep their flow and are illustrated in place; the Blueprint follows PB-A2 A; onboarding adds no screen.
+
+Not done yet: the 43 remaining paintings and their slots (wait on DP-ART1); the run page's figure; the album tiles' paintings; the Blueprint's plain meaning and painting; Stars, Domains, Guidance and compatibility illustration; the 390×667 pass and the paid-state captures; the rescore on three charts.
+
+Tooling note: this container's pre-installed Chromium no longer matches the project's pinned Playwright, so the sweeps are run with a preload that sets the browser path.

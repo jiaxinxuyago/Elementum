@@ -89,3 +89,6 @@ button.al-rc{cursor:pointer}
 .al-lock button{appearance:none;border:1px solid var(--bronze);background:var(--bronze);color:#fbf6ea;border-radius:99px;padding:6px 14px;font-family:'EB Garamond',Georgia,serif;font-size:13px;cursor:pointer}
 .al-header span{font-size:10px;letter-spacing:2.5px;text-transform:uppercase;color:var(--bronze);font-weight:500}
 .al-header h1{margin:4px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:30px;font-weight:400;line-height:1.1}
+/* Pre-Beta design pass P5 (2026-11-29): "Use it" is the day's one action, so it takes the app's
+   action box (the revelation's "Try this"), not a rule line. Words unchanged. */
+.al-use{border:1px solid rgba(139,115,85,.28);background:rgba(250,246,238,.72);border-radius:12px;padding:9px 11px;margin-top:4px}
