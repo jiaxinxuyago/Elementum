@@ -25,7 +25,7 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 - Never run wrangler or deploy by hand. GitHub Actions deploys on push to main. `npm run check` must pass.
 - `git pull --rebase --autostash origin main` before every push; retry a rejected push.
 - Content goes station first (`Reading/Database/templates/by_axis/json/`), then the code, then `node tools/build-template-twins.mjs`, `node tools/export-reading-templates.mjs --check`, `node tools/voice-audit.mjs`, `npm run check`, `npm run build`. Replaced text goes to `__ore` with a `$provenance` row; it is never deleted.
-- Voice: no em dash, no semicolon, no italic, no absolutes (never, always, nothing, nobody), no hedges, no "you can", no fate or courtroom words (fate, destiny, lucky, fortune, verdict).
+- Voice: no em dash, no semicolon, no italic, no hedges, no "you can", no fate or courtroom words (fate, destiny, lucky, fortune, verdict).
 - Design: do not redesign the dominance wheel, the five element signs, the stem signs or the background arts. Every ink dot carries its element sign. The taichi symbol appears wherever Yin or Yang is named. No screen more than 40% bare.
 - Anything that changes elementum.life for readers in a way they would notice, and anything about money, the engine or legal, is the owner's to rule.
 
@@ -84,7 +84,7 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 ### Domains, the Energy Blueprint and the seat readings · detail in `ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md`
 1. The voice-audit bans (fate, fated, destiny, lucky, fortune, forecast "Expect …") are not added yet. Add them once every section is clean, scoped to shown fields; catch "Expect" said to the reader, not "expected".
 2. 62 of the 70 hidden `life_chapter` lines in `positions.js` still carry "Expect" or "fortune". No screen shows them: retire, or rewrite if ever shown.
-3. Absolutes (never, always, nothing, nobody): the checklist bans them, the voice audit does not enforce them, and 271 shown lines from earlier rounds carry them (Domains 93, seat readings 126, Blueprint 52). Owner decision: law (then a batch) or shorthand.
+3. Absolutes (never, always, nothing, nobody): RULED by the owner 2026-11-29, "checklist shorthand, not law". No batch for the 271 earlier lines and no audit ban.
 4. No sealed Domains re-audit since 2026-10-21 (mean B 3.01).
 5. Six season conditions open to another classical reading (`research/qiongtong-conditions.md`): an engine question.
 6. The Domains rulings gate and the batch gate live in handoff folders, not in `npm run check`; only R16 is gated (`tools/qa-domains-shape.mjs`). Move the rulings gate into `tools/`.
@@ -104,3 +104,4 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 7. The language batch (495 lines) was written by helper agents and spot-read, not read line by line: include it in the Beta 1 content audit.
 8. Marketing's three queued rows in PM_04 (M1, M2, M3) are outside the reading sections and still open.
 
+Note (2026-11-29 21:21 UTC): the Domains session is working through its other ten open items now, on the owner's word ("Do the ten remain[ing] items now"). Its second done note will say which of the items above are closed; one, the six season conditions (an engine question), comes to the owner as a ruling.

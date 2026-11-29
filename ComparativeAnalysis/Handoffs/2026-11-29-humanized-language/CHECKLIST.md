@@ -46,7 +46,8 @@ What the "after" lines have in common: "you" does something, each sentence could
 
 ## 4 · What does not change
 
-- **The voice laws (REA_16) hold:** no em dash, no semicolon, no italic, no absolutes (never, always, nothing, nobody), no hedges, no "you can", no fate or courtroom words, "room" rationed. The voice audit must pass.
+- **The voice laws (REA_16) hold:** no em dash, no semicolon, no italic, no hedges, no "you can", no fate or courtroom words, "room" rationed. The voice audit must pass.
+- **Absolutes (never, always, nothing, nobody) are shorthand, not law** (owner 2026-11-29, in the Domains session: "Absolutes are checklist shorthand, not law."). Prefer a line without one in new writing; an older line is not rewritten for this alone, and no audit ban is added.
 - **Locked lines stay:** the archetype names, the mottos, the inscriptions, the locked claims, the relation labels, the star names. If a locked line fails a test, list it for the owner; do not rewrite it.
 - **Field shapes and budgets stay:** word bands, sentence counts, slots in braces.
 - **Engine and layout are out of scope.** Words only.
