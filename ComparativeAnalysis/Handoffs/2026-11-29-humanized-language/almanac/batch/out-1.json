@@ -1,0 +1,289 @@
+{
+ "units": [
+  {
+   "kind": "energy",
+   "key": "ENERGY action · day.even.a",
+   "text": "{el} brings Action, a share of work that suits your chart. You put in a normal day's effort, and what you earn keeps pace with it."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · day.even.b",
+   "text": "{el} brings Action, an even measure your chart carries without strain. You take jobs one by one today, while each pays back in step with your effort."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · day.grow.a",
+   "text": "{el} brings Action, a push your chart welcomes. Each task you pick up today wants a little more drive, while your effort carries further than it did yesterday."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · day.grow.b",
+   "text": "{el} brings Action, more of an energy that serves your chart. You find useful work today and choose where your effort goes."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · day.heavy.a",
+   "text": "{el} brings Action, an energy your chart does better without. You take on offers and demands past your strength, as each one drains what you need elsewhere."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · day.heavy.b",
+   "text": "{el} brings Action, more effort and drive than your chart can use. Whatever you gain today costs you more strength than it gives back."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · day.need.b",
+   "text": "{el} brings Action, the drive your chart wants. When a way to earn shows up today, you make the first move yourself."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · day.core_even.b",
+   "text": "{el} brings more Body, a measure of strength that fits you well. You stay on centre today and match your effort to each task you meet."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · day.core_under.a",
+   "text": "{el} brings more Body, fresh strength for a chart that runs thin. You build stamina in stages through the hours, though each exchange tests your resolve."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · day.core_under.b",
+   "text": "{el} brings more Body, an energy your chart runs low on. By midday you find new strength in a tired will, while every meeting tests how firmly you stand."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · day.even.b",
+   "text": "{el} brings Expression, at a level that neither lifts nor tires you. You talk easily today, and your words come out without effort."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · day.grow.a",
+   "text": "{el} brings Expression, an outlet that does your chart good. You work fast with hands and words today, while something worth showing starts to form."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · day.grow.b",
+   "text": "{el} brings Expression, a gift your chart is glad of. You come up with jokes and sketches quickly today, then pick which ones to share."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · day.heavy.a",
+   "text": "{el} brings Expression, an outlet your chart does better without. You say things before you weigh them today, and a careless remark costs you some goodwill."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · day.heavy.b",
+   "text": "{el} brings Expression, more output than your chart can use. Bit by bit you spend your energy on chatter and small chores today."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · day.need.a",
+   "text": "{el} brings Expression, an outlet your chart runs short of. Something you make or say today wants a listener, though you choose whether to let it out."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · day.need.b",
+   "text": "{el} brings Expression, a voice your chart wants. You find words easily today and say some of what you have held back."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · day.even.b",
+   "text": "{el} brings Mind, neither more than you need nor less. You spend a calm hour without fuss today, and your attention stays your own."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · day.grow.b",
+   "text": "{el} brings Mind, backing that builds you up. You read and study with ease today, though what you take in needs your full attention."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · day.heavy.a",
+   "text": "{el} brings Mind, a support that weighs on your chart today. You turn the same thoughts over without settling them, while the hours you meant for doing slip past."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · day.need.a",
+   "text": "{el} brings Mind, a support your chart runs short of. You meet a clear thought or a kind word today, and whether you take it in is your choice."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · day.need.b",
+   "text": "{el} brings Mind, the energy that nourishes you and one your chart wants. Today you find someone who backs you unprompted, and your thinking stands on firmer ground."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · day.even.a",
+   "text": "{el} brings Order, a mild dose of duty your chart takes calmly. Requests come in at a sensible rate today, while you work through the hours without strain."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · day.even.b",
+   "text": "{el} brings Order, an even pull that neither tightens nor loosens you. You give the rules little thought today, since they stay in the background."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · day.grow.a",
+   "text": "{el} brings Order, guidance your chart puts to good use. You take one clear request or rule as your course today and carry it out yourself."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · day.grow.b",
+   "text": "{el} brings Order, a discipline your chart benefits from. You hold your work to a standard that gets checked today, and the care behind it has to show."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · day.heavy.b",
+   "text": "{el} brings Order, more weight than your chart wants. When a deadline tightens or a rule bites, you put more effort into the same result."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · day.need.a",
+   "text": "{el} brings Order, the firm lines your chart runs short of. Today you put your strength in one clear direction, though finishing what you start takes your own effort."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · day.need.b",
+   "text": "{el} brings Order, an energy your chart wants. You work inside a frame of rules and deadlines today and see each task through."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · month.even",
+   "text": "{el} brings Action this month, in a measure your chart takes without strain. You give each week your normal hours of effort, while pay keeps step with them."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · month.grow",
+   "text": "{el} brings Action this month, more of an energy that serves your chart. Week by week you pick up new jobs, and each one claims a share of your hours."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · month.grow.b",
+   "text": "{el} brings Action for a whole month, a drive your chart takes gladly. You trade and take paid work at a quicker pace, while each fresh deal wants its own hours."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · month.heavy",
+   "text": "{el} brings Action for a whole month, a pull your chart would rather set down. On too many fronts you meet demands, and by the third week your effort is spread thin."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · month.heavy.b",
+   "text": "{el} brings Action this month, more than your chart can use. You say yes to offers and errands until your days have no slack left."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · month.need",
+   "text": "{el} brings Action for a whole month, an energy your chart runs short of. At work and in trade you find new openings, and each one needs your own push."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY action · month.need.b",
+   "text": "{el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each wants a quick decision."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · month.core_even",
+   "text": "{el} brings more Body this month, a measure your balanced chart takes in calmly. You run at an even stamina from the first week to the last."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · month.core_over",
+   "text": "{el} brings more Body for a whole month, more force than your chart can use. You set your will hard and meet each small push with a bigger one of your own."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · month.core_over.b",
+   "text": "{el} brings more Body this month, an energy your chart does better without. Week on week you grow more stubborn, while small disagreements turn into stand-offs you keep alive."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · month.core_under",
+   "text": "{el} brings more Body this month, a strength your chart runs short of. As your will gathers weight week by week, you take on bigger loads."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY body · month.core_under.b",
+   "text": "{el} brings more Body for a whole month, a support your chart welcomes. You get your stamina back in legs and lungs, while the extra force wants an outlet in your days."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · month.even",
+   "text": "{el} brings Expression this month, sitting evenly in your chart. You talk and make things in your usual way, at a pace that suits you."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · month.even.b",
+   "text": "{el} brings Expression for a whole month, a share your chart carries comfortably. What you write and make goes out at your normal rate."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · month.grow.b",
+   "text": "{el} brings Expression for a whole month, a flow your chart is glad of. You send words and handiwork out to more people, while the making fills your evenings."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · month.heavy.b",
+   "text": "{el} brings Expression this month, an outlet your chart does better without. You pour your days into chatter and display, until you keep little energy for yourself."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · month.need",
+   "text": "{el} brings Expression for a whole month, an outlet your chart runs short of. You get ideas out of your head and onto the page, where they wait until you show them."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY expression · month.need.b",
+   "text": "{el} brings Expression this month, a voice your chart wants. You put unspoken thoughts into words, while listeners turn up who want to hear you."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · month.even",
+   "text": "{el} brings Mind this month, at a level your chart takes in its stride. You split your weeks between study and rest in the usual measure."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · month.even.b",
+   "text": "{el} brings Mind for a whole month, an even supply of support for your chart. Help and learning arrive on schedule, while you spend no extra effort on them."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · month.grow",
+   "text": "{el} brings Mind this month, more of a support that serves your chart. You take in advice and new ideas, while study and rest want clear hours in your week."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · month.grow.b",
+   "text": "{el} brings Mind for a whole month, a comfort your chart is pleased to have. Between busy days you find calm evenings, and they help only when you rest in them."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · month.heavy.b",
+   "text": "{el} brings Mind this month, more comfort than your chart can use. For weeks you hold plans on paper and give each one another round of thought."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY mind · month.need.b",
+   "text": "{el} brings Mind this month, a support your chart wants. You accept help from an unexpected side, though taking it in costs you a slower week."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · month.even",
+   "text": "{el} brings Order this month, a fair measure of duty for your chart. You meet deadlines at a sensible pace, and each fits the effort you usually give."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · month.even.b",
+   "text": "{el} brings Order for a whole month, an even portion of rules and deadlines. You fit the duties that land on your desk into a normal week."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · month.grow.b",
+   "text": "{el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines give your weeks clear edges, while you give up some freedom to keep to them."
+  },
+  {
+   "kind": "energy",
+   "key": "ENERGY order · month.heavy.b",
+   "text": "{el} brings Order this month, more control than your chart can use. You answer checks and demands from above until your days run to someone else's plan."
+  }
+ ]
+}
