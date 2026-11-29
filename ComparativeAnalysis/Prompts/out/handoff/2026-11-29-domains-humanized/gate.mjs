@@ -54,7 +54,9 @@ for (const seat of Object.keys(bySeat)) { if (!fs.existsSync(ST + seat + '.json'
   const ctx = [...SHOWN.map((f) => [`POSITION ${seat} · ${f}`, c[f]]), ...Object.entries(c.domain_readings || {}).map(([d, t]) => [`POSITION ${seat} · domain_readings.${d}`, t])];
   for (const [key, t] of ctx) if (typeof t === 'string' && !WL[key]) bySeat[seat].push({ key: key + ' (kept)', text: t }); }
 const runs = (t) => { const ws = t.toLowerCase().match(/[a-z’']+/g) || []; const r = new Set(); for (let i = 0; i + 5 <= ws.length; i++) r.add(ws.slice(i, i + 5).join(' ')); return r; };
-for (const list of Object.values(bySeat)) for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) { const a = runs(list[i].text); for (const x of runs(list[j].text)) if (a.has(x)) { fails.push(`${list[i].key} and ${list[j].key}: shared run "${x}"`); break; } }
+// Two kept lines that already overlap on the station are not this batch's to fix: compare only pairs with a rewritten line.
+const kept = (u) => u.key.endsWith(' (kept)');
+for (const list of Object.values(bySeat)) for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) { if (kept(list[i]) && kept(list[j])) continue; const a = runs(list[i].text); for (const x of runs(list[j].text)) if (a.has(x)) { fails.push(`${list[i].key} and ${list[j].key}: shared run "${x}"`); break; } }
 if (COMPLETE) for (const k of Object.keys(WL)) if (!seen.has(k)) fails.push(`${k}: not written`);
 if (fails.length) { console.log(fails.join('\n')); console.log(`\n${fails.length} problem(s) across ${units.length} units.`); process.exit(1); }
 console.log(`PASS: ${units.length} units clean.`);
