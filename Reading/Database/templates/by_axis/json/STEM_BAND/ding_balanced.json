@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You hold the small flame the way it works best, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully.",
+    "yourNature_desc": "You are a small flame kept trimmed and pointed at what deserves it. You hold roughly the Fire your days need, so your full attention lands on one thing and lifts when the job is done. That way you give each person and each task a proper turn, and you sleep without checking on them. What you care for stays cared for, and the trade is taking on less than you are asked to.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,7 +19,8 @@
           "face": "One flame, trimmed and steady",
           "presence": "The focus lands where it's needed and lifts when it's done. What you light stays lit without you standing over it all night."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You hold the small flame the way it works best, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully."
     }
   },
   "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
@@ -34,6 +35,15 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
       "replaced": "see __ore.retired_2026-11-29_fw3"
+    },
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
     }
-  ]
+  ],
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  }
 }

@@ -70,10 +70,10 @@
       "base": "The concentrated prevails over the scattered, and so wood governs earth: the root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden, land worth naming.",
       "friction_turn": "Run heavy, the holding never stops: every wall claimed, every trellis taken, roots spread past what the vine can feed. Hold less wall, hold it deeper."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Earth is bound by {the archetype}",
+    "head_yin": "Earth is opened by {the archetype}",
+    "story": "The Oak drives its roots down through the slope, and the loose soil knits together around them and stays put.",
+    "story_yin": "The Vine spreads across an old stone wall, and its small roots work into the mortar and widen every crack."
   },
   "__ore": {
     "retired_bonds_dip": "You provide like ground provides: quietly, constantly, and without invoices.",
@@ -408,9 +408,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

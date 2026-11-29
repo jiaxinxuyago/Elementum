@@ -9,19 +9,19 @@
     "滴天髓 strength doctrine via REA_02 §5c",
     "merged-journey design 2026-10-18 (the Codex panel)"
   ],
-  "status_note": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule · ENGINE CHANGE NEEDED before it can render",
+  "status_note": "RULED 2026-11-29 (owner CC2 A) · the Codex panel under How am I running?",
   "budget": "≤22w per line",
   "candidates": {
     "score": "You score {score} of 7. {reason} {Condition} means your core {run}.",
     "reason": {
       "season_and_root": "Your season and your root both feed your {Core}, and they are the two heaviest tests.",
       "neither": "Neither your season nor your root feeds your {Core}, and they are the two heaviest tests.",
-      "season_only": null,
-      "root_only": null
+      "season_only": "Your season feeds your {Core} and your root does not. They are the two heaviest tests, and you pass one.",
+      "root_only": "Your root holds up your {Core} and your season does not. They are the two heaviest tests, and you pass one."
     },
     "season": {
       "pass": "You were born in {a} {MonthEl} month, and {MonthEl} feeds {Core}.",
-      "pass_same": null,
+      "pass_same": "You were born in {a} {MonthEl} month, the season of your own element.",
       "fail": "You were born in {a} {MonthEl} month, and {MonthEl} spends {Core}."
     },
     "root": {

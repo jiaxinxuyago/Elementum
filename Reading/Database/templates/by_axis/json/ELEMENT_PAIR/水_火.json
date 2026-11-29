@@ -58,10 +58,10 @@
         "remedy": "Cool it. Take one chance a season and decline the rest."
       }
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null,
+    "head": "Fire is cooled by {the archetype}",
+    "head_yin": "Fire is quieted by {the archetype}",
+    "story": "The Ocean meets a river of lava at the shore, and the glowing rock cracks and turns black in the surf.",
+    "story_yin": "The Rain falls on the last embers of a campfire, and they hiss and go dark under a curl of steam.",
     "__ore": {
       "retired_2026-09-20_evaluation_rulings": {
         "mechanism.friction_turn": "Run heavy, the managing never stops: every bright thing dampened into strategy, no fire left just for warmth. Let one blaze run wild and enjoy it.",
@@ -421,9 +421,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

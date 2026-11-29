@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You keep the cutting eye. What softened is the belief that anyone is waiting to see the work shine, so some of your best sits in drawers, catching light for no one. The eye never dulled. The hands just ration it now, and what they still finish holds more care per inch than the busy years ever managed. |
+| `yourNature_desc` | You are the cut stone kept in a drawer, still catching the light. You hold less Metal than your days are asking for, so your eye stays sharp while your belief that people want to see the work runs thin. That is the reason you finish fewer things and show even fewer of them. What you do complete holds more care than most people's busiest year, and the loss is good work that stays unseen. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Polish saved for small things |
 | `retired_2026-10-17_band_card.self_card.presence` | The eye still catches everything. The hands pick their projects now, and the quality that remains runs deeper for being rationed. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You keep the cutting eye. What softened is the belief that anyone is waiting to see the work shine, so some of your best sits in drawers, catching light for no one. The eye never dulled. The hands just ration it now, and what they still finish holds more care per inch than the busy years ever managed. |

@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are the candle burning with a bonfire's ambition, one thing at a time, all of it. Whatever holds your focus holds everything you have, and the rest of the world politely stops existing. The ones inside your light call it unforgettable. The ones just outside it could file a different report. The flame does not do halves. Neither do you. |
+| `yourNature_desc` | You are a candle burning with a bonfire's ambition. You carry far more Fire than a week burns through, and all of that surplus pours into the one thing that has your attention. Since it will not split, you give a person or a project your whole week and forget to answer the rest of your messages. The ones inside your focus feel deeply seen, and you pay with the people left waiting outside it. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | One flame, burning all night |
 | `retired_2026-10-17_band_card.self_card.presence` | Whatever holds your focus holds all of it. The burn is total and the choosing is the whole game, because the flame doesn't do halves. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are the candle burning with a bonfire's ambition, one thing at a time, all of it. Whatever holds your focus holds everything you have, and the rest of the world politely stops existing. The ones inside your light call it unforgettable. The ones just outside it could file a different report. The flame does not do halves. Neither do you. |

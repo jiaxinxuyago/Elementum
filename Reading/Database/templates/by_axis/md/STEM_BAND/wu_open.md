@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You hold the mountain's post in a lean season. Most days the old solidity fits like it always did. Some days it's a costume that stands up on its own, and only you can tell the difference. The ground holds because you decide it holds, one morning at a time. Nobody sees the deciding. That part was always the summit. |
+| `yourNature_desc` | You are a mountain holding its post through a lean season. You are working with less Earth than the days require, so being the steady one takes a fresh decision each morning. On most days you look as solid as ever, and on some you feel like you are acting the part. People still find their footing on you, and it takes an effort that no one sees you making. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Ground resting under fallow sky |
 | `retired_2026-10-17_band_card.self_card.presence` | The holding takes more than it shows these days. You're still the solid one. You've just started choosing which weights deserve the mountain. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You hold the mountain's post in a lean season. Most days the old solidity fits like it always did. Some days it's a costume that stands up on its own, and only you can tell the difference. The ground holds because you decide it holds, one morning at a time. Nobody sees the deciding. That part was always the summit. |

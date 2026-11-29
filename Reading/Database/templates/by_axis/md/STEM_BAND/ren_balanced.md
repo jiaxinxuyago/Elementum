@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You range the way the long river ranges, far out and reliably home. Depth arrives when the day calls for it and the surface stays friendly when it doesn't, so people get you in sizes they can actually carry. The distance never leaves your eyes entirely. It just learned where the harbor is. |
+| `yourNature_desc` | You range the way a long river does, far out and reliably home. Your supply of Water and what a day asks of you come out even, so your depth shows up when the moment calls for it and stays quiet otherwise. So you think several moves ahead and still enjoy small talk in the kitchen. People get you in a size they are able to carry, though it means your furthest ideas stay unspoken. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Current with a harbor |
 | `retired_2026-10-17_band_card.self_card.presence` | The depth is there when the day calls for it, and the surface stays friendly when it doesn't. You range far and still come home. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You range the way the long river ranges, far out and reliably home. Depth arrives when the day calls for it and the surface stays friendly when it doesn't, so people get you in sizes they can actually carry. The distance never leaves your eyes entirely. It just learned where the harbor is. |

@@ -58,10 +58,10 @@
         "remedy": "Put most of it down. Fuel the fire before the work."
       }
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Metal is heated by {the archetype}",
+    "head_yin": "Metal glows under {the archetype}",
+    "story": "The Sun beats down on a tin roof at midday, and the metal grows too hot for a bare hand.",
+    "story_yin": "The Candle is held to the tip of a sewing needle, and the steel turns red and comes away clean."
   },
   "__ore": {
     "retired_bonds_dip": "You provide by making: the things you forge carry your warmth into other hands.",
@@ -379,9 +379,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

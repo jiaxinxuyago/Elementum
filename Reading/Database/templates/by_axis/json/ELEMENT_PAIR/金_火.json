@@ -81,9 +81,9 @@
       "friction_turn": "Run heavy, the wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves. Step off the wheel long enough to keep a facet."
     },
     "head": "Fire forges {the archetype}",
-    "head_yin": null,
+    "head_yin": "Fire clears {the archetype}",
     "story": "The Blade is laid in the forge, where heat softens it just enough to be hammered into its shape.",
-    "story_yin": null
+    "story_yin": "The Jewel goes into the jeweller's flame, and the heat burns off its cloudy film and leaves it bright."
   },
   "__ore": {
     "retired_fn_body": "The Duty is your accountability function: how order, obligation, and other people’s expectations sit on you. With Fire running it, accountability in you is hot and visible: exacting seniors, stakes with deadlines, standards enforced in public. You hold rank by surviving heat gracefully, and people trust steel that has been through the forge. Choose fires that finish you, not ones that just burn.",
@@ -593,9 +593,9 @@
     }
   ],
   "field_status": {
-    "head": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "story": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

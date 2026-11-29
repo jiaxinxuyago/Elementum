@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You climb the way the wisteria climbs, bending all day without forgetting where it was going. You adapt where the wall is real and hold your line where it isn't, and the mix lands right more often than not. The route stays negotiable. The destination stopped being negotiable years ago, and that quiet fact is your spine.",
+    "yourNature_desc": "You climb the way wisteria climbs, bending all day and still heading for the same spot. Your Wood about fits what a day uses, so you bend when the obstacle is real and hold your line when it is only someone's preference. For that reason, you change your plans often and your goal rarely. People find you easy to work with, though few of them know how fixed your aim is.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "The winding knows its walls",
           "presence": "You adapt when the wall is real and hold your line when it isn't. The route bends. The destination has stopped negotiating."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You climb the way the wisteria climbs, bending all day without forgetting where it was going. You adapt where the wall is real and hold your line where it isn't, and the mix lands right more often than not. The route stays negotiable. The destination stopped being negotiable years ago, and that quiet fact is your spine."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

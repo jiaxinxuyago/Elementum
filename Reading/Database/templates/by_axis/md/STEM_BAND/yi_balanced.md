@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You climb the way the wisteria climbs, bending all day without forgetting where it was going. You adapt where the wall is real and hold your line where it isn't, and the mix lands right more often than not. The route stays negotiable. The destination stopped being negotiable years ago, and that quiet fact is your spine. |
+| `yourNature_desc` | You climb the way wisteria climbs, bending all day and still heading for the same spot. Your Wood about fits what a day uses, so you bend when the obstacle is real and hold your line when it is only someone's preference. For that reason, you change your plans often and your goal rarely. People find you easy to work with, though few of them know how fixed your aim is. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | The winding knows its walls |
 | `retired_2026-10-17_band_card.self_card.presence` | You adapt when the wall is real and hold your line when it isn't. The route bends. The destination has stopped negotiating. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You climb the way the wisteria climbs, bending all day without forgetting where it was going. You adapt where the wall is real and hold your line where it isn't, and the mix lands right more often than not. The route stays negotiable. The destination stopped being negotiable years ago, and that quiet fact is your spine. |

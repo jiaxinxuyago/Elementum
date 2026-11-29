@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are the water past the harbor mouth, the part that keeps its own maps. More moves through your head in a day than ever reaches the surface, and nobody on shore would guess how much. Conversations feel like ports you visit briefly. The real cargo stays offshore, waiting for water deep enough to bring it in. |
+| `yourNature_desc` | You are the water past the harbor mouth, the part that keeps its own maps. You hold more Water than a day gets through, and the rest turns into thinking that runs far ahead of the talk. Because it keeps moving, you have worked out where a conversation is going and lost interest before the others arrive. Your mind covers huge distances, at the price of how little of you reaches the people on shore. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Current running every direction |
 | `retired_2026-10-17_band_card.self_card.presence` | The depth never idles. Thoughts arrive in fleets, plans in tides, and the harbor where a mind rests is the one place the map forgets. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are the water past the harbor mouth, the part that keeps its own maps. More moves through your head in a day than ever reaches the surface, and nobody on shore would guess how much. Conversations feel like ports you visit briefly. The real cargo stays offshore, waiting for water deep enough to bring it in. |

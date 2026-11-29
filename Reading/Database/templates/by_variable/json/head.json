@@ -7,91 +7,91 @@
         "id": "木_木",
         "key": "木_木",
         "canonical_name": "Wood core × Wood — the Core",
-        "value": null
+        "value": "Wood shelters {the archetype}"
       },
       {
         "id": "木_火",
         "key": "木_火",
         "canonical_name": "Wood core × Fire — the Voice",
-        "value": null
+        "value": "Fire is fed by {the archetype}"
       },
       {
         "id": "木_土",
         "key": "木_土",
         "canonical_name": "Wood core × Earth — the Drive",
-        "value": null
+        "value": "Earth is bound by {the archetype}"
       },
       {
         "id": "木_金",
         "key": "木_金",
         "canonical_name": "Wood core × Metal — the Duty",
-        "value": null
+        "value": "Metal prunes {the archetype}"
       },
       {
         "id": "木_水",
         "key": "木_水",
         "canonical_name": "Wood core × Water — the Root",
-        "value": null
+        "value": "Water feeds {the archetype}"
       },
       {
         "id": "火_木",
         "key": "火_木",
         "canonical_name": "Fire core × Wood — the Root",
-        "value": null
+        "value": "Wood rises for {the archetype}"
       },
       {
         "id": "火_火",
         "key": "火_火",
         "canonical_name": "Fire core × Fire — the Core",
-        "value": null
+        "value": "Fire brightens {the archetype}"
       },
       {
         "id": "火_土",
         "key": "火_土",
         "canonical_name": "Fire core × Earth — the Voice",
-        "value": null
+        "value": "Earth is baked by {the archetype}"
       },
       {
         "id": "火_金",
         "key": "火_金",
         "canonical_name": "Fire core × Metal — the Drive",
-        "value": null
+        "value": "Metal is heated by {the archetype}"
       },
       {
         "id": "火_水",
         "key": "火_水",
         "canonical_name": "Fire core × Water — the Duty",
-        "value": null
+        "value": "Water softens {the archetype}"
       },
       {
         "id": "土_木",
         "key": "土_木",
         "canonical_name": "Earth core × Wood — the Duty",
-        "value": null
+        "value": "Wood grips {the archetype}"
       },
       {
         "id": "土_火",
         "key": "土_火",
         "canonical_name": "Earth core × Fire — the Root",
-        "value": null
+        "value": "Fire builds {the archetype}"
       },
       {
         "id": "土_土",
         "key": "土_土",
         "canonical_name": "Earth core × Earth — the Core",
-        "value": null
+        "value": "Earth braces {the archetype}"
       },
       {
         "id": "土_金",
         "key": "土_金",
         "canonical_name": "Earth core × Metal — the Voice",
-        "value": null
+        "value": "Metal grows inside {the archetype}"
       },
       {
         "id": "土_水",
         "key": "土_水",
         "canonical_name": "Earth core × Water — the Drive",
-        "value": null
+        "value": "Water is steered by {the archetype}"
       },
       {
         "id": "金_木",
@@ -127,31 +127,31 @@
         "id": "水_木",
         "key": "水_木",
         "canonical_name": "Water core × Wood — the Voice",
-        "value": null
+        "value": "Wood grows in {the archetype}"
       },
       {
         "id": "水_火",
         "key": "水_火",
         "canonical_name": "Water core × Fire — the Drive",
-        "value": null
+        "value": "Fire is cooled by {the archetype}"
       },
       {
         "id": "水_土",
         "key": "水_土",
         "canonical_name": "Water core × Earth — the Duty",
-        "value": null
+        "value": "Earth shapes {the archetype}"
       },
       {
         "id": "水_金",
         "key": "水_金",
         "canonical_name": "Water core × Metal — the Root",
-        "value": null
+        "value": "Metal seasons {the archetype}"
       },
       {
         "id": "水_水",
         "key": "水_水",
         "canonical_name": "Water core × Water — the Core",
-        "value": null
+        "value": "Water widens {the archetype}"
       }
     ]
   }

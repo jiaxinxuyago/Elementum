@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You are the vine at full reach, solving walls it hasn't met yet. Every obstacle is already half routed around by the time others name it, and almost no one sees the work. They see luck, or ease. You know the real distance traveled. The stones you've moved would tell it straight, and they aren't talking.",
+    "yourNature_desc": "You are the vine at full reach, working around walls it has not met yet. You are holding more Wood than your days draw on, and the surplus shows up as constant rerouting. Because it keeps running, you have a second and third way through before anyone else has named the problem. You get where you are going almost every time, and what you spend is effort that people mistake for ease.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "The winding never pauses",
           "presence": "Every wall is already being solved. Your mind routes around things by reflex now, even the ones that would have opened if you'd knocked."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You are the vine at full reach, solving walls it hasn't met yet. Every obstacle is already half routed around by the time others name it, and almost no one sees the work. They see luck, or ease. You know the real distance traveled. The stones you've moved would tell it straight, and they aren't talking."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

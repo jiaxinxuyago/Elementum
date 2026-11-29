@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You are the mountain the old maps warn rivers about. Everything heavy finds you, the way water finds low ground, and you take it on without ever posting a limit. Nothing moves you visibly. The people leaning hardest stopped asking how you're doing, mostly because you've never once answered. The snow on your shoulders has years in it. You call the arrangement fair.",
+    "yourNature_desc": "You are the mountain that every heavy thing ends up resting on. You hold so much Earth that no day spends it all, and the remainder goes into taking on whatever needs carrying. Because you do not post a limit, people hand you their problems and their plans, and you say you are fine when they ask. You are the steadiest person they know, and you carry a load you have told no one about.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Ground that holds everything",
           "presence": "Weight finds you the way water finds low ground. You can carry what arrives, and you do. Setting something down still feels like a foreign language."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You are the mountain the old maps warn rivers about. Everything heavy finds you, the way water finds low ground, and you take it on without ever posting a limit. Nothing moves you visibly. The people leaning hardest stopped asking how you're doing, mostly because you've never once answered. The snow on your shoulders has years in it. You call the arrangement fair."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

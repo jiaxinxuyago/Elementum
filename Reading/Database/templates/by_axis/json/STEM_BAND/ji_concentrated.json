@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You are the field that never closes for the season. Whatever lands near you gets grown, invited or not, and the ledger with everyone you feed runs quietly lopsided. It's the kind of generosity that looks bottomless right up to the season it isn't. Even good ground needs to lie fallow. Yours is the last to hear it.",
+    "yourNature_desc": "You are the field that stays open through every season. Earth piles up in you faster than the days use it, and the spare turns to looking after whoever lands near you. Because it has no pause, you spot what a friend needs before they ask, and you put your own needs at the bottom of the list. People grow around you, and it returns as tiredness that shows up late and all at once.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Soil that feeds every seed",
           "presence": "Anything planted near you grows, invited or not. The season never closes, and the field forgets that even good ground needs to lie fallow."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You are the field that never closes for the season. Whatever lands near you gets grown, invited or not, and the ledger with everyone you feed runs quietly lopsided. It's the kind of generosity that looks bottomless right up to the season it isn't. Even good ground needs to lie fallow. Yours is the last to hear it."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

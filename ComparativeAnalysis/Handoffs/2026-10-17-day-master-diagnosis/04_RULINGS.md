@@ -447,3 +447,11 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 - **H2 A:** each line keeps its meaning and its one best image; the sentence is rewritten around what the reader does.
 - **Order (owner):** "let's make sure all the reading content for all sections are written, ruled, and generated for all the archetypes before we proceed to language polishing." The remaining-content list is in `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/TRACKER.md`.
 
+**Ruled 2026-11-29 · CC1 A, CC2 A, CC3 A, CC4 A, CC5 A, CC6 A** (page https://claude.ai/artifact/TP2t3ynKSDJRatzMH4Y11r; drafts in `ComparativeAnalysis/Evaluations/content-completion-2026-11-29/`).
+- **CC1:** the energy sheet's headline and story for all ten stems, 50 cells (`PAIR_HEAD`, `PAIR_STORY` and their `_YIN` maps). Yin stems now show their own.
+- **CC2:** the "How you run" lines and the now line, the chart-asks line and the run tests, for all three conditions.
+- **CC3:** the 30 paragraphs on "How am I running?" in the R2 shape. After the ruling the voice audit failed on two standing laws (50-75 words; no four-word run shared across stems), so the 29 new ones were reworded to vary the frame and trim length. Meaning and image kept; the wording differs from the ruled page. The final texts are in `bands_final.json`. The approved 庚 concentrated text is unchanged.
+- **CC4:** the energy pages carry the ladder's five rungs under the cover, live.
+- **CC5:** `STEM.who`, `tpl_presence_frames`, `tpl_pattern_conclusion` and the PLANNED register rows are retired.
+- **CC6:** the unread 94% of the legacy card file is retired from the unruled inventory (REA_16). The Self-Report's element introduction and archetype label go into the language pass.
+

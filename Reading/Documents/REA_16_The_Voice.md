@@ -62,11 +62,11 @@ Three registers under one voice (ruled 2026-08-05). Shared bans everywhere: hedg
 | `inscription` | carved (structural dash exempt from ration) | ≤17w/85c | LIVE · R2 ruled |
 | `inscription` zh (4–6字) | carved | 4–6字 | drafts pending owner |
 | `yourNature_desc` (+×150 variants) | portrait | ≤46w (R4 open) | tone-lab tuning |
-| `dm_claims` ×2–3 · `dm_mechanism` | portrait | 10–16w · ≤30w | PLANNED |
+| `dm_claims` ×2–3 · `dm_mechanism` | portrait | 10–16w · ≤30w | `dm_claims` LIVE · `dm_mechanism` RETIRED 2026-11-29 (owner CC5 A) |
 | `dm_overview` | **ledger** | 60–80w pure paragraph | tone-lab candidates (new 2026-08-05) |
-| `self_card` presence (K1b) | portrait | ≤30w | PLANNED |
-| K2 energy-card: face/punchline | carved | ≤8w · ≤20w | PLANNED |
-| K2 energy-card: register bodies ×50 | portrait | TBD | PLANNED 0/50 |
+| `self_card` presence (K1b) | portrait | ≤30w | RETIRED 2026-11-29 (owner CC5 A): never written, never read |
+| K2 energy-card: face/punchline | carved | ≤8w · ≤20w | RETIRED 2026-11-29 (owner CC5 A): never written, never read |
+| K2 energy-card: register bodies ×50 | portrait | TBD | RETIRED 2026-11-29 (owner CC5 A): never written, never read |
 | `face_teaser` | portrait | R5 open | unrendered on the journey since the faces merge (2026-08-19) · dashless 2026-09-21 |
 | `gifts` / `shadows` (ore) | portrait if mined (§7 #4) | — | ore |
 | `elementIntro` punch/expand | *PROPOSED: carved-world (3rd person)* | R7 open | **OPEN — owner to confirm** |
@@ -471,3 +471,10 @@ Ruled corpus exemplars and current lab bests — grows as the owner rules. **Lab
 **Hard rules (the audit enforces what it can; the author enforces the rest).** **THE REPETITION LAW (owner 2026-09-20, narrowed the same day):** no phrase repeats across the fields of one cell on one page. Every field keeps its own job — the definition says what the friction or gift IS in life terms; the turn gives the elemental image of the state and one directive; the advice is the practical programme; the carry remedy is the turn's own directive. Mechanical form (`voice-audit.mjs`): no four-word run shared between two fields of one pair cell; stop-word-only runs ignored; the carry law's cut (carry ↔ turn), the yin sibling's echo of the shared line and the two definitions' templated opening are the lawful matches. **Not covered (owner, after reviewing the 63-chip re-cut batch and keeping the originals four out of four):** a pool item's desc echoing the definition its `echo_of` names. The chip is on the Day Master page, the definition on the energy page, and the derivation law cuts the chip from the definition on purpose, as the carry line is cut from the turn; the tight cut of the source's own nouns is the better line, and steering around them made the copy softer. Inventory tier until a §2c row carries `rep-block`, then blocking. Advice lines keep their authored voice: short orders with a concrete detail, no imagery the clause has not already set (owner: the older advice wins). Reading copy and previews carry no signs (arrows and the like). No ten-god names, no classic quotes, no 汉字 on the page. No em-dashes, no semicolons, no negative parallelism ("no X, no Y"), no banned cluster words (§3 list), "room" rationed. Shadows are the function OVERGROWN, never underuse (underuse belongs to the carry card's SEEK row). Gifts are what the material CAN do (the quintessence law), never a claim about the chart. Tempo words (slow, quick, late) belong to the energies, not the items. Yin siblings speak their own noun (the vine, the candle, the field, the stone, the rain).
 
 **Self-check before the batch is called done.** (a) Every item's `echo_of` resolves to a real field. (b) Reading the item and its source side by side, the mechanism is the same (the audit page prints them together). (c) Every phrase passes the two v5 tests read cold by someone who has not seen the desc. (d) Pool shape 7 + 7, Body and Mind doubled, faces echo/wide/excess as above. (e) `node tools/voice-audit.mjs` clean · `node tools/export-reading-templates.mjs` clean after transcription · the sampling harness shows the chip through each door beside its manual sentence.
+
+### 2026-11-29 · the Day Master content completion (owner CC1–CC6 A)
+
+- **Written and ruled:** `ELEMENT_PAIR.head`, `.story`, `.head_yin`, `.story_yin` ×25 each; `CONDITION.run_line`, `.run_short`, `.run_headline`; `tpl_now_line`, `tpl_rx_ribbon`, `tpl_codex_tests`; `STEM_BAND.yourNature_desc` ×30 in the R2 shape (the frames varied so the swap-gram law and the 50-75w band hold).
+- **Retired (CC5 A):** `STEM.who`, `tpl_presence_frames`, `tpl_pattern_conclusion`, and the PLANNED rows above.
+- **The legacy card file (CC6 A).** An audit of `src/content/archetypeSource.js` found about 6% of its text reaches readers. Read by no production screen, and so RETIRED from the unruled inventory: `STEM_CARD_DATA.blocks[]`, `.manual.*`, `.subtitle`, `.chips`, `.yourNature.phrase`, `.identity.keywords`, `.identity.identityIcon`, and all of `TG_CARD_DATA`. The file is kept. Still shown and still unruled: `identity.elementIntro` and `identity.archetypeLabel` (the paid Self-Report); they go into the humanized-language pass. The voice audit's pending-tier count still includes the retired fields until its surface list is narrowed.
+

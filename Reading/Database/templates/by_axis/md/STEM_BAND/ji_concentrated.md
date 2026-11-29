@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are the field that never closes for the season. Whatever lands near you gets grown, invited or not, and the ledger with everyone you feed runs quietly lopsided. It's the kind of generosity that looks bottomless right up to the season it isn't. Even good ground needs to lie fallow. Yours is the last to hear it. |
+| `yourNature_desc` | You are the field that stays open through every season. Earth piles up in you faster than the days use it, and the spare turns to looking after whoever lands near you. Because it has no pause, you spot what a friend needs before they ask, and you put your own needs at the bottom of the list. People grow around you, and it returns as tiredness that shows up late and all at once. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Soil that feeds every seed |
 | `retired_2026-10-17_band_card.self_card.presence` | Anything planted near you grows, invited or not. The season never closes, and the field forgets that even good ground needs to lie fallow. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are the field that never closes for the season. Whatever lands near you gets grown, invited or not, and the ledger with everyone you feed runs quietly lopsided. It's the kind of generosity that looks bottomless right up to the season it isn't. Even good ground needs to lie fallow. Yours is the last to hear it. |

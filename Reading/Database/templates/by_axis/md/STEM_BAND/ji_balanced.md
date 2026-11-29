@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You work the way the family plot works, open ground with a fence where it counts. Real care goes out and real ground stays yours, so the people around you get the better harvest without bankrupting the farm. Things grow near you at their own pace. Yours grow too, in the row you finally learned to keep. |
+| `yourNature_desc` | You work like a family plot, open ground with a fence where it counts. Your Earth is close to what your days use, so you give real care and keep a piece of the week for yourself. On a normal weekend you help a friend move on Saturday and say no to the second favour on Sunday. The people near you do well and so do you, and each no costs you a little guilt. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Soil in honest rotation |
 | `retired_2026-10-17_band_card.self_card.presence` | You grow what you choose to grow and rest the rest. The care is real and so is the fence around your own plot. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You work the way the family plot works, open ground with a fence where it counts. Real care goes out and real ground stays yours, so the people around you get the better harvest without bankrupting the farm. Things grow near you at their own pace. Yours grow too, in the row you finally learned to keep. |

@@ -332,7 +332,7 @@ for (const dm of PAIR_ELS) {
       mechanism: cell?.mechanism ?? null,
       function: cell?.function ?? null,
       cta_verdict: cell?.cta_verdict ?? null,
-      head: mr.PAIR_HEAD[key] ?? null, head_yin: null, story: mr.PAIR_STORY[key] ?? null, story_yin: null,
+      head: mr.PAIR_HEAD[key] ?? null, head_yin: mr.PAIR_HEAD_YIN[key] ?? null, story: mr.PAIR_STORY[key] ?? null, story_yin: mr.PAIR_STORY_YIN[key] ?? null,
       carry: cell?.carry ?? null,
       // sparse: only the 16 cells whose yang noun does not fit the yin sibling carry it
       ...(cell?.carry_yin ? { carry_yin: cell.carry_yin } : {}),
@@ -383,19 +383,19 @@ T('tpl_carry_lead', 'LIVE 2026-09-15 · P4 carry card lead line', '≤20w', {
 T('tpl_carry_row', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
 T('tpl_pool_bridge', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
 T('tpl_pool_note', 'RETIRED 2026-10-17 · HIBERNATING in __ore', null, {});
-T('tpl_presence_frames', 'PLANNED', '≤20w ×4', { pattern: null, clauses: { dominant: null, present: null, scarce: null, absent: null }, draft_pattern: mr.PRESENCE_LINE.pattern, draft_clauses: mr.PRESENCE_LINE.clauses });
+T('tpl_presence_frames', 'RETIRED 2026-11-29 (owner CC5 A)', '≤20w ×4', { pattern: null, clauses: { dominant: null, present: null, scarce: null, absent: null } });
 T('tpl_cycle_line', 'VOCABULARY LOCKED (REA_02 §5d, owner 2026-08-14) — the 生/克 cognition floor; surfaces pending (wheel arrows · seat derivations · team sentence · Codex chapter)', 'law verb + image line ≤8w · ×10', {
   pattern: '{ElA} {feeds|tames} {ElB} — {image line}',
   law_verbs: cyc.LAW_VERB, feeds: cyc.FEEDS, tames: cyc.TAMES,
   image_lines: cyc.CYCLE_LINE, team_nouns: cyc.TEAM_NOUN, family_teams: cyc.FAMILY_TEAM,
   relation_labels: mr.RELATION_LABELS,
 });
-T('tpl_rx_ribbon', 'PLANNED', 'ribbon ≤14w + 10 fragments', { pattern: null, clauses: null, draft_pattern: mr.RX_RIBBON.pattern, draft_clauses: mr.RX_RIBBON.clauses });
-T('tpl_now_line', 'DRAFT 2026-10-18 · the energy sheet\'s now line', '≤20w', { fn_clause: mr.NOW_LINE.fn_clause, core: mr.NOW_LINE.core, volume_clause: mr.NOW_LINE.volume_clause });
-T('tpl_codex_tests', 'DRAFT 2026-10-18 · the Codex panel under How am I running?', '≤22w per line', { score: mr.CODEX_TESTS.score, reason: mr.CODEX_TESTS.reason, season: mr.CODEX_TESTS.season, root: mr.CODEX_TESTS.root, allies: mr.CODEX_TESTS.allies });
+T('tpl_rx_ribbon', 'RULED 2026-11-29 (owner CC2 A)', 'ribbon ≤14w + 10 fragments', { pattern: mr.RX_RIBBON.pattern, clauses: mr.RX_RIBBON.clauses });
+T('tpl_now_line', 'RULED 2026-11-29 (owner CC2 A) · the energy sheet\'s now line', '≤20w', { fn_clause: mr.NOW_LINE.fn_clause, core: mr.NOW_LINE.core, volume_clause: mr.NOW_LINE.volume_clause });
+T('tpl_codex_tests', 'RULED 2026-11-29 (owner CC2 A) · the Codex panel under How am I running?', '≤22w per line', { score: mr.CODEX_TESTS.score, reason: mr.CODEX_TESTS.reason, season: mr.CODEX_TESTS.season, root: mr.CODEX_TESTS.root, allies: mr.CODEX_TESTS.allies });
 T('tpl_type', 'RULED 2026-10-27 (owner M1–M6 A; then the needs clauses ×7 and the opener "Your chart is heaviest in", replacing "Most of your chart") · the circle tile (K4 A) · the share card and the album (TYPE_V1)', 'name ≤6w · line ≤22w', { name: mr.TYPE_LINE.name, pattern: mr.TYPE_LINE.pattern, mode: mr.TYPE_LINE.mode, needs: mr.TYPE_LINE.needs, circle: mr.TYPE_LINE.circle, five: mr.TYPE_LINE.five });
 T('tpl_ladder', 'RULED 2026-11-13 (owner: the Blade script V0–V9 A, then S1–S7 A) · the revelation\'s first pass, five rungs per label · not rendered until the design session\'s build', 'one sentence per rung, ≤28w; condition body ≤40w', ladder.LADDER);
-T('tpl_pattern_conclusion', 'PLANNED', '≤25w · per pattern type (~6)', { pattern: null, clauses: null });
+T('tpl_pattern_conclusion', 'RETIRED 2026-11-29 (owner CC5 A)', '≤25w · per pattern type (~6)', { pattern: null, clauses: null });
 T('tpl_section_teasers', 'LIVE (curation v6, owner 2026-08-19) — ONE conclusive quoted line per section card', 'one line each', {
   pattern: 'mech: "{state turn, first sentence}" · fn: "{function body, first sentence}" · dom: "{lead seat defline}[ And {n-1 word} more seat(s) besides.]" — position rows above the dom line: {term} · {汉字} / "rules {declared domains}"',
   balanced_lines: { core: 'In your chart it holds its measure.', other: 'In your chart it runs balanced: nothing to force.' },

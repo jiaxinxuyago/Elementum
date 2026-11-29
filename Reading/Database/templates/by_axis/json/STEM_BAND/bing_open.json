@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You carry the great light on a closer setting now. The broadcast that once reached every stranger has narrowed to the faces at your table, and they get sunlight with nothing watered down. The ones who know you never doubt the fire. They just know where it chooses to land now.",
+    "yourNature_desc": "You are the same sun on a closer setting, lighting one table instead of the whole street. You hold less Fire than your days ask for, so you save your warmth for the few people who matter most. Because of that, you are quiet in a crowd and fully lit with the faces you love. Those few get you undiluted, and it costs you when strangers read you as cool or far away.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Light held close and low",
           "presence": "You don't broadcast the way you used to, and that's not a fault. Late sun warms deeper than noon, and the ones in it know."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You carry the great light on a closer setting now. The broadcast that once reached every stranger has narrowed to the faces at your table, and they get sunlight with nothing watered down. The ones who know you never doubt the fire. They just know where it chooses to land now."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

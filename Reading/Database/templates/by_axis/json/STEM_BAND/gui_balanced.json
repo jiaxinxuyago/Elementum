@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You fall the way rain falls in its right season, everywhere it's needed and nowhere it isn't. What lands on you soaks in or drains off in roughly the right amounts, and what you give returns often enough to keep the ground honest. The softness is doing real work. Nothing about a gentle rain is weak.",
+    "yourNature_desc": "You fall like rain in its right season, soaking in where it is needed. You have about as much Water as your days require, so you take in what a friend feels and let most of it drain off by evening. It means you know someone is upset from one text and still sleep well after the call. Your gentleness does real work for people, and the catch is that they forget it takes effort.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Rain in its right season",
           "presence": "What falls on you soaks in or drains off, mostly in the right amounts. The sensitivity serves you now more than it spends you."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You fall the way rain falls in its right season, everywhere it's needed and nowhere it isn't. What lands on you soaks in or drains off in roughly the right amounts, and what you give returns often enough to keep the ground honest. The softness is doing real work. Nothing about a gentle rain is weak."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

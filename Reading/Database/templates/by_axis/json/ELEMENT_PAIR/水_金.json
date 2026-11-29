@@ -78,10 +78,10 @@
       "catalyst_turn": "Run thin, the cloud runs thin: intuition drawn on without refilling, feeling spent faster than it gathers. Your chart asks for metal. Study something exact and drink from it.",
       "friction_turn": "Run heavy, the rigor sets like concrete: so much refining the rain never falls, feeling held in tanks of preparation. Pour something out. Rain proves itself by falling."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Metal seasons {the archetype}",
+    "head_yin": "Metal gathers {the archetype}",
+    "story": "The Ocean takes in rivers that have run over bare rock, and the minerals they carry give it its salt.",
+    "story_yin": "The Rain forms where warm air meets a cold peak of bare rock, and the drops collect there and fall."
   },
   "__ore": {
     "retired_fn_body": "The Root is your learning function: the seat where the world soaks in and becomes yours. With Metal running it, your mind absorbs by distillation: exact teachers, clean sources, one precise sentence worth an hour of noise. What passes your filter condenses into permanent depth. Curate hard. Your intelligence is fed by quality, and clutter silts the spring.",
@@ -383,9 +383,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

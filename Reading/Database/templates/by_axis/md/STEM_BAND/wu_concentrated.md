@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are the mountain the old maps warn rivers about. Everything heavy finds you, the way water finds low ground, and you take it on without ever posting a limit. Nothing moves you visibly. The people leaning hardest stopped asking how you're doing, mostly because you've never once answered. The snow on your shoulders has years in it. You call the arrangement fair. |
+| `yourNature_desc` | You are the mountain that every heavy thing ends up resting on. You hold so much Earth that no day spends it all, and the remainder goes into taking on whatever needs carrying. Because you do not post a limit, people hand you their problems and their plans, and you say you are fine when they ask. You are the steadiest person they know, and you carry a load you have told no one about. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Ground that holds everything |
 | `retired_2026-10-17_band_card.self_card.presence` | Weight finds you the way water finds low ground. You can carry what arrives, and you do. Setting something down still feels like a foreign language. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are the mountain the old maps warn rivers about. Everything heavy finds you, the way water finds low ground, and you take it on without ever posting a limit. Nothing moves you visibly. The people leaning hardest stopped asking how you're doing, mostly because you've never once answered. The snow on your shoulders has years in it. You call the arrangement fair. |

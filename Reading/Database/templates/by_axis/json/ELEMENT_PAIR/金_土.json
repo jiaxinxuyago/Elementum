@@ -80,9 +80,9 @@
       "friction_turn": "Run heavy, the setting closes over the stone: so much preparation that the jewel never leaves the box. Comfort begins to bury what it formed. Take it out and wear it somewhere real."
     },
     "head": "Earth feeds {the archetype}",
-    "head_yin": null,
+    "head_yin": "Earth cradles {the archetype}",
     "story": "The Blade begins as ore inside the hill, where damp earth feeds it slowly until it is ready to be struck.",
-    "story_yin": null
+    "story_yin": "The Jewel forms in a pocket of clay far underground, and the slow weight of the earth grows its crystal."
   },
   "__ore": {
     "retired_fn_body": "The Root is your learning function: the seat where the world soaks in and becomes yours. With Earth running it, your mind absorbs like sediment: slowly, in layers, keeping everything that settles. You are slow to learn and nearly impossible to unteach. Give ideas time underground. What forms there comes out ore-grade, load-bearing, and permanently yours.",
@@ -584,9 +584,9 @@
     }
   ],
   "field_status": {
-    "head": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "story": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

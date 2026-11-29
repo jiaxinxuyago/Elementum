@@ -79,10 +79,10 @@
       "catalyst_turn": "Run thin, nothing catches you: rain spreading wide and soaking in nowhere, freedom without force. Your chart asks for structure. Accept the role, the rhythm, the walls that aim you.",
       "friction_turn": "Run heavy, the gutters take it all: rain routed into a schedule until it forgets where it wanted to fall. Widen the channel. Rain is meant to wander."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Earth shapes {the archetype}",
+    "head_yin": "Earth channels {the archetype}",
+    "story": "The Ocean reaches a long line of cliffs, and the rock turns each wave back and gives the sea its edge.",
+    "story_yin": "The Rain lands on a dirt road, and the wheel ruts catch it and lead it downhill in thin streams."
   },
   "__ore": {
     "retired_fn_body": "The Duty is your accountability function: how order, obligation, and firm structure sit on you. With Earth running it, accountability in you is banked and patient: steady roles, long commitments, people whose expectations do not move with weather. You resent the walls and run truer inside them, and both facts belong in your planning. Choose banks that point somewhere worth arriving.",
@@ -392,9 +392,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

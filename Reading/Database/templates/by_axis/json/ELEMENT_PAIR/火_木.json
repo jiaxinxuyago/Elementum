@@ -62,10 +62,10 @@
     "mechanism_yin": {
       "base": "Wood is warm by nature and fire sleeps inside it, the classics say, so every flame is fed by what was gathered before it: dry branches, stacked seasons, years of quiet growth surrendered to one bright hour. A flame is only ever as tall as its fuel. The small light borrows everything from what was gathered."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null,
+    "head": "Wood rises for {the archetype}",
+    "head_yin": "Wood feeds {the archetype}",
+    "story": "The Sun comes up over a forest, and a million leaves open to catch its light and carry it down.",
+    "story_yin": "The Candle burns on its wick, a twist of plant fibre that gives the small flame a steady place to feed.",
     "__ore": {
       "retired_2026-09-20_evaluation_rulings": {
         "function.definition_friction": "Wood is your Mind, and as a friction, it is gathering as a way of postponing: one more certification, one more plan, readiness that keeps moving its own finish line.",
@@ -386,9 +386,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

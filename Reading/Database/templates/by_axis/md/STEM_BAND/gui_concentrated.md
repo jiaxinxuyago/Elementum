@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are the night rain that never quite finds a roof. Everything reaches you at full strength, yours and everyone else's, all day, and the sorting of whose feeling is whose never fully clocks out. Most of what soaks in grows something. Some of it was never yours to hold. Telling the difference is the quiet work of your life. |
+| `yourNature_desc` | You are the night rain that has not found a roof. Your store of Water is bigger than a day's worth, and the overflow becomes feeling whatever the people around you feel. Because it does not shut off, you come home from a normal day carrying a colleague's bad mood as if it were yours. You read people better than they read themselves, and you lose hours sorting whose feeling is whose. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Rain falling without a roof |
 | `retired_2026-10-17_band_card.self_card.presence` | Everything reaches you at full strength, all of it, all day. Feeling this much is weather work, and nobody hands out coats for it. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are the night rain that never quite finds a roof. Everything reaches you at full strength, yours and everyone else's, all day, and the sorting of whose feeling is whose never fully clocks out. Most of what soaks in grows something. Some of it was never yours to hold. Telling the difference is the quiet work of your life. |

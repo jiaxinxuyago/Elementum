@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You keep that edge, under cloth and out of view. Seeing through things is instant for you. Saying so out loud is the part that comes and goes, and some truths wait in you for days before they speak. When they finally do, people listen hard. The blade that waited was never dull. It was choosing. |
+| `yourNature_desc` | You keep the sword wrapped in cloth and out of view. You have less Metal on hand than your days demand, so you see the flaw at once and take days to say so. More often than not, you leave the meeting quiet and replay the true thing on the way home. When you do speak, people listen closely, and the cost falls on the truths that arrive after the decision was made. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | The edge, kept under cloth |
 | `retired_2026-10-17_band_card.self_card.presence` | The sharpness is intact. What changed is the drawing, slower now, more chosen. A blade that waits is not a blade that dulled. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You keep that edge, under cloth and out of view. Seeing through things is instant for you. Saying so out loud is the part that comes and goes, and some truths wait in you for days before they speak. When they finally do, people listen hard. The blade that waited was never dull. It was choosing. |

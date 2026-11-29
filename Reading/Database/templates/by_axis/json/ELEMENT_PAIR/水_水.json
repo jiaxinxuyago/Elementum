@@ -66,10 +66,10 @@
       "catalyst_turn": "Run thin, the rain doubts what it felt: perception discounted, knowing deferred to louder instruments. Your chart asks you to feed the self. Trust one read all the way through.",
       "friction_turn": "Run heavy, the mist never lifts: so much felt and so little said that nothing ever gets checked. Say the read aloud. Rain still needs ground to land on."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Water widens {the archetype}",
+    "head_yin": "Water swells {the archetype}",
+    "story": "The Ocean meets another current off the cape, and the two join into one broader, faster stream.",
+    "story_yin": "The Rain falls into a puddle already on the path, and drop by drop it spreads into a pond."
   },
   "__ore": {
     "retired_fn_body": "The Core is your endurance function: the seat your strength refills from. With Water doubled here, your vitality is a deep table: quiet reserves that recharge from below, stamina that flows around obstacles rather than breaking on them. You recover in solitude and silence the way aquifers do. Guard the recharge fiercely. A drawn-down well still looks like a well from above.",
@@ -332,9 +332,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

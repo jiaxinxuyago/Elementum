@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You stand the way high ground stands, solid where it matters and breathing everywhere else. What's yours to carry gets carried. What isn't gets a place to rest and a fair farewell. Things still reach you, weather still writes on you, and none of it knocks you over. Steadiness that admits the wind is the kind that lasts. |
+| `yourNature_desc` | You stand the way high ground stands, solid and open to the weather. You hold just the Earth a day asks for, so you carry what is yours and hand back what is not. It lets you stay calm in a bad week and still tell a friend when something has hit you. People lean on you without wearing you down, and the downside is disappointing the ones who wanted it all carried. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Ground carrying only its share |
 | `retired_2026-10-17_band_card.self_card.presence` | You hold what's yours without hoarding the load. Things rest on you and get up again. The steadiness serves the day instead of owning it. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You stand the way high ground stands, solid where it matters and breathing everywhere else. What's yours to carry gets carried. What isn't gets a place to rest and a fair farewell. Things still reach you, weather still writes on you, and none of it knocks you over. Steadiness that admits the wind is the kind that lasts. |

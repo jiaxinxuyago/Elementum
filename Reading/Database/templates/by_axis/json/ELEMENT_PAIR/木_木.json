@@ -66,10 +66,10 @@
       "catalyst_turn": "Run thin, the vine doubts itself: direction borrowed, growth waiting for permission. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
       "friction_turn": "Run heavy, the vine covers the wall: growth so dense no other light gets in, growth for growth's own sake. Thin the tendrils and let the wall breathe."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Wood shelters {the archetype}",
+    "head_yin": "Wood lifts {the archetype}",
+    "story": "The Oak grows in a stand of other trees, and their trunks break the wind before it reaches the crown.",
+    "story_yin": "The Vine winds up the trunk of an old tree, and the borrowed height carries its leaves into open light."
   },
   "__ore": {
     "retired_fn_body": "The Core is your endurance function: the seat where strength renews itself. With Wood doubled here, your vitality works like a living tree: it recovers by growing, and it outlasts by renewal, fresh shoots after every cutback. Your reserves are seasonal rather than constant, so honor the winters as part of the engine. A tree that never sheds snaps in the first real storm.",
@@ -348,9 +348,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

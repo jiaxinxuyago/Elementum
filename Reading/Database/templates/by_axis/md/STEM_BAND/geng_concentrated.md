@@ -16,8 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are what the sword is like when it wakes up as a person. The cut is always ready and mostly used. You put the truth ahead of comfort, yours and everyone's, every day, in every setting. People bring you the questions nobody else will answer straight, then flinch at exactly what they asked for. The edge never rests. That includes the nights, and it includes you. |
-| `yourNature_desc_approved` | You are what the sword is like when it is drawn and never hung back on the wall. You hold more Metal than any day spends, and the surplus turns into an urge to speak the truth. Because it never rests, you would rather say the hard thing today than keep the peace. You earn deep trust that way, and over time you pay for it in easy closeness. |
+| `yourNature_desc` | You are what the sword is like when it is drawn and never hung back on the wall. You hold more Metal than any day spends, and the surplus turns into an urge to speak the truth. Because it never rests, you would rather say the hard thing today than keep the peace. You earn deep trust that way, and over time you pay for it in easy closeness. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -28,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | The edge, never sheathed |
 | `retired_2026-10-17_band_card.self_card.presence` | The cut is always available and mostly used. Clarity this constant is a climate, and the people near you dress for it. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are what the sword is like when it wakes up as a person. The cut is always ready and mostly used. You put the truth ahead of comfort, yours and everyone's, every day, in every setting. People bring you the questions nobody else will answer straight, then flinch at exactly what they asked for. The edge never rests. That includes the nights, and it includes you. |

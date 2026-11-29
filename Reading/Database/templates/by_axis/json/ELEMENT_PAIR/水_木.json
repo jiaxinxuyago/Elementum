@@ -58,10 +58,10 @@
         "remedy": "Start nothing new for a month. Rest and let yourself fill up."
       }
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null,
+    "head": "Wood grows in {the archetype}",
+    "head_yin": "Wood drinks {the archetype}",
+    "story": "The Ocean feeds a kelp forest in its shallows, and the long green stalks climb through it toward the surface.",
+    "story_yin": "The Rain soaks a dry garden overnight, and by morning the bean shoots have pushed up through the soil.",
     "__ore": {
       "retired_2026-09-21_overlaps": {
         "mechanism.friction_turn": "Run heavy, the rain never closes: everything that stands still gets watered, depth drained into other people’s forests. Close the sky sometimes. Rain is also allowed to rest.",
@@ -354,9 +354,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

@@ -73,10 +73,10 @@
       "base": "Metal is born of earth: it gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it.",
       "friction_turn": "Run heavy, the mining never stops: everything minted, the topsoil stripped for output. Leave some ore in the ground. Your silence is part of the deposit."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Metal grows inside {the archetype}",
+    "head_yin": "Metal surfaces from {the archetype}",
+    "story": "The Mountain keeps a vein of silver deep in its rock, and a miner's lamp finds it glinting in the dark.",
+    "story_yin": "The Field turns red where iron lies in its clay, and the plough brings small dark stones of it up."
   },
   "__ore": {
     "retired_bonds_dip": "People keep what you make: your rare words get quoted back years later.",
@@ -387,9 +387,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

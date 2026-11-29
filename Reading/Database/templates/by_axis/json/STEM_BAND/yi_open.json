@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You keep the vine's gift of finding windows, even in seasons when you knock on fewer doors. The winding costs more in this season, so you pick your walls with care. Nothing about that is retreat. A climber who chooses the wall is simply done wasting green on stone that won't hold it.",
+    "yourNature_desc": "You are a vine that picks its wall before it climbs. Your Wood is a bit under what your days ask, so each detour costs you more than it costs other people. Knowing that, you say no to most openings and put your whole week into the one or two that will hold. You waste very little effort this way, and what it costs you is the chances you watched go by.",
     "__ore": {
       "retired_2026-09-20_evaluation_rulings": {
         "yourNature_desc": "You keep the vine's gift of finding windows, even in seasons when you knock on fewer doors. The winding takes more out of you than it used to, so you pick your walls with care now. Nothing about that is retreat. A climber who chooses the wall is simply done wasting green on stone that won't hold it."
@@ -22,8 +22,20 @@
           "face": "The winding rests between walls",
           "presence": "You still find the way around, just not every day. Some walls get climbed next month, and the vine loses nothing by waiting."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You keep the vine's gift of finding windows, even in seasons when you knock on fewer doors. The winding costs more in this season, so you pick your walls with care. Nothing about that is retreat. A climber who chooses the wall is simply done wasting green on stone that won't hold it."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

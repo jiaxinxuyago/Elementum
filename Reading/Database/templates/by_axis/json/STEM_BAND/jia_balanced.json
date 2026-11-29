@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You grow the way the old tree grows, upward without hurry and without doubt. The reach comes when called and rests when it isn't needed, so what you start, you tend to finish. People join your climb because the pace leaves them able to. Rings get added either way. That is the part most people miss about you.",
+    "yourNature_desc": "You grow the way an old tree grows, upward without hurry. You hold about as much Wood as your days take, so the push to begin arrives when something is worth beginning. Because it rests between efforts, you finish most of what you start and still have a plan for what comes next. People keep up with your pace and stay, and the price is that faster starters get there first.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Growth on a steady trellis",
           "presence": "The reach is there when you call it and quiet when you don't. Things get started, and things get finished, in that order more often than not."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You grow the way the old tree grows, upward without hurry and without doubt. The reach comes when called and rests when it isn't needed, so what you start, you tend to finish. People join your climb because the pace leaves them able to. Rings get added either way. That is the part most people miss about you."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

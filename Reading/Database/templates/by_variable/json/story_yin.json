@@ -7,151 +7,151 @@
         "id": "木_木",
         "key": "木_木",
         "canonical_name": "Wood core × Wood — the Core",
-        "value": null
+        "value": "The Vine winds up the trunk of an old tree, and the borrowed height carries its leaves into open light."
       },
       {
         "id": "木_火",
         "key": "木_火",
         "canonical_name": "Wood core × Fire — the Voice",
-        "value": null
+        "value": "The Vine dries on the trellis in late autumn, and its brittle stems are the kindling that starts the evening stove."
       },
       {
         "id": "木_土",
         "key": "木_土",
         "canonical_name": "Wood core × Earth — the Drive",
-        "value": null
+        "value": "The Vine spreads across an old stone wall, and its small roots work into the mortar and widen every crack."
       },
       {
         "id": "木_金",
         "key": "木_金",
         "canonical_name": "Wood core × Metal — the Duty",
-        "value": null
+        "value": "The Vine is cut back by the shears each winter, and the few stems that are left fruit twice as heavily."
       },
       {
         "id": "木_水",
         "key": "木_水",
         "canonical_name": "Wood core × Water — the Root",
-        "value": null
+        "value": "The Vine drinks the morning mist off the garden fence, and by noon a fresh tendril has curled one hand higher."
       },
       {
         "id": "火_木",
         "key": "火_木",
         "canonical_name": "Fire core × Wood — the Root",
-        "value": null
+        "value": "The Candle burns on its wick, a twist of plant fibre that gives the small flame a steady place to feed."
       },
       {
         "id": "火_火",
         "key": "火_火",
         "canonical_name": "Fire core × Fire — the Core",
-        "value": null
+        "value": "The Candle stands in a row of others along the table, and their shared glow carries to the far wall."
       },
       {
         "id": "火_土",
         "key": "火_土",
         "canonical_name": "Fire core × Earth — the Voice",
-        "value": null
+        "value": "The Candle sits inside a clay lantern, and the walls drink in its heat and stay warm to the hand."
       },
       {
         "id": "火_金",
         "key": "火_金",
         "canonical_name": "Fire core × Metal — the Drive",
-        "value": null
+        "value": "The Candle is held to the tip of a sewing needle, and the steel turns red and comes away clean."
       },
       {
         "id": "火_水",
         "key": "火_水",
         "canonical_name": "Fire core × Water — the Duty",
-        "value": null
+        "value": "The Candle sputters as a raindrop from the open window strikes it, and the flame shrinks low and then recovers."
       },
       {
         "id": "土_木",
         "key": "土_木",
         "canonical_name": "Earth core × Wood — the Duty",
-        "value": null
+        "value": "The Field is sown with clover, and the fine roots break up its hard crust and let the air in."
       },
       {
         "id": "土_火",
         "key": "土_火",
         "canonical_name": "Earth core × Fire — the Root",
-        "value": null
+        "value": "The Field is burned off after harvest, and the ash sinks in and darkens the soil for next year's seed."
       },
       {
         "id": "土_土",
         "key": "土_土",
         "canonical_name": "Earth core × Earth — the Core",
-        "value": null
+        "value": "The Field takes a cartload of compost each spring, and the dark loam spreads out and thickens its top layer."
       },
       {
         "id": "土_金",
         "key": "土_金",
         "canonical_name": "Earth core × Metal — the Voice",
-        "value": null
+        "value": "The Field turns red where iron lies in its clay, and the plough brings small dark stones of it up."
       },
       {
         "id": "土_水",
         "key": "土_水",
         "canonical_name": "Earth core × Water — the Drive",
-        "value": null
+        "value": "The Field is flooded for rice, and its low mud walls keep the water still and shallow around the shoots."
       },
       {
         "id": "金_木",
         "key": "金_木",
         "canonical_name": "Metal core × Wood — the Drive",
-        "value": null
+        "value": "The Jewel is fixed to the tip of an engraver's tool, and its hard point cuts fine lines into a walnut box."
       },
       {
         "id": "金_火",
         "key": "金_火",
         "canonical_name": "Metal core × Fire — the Duty",
-        "value": null
+        "value": "The Jewel goes into the jeweller's flame, and the heat burns off its cloudy film and leaves it bright."
       },
       {
         "id": "金_土",
         "key": "金_土",
         "canonical_name": "Metal core × Earth — the Root",
-        "value": null
+        "value": "The Jewel forms in a pocket of clay far underground, and the slow weight of the earth grows its crystal."
       },
       {
         "id": "金_金",
         "key": "金_金",
         "canonical_name": "Metal core × Metal — the Core",
-        "value": null
+        "value": "The Jewel sits in a gold ring, and the metal claws lift it up to where the light reaches it."
       },
       {
         "id": "金_水",
         "key": "金_水",
         "canonical_name": "Metal core × Water — the Voice",
-        "value": null
+        "value": "The Jewel lies in a seam of wet rock, and a thread of cold spring water seeps out past it."
       },
       {
         "id": "水_木",
         "key": "水_木",
         "canonical_name": "Water core × Wood — the Voice",
-        "value": null
+        "value": "The Rain soaks a dry garden overnight, and by morning the bean shoots have pushed up through the soil."
       },
       {
         "id": "水_火",
         "key": "水_火",
         "canonical_name": "Water core × Fire — the Drive",
-        "value": null
+        "value": "The Rain falls on the last embers of a campfire, and they hiss and go dark under a curl of steam."
       },
       {
         "id": "水_土",
         "key": "水_土",
         "canonical_name": "Water core × Earth — the Duty",
-        "value": null
+        "value": "The Rain lands on a dirt road, and the wheel ruts catch it and lead it downhill in thin streams."
       },
       {
         "id": "水_金",
         "key": "水_金",
         "canonical_name": "Water core × Metal — the Root",
-        "value": null
+        "value": "The Rain forms where warm air meets a cold peak of bare rock, and the drops collect there and fall."
       },
       {
         "id": "水_水",
         "key": "水_水",
         "canonical_name": "Water core × Water — the Core",
-        "value": null
+        "value": "The Rain falls into a puddle already on the path, and drop by drop it spreads into a pond."
       }
     ]
   }

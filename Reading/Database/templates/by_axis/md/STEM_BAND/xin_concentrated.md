@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are the gem still under the wheel, and the hand that holds it, and the eye that isn't satisfied. The standard grades everything all day, itself included. Releasing is the hard part. You still see the flaw after the work is ready to leave. The polish never really stops. It just changes what it's working on when the desk finally clears. |
+| `yourNature_desc` | You are the gem still under the wheel, and the hand that keeps polishing it. Your Metal outruns what a day needs, and the excess hardens into a standard that grades all you touch, you included. Because it will not switch off, you go back to fix the detail after the work was ready to send. What you finish is the best in the building, and you find it hard to call a thing done. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -28,3 +28,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Polish that never clocks out |
 | `retired_2026-10-17_band_card.self_card.presence` | The eye grades everything, all day, itself included. Refinement this constant produces beautiful work and a person who rarely gets to just look. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are the gem still under the wheel, and the hand that holds it, and the eye that isn't satisfied. The standard grades everything all day, itself included. Releasing is the hard part. You still see the flaw after the work is ready to leave. The polish never really stops. It just changes what it's working on when the desk finally clears. |

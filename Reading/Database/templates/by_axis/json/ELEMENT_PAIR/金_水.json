@@ -76,9 +76,9 @@
       "friction_turn": "Run heavy, the flow turns to flood: output for its own sake, saying instead of shaping. The flood drinks the stone that feeds it. Cut the noise and the water clears."
     },
     "head": "Water draws from {the archetype}",
-    "head_yin": null,
+    "head_yin": "Water springs from {the archetype}",
     "story": "The Blade cools at dawn, and dew gathers on its edge and runs off into the ground.",
-    "story_yin": null
+    "story_yin": "The Jewel lies in a seam of wet rock, and a thread of cold spring water seeps out past it."
   },
   "__ore": {
     "retired_bonds_dip": "People read your care through what you make for them, more than what you declare.",
@@ -597,9 +597,9 @@
     }
   ],
   "field_status": {
-    "head": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "story": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

@@ -8,7 +8,7 @@
   "sources": [
     "REA_03 §5 (patterns)"
   ],
-  "status_note": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule · the first reading's energy cards open on this line · PLANNED slot kept null until ruled",
+  "status_note": "RETIRED 2026-11-29 (owner CC5 A): no screen reads it; the dominance bar and the ladder's \"in you\" rows replaced it",
   "budget": "≤20w ×4",
   "candidates": {
     "pattern": null,
@@ -17,17 +17,26 @@
       "present": null,
       "scarce": null,
       "absent": null
-    },
-    "draft_pattern": "You have {n}% of {El} energy.",
-    "draft_clauses": {
-      "dominant": null,
-      "present": null,
-      "scarce": null,
-      "absent": "You have no {El} energy."
     }
   },
-  "field_status": {
-    "draft_pattern": "DRAFT 2026-10-18 · prototype text, to rule; moves to pattern when ruled and transcribed",
-    "draft_clauses": "DRAFT 2026-10-18 · as draft_pattern"
-  }
+  "field_status": {},
+  "__ore": {
+    "retired_2026-11-29_cc5": {
+      "draft_pattern": "You have {n}% of {El} energy.",
+      "draft_clauses": {
+        "dominant": null,
+        "present": null,
+        "scarce": null,
+        "absent": "You have no {El} energy."
+      }
+    }
+  },
+  "$provenance": [
+    {
+      "field": "draft_pattern, draft_clauses",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC5 A",
+      "replaced": "see __ore.retired_2026-11-29_cc5"
+    }
+  ]
 }

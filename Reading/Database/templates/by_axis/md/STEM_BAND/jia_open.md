@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You hold the tall tree's patience more than its hunger. The push comes in seasons now, and between them the vision just sits in you, waiting for weather. When the growing starts it runs slower than you'd like and truer than you expect. Spring has never once missed a year. Yours simply keeps its own calendar. |
+| `yourNature_desc` | You are the tall tree waiting on its own spring. Your Wood comes up short of what the days ask of you, so the drive to begin comes in bursts with long quiet weeks between them. You end up carrying a clear plan for months before you make the first move, and you feel behind while waiting. What you do start grows slowly and holds up well, and the toll is restless stretches of doubt. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Growth in a quiet season |
 | `retired_2026-10-17_band_card.self_card.presence` | The push comes in seasons, not as a constant. On the days it arrives you move like spring. On the others, you're allowed to be winter. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You hold the tall tree's patience more than its hunger. The push comes in seasons now, and between them the vision just sits in you, waiting for weather. When the growing starts it runs slower than you'd like and truer than you expect. Spring has never once missed a year. Yours simply keeps its own calendar. |

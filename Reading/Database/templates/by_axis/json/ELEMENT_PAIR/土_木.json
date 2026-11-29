@@ -63,10 +63,10 @@
     "mechanism_yin": {
       "base": "The concentrated prevails over the scattered, and so wood grips earth: roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind."
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null,
+    "head": "Wood grips {the archetype}",
+    "head_yin": "Wood loosens {the archetype}",
+    "story": "The Mountain wears a pine forest on its flank, and the roots pin its loose scree in place through the thaw.",
+    "story_yin": "The Field is sown with clover, and the fine roots break up its hard crust and let the air in.",
     "__ore": {
       "retired_2026-09-21_overlaps": {
         "carry.spared.clause": "Wood runs absent, and the soil is not drawn on: nobody rooted in you, nothing extracted."
@@ -373,9 +373,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

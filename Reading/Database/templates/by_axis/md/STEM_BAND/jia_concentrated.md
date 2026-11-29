@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are the seed that argued with the ground and never stopped arguing. Every day wants to be bigger than the last one, and the present rarely gets a full visit from you. What you build outgrows you, then waits for a finishing that has already moved on. The next summit was visible from halfway up this one. It always is. |
+| `yourNature_desc` | You are the tree that keeps adding height and has not stopped to thicken its trunk. Wood runs higher in you than any single day spends, and what is left over becomes the urge to start something new. Because the push keeps running, you are planning the next project while this one still sits half built. You get more off the ground than most people attempt, and the payment is a trail of unfinished work. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Growth with no off switch |
 | `retired_2026-10-17_band_card.self_card.presence` | Reaching is your resting state. Every day wants to be a bigger one, and the part of you that could coast never gets the vote. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You are the seed that argued with the ground and never stopped arguing. Every day wants to be bigger than the last one, and the present rarely gets a full visit from you. What you build outgrows you, then waits for a finishing that has already moved on. The next summit was visible from halfway up this one. It always is. |

@@ -8,19 +8,17 @@
   "sources": [
     "REA_03 §5 (patterns)"
   ],
-  "status_note": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule · the first reading's last card · PLANNED slot kept null until ruled",
+  "status_note": "RULED 2026-11-29 (owner CC2 A)",
   "budget": "ribbon ≤14w + 10 fragments",
   "candidates": {
-    "pattern": null,
-    "clauses": null,
-    "draft_pattern": "Release {ease}. Grow {seek}.",
-    "draft_clauses": {
+    "pattern": "Release {ease}. Grow {seek}.",
+    "clauses": {
       "balanced": "Keep all five as they are.",
       "start": "Start with {El}, your {Function}."
     }
   },
   "field_status": {
-    "draft_pattern": "DRAFT 2026-10-18 · prototype text, to rule; moves to pattern when ruled and transcribed",
-    "draft_clauses": "DRAFT 2026-10-18 · as draft_pattern"
+    "pattern": "RULED 2026-11-29 (owner CC2 A)",
+    "clauses": "RULED 2026-11-29 (owner CC2 A)"
   }
 }

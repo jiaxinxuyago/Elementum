@@ -9,7 +9,7 @@
 | **axis** | TEMPLATED |
 | **key** | tpl_pattern_conclusion |
 | **construct** | Derived slot template (REA_03 §5; REA_02 §5h) |
-| **status** | PLANNED |
+| **status** | RETIRED 2026-11-29 (owner CC5 A): planned, never written, never read |
 | **budget** | ≤25w · per pattern type (~6) |
 | **sources** | REA_03 §5 (patterns) |
 

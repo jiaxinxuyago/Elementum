@@ -58,10 +58,10 @@
         "remedy": "Clear the ash. Make less and rest more."
       }
     },
-    "head": null,
-    "head_yin": null,
-    "story": null,
-    "story_yin": null
+    "head": "Earth is baked by {the archetype}",
+    "head_yin": "Earth is warmed by {the archetype}",
+    "story": "The Sun dries the wet clay of a riverbank all afternoon, and by evening the mud has set into firm ground.",
+    "story_yin": "The Candle sits inside a clay lantern, and the walls drink in its heat and stay warm to the hand."
   },
   "__ore": {
     "retired_bonds_dip": "People inhabit what you express: your warmth reaches them as belonging.",
@@ -364,9 +364,9 @@
     }
   ],
   "field_status": {
-    "head": "TO WRITE · opened 2026-10-18",
-    "story": "TO WRITE · opened 2026-10-18",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

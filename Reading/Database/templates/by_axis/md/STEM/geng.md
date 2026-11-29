@@ -115,7 +115,7 @@
 | `door_note.order` | Fire |
 | `yourNature_desc` | You put the truth ahead of your own comfort, and usually ahead of your own company. People keep the clarity you hand them and stay careful around the edge it came from. The cost never comes up. You've never once shown anyone the bill. |
 | `dm_overview` | The Blade is Yang Metal, the metal that has already been through fire. It arrives with autumn, the season that ends what summer started, and it does the harvest's honest arithmetic, deciding what was worth growing. Kept plain and kept sharp, it is drawn once, only for the true thing. Between wars it hangs on the wall and says nothing, which is its own kind of speech. |
-| `who` | You are the Blade, the Metal that has already been through fire. You are kept plain and kept sharp, and you come out only for the true thing. |
+| `who` | *(unauthored)* |
 | `energy_faces` | *(unauthored)* |
 | `ladder.element_line` | Yang Metal, steel that has already been through the fire. |
 | `ladder.recognition` | You'd rather say the true thing than the easy one. |
@@ -367,3 +367,4 @@
 | `energy_faces_retired_2026-11-14_ef1.order.catalyst.p` | Fire is the forge that shapes you: pressure, standards, the people you answer to. With more of it you become the Blade you were made to be. Under a real test you get calmer, and the edge you come out with is the one people remember. |
 | `energy_faces_retired_2026-11-14_ef1.order.friction.adj` | Pressed · Anxious · Self-critical |
 | `energy_faces_retired_2026-11-14_ef1.order.friction.p` | Under too much Fire the forge stays hot. Every rule feels urgent and every mistake feels final, and the harshest voice you hear is your own. Releasing some of the pressure lets you cool enough to hold your shape. |
+| `who_retired_2026-11-29_cc5` | You are the Blade, the Metal that has already been through fire. You are kept plain and kept sharp, and you come out only for the true thing. |

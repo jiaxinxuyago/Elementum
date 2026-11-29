@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You carry that same blade, and you carry it sheathed. The true thing gets said when it needs saying and held when it doesn't, and knowing the difference is half your worth. People trust your judgment because they've watched you choose not to cut. An edge that picks its moments stays believed, and stays welcome at the table. |
+| `yourNature_desc` | You carry the sword in its sheath and draw it on purpose. Your Metal roughly matches a day's demand, so the true thing gets said when it helps and held when it does not. So you spot the flaw in the plan on Monday and wait until Wednesday to raise it. People trust your judgment because they have seen you hold back, and what you give up is the honest remark you sometimes swallow. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | The edge, drawn when it matters |
 | `retired_2026-10-17_band_card.self_card.presence` | The blade rests until something true needs saying. Most days it stays sheathed, which is exactly why it lands when it doesn't. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You carry that same blade, and you carry it sheathed. The true thing gets said when it needs saying and held when it doesn't, and knowing the difference is half your worth. People trust your judgment because they've watched you choose not to cut. An edge that picks its moments stays believed, and stays welcome at the table. |

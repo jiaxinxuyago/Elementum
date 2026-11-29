@@ -17,7 +17,7 @@ import { getEnergyBand, relationOf, STEM_YIN, volumeOf } from '../../engine/inde
 import { TG_PERSONA, TG_DEFLINE, STEM_CARD_DATA } from '../../content/index.js';
 import { FEEDS, TAMES, CYCLE_IMAGE_LINES } from '../../content/cycles.js';
 import { K2_CELLS, K2_FUNCTIONS, GOD_DOMAINS, GOD_FN, GOD_RULING_DOMAINS } from '../../content/k2.js';
-import { STEM_WHO, RUN_LINES, PAIR_HEAD, PAIR_STORY, NOW_LINE, PRESENCE_LINE, RX_RIBBON, RELATION_LABELS, CODEX_TESTS, TYPE_LINE } from '../../content/mergedReading.js';
+import { STEM_WHO, RUN_LINES, PAIR_HEAD, PAIR_STORY, PAIR_HEAD_YIN, PAIR_STORY_YIN, NOW_LINE, RX_RIBBON, RELATION_LABELS, CODEX_TESTS, TYPE_LINE } from '../../content/mergedReading.js';
 import { PAIR_CELLS } from '../../content/pairs.js';
 import { DM_POOLS } from '../../content/dmPools.js';
 import { FACE_CARD, ENERGY_TILE } from '../../content/reading/index.js';
@@ -948,7 +948,7 @@ export function buildMergedModel(m, chart) {
   const rows = Object.fromEntries(m.els.map((r) => {
     const rel = r.isCore ? 'own' : FAM_REL[r.family];
     const key = `${m.core.hz}_${r.hz}`;
-    const headT = yin ? null : PAIR_HEAD[key];
+    const headT = (yin ? PAIR_HEAD_YIN : PAIR_HEAD)[key];
     const fnKey = fnKeyFor(m, r);
     const clause = NOW_LINE.fn_clause[cond]?.[fnKey]; const vol = NOW_LINE.volume_clause[r.volume];
     const s = buildElementScreen(m, r.el);
@@ -956,7 +956,7 @@ export function buildMergedModel(m, chart) {
       el: r.el, name: r.name, hz: r.hz, presence: r.presence, isCore: r.isCore, volume: r.volume,
       rel, relLabel: RELATION_LABELS[rel],
       head: fillT(headT || REL_HEAD_FALLBACK[rel], { El: r.name, 'the archetype': the }),
-      story: yin ? null : (PAIR_STORY[key] || null),
+      story: (yin ? PAIR_STORY_YIN : PAIR_STORY)[key] || null,
       now: r.isCore ? NOW_LINE.core[cond] : (clause && vol ? `${clause}, and ${vol}.` : null),
       fn: fnLabelFor(m, r), fnKey,
       teaser: s?.verdict || '',
@@ -964,7 +964,6 @@ export function buildMergedModel(m, chart) {
       fnHead: ((s?.fnReading?.define || '').match(/[^.!?]+[.!?]+/g) || []).slice(0, 2).map((x) => x.trim()).join(' '),
       pole: m.balanced ? 'balanced' : (r.role === 'friction' || r.coreExcess) ? 'friction' : 'catalyst',
       domains: GOD_RULING_DOMAINS[r.god] || [],
-      presenceLine: r.presence > 0.5 ? fillT(PRESENCE_LINE.pattern, { n: r.presence, El: r.name }) : fillT(PRESENCE_LINE.clauses.absent, { El: r.name }),
       // the cover's caption (EJ2 A): the law's picture line between this energy and the core
       cycle: r.isCore ? '' : (CYCLE_IMAGE_LINES[FEEDS[r.el] === m.core.el ? `${r.el}>${m.core.el}` : FEEDS[m.core.el] === r.el ? `${m.core.el}>${r.el}` : TAMES[r.el] === m.core.el ? `${r.el}>${m.core.el}` : `${m.core.el}>${r.el}`] || ''),
     }];

@@ -79,9 +79,9 @@
       "friction_turn": "Run heavy, the cutting never stops: trays of half-set pieces, a point worn on material that never ends. The fine tool dulls on quantity. Cut fewer pieces, and finish them."
     },
     "head": "Wood is shaped by {the archetype}",
-    "head_yin": null,
+    "head_yin": "Wood is engraved by {the archetype}",
     "story": "The Blade meets the timber, and every log it splits gives its edge something real to do.",
-    "story_yin": null
+    "story_yin": "The Jewel is fixed to the tip of an engraver's tool, and its hard point cuts fine lines into a walnut box."
   },
   "__ore": {
     "retired_bonds_dip": "Providing is your quiet love language: the pruned garden speaks for you.",
@@ -576,9 +576,9 @@
     }
   ],
   "field_status": {
-    "head": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "story": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule (yang stem; the story is 庚-specific)",
-    "head_yin": "TO WRITE · opened 2026-10-18",
-    "story_yin": "TO WRITE · opened 2026-10-18"
+    "head": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "story": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yang stem of this core element)",
+    "head_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)",
+    "story_yin": "RULED 2026-11-29 (owner CC1 A) · the story is written for the stem (yin stem of this core element)"
   }
 }

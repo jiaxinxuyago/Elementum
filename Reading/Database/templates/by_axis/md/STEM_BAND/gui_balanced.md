@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You fall the way rain falls in its right season, everywhere it's needed and nowhere it isn't. What lands on you soaks in or drains off in roughly the right amounts, and what you give returns often enough to keep the ground honest. The softness is doing real work. Nothing about a gentle rain is weak. |
+| `yourNature_desc` | You fall like rain in its right season, soaking in where it is needed. You have about as much Water as your days require, so you take in what a friend feels and let most of it drain off by evening. It means you know someone is upset from one text and still sleep well after the call. Your gentleness does real work for people, and the catch is that they forget it takes effort. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Rain in its right season |
 | `retired_2026-10-17_band_card.self_card.presence` | What falls on you soaks in or drains off, mostly in the right amounts. The sensitivity serves you now more than it spends you. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You fall the way rain falls in its right season, everywhere it's needed and nowhere it isn't. What lands on you soaks in or drains off in roughly the right amounts, and what you give returns often enough to keep the ground honest. The softness is doing real work. Nothing about a gentle rain is weak. |

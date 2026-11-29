@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You hold the small flame the way it works best, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully. |
+| `yourNature_desc` | You are a small flame kept trimmed and pointed at what deserves it. You hold roughly the Fire your days need, so your full attention lands on one thing and lifts when the job is done. That way you give each person and each task a proper turn, and you sleep without checking on them. What you care for stays cared for, and the trade is taking on less than you are asked to. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | One flame, trimmed and steady |
 | `retired_2026-10-17_band_card.self_card.presence` | The focus lands where it's needed and lifts when it's done. What you light stays lit without you standing over it all night. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You hold the small flame the way it works best, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully. |

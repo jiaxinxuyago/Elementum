@@ -8,7 +8,7 @@
   "sources": [
     "merged-journey design 2026-10-18 (energy sheet)"
   ],
-  "status_note": "DRAFT 2026-10-18 · prototype text from the merged-journey design (owner: \"map all fields\"), to rule. Only the Overfueled row is drafted (golden chart).",
+  "status_note": "RULED 2026-11-29 (owner CC2 A) · the energy sheet's now line",
   "budget": "≤20w",
   "candidates": {
     "fn_clause": {
@@ -19,29 +19,29 @@
         "expression": "It drains off your surplus"
       },
       "Underfueled": {
-        "mind": null,
-        "order": null,
-        "action": null,
-        "expression": null
+        "mind": "It refills a core that runs low",
+        "order": "It asks more of a core that is already stretched",
+        "action": "It spends strength you are short of",
+        "expression": "It lets out energy you need to keep"
       },
       "Balanced": {
-        "mind": null,
-        "order": null,
-        "action": null,
-        "expression": null
+        "mind": "It keeps your core topped up",
+        "order": "It gives your steady strength a shape",
+        "action": "It gives your steady strength a job",
+        "expression": "It lets your steady strength out"
       }
     },
     "core": {
       "Overfueled": "A full core needs outlets, and this only adds more of the same weight.",
-      "Underfueled": null,
-      "Balanced": null
+      "Underfueled": "A core that runs low needs backing, and this is more of your own strength.",
+      "Balanced": "Your core holds steady, and this keeps it that way."
     },
     "volume_clause": {
-      "absent": null,
+      "absent": "you have none of it",
       "thin": "you have very little of it",
-      "present": null,
+      "present": "you have a fair share of it",
       "abundant": "you have plenty of it",
-      "dominant": null
+      "dominant": "you have more of it than of any other energy"
     }
   }
 }

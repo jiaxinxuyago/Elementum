@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You hold the jeweler's eye without living under it. Quality gets your full attention where quality matters, and the merely fine gets to stay fine. Done exists again in your workshop, and what leaves it on time still shines years past anyone's expecting. That balance took you longer to cut than any stone. It shows.",
+    "yourNature_desc": "You have the jeweler's eye without having to live under it. Your Metal sits about level with a day's needs, so your best care goes to the work that matters and the rest is allowed to be fine. Thanks to that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and you live with the small flaw you saw and chose to leave.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Polish with a finish line",
           "presence": "The standard shows up for what deserves it and lets the rest be ordinary. Done exists again, and the shine survives it."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You hold the jeweler's eye without living under it. Quality gets your full attention where quality matters, and the merely fine gets to stay fine. Done exists again in your workshop, and what leaves it on time still shines years past anyone's expecting. That balance took you longer to cut than any stone. It shows."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

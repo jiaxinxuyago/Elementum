@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You hold the mountain's post in a lean season. Most days the old solidity fits like it always did. Some days it's a costume that stands up on its own, and only you can tell the difference. The ground holds because you decide it holds, one morning at a time. Nobody sees the deciding. That part was always the summit.",
+    "yourNature_desc": "You are a mountain holding its post through a lean season. You are working with less Earth than the days require, so being the steady one takes a fresh decision each morning. On most days you look as solid as ever, and on some you feel like you are acting the part. People still find their footing on you, and it takes an effort that no one sees you making.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Ground resting under fallow sky",
           "presence": "The holding takes more than it shows these days. You're still the solid one. You've just started choosing which weights deserve the mountain."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You hold the mountain's post in a lean season. Most days the old solidity fits like it always did. Some days it's a costume that stands up on its own, and only you can tell the difference. The ground holds because you decide it holds, one morning at a time. Nobody sees the deciding. That part was always the summit."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

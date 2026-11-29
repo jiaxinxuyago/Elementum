@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You gather like low clouds now, and release with care. The feeling still arrives ahead of everyone's words. Trusting it is the newer work, and some days you'd rather hold the evidence first. The signal was never broken. By morning, the things your quiet rain has touched keep turning out to have grown. |
+| `yourNature_desc` | You gather like low cloud and let the rain go with care. Water runs lower in you than your days would like, so the feeling still reaches you first and trusting it comes slowly. That is why you sense a friend is off and wait for proof before you ask. You are rarely wrong about people and rarely pushy, and the bill is the times you spoke up a week late. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Rain held in low clouds |
 | `retired_2026-10-17_band_card.self_card.presence` | The feeling still gathers. It just releases more carefully now, and what does fall lands where it's actually needed. Drizzle grows more than storms do. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You gather like low clouds now, and release with care. The feeling still arrives ahead of everyone's words. Trusting it is the newer work, and some days you'd rather hold the evidence first. The signal was never broken. By morning, the things your quiet rain has touched keep turning out to have grown. |

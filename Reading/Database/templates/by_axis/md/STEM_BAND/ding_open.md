@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You guard a smaller flame these days, cupped against wind, and you've learned what the guarding is worth. It lights less at once. What it lights, it lights completely, down to the grain of the wood. Most people never think to look for a fire this size. The few who sit close never quite recover from the warmth. |
+| `yourNature_desc` | You are a flame cupped against the wind. Your Fire runs short of what your days want, so you guard your attention and spend it on very few things. In practice, you remember what one friend said months ago and let whole group chats pass unread. The few who sit close get warmth they do not forget, and the cost shows in how many people have no idea you care. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | One flame, guarded from wind |
 | `retired_2026-10-17_band_card.self_card.presence` | The light is smaller and you've learned to cup it. What it reaches, it truly reaches. The dark around it says nothing about the flame. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You guard a smaller flame these days, cupped against wind, and you've learned what the guarding is worth. It lights less at once. What it lights, it lights completely, down to the grain of the wood. Most people never think to look for a fire this size. The few who sit close never quite recover from the warmth. |

@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You range the way the long river ranges, far out and reliably home. Depth arrives when the day calls for it and the surface stays friendly when it doesn't, so people get you in sizes they can actually carry. The distance never leaves your eyes entirely. It just learned where the harbor is.",
+    "yourNature_desc": "You range the way a long river does, far out and reliably home. Your supply of Water and what a day asks of you come out even, so your depth shows up when the moment calls for it and stays quiet otherwise. So you think several moves ahead and still enjoy small talk in the kitchen. People get you in a size they are able to carry, though it means your furthest ideas stay unspoken.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -19,8 +19,20 @@
           "face": "Current with a harbor",
           "presence": "The depth is there when the day calls for it, and the surface stays friendly when it doesn't. You range far and still come home."
         }
-      }
+      },
+      "yourNature_desc_retired_2026-11-29_cc3": "You range the way the long river ranges, far out and reliably home. Depth arrives when the day calls for it and the surface stays friendly when it doesn't, so people get you in sizes they can actually carry. The distance never leaves your eyes entirely. It just learned where the harbor is."
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "field_status": {
+    "yourNature_desc": "RULED 2026-11-29 (owner CC3 A; 庚 concentrated approved 2026-10-17, R2)"
+  },
+  "$provenance": [
+    {
+      "field": "yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: CC3 A (the R2 shape for all 30)",
+      "replaced": "see candidates.__ore.yourNature_desc_retired_2026-11-29_cc3"
+    }
+  ]
 }

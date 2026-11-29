@@ -7,91 +7,91 @@
         "id": "木_木",
         "key": "木_木",
         "canonical_name": "Wood core × Wood — the Core",
-        "value": null
+        "value": "The Oak grows in a stand of other trees, and their trunks break the wind before it reaches the crown."
       },
       {
         "id": "木_火",
         "key": "木_火",
         "canonical_name": "Wood core × Fire — the Voice",
-        "value": null
+        "value": "The Oak drops its dry branches each autumn, and they become the logs that keep a hearth burning all winter."
       },
       {
         "id": "木_土",
         "key": "木_土",
         "canonical_name": "Wood core × Earth — the Drive",
-        "value": null
+        "value": "The Oak drives its roots down through the slope, and the loose soil knits together around them and stays put."
       },
       {
         "id": "木_金",
         "key": "木_金",
         "canonical_name": "Wood core × Metal — the Duty",
-        "value": null
+        "value": "The Oak meets the pruning saw in winter, and each dead limb it loses sends next year's growth straight up."
       },
       {
         "id": "木_水",
         "key": "木_水",
         "canonical_name": "Wood core × Water — the Root",
-        "value": null
+        "value": "The Oak stands beside a slow river, and its deep roots draw the water up into every new leaf."
       },
       {
         "id": "火_木",
         "key": "火_木",
         "canonical_name": "Fire core × Wood — the Root",
-        "value": null
+        "value": "The Sun comes up over a forest, and a million leaves open to catch its light and carry it down."
       },
       {
         "id": "火_火",
         "key": "火_火",
         "canonical_name": "Fire core × Fire — the Core",
-        "value": null
+        "value": "The Sun burns through the last of the morning haze, and the whole sky fills with one clear, steady blaze."
       },
       {
         "id": "火_土",
         "key": "火_土",
         "canonical_name": "Fire core × Earth — the Voice",
-        "value": null
+        "value": "The Sun dries the wet clay of a riverbank all afternoon, and by evening the mud has set into firm ground."
       },
       {
         "id": "火_金",
         "key": "火_金",
         "canonical_name": "Fire core × Metal — the Drive",
-        "value": null
+        "value": "The Sun beats down on a tin roof at midday, and the metal grows too hot for a bare hand."
       },
       {
         "id": "火_水",
         "key": "火_水",
         "canonical_name": "Fire core × Water — the Duty",
-        "value": null
+        "value": "The Sun shines through a passing shower, and the falling drops break its white glare into a full rainbow."
       },
       {
         "id": "土_木",
         "key": "土_木",
         "canonical_name": "Earth core × Wood — the Duty",
-        "value": null
+        "value": "The Mountain wears a pine forest on its flank, and the roots pin its loose scree in place through the thaw."
       },
       {
         "id": "土_火",
         "key": "土_火",
         "canonical_name": "Earth core × Fire — the Root",
-        "value": null
+        "value": "The Mountain rises where a volcano once poured out, and each layer of cooled lava adds to its height."
       },
       {
         "id": "土_土",
         "key": "土_土",
         "canonical_name": "Earth core × Earth — the Core",
-        "value": null
+        "value": "The Mountain stands in a long range, and the peaks on either side shoulder the storms along with it."
       },
       {
         "id": "土_金",
         "key": "土_金",
         "canonical_name": "Earth core × Metal — the Voice",
-        "value": null
+        "value": "The Mountain keeps a vein of silver deep in its rock, and a miner's lamp finds it glinting in the dark."
       },
       {
         "id": "土_水",
         "key": "土_水",
         "canonical_name": "Earth core × Water — the Drive",
-        "value": null
+        "value": "The Mountain catches the snowmelt in its valleys, and every stream runs down the line its ridges set."
       },
       {
         "id": "金_木",
@@ -127,31 +127,31 @@
         "id": "水_木",
         "key": "水_木",
         "canonical_name": "Water core × Wood — the Voice",
-        "value": null
+        "value": "The Ocean feeds a kelp forest in its shallows, and the long green stalks climb through it toward the surface."
       },
       {
         "id": "水_火",
         "key": "水_火",
         "canonical_name": "Water core × Fire — the Drive",
-        "value": null
+        "value": "The Ocean meets a river of lava at the shore, and the glowing rock cracks and turns black in the surf."
       },
       {
         "id": "水_土",
         "key": "水_土",
         "canonical_name": "Water core × Earth — the Duty",
-        "value": null
+        "value": "The Ocean reaches a long line of cliffs, and the rock turns each wave back and gives the sea its edge."
       },
       {
         "id": "水_金",
         "key": "水_金",
         "canonical_name": "Water core × Metal — the Root",
-        "value": null
+        "value": "The Ocean takes in rivers that have run over bare rock, and the minerals they carry give it its salt."
       },
       {
         "id": "水_水",
         "key": "水_水",
         "canonical_name": "Water core × Water — the Core",
-        "value": null
+        "value": "The Ocean meets another current off the cape, and the two join into one broader, faster stream."
       }
     ]
   }

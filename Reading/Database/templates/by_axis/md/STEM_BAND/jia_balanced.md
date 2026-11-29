@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You grow the way the old tree grows, upward without hurry and without doubt. The reach comes when called and rests when it isn't needed, so what you start, you tend to finish. People join your climb because the pace leaves them able to. Rings get added either way. That is the part most people miss about you. |
+| `yourNature_desc` | You grow the way an old tree grows, upward without hurry. You hold about as much Wood as your days take, so the push to begin arrives when something is worth beginning. Because it rests between efforts, you finish most of what you start and still have a plan for what comes next. People keep up with your pace and stay, and the price is that faster starters get there first. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Growth on a steady trellis |
 | `retired_2026-10-17_band_card.self_card.presence` | The reach is there when you call it and quiet when you don't. Things get started, and things get finished, in that order more often than not. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You grow the way the old tree grows, upward without hurry and without doubt. The reach comes when called and rests when it isn't needed, so what you start, you tend to finish. People join your climb because the pace leaves them able to. Rings get added either way. That is the part most people miss about you. |

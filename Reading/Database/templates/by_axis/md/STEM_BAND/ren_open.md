@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You still think past the horizon everyone else stops at. Bringing it back for people takes wind you don't always have, so whole coastlines of you go unreported. The sea does not shrink between crossings, whatever the calm looks like from shore. The few who've sailed far out with you know exactly what's out there. |
+| `yourNature_desc` | You are the sea on a calm day, deep and hard to read from shore. You carry less Water than your days go through, so you still think past where others stop and lack the energy to explain it. Usually you say the short version, or you say none of it and let the idea go. A few people know how far your mind goes, and the hard part is being understood by so few. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -27,3 +27,4 @@
 | `retired_2026-10-17_band_card.revive` | Move self_card back to candidates, restore its export mapping (tools/export-reading-templates.mjs STEM_BAND block), selfCardFor and the card in JourneyStage (git history before the retirement commit). |
 | `retired_2026-10-17_band_card.self_card.face` | Current waiting on the wind |
 | `retired_2026-10-17_band_card.self_card.presence` | The water is as deep as it ever was. What varies is the crossing, not the water. No one measures an ocean by its calm days. |
+| `yourNature_desc_retired_2026-11-29_cc3` | You still think past the horizon everyone else stops at. Bringing it back for people takes wind you don't always have, so whole coastlines of you go unreported. The sea does not shrink between crossings, whatever the calm looks like from shore. The few who've sailed far out with you know exactly what's out there. |

@@ -14,7 +14,7 @@
 | **The Candle** | 丁 | *(unauthored)* |
 | **The Mountain** | 戊 | *(unauthored)* |
 | **The Field** | 己 | *(unauthored)* |
-| **The Blade** | 庚 | You are the Blade, the Metal that has already been through fire. You are kept plain and kept sharp, and you come out only for the true thing. |
+| **The Blade** | 庚 | *(unauthored)* |
 | **The Jewel** | 辛 | *(unauthored)* |
 | **The Ocean** | 壬 | *(unauthored)* |
 | **The Rain** | 癸 | *(unauthored)* |
