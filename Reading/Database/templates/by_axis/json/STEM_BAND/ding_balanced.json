@@ -9,7 +9,7 @@
     "Elementum_App/src/content/stemVariants.js (STEM_VARIANTS band keys)"
   ],
   "candidates": {
-    "yourNature_desc": "You hold the small flame the way it was meant to be held, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully.",
+    "yourNature_desc": "You hold the small flame the way it works best, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully.",
     "__ore": {
       "retired_2026-10-17_band_card": {
         "status": "HIBERNATING",
@@ -22,5 +22,18 @@
       }
     }
   },
-  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)"
+  "status_note": "yourNature v2 (BRIDGE structure: myth received → band portrait → person landing; 50–75w) + self_card core-element band mirror — band grain only; resolver falls band → STEM baseline · self_card HIBERNATING in __ore.retired_2026-10-17_band_card (owner 2026-10-17)",
+  "__ore": {
+    "retired_2026-11-29_fw3": {
+      "candidates.yourNature_desc": "You hold the small flame the way it was meant to be held, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully."
+    }
+  },
+  "$provenance": [
+    {
+      "field": "candidates.yourNature_desc",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
+      "replaced": "see __ore.retired_2026-11-29_fw3"
+    }
+  ]
 }

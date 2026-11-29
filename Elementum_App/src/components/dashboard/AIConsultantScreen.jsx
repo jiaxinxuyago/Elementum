@@ -54,7 +54,7 @@ export function buildReplies(chart, sr) {
   const arch = STEM_CARD_DATA[stem]?.identity?.archetypeName || `${el} Day Master`;
   const cat = chart?.catalyst || 'Fire';
   const replies = [
-    `Reading your chart, ${arch} doesn't usually struggle with the answer — it struggles with permission. Your ${el} nature has likely already reached a verdict here. What would change if you trusted it a day sooner than feels safe?`,
+    `Reading your chart, ${arch} doesn't usually struggle with the answer — it struggles with permission. Your ${el} nature has likely already decided here. What would change if you trusted it a day sooner than feels safe?`,
     `Your catalyst is ${cat}. When you feel stuck, it's often because you're starving that element — not because the situation is unsolvable. Where could you bring more ${cat.toLowerCase()} into this, this week?`,
     `As ${arch}, the cost you tend to underprice is the relational one — being right lands, but it can land cold. The chart isn't asking you to soften the read, only to deliver it through a warmer door.`,
     `Here's what your chart suggests: this isn't a decision problem, it's a timing one. The ${el} in you wants the clean cut now; the better move may be to let the situation finish arriving first. What are you not yet seeing?`,

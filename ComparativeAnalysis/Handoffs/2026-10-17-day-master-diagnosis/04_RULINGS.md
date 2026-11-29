@@ -437,3 +437,8 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 - **FW2 A · the rest:** batch 2 is drafted and shown before it ships. `positions.js` is the Domains session's.
 - **EF1 A:** the abstract five-energies reading (S1–S3, T Body…T Order) and `STEM.energy_faces` are retired. The 庚 draft cells are in `candidates.__ore.energy_faces_retired_2026-11-14_ef1`; the field is null for all ten stems.
 - **C1 A:** this session coordinates the content round and compiles it with the design session. Tracker: `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/TRACKER.md`.
+
+**Ruled 2026-11-29 · FW3 A, with a new instruction.** The eighteen batch 2 lines are in (verdict, meant to be, lucky; code and the four station files that hold them, old text in `__ore.retired_2026-11-29_fw3`).
+- **The owner on the wording:** "the example lines do not read humanized to me, make sure we need to do a humanized language check pass on the reading content using The pattern and MBTI language as the benchmark."
+- **Next:** a humanized-language pass on the reading content, benchmarked against The Pattern and 16Personalities. Scope and a sample go to the owner before any batch is rewritten.
+

@@ -236,7 +236,7 @@
 |---|---|
 | `Learning` | You learn like an ecosystem: slowly, laterally, everything connecting to everything. Formal courses feel like pots. Give yourself wild ground, mixed sources, and the hybrids will astonish. |
 | `Intuition` | Your intuition grows on the underside of awareness: a slow mycelium that suddenly fruits an answer. Give questions dormancy. What you cannot force overnight arrives by spring. |
-| `Solitude` | Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. Gardens are meant to be walked in. |
+| `Solitude` | Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. A garden is for walking in. |
 
 ### The Sage · 木_正印
 
@@ -322,7 +322,7 @@
 
 | Field | Value |
 |---|---|
-| `Knowledge` | Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Springs are meant to be found. |
+| `Knowledge` | Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Let people find the spring. |
 | `Shelter` | Your shelter is stillness: people pour out their storms and you hand back a level surface. That absorption has a cost curve. Drain what you take in somewhere safe. |
 | `Nurture` | The nourishing thread runs like groundwater. Where care came early, you draw on it without thinking. You refill it where it ran dry. |
 

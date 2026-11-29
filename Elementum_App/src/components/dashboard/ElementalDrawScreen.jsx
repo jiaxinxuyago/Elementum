@@ -38,7 +38,7 @@ const DECKS = {
     { q: 'Where are you holding steady when you might be holding on too long?', a: 'Stability becomes stuckness quietly. Ask whether the thing you are protecting still serves you, or only feels safe.' },
   ] },
   Metal: { name: 'Clarity & Career', questions: [
-    { q: 'What decision have you already made but not admitted yet?', a: 'Metal cuts cleanly once you stop arguing with the verdict. You know. Say it today, at least to yourself — the relief is in the naming.' },
+    { q: 'What decision have you already made but not admitted yet?', a: 'Metal cuts cleanly once you stop arguing with what you already know. You know. Say it today, at least to yourself — the relief is in the naming.' },
     { q: 'Where is your precision a gift, and where is it a wall?', a: 'The same edge that makes your work exact can keep people out. Notice where the standard is protecting quality, and where it is protecting you from being reached.' },
   ] },
   Water: { name: 'Depth & Relationships', questions: [

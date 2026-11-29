@@ -26,7 +26,7 @@
 | `adj_catalyst` | Reliable · Compounding · Loyal |
 | `adj_friction` | Clenched · Risk-averse · Unyielding |
 | `face_kw` | Steady · Accruing · Enduring |
-| `face_teaser` | Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the lucky break, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing. |
+| `face_teaser` | Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the quick win, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing. |
 | `family_brief` | your wealth & desire |
 | `family_clause` | everything you treat as worth having and keeping |
 | `family_element.appetite` | value, growth, and the things worth having |

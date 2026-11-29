@@ -27,7 +27,7 @@
       ]
     },
     "k2_domain_readings": {
-      "Knowledge": "Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Springs are meant to be found.",
+      "Knowledge": "Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Let people find the spring.",
       "Shelter": "Your shelter is stillness: people pour out their storms and you hand back a level surface. That absorption has a cost curve. Drain what you take in somewhere safe.",
       "Nurture": "The nourishing thread runs like groundwater. Where care came early, you draw on it without thinking. You refill it where it ran dry."
     },
@@ -681,6 +681,17 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP); \"1A 2A 3A, then run round 5\"",
       "finding": "R5 water:WA5-18",
       "replaced": "You soak things up rather than study them. Knowledge settles into you from whatever is nearby, and you know a thing long before you can pass a test on it. Your grasp of a subject often goes deeper than anyone guesses."
+    },
+    {
+      "field": "candidates.k2_domain_readings.Knowledge",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
+      "replaced": "see __ore.retired_2026-11-29_fw3"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_fw3": {
+      "candidates.k2_domain_readings.Knowledge": "Your knowledge is absorbed rather than studied: understanding soaked from every source you touch. You know more than your credentials admit. Let it surface. Springs are meant to be found."
+    }
+  }
 }

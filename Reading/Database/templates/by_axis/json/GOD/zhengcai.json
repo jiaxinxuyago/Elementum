@@ -39,7 +39,7 @@
       "Accruing",
       "Enduring"
     ],
-    "face_teaser": "Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the lucky break, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing.",
+    "face_teaser": "Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the quick win, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing.",
     "family_brief": "your wealth & desire",
     "family_clause": "everything you treat as worth having and keeping",
     "family_element": {
@@ -359,6 +359,17 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-DEC-1.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "candidates.face_teaser",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
+      "replaced": "see __ore.retired_2026-11-29_fw3"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_fw3": {
+      "candidates.face_teaser": "Worth, to you, is built slowly and kept. Security is something earned in steady, deliberate increments. You trust the slow ledger over the lucky break, and it makes you dependable with what matters. The only real risk is holding a thing so tightly it stops growing."
+    }
+  }
 }

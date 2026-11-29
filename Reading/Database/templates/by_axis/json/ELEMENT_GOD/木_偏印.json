@@ -29,7 +29,7 @@
     "k2_domain_readings": {
       "Learning": "You learn like an ecosystem: slowly, laterally, everything connecting to everything. Formal courses feel like pots. Give yourself wild ground, mixed sources, and the hybrids will astonish.",
       "Intuition": "Your intuition grows on the underside of awareness: a slow mycelium that suddenly fruits an answer. Give questions dormancy. What you cannot force overnight arrives by spring.",
-      "Solitude": "Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. Gardens are meant to be walked in."
+      "Solitude": "Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. A garden is for walking in."
     },
     "k2_card": {
       "face": null,
@@ -598,6 +598,17 @@
       "ruling": "Owner 2026-10-17: audit and fix until zero MAJOR; TWEAKs fixed along the way (SOP)",
       "finding": "R4 wood:W4-T14",
       "replaced": "Wood runs through your mind, your growth and your career. It is the far-apart things in your head that fit together, the next you that slips in by a side door, and the shift at work you feel before anyone says it."
+    },
+    {
+      "field": "candidates.k2_domain_readings.Solitude",
+      "date": "2026-11-29",
+      "ruling": "owner 2026-11-29: FW3 A (fate words, batch 2)",
+      "replaced": "see __ore.retired_2026-11-29_fw3"
     }
-  ]
+  ],
+  "__ore": {
+    "retired_2026-11-29_fw3": {
+      "candidates.k2_domain_readings.Solitude": "Your solitude is a greenhouse: ideas need protected warmth before weather. Take the seclusion without guilt. Just transplant finished thoughts outdoors. Gardens are meant to be walked in."
+    }
+  }
 }
