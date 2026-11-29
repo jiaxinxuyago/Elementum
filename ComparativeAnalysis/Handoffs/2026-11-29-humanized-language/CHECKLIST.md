@@ -60,7 +60,7 @@ What the "after" lines have in common: "you" does something, each sentence could
    - an opener with no subject: `^(Run|Kept|Left|Held|Late|Early|Under|With) \w+,`
    - "reads as", "is the", "becomes the" with a noun subject that is not "you"
    - the system words in test 5
-   They are a net, not a verdict. Read what they catch, and read a sample of what they miss.
+   They are a net, not a verdict. Read what they catch, and read a sample of what they miss. Known misreads (Your Almanac, 2026-11-29): a sentence that opens on a time phrase before "you" ("Week by week you…"), and imperatives ("Finish one thing…"), both of which pass on reading.
 2. **Count.** Report how many shown lines you have and how many fail, per field.
 3. **Sample first (owner's rule: test, then batch).** Rewrite about 20 lines spread across your fields and archetypes. Show the owner one phone page: before and after, codes, recommended option first.
 4. **Batch after the owner rules the sample.** Through the station, old text to `__ore` with a `$provenance` row, then the usual pipeline (twins, export check, voice audit, `npm run check`, build, coverage).

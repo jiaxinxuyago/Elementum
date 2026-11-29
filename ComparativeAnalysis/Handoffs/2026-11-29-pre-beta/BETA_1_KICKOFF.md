@@ -40,3 +40,16 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 
 ## Pending items carried into Beta 1
 [TO FILL: every open item from PM_02 and PM_04 and the tracker, one line each, with its owner and where its detail lives.]
+
+### Your Almanac (the Today tab) · detail in `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/08_OPEN_ITEMS.md`
+1. Reminders are off (owner ALM-P4 C). Turning them on needs the owner's migration 0004, the worker variable and a wrangler deploy, then the app flag (`P4_STEPS.md`), plus two choices: where the permission ask goes, and whether the reminder body uses the "Use it" line.
+2. The generic daily push line (`workers/push/index.js` `STEM_META`, 10 lines) predates the voice laws: rewrite, then a worker deploy by the owner.
+3. No sealed re-audit since 2026-11-14 (B 3.38); round two, the action lines and the humanized batch are not re-scored.
+4. The Almanac's 19 year energy lines never show (Life Chapters supplies them): retire or keep as the fallback.
+5. Void days show no favours rows, by design, unexplained on the page (design).
+6. YR-2 option B not taken: self-punish branches that repeat by branch alone stay quiet (engine question if it returns).
+7. AM6-ON changed some readers' charts (estimated 18% luck start, 3.5% month pillar); the readers affected were not listed.
+8. The humanized checklist's patterns misread "you" after a time phrase, and imperatives (43 of 384 flagged, none a real fail).
+9. The Month ribbon's "loud days" wording and the legacy `dailyGuidance.js` (AI consultant context only) were left as is.
+10. The "Use it" line has minimal styling (design).
+
