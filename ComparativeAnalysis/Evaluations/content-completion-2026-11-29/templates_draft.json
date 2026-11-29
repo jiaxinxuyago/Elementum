@@ -1,0 +1,46 @@
+{
+  "run_lines": {
+    "note": "CONDITION.run_line / run_short / run_headline. Written 2026-10-18, never ruled. Shown on the album and How am I running?",
+    "Overfueled": {"line": "Your {Core} takes in more than it spends.", "short": "Takes in more than it spends", "headline": "You run Overfueled: your {Core} takes in more than it spends."},
+    "Underfueled": {"line": "Your {Core} spends more than it takes in.", "short": "Spends more than it takes in", "headline": "You run Underfueled: your {Core} spends more than it takes in."},
+    "Balanced": {"line": "Your {Core} takes in about what it spends.", "short": "Takes in about what it spends", "headline": "You run Balanced: your {Core} takes in about what it spends."}
+  },
+  "now_line": {
+    "note": "tpl_now_line: '{fn_clause}, and {volume_clause}.' on the energy sheet. Overfueled was drafted for the golden chart; the rest is new.",
+    "fn_clause": {
+      "Overfueled": {"mind": "It adds to a core that is already full", "order": "It gives your surplus a shape and a use", "action": "It puts your surplus to work", "expression": "It drains off your surplus"},
+      "Underfueled": {"mind": "It refills a core that runs low", "order": "It asks more of a core that is already stretched", "action": "It spends strength you are short of", "expression": "It lets out energy you need to keep"},
+      "Balanced": {"mind": "It keeps your core topped up", "order": "It gives your steady strength a shape", "action": "It gives your steady strength a job", "expression": "It lets your steady strength out"}
+    },
+    "core": {
+      "Overfueled": "A full core needs outlets, and this only adds more of the same weight.",
+      "Underfueled": "A core that runs low needs backing, and this is more of your own strength.",
+      "Balanced": "Your core holds steady, and this keeps it that way."
+    },
+    "volume_clause": {"absent": "you have none of it", "thin": "you have very little of it", "present": "you have a fair share of it", "abundant": "you have plenty of it", "dominant": "you have more of it than of any other energy"}
+  },
+  "rx_ribbon": {
+    "note": "tpl_rx_ribbon. Written 2026-10-18, never ruled.",
+    "pattern": "Release {ease}. Grow {seek}.",
+    "clauses": {"balanced": "Keep all five as they are.", "start": "Start with {El}, your {Function}."}
+  },
+  "codex_tests": {
+    "note": "tpl_codex_tests on How am I running? Three cells were unwritten: season_only, root_only, season.pass_same.",
+    "score": "You score {score} of 7. {reason} {Condition} means your core {run}.",
+    "reason": {
+      "season_and_root": "Your season and your root both feed your {Core}, and they are the two heaviest tests.",
+      "neither": "Neither your season nor your root feeds your {Core}, and they are the two heaviest tests.",
+      "season_only": "Your season feeds your {Core} and your root does not. They are the two heaviest tests, and you pass one.",
+      "root_only": "Your root holds up your {Core} and your season does not. They are the two heaviest tests, and you pass one."
+    },
+    "season": {"pass": "You were born in {a} {MonthEl} month, and {MonthEl} feeds {Core}.", "pass_same": "You were born in {a} {MonthEl} month, the season of your own element.", "fail": "You were born in {a} {MonthEl} month, and {MonthEl} spends {Core}."},
+    "root": {"pass": "{Core} sits in the lower half of your chart and holds you up.", "fail": "No {Core} sits in the lower half of your chart to hold you up."},
+    "allies": {"pass": "{N} of your three other signs back {Core}.", "fail": "{N} of your three other signs backs {Core}. It takes two."}
+  },
+  "retire": {
+    "STEM.who": "The first reading's old card 1 (庚 draft, nine unwritten). The ladder replaced it; no screen reads it.",
+    "tpl_presence_frames": "No screen reads it; the dominance bar and the ladder's 'in you' rows replaced it.",
+    "tpl_pattern_conclusion": "Planned in the register, never written, never read.",
+    "REA_16 PLANNED rows": "dm_mechanism, self_card presence, the K2 energy-card face and 50 register bodies: planned, never written, never read."
+  }
+}

@@ -225,6 +225,22 @@ export function TypeCircle({ g, onOpen }) {
 const pillOf = (row, it) => (row.pole === 'friction' ? { cls: 'fric', icon: 'ar-down', t: `Release${it ? ' it' : ''}` }
   : row.pole === 'catalyst' ? { cls: 'cat', icon: 'ar-up', t: `Grow${it ? ' it' : ''}` } : { cls: 'cond', icon: 'ic-balanced', t: 'Keep' });
 
+// THE ENERGY PAGE on the ladder's five rungs (owner 2026-11-29, row 6 of the remaining content): the same ruled
+// rows as the Day Master page's energy card (nature, function, in you, you might notice, try this), under the cover.
+export function EnergyRungs({ stem, coreEl, row, Use }) {
+  if (!row) return null;
+  const sl = STEM_LADDER[stem] || {};
+  return (
+    <div className="cardstock dmp-sec dmp-ladder ej-rungs">
+      <span className="dmp-fd dmp-r1"><LdLead text={row.isCore ? sl.self_nature : LADDER.nature_pair[coreEl]?.[row.name]} /></span>
+      <span className="dmp-fd"><LdLead text={LADDER.function_plain[row.fn]} /></span>
+      <span className="dmp-fd"><span className="dmp-flab">In you</span>{ldRow(stem, 'in_you', row.fn, row.volume)}</span>
+      <span className="dmp-fd"><span className="dmp-flab">You might notice</span>{ldCap(ldRow(stem, 'notice', row.fn, LADDER_NOTICE_BAND[row.volume]))}</span>
+      <span className="dmp-fd dmp-try"><Pill row={row} it Use={Use} />{ladderTry(row.fn, row.pole, row.volume)}</span>
+    </div>
+  );
+}
+
 export function Pill({ row, it, Use }) {
   const p = pillOf(row, it);
   return <span className={`role-pill ${p.cls}`}><Use id={p.icon} />{p.t}</span>;

@@ -494,3 +494,5 @@ button.ty-cc{ cursor:pointer; }
 .jny .dmp-ink.edge{ align-self:stretch; width:calc(100% + 30px); max-width:none; margin:-6px -15px -14px; aspect-ratio:2 / 1; object-position:center 62%; border-radius:0 0 16px 16px;
   -webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 38%); mask-image:linear-gradient(to bottom,transparent 0%,#000 38%); }
 .jny .share-card .sn-inscr .sn-tai{ display:inline-block; margin:0 0 5px; vertical-align:middle; }
+.jny .ej-rungs{ margin-top:12px; display:flex; flex-direction:column; }
+.jny .ej-rungs .dmp-fd:first-child{ margin-top:0; }

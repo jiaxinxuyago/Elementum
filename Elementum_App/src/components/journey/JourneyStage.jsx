@@ -63,7 +63,7 @@ function MetricBars({ m }) {
 import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
-import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage } from './MergedViews.jsx';
+import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs } from './MergedViews.jsx';
 import { dmStage, energyHero, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
 import { LADDER, STEM_LADDER } from '../../content/ladder.js';
@@ -1020,6 +1020,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         boxes and the cards (EnergyJourney.jsx). The previous cards sit
                         under the switch. */}
                     <NameRung s={elScreen} r={m.byEl[elScreen.el]} towers={towers} art={heroPage.src} artTodo={heroPage.painted ? null : energyHero(elScreen.el, dmStem)} Use={Use} InkDot={InkDot} />
+                    {/* the five rungs under the cover: dev site until the owner has seen it */}
+                    {IS_DEV_TOOLS && merged ? <EnergyRungs stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
                     <EnergyLadder s={elScreen} m={m} condition={m.condition} dm={dm} art={heroPage.src} Use={Use} InkDot={InkDot} DOM={DOM} MetricBars={MetricBars}
                       onFunction={() => openSec('fn')} onDomains={() => openSec('dom')} onEnergy={(el) => goElement(el)}
                       onDomain={(d) => openDomain(d, 'element')}

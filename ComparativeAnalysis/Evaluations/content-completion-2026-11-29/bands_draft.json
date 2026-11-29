@@ -1,0 +1,205 @@
+{
+  "jia_concentrated": {
+    "stem": "甲",
+    "name": "The Oak",
+    "band": "concentrated",
+    "current": "You are the seed that argued with the ground and never stopped arguing. Every day wants to be bigger than the last one, and the present rarely gets a full visit from you. What you build outgrows you, then waits for a finishing that has already moved on. The next summit was visible from halfway up this one. It always is.",
+    "draft": "You are the tree that keeps adding height and has not stopped to thicken its trunk. You hold more Wood than any day spends, and the surplus turns into the urge to start something new. Because the push keeps running, you are planning the next project while this one still sits half built. You get more off the ground than most people attempt, and you pay for it in a trail of unfinished work."
+  },
+  "jia_balanced": {
+    "stem": "甲",
+    "name": "The Oak",
+    "band": "balanced",
+    "current": "You grow the way the old tree grows, upward without hurry and without doubt. The reach comes when called and rests when it isn't needed, so what you start, you tend to finish. People join your climb because the pace leaves them able to. Rings get added either way. That is the part most people miss about you.",
+    "draft": "You grow the way an old tree grows, upward without hurry. You hold about as much Wood as your days ask for, so the push to begin arrives when something is worth beginning. Because it rests between efforts, you finish most of what you start and still have a plan for what comes next. People join you because your pace is one they keep up with, and the price is that faster starters get there first."
+  },
+  "jia_open": {
+    "stem": "甲",
+    "name": "The Oak",
+    "band": "open",
+    "current": "You hold the tall tree's patience more than its hunger. The push comes in seasons now, and between them the vision just sits in you, waiting for weather. When the growing starts it runs slower than you'd like and truer than you expect. Spring has never once missed a year. Yours simply keeps its own calendar.",
+    "draft": "You are the tall tree waiting on its own spring. You hold less Wood than your days ask of you, so the push to begin comes in bursts with long quiet weeks between them. Because of that, you carry a clear plan for months before you make the first move, and you feel behind while you wait. What you do start grows slowly and holds up well, and you pay for it in restless stretches of doubt."
+  },
+  "yi_concentrated": {
+    "stem": "乙",
+    "name": "The Vine",
+    "band": "concentrated",
+    "current": "You are the vine at full reach, solving walls it hasn't met yet. Every obstacle is already half routed around by the time others name it, and almost no one sees the work. They see luck, or ease. You know the real distance traveled. The stones you've moved would tell it straight, and they aren't talking.",
+    "draft": "You are the vine at full reach, working around walls it has not met yet. You hold more Wood than any day spends, and the surplus turns into constant rerouting. Because it keeps running, you have a second and third way through before anyone else has named the problem. You get where you are going almost every time, and you pay for it in effort that people mistake for ease."
+  },
+  "yi_balanced": {
+    "stem": "乙",
+    "name": "The Vine",
+    "band": "balanced",
+    "current": "You climb the way the wisteria climbs, bending all day without forgetting where it was going. You adapt where the wall is real and hold your line where it isn't, and the mix lands right more often than not. The route stays negotiable. The destination stopped being negotiable years ago, and that quiet fact is your spine.",
+    "draft": "You climb the way wisteria climbs, bending all day and still heading for the same spot. You hold about as much Wood as a day uses, so you bend when the obstacle is real and hold your line when it is only someone's preference. Because of that, you change your plans often and your goal rarely. People find you easy to work with, and the cost is that few of them know how fixed your aim is."
+  },
+  "yi_open": {
+    "stem": "乙",
+    "name": "The Vine",
+    "band": "open",
+    "current": "You keep the vine's gift of finding windows, even in seasons when you knock on fewer doors. The winding costs more in this season, so you pick your walls with care. Nothing about that is retreat. A climber who chooses the wall is simply done wasting green on stone that won't hold it.",
+    "draft": "You are the vine that picks its wall before it climbs. You hold less Wood than your days ask for, so each detour costs you more than it costs other people. Because of that, you say no to most openings and put your whole week into the one or two that will hold. You waste very little effort this way, and you pay for it in chances you watched go by."
+  },
+  "bing_concentrated": {
+    "stem": "丙",
+    "name": "The Sun",
+    "band": "concentrated",
+    "current": "You are the light the village plans its day around. Warmth leaves you the way heat leaves the sun, constantly, without a meter, whether or not anyone asked. People bloom in it and forget it costs. You refill in private, if at all, and the sky you hold up would genuinely surprise the people living under it.",
+    "draft": "You are the sun the whole village plans its day around. You hold more Fire than any day spends, and the surplus goes out as warmth to whoever is near, asked for or not. Because it keeps pouring, you are the one who lifts the mood, pulls in the person at the edge, and goes home empty. People bloom around you, and you pay for it by being the last person anyone checks on."
+  },
+  "bing_balanced": {
+    "stem": "丙",
+    "name": "The Sun",
+    "band": "balanced",
+    "current": "You shine the way the sky's fire was meant to work, generously and with a night to every day. The warmth goes out real and comes home rested. People trust your light because it doesn't perform, and the mornings you keep for yourself are exactly what makes the afternoons believable.",
+    "draft": "You shine the way the sun does, with a night after each day. You hold about as much Fire as your days call for, so your warmth goes out freely and comes back rested. Because of that, you light up the dinner on Friday and keep Saturday morning for yourself without guilt. People trust your warmth because it is not a performance, and the cost is that some of them want more of you than you hand out."
+  },
+  "bing_open": {
+    "stem": "丙",
+    "name": "The Sun",
+    "band": "open",
+    "current": "You carry the great light on a closer setting now. The broadcast that once reached every stranger has narrowed to the faces at your table, and they get sunlight with nothing watered down. The ones who know you never doubt the fire. They just know where it chooses to land now.",
+    "draft": "You are the sun on a closer setting, lighting one table instead of the whole street. You hold less Fire than your days ask for, so you save your warmth for the few people who matter most. Because of that, you are quiet in a crowd and fully lit with the faces you love. Those few get you undiluted, and you pay for it when strangers read you as cool or far away."
+  },
+  "ding_concentrated": {
+    "stem": "丁",
+    "name": "The Candle",
+    "band": "concentrated",
+    "current": "You are the candle burning with a bonfire's ambition, one thing at a time, all of it. Whatever holds your focus holds everything you have, and the rest of the world politely stops existing. The ones inside your light call it unforgettable. The ones just outside it could file a different report. The flame does not do halves. Neither do you.",
+    "draft": "You are a candle burning with a bonfire's ambition. You hold more Fire than any day spends, and the surplus pours into the one thing that has your attention. Because it does not split, you give a person or a project your whole week and forget to answer the rest of your messages. The ones inside your focus feel deeply seen, and you pay for it with the people left waiting just outside it."
+  },
+  "ding_balanced": {
+    "stem": "丁",
+    "name": "The Candle",
+    "band": "balanced",
+    "current": "You hold the small flame the way it works best, steady, trimmed, and pointed at what deserves it. Full attention lands where it's needed and lifts when it's done. What you light stays lit without you standing guard all night. One face, one page, one task at a time, and each one fully.",
+    "draft": "You are a small flame kept trimmed and pointed at what deserves it. You hold about as much Fire as your days need, so your full attention lands on one thing and lifts when the job is done. Because of that, you give each person and each task a proper turn, and you sleep without checking on them. What you care for stays cared for, and the cost is that you take on fewer things than you are asked to."
+  },
+  "ding_open": {
+    "stem": "丁",
+    "name": "The Candle",
+    "band": "open",
+    "current": "You guard a smaller flame these days, cupped against wind, and you've learned what the guarding is worth. It lights less at once. What it lights, it lights completely, down to the grain of the wood. Most people never think to look for a fire this size. The few who sit close never quite recover from the warmth.",
+    "draft": "You are a small flame cupped against the wind. You hold less Fire than your days ask for, so you guard your attention and spend it on very few things. Because of that, you remember what one friend said months ago and let whole group chats pass unread. The few who sit close get warmth they do not forget, and you pay for it in how many people have no idea you care."
+  },
+  "wu_concentrated": {
+    "stem": "戊",
+    "name": "The Mountain",
+    "band": "concentrated",
+    "current": "You are the mountain the old maps warn rivers about. Everything heavy finds you, the way water finds low ground, and you take it on without ever posting a limit. Nothing moves you visibly. The people leaning hardest stopped asking how you're doing, mostly because you've never once answered. The snow on your shoulders has years in it. You call the arrangement fair.",
+    "draft": "You are the mountain that every heavy thing ends up resting on. You hold more Earth than any day spends, and the surplus turns into taking on whatever needs carrying. Because you do not post a limit, people hand you their problems and their plans, and you say you are fine when they ask. You are the steadiest person they know, and you pay for it in a load you have told no one about."
+  },
+  "wu_balanced": {
+    "stem": "戊",
+    "name": "The Mountain",
+    "band": "balanced",
+    "current": "You stand the way high ground stands, solid where it matters and breathing everywhere else. What's yours to carry gets carried. What isn't gets a place to rest and a fair farewell. Things still reach you, weather still writes on you, and none of it knocks you over. Steadiness that admits the wind is the kind that lasts.",
+    "draft": "You stand the way high ground stands, solid where it counts and open to the weather. You hold about as much Earth as a day asks for, so you carry what is yours and hand back what is not. Because of that, you stay calm in a bad week and still tell a friend when something has hit you. People lean on you without wearing you down, and the cost is that you disappoint the ones who wanted you to carry it all."
+  },
+  "wu_open": {
+    "stem": "戊",
+    "name": "The Mountain",
+    "band": "open",
+    "current": "You hold the mountain's post in a lean season. Most days the old solidity fits like it always did. Some days it's a costume that stands up on its own, and only you can tell the difference. The ground holds because you decide it holds, one morning at a time. Nobody sees the deciding. That part was always the summit.",
+    "draft": "You are the mountain holding its post through a lean season. You hold less Earth than your days ask for, so being the steady one takes a fresh decision each morning. Because of that, you look as solid as ever on most days and feel like you are acting the part on some. People still find their footing on you, and you pay for it in an effort that no one sees you making."
+  },
+  "ji_concentrated": {
+    "stem": "己",
+    "name": "The Field",
+    "band": "concentrated",
+    "current": "You are the field that never closes for the season. Whatever lands near you gets grown, invited or not, and the ledger with everyone you feed runs quietly lopsided. It's the kind of generosity that looks bottomless right up to the season it isn't. Even good ground needs to lie fallow. Yours is the last to hear it.",
+    "draft": "You are the field that stays open through every season. You hold more Earth than any day spends, and the surplus turns into looking after whoever lands near you. Because it does not pause, you spot what a friend needs before they ask, and you put your own needs at the bottom of the list. People grow around you, and you pay for it in tiredness that shows up late and all at once."
+  },
+  "ji_balanced": {
+    "stem": "己",
+    "name": "The Field",
+    "band": "balanced",
+    "current": "You work the way the family plot works, open ground with a fence where it counts. Real care goes out and real ground stays yours, so the people around you get the better harvest without bankrupting the farm. Things grow near you at their own pace. Yours grow too, in the row you finally learned to keep.",
+    "draft": "You work like a family plot, open ground with a fence where it counts. You hold about as much Earth as your days use, so you give real care and keep a piece of the week for yourself. Because of that, you help a friend move on Saturday and say no to the second favour on Sunday. The people near you do well and so do you, and the cost is the small guilt of each no."
+  },
+  "ji_open": {
+    "stem": "己",
+    "name": "The Field",
+    "band": "open",
+    "current": "You tend a smaller field now and tend it to the root. The giving that once went everywhere is better aimed, and what you still take on actually gets your whole season. A resting field is not an empty one. Everything you've ever grown is still out there, walking around, proving the ground was good.",
+    "draft": "You are a smaller field, tended right down to the root. You hold less Earth than your days ask for, so you take on fewer people and fewer favours than you used to. Because of that, the one friend or project you say yes to gets your whole attention for as long as it takes. What you look after does well, and you pay for it in the worry that you are giving too little."
+  },
+  "geng_balanced": {
+    "stem": "庚",
+    "name": "The Blade",
+    "band": "balanced",
+    "current": "You carry that same blade, and you carry it sheathed. The true thing gets said when it needs saying and held when it doesn't, and knowing the difference is half your worth. People trust your judgment because they've watched you choose not to cut. An edge that picks its moments stays believed, and stays welcome at the table.",
+    "draft": "You carry the sword in its sheath and draw it on purpose. You hold about as much Metal as a day calls for, so the true thing gets said when it helps and held when it does not. Because of that, you spot the flaw in the plan on Monday and wait until Wednesday to raise it. People trust your judgment because they have seen you hold back, and the cost is the honest remark you swallow now and then."
+  },
+  "geng_open": {
+    "stem": "庚",
+    "name": "The Blade",
+    "band": "open",
+    "current": "You keep that edge, under cloth and out of view. Seeing through things is instant for you. Saying so out loud is the part that comes and goes, and some truths wait in you for days before they speak. When they finally do, people listen hard. The blade that waited was never dull. It was choosing.",
+    "draft": "You keep the sword wrapped in cloth and out of view. You hold less Metal than your days ask for, so you see the flaw at once and take days to say so. Because of that, you leave the meeting quiet and replay the true thing on the way home. When you do speak, people listen closely, and you pay for it in the truths that arrive after the decision was made."
+  },
+  "xin_concentrated": {
+    "stem": "辛",
+    "name": "The Jewel",
+    "band": "concentrated",
+    "current": "You are the gem still under the wheel, and the hand that holds it, and the eye that isn't satisfied. The standard grades everything all day, itself included. Releasing is the hard part. You still see the flaw after the work is ready to leave. The polish never really stops. It just changes what it's working on when the desk finally clears.",
+    "draft": "You are the gem still under the wheel, and the hand that keeps polishing it. You hold more Metal than any day spends, and the surplus turns into a standard that grades all you touch, yourself included. Because it does not switch off, you go back to fix the detail after the work was ready to send. What you finish is the best in the building, and you pay for it in how hard it is to call a thing done."
+  },
+  "xin_balanced": {
+    "stem": "辛",
+    "name": "The Jewel",
+    "band": "balanced",
+    "current": "You hold the jeweler's eye without living under it. Quality gets your full attention where quality matters, and the merely fine gets to stay fine. Done exists again in your workshop, and what leaves it on time still shines years past anyone's expecting. That balance took you longer to cut than any stone. It shows.",
+    "draft": "You have the jeweler's eye without having to live under it. You hold about as much Metal as your days need, so your full care goes to the work that matters and the rest is allowed to be fine. Because of that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and the cost is the small flaw you saw and chose to leave."
+  },
+  "xin_open": {
+    "stem": "辛",
+    "name": "The Jewel",
+    "band": "open",
+    "current": "You keep the cutting eye. What softened is the belief that anyone is waiting to see the work shine, so some of your best sits in drawers, catching light for no one. The eye never dulled. The hands just ration it now, and what they still finish holds more care per inch than the busy years ever managed.",
+    "draft": "You are the cut stone kept in a drawer, still catching the light. You hold less Metal than your days ask for, so your eye stays sharp while your belief that people want to see the work runs thin. Because of that, you finish fewer things and show even fewer of them. What you do complete holds more care than most people give a year of work, and you pay for it in good work that stays unseen."
+  },
+  "ren_concentrated": {
+    "stem": "壬",
+    "name": "The Ocean",
+    "band": "concentrated",
+    "current": "You are the water past the harbor mouth, the part that keeps its own maps. More moves through your head in a day than ever reaches the surface, and nobody on shore would guess how much. Conversations feel like ports you visit briefly. The real cargo stays offshore, waiting for water deep enough to bring it in.",
+    "draft": "You are the water past the harbor mouth, the part that keeps its own maps. You hold more Water than any day spends, and the surplus turns into thinking that runs far ahead of the talk. Because it keeps moving, you have worked out where a conversation is going and lost interest before the others arrive. Your mind covers huge distances, and you pay for it in how little of you reaches the people on shore."
+  },
+  "ren_balanced": {
+    "stem": "壬",
+    "name": "The Ocean",
+    "band": "balanced",
+    "current": "You range the way the long river ranges, far out and reliably home. Depth arrives when the day calls for it and the surface stays friendly when it doesn't, so people get you in sizes they can actually carry. The distance never leaves your eyes entirely. It just learned where the harbor is.",
+    "draft": "You range the way a long river does, far out and reliably home. You hold about as much Water as a day asks of you, so your depth shows up when the moment calls for it and stays quiet otherwise. Because of that, you think several moves ahead and still enjoy small talk in the kitchen. People get you in a size they are able to carry, and the cost is that your furthest ideas stay unspoken."
+  },
+  "ren_open": {
+    "stem": "壬",
+    "name": "The Ocean",
+    "band": "open",
+    "current": "You still think past the horizon everyone else stops at. Bringing it back for people takes wind you don't always have, so whole coastlines of you go unreported. The sea does not shrink between crossings, whatever the calm looks like from shore. The few who've sailed far out with you know exactly what's out there.",
+    "draft": "You are the sea on a calm day, deep and hard to read from shore. You hold less Water than your days ask for, so you still think past where others stop and lack the energy to explain it. Because of that, you say the short version, or you say none of it and let the idea go. A few people know how far your mind goes, and you pay for it in being understood by so few."
+  },
+  "gui_concentrated": {
+    "stem": "癸",
+    "name": "The Rain",
+    "band": "concentrated",
+    "current": "You are the night rain that never quite finds a roof. Everything reaches you at full strength, yours and everyone else's, all day, and the sorting of whose feeling is whose never fully clocks out. Most of what soaks in grows something. Some of it was never yours to hold. Telling the difference is the quiet work of your life.",
+    "draft": "You are the night rain that has not found a roof. You hold more Water than any day spends, and the surplus turns into feeling whatever the people around you feel. Because it does not shut off, you come home from a normal day carrying a colleague's bad mood as if it were yours. You read people better than they read themselves, and you pay for it in hours spent sorting whose feeling is whose."
+  },
+  "gui_balanced": {
+    "stem": "癸",
+    "name": "The Rain",
+    "band": "balanced",
+    "current": "You fall the way rain falls in its right season, everywhere it's needed and nowhere it isn't. What lands on you soaks in or drains off in roughly the right amounts, and what you give returns often enough to keep the ground honest. The softness is doing real work. Nothing about a gentle rain is weak.",
+    "draft": "You fall like rain in its right season, soaking in where it is needed. You hold about as much Water as your days require, so you take in what a friend feels and let most of it drain off by evening. Because of that, you know someone is upset from one text and still sleep well after the call. Your gentleness does real work for people, and the cost is that they forget it takes effort."
+  },
+  "gui_open": {
+    "stem": "癸",
+    "name": "The Rain",
+    "band": "open",
+    "current": "You gather like low clouds now, and release with care. The feeling still arrives ahead of everyone's words. Trusting it is the newer work, and some days you'd rather hold the evidence first. The signal was never broken. By morning, the things your quiet rain has touched keep turning out to have grown.",
+    "draft": "You gather like low cloud and let the rain go with care. You hold less Water than your days ask for, so the feeling still reaches you first and trusting it comes slowly. Because of that, you sense a friend is off and wait for proof before you ask. You are rarely wrong about people and rarely pushy, and you pay for it in the times you spoke up a week late."
+  }
+}
