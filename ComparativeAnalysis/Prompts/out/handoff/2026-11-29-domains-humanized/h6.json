@@ -1,0 +1,149 @@
+{
+ "note": "H6, the rest of Domains and the Blueprint (owner H6 option A, recommended on the sample page): of 103 flagged lines, these 16 truly fail on a second read under the decoding-page rule. The other 87 pass: bond and guest mean a relationship and a visitor there, the Blueprint labels decode its chart words, and 1 line (GOD zhengguan · chapter_decade.helping.now) is not shown anywhere. The full Domains + Blueprint corpus with these 16 passes the rulings gate (1,030 units, 2026-11-29).",
+ "lines": [
+  {
+   "key": "POSITION pianyin_day_branch · domain_climb.Love.ahead",
+   "after": "From your mid-thirties you build a love that counts your private hours as part of it, not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
+   "why": "test 1 and 2: the bond was the subject, and \"takes your private hours as part of love\" is not something a friend says",
+   "file": "POSITION/pianyin_day_branch.json",
+   "path": "domain_climb.Love.ahead",
+   "before": "The bond you make from your mid-thirties takes your private hours as part of love and not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengcai_day_branch · domain_climb.Love.ahead",
+   "after": "From your mid-thirties you make love the steadiest part of your life, a partnership built on joint accounts and savings set aside for you both. You keep your warmest years by giving romance its place beside the upkeep.",
+   "why": "test 1: love and the seasons were the subjects, the reader of neither sentence",
+   "file": "POSITION/zhengcai_day_branch.json",
+   "path": "domain_climb.Love.ahead",
+   "before": "From thirty-five on, love becomes the steadiest thing in your life, a partnership built on joint accounts and savings set aside for both of you. Your warmest seasons in these years are the ones where romance keeps its place beside the upkeep.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Family.lived",
+   "after": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+   "why": "test 5: \"structure\" is the Blueprint's chart term",
+   "file": "POSITION/zhengguan_day_branch.json",
+   "path": "domain_climb.Family.lived",
+   "before": "Your family life has been built on structure, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Family.lived_past",
+   "after": "In your late thirties and forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_day_branch.json",
+   "path": "domain_climb.Family.lived_past",
+   "before": "In your late thirties and forties your family life ran on structure, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_hour_stem · domain_climb.Career.recognition",
+   "after": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect order and clear rules, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_hour_stem.json",
+   "path": "domain_climb.Career.recognition",
+   "before": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect structure, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Career.headline",
+   "after": "Your career grows steadily inside an organisation.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_month_branch.json",
+   "path": "domain_climb.Career.headline",
+   "before": "Your career grows steadily inside a structure.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.headline",
+   "after": "You grow by moving from one framework to the next.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_month_branch.json",
+   "path": "domain_climb.Growth.headline",
+   "before": "You grow by moving from one structure to the next.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.recognition",
+   "after": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_month_branch.json",
+   "path": "domain_climb.Growth.recognition",
+   "before": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving one structure for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.lived",
+   "after": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_month_branch.json",
+   "path": "domain_climb.Growth.lived",
+   "before": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_month_branch · domain_climb.Growth.lived_past",
+   "after": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_month_branch.json",
+   "path": "domain_climb.Growth.lived_past",
+   "before": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "POSITION zhengguan_year_branch · domain_climb.Growth.headline",
+   "after": "You grow best where the rules are clear.",
+   "why": "test 5: \"structure\"",
+   "file": "POSITION/zhengguan_year_branch.json",
+   "path": "domain_climb.Growth.headline",
+   "before": "You grow best inside a clear structure.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "GOD zhengguan · decade_lines.Career.helping.ahead",
+   "after": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+   "why": "test 1 and 5: \"your work gains structure\"",
+   "file": "GOD/zhengguan.json",
+   "path": "decade_lines.Career.helping.ahead",
+   "before": "Your work gains structure, a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Family.day",
+   "after": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the habits of your earlier years into each new decade.",
+   "why": "test 5: \"your earlier gates\"",
+   "file": "TEMPLATED/tpl_domains.json",
+   "path": "domain_gaps.Family.day",
+   "before": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "GOD zhengguan · missing",
+   "after": "You look to others to learn what the rules are. You take your routine from a boss or a contract, and you work best once someone else has fixed the terms.",
+   "why": "test 5 on the decoding page: \"structure\" in its everyday sense, where the page uses it for the chart's structure",
+   "file": "TEMPLATED/tpl_depth.json",
+   "path": "units.GOD zhengguan · missing",
+   "before": "You look to others to learn what the rules are. You borrow structure from a boss or a contract, and you work best once someone else has fixed the terms.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "GOD zhengguan · missing.open",
+   "after": "No Magistrate appears in the gates that can be read without your birth time, and the Hour Gate is the one place it could still be. For the moment you take your rules from the job and settle once someone else sets the terms.",
+   "why": "test 5 on the decoding page: \"structure\" in its everyday sense",
+   "file": "TEMPLATED/tpl_depth.json",
+   "path": "units.GOD zhengguan · missing.open",
+   "before": "No Magistrate appears in the gates that can be read without your birth time, and the Hour Gate is the one place it could still be. For the moment you take structure from the job and settle once someone else sets the terms.",
+   "in_positions_js": 0
+  },
+  {
+   "key": "TEMPLATED tpl_depth · bond.clash.year_month",
+   "after": "You choose work that breaks with what your family expected and make your own way in a trade they did not pick for you.",
+   "why": "R16 (owner A, 2026-11-14): the bond family had six closes on \", and you\" where five is the cap; this one also said \"nobody\"",
+   "file": "TEMPLATED/tpl_depth.json",
+   "path": "units.TEMPLATED tpl_depth · bond.clash.year_month",
+   "before": "Your choice of work breaks with what your family expected, and you make your own way in a trade nobody at home chose.",
+   "in_positions_js": 0
+  }
+ ]
+}

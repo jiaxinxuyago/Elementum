@@ -37,7 +37,20 @@ for (const [key, l] of Object.entries(WL)) {
   n++;
   if (pm) { if (js.split(old).length !== 2) throw new Error(`${key}: positions.js holds the old text ${js.split(old).length - 1} times`); js = js.replace(old, () => now); jsn++; }
 }
-console.log(`${n} station fields in ${Object.keys(files).length} files; ${jsn} positions.js fields${dry ? ' (dry run, nothing written)' : ''}.`);
+// H6: the 16 lines of the rest of Domains and the Blueprint that truly fail on a second read (h6.json; gated with the
+// rulings gate over the whole Domains + Blueprint corpus). Station only: none of them is transcribed in positions.js.
+const H6_RULING = 'owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read';
+let h6n = 0;
+for (const l of JSON.parse(fs.readFileSync(HERE + 'h6.json', 'utf8')).lines) {
+  const c = load(l.file).candidates; let holder = c, last;
+  if (l.path.startsWith('units.')) { holder = c.units; last = l.path.slice(6); }
+  else { const ks = l.path.split('.'); for (const k of ks.slice(0, -1)) holder = holder[k]; last = ks.at(-1); }
+  if (holder[last] !== l.before) throw new Error(`${l.key}: the station changed since h6.json was cut`);
+  holder[last] = l.after; ((c.__ore ??= {})[ORE] ??= {})[l.path] = l.before;
+  (load(l.file).$provenance ??= []).push({ field: l.path, adopted_from: 'ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json', date: '2026-11-29', ruling: `${H6_RULING} (${l.why})` });
+  h6n++;
+}
+console.log(`${n} batch fields and ${h6n} H6 fields in ${Object.keys(files).length} station files; ${jsn} positions.js fields${dry ? ' (dry run, nothing written)' : ''}.`);
 if (!dry) {
   for (const [rel, st] of Object.entries(files)) fs.writeFileSync(ST + rel, JSON.stringify(st, null, 2) + '\n');
   fs.writeFileSync(JS, js);

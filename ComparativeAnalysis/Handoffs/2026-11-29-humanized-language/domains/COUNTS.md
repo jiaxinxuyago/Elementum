@@ -34,3 +34,24 @@ Proposal: on the Blueprint, test 5 passes a system word that the same sentence e
 ## Next (owner's order: content first)
 
 Step 3, a sample of about 20 rewrites on one phone page, comes after the open content rulings DOM-P2 and DOM-FW2 land (https://claude.ai/artifact/5kAWzAfDZrZhGhMmwNQJta). The seven DOM-FW2 "luck" lines sit in `turn_catalyst` and `teaser`, which this pass rewrites in full, so they will be read again in the batch.
+
+## Since then (2026-11-29)
+
+- **Step 3 done:** DOM-P2 and DOM-FW2 were ruled A and landed (5c96e97). The sample page went to the coordinator as DOM-H1–H6 and DOM-L1–L19: https://claude.ai/artifact/MwfijzHzjXUTDqHypTuU55. In version 2, line L14 no longer says "luck".
+- **The batch is prepared and waits on the owner's ruling:** `ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/`, commit 13572a2 and after.
+  - Worklists: 624 lines on 12 worklists.
+  - The batch gate.
+  - The writers' brief.
+  - `land.mjs`.
+- **H6 re-read: 16 of the 103 lines truly fail.** They are in `h6.json`, and the landing script lands them with the batch.
+  - **Domains (13 lines).**
+    - 10 use "structure" (and 1 uses "gates") as a system word in an everyday sentence.
+    - 2 Love ahead beats do not have the reader as subject.
+  - **Blueprint (2 lines).** The Magistrate's missing lines use "structure" in its everyday sense on the page where it names the chart's structure.
+  - **The Blueprint bond line `bond.clash.year_month`.** It brings the bond family back under the R16 cap of five ", and you" closes.
+  - **The other 87 pass.**
+    - "Bond" and "guest" mean a relationship and a visitor.
+    - The Blueprint's labels decode its chart words (for example "first need · 壬, the Rival · inside a branch, not on show").
+    - One line is not shown anywhere.
+  - **Gate check:** with the 16 drafts, the whole Domains and Blueprint corpus passes the rulings gate (1,030 units, nothing outstanding).
+- **Count correction.** The scan counted 14 depth units that no screen reads: `GOD … · chapter_decade.*` ×7 and `GOD … · year_line.*` ×7. The Blueprint's real shown count is 415, not 429.
