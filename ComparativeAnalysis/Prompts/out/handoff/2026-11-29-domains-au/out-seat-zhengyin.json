@@ -1,0 +1,280 @@
+{
+ "units": [
+  {
+   "key": "POSITION zhengyin_day_branch · teaser",
+   "text": "You thrive when someone cares for you up close and you trust it. You find shelter with a steady partner, and you rest more deeply for it."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · reading",
+   "text": "You want a home that feels safe before it feels exciting. Because being cared for close up steadies you, you do your best everywhere else when home is calm. That comfort has a cost, because you stay in a safe arrangement long after it stops asking anything of you. From your mid-thirties you start returning the care you are given, and you learn to look after whoever looks after you."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · relations",
+   "text": "The partner who suits you is a steady nurturer, someone who cares by being reliable and calms you the moment they walk in. You come to lean on them heavily. You notice how much they carry for you on the days they are too tired to carry it."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · turn_catalyst",
+   "text": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let someone close to you take over."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · turn_friction",
+   "text": "When care at home grows too thick, you feel managed instead of loved. Ask kindly for some breathing space, because even a shelter needs windows."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · shadow_line",
+   "text": "When being cared for gets too comfortable, you stop carrying your share, treat the love you are given as a service and assume it will keep coming."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · health_line",
+   "text": "Your body runs on home cooking and familiar routines. You get your energy back fastest under your own roof, with someone close making the tea."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Love",
+   "text": "In love you choose the one who nurtures you over the one who dazzles you, and you know you are loved when someone looks after you in small practical ways. The hard part for you is taking that care without second-guessing it, and learning that is the whole lesson."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Family",
+   "text": "You run your household on everyday kindness, with gentleness as the house rule rather than a special occasion. In time your home becomes the place where the whole family comes to recover, and you recover there first. You protect its softness more fiercely than anyone guesses, because a gentle house gives you a real edge in a hard world."
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_readings.Health",
+   "text": "Your health follows the mood of your home. You sleep better and wake with more energy after a peaceful dinner, and a week of quarrels shows up in your body just as fast. For you, keeping the peace at home is part of looking after yourself, and it does more for your sleep than any new routine."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · teaser",
+   "text": "In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · reading",
+   "text": "Accepting help feels strange to you, because for most of your life you have done the looking after. In later life help reaches you anyway from the people after you, and you learn to take it a little at a time. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · relations",
+   "text": "Later on you are looked after by the younger ones in your family, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories, and the staying matters more to you than the soup."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · turn_catalyst",
+   "text": "When you refuse help, you leave years of goodwill sitting unused. Accept the next three offers outright, because you earned them."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · turn_friction",
+   "text": "Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · shadow_line",
+   "text": "When you let others shelter you too completely, you stop facing the weather and end up protected from life itself."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · health_line",
+   "text": "In later life your body runs on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Family",
+   "text": "In your Late Chapter you want to pay back every favour your family does you, and you try to do it the same day. You treat their help as a debt, and they would rather you treated it as a gift. You repay them best with a plain thank you."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Health",
+   "text": "Through your later years you stay well with the help of people glad to look in on you. Your health turns into something you share, looked after by you and by them together. You get more energy from an afternoon visit than from a whole quiet day of rest."
+  },
+  {
+   "key": "POSITION zhengyin_hour_branch · domain_readings.Mind",
+   "text": "You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking in later years comes from that upkeep. You notice it in the weeks you skip it, when your thoughts go slow and repeat."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · teaser",
+   "text": "Later on you become the elder people consult, and you keep your knowledge warm by giving it away."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · reading",
+   "text": "Because care and knowledge are what you have to give, you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · relations",
+   "text": "In later life you shelter the young, from your own relatives to the people you have trained and the strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Sheltering them keeps your own learning alive."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · turn_catalyst",
+   "text": "When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · turn_friction",
+   "text": "When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · shadow_line",
+   "text": "If you let yourself become the family archive, every visit turns into a lesson and the hugs get fewer."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · health_line",
+   "text": "Your energy in later life comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Family",
+   "text": "By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Growth",
+   "text": "In your later years you grow by giving your learning a form, in classes, letters and advice that people keep. You shape what you know into things people can hold and use, and you learn as much from it as they do."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_readings.Mind",
+   "text": "In later life your mind works like a well-kept library, warm, in order and visited more each year. You think most clearly with someone else’s question in front of you. You feel slower in a week when nobody brings you one, and sharper as soon as someone does."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · teaser",
+   "text": "Through your working years you rise on learning, and the deeper your study goes, the steadier your climb. You let your name rest on what you know, which ages well."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · reading",
+   "text": "You keep studying long after the people around you have stopped, and what you know sits under everything you do. Because learning is how you feel safe, you prepare thoroughly for every step, and you wait to feel ready before you put yourself forward at work. Your ability has outrun your confidence for years, and the people who taught you saw it before you did. You are the last to see how far you have come."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · relations",
+   "text": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. You carry something from each of them into every new role."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · turn_catalyst",
+   "text": "If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · turn_friction",
+   "text": "When study turns into shelter, you use learning as a way to put off the leap. Book that leap with a date on it."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · shadow_line",
+   "text": "When preparation takes over, you make it your profession and stay forever nearly ready."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · health_line",
+   "text": "You thrive on a scholar’s rhythm of reading, walking and sleep, and chaos costs you double. When your days hold their shape, your mind settles and your body follows."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Mind",
+   "text": "You learn by going deep, one subject at a time, and you understand a thing only when you could teach it. You check your thinking against the books before you trust it. A half-learned idea makes you uneasy, and you keep it to yourself until you know it from the ground up."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Career",
+   "text": "At work you turn what you know into quiet authority, and people come to check their facts with you. You make your case through depth rather than noise. What you study out of sight is what gets you noticed in daylight, on its own slow schedule."
+  },
+  {
+   "key": "POSITION zhengyin_month_branch · domain_readings.Growth",
+   "text": "You grow in sheltered steps, with a teacher or a senior close by each time you move. A deadline set by someone else moves you further than months of preparing alone. The steps you take this way hold, and you rarely have to take one back."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · teaser",
+   "text": "At work you come across as someone worth believing, because you know your subject properly. You move up on your name and your study."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · reading",
+   "text": "The people above you at work take you seriously early, because you have the facts and a steady manner. Their trust moves your career through reputation and study more than through pushing, and you learn whatever they are willing to teach. You give a great deal of calm away, and you are rarely the one anyone thinks to look after."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · relations",
+   "text": "At work you are helped along by mentors who sponsor you and seniors who vouch for you. You become the next link in that line, and you start backing others before you feel senior enough."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · turn_catalyst",
+   "text": "If you study steadily but put off claiming it, your credentials sit unfinished. Finish one public qualification this year, because your name grows on paper."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · turn_friction",
+   "text": "When you counsel around the clock, you are the calm for your whole circle and lose your own evenings. Post your hours and keep to them."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · shadow_line",
+   "text": "When your credibility tips into caretaking, everyone trusts you with their troubles and you trust nobody with yours."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · health_line",
+   "text": "You spend real energy holding the calm for others. You get it back fastest on evenings when someone else cooks and you have nothing to solve."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Career",
+   "text": "You learn a new role fastest with someone senior beside you, and you would rather be recommended than compete in the open. You do your best work for a manager who trusts you, and your weakest for one who keeps testing you."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Mind",
+   "text": "You learn by soaking things up, until study turns into instinct and people take your knowledge for your temperament. You underrate what you know, and a friend or a teacher has to point it out to you. You trust a fact once you have it from a good source, and you keep it for years."
+  },
+  {
+   "key": "POSITION zhengyin_month_stem · domain_readings.Social",
+   "text": "Early in your working life you become the one people confide in, the colleague others consult, the friend who keeps secrets and the steady voice in every storm. The more senior you get, the bigger that role grows. The counsel table you keep has no closing time, and you leave it after everyone else has gone home."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · teaser",
+   "text": "You carry real nurture from your first years, a warmth at home that took. You trust people by default, and you settle quickly wherever someone is kind to you."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · reading",
+   "text": "Someone in your first home gave you decent, patient care, and the ease it gave you became the way you meet the world. Because care reached you early, you trust people first, and you find the protective ones quickly. The same safety made leaving it hard, and you have stayed in comfortable places longer than they helped you grow. You still sleep and eat better after a hard season once you are back with the people who love you."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · relations",
+   "text": "Whoever raised you most closely gave you the care that became your baseline. What runs between you goes deeper than words. You show it more in what you do for them than in anything you say, and you pass that care on to the people who rely on you."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · turn_catalyst",
+   "text": "When your early home feels far off, you remember its care but stop drawing on it. Go back to those people or places this season, since contact refills you."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · turn_friction",
+   "text": "When the comfort you grew up with holds you too tight, you struggle to step away from it. Leave the nest once a month by choice, and come back proud."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · shadow_line",
+   "text": "When you cling to being held, it turns into being kept, and you give up growing in exchange for feeling safe."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · health_line",
+   "text": "You recover on trust and rest, and you only rest properly when someone close insists on it."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Family",
+   "text": "You had a caretaker at home whose steadiness became your own. You grew up believing the best of your relatives, and you still find it hard to think badly of any of them. For you that steady start is worth more than any talent."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Growth",
+   "text": "You grow from safety, so you try hardest from a sheltered place and learn best when you feel held. You set up a secure base before each big move, and you go further for having it. Needing that base is simply how you are made, and what you build from it succeeds sooner."
+  },
+  {
+   "key": "POSITION zhengyin_year_branch · domain_readings.Health",
+   "text": "Your constitution is kind and forgiving, and you bounce back well from tiring weeks. It asks one thing of you, that you accept care instead of only giving it. In the weeks you let someone look after you, you pick up fast, because your body remembers being loved."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · teaser",
+   "text": "You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · reading",
+   "text": "As a child you did your best work with an adult close by, checking in and cheering you on. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · relations",
+   "text": "A teacher, an elder or a parent kept you steady as a child, and that steadiness was the first solid ground under your feet. You feel the pull to give someone else the same protection, without being asked and without expecting anything back."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · turn_catalyst",
+   "text": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you were given works once you ask."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · turn_friction",
+   "text": "When you shelter under others too long, their protection turns into a ceiling and you stop growing. Step out from under it on purpose."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · shadow_line",
+   "text": "When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · health_line",
+   "text": "You respond to care the way a garden responds to rain, and you flourish when someone tends you. Going it alone drains you faster than it drains most people."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_readings.Family",
+   "text": "The protection you had at home gave you a baseline of trust that most people have to build for themselves. Your family stays your first idea of safety, and you measure every home you walk into against the one you grew up in."
+  },
+  {
+   "key": "POSITION zhengyin_year_stem · domain_readings.Mind",
+   "text": "You grew up around adults who answered your questions properly, and your mind still expects every question to have a good answer somewhere. You stay a student in some form in every decade, and that early start keeps working for you while you do."
+  }
+ ]
+}

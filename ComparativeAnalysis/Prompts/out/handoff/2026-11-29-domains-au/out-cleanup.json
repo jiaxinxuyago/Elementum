@@ -1,0 +1,28 @@
+{
+ "units": [
+  {
+   "key": "POSITION piancai_day_branch · domain_climb.Love.lived",
+   "text": "So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Love.lived",
+   "text": "So far in love you have made plans early and stood by every promise. You have built a quiet standing at home as the one who follows through, and you have learned that a promise holds best with warmth inside it."
+  },
+  {
+   "key": "POSITION zhengguan_day_branch · domain_climb.Love.lived_past",
+   "text": "From your mid-thirties to your late forties you made plans early in love and stood by every promise. You built a quiet standing at home in those years as the one who followed through, and you learned that a promise held best with warmth inside it."
+  },
+  {
+   "key": "POSITION bijian_day_branch · domain_climb.Love.ahead",
+   "text": "From your mid-thirties you look for love between two people who each run their own lives and still choose each other. In these years you learn to lean on someone you love without feeling smaller, because you already stand on your own feet."
+  },
+  {
+   "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.day",
+   "text": "From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches."
+  },
+  {
+   "key": "POSITION zhengyin_hour_stem · domain_climb.Growth.ahead",
+   "text": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing others put it to use without needing you there."
+  }
+ ]
+}
