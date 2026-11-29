@@ -36,7 +36,8 @@ for (const u of units) {
   if (w < lo || w > hi) F(`${w} words (${lo}-${hi})`);
   if (l.sentences && (s.length < l.sentences[0] || s.length > l.sentences[1])) F(`${s.length} sentences (${l.sentences.join('-')})`);
   if (s.join(' ').length + 1 < t.length - 1) F('text outside a sentence');
-  for (const [re, name] of BAN) { const m = t.match(re); if (m) F(`${name} "${m[0]}"`); }
+  // A season reading is on the Blueprint (a decoding page) and its trees have roots: "root" there is the plain image.
+  for (const [re, name] of BAN) { const m = t.match(re); if (m && !(l.field === 'season' && /^roots?$/i.test(m[0]) && !t.replace(/\broots?\b/gi, '').match(re))) F(`${name} "${m[0]}"`); }
   if (l.field === 'health_line' && MED.test(t)) F(`medical word "${t.match(MED)[0]}"`);
   if (s.some((x) => (x.match(/[A-Za-z’']+/g) || []).length <= 3)) F('a sentence of three words or fewer');
   if (s.some((x) => /^(Run|Kept|Left|Held|Late|Early|Under|With|Overloaded|Underused) \w*,/.test(x))) F('opener with no subject');
