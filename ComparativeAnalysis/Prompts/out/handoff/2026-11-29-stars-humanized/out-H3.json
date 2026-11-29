@@ -1,0 +1,238 @@
+{
+ "units": [
+  {
+   "key": "STAR huagai · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "huagai",
+   "text": "In your next decade you give more of your evenings to art, belief or a question you keep turning over. The people around you follow less of it, and you mind the quiet less than you feared."
+  },
+  {
+   "key": "STAR huagai · reading.day.coming",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "From your mid-thirties you keep a corner of your home for art, belief or long hours of thought. A partner shares the house with you easily and shares the solitude less easily. You and a partner do best when they see your quiet hours as part of who you are."
+  },
+  {
+   "key": "STAR huagai · reading.day.lived",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "From your mid-thirties you kept a quiet corner at home for art or faith, and a partner learned to live beside the part of you that worked alone. Some evenings you felt far apart even in the same house. You learned in those years that you could be alone and close to someone under one roof."
+  },
+  {
+   "key": "STAR huagai · reading.day.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "Since your mid-thirties you have needed hours of your own at home, and a partner meets a depth in you they cannot always follow. Your house runs quieter than your friends' houses, and some of what you make goes unexplained. You mind being alone less than you once thought, and it keeps you whole."
+  },
+  {
+   "key": "STAR huagai · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "From your late forties you put more of yourself into art or belief than into your outward work. Only a few people around you follow where it takes you. You show the people after you that depth does not need a crowd."
+  },
+  {
+   "key": "STAR huagai · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "From your late forties you gave years to art or belief, and the people after you saw a quieter side of you than they had known. Fewer of them understood the work itself. You still keep the inner life those years opened up, and it belongs to you alone."
+  },
+  {
+   "key": "STAR huagai · reading.hour.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "In these later years you take your art or faith deeper than ever, and the work grows quieter and more exact. The people after you understand only part of it, though they can tell it matters. You pass on less an explanation than an example of a full inner life."
+  },
+  {
+   "key": "STAR huagai · reading.month.lived",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "Through your twenties you took work and study seriously, and what you made went deeper than anyone in your circles asked for. Few of them understood it at the time. You still have a body of work from those years that means something to you."
+  },
+  {
+   "key": "STAR huagai · reading.month.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "In these working years you lean toward art, belief or long study, and you reach depth before you reach an audience. Colleagues and friends follow only part of it, and they notice how much time you spend alone. You do your best work in these years with the door closed."
+  },
+  {
+   "key": "STAR huagai · reading.year.now",
+   "kind": "star_reading",
+   "page": "huagai",
+   "text": "As a child you spend a good part of the day inside your own head, with stories, pictures or big questions about why things are. At school fewer friends follow where your mind goes, and you are happy with more quiet than they are. You already build things from that inner world, a drawing or a story at a time."
+  },
+  {
+   "key": "STAR taohua · arriving.year",
+   "kind": "star_arriving",
+   "page": "taohua",
+   "text": "That year people warm to you quickly and want your company. Some of the notice goes further than you wanted, and by the end you are clearer about whose attention matters to you."
+  },
+  {
+   "key": "STAR taohua · reading.day.coming",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "From your mid-thirties you bring your charm home, and you build a partnership with someone who finds you easy to love. Other people keep noticing you as well. You decide who gets close, and that choice keeps the house warm."
+  },
+  {
+   "key": "STAR taohua · reading.day.lived",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "From your mid-thirties people admired the home you made, and the charm that won a partner kept drawing others in too. All that extra attention asked more care of the partnership than you had planned. You still know how to be liked, and you know now where that belongs."
+  },
+  {
+   "key": "STAR taohua · reading.day.now",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "Since your mid-thirties people outside your home have noticed you as much as a partner does. You get more interest than you ask for, and it puts the closeness at home to the test. You choose what you keep close, and that choice is where your charm does you the most good."
+  },
+  {
+   "key": "STAR taohua · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "From your late forties you grow more charming, not less, and younger relatives come looking for you. You draw more attention than you ask for. You give your warmth most freely to the few people you have chosen."
+  },
+  {
+   "key": "STAR taohua · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "In your later years you kept your charm, and the people after you and the friends you made late in life sought your company. You drew more notice than you wanted. You still start conversations with ease wherever you go."
+  },
+  {
+   "key": "STAR taohua · reading.hour.now",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "In these later years people keep coming to you, and the people after you like being near you. Some of the notice comes from places you would rather it did not. You hand on the warmth itself, and you give it to the people you choose."
+  },
+  {
+   "key": "STAR taohua · reading.month.coming",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "From your late teens you are liked in class and at your first jobs before you have said much. People take an interest in you sooner than you are ready for. You see most clearly in those years when you pick who gets near you."
+  },
+  {
+   "key": "STAR taohua · reading.month.lived",
+   "kind": "star_reading",
+   "page": "taohua",
+   "text": "Through your twenties people sought you out at work and in the circles you moved in, and your charm made friends for you quickly. More attention came your way than you asked for, and not all of it was kind. You came away from those years knowing who you let close."
+  },
+  {
+   "key": "STAR tianxi · arriving.year",
+   "kind": "star_arriving",
+   "page": "tianxi",
+   "text": "That year good news reaches you quickly, and you set the tone at every party and get-together. The ordinary weeks between feel flatter than they really are, and you notice how much you look forward to the next one."
+  },
+  {
+   "key": "STAR tianxi · reading.day.lived",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "From your mid-thirties you made your house the place where people gathered, and you hosted more celebrations than most. A partner wanted some of the quiet evenings that the visitors crowded out. You learned in those years how to make people feel welcome at your door."
+  },
+  {
+   "key": "STAR tianxi · reading.day.now",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "Since your mid-thirties friends have brought their news to your home first. You give up quiet evenings for it, and a partner feels the visits eating into time meant for the two of you. You are most at ease when the gatherings include the person you live with."
+  },
+  {
+   "key": "STAR tianxi · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "From your late forties you gather the people after you around your news, and you gather around theirs. In the ordinary months between occasions you find the house slow. You show the younger ones that joy is worth coming together for."
+  },
+  {
+   "key": "STAR tianxi · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "In your later years you gave the people after you a reason to come back, and the family gatherings centred on you. Planning the next one filled the time between more than you meant it to. You still know how to turn a plain day into an occasion."
+  },
+  {
+   "key": "STAR tianxi · reading.hour.now",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "In these later years the people after you bring their good news to you first, and the family meets at your table. You find the slow weeks drag while you wait for the next occasion. You pass on the habit of marking small wins with other people."
+  },
+  {
+   "key": "STAR tianxi · reading.month.coming",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "From your late teens you have a flair for celebration, and in study and first jobs you make friends over shared good news. The pull of the next party works against the slow work that earns the news. You feel most at home in those years wherever people meet to mark something."
+  },
+  {
+   "key": "STAR tianxi · reading.month.lived",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "Through your twenties you were the one who turned a good result into a night out. Some of that energy went into planning the next celebration more than into the work behind it. You still sense when a moment deserves marking, and you mark it."
+  },
+  {
+   "key": "STAR tianxi · reading.month.now",
+   "kind": "star_reading",
+   "page": "tianxi",
+   "text": "In these working years colleagues and friends bring their wins to you first, and good news gathers around your work. You keep one eye on the next occasion, and the ordinary weeks between feel thin. You work best with the circle you have already gathered around you."
+  },
+  {
+   "key": "STAR yima · arriving.year",
+   "kind": "star_arriving",
+   "page": "yima",
+   "text": "That year you want to move, whether to a new address or a new line of work. You put off the roots you planned to put down, and you end that stretch knowing more places that suit you."
+  },
+  {
+   "key": "STAR yima · reading.day.coming",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "From your mid-thirties you keep wanting new ground, and a partner lives with that restlessness at home. You take longer to settle than you planned. You make a home out of moving, and it suits you better than standing still."
+  },
+  {
+   "key": "STAR yima · reading.day.now",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "Since your mid-thirties you and a partner have moved house or changed your routine more often than most couples. You put down roots more slowly than you hoped. You stay closest to a partner when the two of you move together."
+  },
+  {
+   "key": "STAR yima · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "From your late forties you take your work to new ground, and settling down keeps slipping further off. The people after you find you in more than one place. You stay curious and quick on your feet through these years."
+  },
+  {
+   "key": "STAR yima · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "In your later years you kept moving, and your work took you to places you had not planned on. The people after you saw less of you than they wanted. You still have the wider reach those years gave you."
+  },
+  {
+   "key": "STAR yima · reading.hour.now",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "In these later years you keep moving into new places or new kinds of work, while others your age stay put. The people after you catch you between moves. You pass on a readiness for new ground at any stage of life."
+  },
+  {
+   "key": "STAR yima · reading.month.coming",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "From your late teens you feel a strong urge to move, and study or first jobs take you somewhere new in quick succession. Each move puts the settled life a little further off. You find your feet in a new place faster than the people around you."
+  },
+  {
+   "key": "STAR yima · reading.month.now",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "In these working years you keep moving for work and study, and new cities or teams come round faster than you planned. You put down only shallow roots for now. You gain more from all the moving than it takes from you."
+  },
+  {
+   "key": "STAR yima · reading.year.lived",
+   "kind": "star_reading",
+   "page": "yima",
+   "text": "As a child you moved between houses, schools or the people who raised you, and your first home changed shape several times. You learned early to settle fast in a new place. You still have an ease with change that others have to work for."
+  },
+  {
+   "key": "STAR huagai · arriving.decade.now",
+   "kind": "star_arriving",
+   "page": "huagai",
+   "text": "This decade you turn inward, toward art, belief or one long question that few around you follow. You carry the solitude more easily than you feared, and the depth you reach stays yours."
+  },
+  {
+   "key": "STAR taohua · arriving.decade.coming",
+   "kind": "star_arriving",
+   "page": "taohua",
+   "text": "In your next decade you draw people in, and more of them like you and seek you out than before. You get noticed faster than you can sort through it, and you choose carefully who gets close."
+  }
+ ]
+}

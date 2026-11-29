@@ -1,0 +1,190 @@
+{
+ "units": [
+  {
+   "key": "STAR tiande · arriving.year",
+   "kind": "star_arriving",
+   "page": "tiande",
+   "text": "That year bad news reaches you softer than it could have, and you come through tight spots with little lasting harm. You notice how close each one came, and you move on without much of a mark."
+  },
+  {
+   "key": "STAR tiande · reading.day.lived",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "Across your mid-thirties and early forties you weathered the hard seasons at home better than you had reason to. Quarrels with a partner passed quickly, and some of them you never looked at closely. You still carry the calm of knowing your home held through it."
+  },
+  {
+   "key": "STAR tiande · reading.day.now",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "Since your mid-thirties you get through trouble at home without much harm, and it leaves quickly. Because it passes so easily, the same strain comes back to the household before you and a partner look at it. You want safety at home, and you have more of it than you think."
+  },
+  {
+   "key": "STAR tiande · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "From your late forties you meet the hard turns in your work after they have lost their edge. Because you hardly feel those storms, the people after you learn little from them. You pass the most on when you tell them how near each one came."
+  },
+  {
+   "key": "STAR tiande · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "From your late forties you came through rough patches lightly, and plans that wobbled steadied again. Because so little went badly, those years taught you less than they could have. You handed the people after you a steady nerve in a bad week."
+  },
+  {
+   "key": "STAR tiande · reading.month.coming",
+   "kind": "star_reading",
+   "page": "tiande",
+   "text": "From your late teens you get off lightly from the mistakes you make in your first jobs and in study. Because they cost so little, you skip some of the lessons inside them. You come out of these working years stronger when you study the slips that did no harm."
+  },
+  {
+   "key": "STAR tianyi · arriving.year",
+   "kind": "star_arriving",
+   "page": "tianyi",
+   "text": "That year someone senior takes your side right when you need it. You gain the most when you remember their name and return the favour later."
+  },
+  {
+   "key": "STAR tianyi · reading.day.coming",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "From your mid-thirties you build your home with backing from people who can speak up for you, and a partner's family takes your side quickly. The cost is that the two of you lean on outside favour more than on your own footing. You are at your best when the help you get becomes something you built together."
+  },
+  {
+   "key": "STAR tianyi · reading.day.lived",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "From your mid-thirties you had someone senior quietly backing your household, and they stood up for you when it counted. That support let you and a partner settle faster than you could have alone, and it spared you some of the building. You still thank everyone who vouched for you, and you mean it."
+  },
+  {
+   "key": "STAR tianyi · reading.day.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "Since your mid-thirties someone with weight in the world has kept an eye on you and your partner. Their good word smooths the way for the life you are building together, and you are tempted to wait for it. You find that what you build with your own hands lasts longer than what is handed to you."
+  },
+  {
+   "key": "STAR tianyi · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "From your late forties you were backed by people of standing when little else went your way. Their help kept your later work moving, and at times you leaned on it harder than on your own plans. You passed that same open door on to the people after you."
+  },
+  {
+   "key": "STAR tianyi · reading.month.coming",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "Through your twenties and early thirties you get backing from senior people at work and in study, often before you have shown them much. A manager or tutor is ready to speak for you, and that ease tempts you to put in less. You grow fastest in these years when each favour rests on work you did yourself."
+  },
+  {
+   "key": "STAR tianyi · reading.month.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "Right now you have a senior colleague or tutor in your corner at work or in study, and their good opinion of you arrives before your work does. That help is real, and it makes the slower proving easy to skip. What you want most is to be seen by someone who can open a door, and you already are."
+  },
+  {
+   "key": "STAR tianyi · reading.year.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "Right now you have someone at home or at school who stands up for you, at times before you even ask. You get a head start from it, and you find it easy to let that help do the work. You do best when your own effort sits next to the help you are given."
+  },
+  {
+   "key": "STAR wenchang · arriving.year",
+   "kind": "star_arriving",
+   "page": "wenchang",
+   "text": "That year you handle exams, applications and anything written with ease. You do your clearest thinking with a pen in your hand."
+  },
+  {
+   "key": "STAR wenchang · reading.day.coming",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and at times less of your attention than the page gets. You understand your home best when you talk it through instead of reading about it."
+  },
+  {
+   "key": "STAR wenchang · reading.day.lived",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "Through your mid-thirties you studied at the kitchen table, and words settled most of what came up between you and a partner. When talking felt harder, you wrote things down. You kept a clear head from those years, and a habit of explaining yourself well."
+  },
+  {
+   "key": "STAR wenchang · reading.day.now",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "Since your mid-thirties you solve household problems by writing them out, and your mind stays sharp on paper. The same habit pulls you into study when a partner wants you present. Your best thinking at home happens when the person across the table hears it first."
+  },
+  {
+   "key": "STAR wenchang · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "From your late forties you start handing on your gift for words. Letters, notes and lessons carry your thinking further than you do in person, and some days you vanish into them. What you write in these years counts most when the people after you can read and use it."
+  },
+  {
+   "key": "STAR wenchang · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "From your late forties you ran your work on reading and writing, and you found answers in study that others missed. The hours you gave the page came out of your hours with people. You left the people after you a way of thinking they still use."
+  },
+  {
+   "key": "STAR wenchang · reading.hour.now",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "In your later years you stay quick on paper, and you put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you remember your thinking."
+  },
+  {
+   "key": "STAR wenchang · reading.month.now",
+   "kind": "star_reading",
+   "page": "wenchang",
+   "text": "In study and at work you get through exams and reports faster than most people around you. You pay for it in long evenings with books while friends go out without you. You want to understand things, and language is how you get there."
+  },
+  {
+   "key": "STAR yuede · arriving.year",
+   "kind": "star_arriving",
+   "page": "yuede",
+   "text": "That year you turn a bad patch into something useful, and you put it to work. You find the kindness you showed others coming back around."
+  },
+  {
+   "key": "STAR yuede · reading.day.coming",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "From your mid-thirties you become the one at home who fixes what breaks, from plans to quarrels. A partner leans on your patience, and the repairs pile up on your side of the table. You hold the household together best when the two of you share the mending."
+  },
+  {
+   "key": "STAR yuede · reading.day.lived",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "Through your mid-thirties and forties you met each break at home by finding a better way to live together. Much of the mending fell to you, more than a partner noticed. You still see what a loss gave you before anyone else does."
+  },
+  {
+   "key": "STAR yuede · reading.day.now",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "Since your mid-thirties you mend what goes wrong at home without being asked, and the kindness you give there comes back. The cost is that you carry a partner's repairs along with your own. You want a home made whole, and you are making one."
+  },
+  {
+   "key": "STAR yuede · reading.hour.coming",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "From your late forties you have a gift for salvage in your work, and failed plans become the ground for new ones. The people after you bring you what they broke, and the load gets heavy. You do your best work in these years once they learn to mend it themselves."
+  },
+  {
+   "key": "STAR yuede · reading.hour.lived",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "From your late forties you made use of what went wrong, and losses in your work turned into fresh starts. You took on repairs for the people after you that were theirs to make. You left them a way of seeing value in what breaks."
+  },
+  {
+   "key": "STAR yuede · reading.month.coming",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "In your working years you turn false starts into useful lessons, and the goodwill you show colleagues comes back. You end up fixing other people's mistakes as well as your own. You grow most in these years when you keep the repair work to what is yours."
+  },
+  {
+   "key": "STAR yuede · reading.month.now",
+   "kind": "star_reading",
+   "page": "yuede",
+   "text": "At work and in study you turn each setback into your next step. The kindness you give colleagues comes back to you, and so do their repairs. You want to make things whole, and you are good at it."
+  },
+  {
+   "key": "STAR tianyi · reading.hour.now",
+   "kind": "star_reading",
+   "page": "tianyi",
+   "text": "In your later years people with reach still help you, and one introduction from them still carries real weight. If you lean on it too long, your own late work stays thin. You are most yourself now when you open doors for younger people."
+  }
+ ]
+}
