@@ -21,17 +21,17 @@
     ],
     "defline": "The Twin holds your strongest seat, inside your Month Gate: your working years run on your own effort.",
     "reading": "Under everything you do at work sits a need to own it, the skill and the result and the name on it. Because depending on anyone feels like losing yourself, you have built your working life on effort nobody else can claim. You learn the same way, slowly and in full, until a skill is yours to the last detail. You finish later than you would beside one trusted colleague, and you accept the delay as the price of owning the result.",
-    "teaser": "Your prime runs on your own engine: careers built alone hold, careers built on rescue stall. Equity and credit stay cleanest when they are written down early.",
+    "teaser": "In your prime you run on your own engine, and careers built alone hold while those built on rescue stall. Write equity and credit down early to keep them clean.",
     "domain_readings": {
-      "Career": "Your career engine is self-propulsion: work owned whole, standards self-set, results signed. You flourish exactly where autonomy is real and suffocate where it is decorative. Interview employers for freedom before salary. Your output doubles when nobody is holding the other handle.",
-      "Growth": "Your growth compounds through mastery held outright: skills nobody can reassign, a name nobody can dilute. The plateau danger is going it alone past the point of learning. Hire teachers the way you hire tools, deliberately, and your ceiling keeps moving."
+      "Career": "You drive your own career, owning the work whole, setting your own standards and putting your name on the results. You flourish where your freedom is real and suffocate where it is only for show. Ask employers about freedom before you ask about salary. You get twice as much done alone, with no one else on the other handle.",
+      "Growth": "You grow by owning your mastery outright, with skills no one can reassign and a name no one can water down. You stop improving when you go it alone past the point where you are still learning. Hire teachers the way you hire tools, on purpose, and you keep raising your ceiling."
     },
     "life_chapter": "Your rising chapter runs on your own fuel: the prime decades reward every skill you own outright and tax every dependency. Expect the pattern to sharpen through your thirties, autonomy paying, waiting costing. Build the engine early and service it always. The era belongs to the self-propelled.",
-    "relations": "Colleagues who became equals are this seat’s people: the working partnerships that survived because nobody was junior. Parents may read your independence as distance during these years. Translate for them occasionally. The engine was never a rejection.",
-    "turn_catalyst": "Run thin, the engine idles below its power: capable years spent waiting for permission nobody needs to give. Start the thing this month.",
-    "turn_friction": "Run heavy, the engine overruns: every collaboration renegotiated into solo work, speed bought with isolation. Keep one true partnership serviced.",
-    "shadow_line": "Overloaded, the prime becomes a fortress: victories stacking inside walls nobody is invited past.",
-    "health_line": "Your working body runs hot and silent: it performs until it stops. Put rest into the schedule as a task, because it will never volunteer.",
+    "relations": "Some of your colleagues became your equals, and those working partnerships lasted because neither of you was junior. If your parents take your independence as distance during these years, explain it to them now and then, since your drive was not a rejection of them.",
+    "turn_catalyst": "You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month.",
+    "turn_friction": "You push so hard that you renegotiate every joint project into solo work, buying speed with isolation. Keep one true working partnership in good repair.",
+    "shadow_line": "You let self-reliance turn your prime into a fortress, stacking up wins behind walls you invite no one past.",
+    "health_line": "You run hot and quiet at work, pushing on until your body stops. Schedule rest as a task, because your body will not ask for it.",
     "domain_climb": {
       "Career": {
         "headline": "You work best when the whole job is yours.",
@@ -57,6 +57,16 @@
         "domain_climb.Career.lived": "You have chosen work you could own outright since your late teens, even when a shared role paid better. At least once you left a job because the freedom it promised was only for show, and you have not regretted it.",
         "domain_climb.Growth.recognition": "You grow by mastering things fully, until the skill belongs to you and nobody else. Because you trust only what you have built yourself, you keep going alone long after a teacher would have helped. Your progress is fastest the moment someone you respect works beside you, and you put that moment off.",
         "domain_climb.Growth.lived": "Long flat stretches have marked your learning since your late teens, and more than one ended only when you finally learned from someone better. You remember each of those people, and you owe them more thanks than you have given."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Your career engine is self-propulsion: work owned whole, standards self-set, results signed. You flourish exactly where autonomy is real and suffocate where it is decorative. Interview employers for freedom before salary. Your output doubles when nobody is holding the other handle.",
+        "domain_readings.Growth": "Your growth compounds through mastery held outright: skills nobody can reassign, a name nobody can dilute. The plateau danger is going it alone past the point of learning. Hire teachers the way you hire tools, deliberately, and your ceiling keeps moving.",
+        "health_line": "Your working body runs hot and silent: it performs until it stops. Put rest into the schedule as a task, because it will never volunteer.",
+        "relations": "Colleagues who became equals are this seat’s people: the working partnerships that survived because nobody was junior. Parents may read your independence as distance during these years. Translate for them occasionally. The engine was never a rejection.",
+        "shadow_line": "Overloaded, the prime becomes a fortress: victories stacking inside walls nobody is invited past.",
+        "teaser": "Your prime runs on your own engine: careers built alone hold, careers built on rescue stall. Equity and credit stay cleanest when they are written down early.",
+        "turn_catalyst": "Run thin, the engine idles below its power: capable years spent waiting for permission nobody needs to give. Start the thing this month.",
+        "turn_friction": "Run heavy, the engine overruns: every collaboration renegotiated into solo work, speed bought with isolation. Keep one true partnership serviced."
       }
     }
   },
@@ -139,6 +149,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-month-branch.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

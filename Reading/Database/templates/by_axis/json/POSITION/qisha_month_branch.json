@@ -21,17 +21,17 @@
     ],
     "defline": "The General holds your strongest seat, inside your Month Gate: your working years run on pressure you choose for yourself.",
     "reading": "Easy work has bored you since your late teens, and you went looking for the demanding course or the tough job or the role others turned down. The strain you took on built your ability faster than comfort could have, and your standing grew through it. You have rarely rested before a job was finished, and your sleep and your energy are what that pace has cost you.",
-    "teaser": "Your prime runs under pressure by design: you choose hard arenas because ease bores you. Power arrives midlife, through the campaigns nobody else would take.",
+    "teaser": "You pick hard arenas on purpose, because easy work bores you. In your Home Chapter you turn the campaigns others refused into real power.",
     "domain_readings": {
-      "Career": "Pressure by design runs your deep engine: hard arenas chosen because ease bores you, power arriving midlife through campaigns nobody else would take. The wiring is elite and expensive. Service the machine, sleep, training, decompression, and the reign runs long.",
-      "Health": "This seat spends the body like salary: adrenaline drawn daily, invoices deferred. The forties collect if the thirties never paid. Train hard, rest harder, and treat decompression as a professional skill. A maintained commander is a long reign. An unmaintained one is a short story."
+      "Career": "At heart you run on pressure, choosing the hardest fields because comfort bores you and gaining power in your Home Chapter from jobs others would not touch. You are wired like a fine machine, built to perform and costly to run. Keep it serviced with sleep, training and real decompression, and you stay in charge for a long time.",
+      "Health": "You spend your body like a salary, drawing on adrenaline daily and putting off the bills. If you skip paying in your Rising Chapter, you pay in your Home Chapter. Train hard, rest harder and treat winding down as a professional skill. Look after yourself and you lead for years, or let it slide and your run ends early."
     },
     "life_chapter": "Your rising chapter runs under chosen pressure: the prime decades seek out the hard arenas and are built by them. Expect power to arrive through what you survived on purpose. The era’s only real enemy is the maintenance you skip. Skip none of it.",
-    "relations": "Fellow soldiers are this seat’s people: the colleagues who held the line beside you, bonded by campaigns the peaceful will never understand. The friendships are few, deep, and permanent. Reunite regularly. Nobody else speaks the dialect.",
-    "turn_catalyst": "Run thin, the arena stands empty: capacity for pressure, calendar of ease. Enter one worthy fight this year. Boredom is your only real burnout.",
-    "turn_friction": "Run heavy, the pressure has no off-season: every quarter a campaign. Declare an armistice month and hold it.",
-    "shadow_line": "Overloaded, difficulty becomes the drug: peace abandoned for the familiar weight.",
-    "health_line": "Your engine redlines silently: it performs through damage and reports late. Schedule the inspections your pride would cancel.",
+    "relations": "Among colleagues you keep a few deep, lasting friendships with the ones who held the line beside you through hard stretches that people in calmer jobs do not understand. Meet up with them regularly, because with them you speak a shorthand that outsiders miss.",
+    "turn_catalyst": "If you fill your calendar with ease, you leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out.",
+    "turn_friction": "When pressure runs your working life, you give yourself no off-season and turn every quarter into a campaign. Call a month of truce and hold to it.",
+    "shadow_line": "If difficulty becomes your drug, you walk away from peace to get back the weight you know.",
+    "health_line": "You run at the red line without a word, pushing through strain and noticing the cost late. Book regular checks on your energy, the ones your pride would cancel.",
     "domain_climb": {
       "Career": {
         "headline": "You do your best work under real pressure.",
@@ -58,6 +58,16 @@
         "domain_climb.Career.lived": "A calm post has left you uneasy since your late teens, as if you had not earned your place, and you have asked for the hard assignment instead. Each crisis you took on left you more trusted, and at least once you turned down an easier job with better hours.",
         "domain_climb.Health.recognition": "You run on adrenaline through long weeks and notice the tiredness only when the pressure lifts. Because effort is where you feel most like yourself, you push through poor sleep as if it were part of the job. Your energy is deep, and you spend it faster than you replace it.",
         "domain_climb.Health.lived": "Through your first working years your body kept pace with demands that stopped most people around you. A hard season ended more than once with you worn out for weeks, and you recovered fully each time you gave yourself real rest."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Pressure by design runs your deep engine: hard arenas chosen because ease bores you, power arriving midlife through campaigns nobody else would take. The wiring is elite and expensive. Service the machine, sleep, training, decompression, and the reign runs long.",
+        "domain_readings.Health": "This seat spends the body like salary: adrenaline drawn daily, invoices deferred. The forties collect if the thirties never paid. Train hard, rest harder, and treat decompression as a professional skill. A maintained commander is a long reign. An unmaintained one is a short story.",
+        "health_line": "Your engine redlines silently: it performs through damage and reports late. Schedule the inspections your pride would cancel.",
+        "relations": "Fellow soldiers are this seat’s people: the colleagues who held the line beside you, bonded by campaigns the peaceful will never understand. The friendships are few, deep, and permanent. Reunite regularly. Nobody else speaks the dialect.",
+        "shadow_line": "Overloaded, difficulty becomes the drug: peace abandoned for the familiar weight.",
+        "teaser": "Your prime runs under pressure by design: you choose hard arenas because ease bores you. Power arrives midlife, through the campaigns nobody else would take.",
+        "turn_catalyst": "Run thin, the arena stands empty: capacity for pressure, calendar of ease. Enter one worthy fight this year. Boredom is your only real burnout.",
+        "turn_friction": "Run heavy, the pressure has no off-season: every quarter a campaign. Declare an armistice month and hold it."
       }
     }
   },
@@ -140,6 +150,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-month-branch.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

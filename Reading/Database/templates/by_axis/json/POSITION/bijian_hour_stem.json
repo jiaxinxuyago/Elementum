@@ -23,15 +23,15 @@
     "reading": "In later life you run your own affairs and turn down help politely, and the people around you notice. Because standing on your own is how you show who you are, children or younger relatives or someone you train learn self-reliance from watching you. You go on learning new skills long after most people stop. You pay for that independence with a distance the young find hard to cross.",
     "teaser": "You will age on your own terms and make it look easy. The young learn self-reliance from watching you, so leave the door open while you stand alone.",
     "domain_readings": {
-      "Growth": "Your growth never files for retirement: new skills past sixty, standards that keep rising after the audience leaves. What you demonstrate late becomes the masterclass. Keep one apprenticeship running, with you as either party. The last decades are for finishing the self, and you will.",
-      "Family": "To family you become the standing example: the elder who needs nothing and notices everything. Children and juniors learn independence from your bearing before your words. Add the words anyway. Demonstrated strength teaches, but narrated strength comforts, and they will need both after you."
+      "Growth": "You do not retire from growing, and you learn new skills deep into your Late Chapter and keep raising your standards with no one watching. What you show in those years becomes a masterclass for others. Keep one apprenticeship running, as teacher or as learner. Use your last decades to finish becoming who you are.",
+      "Family": "In your family you are the example people watch, the elder who needs little and misses little. Your children and juniors learn independence from how you carry yourself before anything you say, so say the words anyway. Strength you show teaches, and strength you put into words comforts, and they need both after you are gone."
     },
     "life_chapter": "Your late chapter keeps its own keys: the last decades run on self-command, health self-managed, affairs self-kept, dignity non-negotiable. Expect to be the oldest capable person at every table and quietly proud of it. Plan the interdependence early, because your default plans none.",
-    "relations": "Children, juniors, and the young who watch you are this seat’s people: your independence is their inheritance, delivered by example. The relationships deepen when you occasionally need them. Schedule that vulnerability like an appointment. It is the one gift your strength withholds.",
-    "turn_catalyst": "Run thin, the late engine starts cold: capability intact, initiative deferred. Begin the postponed project now. The chapter rewards starters at any age.",
-    "turn_friction": "Run heavy, self-command becomes sealed command: help refused at the exact age it becomes wisdom. Accept one standing offer.",
-    "shadow_line": "Overloaded, the example hardens into distance: admired from across a gap nobody chose.",
-    "health_line": "Your late body answers to use: strength kept by training, stiffness earned by pride. Keep lifting lightly and asking occasionally.",
+    "relations": "Your children, your juniors and the young people who watch you inherit your independence, and you pass it on by example. You grow closer to them when you let yourself need them now and then. Book that vulnerability like an appointment, because it is the one gift your strength holds back.",
+    "turn_catalyst": "You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed now, because starting pays at any age.",
+    "turn_friction": "You keep such tight command of yourself that you refuse help at the exact age when accepting it is wise. Accept one standing offer of help.",
+    "shadow_line": "If you hold yourself up as the example too rigidly, you harden into a distant figure, admired from across a gap that no one chose.",
+    "health_line": "You keep your strength in later life by training, and you stiffen up when pride takes over. Keep lifting lightly and ask for help now and then.",
     "domain_climb": {
       "Growth": {
         "headline": "Your growth runs on your own measure.",
@@ -73,6 +73,15 @@
       "retired_2026-11-29_dom_p2": {
         "domain_climb.Growth.ahead": "From your late forties the opinions that once steered you lose their hold, and you stand on your own feet in every choice that matters. You grow more independent with each decade, quick to change course without asking anyone first.",
         "domain_climb.Family.ahead": "Past your late forties the people after you need you less, and what grows between you is a bond between equals. You stand side by side with them through their own hard weeks, trusting them to cope alone as you always have."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "To family you become the standing example: the elder who needs nothing and notices everything. Children and juniors learn independence from your bearing before your words. Add the words anyway. Demonstrated strength teaches, but narrated strength comforts, and they will need both after you.",
+        "domain_readings.Growth": "Your growth never files for retirement: new skills past sixty, standards that keep rising after the audience leaves. What you demonstrate late becomes the masterclass. Keep one apprenticeship running, with you as either party. The last decades are for finishing the self, and you will.",
+        "health_line": "Your late body answers to use: strength kept by training, stiffness earned by pride. Keep lifting lightly and asking occasionally.",
+        "relations": "Children, juniors, and the young who watch you are this seat’s people: your independence is their inheritance, delivered by example. The relationships deepen when you occasionally need them. Schedule that vulnerability like an appointment. It is the one gift your strength withholds.",
+        "shadow_line": "Overloaded, the example hardens into distance: admired from across a gap nobody chose.",
+        "turn_catalyst": "Run thin, the late engine starts cold: capability intact, initiative deferred. Begin the postponed project now. The chapter rewards starters at any age.",
+        "turn_friction": "Run heavy, self-command becomes sealed command: help refused at the exact age it becomes wisdom. Accept one standing offer."
       }
     }
   },
@@ -198,6 +207,48 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
       "date": "2026-11-29",
       "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

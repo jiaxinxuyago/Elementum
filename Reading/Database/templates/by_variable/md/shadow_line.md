@@ -8,73 +8,73 @@
 
 | Archetype | Key | Value |
 |---|---|---|
-| **The Twin at the Year Gate** | 比肩在年干 | Overloaded, early pride calcifies: help refused on principle, even the help you wanted. |
-| **The Twin inside the Year Gate** | 比肩在年支 | Overloaded, the root refuses replanting: growth declined because it required asking. |
-| **The Twin at the Month Gate** | 比肩在月干 | Overloaded, the equal becomes the rival everywhere: every meeting a quiet arm-wrestle. |
-| **The Twin inside the Month Gate** | 比肩在月支 | Overloaded, the prime becomes a fortress: victories stacking inside walls nobody is invited past. |
-| **The Twin inside the Day Gate** | 比肩在日支 | Overloaded, intimacy becomes negotiation: affection with terms, warmth with a scoreboard. |
-| **The Twin at the Hour Gate** | 比肩在时干 | Overloaded, the example hardens into distance: admired from across a gap nobody chose. |
-| **The Twin inside the Hour Gate** | 比肩在时支 | Overloaded, chosen few becomes chosen none: dignity kept, company lost. |
-| **The Rival at the Year Gate** | 劫财在年干 | Overloaded, daring becomes performance: risks taken for the audience, paid for alone. |
-| **The Rival inside the Year Gate** | 劫财在年支 | Overloaded, generosity turns resentful: giving that keeps receipts and reads them aloud. |
-| **The Rival at the Month Gate** | 劫财在月干 | Overloaded, the colleague becomes the mark: wins counted in someone else’s losses. |
-| **The Rival inside the Month Gate** | 劫财在月支 | Overloaded, the gamble becomes the identity: risk taken to feel real, not to win. |
-| **The Rival inside the Day Gate** | 劫财在日支 | Overloaded, passion becomes rivalry at home: winning arguments, losing evenings. |
-| **The Rival at the Hour Gate** | 劫财在时干 | Overloaded, patronage becomes the last contest: giving to outgive, remembered for the amounts. |
-| **The Rival inside the Hour Gate** | 劫财在时支 | Overloaded, generosity becomes the last contest: giving as the final way to win. |
-| **The Artisan at the Year Gate** | 食神在年干 | Overloaded, charm becomes the whole job: liked everywhere, known nowhere. |
-| **The Artisan inside the Year Gate** | 食神在年支 | Overloaded, this root drifts: sweetness used as sedative, the couch quietly winning years. |
-| **The Artisan at the Month Gate** | 食神在月干 | Overloaded, pleasantness replaces progress: beloved in every meeting, absent from every decision. |
-| **The Artisan inside the Month Gate** | 食神在月支 | Overloaded, making becomes hiding: beautiful output, unvisited maker. |
-| **The Artisan inside the Day Gate** | 食神在日支 | Overloaded, the feeder disappears into the feeding: everyone full, host unfed. |
-| **The Artisan at the Hour Gate** | 食神在时干 | Overloaded, the giver retires into the giving: presence replaced by presents. |
-| **The Artisan inside the Hour Gate** | 食神在时支 | Overloaded, ease becomes sediment: cozy, sweet, and slowly sinking. |
-| **The Virtuoso at the Year Gate** | 伤官在年干 | Overloaded, brilliance demands witnesses: unwatched excellence feeling like waste. |
-| **The Virtuoso inside the Year Gate** | 伤官在年支 | Overloaded, the rebel needs the cage: freedom feeling empty without something to refuse. |
-| **The Virtuoso at the Month Gate** | 伤官在月干 | Overloaded, the performance never ends: applause required for breakfast. |
-| **The Virtuoso inside the Month Gate** | 伤官在月支 | Overloaded, the editor edits the editor: self-revision without a final draft. |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | Overloaded, the beloved becomes the reviewed: home as a stage with one harsh critic. |
-| **The Virtuoso at the Hour Gate** | 伤官在时干 | Overloaded, the last word becomes the only goal: right, ringing, and alone. |
-| **The Virtuoso inside the Hour Gate** | 伤官在时支 | Overloaded, the wit fences everyone out: brilliant commentary, empty chairs. |
-| **The Horizon at the Year Gate** | 偏财在年干 | Overloaded, generosity performs: giving seen becoming the point of giving. |
-| **The Horizon inside the Year Gate** | 偏财在年支 | Overloaded, restlessness impersonates purpose: always leaving, rarely arriving. |
-| **The Horizon at the Month Gate** | 偏财在月干 | Overloaded, the hunter cannot stop: enough never arriving, the next opening always louder. |
-| **The Horizon inside the Month Gate** | 偏财在月支 | Overloaded, the instinct gambles its own harvest: winnings rehunted until gone. |
-| **The Horizon inside the Day Gate** | 偏财在日支 | Overloaded, charm at close range turns transactional: affection priced without anyone naming it. |
-| **The Horizon at the Hour Gate** | 偏财在时干 | Overloaded, the horizon never lands: motion to the end, arrival never scheduled. |
-| **The Horizon inside the Hour Gate** | 偏财在时支 | Overloaded, circulation replaces connection: many visits, few arrivals. |
-| **The Steward at the Year Gate** | 正财在年干 | Overloaded, prudence turns miserly here: joy postponed for a rainy day that never gets invited. |
-| **The Steward inside the Year Gate** | 正财在年支 | Overloaded, thrift turns hereditary anxiety: saving as flinching, passed down intact. |
-| **The Steward at the Month Gate** | 正财在月干 | Overloaded, dependability becomes the whole identity: needed everywhere, celebrated nowhere. |
-| **The Steward inside the Month Gate** | 正财在月支 | Overloaded, the earned becomes the hoarded: value kept from everyone, including you. |
-| **The Steward inside the Day Gate** | 正财在日支 | Overloaded, care calcifies into upkeep: the house perfect, the marriage furnished. |
-| **The Steward at the Hour Gate** | 正财在时干 | Overloaded, the estate outranks the evenings: comfort deferred in the very years built for it. |
-| **The Steward inside the Hour Gate** | 正财在时支 | Overloaded, provision becomes the last word: love spoken only through arrangements. |
-| **The General at the Year Gate** | 七杀在年干 | Overloaded, respect becomes the only currency: warmth priced out of the exchange. |
-| **The General inside the Year Gate** | 七杀在年支 | Overloaded, the survivor recruits new wars: calm manufactured into crisis for familiarity. |
-| **The General at the Month Gate** | 七杀在月干 | Overloaded, the commander cannot be off duty: relaxation experienced as dereliction. |
-| **The General inside the Month Gate** | 七杀在月支 | Overloaded, difficulty becomes the drug: peace abandoned for the familiar weight. |
-| **The General inside the Day Gate** | 七杀在日支 | Overloaded, home becomes the last battlefield: victories counted, marriage losing. |
-| **The General at the Hour Gate** | 七杀在时干 | Overloaded, the general cannot demobilize: peace administered instead of enjoyed. |
-| **The General inside the Hour Gate** | 七杀在时支 | Overloaded, protection becomes confinement: loved ones safe, slightly imprisoned. |
-| **The Magistrate at the Year Gate** | 正官在年干 | Overloaded, the name wears you: a life curated for an audience of ancestors. |
-| **The Magistrate inside the Year Gate** | 正官在年支 | Overloaded, the conscience turns warden: correctness enforced from a cell of its own. |
-| **The Magistrate at the Month Gate** | 正官在月干 | Overloaded, the position replaces the person: respected title, unvisited self. |
-| **The Magistrate inside the Month Gate** | 正官在月支 | Overloaded, the frame holds you more than up: security renamed confinement. |
-| **The Magistrate inside the Day Gate** | 正官在日支 | Overloaded, the promise outweighs the person: duty attended, spouse assumed. |
-| **The Magistrate at the Hour Gate** | 正官在时干 | Overloaded, the example forgets to embrace: revered at arm’s length. |
-| **The Magistrate inside the Hour Gate** | 正官在时支 | Overloaded, good repair becomes the whole late life: maintained, correct, unlived. |
-| **The Alchemist at the Year Gate** | 偏印在年干 | Overloaded, difference becomes the fortress: understood by few, approached by fewer. |
-| **The Alchemist inside the Year Gate** | 偏印在年支 | Overloaded, the root hides in its own depth: fed alone, known by none. |
-| **The Alchemist at the Month Gate** | 偏印在月干 | Overloaded, insight isolates: the one who sees through everyone, invited by no one. |
-| **The Alchemist inside the Month Gate** | 偏印在月支 | Overloaded, insight sours into suspicion: reading motives where there is only weather. |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | Overloaded, the inner weather becomes the marriage’s climate: two people, one forecast. |
-| **The Alchemist at the Hour Gate** | 偏印在时干 | Overloaded, the sage disappears into the method: consulted, never accompanied. |
-| **The Alchemist inside the Hour Gate** | 偏印在时支 | Overloaded, the deep well forgets the bucket: unreachable exactly when needed. |
-| **The Sage at the Year Gate** | 正印在年干 | Overloaded, trust waits for rescue: capability paused until someone arrives. |
-| **The Sage inside the Year Gate** | 正印在年支 | Overloaded, being held becomes being kept: safety trading places with growth. |
-| **The Sage at the Month Gate** | 正印在月干 | Overloaded, credibility becomes caretaking: trusted by all, tended by none. |
-| **The Sage inside the Month Gate** | 正印在月支 | Overloaded, preparation becomes the profession: forever nearly ready. |
-| **The Sage inside the Day Gate** | 正印在日支 | Overloaded, the cared-for stops carrying: love received as service, returned as assumption. |
-| **The Sage at the Hour Gate** | 正印在时干 | Overloaded, the elder becomes the archive: consulted often, embraced rarely. |
-| **The Sage inside the Hour Gate** | 正印在时支 | Overloaded, the sheltered elder stops weathering: protected from life itself. |
+| **The Twin at the Year Gate** | 比肩在年干 | If the pride you learned early sets too hard, you refuse help on principle, even the help you wanted. |
+| **The Twin inside the Year Gate** | 比肩在年支 | When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help. |
+| **The Twin at the Month Gate** | 比肩在月干 | If you measure yourself against your equals too hard, you turn each one into a rival and every meeting into a quiet arm-wrestle. |
+| **The Twin inside the Month Gate** | 比肩在月支 | You let self-reliance turn your prime into a fortress, stacking up wins behind walls you invite no one past. |
+| **The Twin inside the Day Gate** | 比肩在日支 | When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection. |
+| **The Twin at the Hour Gate** | 比肩在时干 | If you hold yourself up as the example too rigidly, you harden into a distant figure, admired from across a gap that no one chose. |
+| **The Twin inside the Hour Gate** | 比肩在时支 | If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company. |
+| **The Rival at the Year Gate** | 劫财在年干 | You start performing your daring when it goes too far, taking risks for the audience and paying for them alone. |
+| **The Rival inside the Year Gate** | 劫财在年支 | You grow resentful when you give too much, keeping receipts for each gift and reading them aloud. |
+| **The Rival at the Month Gate** | 劫财在月干 | Your drive to win turns a colleague into a mark once it takes over, and you count your wins in their losses. |
+| **The Rival inside the Month Gate** | 劫财在月支 | If taking risks becomes who you are, you start betting to feel real rather than to win. |
+| **The Rival inside the Day Gate** | 劫财在日支 | Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love. |
+| **The Rival at the Hour Gate** | 劫财在时干 | You turn your support for others into a final contest when it runs too strong, giving to outgive others and to be remembered for the amounts. |
+| **The Rival inside the Hour Gate** | 劫财在时支 | Your generosity turns into one last contest when you overdo it, and you give as the final way to win. |
+| **The Artisan at the Year Gate** | 食神在年干 | If you let charm do all your work, people like you everywhere you go but few of them really know you. |
+| **The Artisan inside the Year Gate** | 食神在年支 | You drift when ease runs too strong, using sweetness to dull yourself while the couch quietly wins years from you. |
+| **The Artisan at the Month Gate** | 食神在月干 | If pleasantness becomes your whole method, you stop making progress and end up loved in every meeting but absent from every decision. |
+| **The Artisan inside the Month Gate** | 食神在月支 | You start hiding in your making when it goes too far, turning out beautiful work while you yourself go unvisited. |
+| **The Artisan inside the Day Gate** | 食神在日支 | You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry. |
+| **The Artisan at the Hour Gate** | 食神在时干 | When you overdo the giving, you hide behind it and hand people presents in place of your presence. |
+| **The Artisan inside the Hour Gate** | 食神在时支 | When you let ease pile up, it settles on you like sediment, and you sink slowly into a cozy, sweet stillness. |
+| **The Virtuoso at the Year Gate** | 伤官在年干 | When your brilliance runs too strong, you need an audience, and good work that goes unseen feels wasted to you. |
+| **The Virtuoso inside the Year Gate** | 伤官在年支 | If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse. |
+| **The Virtuoso at the Month Gate** | 伤官在月干 | When performing takes over, you keep the show running all day and need applause even at breakfast. |
+| **The Virtuoso inside the Month Gate** | 伤官在月支 | When your inner editor turns on you, you revise yourself endlessly and do not let yourself reach a final draft. |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | When your critical eye takes over, you start reviewing the person you love and turn your home into a stage with one harsh critic. |
+| **The Virtuoso at the Hour Gate** | 伤官在时干 | When having the last word becomes your only goal, you end up right, ringing and alone. |
+| **The Virtuoso inside the Hour Gate** | 伤官在时支 | If your wit runs unchecked, you keep people at a distance with it and end up delivering brilliant commentary to empty chairs. |
+| **The Horizon at the Year Gate** | 偏财在年干 | When your generosity turns into a show, being seen to give becomes the reason you give. |
+| **The Horizon inside the Year Gate** | 偏财在年支 | When you mistake restlessness for purpose, you keep leaving and rarely let yourself arrive. |
+| **The Horizon at the Month Gate** | 偏财在月干 | When the chase takes over, you keep hunting because no amount feels like enough, and the next opening sounds louder than what you hold. |
+| **The Horizon inside the Month Gate** | 偏财在月支 | When your nose for the next deal runs too hot, you gamble your own harvest, staking each win again until it is gone. |
+| **The Horizon inside the Day Gate** | 偏财在日支 | When your eye for openings comes home with you, your charm turns into a trade, and you price affection without either of you saying so. |
+| **The Horizon at the Hour Gate** | 偏财在时干 | When you chase the next opening too hard, you keep moving to the end and set no date for landing anywhere. |
+| **The Horizon inside the Hour Gate** | 偏财在时支 | When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people. |
+| **The Steward at the Year Gate** | 正财在年干 | If you let prudence turn miserly, you save your joy for a rainy day and then leave that day off the calendar. |
+| **The Steward inside the Year Gate** | 正财在年支 | When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact. |
+| **The Steward at the Month Gate** | 正财在月干 | When you let being dependable become your whole identity, people need you in every corner and celebrate you in none. |
+| **The Steward inside the Month Gate** | 正财在月支 | Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself. |
+| **The Steward inside the Day Gate** | 正财在日支 | When your caring goes too far, it turns into plain upkeep, and you keep a perfect house and a well-furnished marriage that neither of you really lives in. |
+| **The Steward at the Hour Gate** | 正财在时干 | When you rank the estate above your evenings, you put off comfort in the very years you were saving for. |
+| **The Steward inside the Hour Gate** | 正财在时支 | When providing goes too far, you let the arrangements have the last word and say your love only through what you have set up. |
+| **The General at the Year Gate** | 七杀在年干 | When you demand respect above all, you make it the only currency you deal in and price warmth out of every exchange. |
+| **The General inside the Year Gate** | 七杀在年支 | When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis because crisis is what you know. |
+| **The General at the Month Gate** | 七杀在月干 | At your most driven you cannot go off duty, and resting feels to you like deserting your post. |
+| **The General inside the Month Gate** | 七杀在月支 | If difficulty becomes your drug, you walk away from peace to get back the weight you know. |
+| **The General inside the Day Gate** | 七杀在日支 | When your appetite for a fight goes too far, you make home your last battlefield, counting the arguments you win while your marriage loses. |
+| **The General at the Hour Gate** | 七杀在时干 | When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them. |
+| **The General inside the Hour Gate** | 七杀在时支 | When you protect your family too hard, you hem them in, and the people you love end up safe but a little imprisoned. |
+| **The Magistrate at the Year Gate** | 正官在年干 | When your family name starts wearing you, you arrange your whole life for an audience of ancestors. |
+| **The Magistrate inside the Year Gate** | 正官在年支 | When your conscience gets too strict, you become your own warden and police your correctness from inside a cell of your own making. |
+| **The Magistrate at the Month Gate** | 正官在月干 | When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it. |
+| **The Magistrate inside the Month Gate** | 正官在月支 | If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement. |
+| **The Magistrate inside the Day Gate** | 正官在日支 | When you let your promise outweigh the person you made it to, you see to every duty at home and take your partner for granted. |
+| **The Magistrate at the Hour Gate** | 正官在时干 | When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length. |
+| **The Magistrate inside the Hour Gate** | 正官在时支 | If good repair becomes your whole later life, you keep it maintained and correct and leave it unlived. |
+| **The Alchemist at the Year Gate** | 偏印在年干 | When you make your difference into a fortress, few people understand you and even fewer try to come near. |
+| **The Alchemist inside the Year Gate** | 偏印在年支 | At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you. |
+| **The Alchemist at the Month Gate** | 偏印在月干 | You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere. |
+| **The Alchemist inside the Month Gate** | 偏印在月支 | If you trust your insight too far, it sours into suspicion and you see motives in what is only a passing mood. |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | When you let your moods take over, you set the weather for the whole marriage and your partner has to live under it. |
+| **The Alchemist at the Hour Gate** | 偏印在时干 | If you lose yourself in your method, people consult you but almost none of them keep you company. |
+| **The Alchemist inside the Hour Gate** | 偏印在时支 | When you go too deep into your own quiet, you become a well with no bucket, out of reach exactly when someone needs you. |
+| **The Sage at the Year Gate** | 正印在年干 | When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives. |
+| **The Sage inside the Year Gate** | 正印在年支 | When you cling to being held, it turns into being kept, and you give up growing in exchange for feeling safe. |
+| **The Sage at the Month Gate** | 正印在月干 | When your credibility tips into caretaking, you end up trusted by all and looked after by none. |
+| **The Sage inside the Month Gate** | 正印在月支 | When preparation takes over, you make it your profession and stay forever nearly ready. |
+| **The Sage inside the Day Gate** | 正印在日支 | When being cared for gets too comfortable, you stop carrying your share, take your partner’s love as a service and simply assume it will keep coming. |
+| **The Sage at the Hour Gate** | 正印在时干 | If you let yourself become the family archive, people come to you for answers and rarely for a hug. |
+| **The Sage inside the Hour Gate** | 正印在时支 | When you let others shelter you too completely, you stop facing the weather and end up protected from life itself. |

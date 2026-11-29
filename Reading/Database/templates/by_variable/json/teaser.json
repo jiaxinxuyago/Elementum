@@ -25,7 +25,7 @@
         "id": "bijian_month_branch",
         "key": "比肩在月支",
         "canonical_name": "The Twin inside the Month Gate",
-        "value": "Your prime runs on your own engine: careers built alone hold, careers built on rescue stall. Equity and credit stay cleanest when they are written down early."
+        "value": "In your prime you run on your own engine, and careers built alone hold while those built on rescue stall. Write equity and credit down early to keep them clean."
       },
       {
         "id": "bijian_day_branch",
@@ -43,7 +43,7 @@
         "id": "bijian_hour_branch",
         "key": "比肩在时支",
         "canonical_name": "The Twin inside the Hour Gate",
-        "value": "Your later years run on a few chosen equals, friends who became family. Invest in that small circle now: it is the pension no market touches."
+        "value": "You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension."
       },
       {
         "id": "jiecai_year_stem",
@@ -55,7 +55,7 @@
         "id": "jiecai_year_branch",
         "key": "劫财在年支",
         "canonical_name": "The Rival inside the Year Gate",
-        "value": "You grew up where mine and yours blurred, and it made you generous and watchful at once. Keep sharing on purpose: looseness with money costs you relationships first."
+        "value": "You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first."
       },
       {
         "id": "jiecai_month_stem",
@@ -67,7 +67,7 @@
         "id": "jiecai_month_branch",
         "key": "劫财在月支",
         "canonical_name": "The Rival inside the Month Gate",
-        "value": "Under your working life runs a gambler’s pulse: bold moves feel safer to you than waiting. Midlife pays your courage well once partners stop holding your purse."
+        "value": "At work you have a gambler’s pulse, and a bold move feels safer to you than waiting. Your courage pays best once your money is your own to steer."
       },
       {
         "id": "jiecai_day_branch",
@@ -79,13 +79,13 @@
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "You will show the future your nerve: heirs and juniors copy your boldness first. Budget for late generosity, because people will ask, and you will want to say yes."
+        "value": "Your heirs and the juniors after you copy your boldness first. Set a budget for giving in later life, because people will ask and you will want to say yes."
       },
       {
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "The people who come after you will have your fire and their own ideas. Late in life, generosity is your grace and your leak: give on purpose, not on request."
+        "value": "You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request."
       },
       {
         "id": "shishen_year_stem",
@@ -109,7 +109,7 @@
         "id": "shishen_month_branch",
         "key": "食神在月支",
         "canonical_name": "The Artisan inside the Month Gate",
-        "value": "Craft sits in your bones: your prime years produce steadily, without drama, and better than louder people. Guard your health and routine, they are your production line."
+        "value": "You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them."
       },
       {
         "id": "shishen_day_branch",
@@ -127,7 +127,7 @@
         "id": "shishen_hour_branch",
         "key": "食神在时支",
         "canonical_name": "The Artisan inside the Hour Gate",
-        "value": "Ease deepens as you age: the root of your late years is comfort earned, kept, and shared. Keep a warm table and steady sleep, and company stays."
+        "value": "Your ease deepens with age, and your later years stand on comfort earned, kept and shared. Keep a warm table and steady sleep, and company stays with you."
       },
       {
         "id": "shangguan_year_stem",
@@ -139,7 +139,7 @@
         "id": "shangguan_year_branch",
         "key": "伤官在年支",
         "canonical_name": "The Virtuoso inside the Year Gate",
-        "value": "Underneath your story runs an early refusal: some rule at home never fit, and you knew it young. That edge becomes brilliance once it stops needing an audience."
+        "value": "You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience."
       },
       {
         "id": "shangguan_month_stem",
@@ -151,7 +151,7 @@
         "id": "shangguan_month_branch",
         "key": "伤官在月支",
         "canonical_name": "The Virtuoso inside the Month Gate",
-        "value": "Your prime runs on performance: you outdo, outshine, and occasionally overstep. The money follows your gift wherever the format is loose and the spotlight honest."
+        "value": "Through your working years you run on performance, outdoing, outshining and now and then overstepping. You earn best from your gift where the format is loose and the spotlight honest."
       },
       {
         "id": "shangguan_day_branch",
@@ -169,19 +169,19 @@
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "The root of your late years is expression that never retires. You will be making, correcting, and dazzling to the end, and it will keep you young."
+        "value": "Your self-expression does not retire in your later years. You keep making, correcting and dazzling right to the end, and that is how you stay young."
       },
       {
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "Generosity was visible in your beginnings: a family that spent on people and chances. Money finds you through motion and strangers, rarely through sitting still."
+        "value": "As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still."
       },
       {
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "Somewhere in your roots sits a wanderer, and their restlessness lives in you. Your openings travel: you find more of them farther from home than comfort likes."
+        "value": "You carry the restlessness of a wanderer somewhere back in your family. You find more of your openings far from home, farther than feels comfortable."
       },
       {
         "id": "piancai_month_stem",
@@ -193,7 +193,7 @@
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "Under your prime runs a trader’s instinct: you sense value moving before it moves. Trust it in the field, and let someone patient mind the vault."
+        "value": "In your prime you work on a trader’s instinct, sensing value moving before it moves. Trust it out in the field, and let someone patient keep the vault."
       },
       {
         "id": "piancai_day_branch",
@@ -205,13 +205,13 @@
         "id": "piancai_hour_stem",
         "key": "偏财在时干",
         "canonical_name": "The Horizon at the Hour Gate",
-        "value": "You will stay opportunity’s friend to the end: late ventures, late windfalls, a wide door. Leave the estate mapped, because your generosity will outrun your paperwork."
+        "value": "You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork."
       },
       {
         "id": "piancai_hour_branch",
         "key": "偏财在时支",
         "canonical_name": "The Horizon inside the Hour Gate",
-        "value": "Your late years keep a wide horizon: travel, ventures, younger company. Money comes more easily to you while something in your life stays in motion."
+        "value": "You keep your later years wide open, with travel, new ventures and younger company. Money reaches you more easily while part of your life stays on the move."
       },
       {
         "id": "zhengcai_year_stem",
@@ -223,25 +223,25 @@
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "Thrift is in your roots: a home that counted carefully and wasted little. Your savings compound the same way, quietly, and earlier than anyone notices."
+        "value": "Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices."
       },
       {
         "id": "zhengcai_month_stem",
         "key": "正财在月干",
         "canonical_name": "The Steward at the Month Gate",
-        "value": "The working world trusts you with money and should. Your career rewards stewardship: steady roles, real budgets, value kept. Wealth arrives on schedule rather than by surprise."
+        "value": "Employers trust you with money, and rightly. Your career rewards you for keeping value safe in steady roles with real budgets, and your money grows on schedule, not by surprise."
       },
       {
         "id": "zhengcai_month_branch",
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
-        "value": "Your prime is built on earned ground: income you can explain, assets you maintain. It grows slower than you would like, so give it the years it needs."
+        "value": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs."
       },
       {
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "You are made for steady love: a partner who keeps what you build and builds what you keep. Marriage becomes your most reliable asset, tended like one."
+        "value": "You want a steady partner who keeps what you build and builds what you keep. Treat your marriage as your most reliable asset and tend it like one."
       },
       {
         "id": "zhengcai_hour_stem",
@@ -253,19 +253,19 @@
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "Security deepens with age: the root of your late years is provision done right. Children learn thrift from you, and your estate lands where you intend it."
+        "value": "You feel more secure as you age, because you build your late years on provision done right. Your children learn thrift from you, and your estate lands as you intend."
       },
       {
         "id": "qisha_year_stem",
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
-        "value": "Your beginnings carried real pressure, and everyone could see you carrying it. It forged you early. Authority found you young and still tests you, so plan for it."
+        "value": "People watched you carry real pressure from the start, and it forged you early. Authority found you young and still tests you, so plan for it."
       },
       {
         "id": "qisha_year_branch",
         "key": "七杀在年支",
         "canonical_name": "The General inside the Year Gate",
-        "value": "Some early weight pressed on you where no one watched, and you turned it into spine. Crisis will always promote you: it is your native ladder."
+        "value": "You carried a weight as a child that no one saw, and you turned it into spine. You rise in a crisis, because hard times are what you know best."
       },
       {
         "id": "qisha_month_stem",
@@ -277,31 +277,31 @@
         "id": "qisha_month_branch",
         "key": "七杀在月支",
         "canonical_name": "The General inside the Month Gate",
-        "value": "Your prime runs under pressure by design: you choose hard arenas because ease bores you. Power arrives midlife, through the campaigns nobody else would take."
+        "value": "You pick hard arenas on purpose, because easy work bores you. In your Home Chapter you turn the campaigns others refused into real power."
       },
       {
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "You are drawn to intensity at close range: a partner with force, a home with weather. Love holds when the two of you aim the pressure outward together."
+        "value": "Up close you want intensity, a partner with force and a home with some weather in it. Your love holds when you both turn that pressure outward together."
       },
       {
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "You will command to the end, and the young will both fear and follow you. Late authority is yours: soften the orders and the loyalty doubles."
+        "value": "You keep command to the end, and younger people both fear you and follow you. Your later authority is real, so soften your orders and their loyalty doubles."
       },
       {
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "The root of your late years is discipline that never quite retires. Standing and respect build, and so does the urge for one more campaign. Keep a gate for rest."
+        "value": "You carry a discipline into later life that does not quite retire. You gain standing and respect, and the urge for one more campaign grows, so guard your rest."
       },
       {
         "id": "zhengguan_year_stem",
         "key": "正官在年干",
         "canonical_name": "The Magistrate at the Year Gate",
-        "value": "You come from order worn openly: a respectable name, early rules, standards met. Reputation is your inheritance, and it keeps paying as long as you keep it clean."
+        "value": "You come from a respectable name, early rules and standards met in public. Your reputation is your inheritance, and it keeps paying as long as you keep it clean."
       },
       {
         "id": "zhengguan_year_branch",
@@ -313,49 +313,49 @@
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "The working world sees the officer in you: reliable, correct, promotable. Your career climbs by rank and record, and your name will matter more than your salary."
+        "value": "You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary."
       },
       {
         "id": "zhengguan_month_branch",
         "key": "正官在月支",
         "canonical_name": "The Magistrate inside the Month Gate",
-        "value": "Your prime is built for responsibility: the frame of your working life is duty done properly. Titles find you midlife, and they tend to stick."
+        "value": "In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you."
       },
       {
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "You are built for committed love: a principled partner, a household that runs on kept promises. Marriage steadies your whole chart, and it arrives with weight and stays."
+        "value": "You are made for committed love, a principled partner and a home run on kept promises. Your life steadies once you marry, and you want romance with weight that stays."
       },
       {
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "Your standing grows with age: honors late, respect that outlives the job. Children measure themselves against your standards, so praise them before you correct them."
+        "value": "Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them."
       },
       {
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "Order is the root of your late years: affairs settled, duties completed, a name in good repair. Your legacy will be trusted, which is rarer than being missed."
+        "value": "You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed."
       },
       {
         "id": "pianyin_year_stem",
         "key": "偏印在年干",
         "canonical_name": "The Alchemist at the Year Gate",
-        "value": "You were the watchful child, visibly different in how you learned. Your path stays unconventional: the strange skills gathered early become the livelihood nobody predicted."
+        "value": "You were the watchful child who learned differently, and your path stays unusual. Your living comes from the strange skills you gathered early, in a way few people predicted."
       },
       {
         "id": "pianyin_year_branch",
         "key": "偏印在年支",
         "canonical_name": "The Alchemist inside the Year Gate",
-        "value": "Your roots hold an unusual nurture: care that came sideways, through books, silence, or an unconventional guardian. Solitude restores you, and always will."
+        "value": "You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small."
       },
       {
         "id": "pianyin_month_stem",
         "key": "偏印在月干",
         "canonical_name": "The Alchemist at the Month Gate",
-        "value": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder."
+        "value": "You come across at work as the specialist with an odd angle, the diagnostician who reads between lines. Build your career inside your niche instead of climbing a ladder."
       },
       {
         "id": "pianyin_month_branch",
@@ -367,7 +367,7 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "You need a partner who respects your inner weather: closeness with breathing space built in. Marriage works as two studies with a shared door."
+        "value": "You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door."
       },
       {
         "id": "pianyin_hour_stem",
@@ -379,49 +379,49 @@
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "The root of your late years is the inner library: study, intuition, chosen quiet. Age will suit you, because depth is the one asset that only accrues."
+        "value": "You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows."
       },
       {
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "You were sheltered by someone principled, and it shows in your bearing. Learning is your inheritance: credentials, teachers, and timely protection keep appearing across your life."
+        "value": "You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time."
       },
       {
         "id": "zhengyin_year_branch",
         "key": "正印在年支",
         "canonical_name": "The Sage inside the Year Gate",
-        "value": "Deep in your roots is real nurture, a mother-warmth that took. You default to trust, and life keeps rewarding it with protectors you did not request."
+        "value": "You carry real nurture from your first years, a mother’s warmth that took. You trust people by default, and protectors you did not ask for keep turning up."
       },
       {
         "id": "zhengyin_month_stem",
         "key": "正印在月干",
         "canonical_name": "The Sage at the Month Gate",
-        "value": "The working world reads you as credible: the one with the knowledge and the calm. Your career advances through reputation and study, and elders open the doors."
+        "value": "You come across at work as credible, someone with real knowledge and a calm manner. You move up on your name and your study, with elders opening the way."
       },
       {
         "id": "zhengyin_month_branch",
         "key": "正印在月支",
         "canonical_name": "The Sage inside the Month Gate",
-        "value": "Your prime is carried by learning: the deeper the study, the steadier the rise. Let your name rest on what you know, and it ages well."
+        "value": "In your prime learning lifts you, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well."
       },
       {
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "You are built to be cared for at close range, and to trust it. Marriage brings shelter: a partner whose steadiness becomes your second spine."
+        "value": "You thrive when someone cares for you up close and you trust it. You find shelter in marriage, with a partner steady enough to be your second spine."
       },
       {
         "id": "zhengyin_hour_stem",
         "key": "正印在时干",
         "canonical_name": "The Sage at the Hour Gate",
-        "value": "You will end as the elder people consult: knowledge kept warm and given away. Teach deliberately, because your protection of others is what history keeps."
+        "value": "Later on you become the elder people consult, keeping your knowledge warm by giving it away. Teach on purpose, because history keeps the protection you give."
       },
       {
         "id": "zhengyin_hour_branch",
         "key": "正印在时支",
         "canonical_name": "The Sage inside the Hour Gate",
-        "value": "The root of your late years is quiet backing: pensions of goodwill, children who shelter you, sleep that comes easily. Kindness banked early pays your old age."
+        "value": "You lean on quiet backing in later years, goodwill returned like a pension, children who shelter you and easy sleep. You draw on the kindness you bank early."
       }
     ]
   }

@@ -21,17 +21,17 @@
     ],
     "defline": "The Alchemist stands at your Year Gate, in plain view: as a child you were seen as watchful, deep and a little apart.",
     "reading": "Adults noticed early that you learned differently from other children, and some of them were unsure what to make of it. Because you took in the world on your own terms, teachers found you older than your years and other children found you hard to read. That early difference still shapes how people see you, thoughtful and selective and slow to open up. You let a few friends close in place of a crowd, and you have not regretted the trade.",
-    "teaser": "You were the watchful child, visibly different in how you learned. Your path stays unconventional: the strange skills gathered early become the livelihood nobody predicted.",
+    "teaser": "You were the watchful child who learned differently, and your path stays unusual. Your living comes from the strange skills you gathered early, in a way few people predicted.",
     "domain_readings": {
-      "Mind": "Your mind was visibly different from the start: reading sideways, learning at strange angles, arriving at answers by unlisted roads. It remains your public signature, the odd lens people eventually pay for. Feed it strangeness on schedule. Ordinary inputs starve extraordinary instruments.",
-      "Social": "You run selective and always have: three real people over thirty acquaintances, depth over circulation. The watchful child became the adult others confide in precisely because you are not everywhere. Keep the ratio. Your social wealth was never meant to be liquid."
+      "Mind": "Your mind stood out from the start, reading sideways, learning at strange angles and reaching answers by unmarked roads. People still know you by that odd lens, and it is what they end up paying you for. Feed your mind something strange on a schedule, because ordinary input starves it.",
+      "Social": "You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You were a watchful child, and you grew into the adult people confide in, precisely because you are not everywhere. Keep that ratio, and treat your friendships as savings you hold rather than cash you spend."
     },
     "life_chapter": "Your early chapter watched from the doorway: visibly different, quietly cataloguing, gathering the strange skills nobody assigned. Those years built the unusual instrument you became. Expect the oddness of your beginnings to keep converting into the authority of your middles.",
-    "relations": "The puzzled adults are this seat’s people: family who loved you without quite decoding you, teachers who sensed more than they could grade. A few saw clearly, and you remember each one. Become that seer for another strange child. The debt transfers that way.",
-    "turn_catalyst": "Run thin, the lens caps itself: perception rationed, oddness disguised. Show the strange skill openly this month. It was always the asset.",
-    "turn_friction": "Run heavy, the watching replaces the joining: life observed from the doorway. Enter one gathering fully, coat off.",
-    "shadow_line": "Overloaded, difference becomes the fortress: understood by few, approached by fewer.",
-    "health_line": "Your system runs sensitive and private: it registers what others miss and depletes from what others enjoy. Honor the early exits. They are maintenance.",
+    "relations": "Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them. Be the one who sees clearly for another strange child, and you repay the debt that way.",
+    "turn_catalyst": "Whenever you hide your oddness, you cap your own lens and ration what you notice. Show your strange skill openly this month, because it has been your asset all along.",
+    "turn_friction": "When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off.",
+    "shadow_line": "When you make your difference into a fortress, few people understand you and even fewer try to come near.",
+    "health_line": "You run sensitive and private, picking up what others miss and tiring from what others enjoy. Leave gatherings early without guilt, because that is how you look after yourself.",
     "domain_climb": {
       "Mind": {
         "headline": "Your mind works at an angle.",
@@ -60,6 +60,16 @@
         "domain_climb.Mind.lived": "As a child you learned in a way teachers struggled to mark, reaching the right answer by a route nobody had taught. By your teens you were known for it, as the clever one or the odd one, and you were both.",
         "domain_climb.Social.headline": "You choose a small circle and keep it close.",
         "domain_climb.Social.recognition": "You prefer a handful of people who really know you to a wide circle who only recognise you. Because you open up slowly, the friends you keep have earned it, and they tell you things they tell nobody else. Only a few people know you well, and you chose it that way."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Mind": "Your mind was visibly different from the start: reading sideways, learning at strange angles, arriving at answers by unlisted roads. It remains your public signature, the odd lens people eventually pay for. Feed it strangeness on schedule. Ordinary inputs starve extraordinary instruments.",
+        "domain_readings.Social": "You run selective and always have: three real people over thirty acquaintances, depth over circulation. The watchful child became the adult others confide in precisely because you are not everywhere. Keep the ratio. Your social wealth was never meant to be liquid.",
+        "health_line": "Your system runs sensitive and private: it registers what others miss and depletes from what others enjoy. Honor the early exits. They are maintenance.",
+        "relations": "The puzzled adults are this seat’s people: family who loved you without quite decoding you, teachers who sensed more than they could grade. A few saw clearly, and you remember each one. Become that seer for another strange child. The debt transfers that way.",
+        "shadow_line": "Overloaded, difference becomes the fortress: understood by few, approached by fewer.",
+        "teaser": "You were the watchful child, visibly different in how you learned. Your path stays unconventional: the strange skills gathered early become the livelihood nobody predicted.",
+        "turn_catalyst": "Run thin, the lens caps itself: perception rationed, oddness disguised. Show the strange skill openly this month. It was always the asset.",
+        "turn_friction": "Run heavy, the watching replaces the joining: life observed from the doorway. Enter one gathering fully, coat off."
       }
     }
   },
@@ -149,6 +159,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-year-stem.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

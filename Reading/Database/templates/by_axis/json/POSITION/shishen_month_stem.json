@@ -23,15 +23,15 @@
     "reading": "Much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Because enjoyment is what drives you, the jobs you like go well for you and the ones you only endure stall. Colleagues and friends find you easy company, and that ease has brought you more openings than ambition has. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
     "teaser": "The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best.",
     "domain_readings": {
-      "Career": "Your career grows by appetite: the work you enjoy visibly outperforms the work you force, and everyone can tell which is which. Build the livelihood around what you would half-do for free. Enjoyment is your productivity system, and it does not transfer to joyless work.",
-      "Social": "Colleagues relax around you, which is a career asset wearing a personality: tension leaves meetings when you enter, and deals close over meals you suggested. Use the gift on purpose. The host of the working world quietly ends up owning its address book."
+      "Career": "Your career grows on appetite, so the jobs you love visibly outshine the ones you push yourself through, and people can tell which is which. Build your living around what you would half-do for free. Enjoyment is how you get things done, and it does not carry over into joyless work.",
+      "Social": "Colleagues relax around you, and that ease is a real career asset. Tension leaves a meeting when you walk in, and deals close over meals you suggested. Use that gift on purpose, because as the one who hosts at work you quietly end up holding the address book."
     },
     "life_chapter": "Your rising chapter flows rather than climbs: the prime decades reward your ease with steady output and pleasant company, and the only tax is drift. Pick one craft to deepen deliberately through your thirties. Ease plus chosen depth is the whole formula for your era.",
-    "relations": "Colleagues and creative peers are this seat’s people: collaborators drawn by your ease, students drawn by your generosity. Parents may mistake the flow for lack of ambition during these years. Show them the finished work occasionally. Output is your rebuttal.",
-    "turn_catalyst": "Run thin, the flow narrows: enjoyment rationed, output following it down. Feed the appetite first, the career eats second. It always worked that way.",
-    "turn_friction": "Run heavy, the ease coasts: flowing everywhere, arriving nowhere. Choose one current and ride it to the sea.",
-    "shadow_line": "Overloaded, pleasantness replaces progress: beloved in every meeting, absent from every decision.",
-    "health_line": "Your working rhythm is your metabolism: output and appetite rise and fall together. Protect the meals and breaks. They are production infrastructure.",
+    "relations": "Your colleagues and creative peers gather around you, collaborators drawn by your ease and students drawn by your generosity. If your parents read your easy flow as a lack of ambition in these years, show them the finished work now and then and let it answer for you.",
+    "turn_catalyst": "When you ration your enjoyment, your flow narrows and your output follows it down. Feed your appetite first and your career eats second, as it has from the start.",
+    "turn_friction": "When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea.",
+    "shadow_line": "If pleasantness becomes your whole method, you stop making progress and end up loved in every meeting but absent from every decision.",
+    "health_line": "You work at the pace of your appetite, so output and hunger rise and fall together. Protect your meals and breaks, because your work runs on them.",
     "domain_climb": {
       "Career": {
         "headline": "You earn most from the work you enjoy.",
@@ -59,6 +59,15 @@
         "domain_climb.Career.lived": "Through your first working years your best jobs were the ones you enjoyed, and your worst stretches were the ones you forced yourself through. At least once a parent or an older colleague took your ease for a lack of drive, and you proved them wrong quietly.",
         "domain_climb.Social.recognition": "You put people at ease without trying, and a tense meeting turns friendly once you join it. Because sharing food and good company is how you connect, much of your working circle began over a lunch or a drink. You know more people than you realise, and you are slow to ask any of them for a favour.",
         "domain_climb.Social.lived": "Your closest friends at work since your late teens have come out of shared breaks and long evenings, the colleagues you ate with. More than once a friendly contact has turned into a job or an opening, and you had not been looking for either."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Your career grows by appetite: the work you enjoy visibly outperforms the work you force, and everyone can tell which is which. Build the livelihood around what you would half-do for free. Enjoyment is your productivity system, and it does not transfer to joyless work.",
+        "domain_readings.Social": "Colleagues relax around you, which is a career asset wearing a personality: tension leaves meetings when you enter, and deals close over meals you suggested. Use the gift on purpose. The host of the working world quietly ends up owning its address book.",
+        "health_line": "Your working rhythm is your metabolism: output and appetite rise and fall together. Protect the meals and breaks. They are production infrastructure.",
+        "relations": "Colleagues and creative peers are this seat’s people: collaborators drawn by your ease, students drawn by your generosity. Parents may mistake the flow for lack of ambition during these years. Show them the finished work occasionally. Output is your rebuttal.",
+        "shadow_line": "Overloaded, pleasantness replaces progress: beloved in every meeting, absent from every decision.",
+        "turn_catalyst": "Run thin, the flow narrows: enjoyment rationed, output following it down. Feed the appetite first, the career eats second. It always worked that way.",
+        "turn_friction": "Run heavy, the ease coasts: flowing everywhere, arriving nowhere. Choose one current and ride it to the sea."
       }
     }
   },
@@ -154,6 +163,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-month-stem.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

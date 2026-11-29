@@ -21,17 +21,17 @@
     ],
     "defline": "The Steward lives inside your Year Gate: underneath your first years lay a careful home where nothing was wasted.",
     "reading": "You took in your family's habits with money before you could name them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, you save quietly and early, and your money grows in ways other people mistake for a windfall. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years.",
-    "teaser": "Thrift is in your roots: a home that counted carefully and wasted little. Your savings compound the same way, quietly, and earlier than anyone notices.",
+    "teaser": "Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices.",
     "domain_readings": {
-      "Family": "Your family root kept its word about money: a house that counted, saved, and never dramatized it. You inherited solvency as a temperament. Family remains your soundest network, help flowing reliably both ways. Keep the ledgers kind, and this root funds generations.",
-      "Wealth": "Your wealth compounds from underneath: early habits, quiet accounts, patience the loud world mistakes for luck. Wealth for you is sedimentary, layer on layer until it is ground. Never interrupt the compounding for spectacle. Boring is your edge, and it is winning."
+      "Family": "Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you.",
+      "Wealth": "You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge."
     },
     "life_chapter": "Your early chapter was quietly provisioned: a childhood of counted carefully and enough, where money had manners and promises held. The solvency you absorbed before understanding it remains your deepest asset. Expect stability to follow you the way it furnished those first years.",
-    "relations": "The careful keepers are this seat’s people: the parent or grandparent who saved without saying so, whose thrift was a love letter read decades later. You honor them by keeping the habit warm. Add the enjoying they postponed. Complete the lesson for them.",
-    "turn_catalyst": "Run thin, the root underclaims: stability inherited, never quite trusted. Start the smallest steady account this month and watch the temperament wake.",
-    "turn_friction": "Run heavy, the counting tightens: every joy invoiced against the future. Spend one planned sum on pure delight.",
-    "shadow_line": "Overloaded, thrift turns hereditary anxiety: saving as flinching, passed down intact.",
-    "health_line": "Your constitution is steady stock: it keeps well under routine and wears down only through neglect nobody notices. Notice on schedule.",
+    "relations": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read decades later. You honor them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them.",
+    "turn_catalyst": "If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake.",
+    "turn_friction": "When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight.",
+    "shadow_line": "When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact.",
+    "health_line": "You come from steady stock, keeping well on routine and wearing down only through neglect that slips past you. Check on your sleep and energy at set times.",
     "domain_climb": {
       "Family": {
         "headline": "Your family pays back what it is given, and so do you.",
@@ -64,6 +64,16 @@
       "retired_2026-11-14_p0_wording": {
         "teaser": "Thrift is in your roots: a home that counted carefully and wasted little. Your fortune compounds the same way, quietly, and earlier than anyone notices.",
         "domain_readings.Wealth": "Your fortune compounds from underneath: early habits, quiet accounts, patience the loud world mistakes for luck. Wealth for you is sedimentary, layer on layer until it is ground. Never interrupt the compounding for spectacle. Boring is your edge, and it is winning."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "Your family root kept its word about money: a house that counted, saved, and never dramatized it. You inherited solvency as a temperament. Family remains your soundest network, help flowing reliably both ways. Keep the ledgers kind, and this root funds generations.",
+        "domain_readings.Wealth": "Your wealth compounds from underneath: early habits, quiet accounts, patience the loud world mistakes for luck. Wealth for you is sedimentary, layer on layer until it is ground. Never interrupt the compounding for spectacle. Boring is your edge, and it is winning.",
+        "health_line": "Your constitution is steady stock: it keeps well under routine and wears down only through neglect nobody notices. Notice on schedule.",
+        "relations": "The careful keepers are this seat’s people: the parent or grandparent who saved without saying so, whose thrift was a love letter read decades later. You honor them by keeping the habit warm. Add the enjoying they postponed. Complete the lesson for them.",
+        "shadow_line": "Overloaded, thrift turns hereditary anxiety: saving as flinching, passed down intact.",
+        "teaser": "Thrift is in your roots: a home that counted carefully and wasted little. Your savings compound the same way, quietly, and earlier than anyone notices.",
+        "turn_catalyst": "Run thin, the root underclaims: stability inherited, never quite trusted. Start the smallest steady account this month and watch the temperament wake.",
+        "turn_friction": "Run heavy, the counting tightens: every joy invoiced against the future. Spend one planned sum on pure delight."
       }
     }
   },
@@ -153,6 +163,54 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), P0 wording pass",
       "date": "2026-11-14",
       "ruling": "owner PR1 A (2026-11-05), priority list #2 P0: no fate or forecast wording (BIZ_07 pillar 3, PL2 A); dispatched 2026-11-14"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

@@ -21,17 +21,17 @@
     ],
     "defline": "The Magistrate lives inside your Hour Gate: your later years rest on a quiet sense of duty done well.",
     "reading": "You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. Because keeping your word is how you feel at peace, you finish what you owe before you allow yourself to rest. The ones who come after you, children or younger relatives or someone you train, trust that your arrangements will hold. Your growth in later life comes from the few things you value, done a little better each year.",
-    "teaser": "Order is the root of your late years: affairs settled, duties completed, a name in good repair. Your legacy will be trusted, which is rarer than being missed.",
+    "teaser": "You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed.",
     "domain_readings": {
-      "Family": "Order is the root of your late family: affairs settled, duties completed, a household that trusts your word because it never broke. Your legacy will be reliability itself. Add stories to the estate. The paperwork protects them, the telling makes them family.",
-      "Growth": "Late growth is refinement here: the same values held to higher polish, wisdom as quality control. You do not reinvent in the last decades, you perfect. Finish the character the way craftsmen finish wood, patiently, until it glows."
+      "Family": "You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family.",
+      "Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a craftsman finishes wood, patiently, until it glows."
     },
     "life_chapter": "Your late chapter closes its books properly: affairs settled early, duties completed fully, a name kept in good repair to the end. Expect the calm that correctness purchases. Then spend some of it, unscheduled evenings, unplanned laughter, sunsets without agenda.",
-    "relations": "The trusting household is this seat’s people: family organized around your word in the last decades, secure in arrangements that never wobble. They rest on your reliability. Rest on theirs occasionally. Trust flowing one way is duty. Both ways, it is home.",
-    "turn_catalyst": "Run thin, the settling gets postponed: order intended, papers unfiled. Do the estate work this season. It is your love language anyway.",
-    "turn_friction": "Run heavy, the completing never completes: perfection as the last deadline. Declare the ledger finished and go outside.",
-    "shadow_line": "Overloaded, good repair becomes the whole late life: maintained, correct, unlived.",
-    "health_line": "Your late constitution runs on completed rest: sleep improves as duties resolve. Settle the affairs and the body settles with them.",
+    "relations": "In your Late Chapter your family organizes itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
+    "turn_catalyst": "You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love.",
+    "turn_friction": "When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside.",
+    "shadow_line": "If good repair becomes your whole later life, you keep it maintained and correct and leave it unlived.",
+    "health_line": "You sleep better in your Late Chapter as each duty gets settled, because you rest once things are done. Settle your affairs and your body settles with them.",
     "domain_climb": {
       "Family": {
         "headline": "Your family trusts your word completely.",
@@ -74,6 +74,16 @@
       "retired_2026-11-29_dom_p2": {
         "domain_climb.Family.ahead": "From your late forties the people after you take their sense of what is proper from you, and they hold one another to the rules you kept. You see your own standards in how they keep faith with each other, and that is worth more to you than any honour.",
         "domain_climb.Growth.ahead": "Past your late forties you keep improving at what you know well, and each year adds polish more than novelty. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "Order is the root of your late family: affairs settled, duties completed, a household that trusts your word because it never broke. Your legacy will be reliability itself. Add stories to the estate. The paperwork protects them, the telling makes them family.",
+        "domain_readings.Growth": "Late growth is refinement here: the same values held to higher polish, wisdom as quality control. You do not reinvent in the last decades, you perfect. Finish the character the way craftsmen finish wood, patiently, until it glows.",
+        "health_line": "Your late constitution runs on completed rest: sleep improves as duties resolve. Settle the affairs and the body settles with them.",
+        "relations": "The trusting household is this seat’s people: family organized around your word in the last decades, secure in arrangements that never wobble. They rest on your reliability. Rest on theirs occasionally. Trust flowing one way is duty. Both ways, it is home.",
+        "shadow_line": "Overloaded, good repair becomes the whole late life: maintained, correct, unlived.",
+        "teaser": "Order is the root of your late years: affairs settled, duties completed, a name in good repair. Your legacy will be trusted, which is rarer than being missed.",
+        "turn_catalyst": "Run thin, the settling gets postponed: order intended, papers unfiled. Do the estate work this season. It is your love language anyway.",
+        "turn_friction": "Run heavy, the completing never completes: perfection as the last deadline. Declare the ledger finished and go outside."
       }
     }
   },
@@ -193,6 +203,54 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
       "date": "2026-11-29",
       "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

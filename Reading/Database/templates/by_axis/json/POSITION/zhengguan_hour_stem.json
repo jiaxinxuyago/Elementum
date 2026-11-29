@@ -22,18 +22,18 @@
     ],
     "defline": "The Magistrate stands at your Hour Gate, in plain view: in later life your standing and your standards are what people see.",
     "reading": "Your judgement is still wanted long after a job has ended, and the requests grow with each decade. Because doing things properly is how you earn your place, you take on roles of trust in later life and fill them with care. The ones who come after you, children or younger relatives or someone you train, measure themselves against your example. In your circle and at home your name is one people rely on, and you keep it in good order.",
-    "teaser": "Your standing grows with age: honors late, respect that outlives the job. Children measure themselves against your standards, so praise them before you correct them.",
+    "teaser": "Your standing grows as you age, with late honors and respect that outlives the job. Your children judge themselves by your standards, so praise them before you correct them.",
     "domain_readings": {
-      "Family": "Children and juniors measure themselves against your standards, quietly and for decades: praise them before you correct them and the measuring becomes love. Your late family holds you as its reference point. Be a warm one. The standard they inherit should include kindness to themselves.",
-      "Social": "Your standing grows with age: honors late, respect that outlives the job, a name consulted after the title expires. The community keeps electing you to things. Serve what deserves it. Late reputation is the purest kind, spend it on worthy causes.",
-      "Career": "Your late career leans toward governance: boards, councils, the keeping of institutions you once merely served. Endings are your specialty, so make yours exemplary. The trusted name is rarer than the missed one. You are building the first."
+      "Family": "Your children and the younger people you train size themselves up against your standards, quietly and for decades. If you give praise before correction, their measuring turns into love. In later life your family keeps you as its reference point, so be a warm one, and let the standard they inherit include kindness to themselves.",
+      "Social": "You gain standing as you age, with honors that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes.",
+      "Career": "Later in your career you move toward governing, sitting on boards and councils and looking after institutions you once only served. You handle endings well, so make your own exit one others learn from. You are building a name people trust, which is rarer than one they miss."
     },
     "life_chapter": "Your late chapter collects the honors: the last decades bring respect that outlives every title, and a family calibrated by your example. Expect to matter more after retirement than during it. Praise generously in these years. It is the correction that teaches best.",
-    "relations": "The measuring young are this seat’s people: children and juniors who calibrated on your standards and never quite stopped. Your approval is their quiet currency. Mint it freely late in life. The exchange rate only rises.",
-    "turn_catalyst": "Run thin, the elder statesman defers: counsel ready, service declined. Accept the next board seat. The chapter wrote it for you.",
-    "turn_friction": "Run heavy, the standards audit the grandchildren: correctness at three generations’ distance. Retire the inspector, keep the grandfather.",
-    "shadow_line": "Overloaded, the example forgets to embrace: revered at arm’s length.",
-    "health_line": "Your late body keeps its appointments and its posture: dutiful to the end. Add the undutiful pleasures. They are medicine too.",
+    "relations": "Your children and the juniors you bring along set their measure by your standards and keep checking against them. Your approval is the quiet currency they work for, so hand it out freely in later life, because its value to them only rises.",
+    "turn_catalyst": "You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you.",
+    "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from three generations away. Retire the inspector in you and keep the grandparent.",
+    "shadow_line": "When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length.",
+    "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Add some pleasures that serve no duty, because those keep you well too.",
     "domain_climb": {
       "Family": {
         "headline": "Your word holds your family together.",
@@ -49,7 +49,7 @@
       },
       "Career": {
         "headline": "You rise at work by being reliable.",
-        "recognition": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect structure, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
+        "recognition": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect order and clear rules, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
         "lived": "Your work has shifted toward oversight in your Late Chapter, a senior post or a place on a board or a role answering for the people below you. You were trusted with the running of things you once only served, a responsibility you have carried without a slip.",
         "ahead": "Once your Late Chapter opens, you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold."
       }
@@ -88,6 +88,18 @@
         "domain_climb.Family.ahead": "From your late forties your word becomes the one that settles family questions, and the family's formal jobs pass to you one by one. You carry them as a duty more than an honour, giving the people after you a fixed point to measure their own choices by.",
         "domain_climb.Social.ahead": "Past your late forties your community keeps giving you positions of trust, the committee to chair or the fund to oversee. You are honoured more in these years than in your busiest working ones, lending your name only to causes you would answer for.",
         "domain_climb.Career.ahead": "In the years after your late forties you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Your late career leans toward governance: boards, councils, the keeping of institutions you once merely served. Endings are your specialty, so make yours exemplary. The trusted name is rarer than the missed one. You are building the first.",
+        "domain_readings.Family": "Children and juniors measure themselves against your standards, quietly and for decades: praise them before you correct them and the measuring becomes love. Your late family holds you as its reference point. Be a warm one. The standard they inherit should include kindness to themselves.",
+        "domain_readings.Social": "Your standing grows with age: honors late, respect that outlives the job, a name consulted after the title expires. The community keeps electing you to things. Serve what deserves it. Late reputation is the purest kind, spend it on worthy causes.",
+        "health_line": "Your late body keeps its appointments and its posture: dutiful to the end. Add the undutiful pleasures. They are medicine too.",
+        "relations": "The measuring young are this seat’s people: children and juniors who calibrated on your standards and never quite stopped. Your approval is their quiet currency. Mint it freely late in life. The exchange rate only rises.",
+        "shadow_line": "Overloaded, the example forgets to embrace: revered at arm’s length.",
+        "teaser": "Your standing grows with age: honors late, respect that outlives the job. Children measure themselves against your standards, so praise them before you correct them.",
+        "turn_catalyst": "Run thin, the elder statesman defers: counsel ready, service declined. Accept the next board seat. The chapter wrote it for you.",
+        "turn_friction": "Run heavy, the standards audit the grandchildren: correctness at three generations’ distance. Retire the inspector, keep the grandfather.",
+        "domain_climb.Career.recognition": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect structure, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them."
       }
     }
   },
@@ -256,6 +268,66 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
       "date": "2026-11-29",
       "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
     }
   ]
 }

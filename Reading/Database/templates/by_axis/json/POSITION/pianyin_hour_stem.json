@@ -24,16 +24,16 @@
     "reading": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, you do your strongest thinking and your most valued work in your Late Chapter. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should.",
     "teaser": "Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them.",
     "domain_readings": {
-      "Mind": "Age sharpens your insight instead of dulling it: the late mind grows stranger and more precise at once. Your best ideas may arrive after everyone expects them. Keep the instrument in daily use. Minds like yours are libraries, and libraries are meant to lend.",
-      "Growth": "Late growth bends toward the arcane: deeper study, rarer knowledge, mastery of what few pursue. The last decades reward your appetite for the overlooked. Publish the method in any form. What you refined alone deserves witnesses eventually.",
-      "Career": "Your late career turns advisory: the consulted mind, the strange mentor, the diagnostician emeritus. The gifted and unusual young will find you, whatever door you hide behind. Leave it ajar on purpose. They are your true heirs, whatever the bloodline says."
+      "Mind": "Age makes your insight sharper rather than duller, and your mind grows stranger and more precise together. Your best ideas arrive later than people expect. Put your mind to work every day, because a mind like yours is a library, and libraries exist to lend.",
+      "Growth": "As you get older you grow toward the arcane, studying deeper, gathering rarer knowledge and mastering subjects few people pursue. Your appetite for what others overlook serves you best in these later decades. Publish your method in any form, because what you refined alone deserves witnesses in the end.",
+      "Career": "In your Late Chapter you move into advisory work, as the mind people consult, the unusual mentor and the expert still called in on hard cases. Gifted and unusual young people find you whatever door you hide behind, so leave it ajar on purpose. They are your true heirs, whatever your family tree says."
     },
     "life_chapter": "Your late chapter is the sage’s study: insight compounding past every retirement, the strange knowledge finally fully priced. Expect your last decades to be your most consulted. Lend the library generously. Wisdom unread is just weight.",
-    "relations": "The unusual young are this seat’s people: the odd, gifted seekers who find you late and learn what universities could not teach them. They inherit the method. Choose them slowly, teach them completely. One true apprentice outweighs a hundred readers.",
-    "turn_catalyst": "Run thin, the study door stays shut: wisdom stocked, lending suspended. Take one apprentice or one publication this year. The library wants circulation.",
-    "turn_friction": "Run heavy, the arcane crowds out the ordinary: depth without daylight. Surface weekly, among people, on purpose.",
-    "shadow_line": "Overloaded, the sage disappears into the method: consulted, never accompanied.",
-    "health_line": "Your late vitality is candle-like: steady, quiet, needing protection from drafts. Keep the routines gentle and the sleep deep, and it burns long.",
+    "relations": "Later in life you attract odd, gifted young seekers who find you late and learn from you what universities could not teach them. They are the ones who inherit your method. Choose them slowly and teach them completely, because one true apprentice outweighs a hundred readers.",
+    "turn_catalyst": "Once you shut your study door, you sit on a store of wisdom and lend none of it out. Take on one apprentice or one publication this year.",
+    "turn_friction": "When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose.",
+    "shadow_line": "If you lose yourself in your method, people consult you but almost none of them keep you company.",
+    "health_line": "Your energy in later years burns like a candle, steady and quiet, and it needs shelter from strain. Keep your routines gentle and your sleep deep.",
     "domain_climb": {
       "Mind": {
         "headline": "You see further than you can explain.",
@@ -95,6 +95,16 @@
         "domain_climb.Growth.ahead": "You grow from your late forties by mastering one rare thing completely. You go further into it than anyone around you, keeping your method in your head long after others ask you to write it down.",
         "domain_climb.Career.ahead": "The people after you seek out what you know from your late forties, bringing you the puzzles their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself.",
         "reading": "You become known for a rare kind of knowledge, and people with odd problems come looking for you. Because your insight keeps growing with use, your strongest ideas and your most valued work come after your late forties. The younger people who seek you out, children or younger relatives or someone you train, learn from you what no course offered them. You are consulted far more than you are kept company, and your method stays unwritten for longer than it should."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Your late career turns advisory: the consulted mind, the strange mentor, the diagnostician emeritus. The gifted and unusual young will find you, whatever door you hide behind. Leave it ajar on purpose. They are your true heirs, whatever the bloodline says.",
+        "domain_readings.Growth": "Late growth bends toward the arcane: deeper study, rarer knowledge, mastery of what few pursue. The last decades reward your appetite for the overlooked. Publish the method in any form. What you refined alone deserves witnesses eventually.",
+        "domain_readings.Mind": "Age sharpens your insight instead of dulling it: the late mind grows stranger and more precise at once. Your best ideas may arrive after everyone expects them. Keep the instrument in daily use. Minds like yours are libraries, and libraries are meant to lend.",
+        "health_line": "Your late vitality is candle-like: steady, quiet, needing protection from drafts. Keep the routines gentle and the sleep deep, and it burns long.",
+        "relations": "The unusual young are this seat’s people: the odd, gifted seekers who find you late and learn what universities could not teach them. They inherit the method. Choose them slowly, teach them completely. One true apprentice outweighs a hundred readers.",
+        "shadow_line": "Overloaded, the sage disappears into the method: consulted, never accompanied.",
+        "turn_catalyst": "Run thin, the study door stays shut: wisdom stocked, lending suspended. Take one apprentice or one publication this year. The library wants circulation.",
+        "turn_friction": "Run heavy, the arcane crowds out the ordinary: depth without daylight. Surface weekly, among people, on purpose."
       }
     }
   },
@@ -282,6 +292,54 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
       "date": "2026-11-29",
       "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

@@ -133,7 +133,7 @@
 | `Family.helping.lived` | Order and good manners shaped your home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them. |
 | `Family.heavy.lived` | Family duty weighed on you, with expectations that left you little say in your own life. You did what was asked of you well and came out of it with a respect you had earned. |
 | `Family.heavy.ahead` | Obligations at home pile up, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone. |
-| `Career.helping.ahead` | Your work gains structure, a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it. |
+| `Career.helping.ahead` | You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it. |
 | `Career.helping.lived` | Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well. |
 | `Career.heavy.lived` | Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you were carried to better posts later by your record. |
 | `Career.heavy.ahead` | Hierarchy presses on your work, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself. |

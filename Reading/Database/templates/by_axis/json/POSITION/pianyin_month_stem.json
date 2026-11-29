@@ -21,17 +21,17 @@
     ],
     "defline": "The Alchemist stands at your Month Gate, in plain view: at work you are known as the specialist nobody quite understands.",
     "reading": "Colleagues have seen your odd angle since your first jobs, and they bring you the problems that have beaten everyone else. Because your thinking catches what training does not teach, you are paid for insight more than for hours, and you do your best work with quiet and freedom. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved, and you are left out of the meeting after it.",
-    "teaser": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder.",
+    "teaser": "You come across at work as the specialist with an odd angle, the diagnostician who reads between lines. Build your career inside your niche instead of climbing a ladder.",
     "domain_readings": {
-      "Career": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Your niche will always outpay the ladder, and your reputation compounds through solved unsolvables. Name the specialty publicly. Obscurity is the only tax on this gate.",
-      "Mind": "Insight is your professional instrument: you are paid for what you notice, and you notice what training cannot teach. Protect the conditions it needs, quiet, autonomy, strange inputs. The mind that reads between lines cannot work in constant company."
+      "Career": "Colleagues spot your odd angle first and see you as the specialist and diagnostician who reads between the lines. Your niche pays better than the ladder, and your name grows with every unsolvable problem you crack. Name your specialty in public, because staying unknown is the only price you pay here.",
+      "Mind": "Your insight is the tool of your trade, since you are paid for what you notice and you notice what training cannot teach. Protect what it needs, which is quiet, independence and strange new inputs. You read between the lines best when you are not in company all day."
     },
     "life_chapter": "Your rising chapter specializes: the prime decades reward your odd angle with a niche that widens as the strange becomes the sought. Expect your authority to build through diagnoses others missed. The era pays insight by the insight. Keep the instrument calibrated.",
-    "relations": "The consulting colleagues are this seat’s people: the ones who bring you the unsolvable and remember you for it. Your professional bonds form over hard problems, never small talk. Maintain them between crises. Gratitude has a short professional memory.",
-    "turn_catalyst": "Run thin, the specialty stays unnamed: expertise real, shingle unhung. Declare the niche this quarter, in public, by name.",
-    "turn_friction": "Run heavy, the reading-between never stops: motives diagnosed at dinner. Take some evenings at face value.",
-    "shadow_line": "Overloaded, insight isolates: the one who sees through everyone, invited by no one.",
-    "health_line": "Your working mind burns clean fuel or none: noise and interruption cost you double. Engineer the quiet, and the stamina appears.",
+    "relations": "Your closest colleagues are the ones who consult you, bringing you the unsolvable and remembering you for it. You make your work friendships over hard problems, not small talk. Keep in touch with them between crises, because gratitude at work has a short memory.",
+    "turn_catalyst": "If you play this side down, you have real expertise but no sign on your door saying so. Announce your niche publicly this quarter, by name.",
+    "turn_friction": "You overdo it when you keep reading people even at dinner and diagnosing their motives. Take some evenings at face value.",
+    "shadow_line": "You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere.",
+    "health_line": "At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Set up quiet for yourself and your stamina follows.",
     "domain_climb": {
       "Career": {
         "headline": "Your work starts where the standard method fails.",
@@ -62,6 +62,16 @@
       },
       "retired_2026-11-29_dom_fw2": {
         "teaser": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Career luck favors your niche over any ladder."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Your niche will always outpay the ladder, and your reputation compounds through solved unsolvables. Name the specialty publicly. Obscurity is the only tax on this gate.",
+        "domain_readings.Mind": "Insight is your professional instrument: you are paid for what you notice, and you notice what training cannot teach. Protect the conditions it needs, quiet, autonomy, strange inputs. The mind that reads between lines cannot work in constant company.",
+        "health_line": "Your working mind burns clean fuel or none: noise and interruption cost you double. Engineer the quiet, and the stamina appears.",
+        "relations": "The consulting colleagues are this seat’s people: the ones who bring you the unsolvable and remember you for it. Your professional bonds form over hard problems, never small talk. Maintain them between crises. Gratitude has a short professional memory.",
+        "shadow_line": "Overloaded, insight isolates: the one who sees through everyone, invited by no one.",
+        "teaser": "The working world sees your odd angle first: the specialist, the diagnostician, the one who reads between. Build your career in your niche rather than up a ladder.",
+        "turn_catalyst": "Run thin, the specialty stays unnamed: expertise real, shingle unhung. Declare the niche this quarter, in public, by name.",
+        "turn_friction": "Run heavy, the reading-between never stops: motives diagnosed at dinner. Take some evenings at face value."
       }
     }
   },
@@ -162,6 +172,54 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
       "date": "2026-11-29",
       "ruling": "owner DOM-FW2 A (2026-11-29): the luck lines under DM-FW2 A, shipped as shown"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

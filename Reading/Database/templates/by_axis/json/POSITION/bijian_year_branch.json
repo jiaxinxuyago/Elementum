@@ -23,15 +23,15 @@
     "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Because you were trusted young, you came to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes it hard for you to let people in, at home or anywhere, and you accept help only after you have tried it alone.",
     "teaser": "Some part of you grew up fast and private, learning to need very little. That toughness holds, though letting people in will always take deliberate effort.",
     "domain_readings": {
-      "Family": "Your family root runs on quiet capability: a house where small people were treated as able ones, and you rose to it. As an adult you hold family the same way, present, level, unfussy. The tenderness is real underneath. Let it surface before occasions force it.",
-      "Growth": "You grow from self-trust outward: every skill you own began with deciding you could. That root makes you nearly unteachable by force and endlessly teachable by choice. Choose teachers on purpose. Growth accelerates the moment you allow someone alongside."
+      "Family": "You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, so let it show before an occasion forces it out.",
+      "Growth": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. Choose your teachers on purpose, because you grow fastest once you let someone work alongside you."
     },
     "life_chapter": "Your early chapter built the keel: somewhere before the world was watching, you learned to hold your own, and it set the hull for everything after. The strengths of those hidden years surface all your life as steadiness others cannot explain. Expect to be the calm one in every storm.",
-    "relations": "Siblings and the earliest household are this seat’s people: bonds forged level, loyalty without ceremony. Whoever stood beside you in the first chapters keeps a claim on you, and honoring it keeps you whole. Reach back sometimes. The root feeds both directions.",
-    "turn_catalyst": "Run thin, the root holds but the trunk doubts: self-trust flickers at exactly the wrong moments. Practice one small self-kept promise weekly. The keel remembers.",
-    "turn_friction": "Run heavy, the sturdiness seals: needing no one becomes knowing no one deeply. Let the oldest bond back in first.",
-    "shadow_line": "Overloaded, the root refuses replanting: growth declined because it required asking.",
-    "health_line": "Your constitution is quietly durable: it endures more than it should before signaling. Build the habit of early rest, because your body will never demand it.",
+    "relations": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honoring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
+    "turn_catalyst": "Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you.",
+    "turn_friction": "You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in.",
+    "shadow_line": "When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help.",
+    "health_line": "You are quietly durable and carry more strain than you should before your body signals. Build a habit of early rest, because your body will not insist on it.",
     "domain_climb": {
       "Family": {
         "headline": "You meet your family as an equal.",
@@ -59,6 +59,15 @@
         "domain_climb.Family.lived": "In your first home a sibling or a cousin stood beside you as an equal, and the two of you looked after each other. You learned to settle things between yourselves, and the adults were the last to hear about them.",
         "domain_climb.Growth.recognition": "Every skill you have began with deciding that you could do it. Because you learned early to depend on yourself, nobody can push you into learning, and you take to a teacher only once you have chosen them. You pick things up faster with one other person learning beside you, and you let few people that close.",
         "domain_climb.Growth.lived": "You taught yourself things as a child that the adults around you had not shown you, and you kept quiet about how hard it was. By the time you were grown you had a stubborn way of learning, on your own terms and at your own pace."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "Your family root runs on quiet capability: a house where small people were treated as able ones, and you rose to it. As an adult you hold family the same way, present, level, unfussy. The tenderness is real underneath. Let it surface before occasions force it.",
+        "domain_readings.Growth": "You grow from self-trust outward: every skill you own began with deciding you could. That root makes you nearly unteachable by force and endlessly teachable by choice. Choose teachers on purpose. Growth accelerates the moment you allow someone alongside.",
+        "health_line": "Your constitution is quietly durable: it endures more than it should before signaling. Build the habit of early rest, because your body will never demand it.",
+        "relations": "Siblings and the earliest household are this seat’s people: bonds forged level, loyalty without ceremony. Whoever stood beside you in the first chapters keeps a claim on you, and honoring it keeps you whole. Reach back sometimes. The root feeds both directions.",
+        "shadow_line": "Overloaded, the root refuses replanting: growth declined because it required asking.",
+        "turn_catalyst": "Run thin, the root holds but the trunk doubts: self-trust flickers at exactly the wrong moments. Practice one small self-kept promise weekly. The keel remembers.",
+        "turn_friction": "Run heavy, the sturdiness seals: needing no one becomes knowing no one deeply. Let the oldest bond back in first."
       }
     }
   },
@@ -141,6 +150,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-year-branch.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

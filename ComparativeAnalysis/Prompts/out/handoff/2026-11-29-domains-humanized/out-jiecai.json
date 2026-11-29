@@ -1,60 +1,212 @@
-{"units":[
-{"key":"POSITION jiecai_day_branch · domain_readings.Love","text":"You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win."},
-{"key":"POSITION jiecai_day_branch · domain_readings.Wealth","text":"You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."},
-{"key":"POSITION jiecai_day_branch · health_line","text":"Your energy follows the weather at home, rising in lively spells and wearing down in tense ones. Make peace through walks, meals and sleep, and it comes back."},
-{"key":"POSITION jiecai_day_branch · relations","text":"Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. Expect your in-laws and friends to make claims on the two of you too. Give the household one treasurer at a time, and take turns in the job."},
-{"key":"POSITION jiecai_day_branch · shadow_line","text":"Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love."},
-{"key":"POSITION jiecai_day_branch · turn_catalyst","text":"When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week."},
-
-{"key":"POSITION jiecai_hour_branch · domain_readings.Family","text":"In your Late Chapter you live in a lively family of children and younger relatives who have your boldness and their own sense of direction. Your household argues because it cares. Do not mistake their independence for distance, because they show love by pushing back. Set the table anyway, referee lightly, and you find the noise is the warmth."},
-{"key":"POSITION jiecai_hour_branch · domain_readings.Wealth","text":"In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted."},
-{"key":"POSITION jiecai_hour_branch · health_line","text":"You keep real strength in later life, and real tension too, standing guard long after the watch has ended. Let your guard down each evening before sleep."},
-{"key":"POSITION jiecai_hour_branch · relations","text":"Your children are strong-willed, and in later life you collect proteges with nerve and friends among the young and bold. They argue with you and stand up for you. Love them by matching their spirit, and keep your own keys, with your home and your money still in your hands."},
-{"key":"POSITION jiecai_hour_branch · shadow_line","text":"Your generosity turns into one last contest when you overdo it, and you give as the final way to win."},
-{"key":"POSITION jiecai_hour_branch · teaser","text":"You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request."},
-{"key":"POSITION jiecai_hour_branch · turn_catalyst","text":"You go without bold young company in later life when this side of you stays quiet. Back one bold young venture each year, with a fixed sum on it."},
-{"key":"POSITION jiecai_hour_branch · turn_friction","text":"When sharing takes over in later life, your purse leaks because you treat each request as family. Set a yearly figure for giving, then relax inside it."},
-
-{"key":"POSITION jiecai_hour_stem · domain_readings.Growth","text":"In your Late Chapter you grow through young, daring people, their ventures and their nerve, with your experienced judgment on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely."},
-{"key":"POSITION jiecai_hour_stem · domain_readings.Wealth","text":"You keep your signature money habits in later life, backing bold ventures, giving generously and hearing requests that sound like opportunity. You hold your estate together with one discipline, a yearly limit on how much your yes costs. Set it, give freely inside it, and your generosity ends as a legacy instead of a leak."},
-{"key":"POSITION jiecai_hour_stem · health_line","text":"You stay lively in your Late Chapter by choosing the arena over the armchair, because idle days wear you down. Keep a physical practice with stakes, however small."},
-{"key":"POSITION jiecai_hour_stem · relations","text":"Your children and the people you mentor are young and bold, and they look to you for backing. They copy your nerve before your caution, which is the right order and an expensive one. Teach them the bookkeeping alongside the daring, and you leave them the real inheritance."},
-{"key":"POSITION jiecai_hour_stem · shadow_line","text":"You turn your support for others into a final contest when it runs too strong, giving to outgive others and to be remembered for the amounts."},
-{"key":"POSITION jiecai_hour_stem · teaser","text":"Your heirs and the juniors after you copy your boldness first. Set a budget for giving in later life, because people will ask and you will want to say yes."},
-{"key":"POSITION jiecai_hour_stem · turn_catalyst","text":"When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter."},
-{"key":"POSITION jiecai_hour_stem · turn_friction","text":"Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door."},
-
-{"key":"POSITION jiecai_month_branch · domain_readings.Career","text":"You run your career like a gambler, and bold moves feel less risky to you than standing still. In your prime you work best with stakes on the table. You suit sales, ventures, turnarounds and any work scored in public. Work beside one patient operator and you turn your daring into a business, not a story."},
-{"key":"POSITION jiecai_month_branch · domain_readings.Social","text":"At work your friends double as the people you share your bets with. You turn friends into partners and partners into costs, and your warmth stays real throughout. People trust your nerve with their hopes, so earn that trust with clear terms. You keep your friends through bold ventures by putting every deal in writing."},
-{"key":"POSITION jiecai_month_branch · domain_readings.Wealth","text":"Through your working years your money comes in surges and leaves with the people around you, through the win, the celebration, a friend’s venture and then a lighter wallet. You fix this at the vault, not at the table. Set up an automatic skim from every surge, then live richly on the rest."},
-{"key":"POSITION jiecai_month_branch · health_line","text":"You thrive on stakes and pay for them in tension, carrying each open bet into the night. Close your positions before bed, in money and otherwise."},
-{"key":"POSITION jiecai_month_branch · relations","text":"Your business partners and backers are in your bets with you, whether they joined by choice or by marrying you. They share your good years and absorb your lean ones, so tell them the odds honestly. Keep family money and venture money at separate tables."},
-{"key":"POSITION jiecai_month_branch · shadow_line","text":"If taking risks becomes who you are, you start betting to feel real rather than to win."},
-{"key":"POSITION jiecai_month_branch · turn_catalyst","text":"When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive."},
-{"key":"POSITION jiecai_month_branch · turn_friction","text":"When risk takes over, you spend each win before it lands and share out each venture in advance. Put your savings aside first and celebrate second, in that order."},
-
-{"key":"POSITION jiecai_month_stem · domain_readings.Career","text":"You come alive in work run as an open contest, with rankings, commissions and posted results. You go dull in vague group efforts and sharpen when the stakes are clear. Choose fields where your wins are measurable and your own. Your nerve unsettles quiet offices, and it is exactly what the podium pays for."},
-{"key":"POSITION jiecai_month_stem · domain_readings.Social","text":"You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth."},
-{"key":"POSITION jiecai_month_stem · health_line","text":"You run on adrenaline at work and pay for it after, because you feel each contest in your body. Cool down as deliberately as you compete."},
-{"key":"POSITION jiecai_month_stem · relations","text":"Through your Rising Chapter you measure yourself against your peers and share bets with your partners, while your parents watch with held breath. You keep these relationships strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness."},
-{"key":"POSITION jiecai_month_stem · shadow_line","text":"Your drive to win turns a colleague into a mark once it takes over, and you count your wins in their losses."},
-{"key":"POSITION jiecai_month_stem · turn_catalyst","text":"You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you."},
-{"key":"POSITION jiecai_month_stem · turn_friction","text":"You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay."},
-
-{"key":"POSITION jiecai_year_branch · domain_readings.Family","text":"As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive."},
-{"key":"POSITION jiecai_year_branch · domain_readings.Wealth","text":"Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow your money best with the limits your first home lacked. Keep one private account and one giving budget, and your generosity becomes a joy again."},
-{"key":"POSITION jiecai_year_branch · health_line","text":"You spend your reserves on people, and family seasons drain you further than you notice. Plan some time alone to recover after each gathering."},
-{"key":"POSITION jiecai_year_branch · relations","text":"Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing."},
-{"key":"POSITION jiecai_year_branch · shadow_line","text":"You grow resentful when you give too much, keeping receipts for each gift and reading them aloud."},
-{"key":"POSITION jiecai_year_branch · teaser","text":"You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first."},
-{"key":"POSITION jiecai_year_branch · turn_catalyst","text":"You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty."},
-{"key":"POSITION jiecai_year_branch · turn_friction","text":"You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly."},
-
-{"key":"POSITION jiecai_year_stem · domain_readings.Social","text":"You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes."},
-{"key":"POSITION jiecai_year_stem · domain_readings.Wealth","text":"You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts."},
-{"key":"POSITION jiecai_year_stem · health_line","text":"You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp."},
-{"key":"POSITION jiecai_year_stem · relations","text":"Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."},
-{"key":"POSITION jiecai_year_stem · shadow_line","text":"You start performing your daring when it goes too far, taking risks for the audience and paying for them alone."},
-{"key":"POSITION jiecai_year_stem · turn_catalyst","text":"When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use."},
-{"key":"POSITION jiecai_year_stem · turn_friction","text":"When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch."}
-]}
+{
+ "units": [
+  {
+   "key": "POSITION jiecai_day_branch · domain_readings.Love",
+   "text": "You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · domain_readings.Wealth",
+   "text": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · health_line",
+   "text": "Your energy follows the weather at home, rising in lively spells and wearing down in tense ones. Make peace through walks, meals and sleep, and it comes back."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · relations",
+   "text": "Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. The two of you also answer to in-laws and friends with claims of their own. Give the household one treasurer at a time, and take turns in the job."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · shadow_line",
+   "text": "Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love."
+  },
+  {
+   "key": "POSITION jiecai_day_branch · turn_catalyst",
+   "text": "When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_readings.Family",
+   "text": "In your Late Chapter you live in a lively family of children and younger relatives who have your boldness and their own sense of direction. Your household argues because it cares. Do not mistake their independence for distance, because they show love by pushing back. Set the table anyway, referee lightly, and you find the noise is the warmth."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · domain_readings.Wealth",
+   "text": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · health_line",
+   "text": "You keep real strength in later life, and real tension too, standing guard long after the watch has ended. Let your guard down each evening before sleep."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · relations",
+   "text": "Your children are strong-willed, and in later life you collect proteges with nerve and friends among the young and bold. They argue with you and stand up for you. Love them by matching their spirit, and keep your own keys, with your home and your money still in your hands."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · shadow_line",
+   "text": "Your generosity turns into one last contest when you overdo it, and you give as the final way to win."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · teaser",
+   "text": "You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · turn_catalyst",
+   "text": "You go without bold young company in later life when this side of you stays quiet. Back one bold young venture each year, with a fixed sum on it."
+  },
+  {
+   "key": "POSITION jiecai_hour_branch · turn_friction",
+   "text": "When sharing takes over in later life, your purse leaks because you treat each request as family. Set a yearly figure for giving, then relax inside it."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_readings.Growth",
+   "text": "In your Late Chapter you grow through young, daring people, their ventures and their nerve, with your experienced judgment on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · domain_readings.Wealth",
+   "text": "You keep your signature money habits in later life, backing bold ventures, giving generously and hearing requests that sound like opportunity. You hold your estate together with one discipline, a yearly limit on how much your yes costs. Set it, give freely inside it, and your generosity ends as a legacy instead of a leak."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · health_line",
+   "text": "You stay lively in your Late Chapter by choosing the arena over the armchair, because idle days wear you down. Keep a physical practice with stakes, however small."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · relations",
+   "text": "Your children and the people you mentor are young and bold, and they look to you for backing. They copy your nerve before your caution, which is the right order and an expensive one. Teach them the bookkeeping alongside the daring, and you leave them the real inheritance."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · shadow_line",
+   "text": "You turn your support for others into a final contest when it runs too strong, giving to outgive others and to be remembered for the amounts."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · teaser",
+   "text": "Your heirs and the juniors after you copy your boldness first. Set a budget for giving in later life, because people will ask and you will want to say yes."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · turn_catalyst",
+   "text": "When you retire from backing people, you keep your nerve but leave your checkbook closed. Back one small bold venture this year and stay a player in your Late Chapter."
+  },
+  {
+   "key": "POSITION jiecai_hour_stem · turn_friction",
+   "text": "Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Career",
+   "text": "You run your career like a gambler, and bold moves feel less risky to you than standing still. In your prime you work best with stakes on the table. You suit sales, ventures, turnarounds and any work scored in public. Work beside one patient operator and you turn your daring into a business, not a story."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Social",
+   "text": "At work your friends double as the people you share your bets with. You turn friends into partners and partners into costs, and your warmth stays real throughout. People trust your nerve with their hopes, so earn that trust with clear terms. You keep your friends through bold ventures by putting every deal in writing."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · domain_readings.Wealth",
+   "text": "Through your working years your money comes in surges and leaves with the people around you, through the win, the celebration, a friend’s venture and then a lighter wallet. You fix this at the vault, not at the table. Set up an automatic skim from every surge, then live richly on the rest."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · health_line",
+   "text": "You thrive on stakes and pay for them in tension, carrying each open bet into the night. Close your positions before bed, in money and otherwise."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · relations",
+   "text": "Your business partners and backers are in your bets with you, whether they joined by choice or by marrying you. They share your good years and absorb your lean ones, so tell them the odds honestly. Keep family money and venture money at separate tables."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · shadow_line",
+   "text": "If taking risks becomes who you are, you start betting to feel real rather than to win."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · turn_catalyst",
+   "text": "When you mute your taste for risk, you grow restless in safe years. Take one measured stake this year, small enough to lose gracefully, to keep your drive alive."
+  },
+  {
+   "key": "POSITION jiecai_month_branch · turn_friction",
+   "text": "When risk takes over, you spend each win before it lands and share out each venture in advance. Put your savings aside first and celebrate second, in that order."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_readings.Career",
+   "text": "You come alive in work run as an open contest, with rankings, commissions and posted results. You go dull in vague group efforts and sharpen when the stakes are clear. Choose fields where your wins are measurable and your own. Your nerve unsettles quiet offices, and it is exactly what the podium pays for."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · domain_readings.Social",
+   "text": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honored, because that person is the one colleague sure to tell you the truth."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · health_line",
+   "text": "You run on adrenaline at work and pay for it after, because you feel each contest in your body. Cool down as deliberately as you compete."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · relations",
+   "text": "Through your Rising Chapter you measure yourself against your peers and share bets with your partners, while your parents watch with held breath. You keep these relationships strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · shadow_line",
+   "text": "Your drive to win turns a colleague into a mark once it takes over, and you count your wins in their losses."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · turn_catalyst",
+   "text": "You skip the contests at work when you hold back, and your nerve goes unseen. Pick one scored contest this quarter and let your peers watch you."
+  },
+  {
+   "key": "POSITION jiecai_month_stem · turn_friction",
+   "text": "You turn meetings, friendships and even lunch into a race when your competitive streak takes over. Save your competing for the contests that pay."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_readings.Family",
+   "text": "As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · domain_readings.Wealth",
+   "text": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow your money best with the limits your first home lacked. Keep one private account and one giving budget, and your generosity becomes a joy again."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · health_line",
+   "text": "You spend your reserves on people, and family seasons drain you further than you notice. Plan some time alone to recover after each gathering."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · relations",
+   "text": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · shadow_line",
+   "text": "You grow resentful when you give too much, keeping receipts for each gift and reading them aloud."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · teaser",
+   "text": "You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · turn_catalyst",
+   "text": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty."
+  },
+  {
+   "key": "POSITION jiecai_year_branch · turn_friction",
+   "text": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Social",
+   "text": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn early to tell the two apart, because the crowd just watches when trouble comes."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · domain_readings.Wealth",
+   "text": "You grew up with money on the move, in a childhood where it shifted around, generosity flowed and little stayed in the vault for long. You inherited both the nerve and the habit of letting money slip away. Your windfalls come through the people you know, so bank a fixed share of each before the celebrating starts."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · health_line",
+   "text": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by weeks of crashing. Eat and sleep at an even pace, and your nerve stays sharp."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · relations",
+   "text": "Your father or an uncle set the weather at home with his daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · shadow_line",
+   "text": "You start performing your daring when it goes too far, taking risks for the audience and paying for them alone."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · turn_catalyst",
+   "text": "When your nerve sits idle, you watch chances go by instead of taking them. Make one small, social bet this month, since your inherited daring wakes with use."
+  },
+  {
+   "key": "POSITION jiecai_year_stem · turn_friction",
+   "text": "When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch."
+  }
+ ]
+}

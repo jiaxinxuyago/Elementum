@@ -23,15 +23,15 @@
     "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you track who conceded the last argument, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
     "teaser": "In love you need an equal, someone with a spine that matches yours. Marriage will feel like a partnership of captains, and it works when neither keeps score.",
     "domain_readings": {
-      "Love": "In love you need a spine that matches yours: romance built on leaning never holds you, and admiration is your real aphrodisiac. The marriage that works is two captains with one map. Practice being carried occasionally. It is the single hardest and most bonding move available to you.",
-      "Social": "Your social life routes through respect: friends earned as equals, kept as family, never collected. Couple-friendships suit you, allies of the household rather than audiences for it. Keep the circle small and the standards visible. People rise to them or rotate out, and both outcomes serve."
+      "Love": "You want a partner whose will matches yours, because romance built on leaning does not hold you and admiration draws you in. In marriage you do best as one of two captains sharing a single map. Let your partner carry you now and then. It is the hardest move you make, and the one that brings you closest.",
+      "Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You get on with other couples as allies of your household rather than an audience for it. Keep your circle small and let people see your standards. Some people rise to them and others drift away, and both suit you."
     },
     "life_chapter": "Your home chapter runs as a partnership of equals: the adult decades organize around a marriage or bond where neither leads by default. Expect the era’s lessons to be about yielding, not standing, you arrived already knowing how to stand. The households you build will be sturdy and frank.",
-    "relations": "The spouse is this seat’s person, and they will be your match: strong-willed, capable, unimpressed by performance. In-laws and close friends read your household as a unit. Guard against score-keeping at close range. Equals keep ledgers by instinct, and love asks you to lose count.",
-    "turn_catalyst": "Run thin, the equal bond underclaims: love held at arm’s length for safety. Close the distance first this season, on purpose.",
-    "turn_friction": "Run heavy, the partnership turns contest: two captains, one wheel, daily elections. Hand over the wheel on alternating days.",
-    "shadow_line": "Overloaded, intimacy becomes negotiation: affection with terms, warmth with a scoreboard.",
-    "health_line": "Your body mirrors the household: it settles when home is level and knots when home contests. Peace at the table is physical medicine here.",
+    "relations": "Your partner is your match, strong-willed, capable and unmoved by any show you put on. Your in-laws and close friends treat the two of you as one household. As an equal you keep a ledger by instinct, so watch for score-keeping at close range and let love make you lose count.",
+    "turn_catalyst": "If you play down your equal footing at home, you keep love at arm’s length to feel safe. Close the distance first this season, on purpose.",
+    "turn_friction": "When your marriage turns into a contest, you and your partner become two captains at one wheel, voting daily on who steers. Hand over the wheel on alternating days.",
+    "shadow_line": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection.",
+    "health_line": "Your body settles when home is calm and knots with stress when home becomes a contest. Keeping the peace at your table is how you look after your body.",
     "domain_climb": {
       "Love": {
         "headline": "You love best as an equal, or not at all.",
@@ -69,6 +69,15 @@
         "domain_climb.Social.recognition": "Your closest friends are the ones you and a partner both respect, other couples and old friends who treat your home as a unit. Because respect is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle, and you can say why each person in it is there.",
         "domain_climb.Social.lived": "So far your closest friendships have been between equals, people who did not need you to rescue them. You gave less time to the friends who wanted looking after, and you kept the level ones.",
         "domain_climb.Social.ahead": "From your mid-thirties your circle becomes a shared one, friends who know the two of you as a pair. You spend these years with fewer people than before, and you trust each of them more."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Love": "In love you need a spine that matches yours: romance built on leaning never holds you, and admiration is your real aphrodisiac. The marriage that works is two captains with one map. Practice being carried occasionally. It is the single hardest and most bonding move available to you.",
+        "domain_readings.Social": "Your social life routes through respect: friends earned as equals, kept as family, never collected. Couple-friendships suit you, allies of the household rather than audiences for it. Keep the circle small and the standards visible. People rise to them or rotate out, and both outcomes serve.",
+        "health_line": "Your body mirrors the household: it settles when home is level and knots when home contests. Peace at the table is physical medicine here.",
+        "relations": "The spouse is this seat’s person, and they will be your match: strong-willed, capable, unimpressed by performance. In-laws and close friends read your household as a unit. Guard against score-keeping at close range. Equals keep ledgers by instinct, and love asks you to lose count.",
+        "shadow_line": "Overloaded, intimacy becomes negotiation: affection with terms, warmth with a scoreboard.",
+        "turn_catalyst": "Run thin, the equal bond underclaims: love held at arm’s length for safety. Close the distance first this season, on purpose.",
+        "turn_friction": "Run heavy, the partnership turns contest: two captains, one wheel, daily elections. Hand over the wheel on alternating days."
       }
     }
   },
@@ -189,6 +198,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-day-b.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

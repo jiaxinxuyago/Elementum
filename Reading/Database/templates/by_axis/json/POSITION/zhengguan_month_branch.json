@@ -22,30 +22,30 @@
     ],
     "defline": "The Magistrate holds your strongest seat, inside your Month Gate: your working years are built on duty done properly.",
     "reading": "You feel most yourself with a clear role and a job done properly, and you look for that in every place you join. Because steady reliability earns trust, your responsibilities grow year by year, and each new rank teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you are relied on more than thanked.",
-    "teaser": "Your prime is built for responsibility: the frame of your working life is duty done properly. Titles find you midlife, and they tend to stick.",
+    "teaser": "In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you.",
     "domain_readings": {
-      "Career": "Duty done properly is the frame of your working life: your growth compounds inside institutions the way interest compounds inside banks. Midlife hands you titles that stay. The deep cost is elasticity. Renegotiate your role every few years on purpose. Structure serves best reviewed.",
-      "Growth": "You grow inside frameworks and outgrow them on schedule: each structure teaches, then confines, then hands you to the next. Honor the rhythm. The promotion beyond a frame is also a form of loyalty to it. Climb without guilt.",
-      "Social": "People organize around your steadiness: teams stabilize, committees function, chaos finds its filing system. Your influence wears reliability’s plain clothes. Know exactly what that is worth. The one who keeps things standing quietly decides what stands."
+      "Career": "You build your working life on duty done well, and you grow inside institutions the way interest compounds in a bank. In your Home Chapter you earn titles and keep them. The price is your flexibility, so renegotiate your role on purpose every few years and review the frame you work in.",
+      "Growth": "You grow inside frameworks and outgrow them on schedule, as each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
+      "Social": "When you join a team or a committee, it settles down and starts to work, because people organize themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands."
     },
     "life_chapter": "Your rising chapter builds inside great structures: the prime decades build inside structures, and the structures build you back, title by title. Expect your steadiness to become the department’s foundation. Review the building every few years. Foundations deserve architects, not just tenants.",
-    "relations": "The org chart neighbors are this seat’s people: reports who trust you, seniors who rely on you, the whole scaffolding of working bonds. They will define these decades’ friendships. Take two of them beyond the building. Colleagues age into brothers if invited.",
-    "turn_catalyst": "Run thin, the frame stays theoretical: capability unenrolled. Join the structure worth your decade this year. The engine needs a building.",
-    "turn_friction": "Run heavy, the institution becomes the identity: the badge outranking the man. Spend one weekend monthly as nobody’s title.",
-    "shadow_line": "Overloaded, the frame holds you more than up: security renamed confinement.",
-    "health_line": "Your health runs on office rhythm: regular hours suit you biologically. Guard the weekends from the weekdays, and both improve.",
+    "relations": "At work you stand inside a scaffolding of people, with reports who trust you and seniors who rely on you. These colleagues shape your friendships through these decades. Take two of them beyond the office, because colleagues you invite in age into brothers and sisters.",
+    "turn_catalyst": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
+    "turn_friction": "When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title.",
+    "shadow_line": "If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement.",
+    "health_line": "You stay well on a working rhythm, and regular hours suit your body. Guard your weekends from the working week, and you feel better in both.",
     "domain_climb": {
       "Career": {
-        "headline": "Your career grows steadily inside a structure.",
+        "headline": "Your career grows steadily inside an organisation.",
         "recognition": "You are at home inside an organisation with fixed rules and a visible ladder, and you climb it by doing every step properly. Because you need to know where you stand, open-ended jobs leave you uneasy, and a clear title settles you. Your reward is lasting rank, and the price is the freedom to move quickly.",
         "lived": "In each workplace since your late teens you have learned the rules faster than anyone hired with you, and you have kept your word in every post. Your seniors noticed your reliability early, and you were trusted with more than your age suggested.",
         "lived_past": "Through your Rising Chapter you learned the rules of each workplace faster than anyone hired with you, and you kept your word in every post. Your seniors noticed your reliability early, trusting you with more than your age suggested."
       },
       "Growth": {
-        "headline": "You grow by moving from one structure to the next.",
-        "recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving one structure for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
-        "lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure.",
-        "lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure."
+        "headline": "You grow by moving from one framework to the next.",
+        "recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+        "lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+        "lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
       },
       "Social": {
         "headline": "People rely on you to keep things steady.",
@@ -72,6 +72,22 @@
         "domain_climb.Career.lived": "Each step up since your late teens has come after you proved you could do the last one properly, and you waited to feel ready before you asked for the next. Your seniors noticed your reliability early, and you were trusted with more than your age suggested.",
         "domain_climb.Growth.lived": "You grew through formal steps from your late teens on, a qualification finished or a rank reached or a role handed to you. Each structure you joined shaped you for a few years, and you stayed in most of them a little past the point they could teach you.",
         "domain_climb.Social.recognition": "You are the one who keeps a group working, the colleague who remembers the deadline and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, and you decide more than anyone gives you credit for."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Duty done properly is the frame of your working life: your growth compounds inside institutions the way interest compounds inside banks. Midlife hands you titles that stay. The deep cost is elasticity. Renegotiate your role every few years on purpose. Structure serves best reviewed.",
+        "domain_readings.Growth": "You grow inside frameworks and outgrow them on schedule: each structure teaches, then confines, then hands you to the next. Honor the rhythm. The promotion beyond a frame is also a form of loyalty to it. Climb without guilt.",
+        "domain_readings.Social": "People organize around your steadiness: teams stabilize, committees function, chaos finds its filing system. Your influence wears reliability’s plain clothes. Know exactly what that is worth. The one who keeps things standing quietly decides what stands.",
+        "health_line": "Your health runs on office rhythm: regular hours suit you biologically. Guard the weekends from the weekdays, and both improve.",
+        "relations": "The org chart neighbors are this seat’s people: reports who trust you, seniors who rely on you, the whole scaffolding of working bonds. They will define these decades’ friendships. Take two of them beyond the building. Colleagues age into brothers if invited.",
+        "shadow_line": "Overloaded, the frame holds you more than up: security renamed confinement.",
+        "teaser": "Your prime is built for responsibility: the frame of your working life is duty done properly. Titles find you midlife, and they tend to stick.",
+        "turn_catalyst": "Run thin, the frame stays theoretical: capability unenrolled. Join the structure worth your decade this year. The engine needs a building.",
+        "turn_friction": "Run heavy, the institution becomes the identity: the badge outranking the man. Spend one weekend monthly as nobody’s title.",
+        "domain_climb.Career.headline": "Your career grows steadily inside a structure.",
+        "domain_climb.Growth.headline": "You grow by moving from one structure to the next.",
+        "domain_climb.Growth.recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving one structure for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+        "domain_climb.Growth.lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure.",
+        "domain_climb.Growth.lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure."
       }
     }
   },
@@ -201,6 +217,90 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-month-branch.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_climb.Career.headline",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
+    },
+    {
+      "field": "domain_climb.Growth.headline",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
+    },
+    {
+      "field": "domain_climb.Growth.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
     }
   ]
 }

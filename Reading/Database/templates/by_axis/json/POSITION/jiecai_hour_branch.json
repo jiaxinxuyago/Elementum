@@ -21,17 +21,17 @@
     ],
     "defline": "The Rival lives inside your Hour Gate: what you build in later life you will share, and you will defend your part of it.",
     "reading": "Your later life stays loud and full, with children or younger relatives or someone you train arguing with you and for you. Because you value being matched more than being obeyed, you are drawn to the bold ones, and you give them more than you promised yourself. You share most of what you build late, and you hold on to your part only where you fixed its size early.",
-    "teaser": "The people who come after you will have your fire and their own ideas. Late in life, generosity is your grace and your leak: give on purpose, not on request.",
+    "teaser": "You pass your boldness to those who follow, and they add their own ideas. Your late generosity is your grace and your leak, so give on purpose, not on request.",
     "domain_readings": {
-      "Family": "Your late family life is vivid: heirs with your fire and their own compass, a household that debates because it cares. Do not mistake their independence for distance. The Rival’s children love by contending. Set the table anyway, referee lightly, and the noise turns out to be the warmth.",
-      "Wealth": "Late wealth needs a gatekeeper, and it should be you on your clearest day: claims will come dressed as family, opportunity, and honor. Fix your giving number annually, protect the floor beneath your own feet first. Generosity from a defended base reads as blessing. From an open vault it reads as weather."
+      "Family": "In your Late Chapter you live in a lively family of children and younger relatives who have your boldness and their own sense of direction. Your household argues because it cares. Do not mistake their independence for distance, because they show love by pushing back. Set the table anyway, referee lightly, and you find the noise is the warmth.",
+      "Wealth": "In later life you guard your own money, deciding on your clearest days. Requests reach you in the name of family, opportunity and honor. Set your giving figure once a year and protect the floor under your own feet first. Give from that safe base and people feel blessed, but give without limit and they take it for granted."
     },
     "life_chapter": "Your late chapter stays loud: heirs with opinions, ventures that refuse retirement, a household that debates at dinner. The last decades run warmer and riskier than most people’s, and they suit you. Keep the fire. Fence the fuel.",
-    "relations": "Children and the youngest circle are this seat’s people: strong-willed heirs, proteges with nerve, late friendships with the young and bold. They will contend with you and for you. Love them by matching them, and by keeping your own keys.",
-    "turn_catalyst": "Run thin, the seat wants company late: back one young bold thing a year, with a number on it.",
-    "turn_friction": "Run heavy, the shared purse leaks late: every request lands as family. Fix the yearly figure, then relax inside it.",
-    "shadow_line": "Overloaded, generosity becomes the last contest: giving as the final way to win.",
-    "health_line": "Late strength is real here, and so is late tension: the body holds guard duty long after the watch ends. Put the armor down nightly.",
+    "relations": "Your children are strong-willed, and in later life you collect proteges with nerve and friends among the young and bold. They argue with you and stand up for you. Love them by matching their spirit, and keep your own keys, with your home and your money still in your hands.",
+    "turn_catalyst": "You go without bold young company in later life when this side of you stays quiet. Back one bold young venture each year, with a fixed sum on it.",
+    "turn_friction": "When sharing takes over in later life, your purse leaks because you treat each request as family. Set a yearly figure for giving, then relax inside it.",
+    "shadow_line": "Your generosity turns into one last contest when you overdo it, and you give as the final way to win.",
+    "health_line": "You keep real strength in later life, and real tension too, standing guard long after the watch has ended. Let your guard down each evening before sleep.",
     "domain_climb": {
       "Family": {
         "headline": "Your family grows louder, and dearer, with age.",
@@ -72,6 +72,16 @@
       "retired_2026-11-29_dom_p2": {
         "domain_climb.Family.ahead": "From your late forties the people after you compete for your attention, and each of them is sure their claim comes first. You enjoy those years most while your own keys stay in your pocket, because they run warmer and riskier than most people's.",
         "domain_climb.Wealth.ahead": "From your late forties your money turns into common ground, pooled with friends and split among the people after you. You divide it fairly enough that nobody needs to keep score."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "Your late family life is vivid: heirs with your fire and their own compass, a household that debates because it cares. Do not mistake their independence for distance. The Rival’s children love by contending. Set the table anyway, referee lightly, and the noise turns out to be the warmth.",
+        "domain_readings.Wealth": "Late wealth needs a gatekeeper, and it should be you on your clearest day: claims will come dressed as family, opportunity, and honor. Fix your giving number annually, protect the floor beneath your own feet first. Generosity from a defended base reads as blessing. From an open vault it reads as weather.",
+        "health_line": "Late strength is real here, and so is late tension: the body holds guard duty long after the watch ends. Put the armor down nightly.",
+        "relations": "Children and the youngest circle are this seat’s people: strong-willed heirs, proteges with nerve, late friendships with the young and bold. They will contend with you and for you. Love them by matching them, and by keeping your own keys.",
+        "shadow_line": "Overloaded, generosity becomes the last contest: giving as the final way to win.",
+        "teaser": "The people who come after you will have your fire and their own ideas. Late in life, generosity is your grace and your leak: give on purpose, not on request.",
+        "turn_catalyst": "Run thin, the seat wants company late: back one young bold thing a year, with a number on it.",
+        "turn_friction": "Run heavy, the shared purse leaks late: every request lands as family. Fix the yearly figure, then relax inside it."
       }
     }
   },
@@ -192,6 +202,54 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
       "date": "2026-11-29",
       "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

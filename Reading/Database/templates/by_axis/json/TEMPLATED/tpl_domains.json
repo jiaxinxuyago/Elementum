@@ -17,7 +17,7 @@
       },
       "Family": {
         "month": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.",
-        "day": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns.",
+        "day": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the habits of your earlier years into each new decade.",
         "hour": "In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close."
       },
       "Health": {
@@ -119,6 +119,9 @@
         "domain_gaps.Social.hour": "From your late forties, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.",
         "domain_gaps.Mind.hour": "From your late forties, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention.",
         "domain_gaps.Growth.hour": "From your late forties, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_gaps.Family.day": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns."
       }
     },
     "domain_waiting": {
@@ -444,6 +447,12 @@
       "adopted_from": "ComparativeAnalysis/Handoffs/2026-10-17-domains/rulings-2026-11-29/items.json",
       "date": "2026-11-29",
       "ruling": "owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3"
+    },
+    {
+      "field": "domain_gaps.Family.day",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"your earlier gates\")"
     }
   ]
 }

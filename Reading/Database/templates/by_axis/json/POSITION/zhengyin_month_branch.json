@@ -22,18 +22,18 @@
     ],
     "defline": "The Sage holds your strongest seat, inside your Month Gate: your working years are carried by steady learning.",
     "reading": "You keep studying long after the people around you have stopped, and what you know sits under everything you do. Because learning is how you feel safe, you prepare thoroughly for every step, and you wait to feel ready before you put yourself forward at work. Your ability has outrun your confidence for years, and the people who taught you saw it before you did. You grow at your own careful pace, and you are usually the last to see how far you have come.",
-    "teaser": "Your prime is carried by learning: the deeper the study, the steadier the rise. Let your name rest on what you know, and it ages well.",
+    "teaser": "In your prime learning lifts you, and the deeper your study goes, the steadier your climb. Let your reputation rest on what you know, because that ages well.",
     "domain_readings": {
-      "Mind": "Learning carries your working life: the deeper the study, the steadier the rise. Your name comes to rest on what you know, and it ages the way references beat headlines. Publish, apply, teach before you feel ready. Your readiness always lagged your ability by years.",
-      "Career": "Midlife converts your knowledge into quiet authority: students into allies, reading into rank. The career compounds through depth, never through noise. Trust the conversion. What you studied in obscurity gets promoted in daylight, reliably, on this seat’s schedule.",
-      "Growth": "The hazard of your growth is gentle: shelter can become a reason to wait. Comfortable competence delays the leap this seat was built for. Set launch dates and honor them. Growth here needs deadlines the way gardens need fences."
+      "Mind": "You build your working life on learning, and the deeper you study, the steadier you rise. Your name settles on what you know, and it ages the way a good reference outlasts a headline. Publish, apply and teach before you feel ready, because your readiness has trailed your ability by years.",
+      "Career": "As your working years go on, you turn what you know into quiet authority, your students into allies and your reading into rank. You rise through depth, not noise. Trust that process, because what you studied out of sight is what gets you promoted in daylight, on its own steady schedule.",
+      "Growth": "You face a gentle risk as you grow, because shelter can turn into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence."
     },
     "life_chapter": "Your rising chapter studies its way upward: the prime decades bank knowledge and midlife pays it out as authority. Expect the slow compounding to look like luck by fifty. It was homework. Set deadlines through these years, because your depth never volunteers its own.",
-    "relations": "Teachers and students are this seat’s people, and the roles alternate: mentors who deepened you, then learners who sharpen you by asking. Family may not follow the studies. They follow the calm the studies produce. Both are the inheritance.",
-    "turn_catalyst": "Run thin, the depth defers: knowledge banked, application postponed. Teach or apply one thing this quarter. Depth pays only when drawn.",
-    "turn_friction": "Run heavy, the study shelters too well: learning as delay. Book the leap with a date on it.",
-    "shadow_line": "Overloaded, preparation becomes the profession: forever nearly ready.",
-    "health_line": "Your system thrives on scholarly rhythm: reading, walking, sleeping in order. Chaos taxes you doubly. Keep the days shaped, and the mind keeps the body.",
+    "relations": "Your teachers and your students take turns in your working life, first the mentors who deepened you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. Count both as part of your inheritance.",
+    "turn_catalyst": "If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it.",
+    "turn_friction": "When study turns into shelter, you use learning as a way to put off the leap. Book that leap with a date on it.",
+    "shadow_line": "When preparation takes over, you make it your profession and stay forever nearly ready.",
+    "health_line": "You thrive on a scholar’s rhythm of reading, walking and steady sleep, and chaos costs you double. Keep your days shaped, and your mind keeps your body well.",
     "domain_climb": {
       "Mind": {
         "headline": "You learn steadily, and the learning holds.",
@@ -75,6 +75,17 @@
       },
       "retired_2026-11-14_p0_wording": {
         "teaser": "Your prime is carried by learning: the deeper the study, the steadier the rise. Expect your name to rest on what you know, and to age well."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Midlife converts your knowledge into quiet authority: students into allies, reading into rank. The career compounds through depth, never through noise. Trust the conversion. What you studied in obscurity gets promoted in daylight, reliably, on this seat’s schedule.",
+        "domain_readings.Growth": "The hazard of your growth is gentle: shelter can become a reason to wait. Comfortable competence delays the leap this seat was built for. Set launch dates and honor them. Growth here needs deadlines the way gardens need fences.",
+        "domain_readings.Mind": "Learning carries your working life: the deeper the study, the steadier the rise. Your name comes to rest on what you know, and it ages the way references beat headlines. Publish, apply, teach before you feel ready. Your readiness always lagged your ability by years.",
+        "health_line": "Your system thrives on scholarly rhythm: reading, walking, sleeping in order. Chaos taxes you doubly. Keep the days shaped, and the mind keeps the body.",
+        "relations": "Teachers and students are this seat’s people, and the roles alternate: mentors who deepened you, then learners who sharpen you by asking. Family may not follow the studies. They follow the calm the studies produce. Both are the inheritance.",
+        "shadow_line": "Overloaded, preparation becomes the profession: forever nearly ready.",
+        "teaser": "Your prime is carried by learning: the deeper the study, the steadier the rise. Let your name rest on what you know, and it ages well.",
+        "turn_catalyst": "Run thin, the depth defers: knowledge banked, application postponed. Teach or apply one thing this quarter. Depth pays only when drawn.",
+        "turn_friction": "Run heavy, the study shelters too well: learning as delay. Book the leap with a date on it."
       }
     }
   },
@@ -209,6 +220,60 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), P0 wording pass",
       "date": "2026-11-14",
       "ruling": "owner PR1 A (2026-11-05), priority list #2 P0: no fate or forecast wording (BIZ_07 pillar 3, PL2 A); dispatched 2026-11-14"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

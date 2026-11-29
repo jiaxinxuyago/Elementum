@@ -21,17 +21,17 @@
     ],
     "defline": "The Magistrate lives inside your Day Gate, the seat of your partner: you love seriously, with promises meant to last.",
     "reading": "You want love that is committed and clear, with a partner whose word holds as firmly as yours. Because keeping promises is how you show care, you judge a partner from the start by what they do on ordinary days. Over time that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. The home you build with a partner becomes the steadiest place in your family, and you keep it that way on purpose.",
-    "teaser": "You are built for committed love: a principled partner, a household that runs on kept promises. Marriage steadies your whole chart, and it arrives with weight and stays.",
+    "teaser": "You are made for committed love, a principled partner and a home run on kept promises. Your life steadies once you marry, and you want romance with weight that stays.",
     "domain_readings": {
-      "Love": "You are built for committed love: a principled partner, promises kept on ordinary days, romance that arrives with weight and stays. Things settle for you once the ring does. Choose character first, chemistry a close second, and honor the small ceremonies. This palace runs on kept form.",
-      "Family": "Your household runs on kept promises: standards visible, duties shared, a home other families point to. The order is real affection wearing its work clothes. Add the unscheduled tenderness. A correct house with warm corners is the full inheritance."
+      "Love": "You are happiest in committed love, with a principled partner, promises kept on ordinary days and a romance that lands with weight and stays put. You feel settled once the ring is on. Choose character first and chemistry a close second, and keep up the small ceremonies, because your love lives on the forms you keep.",
+      "Family": "You run your household on kept promises, with clear standards and shared duties, and other families point to your home as an example. When you keep things in order, you are showing real affection in its work clothes. Add tenderness that is not on the schedule, because what you truly hand down is a correct home that is also warm."
     },
     "life_chapter": "Your home chapter formalizes beautifully: the adult decades favor the long vow, the stable household, love as kept structure. Expect marriage to steady your whole chart and to deepen by anniversary. The era honors form. Fill the form with warmth, deliberately, forever.",
-    "relations": "The principled partner is this seat’s person: someone whose word holds like yours, building a household on mutual reliability. In-laws respect the marriage almost immediately. Keep the courtship alive inside the contract. Vows are the walls. Romance is the heating.",
-    "turn_catalyst": "Run thin, the vow waits unspoken: commitment ready, formality postponed. Formalize something this year. Your love language is architecture.",
-    "turn_friction": "Run heavy, the marriage becomes administration: love filed correctly. Un-schedule one evening weekly and see what happens.",
-    "shadow_line": "Overloaded, the promise outweighs the person: duty attended, spouse assumed.",
-    "health_line": "Your body thrives inside domestic order: regular meals, shared routines, early nights. The household schedule is half your medicine.",
+    "relations": "Your partner’s word holds as well as your own, and together you build a household where each of you relies on the other. Your in-laws respect the marriage almost from the start. Keep courting your partner inside the commitment, because the vows put up the walls and romance keeps the house warm.",
+    "turn_catalyst": "If you hold back at home, you feel ready to commit and leave the vow unspoken. Make something official this year, because building is how you show love.",
+    "turn_friction": "When duty takes over your marriage, you run your love like an office and file it correctly. Leave one evening a week unplanned and see what happens.",
+    "shadow_line": "When you let your promise outweigh the person you made it to, you see to every duty at home and take your partner for granted.",
+    "health_line": "At home you stay well on regular meals, shared routines and early nights. Keep to the household schedule, because it does half the work of keeping you well.",
     "domain_climb": {
       "Love": {
         "headline": "You love with promises, and you keep them.",
@@ -43,9 +43,9 @@
       "Family": {
         "headline": "Your home runs on kept promises.",
         "recognition": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
-        "lived": "Your family life has been built on structure, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+        "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
         "ahead": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
-        "lived_past": "In your late thirties and forties your family life ran on structure, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
+        "lived_past": "In your late thirties and forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
       }
     },
     "__ore": {
@@ -67,6 +67,18 @@
         "domain_climb.Family.recognition": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. Your family feels secure with you, and some of them wish you were less strict.",
         "domain_climb.Family.lived": "Your family life has been built on structure, with regular meals, shared duties and arrangements that hold. Relatives on both sides have come to trust your household, and you have been the one who kept its promises when others forgot.",
         "domain_climb.Family.ahead": "From your mid-thirties your home becomes the steady centre of your family, the place relatives turn to and point to. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "Your household runs on kept promises: standards visible, duties shared, a home other families point to. The order is real affection wearing its work clothes. Add the unscheduled tenderness. A correct house with warm corners is the full inheritance.",
+        "domain_readings.Love": "You are built for committed love: a principled partner, promises kept on ordinary days, romance that arrives with weight and stays. Things settle for you once the ring does. Choose character first, chemistry a close second, and honor the small ceremonies. This palace runs on kept form.",
+        "health_line": "Your body thrives inside domestic order: regular meals, shared routines, early nights. The household schedule is half your medicine.",
+        "relations": "The principled partner is this seat’s person: someone whose word holds like yours, building a household on mutual reliability. In-laws respect the marriage almost immediately. Keep the courtship alive inside the contract. Vows are the walls. Romance is the heating.",
+        "shadow_line": "Overloaded, the promise outweighs the person: duty attended, spouse assumed.",
+        "teaser": "You are built for committed love: a principled partner, a household that runs on kept promises. Marriage steadies your whole chart, and it arrives with weight and stays.",
+        "turn_catalyst": "Run thin, the vow waits unspoken: commitment ready, formality postponed. Formalize something this year. Your love language is architecture.",
+        "turn_friction": "Run heavy, the marriage becomes administration: love filed correctly. Un-schedule one evening weekly and see what happens.",
+        "domain_climb.Family.lived": "Your family life has been built on structure, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+        "domain_climb.Family.lived_past": "In your late thirties and forties your family life ran on structure, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
       }
     }
   },
@@ -174,6 +186,66 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-day-a.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\" is the Blueprint's chart term)"
+    },
+    {
+      "field": "domain_climb.Family.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 5: \"structure\")"
     }
   ]
 }

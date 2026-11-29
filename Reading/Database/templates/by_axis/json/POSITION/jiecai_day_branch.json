@@ -23,15 +23,15 @@
     "reading": "You are drawn to bold partners with strong opinions and their own way with money, and a mild love has rarely held you long. Because you feel most alive when someone pushes back, your home is lively and loud, full of debate and shared bets. Money is where the two of you clash most, since you both want your way. You keep the peace best where each of you holds an account of your own, and the arguments turn back to love.",
     "teaser": "You fall for bold ones, partners with fire and opinions. Home will never be dull, and it stays happy when the money keeps separate lanes.",
     "domain_readings": {
-      "Love": "You fall for fire: partners with opinions, appetites, and their own way with money. Mild love bores you within a season, and you know it. The marriage that lasts will be vivid, occasionally loud, and genuinely alive. Choose the flame that warms without needing to win.",
-      "Wealth": "Money at close range runs contested: two strong wills, one household, accounts that blur affectionately and sting later. The fix is architectural, separate lanes, one shared road, terms agreed in calm weather. Do it early and the vividness stays fun. Skip it and every argument finds the wallet."
+      "Love": "You are drawn to partners with fire in them, people with opinions, big appetites and money they manage themselves. You tire of a mild love within a season, and you know it. You last longest in a marriage that stays vivid, loud at times and fully alive. Choose the one whose fire warms you without needing to win.",
+      "Wealth": "You and your partner are two strong wills in one household, and money is where you clash. You let your accounts blur fondly, and later it stings. Give each of you a separate lane and share one road, on terms agreed on a calm day. Do this early to keep the liveliness fun, or every argument turns to money."
     },
     "life_chapter": "Your home chapter is a lively one: the adult decades build a household with weather in it, passion, debate, shared bets, real warmth. Expect the era to test ownership more than affection. The couples version of you thrives on declared terms and honest fire. Arrange both.",
-    "relations": "The spouse is this seat’s person: bold, opinionated, financially their own creature. You chose fire on purpose, so warm yourself instead of fighting it. In-laws and friends will have claims too. The household needs one treasurer and it should probably rotate.",
-    "turn_catalyst": "Run thin, the vividness dims to politeness: a fire tended down to embers. Argue about something honest this week. The marriage runs on live current.",
-    "turn_friction": "Run heavy, the contest moves into the kitchen: love scored, money weaponized. Return the scoreboard to the garage.",
-    "shadow_line": "Overloaded, passion becomes rivalry at home: winning arguments, losing evenings.",
-    "health_line": "Your body reads the household weather: vivid seasons energize, contested ones erode. Make peace physically, walks, meals, sleep, and the vitality returns.",
+    "relations": "Your partner is bold, full of opinions and financially independent. You chose that fire on purpose, so warm yourself at it instead of fighting it. The two of you also answer to in-laws and friends with claims of their own. Give the household one treasurer at a time, and take turns in the job.",
+    "turn_catalyst": "When the arguing stops at home, you let your marriage cool from passion into politeness, a fire burned down to embers. Have one honest argument with your partner this week.",
+    "turn_friction": "When competing runs your home life, you keep score with your partner over love and money. Leave the scoreboard outside the house.",
+    "shadow_line": "Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love.",
+    "health_line": "Your energy follows the weather at home, rising in lively spells and wearing down in tense ones. Make peace through walks, meals and sleep, and it comes back.",
     "domain_climb": {
       "Love": {
         "headline": "Your love runs on sharing, and on keeping count.",
@@ -69,6 +69,15 @@
         "domain_climb.Wealth.recognition": "You treat money in a relationship as joint, and you give freely when a partner wants something. Because loyalty to the person beside you outweighs any careful plan, the shared accounts blur and the arguments arrive later. You stay calmest about money when your share and theirs are kept apart, and you seldom manage it.",
         "domain_climb.Wealth.lived": "Your money has risen and fallen with the people you lived with, generous seasons followed by tight ones. You have paid for a partner's plans more than once, and you found it easier to give than to talk about it afterwards.",
         "domain_climb.Wealth.ahead": "Money and love move together in your household from your mid-thirties, and the stakes on both rise. You earn well with a partner in these years, and the arguments ease whenever your money and theirs sit in separate names."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Love": "You fall for fire: partners with opinions, appetites, and their own way with money. Mild love bores you within a season, and you know it. The marriage that lasts will be vivid, occasionally loud, and genuinely alive. Choose the flame that warms without needing to win.",
+        "domain_readings.Wealth": "Money at close range runs contested: two strong wills, one household, accounts that blur affectionately and sting later. The fix is architectural, separate lanes, one shared road, terms agreed in calm weather. Do it early and the vividness stays fun. Skip it and every argument finds the wallet.",
+        "health_line": "Your body reads the household weather: vivid seasons energize, contested ones erode. Make peace physically, walks, meals, sleep, and the vitality returns.",
+        "relations": "The spouse is this seat’s person: bold, opinionated, financially their own creature. You chose fire on purpose, so warm yourself instead of fighting it. In-laws and friends will have claims too. The household needs one treasurer and it should probably rotate.",
+        "shadow_line": "Overloaded, passion becomes rivalry at home: winning arguments, losing evenings.",
+        "turn_catalyst": "Run thin, the vividness dims to politeness: a fire tended down to embers. Argue about something honest this week. The marriage runs on live current.",
+        "turn_friction": "Run heavy, the contest moves into the kitchen: love scored, money weaponized. Return the scoreboard to the garage."
       }
     }
   },
@@ -189,6 +198,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-day-b.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

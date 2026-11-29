@@ -357,7 +357,7 @@ export const DOMAINS_CONTENT = {
      "headline": "You love best with time alone built in.",
      "recognition": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
      "lived": "The people you have loved so far have fallen into two kinds, those who let your private hours be and those who took your silences personally. You have stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance.",
-     "ahead": "The bond you make from your mid-thirties takes your private hours as part of love and not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
+     "ahead": "From your mid-thirties you build a love that counts your private hours as part of it, not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
      "lived_past": "In your late thirties and forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
     },
     "Mind": {
@@ -844,7 +844,7 @@ export const DOMAINS_CONTENT = {
      "headline": "You love by keeping a life running for two.",
      "recognition": "You show love by providing, the rent covered and the car serviced before a partner thinks to ask. Because steady provision is how you feel secure, you trust a partner who treats shared money as carefully as you do. You let romance fade when the accounts fill every evening.",
      "lived": "The partners who have lasted with you so far cared about upkeep and careful money as much as you did. You have kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards.",
-     "ahead": "From thirty-five on, love becomes the steadiest thing in your life, a partnership built on joint accounts and savings set aside for both of you. Your warmest seasons in these years are the ones where romance keeps its place beside the upkeep.",
+     "ahead": "From your mid-thirties you make love the steadiest part of your life, a partnership built on joint accounts and savings set aside for you both. You keep your warmest years by giving romance its place beside the upkeep.",
      "lived_past": "In your late thirties and forties the partners who lasted cared about upkeep and careful money as much as you did. You kept the everyday running so well in each of them that you noticed the quiet in the romance only afterwards."
     },
     "Family": {
@@ -966,9 +966,9 @@ export const DOMAINS_CONTENT = {
     "Family": {
      "headline": "Your home runs on kept promises.",
      "recognition": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
-     "lived": "Your family life has been built on structure, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
+     "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others forgot, you have been the one who kept the household's promises, and relatives on both sides have come to trust it.",
      "ahead": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
-     "lived_past": "In your late thirties and forties your family life ran on structure, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
+     "lived_past": "In your late thirties and forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
     }
    }
   },
@@ -1004,7 +1004,7 @@ export const DOMAINS_CONTENT = {
     },
     "Career": {
      "headline": "You rise at work by being reliable.",
-     "recognition": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect structure, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
+     "recognition": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect order and clear rules, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
      "lived": "Your work has shifted toward oversight in your Late Chapter, a senior post or a place on a board or a role answering for the people below you. You were trusted with the running of things you once only served, a responsibility you have carried without a slip.",
      "ahead": "Once your Late Chapter opens, you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold."
     }
@@ -1013,16 +1013,16 @@ export const DOMAINS_CONTENT = {
   "zhengguan_month_branch": {
    "domains": {
     "Career": {
-     "headline": "Your career grows steadily inside a structure.",
+     "headline": "Your career grows steadily inside an organisation.",
      "recognition": "You are at home inside an organisation with fixed rules and a visible ladder, and you climb it by doing every step properly. Because you need to know where you stand, open-ended jobs leave you uneasy, and a clear title settles you. Your reward is lasting rank, and the price is the freedom to move quickly.",
      "lived": "In each workplace since your late teens you have learned the rules faster than anyone hired with you, and you have kept your word in every post. Your seniors noticed your reliability early, and you were trusted with more than your age suggested.",
      "lived_past": "Through your Rising Chapter you learned the rules of each workplace faster than anyone hired with you, and you kept your word in every post. Your seniors noticed your reliability early, trusting you with more than your age suggested."
     },
     "Growth": {
-     "headline": "You grow by moving from one structure to the next.",
-     "recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving one structure for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
-     "lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure.",
-     "lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years a structure trusted you with more, when it handed you a clear duty and a clear measure."
+     "headline": "You grow by moving from one framework to the next.",
+     "recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+     "lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+     "lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
     },
     "Social": {
      "headline": "People rely on you to keep things steady.",
@@ -1056,7 +1056,7 @@ export const DOMAINS_CONTENT = {
      "lived": "You knew the rules of your first home without being told, and you rarely needed correcting. You came into your teens holding yourself to an older relative's standards as strictly as if they were your own."
     },
     "Growth": {
-     "headline": "You grow best inside a clear structure.",
+     "headline": "You grow best where the rules are clear.",
      "recognition": "You grow by finishing what you start, the course completed and the level passed and the standard met. Because order is where you first felt secure, you do well wherever the steps are clear and lose heart when they are not. You climb steadily, further in the end than people who started faster.",
      "lived": "Through your first school years you built a record of steady progress, each year finished well and responsibilities taken on early. By fifteen you were the one the adults in charge trusted with a role, measuring your growth by the steps you had completed."
     }
@@ -1461,7 +1461,7 @@ export const DOMAINS_CONTENT = {
    },
    "Career": {
     "helping": {
-     "ahead": "Your work gains structure, a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+     "ahead": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
      "lived": "Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well."
     },
     "heavy": {
@@ -1618,7 +1618,7 @@ export const DOMAINS_CONTENT = {
   },
   "Family": {
    "month": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.",
-   "day": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the ways your earlier gates set as each decade turns.",
+   "day": "From your mid-thirties you shape family life around a partner and the home you keep, carrying the habits of your earlier years into each new decade.",
    "hour": "In your Late Chapter, you meet your family through the people after you, with each decade deciding who gathers close."
   },
   "Health": {

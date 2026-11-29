@@ -21,17 +21,17 @@
     ],
     "defline": "The Magistrate stands at your Month Gate, in plain view: at work people see someone reliable and ready for promotion.",
     "reading": "Your record speaks for you, and the answer it gets is responsibility and rank. Because you are seen as correct and dependable, titles come to you in steady order, and they stay. In your circle you are the one made responsible, the person others call when something must be done properly. Your name matters more than your pay in these years, and over time it raises your pay as well.",
-    "teaser": "The working world sees the officer in you: reliable, correct, promotable. Your career climbs by rank and record, and your name will matter more than your salary.",
+    "teaser": "You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary.",
     "domain_readings": {
-      "Career": "The working world sees the officer in you: reliable, correct, promotable, and it responds with rank. Titles find you and stick. Your name will matter more than your salary and eventually decide it. Keep the record clean and the climb takes care of itself.",
-      "Social": "You are the one made responsible: emergency contact of departments, keeper of the calendars, the colleague adults trust. It is how your circle pays respect. Accept the role and price it. Also keep one lawless hobby. Even judges need a garden."
+      "Career": "At work people see the officer in you, reliable, correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
+      "Social": "Your circle makes you the responsible one, the emergency contact for whole departments, the keeper of the calendars, the colleague the grown-ups trust. That is how they show you respect. Accept the role and put a price on it, and keep one hobby with no rules, because even a judge needs a garden."
     },
     "life_chapter": "Your rising chapter climbs by record: the prime decades stack titles, references, and a name that opens doors before you knock. Expect promotion by trust rather than campaign. The era rewards your correctness with rank, and rank with more correctness. Schedule some mischief.",
-    "relations": "The promoting elders are this seat’s people: bosses who trusted early, mentors who wrote the letters, seniors who said your name in the right meetings. Repay them by becoming one. The ladder you climbed stays standing only if you hold it for the next.",
-    "turn_catalyst": "Run thin, the record goes unread: correctness kept, candidacy never filed. Apply upward this quarter. The name is stronger than you price it.",
-    "turn_friction": "Run heavy, the office follows you home: rank worn at dinner. Leave the title at the door with the shoes.",
-    "shadow_line": "Overloaded, the position replaces the person: respected title, unvisited self.",
-    "health_line": "Your body performs its duties and postpones its complaints: symptoms filed under later. Open that file quarterly, with a professional.",
+    "relations": "Your bosses trusted you early, your mentors wrote the letters and your seniors said your name in the right meetings. Repay them by becoming that person for someone coming up behind you. The ladder you climbed stays standing only while you hold it for the next one up.",
+    "turn_catalyst": "You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think.",
+    "turn_friction": "When your rank follows you home, you wear it at the dinner table as if you were still at the office. Leave your title at the door with your shoes.",
+    "shadow_line": "When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it.",
+    "health_line": "You carry on with your duties and file your body’s aches and strains under later. Open that file once a season with a professional.",
     "domain_climb": {
       "Career": {
         "headline": "Your record earns you rank.",
@@ -60,6 +60,16 @@
         "domain_climb.Career.lived": "People who trusted you early have put your name forward since your late teens, a manager or a mentor who saw the clean record. Your references have opened doors for you more than once, and you have rarely had to ask for a step up.",
         "domain_climb.Social.recognition": "Your friends and colleagues hand you the keys, the calendar and the emergency. Because people trust you on sight, you get the duty along with the respect, and you rarely refuse it. Your social life runs on reliability, and you have less time for fun than the people who lean on you.",
         "domain_climb.Social.lived": "From your late teens you have been the dependable one in every group, the friend who organised and the colleague who covered. At least once that role cost you a weekend or a holiday you had planned for yourself, and you gave it up without complaint."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "The working world sees the officer in you: reliable, correct, promotable, and it responds with rank. Titles find you and stick. Your name will matter more than your salary and eventually decide it. Keep the record clean and the climb takes care of itself.",
+        "domain_readings.Social": "You are the one made responsible: emergency contact of departments, keeper of the calendars, the colleague adults trust. It is how your circle pays respect. Accept the role and price it. Also keep one lawless hobby. Even judges need a garden.",
+        "health_line": "Your body performs its duties and postpones its complaints: symptoms filed under later. Open that file quarterly, with a professional.",
+        "relations": "The promoting elders are this seat’s people: bosses who trusted early, mentors who wrote the letters, seniors who said your name in the right meetings. Repay them by becoming one. The ladder you climbed stays standing only if you hold it for the next.",
+        "shadow_line": "Overloaded, the position replaces the person: respected title, unvisited self.",
+        "teaser": "The working world sees the officer in you: reliable, correct, promotable. Your career climbs by rank and record, and your name will matter more than your salary.",
+        "turn_catalyst": "Run thin, the record goes unread: correctness kept, candidacy never filed. Apply upward this quarter. The name is stronger than you price it.",
+        "turn_friction": "Run heavy, the office follows you home: rank worn at dinner. Leave the title at the door with the shoes."
       }
     }
   },
@@ -155,6 +165,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-month-stem.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

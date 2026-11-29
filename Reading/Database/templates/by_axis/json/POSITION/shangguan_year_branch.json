@@ -21,17 +21,17 @@
     ],
     "defline": "The Virtuoso lives inside your Year Gate: underneath your childhood ran a quiet disagreement with the way things were done at home.",
     "reading": "You asked why before most children do, and the habit of doubting first has stayed with you. Because you learned early to trust your own judgement over what you were told, you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out.",
-    "teaser": "Underneath your story runs an early refusal: some rule at home never fit, and you knew it young. That edge becomes brilliance once it stops needing an audience.",
+    "teaser": "You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience.",
     "domain_readings": {
-      "Family": "Some rule at home never fit and you knew it young: the refusal underneath your story is old and honest. As an adult, your family relationships flourish exactly where honesty is allowed. Keep telling the truth kindly. The relatives who can hear it become your real ones.",
-      "Growth": "You grow by improving what you are handed: doubting first, testing second, upgrading third. It makes you allergic to received wisdom and brilliant at revision. Give the doubt real material, systems, drafts, broken things, and it turns from rebellion into engineering."
+      "Family": "You knew young that some rule at home did not fit you, and that old refusal under your story is an honest one. As an adult you get on best with family wherever honesty is allowed. Keep telling the truth kindly, and the relatives who can hear it become your real family.",
+      "Growth": "You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material, like systems, drafts and broken things, and it turns from rebellion into engineering."
     },
     "life_chapter": "Your early chapter carried a quiet refusal: something in the first house never fit, and the misfit became your engine. Expect the themes of those years, seeing through, speaking up, paying for it, to mature into your finest professional instincts. The friction was the curriculum.",
-    "relations": "The household you outgrew is this seat’s people: family loved fiercely and argued with honestly, sometimes in the same sentence. The bond survives on truth with warmth. Deliver both together, always. Truth alone was the childhood. Warmth alone would be surrender.",
-    "turn_catalyst": "Run thin, the refusal rusts inward: dissatisfaction without revision. Fix one thing you complain about this month. The engine wants work.",
-    "turn_friction": "Run heavy, everything reads as the old rule: bosses become parents, feedback becomes control. Sort the past from the present before replying.",
-    "shadow_line": "Overloaded, the rebel needs the cage: freedom feeling empty without something to refuse.",
-    "health_line": "Old friction lives in the body as vigilance: jaw, shoulders, shallow breath. Unclench on schedule. The war ended, tell the troops.",
+    "relations": "You outgrew the family you grew up with, and you love them fiercely and argue with them honestly, at times in the same sentence. What keeps you close is truth with warmth, so give them both at once. Truth alone was your childhood, and warmth alone would be a surrender.",
+    "turn_catalyst": "When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work.",
+    "turn_friction": "When every exchange feels like the old house rule, you treat bosses as parents and hear feedback as control. Sort the past from the present before you reply.",
+    "shadow_line": "If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse.",
+    "health_line": "You stay on guard from old friction, tensing your jaw and shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over.",
     "domain_climb": {
       "Family": {
         "headline": "Your family gets your honesty along with your love.",
@@ -56,6 +56,16 @@
         "domain_climb.Family.lived": "You questioned at least one rule in your first home that everyone else accepted, quietly or out loud. Someone there found you difficult for it, and by your teens you had learned which opinions to keep to yourself.",
         "domain_climb.Growth.recognition": "You improve anything you are handed by questioning it first, a method or a belief or a piece of advice. Since accepting things whole has never felt honest to you, you learn more slowly from teachers and faster from your own mistakes. Your doubt turns into skill whenever it has real work in front of it, and you grow restless when it has none.",
         "domain_climb.Growth.lived": "You had outgrown some of what your family believed by your teens, and you got there by arguing with it. In school you did best in the subjects that let you question the answer, and you drifted through the ones that did not."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "Some rule at home never fit and you knew it young: the refusal underneath your story is old and honest. As an adult, your family relationships flourish exactly where honesty is allowed. Keep telling the truth kindly. The relatives who can hear it become your real ones.",
+        "domain_readings.Growth": "You grow by improving what you are handed: doubting first, testing second, upgrading third. It makes you allergic to received wisdom and brilliant at revision. Give the doubt real material, systems, drafts, broken things, and it turns from rebellion into engineering.",
+        "health_line": "Old friction lives in the body as vigilance: jaw, shoulders, shallow breath. Unclench on schedule. The war ended, tell the troops.",
+        "relations": "The household you outgrew is this seat’s people: family loved fiercely and argued with honestly, sometimes in the same sentence. The bond survives on truth with warmth. Deliver both together, always. Truth alone was the childhood. Warmth alone would be surrender.",
+        "shadow_line": "Overloaded, the rebel needs the cage: freedom feeling empty without something to refuse.",
+        "teaser": "Underneath your story runs an early refusal: some rule at home never fit, and you knew it young. That edge becomes brilliance once it stops needing an audience.",
+        "turn_catalyst": "Run thin, the refusal rusts inward: dissatisfaction without revision. Fix one thing you complain about this month. The engine wants work.",
+        "turn_friction": "Run heavy, everything reads as the old rule: bosses become parents, feedback becomes control. Sort the past from the present before replying."
       }
     }
   },
@@ -132,6 +142,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-year-branch.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

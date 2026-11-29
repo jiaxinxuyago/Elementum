@@ -23,15 +23,15 @@
     "reading": "Authority shows on you before you say a word, and you are handed the hard jobs early. Because you meet pressure head on, you rise fastest in work with real stakes, and the crises that break others build your name. The friends you keep are mostly people who went through a hard stretch beside you, and colleagues respect you before they warm to you.",
     "teaser": "The working world reads command on you before you speak. Careers with stakes suit you, and your rank rises fastest where others crack.",
     "domain_readings": {
-      "Career": "The working world reads command on you before you speak: careers with stakes suit your prime, operations, crises, leadership under weather. Your rank rises fastest exactly where others crack. Choose battles worth your metal and delegate the skirmishes. Midlife hands you real authority either way.",
-      "Social": "Colleagues respect you first and warm to you second, in that order, always: your professional circle is built of proven people. The intensity that deters the casual attracts the serious. Keep one irreverent friend on staff. Command needs a court jester it trusts."
+      "Career": "You look like the one in charge before you say anything, and you are at your best in high-stakes work like operations, crises and leading under strain. You climb fastest exactly where other people crack. Pick the battles worth your strength and hand the skirmishes to others. Either way, you grow into real authority in your Home Chapter.",
+      "Social": "You earn respect from colleagues first and warmth second, in that order, and you build your working circle from proven people. You scare off casual people with your intensity and draw in the serious ones. Keep one irreverent friend on your team, because when you lead you need a court jester you trust."
     },
     "life_chapter": "Your rising chapter is a campaign: the prime decades hand you pressure and watch you convert it, promotion by crisis, rank by weather survived. Expect your reputation to be forged in the storms others avoided. The era pays commanders, and it is paying you.",
-    "relations": "The tested colleagues are this seat’s people: comrades from hard projects, loyal precisely because the loyalty was earned under fire. Parents may worry about the load these years. Show them the rank occasionally. It reads better than the schedule.",
-    "turn_catalyst": "Run thin, the command waits in reserve: capability visible, stakes unclaimed. Take point on one hard thing this quarter. The era notices.",
-    "turn_friction": "Run heavy, everything becomes an operation: meetings run, people managed, evenings scheduled. Stand down one day a week, fully.",
-    "shadow_line": "Overloaded, the commander cannot be off duty: relaxation experienced as dereliction.",
-    "health_line": "Adrenaline is your working fuel and its own tax: decompress as professionally as you perform. The body honors the discipline it is shown.",
+    "relations": "You trust the colleagues who shared hard projects with you, and they stay loyal precisely because that loyalty was earned under fire. If your parents worry about your workload in these years, show them your rank now and then, because it reads better to them than your schedule.",
+    "turn_catalyst": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter.",
+    "turn_friction": "When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week.",
+    "shadow_line": "At your most driven you cannot go off duty, and resting feels to you like deserting your post.",
+    "health_line": "You run on adrenaline at work, and it taxes you as it fuels you. Wind down as professionally as you perform, and your body repays the discipline you show it.",
     "domain_climb": {
       "Career": {
         "headline": "Pressure is where your career is made.",
@@ -61,6 +61,15 @@
         "domain_climb.Social.headline": "Your friends are people who have earned it.",
         "domain_climb.Social.recognition": "You keep a circle of people who have proved themselves, colleagues who stood with you when the work was hard. Because respect comes first for you, you leave a party once you have talked to the people you came for, and light talk feels like a waste of time. Your friendships are few and serious, and the people in them stay loyal for years.",
         "domain_climb.Social.lived": "Your closest friends since your late teens have been the people you worked hardest beside, in a tough job or a demanding team. Some acquaintances found you too intense and drifted off, and you kept the ones who stayed."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "The working world reads command on you before you speak: careers with stakes suit your prime, operations, crises, leadership under weather. Your rank rises fastest exactly where others crack. Choose battles worth your metal and delegate the skirmishes. Midlife hands you real authority either way.",
+        "domain_readings.Social": "Colleagues respect you first and warm to you second, in that order, always: your professional circle is built of proven people. The intensity that deters the casual attracts the serious. Keep one irreverent friend on staff. Command needs a court jester it trusts.",
+        "health_line": "Adrenaline is your working fuel and its own tax: decompress as professionally as you perform. The body honors the discipline it is shown.",
+        "relations": "The tested colleagues are this seat’s people: comrades from hard projects, loyal precisely because the loyalty was earned under fire. Parents may worry about the load these years. Show them the rank occasionally. It reads better than the schedule.",
+        "shadow_line": "Overloaded, the commander cannot be off duty: relaxation experienced as dereliction.",
+        "turn_catalyst": "Run thin, the command waits in reserve: capability visible, stakes unclaimed. Take point on one hard thing this quarter. The era notices.",
+        "turn_friction": "Run heavy, everything becomes an operation: meetings run, people managed, evenings scheduled. Stand down one day a week, fully."
       }
     }
   },
@@ -161,6 +170,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-month-stem.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

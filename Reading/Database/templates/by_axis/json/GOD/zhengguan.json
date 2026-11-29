@@ -155,6 +155,9 @@
         "decade_lines.Social.helping.lived": "Respect came to you in those years through how you conducted yourself among others. People saw you as fair and dependable, and you were asked to lead more than once.",
         "decade_lines.Social.heavy.lived": "What was proper ruled your social life in those years, and you kept company with people you were expected to know. You were respected and a little lonely, and you found ease with one friend outside that circle.",
         "decade_lines.Social.heavy.ahead": "Duty shapes your friendships in these years, and social life feels more like obligation than pleasure. Your good name holds, and you find relief with the friends who expect nothing formal from you."
+      },
+      "retired_2026-11-29_humanized": {
+        "decade_lines.Career.helping.ahead": "Your work gains structure, a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it."
       }
     },
     "ruling_domains": [
@@ -175,7 +178,7 @@
       },
       "Career": {
         "helping": {
-          "ahead": "Your work gains structure, a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
+          "ahead": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
           "lived": "Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well."
         },
         "heavy": {
@@ -337,6 +340,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-DEC-2.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "decade_lines.Career.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 1 and 5: \"your work gains structure\")"
     }
   ]
 }

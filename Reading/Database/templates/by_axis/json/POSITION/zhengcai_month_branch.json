@@ -21,17 +21,17 @@
     ],
     "defline": "The Steward lives inside your Month Gate: your working years rest on steady effort and money you have plainly earned.",
     "reading": "You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
-    "teaser": "Your prime is built on earned ground: income you can explain, assets you maintain. It grows slower than you would like, so give it the years it needs.",
+    "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. It grows slower than you like, so give it the years it needs.",
     "domain_readings": {
-      "Career": "Earned ground is your deep engine: income you can explain, skills you maintain, promises you keep. Careers reward you the way soil rewards farmers, seasonally, honestly, cumulatively. Avoid ventures requiring you to become someone else. Your character is the business model.",
-      "Wealth": "Your wealth curve is unfashionably smooth: slower than wanted at first, further than guessed by the end. The engine is patience with compounding, and it runs your middle decades with quiet power. Protect it from excitement. Every boring year is secretly a very good one."
+      "Career": "At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model.",
+      "Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one."
     },
     "life_chapter": "Your rising chapter builds on bedrock: the prime decades stack earned things, skills, savings, standing, layer by unspectacular layer. Expect to be underestimated at thirty and unbudgeable at fifty. The era’s whole trick is refusing to interrupt yourself. Keep laying courses.",
-    "relations": "The long-haul colleagues are this seat’s people: working bonds measured in decades, references that read like family letters. You keep professional promises the way others keep photographs. The network never dazzles and never fails. Tend it annually, like the orchard it is.",
-    "turn_catalyst": "Run thin, the bedrock waits unbuilt: patience present, first courses unlaid. Start the boring valuable thing now. Time is the other ingredient.",
-    "turn_friction": "Run heavy, the building never pauses: maintenance as compulsion, rest as risk. Schedule the fallow season deliberately.",
-    "shadow_line": "Overloaded, the earned becomes the hoarded: value kept from everyone, including you.",
-    "health_line": "Your health is maintenance-shaped: it responds to routine like machinery to oil. Skip nothing small and nothing large will arrive.",
+    "relations": "The colleagues you keep for the long haul are your people at work, with ties that last decades and references that speak warmly of you. You keep your work promises the way other people keep photographs. Your network does not dazzle or fail, so check in with each of them once a year.",
+    "turn_catalyst": "When you delay the slow work, your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient.",
+    "turn_friction": "When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar.",
+    "shadow_line": "Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself.",
+    "health_line": "Your body runs on routine the way machinery runs on oil. Keep up the small daily habits so little strains do not grow into big ones.",
     "domain_climb": {
       "Career": {
         "headline": "Every step you earn at work, you keep.",
@@ -62,6 +62,16 @@
       },
       "retired_2026-11-14_p0_wording": {
         "teaser": "Your prime is built on earned ground: income you can explain, assets you maintain. It grows slower than you would like and further than you expect."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Earned ground is your deep engine: income you can explain, skills you maintain, promises you keep. Careers reward you the way soil rewards farmers, seasonally, honestly, cumulatively. Avoid ventures requiring you to become someone else. Your character is the business model.",
+        "domain_readings.Wealth": "Your wealth curve is unfashionably smooth: slower than wanted at first, further than guessed by the end. The engine is patience with compounding, and it runs your middle decades with quiet power. Protect it from excitement. Every boring year is secretly a very good one.",
+        "health_line": "Your health is maintenance-shaped: it responds to routine like machinery to oil. Skip nothing small and nothing large will arrive.",
+        "relations": "The long-haul colleagues are this seat’s people: working bonds measured in decades, references that read like family letters. You keep professional promises the way others keep photographs. The network never dazzles and never fails. Tend it annually, like the orchard it is.",
+        "shadow_line": "Overloaded, the earned becomes the hoarded: value kept from everyone, including you.",
+        "teaser": "Your prime is built on earned ground: income you can explain, assets you maintain. It grows slower than you would like, so give it the years it needs.",
+        "turn_catalyst": "Run thin, the bedrock waits unbuilt: patience present, first courses unlaid. Start the boring valuable thing now. Time is the other ingredient.",
+        "turn_friction": "Run heavy, the building never pauses: maintenance as compulsion, rest as risk. Schedule the fallow season deliberately."
       }
     }
   },
@@ -162,6 +172,54 @@
       "adopted_from": "session_0157BD3MBKbov3jAMoKYj2nT (Domains), P0 wording pass",
       "date": "2026-11-14",
       "ruling": "owner PR1 A (2026-11-05), priority list #2 P0: no fate or forecast wording (BIZ_07 pillar 3, PL2 A); dispatched 2026-11-14"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

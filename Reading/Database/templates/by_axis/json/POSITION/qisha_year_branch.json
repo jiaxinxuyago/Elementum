@@ -22,18 +22,18 @@
     ],
     "defline": "The General lives inside your Year Gate: underneath your early years was a weight you carried quietly.",
     "reading": "Your first home asked a lot of you as a child, and you gave it more strength than anyone thought to ask about. Because you had to be strong early, you learned to stay calm in a crisis and uneasy when life goes easy. The same strength left a habit of carrying everything alone, and you still keep your tiredness to yourself. Each hard stretch since has added to what you can carry, and you are steadier for it.",
-    "teaser": "Some early weight pressed on you where no one watched, and you turned it into spine. Crisis will always promote you: it is your native ladder.",
+    "teaser": "You carried a weight as a child that no one saw, and you turned it into spine. You rise in a crisis, because hard times are what you know best.",
     "domain_readings": {
-      "Family": "Some early weight pressed where no one watched, and you turned it into spine: your family story holds a hidden forge. As an adult you protect the household the way you were never protected. Let them see the softness occasionally. Protection with warmth lands twice as deep.",
-      "Growth": "Crisis promotes you, ease unsettles you: the hidden pressure of your first years set the growth pattern for life. Choose difficulty on purpose now, training, hard projects, honest stakes, and the old reflex becomes an engine instead of a scar.",
-      "Health": "The body kept the campaign records: tension is your inheritance alongside the strength. Train the load deliberately and rest like it is a discipline, because for you it is. Managed, this constitution outlasts everyone. Unmanaged, it invoices in your forties."
+      "Family": "You were forged early and in private, under a weight that pressed on you where no one watched. As an adult you give your household the protection you went without. Let them see your softness now and then, because protection that comes with warmth lands twice as deep.",
+      "Growth": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now, through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a scar.",
+      "Health": "Your body kept the records of every early campaign, and you inherited the tension along with the strength. Train under load on purpose and treat rest as a discipline, because for you it is one. Keep to this and your stamina outlasts the people around you, or skip it and the strain shows in your Home Chapter."
     },
     "life_chapter": "Your early chapter forged in private: weight carried where no one watched, strength built without witnesses. Those hidden years made you the person crises trust. Expect your resilience to seem inexplicable to others. It has a history, even if you rarely tell it.",
-    "relations": "The household that pressed you is this seat’s people: family bound by what was survived together, or what was survived alone in their house. The bonds are complicated and load-bearing. Honor what held, forgive what pressed, and keep the strength either way.",
-    "turn_catalyst": "Run thin, the spine goes unused: resilience banked, challenges declined. Volunteer for one hard thing this season. The forge misses you.",
-    "turn_friction": "Run heavy, the vigilance never stands down: peace read as prelude. Tell the troops the war ended. Repeat nightly.",
-    "shadow_line": "Overloaded, the survivor recruits new wars: calm manufactured into crisis for familiarity.",
-    "health_line": "Your reserves are deep and privately spent: exhaustion arrives without warning signs you honor. Install the warning signs, then honor them.",
+    "relations": "Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honor what held you, forgive what pressed you and keep your strength either way.",
+    "turn_catalyst": "If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested.",
+    "turn_friction": "If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly.",
+    "shadow_line": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis because crisis is what you know.",
+    "health_line": "You have deep reserves and spend them in private, so exhaustion reaches you before you heed any warning. Set up your own warning signs and then heed them.",
     "domain_climb": {
       "Family": {
         "headline": "You carry more for your family than anyone knows.",
@@ -72,6 +72,17 @@
         "domain_climb.Growth.recognition": "You grow when life is hard, and you lose direction when it gets too comfortable. Because difficulty was where you first found your strength, you sign up for the harder option by choice, and a year with nothing hard in it leaves you restless. You have done your best learning in seasons other people would call their worst.",
         "domain_climb.Health.recognition": "Your body has deep reserves, and it keeps going long after most people would stop. Because you learned as a child to hide how tired you were, you notice exhaustion late, and it shows in short sleep and a short temper. You recover well once you finally rest, and you rarely rest early enough.",
         "domain_climb.Health.lived": "You were a tough child, slow to complain and quick to hide a bad night from the adults. Your reserves got you through hard weeks most children did not have to face, and you learned early to run on them."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Family": "Some early weight pressed where no one watched, and you turned it into spine: your family story holds a hidden forge. As an adult you protect the household the way you were never protected. Let them see the softness occasionally. Protection with warmth lands twice as deep.",
+        "domain_readings.Growth": "Crisis promotes you, ease unsettles you: the hidden pressure of your first years set the growth pattern for life. Choose difficulty on purpose now, training, hard projects, honest stakes, and the old reflex becomes an engine instead of a scar.",
+        "domain_readings.Health": "The body kept the campaign records: tension is your inheritance alongside the strength. Train the load deliberately and rest like it is a discipline, because for you it is. Managed, this constitution outlasts everyone. Unmanaged, it invoices in your forties.",
+        "health_line": "Your reserves are deep and privately spent: exhaustion arrives without warning signs you honor. Install the warning signs, then honor them.",
+        "relations": "The household that pressed you is this seat’s people: family bound by what was survived together, or what was survived alone in their house. The bonds are complicated and load-bearing. Honor what held, forgive what pressed, and keep the strength either way.",
+        "shadow_line": "Overloaded, the survivor recruits new wars: calm manufactured into crisis for familiarity.",
+        "teaser": "Some early weight pressed on you where no one watched, and you turned it into spine. Crisis will always promote you: it is your native ladder.",
+        "turn_catalyst": "Run thin, the spine goes unused: resilience banked, challenges declined. Volunteer for one hard thing this season. The forge misses you.",
+        "turn_friction": "Run heavy, the vigilance never stands down: peace read as prelude. Tell the troops the war ended. Repeat nightly."
       }
     }
   },
@@ -181,6 +192,60 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-year-branch.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

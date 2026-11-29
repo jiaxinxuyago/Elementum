@@ -23,15 +23,15 @@
     "reading": "You built your working life on your own effort, and the people around you have always seen it. Because doing it yourself is how you stay sure of your worth, you take whole tasks and sign your name to them, and you stall wherever credit is shared loosely. You keep your equals close at work, and you have quietly let go of everyone who treated you as junior.",
     "teaser": "You do your best work as nobody’s junior. Midlife rewards your independence, though shared money with friends will need clearer lines than friendship likes.",
     "domain_readings": {
-      "Career": "Your working life is a solo instrument played in public: you rise on competence witnessed, own tasks whole, and stall wherever credit blurs. Choose roles with clean scoreboards. Promotion for you follows visibility of workmanship, so work where the work can be seen, and signed.",
-      "Social": "Your circle runs level: peers, never patrons, and friendship as a pact between equals. People trust you fast and lean on you rarely, because you signal so little need. Let two or three actually in. The Twin’s crowd is small on purpose, and it holds when chosen well."
+      "Career": "You work like a soloist playing in public, rising when people see your skill, owning whole tasks and stalling where credit gets blurred. Choose roles where it is clear who did what. You get promoted when your workmanship is on view, so work where your work can be seen and signed.",
+      "Social": "You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. Let two or three of them all the way in. You keep your crowd small on purpose, and it holds when you choose well."
     },
     "life_chapter": "Your rising chapter is the proving decades: from your late teens through your thirties, life keeps handing you solo assignments, and each one carried alone becomes reputation. The era rewards independence and punishes waiting for rescue. Build the name early. It compounds.",
-    "relations": "Siblings and peers are this seat’s people: brothers in fact or in function, colleagues who become chosen family. They mirror you, sharpen you, and occasionally bill you. Keep the bonds level and the loans documented, and these are lifelong allies.",
-    "turn_catalyst": "Run thin, the seat wants spine practice: take one task wholly yours this season and decline the co-pilot.",
-    "turn_friction": "Run heavy, self-reliance walls you in at work: delegation feels like defeat. Hand one wheel over on purpose.",
-    "shadow_line": "Overloaded, the equal becomes the rival everywhere: every meeting a quiet arm-wrestle.",
-    "health_line": "Your body works like you do, alone and hard: it excels under self-set training and breaks quietly rather than complain. Schedule the checkups it will never request.",
+    "relations": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you, sharpen you and now and then send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life.",
+    "turn_catalyst": "When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot.",
+    "turn_friction": "At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose.",
+    "shadow_line": "If you measure yourself against your equals too hard, you turn each one into a rival and every meeting into a quiet arm-wrestle.",
+    "health_line": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the checkups it will not ask for.",
     "domain_climb": {
       "Career": {
         "headline": "You do your best work as nobody's junior.",
@@ -55,6 +55,15 @@
         "domain_climb.Career.recognition": "You work best when the task is yours from start to finish and your name is on it. Because your own effort is how you measure yourself, you resent shared credit more than hard work, and you slow down the moment a manager hovers. What you want from a job is a clean scoreboard that counts only you.",
         "domain_climb.Career.lived": "Since your late teens you have been the one handed the job nobody else would finish alone. You have changed teams or roles at least once because someone else took the credit for your work.",
         "domain_climb.Social.lived": "Your friendships since your late teens have been between equals, with one friend in particular who mirrors you like a sibling. More than once you have lent money or time to a friend and found it harder to talk about than the friendship could bear."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Career": "Your working life is a solo instrument played in public: you rise on competence witnessed, own tasks whole, and stall wherever credit blurs. Choose roles with clean scoreboards. Promotion for you follows visibility of workmanship, so work where the work can be seen, and signed.",
+        "domain_readings.Social": "Your circle runs level: peers, never patrons, and friendship as a pact between equals. People trust you fast and lean on you rarely, because you signal so little need. Let two or three actually in. The Twin’s crowd is small on purpose, and it holds when chosen well.",
+        "health_line": "Your body works like you do, alone and hard: it excels under self-set training and breaks quietly rather than complain. Schedule the checkups it will never request.",
+        "relations": "Siblings and peers are this seat’s people: brothers in fact or in function, colleagues who become chosen family. They mirror you, sharpen you, and occasionally bill you. Keep the bonds level and the loans documented, and these are lifelong allies.",
+        "shadow_line": "Overloaded, the equal becomes the rival everywhere: every meeting a quiet arm-wrestle.",
+        "turn_catalyst": "Run thin, the seat wants spine practice: take one task wholly yours this season and decline the co-pilot.",
+        "turn_friction": "Run heavy, self-reliance walls you in at work: delegation feels like defeat. Hand one wheel over on purpose."
       }
     }
   },
@@ -144,6 +153,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-month-stem.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
     }
   ]
 }

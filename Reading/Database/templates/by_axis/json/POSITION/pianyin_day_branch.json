@@ -21,23 +21,23 @@
     ],
     "defline": "The Alchemist lives inside your Day Gate, the seat of your partner: your closest life keeps a quiet corner of its own.",
     "reading": "You want someone near and a door you can shut, and you work out what you feel on your own before you say it. Because your thinking runs in private, you bring a partner conclusions more than first reactions, and anyone who reads your quiet as coldness wears you down. You have learned to explain early that the silence is about the problem in front of you. From your mid-thirties you share your home with someone who values how you think.",
-    "teaser": "You need a partner who respects your inner weather: closeness with breathing space built in. Marriage works as two studies with a shared door.",
+    "teaser": "You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door.",
     "domain_readings": {
-      "Love": "You need a partner who respects your inner weather: closeness with breathing space built in, marriage as two studies with a shared door. The one who pathologizes your solitude will exhaust you. The one who guards it will keep you. Choose the guard, then open your door on schedule.",
-      "Mind": "At close range your mind stays private even in love: processing alone, concluding aloud. The partner learns your silences carry work, never distance. Teach them the difference early. Intimacy for you is a practice with a rhythm, and the rhythm is learnable."
+      "Love": "You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times.",
+      "Mind": "Even with the person you love, you think things through alone and speak only once you have reached a conclusion. Your partner needs to learn that your silences mean you are working, not pulling away, so explain the difference early. For you, closeness is a practice with its own rhythm, and you both learn that rhythm over time."
     },
     "life_chapter": "Your home chapter keeps a shut door and a shared one: the adult decades build a household with solitude in the floor plan. Expect love that deepens through respected space. The marriage that lasts will know when to knock, and you will love it for knocking.",
-    "relations": "The guarding partner is this seat’s person: someone who protects your solitude like a shared asset, because it is. They will explain you to bewildered relatives. Thank them specifically. Translation is an act of devotion, and they perform it weekly.",
-    "turn_catalyst": "Run thin, the shared door sticks: closeness deferred to the study. Emerge on schedule this week, carrying something to show.",
-    "turn_friction": "Run heavy, the studies never open: parallel lives, adjacent solitudes. Breach your own door first. They are waiting.",
-    "shadow_line": "Overloaded, the inner weather becomes the marriage’s climate: two people, one forecast.",
-    "health_line": "Your body recharges in solitude and depletes in crowds, even beloved ones: schedule the alone time as marital infrastructure. It keeps the shared time warm.",
+    "relations": "Your partner guards your solitude as something the two of you share, because it is. They explain you to bewildered relatives week after week, and that translating is an act of devotion. Thank your partner for it in specific words.",
+    "turn_catalyst": "When your private side runs low, you put off closeness and let the shared door stick. This week, leave your study at a set hour with something to show.",
+    "turn_friction": "Once privacy wins out, you and your partner stay shut in separate studies, living side by side but apart. Open your own door first, because they are waiting.",
+    "shadow_line": "When you let your moods take over, you set the weather for the whole marriage and your partner has to live under it.",
+    "health_line": "You recharge alone and run down in crowds, even crowds you love. Put your time alone on the shared calendar, because it keeps your time together warm.",
     "domain_climb": {
       "Love": {
         "headline": "You love best with time alone built in.",
         "recognition": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
         "lived": "The people you have loved so far have fallen into two kinds, those who let your private hours be and those who took your silences personally. You have stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance.",
-        "ahead": "The bond you make from your mid-thirties takes your private hours as part of love and not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
+        "ahead": "From your mid-thirties you build a love that counts your private hours as part of it, not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
         "lived_past": "In your late thirties and forties the people you loved fell into two kinds, those who let your private hours be and those who took your silences personally. You stayed longest with the first kind, the ones who learned that your quiet was thinking and not distance."
       },
       "Mind": {
@@ -66,6 +66,17 @@
         "domain_climb.Love.ahead": "Through your Home Chapter your household settles around a shared rhythm, with time together and time apart agreed without a fight. You grow closer to a partner in these years by talking through what you have already worked out alone.",
         "domain_climb.Mind.recognition": "For days you turn a problem over before you say a word about it, and you say it only once you have an answer. Because a half-formed thought feels unsafe to you, the people closest to you hear your conclusions without the reasoning. You let a partner further into your thinking than anyone, and even they see only part of it.",
         "domain_climb.Mind.lived": "Your clearest thinking has happened alone, late at night or on long walks, away from the people you live with. More than once you have surprised a partner with a decision you had been weighing for weeks in silence."
+      },
+      "retired_2026-11-29_humanized": {
+        "domain_readings.Love": "You need a partner who respects your inner weather: closeness with breathing space built in, marriage as two studies with a shared door. The one who pathologizes your solitude will exhaust you. The one who guards it will keep you. Choose the guard, then open your door on schedule.",
+        "domain_readings.Mind": "At close range your mind stays private even in love: processing alone, concluding aloud. The partner learns your silences carry work, never distance. Teach them the difference early. Intimacy for you is a practice with a rhythm, and the rhythm is learnable.",
+        "health_line": "Your body recharges in solitude and depletes in crowds, even beloved ones: schedule the alone time as marital infrastructure. It keeps the shared time warm.",
+        "relations": "The guarding partner is this seat’s person: someone who protects your solitude like a shared asset, because it is. They will explain you to bewildered relatives. Thank them specifically. Translation is an act of devotion, and they perform it weekly.",
+        "shadow_line": "Overloaded, the inner weather becomes the marriage’s climate: two people, one forecast.",
+        "teaser": "You need a partner who respects your inner weather: closeness with breathing space built in. Marriage works as two studies with a shared door.",
+        "turn_catalyst": "Run thin, the shared door sticks: closeness deferred to the study. Emerge on schedule this week, carrying something to show.",
+        "turn_friction": "Run heavy, the studies never open: parallel lives, adjacent solitudes. Breach your own door first. They are waiting.",
+        "domain_climb.Love.ahead": "The bond you make from your mid-thirties takes your private hours as part of love and not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it."
       }
     }
   },
@@ -167,6 +178,60 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/out-S-day-b.json",
       "date": "2026-11-14",
       "ruling": "owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/",
+      "date": "2026-11-29",
+      "ruling": "owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+    },
+    {
+      "field": "domain_climb.Love.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-humanized/h6.json",
+      "date": "2026-11-29",
+      "ruling": "owner H6 A (2026-11-29, the Domains sample): rewrite only the lines that truly fail on a second read (test 1 and 2: the bond was the subject, and \"takes your private hours as part of love\" is not something a friend says)"
     }
   ]
 }
