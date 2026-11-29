@@ -55,3 +55,26 @@ Step 3, a sample of about 20 rewrites on one phone page, comes after the open co
     - One line is not shown anywhere.
   - **Gate check:** with the 16 drafts, the whole Domains and Blueprint corpus passes the rulings gate (1,030 units, nothing outstanding).
 - **Count correction.** The scan counted 14 depth units that no screen reads: `GOD … · chapter_decade.*` ×7 and `GOD … · year_line.*` ×7. The Blueprint's real shown count is 415, not 429.
+
+## After the batch landed (2026-11-29, Domains open item 11)
+
+The net now judges three shapes the way a reader would:
+- An imperative counts as the reader acting ("Take charge of one difficult job this quarter.").
+- "Is the" flags only a sentence with no "you" in it.
+- Plain senses of system words pass:
+  - a board or committee seat;
+  - a tree's roots in a season reading;
+  - "bond" and "guest" outside the Blueprint.
+- On the Blueprint, test 5 passes under the decoding-page rule.
+
+**Result on the landed text:**
+
+| Surface | Shown | Flagged |
+|---|---|---|
+| Domains | 803 | 0 |
+| Seat readings | 790 | 4 |
+| Blueprint | 415 | 0 |
+
+- The 4 seat-reading flags pass on reading: a four-word imperative, an H6 reading that already passed, and two "is the" clauses in sentences about the reader.
+- The Blueprint count is 415 now that the 14 unshown depth units are retired.
+- **Check that the net still works:** run on the 624 old lines the batch replaced, it flags 570.
