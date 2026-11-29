@@ -1,0 +1,354 @@
+{
+ "units": [
+  {
+   "key": "ENERGY order · chapter.day.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you meet {el} at home, the energy of Order, and your chart is ready for it. You give the household a firmer shape, with a partner who keeps you to your word and duties that frame the week. You settle into it, and the relief surprises you."
+  },
+  {
+   "key": "ENERGY order · chapter.day.grow.lived",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties to your late forties you kept a home shaped by {el}, the energy of Order, whose firm hand your chart welcomed. You and a partner kept the agreements you made, and each promise kept added to your name. You came away with a household in good order and a reputation for doing what you said."
+  },
+  {
+   "key": "ENERGY order · chapter.day.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart had needed for years. You hold a clear place there, with a partner who counts on you and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it."
+  },
+  {
+   "key": "ENERGY order · chapter.day.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you run a household on {el}, the energy of Order, against the grain of your chart. You face obligation on obligation, a partner's expectations and a calendar that rarely clears. With time alone in a corner of your own, you keep your temper where others lose theirs."
+  },
+  {
+   "key": "ENERGY order · chapter.day.release.lived",
+   "kind": "chapter_energy",
+   "text": "Between your mid-thirties and your late forties you lived under {el}, the energy of Order, which worked against your chart. You met duties at home, a partner's standards and a household that expected you on time. You kept an hour each evening for yourself, and learned to put down duties that belonged to others."
+  },
+  {
+   "key": "ENERGY order · chapter.day.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your mid-thirties you have kept a home under {el}, the energy of Order, one that works against your chart. You live with duties, a partner with strong views and a household that runs to the clock. You bend more than you would choose, and a walk with someone who hears you out straightens you by morning."
+  },
+  {
+   "key": "ENERGY order · chapter.hour.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your late forties you live with {el}, the energy of Order, and your chart still has use for it. What you have built gives you a standing others look to, and the people after you ask how things should be done. You give them rules worth keeping and keep the first one yourself."
+  },
+  {
+   "key": "ENERGY order · chapter.hour.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your late forties you have lived by {el}, the energy of Order, and your chart has been glad of it. You hold a settled place as the one whose word decides, whose standards the people after you take up. You give that authority daily attention and carry it lightly."
+  },
+  {
+   "key": "ENERGY order · chapter.hour.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your late forties duty follows you in the form of {el}, the energy of Order, though your chart would rather do without it. You answer for a name you are expected to uphold and for the people after you. You find quiet hours for something of your own, and the weight is lighter on the days you do."
+  },
+  {
+   "key": "ENERGY order · chapter.hour.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late forties you have answered to {el}, the energy of Order, more of it than your chart can use. You are the one held responsible for what you built and for how the people after you turn out. You turn down the smaller claims and find a freedom in no longer having the final word."
+  },
+  {
+   "key": "ENERGY order · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Between your late teens and your mid-thirties you grew into {el}, the energy of Order, and your chart took to it at once. You found roles that fitted, with standards to meet and someone senior who noticed. You left those years with a name people trusted."
+  },
+  {
+   "key": "ENERGY order · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have lived with {el}, the energy of Order, and you do your best work inside its clear lines. You have earned titles at work and in study, and answered to people who hold you to account. Each role you take on shows you a little more of who you are."
+  },
+  {
+   "key": "ENERGY order · chapter.month.release.lived",
+   "kind": "chapter_energy",
+   "text": "From your late teens to your mid-thirties you worked under {el}, the energy of Order, and your chart chafed against it. You met tight rules and managers who watched closely, and bending to fit cost you more than you showed. You stayed level with loyal friends beside you and came out able to stand firm under pressure."
+  },
+  {
+   "key": "ENERGY order · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have worked and studied under {el}, the energy of Order, in a chart that does better without it. You answer to managers, tutors and deadlines that rarely let up. With friends who knew you before any of it, you keep a part of yourself that no role can claim."
+  },
+  {
+   "key": "ENERGY order · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "text": "You grew up with {el}, the energy of Order, and your chart was the better for it. At home an older relative's word counted and everyone kept the rules, while school gave each day a set shape. You knew where you stood, and that knowing held you upright."
+  },
+  {
+   "key": "ENERGY order · chapter.year.release.lived",
+   "kind": "chapter_energy",
+   "text": "In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict hours and an older relative who expected more than you could give. You had one person there who softened things, and their kindness became a quiet strength of your own."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Career.grow",
+   "kind": "chapter_domain",
+   "text": "In Career, you do well this chapter in a role with clear duties rather than a free hand, and you earn a name for keeping your promises."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Career.release",
+   "kind": "chapter_domain",
+   "text": "In Career, you work best this chapter with one commitment rather than several and with fewer people to answer to."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Family.grow",
+   "kind": "chapter_domain",
+   "text": "At home, you favour set routines over loose ones this chapter, and what you decide becomes the way the household runs."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Family.release",
+   "kind": "chapter_domain",
+   "text": "At home, you relax this chapter in a house that forgives a little mess, letting small things slide instead of keeping every standard."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Growth.grow",
+   "kind": "chapter_domain",
+   "text": "In Growth, you rise fastest this chapter against a clear standard, when someone you respect tests what you know instead of leaving you to guess at your progress."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Growth.release",
+   "kind": "chapter_domain",
+   "text": "In Growth, you learn at your own pace this chapter instead of chasing approval, and grow most in places where your work goes unmarked."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Health.grow",
+   "kind": "chapter_domain",
+   "text": "In Health, you have more energy this chapter once your days run to a pattern, with regular meals and set hours instead of grazing."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Health.release",
+   "kind": "chapter_domain",
+   "text": "In Health, you recover faster this chapter by resting instead of testing how much strain you take."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Love.grow",
+   "kind": "chapter_domain",
+   "text": "In Love, you feel safest this chapter when you and a partner make firm plans and agree on how the house runs."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Love.release",
+   "kind": "chapter_domain",
+   "text": "In Love, you stay close this chapter by saying no out loud and disagreeing in the open, instead of going along in silence."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Mind.grow",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you get further this chapter with a clear method than with loose ideas, given a plain goal and a date to meet it."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Mind.release",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you trust your own judgement over other people's expectations this chapter, and think most freely on an afternoon that belongs to you alone."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Social.grow",
+   "kind": "chapter_domain",
+   "text": "With friends, you value people who turn up on time this chapter more than people who keep you amused, and groups with a purpose give you standing."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Social.release",
+   "kind": "chapter_domain",
+   "text": "With friends, you prefer easy company to clubs with duties this chapter, and you recover from a demanding week among people who want no formality from you."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Wealth.grow",
+   "kind": "chapter_domain",
+   "text": "In Wealth, you build this chapter from sums you count on, money that arrives on a fixed day rather than a gamble."
+  },
+  {
+   "key": "ENERGY order · chapter_domain.Wealth.release",
+   "kind": "chapter_domain",
+   "text": "In Wealth, you breathe easier this chapter with fewer loans and contracts in your name and money you control rather than money tied to someone else's terms."
+  },
+  {
+   "key": "ENERGY order · chapter_manual.grow",
+   "kind": "manual",
+   "text": "This chapter gives you a frame for your strength, one your chart welcomes. You work hardest and best inside clear roles and firm dates."
+  },
+  {
+   "key": "ENERGY order · chapter_manual.release",
+   "kind": "manual",
+   "text": "This chapter presses on you from outside. You hold up best with something of your own it cannot reach, a friend, a slower pace or a quiet place."
+  },
+  {
+   "key": "ENERGY order · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade you meet {el} as pressure you put to use, a hard deadline or a role with stakes. You think more clearly with the clock running."
+  },
+  {
+   "key": "ENERGY order · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "In this decade {el} gives you a reputation that arrives before you do, with people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience."
+  },
+  {
+   "key": "ENERGY order · decade.grow.early.a",
+   "kind": "decade_energy",
+   "text": "At school you met {el} in the rules and a teacher who expected a lot. You rose to it and liked being measured against a clear standard."
+  },
+  {
+   "key": "ENERGY order · decade.grow.early.b",
+   "kind": "decade_energy",
+   "text": "In these years {el} reached you through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it."
+  },
+  {
+   "key": "ENERGY order · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade you settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you."
+  },
+  {
+   "key": "ENERGY order · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "Over this decade {el} comes to you through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel."
+  },
+  {
+   "key": "ENERGY order · decade.grow.late.lived.a",
+   "kind": "decade_energy",
+   "text": "In these years {el} gave you standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones."
+  },
+  {
+   "key": "ENERGY order · decade.grow.late.lived.b",
+   "kind": "decade_energy",
+   "text": "You took on {el} in these years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you."
+  },
+  {
+   "key": "ENERGY order · decade.grow.late.now",
+   "kind": "decade_now",
+   "text": "This decade you find {el} in your place in the family and among friends, the Order your chart wants. People count on you to keep things fair and on time, which gives your days a frame. You take the duty seriously and find it asks something of you each week."
+  },
+  {
+   "key": "ENERGY order · decade.grow.lived.a",
+   "kind": "decade_energy",
+   "text": "In these years you lived with {el} through a role with a title, a place in an organisation that gave your days a shape. You kept your word to the people above you, and they noticed."
+  },
+  {
+   "key": "ENERGY order · decade.grow.lived.b",
+   "kind": "decade_energy",
+   "text": "You worked under {el} in these years, through reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight."
+  },
+  {
+   "key": "ENERGY order · decade.grow.now",
+   "kind": "decade_now",
+   "text": "Your strength takes a shape this decade as you live with {el}, the Order your chart welcomes. You hold a clear role, and people rely on you to keep it. You take on more than you planned, and the weight steadies you."
+  },
+  {
+   "key": "ENERGY order · decade.release.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade you face {el} as deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and meet the pressure fresher than those around you."
+  },
+  {
+   "key": "ENERGY order · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "Your name goes on more things this decade as {el} turns a brighter spotlight on you, with people watching how you handle them. You get through by saying no to the jobs that belong to other people."
+  },
+  {
+   "key": "ENERGY order · decade.release.early.a",
+   "kind": "decade_energy",
+   "text": "In your school years you lived under {el}, with strict rules and grown-ups who were quick to correct you. You kept a corner of calm for yourself, a quiet place that was yours alone."
+  },
+  {
+   "key": "ENERGY order · decade.release.early.b",
+   "kind": "decade_energy",
+   "text": "{el} weighed on you at school in these years, through tests and comparisons. You had help from someone at home who let you go slowly, and learned that slow was not the same as wrong."
+  },
+  {
+   "key": "ENERGY order · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade you take on {el} as the role of keeping everyone else's plans in order. You meet it at your own pace and turn down whatever belongs to someone else."
+  },
+  {
+   "key": "ENERGY order · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "{el} hands you a name to live up to this decade, with eyes on how you carry it. You set it down each evening with someone close who wants you and not your name."
+  },
+  {
+   "key": "ENERGY order · decade.release.late.lived.a",
+   "kind": "decade_energy",
+   "text": "In these years {el} came as duties to the people after you and a calendar others filled. You learned to say no without guilt and kept one day a week for yourself."
+  },
+  {
+   "key": "ENERGY order · decade.release.late.lived.b",
+   "kind": "decade_energy",
+   "text": "Family and neighbours pressed {el} on you in these years, each of them sure of what you owed. You found rest with a friend who wanted only your company."
+  },
+  {
+   "key": "ENERGY order · decade.release.late.now",
+   "kind": "decade_now",
+   "text": "Duties land on you this decade because others expect you to take them, and they come with {el}, an Order that works against your chart. You fill the family calendar while other people set its pace. You get by on a walk most mornings and one friend who lets you be idle."
+  },
+  {
+   "key": "ENERGY order · decade.release.lived.a",
+   "kind": "decade_energy",
+   "text": "You answered to {el} from above in these years, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself."
+  },
+  {
+   "key": "ENERGY order · decade.release.lived.b",
+   "kind": "decade_energy",
+   "text": "You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and kept your own counsel."
+  },
+  {
+   "key": "ENERGY order · decade.release.now",
+   "kind": "decade_now",
+   "text": "This decade you live with {el}, more Order than your chart can use, in deadlines and people who judge your work. You answer to pressure from several sides at once. You get through by keeping your own pace and evenings that belong to you."
+  },
+  {
+   "key": "ENERGY order · year.even",
+   "kind": "year_energy",
+   "text": "For a whole year you live with {el}, the energy of Order, neither a prop nor a burden for your chart. You keep your duties at their usual size, while those who count on you ask for what you have to give."
+  },
+  {
+   "key": "ENERGY order · year.even.b",
+   "kind": "year_energy",
+   "text": "You keep {el}, the energy of Order, for a second year running as a steady frame for your chart. You hold last year's roles at the same size, with no new title to chase and none to defend."
+  },
+  {
+   "key": "ENERGY order · year.grow",
+   "kind": "year_energy",
+   "text": "You spend a whole year with {el}, the energy of Order, a firm frame your chart welcomes. You take on a role with clear edges, where others know what to bring you."
+  },
+  {
+   "key": "ENERGY order · year.grow.b",
+   "kind": "year_energy",
+   "text": "{el} gives you Order for a second year running, and the frame holds. Last year's duties settle into habit, but you still give the newer parts of the role your full attention."
+  },
+  {
+   "key": "ENERGY order · year.heavy",
+   "kind": "year_energy",
+   "text": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close."
+  },
+  {
+   "key": "ENERGY order · year.heavy.b",
+   "kind": "year_energy",
+   "text": "For a second year running you carry {el}, the energy of Order, and the weight does not lift. You meet demands rolled over from last year and guard a few unhurried hours each week on purpose."
+  },
+  {
+   "key": "ENERGY order · year.need",
+   "kind": "year_energy",
+   "text": "You meet {el} for a whole year, the energy of Order and a frame your chart runs short of. You give your strength a shape inside a clear role and fair rules, as people learn to count on your word."
+  },
+  {
+   "key": "ENERGY order · year.need.b",
+   "kind": "year_energy",
+   "text": "{el} stays with you for a second year running, the energy of Order that your chart wants. You watch last year's role settle into its proper size, with your name on work done well."
+  },
+  {
+   "key": "ENERGY order · chapter.year.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your first years home and school have given you {el}, the energy of Order, which steadies your chart. You keep set hours and have a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to."
+  },
+  {
+   "key": "ENERGY order · chapter.year.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your first years you have been asked a great deal under {el}, the energy of Order, more than your chart can use. You keep strict hours and chase marks that do not seem high enough. You breathe out on the days a kind friend makes you laugh at all of it."
+  },
+  {
+   "key": "ENERGY order · chapter.month.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your late teens you take your shape from {el}, the energy of Order, one your chart wants. You meet clear tasks in study and work, and someone older backs you once you prove reliable. You keep your word, and before long people trust you with more."
+  },
+  {
+   "key": "ENERGY order · chapter.month.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your late teens you come under {el}, the energy of Order, and your chart pushes back against it. You work for people who watch closely, with a calendar that seldom clears. You stay yourself on the evenings you spend with an old friend, far from any title."
+  }
+ ]
+}

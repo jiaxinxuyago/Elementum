@@ -1,0 +1,344 @@
+{
+ "units": [
+  {
+   "key": "ENERGY body · chapter.day.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you take in {el}, your own energy, after years when your chart went without it. A partner stands with you on level ground, and the household gives your strength a base. You meet the years at home on firmer feet, standing on a floor that is your own."
+  },
+  {
+   "key": "ENERGY body · chapter.day.grow.lived",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties to your late forties you drew on {el}, your own energy, and your chart was the better for it. A partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice."
+  },
+  {
+   "key": "ENERGY body · chapter.day.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your mid-thirties you have taken in {el}, your own energy, and your chart is glad to have it. A partner backs you as a true equal, and home is where your strength gathers. You walk out of your own door each morning surer of where you stand."
+  },
+  {
+   "key": "ENERGY body · chapter.day.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you meet {el}, your own energy, though your chart is already flush with it. Two strong wills share one household, and a partner who feels like an equal is also a rival. You get further at home by giving way first, with an evening to yourself each week to cool off."
+  },
+  {
+   "key": "ENERGY body · chapter.day.release.lived",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties to your late forties you took on {el}, your own energy, when your chart already held too much of it. Home was a place of strong wills and long standoffs, where you rarely backed down first. You got through on an hour's walk before each row set hard and on cooling off before you spoke."
+  },
+  {
+   "key": "ENERGY body · chapter.day.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your mid-thirties you have lived with {el}, your own energy, in a chart that already has plenty of it. At home you rarely give way first, and the household turns into a contest of wills. You cool it down with time apart for your own interests, and you are learning that yielding at home costs you little."
+  },
+  {
+   "key": "ENERGY body · chapter.hour.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your late forties you welcome {el}, your own energy, and your chart takes to it gladly. The people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with each year that passes."
+  },
+  {
+   "key": "ENERGY body · chapter.hour.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the people after you behind you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide."
+  },
+  {
+   "key": "ENERGY body · chapter.hour.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your late forties you meet more {el}, your own energy, in a chart already heavy with it. You hold tight to what you have built, while the people after you want a hand on it too. Once you give way in the small fights, you keep your strength for the few that count."
+  },
+  {
+   "key": "ENERGY body · chapter.hour.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late forties you have taken on {el}, your own energy, though your chart already overflows with it. You guard what you built closely, even from the people after you who want a hand in it. Each time you yield a piece of the work to younger hands, you find that a lighter grip holds more."
+  },
+  {
+   "key": "ENERGY body · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "text": "From your late teens to your mid-thirties you leaned on {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you the nerve you had been missing. You left those years able to stand up for yourself."
+  },
+  {
+   "key": "ENERGY body · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have thrived on {el}, your own energy, and so has your chart. Friends and peers stand beside you, and each rival makes you stronger rather than smaller. You stand your ground without first checking who agrees."
+  },
+  {
+   "key": "ENERGY body · chapter.month.release.lived",
+   "kind": "chapter_energy",
+   "text": "Between your late teens and your mid-thirties you lived with {el}, your own energy, for a chart already brimming with it. Your friends doubled as rivals while you competed for every piece of work. You grew tougher and choosier about your fights, with time alone at the end of each hard week."
+  },
+  {
+   "key": "ENERGY body · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have worked with {el}, your own energy, pouring into a chart that already runs over with it. Work asks you to prove yourself, and you push harder than any job needs. On the one slow day you keep to yourself each week, you learn where that strength is worth spending."
+  },
+  {
+   "key": "ENERGY body · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "text": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You left that first home steadier on your own feet than you began."
+  },
+  {
+   "key": "ENERGY body · chapter.year.release.lived",
+   "kind": "chapter_energy",
+   "text": "Through your school years you had more {el}, your own energy, than your chart could hold. You fought for your place among the children around you and rarely gave an inch. With an older relative who listened when you dug in, you learned to stand alone without standing against everyone."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Career.grow",
+   "kind": "chapter_domain",
+   "text": "In Career, you get further this chapter with a voice in the meeting than with a place in the queue, finding your footing among people who work at your level."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Career.release",
+   "kind": "chapter_domain",
+   "text": "In Career, you do your best work this chapter when the effort goes into making something rather than beating someone."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Family.grow",
+   "kind": "chapter_domain",
+   "text": "At home, you do better this chapter by saying what you need than by keeping everyone happy, and the place you claim at the table stays yours."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Family.release",
+   "kind": "chapter_domain",
+   "text": "At home, you let someone else be right this chapter, and the peace you keep is worth more than any point you could win."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Growth.grow",
+   "kind": "chapter_domain",
+   "text": "In Growth, you learn more this chapter from hard tests than from safe lessons, coming out of each one with a firmer sense of yourself."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Growth.release",
+   "kind": "chapter_domain",
+   "text": "In Growth, you build a skill quietly this chapter instead of looking for a test of strength, and what you learn without an opponent stays with you."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Health.grow",
+   "kind": "chapter_domain",
+   "text": "In Health, you build stamina this chapter rather than spend it, gaining more from steady training than from bursts of effort."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Health.release",
+   "kind": "chapter_domain",
+   "text": "In Health, you are calmest this chapter on the days you work off the extra force with hard exercise instead of sitting still."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Love.grow",
+   "kind": "chapter_domain",
+   "text": "In Love, you stand beside a partner this chapter rather than behind them, and you grow surer of your own place in the pair."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Love.release",
+   "kind": "chapter_domain",
+   "text": "In Love, you meet a partner halfway this chapter rather than hold your line, softening once you stop counting who gave way."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Mind.grow",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you trust your own read of a situation this chapter over a vote of everyone you know, and the decisions you back alone hold up."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Mind.release",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you hear the other side out this chapter before defending your first answer, and thinking grows clearer once you allow yourself to be wrong out loud."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Social.grow",
+   "kind": "chapter_domain",
+   "text": "With friends, you seek out peers who challenge you this chapter more than people who admire you, gaining nerve from every friendly contest."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Social.release",
+   "kind": "chapter_domain",
+   "text": "With friends, you gain more this chapter from a shared meal than from a friendly contest, since what you give up in winning comes back as company."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Wealth.grow",
+   "kind": "chapter_domain",
+   "text": "In Wealth, you trust money you made yourself this chapter over money that comes as a gift, because you trace each sum to your own effort."
+  },
+  {
+   "key": "ENERGY body · chapter_domain.Wealth.release",
+   "kind": "chapter_domain",
+   "text": "In Wealth, you keep more this chapter in an account in your own name than in a pot shared with friends, since only you draw on it."
+  },
+  {
+   "key": "ENERGY body · chapter_manual.grow",
+   "kind": "manual",
+   "text": "This chapter adds to the strength you were born with, a gift your chart welcomes. You get the most from it among equals, in teams and friendly contests where you see how you measure up."
+  },
+  {
+   "key": "ENERGY body · chapter_manual.release",
+   "kind": "manual",
+   "text": "This chapter fills you with more of your own strength than a day uses up. You are at your best spending it on hard work and on people who need what you know."
+  },
+  {
+   "key": "ENERGY body · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "Over this decade {el} lends you a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you."
+  },
+  {
+   "key": "ENERGY body · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "You meet {el} this decade through friends and rivals who keep you sharp. You compete in the open and win more often than you lose."
+  },
+  {
+   "key": "ENERGY body · decade.grow.early.a",
+   "kind": "decade_energy",
+   "text": "In these years you met {el}, a strength your chart was glad of, in games and teams at school. You found out early that you held your own among other children."
+  },
+  {
+   "key": "ENERGY body · decade.grow.early.b",
+   "kind": "decade_energy",
+   "text": "As a child you met {el} through classmates who wanted the same place and the same turn. You learned to stand up for your share and kept the habit."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade {el} comes to you as stamina you build, a daily walk that grows longer by the month. You hold your own on the hill and in an argument."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "In this decade you find {el} in old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.lived.a",
+   "kind": "decade_energy",
+   "text": "In those years you found {el} in your stride and your say, a strength your chart welcomed. You walked further and took on what others used to do for you."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.lived.b",
+   "kind": "decade_energy",
+   "text": "Friends your own age brought you {el} in that decade and kept pace with you. You held your place at the table among equals and spoke up when it counted."
+  },
+  {
+   "key": "ENERGY body · decade.grow.late.now",
+   "kind": "decade_now",
+   "text": "This decade you walk with {el} in a steadier stride, a backbone your chart welcomes. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close."
+  },
+  {
+   "key": "ENERGY body · decade.grow.lived.a",
+   "kind": "decade_energy",
+   "text": "In those years {el} gave you the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself and kept it."
+  },
+  {
+   "key": "ENERGY body · decade.grow.lived.b",
+   "kind": "decade_energy",
+   "text": "With {el} came a stretch when you stopped waiting for permission. You struck out on your own terms and held your position against people who doubted you."
+  },
+  {
+   "key": "ENERGY body · decade.grow.now",
+   "kind": "decade_now",
+   "text": "You live this decade with {el}, your own energy, and your chart is glad of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, a price worth paying."
+  },
+  {
+   "key": "ENERGY body · decade.release.coming.a",
+   "kind": "decade_energy",
+   "text": "In this decade you take on more {el} than your chart needs, a grip that holds harder than the moment asks. You spend the surplus on a walk alone each evening before it turns into a quarrel."
+  },
+  {
+   "key": "ENERGY body · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "This decade you meet {el} as a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win."
+  },
+  {
+   "key": "ENERGY body · decade.release.early.a",
+   "kind": "decade_energy",
+   "text": "When you were small you had more {el} than a child could hold, and every game turned into a contest. You worked off the extra in hours outdoors on your own and learned to win without a fight."
+  },
+  {
+   "key": "ENERGY body · decade.release.early.b",
+   "kind": "decade_energy",
+   "text": "In your early years {el} gave you a stubborn streak that pushed against the grown-ups at home. You found that an hour by yourself cooled you faster than winning any argument."
+  },
+  {
+   "key": "ENERGY body · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade {el} gives you the urge to carry every load and win every point. You burn off the surplus on an early walk and save your strength for the tasks you choose."
+  },
+  {
+   "key": "ENERGY body · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "{el} arrives this decade as a stubborn streak you show friends and the people after you. You let more quarrels go once you keep an hour each day for yourself."
+  },
+  {
+   "key": "ENERGY body · decade.release.late.lived.a",
+   "kind": "decade_energy",
+   "text": "Those years heaped {el} onto a chart already running over, and you made a habit of lifting every heavy thing yourself. You learned to let someone close take the other end of the load."
+  },
+  {
+   "key": "ENERGY body · decade.release.late.lived.b",
+   "kind": "decade_energy",
+   "text": "In that decade you held {el} as a stubborn grip on how things were done at home. Once you slowed down, you let the people after you do things their own way."
+  },
+  {
+   "key": "ENERGY body · decade.release.late.now",
+   "kind": "decade_now",
+   "text": "This decade you keep a firm hand on how home and family should run, a surplus of {el} your chart does better without. The people after you push back, and every small choice turns into a stand. With an hour to yourself each morning, you meet the day readier to let little things pass."
+  },
+  {
+   "key": "ENERGY body · decade.release.lived.a",
+   "kind": "decade_energy",
+   "text": "You had {el} to spare in those years, along with peers who wanted the same things as you. You kept level by finishing what you started and letting the results speak for you."
+  },
+  {
+   "key": "ENERGY body · decade.release.lived.b",
+   "kind": "decade_energy",
+   "text": "When {el} filled a chart already full of it, you went it alone more than you needed to. You learned to share the load once someone close offered a hand and you took it."
+  },
+  {
+   "key": "ENERGY body · decade.release.now",
+   "kind": "decade_now",
+   "text": "This decade you live with {el} as a surplus of your own energy, and it makes you stubborn with equals. People at work want the same ground you do, and every meeting turns into a test of will. What carries you is time alone at the start of each day, before anyone asks anything of you."
+  },
+  {
+   "key": "ENERGY body · year.core_even",
+   "kind": "year_energy",
+   "text": "For a whole year you hold {el}, the energy of Body, at an even level for your chart. You meet equals at your usual pitch, neither pushing for ground nor giving it up."
+  },
+  {
+   "key": "ENERGY body · year.core_even.b",
+   "kind": "year_energy",
+   "text": "You spend a second year running with {el}, the energy of Body, and your strength stays level. You keep last year's measure of stamina and nerve, with no point to prove and no need to hold back."
+  },
+  {
+   "key": "ENERGY body · year.core_over",
+   "kind": "year_energy",
+   "text": "For a whole year you live with {el}, your own energy, on top of a chart that holds plenty. You meet each exchange as a contest of wills, then keep it small by letting minor points go and taking time alone."
+  },
+  {
+   "key": "ENERGY body · year.core_over.b",
+   "kind": "year_energy",
+   "text": "For a second year running you get {el}, the energy of Body, as strength piled on strength. You watch rivalries you thought had cooled flare up, then calm them by giving ground first and slowing down beside someone close."
+  },
+  {
+   "key": "ENERGY body · year.core_under",
+   "kind": "year_energy",
+   "text": "Over a whole year you meet {el}, the energy of Body, a strength your chart runs short of. You stand your ground more easily as equals begin to treat you as one of them."
+  },
+  {
+   "key": "ENERGY body · year.core_under.b",
+   "kind": "year_energy",
+   "text": "For a second year running {el} gives you more of the energy of Body, which your chart wants. You win the respect of equals now and step into the place you held back from last year."
+  },
+  {
+   "key": "ENERGY body · chapter.year.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. Children your age pull you into their games, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend."
+  },
+  {
+   "key": "ENERGY body · chapter.year.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your first years {el}, your own energy, has filled you to the brim though your chart already holds plenty. You want to win every game and have the last word at home. After an afternoon on your own, you come back easier with the children around you."
+  },
+  {
+   "key": "ENERGY body · chapter.month.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your late teens you take up {el}, your own energy, and your chart is ready for it. Friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first."
+  },
+  {
+   "key": "ENERGY body · chapter.month.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your late teens you get more {el}, your own energy, though your chart has plenty already. Every class and every job turns into a contest, with friends who are also rivals. You win more by choosing your fights and cool your temper with a quiet evening alone once a week."
+  }
+ ]
+}

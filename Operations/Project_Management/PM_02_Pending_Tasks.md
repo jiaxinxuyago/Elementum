@@ -141,8 +141,9 @@ Session "Elementum Life Chapters reading content" (session_01LKbtNcH4nTofFBwRv1H
 - **Audit:** `node ComparativeAnalysis/Prompts/audit/pages.mjs --surface chapters --out <dir>`.
 - **Section audit (2026-10-21):** report https://claude.ai/artifact/FkWXmmASh6EeMP9N4YR3cc. The owner ruled M1–M9 A and MINOR A on 2026-11-14. The polish round landed (`ea3c04c`), then a sealed re-audit (report https://claude.ai/artifact/C5mHHAkiuw8htbNWvVy3SW): every ruled check holds, mean B 3.11. Its TWEAKs are in, and 29 of its 65 MINORs were adopted under PM_04 D2 (ledger `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/life-chapters/reaudit/minors/LEDGER.md`). The section is not frozen.
 - **Ruled 2026-11-29 (all A):** N3 applied (27 grow lines, welcome words); M1R applied in the calculator (the luck start counts from the birth instant, ENGINE_VERSION 5); P1 keeps the age frames; N1, N2, N4, N6 and F are rules for the language pass; N5 keeps every line and hands the view to the design director.
-- **The language pass (H1 A):** steps 1 and 2 done (`ComparativeAnalysis/Evaluations/humanized-2026-11-29/life-chapters/STEP1.md`); the sample next.
-- **Next:** Your Almanac's Year page reads the shared year lines (L9 A; note in `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/04_FROM_LIFE_CHAPTERS.md`).
+- **The language pass (H1 A): landed 2026-11-29.** The owner ruled the sample S1 A, S2 A and S3 A. 404 lines were rewritten by six sealed writers on the sample's model, and the 80 favours chips were kept. The gate now checks the energy and the reader in the first sentence instead of fixed openings. Records: `ComparativeAnalysis/Evaluations/humanized-2026-11-29/life-chapters/`.
+- **Your Almanac's Year page** reads the shared year and landing lines from `depthChaptersEnergy.js` (L9 A, done).
+- **Open items for Beta 1:** `ComparativeAnalysis/Handoffs/2026-10-19-life-chapters-content/04_OPEN_ITEMS.md`. Nothing waits on the owner.
 
 ## DM — the Day Master diagnosis and the merged "Your reading" (owner 2026-10-17 →)
 

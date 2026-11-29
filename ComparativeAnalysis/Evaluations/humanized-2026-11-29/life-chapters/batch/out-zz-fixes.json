@@ -1,0 +1,74 @@
+{
+ "units": [
+  {
+   "key": "ENERGY body · chapter.day.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you take in {el}, your own energy, and your chart welcomes the support. A partner stands with you on level ground, and the household gives your strength a base. You meet the years at home on firmer feet, standing on a floor that is your own."
+  },
+  {
+   "key": "ENERGY body · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "text": "From your late teens to your mid-thirties you leaned on {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself."
+  },
+  {
+   "key": "ENERGY mind · chapter.hour.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your late forties you have had {el}, the energy of Mind, and your chart has welcomed it. You read more, rest better and have found a patient voice with the people after you. You give good advice now because you finally take your own."
+  },
+  {
+   "key": "ENERGY body · decade.release.now",
+   "kind": "decade_now",
+   "text": "This decade you live with {el} as a surplus of your own energy, and it makes you stubborn with equals. People at work want the same ground you do, and every meeting turns into a test of will. You keep time alone at the start of each day, before anyone asks anything of you."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your late teens you meet {el}, the energy of Mind, and your chart would rather go without it. There is one more course to finish and one more opinion to ask before you begin. You get going by building and trying things half prepared, and they work more often than you think."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Mind.release",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you see most clearly this chapter on an unplanned afternoon, when the day asks little of you and the list stays short."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Social.release",
+   "kind": "chapter_domain",
+   "text": "With friends, you keep a few close people this chapter rather than a wide circle, and the ones you hold on to leave your money out of it."
+  },
+  {
+   "key": "ENERGY body · favours.decade.Love.release",
+   "kind": "favours",
+   "text": "Letting the other choose|choosing first every time"
+  },
+  {
+   "key": "ENERGY action · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have had more to chase than you catch because {el}, the energy of Action, works against your chart. Offers and side ventures come at you, along with people who want a share. You get through by finishing what you started before you take on the next thing."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Mind.grow",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you trust the ideas you test within a week this chapter, and a problem you solve today draws you more than a question with no end."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "{el} comes to you this decade as practical chances, a move, a sale or a plan with friends that takes shape. You say yes to the ones that fit in both your hands."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Mind.grow",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you work best with a pen in your hand, on ideas you make real rather than ones you only hold."
+  },
+  {
+   "key": "ENERGY action · favours.decade.Mind.grow",
+   "kind": "favours",
+   "text": "A problem you fix by hand|an idea on paper"
+  },
+  {
+   "key": "ENERGY body · favours.decade.Health.grow",
+   "kind": "favours",
+   "text": "Effort you keep up|one big burst"
+  }
+ ]
+}

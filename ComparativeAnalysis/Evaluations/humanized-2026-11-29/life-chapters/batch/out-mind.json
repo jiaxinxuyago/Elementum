@@ -1,0 +1,354 @@
+{
+ "units": [
+  {
+   "key": "ENERGY mind · chapter.day.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you bring {el}, the energy of Mind, into a home and a chart that are ready for it. You find a place there to rest and think, with a partner who cares for you as much as you care for them. Whatever the rest of life asks of you, you recover from it at home."
+  },
+  {
+   "key": "ENERGY mind · chapter.day.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Between your mid-thirties and your late forties you lived on {el}, the energy of Mind, as fully as your chart allowed. A partner looked after you, and home was the quiet place where you read and got your strength back. You left those years able to say what you need without apology."
+  },
+  {
+   "key": "ENERGY mind · chapter.day.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your mid-thirties you have come home to {el}, the energy of Mind, and your chart is grateful for it. A partner has been your sounding board, and home is where you read, rest and recover. You think things through out loud now, and the answers come quicker."
+  },
+  {
+   "key": "ENERGY mind · chapter.day.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties you meet {el} at home as the energy of Mind, one your chart does better without. A careful partner and a quiet household make it easy for you to think things over too long. You keep the days moving when you finish one practical thing with your hands before you plan the next."
+  },
+  {
+   "key": "ENERGY mind · chapter.day.release.lived",
+   "kind": "chapter_energy",
+   "text": "From your mid-thirties to your late forties you lived with {el}, the energy of Mind, while your chart worked better without it. The household was soft and settled, with every choice thought over twice. You got out of your head through a practical project shared with a partner, and learned that thinking needs a task."
+  },
+  {
+   "key": "ENERGY mind · chapter.day.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your mid-thirties you have lived at home with {el}, the energy of Mind, an energy that works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day alone and see it through with your hands, and your judgement comes back with use."
+  },
+  {
+   "key": "ENERGY mind · chapter.hour.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You have time at last to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with."
+  },
+  {
+   "key": "ENERGY mind · chapter.hour.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your late forties you have had {el}, the energy of Mind, after years in which your chart went short of it. You read more, rest better and have found a patient voice with the people after you. You give good advice now because you finally take your own."
+  },
+  {
+   "key": "ENERGY mind · chapter.hour.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your late forties {el} comes into your life as the energy of Mind, and you meet it against the pull of your chart. The people after you fuss over you more than you need, and the quiet days pile up. You stay sharp with a morning walk and one job done with your hands before noon."
+  },
+  {
+   "key": "ENERGY mind · chapter.hour.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late forties you have lived with {el}, the energy of Mind, more of it than your chart can use. People look after you and advise you from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs done by hand at your own pace."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "text": "From your late teens to your mid-thirties you met {el}, the energy of Mind, and your chart took it in gladly. A teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of that stretch well taught and well backed."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have made good use of {el}, the energy of Mind, and your chart welcomes every bit of it. Mentors and courses have found you at the right moments, and study has turned into standing. You learn in step with what you need, and what you study gets put to use."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.release.lived",
+   "kind": "chapter_energy",
+   "text": "From your late teens to your mid-thirties you carried {el}, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. Once a friend asked what you were waiting for, you put what you knew to work with your hands."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your late teens you have lived beside {el}, the energy of Mind, and your chart leans away from it. You gather qualifications and advice faster than chances to use them. You are learning to act before you feel ready, with one small hands-on step each week."
+  },
+  {
+   "key": "ENERGY mind · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "text": "Up to fifteen you grew up with {el}, the energy of Mind, and your chart drank it in. There were books and teachers, and an older relative who made time to explain things. You came out of childhood with a habit of asking why that stayed with you."
+  },
+  {
+   "key": "ENERGY mind · chapter.year.release.lived",
+   "kind": "chapter_energy",
+   "text": "Through your school years you lived with {el}, the energy of Mind, and your chart did better without it. You were looked after closely, and others in your first home decided much for you. Building things outdoors with your own hands, you left childhood able to act as well as think."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Career.grow",
+   "kind": "chapter_domain",
+   "text": "In Career, you get further this chapter on good advice than on a bigger title, and your best work happens among people whose judgement you trust."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Career.release",
+   "kind": "chapter_domain",
+   "text": "In Career, you gain more this chapter by starting before you feel ready than by one more round of preparing, because you already know enough to begin."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Family.grow",
+   "kind": "chapter_domain",
+   "text": "At home, you settle best this chapter in a quiet household rather than a busy one, where you find the ease of being looked after."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Family.release",
+   "kind": "chapter_domain",
+   "text": "At home, you grow steadier this chapter by doing for others than by waiting to be done for, with every job you take off someone's hands."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Growth.grow",
+   "kind": "chapter_domain",
+   "text": "In Growth, you move faster this chapter by asking for help than by working it out alone, since what you learn from someone patient pays you back for years."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Growth.release",
+   "kind": "chapter_domain",
+   "text": "In Growth, you learn more this chapter from practice than from theory, and one real attempt with your hands teaches more than a shelf of advice."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Health.grow",
+   "kind": "chapter_domain",
+   "text": "In Health, you gather strength this chapter by resting before you are tired rather than pushing through, helped by long sleeps and slow mornings."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Health.release",
+   "kind": "chapter_domain",
+   "text": "In Health, you are brightest this chapter on days your body has been busy before noon, since getting up and out does more for you than lying low."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Love.grow",
+   "kind": "chapter_domain",
+   "text": "In Love, you let a partner look after you this chapter without keeping score, which suits you better than proving you manage alone."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Love.release",
+   "kind": "chapter_domain",
+   "text": "In Love, you grow closer to a partner this chapter by giving care rather than waiting for it, best of all with your hands on the same job."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Mind.grow",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you take in more this chapter through slow reading than quick answers, and what you learn from books and patient people stays with you."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Mind.release",
+   "kind": "chapter_domain",
+   "text": "In your thinking, you see further this chapter once you make a decision than while you keep a question open, because the first step shows you the next."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Social.grow",
+   "kind": "chapter_domain",
+   "text": "With friends, you prefer a long talk with someone wise to a noisy night this chapter, and the few people you lean on are the ones who see you clearly."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Social.release",
+   "kind": "chapter_domain",
+   "text": "With friends, you do more good this chapter by making plans than by mulling them over, as the one who books the table and turns up first."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Wealth.grow",
+   "kind": "chapter_domain",
+   "text": "In Wealth, you build up more this chapter by learning slowly than by chasing quick gains, because your earnings grow once you understand where your money goes."
+  },
+  {
+   "key": "ENERGY mind · chapter_domain.Wealth.release",
+   "kind": "chapter_domain",
+   "text": "In Wealth, you do better this chapter acting on a plan than perfecting it, because the first small move teaches you more than weeks of reading."
+  },
+  {
+   "key": "ENERGY mind · chapter_manual.grow",
+   "kind": "manual",
+   "text": "This chapter feeds you with learning, help and rest. You get the most from it by studying slowly and staying close to the people who back you."
+  },
+  {
+   "key": "ENERGY mind · chapter_manual.release",
+   "kind": "manual",
+   "text": "This chapter wraps you in more thought and shelter than your chart can use. You feel lighter on the days you keep your hands busy and settle one question."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "text": "With {el} this decade you get the chance to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "text": "{el} arrives this decade with helpers who turn up just when you need them. You accept support without keeping score, and rest comes easily."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.early.a",
+   "kind": "decade_energy",
+   "text": "In these years you met {el} in a teacher or a book that opened the world to you. You learned that questions were welcome and kept on asking them."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.early.b",
+   "kind": "decade_energy",
+   "text": "In these years {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "text": "You find {el} this decade as quiet time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "text": "Friends and younger relatives bring {el} to you this decade when they call by and stay for tea. You accept their care easily, and the house feels fuller for it."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.late.lived.a",
+   "kind": "decade_energy",
+   "text": "In these years you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.late.lived.b",
+   "kind": "decade_energy",
+   "text": "In these years your days held {el} through people who looked out for you, a friend at the door and help before you asked. You took the care you were given and slept better for it."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.late.now",
+   "kind": "decade_now",
+   "text": "This decade you live with {el}, a Mind your chart welcomes, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.lived.a",
+   "kind": "decade_energy",
+   "text": "{el} came to you in these years through study, a course or a training that finally fitted. You picked up a way of thinking that you still use."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.lived.b",
+   "kind": "decade_energy",
+   "text": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you little."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.now",
+   "kind": "decade_now",
+   "text": "Your days this decade run on {el}, the Mind your chart welcomes, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology."
+  },
+  {
+   "key": "ENERGY mind · decade.release.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade you meet {el} as advice you did not ask for, from people who mean well. You trust your own reading of things once you have spent an hour working with your hands."
+  },
+  {
+   "key": "ENERGY mind · decade.release.coming.b",
+   "kind": "decade_energy",
+   "text": "This decade {el} fills your shelves with reading and leaves you with plans that stall before they start. You get unstuck by making or mending one small thing before you plan another."
+  },
+  {
+   "key": "ENERGY mind · decade.release.early.a",
+   "kind": "decade_energy",
+   "text": "In these years {el} gave you more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to get your hands on things before you felt sure."
+  },
+  {
+   "key": "ENERGY mind · decade.release.early.b",
+   "kind": "decade_energy",
+   "text": "In these years you lived with {el} as grown-ups who did the things you could already do yourself. Out of doors on your own, you found out what your hands could manage."
+  },
+  {
+   "key": "ENERGY mind · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "text": "This decade {el} hands you long evenings for turning the past over and over. You keep the thinking in its place with a job for your hands, finished before dark."
+  },
+  {
+   "key": "ENERGY mind · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "text": "You meet {el} this decade as plans for the house and the garden that stay on paper. You get them moving one plain step at a time, with someone close lending a hand."
+  },
+  {
+   "key": "ENERGY mind · decade.release.late.lived.a",
+   "kind": "decade_energy",
+   "text": "In these years you worried more under {el} than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you."
+  },
+  {
+   "key": "ENERGY mind · decade.release.late.lived.b",
+   "kind": "decade_energy",
+   "text": "In these years {el} showed up as care you did not need, people doing for you what you could still do. You kept doing things with your hands and kindly turned down the help you did not want."
+  },
+  {
+   "key": "ENERGY mind · decade.release.late.now",
+   "kind": "decade_now",
+   "text": "This decade {el} comes to you as worry for the people after you and care pressed on you unasked, a Mind that works against your chart. Your days fill with thinking while the doing waits. You find your footing in plain work with your hands, a shelf mended or a meal cooked from scratch."
+  },
+  {
+   "key": "ENERGY mind · decade.release.lived.a",
+   "kind": "decade_energy",
+   "text": "In these years you lived with {el} as more study than action, and what you knew sat unused. You got moving with your hands, one small job at a time, until the knowing began to earn its keep."
+  },
+  {
+   "key": "ENERGY mind · decade.release.lived.b",
+   "kind": "decade_energy",
+   "text": "{el} gave you a comfortable shelter in these years that made it easy to stay put. You left it when a friend needed a hand, and found you were braver than you thought."
+  },
+  {
+   "key": "ENERGY mind · decade.release.now",
+   "kind": "decade_now",
+   "text": "This decade you meet {el}, more Mind than your chart can use, in plans that stay plans and help that comes unasked. You think a step too long before each move. You get the plans going by doing one thing at a time with your own hands."
+  },
+  {
+   "key": "ENERGY mind · year.even",
+   "kind": "year_energy",
+   "text": "You meet {el} for a whole year as the energy of Mind, neither a lift nor a load for your chart. Advice and shelter reach you at their usual pace, and what you learn sits beside what you know."
+  },
+  {
+   "key": "ENERGY mind · year.even.b",
+   "kind": "year_energy",
+   "text": "You have {el} for a second year running as the energy of Mind, steady support your chart takes in its stride. Your reading, your rest and the people you ask for advice keep the shape they had last year."
+  },
+  {
+   "key": "ENERGY mind · year.grow",
+   "kind": "year_energy",
+   "text": "For a whole year you rest under {el}, the energy of Mind, a shelter your chart welcomes. Your thinking slows to a useful pace, with help offered before you ask for it."
+  },
+  {
+   "key": "ENERGY mind · year.grow.b",
+   "kind": "year_energy",
+   "text": "For a second year running you lean on {el}, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves."
+  },
+  {
+   "key": "ENERGY mind · year.heavy",
+   "kind": "year_energy",
+   "text": "You spend a whole year with {el}, the energy of Mind, as thought that works against your chart. What you have planned stays on paper until you put your hands to one plain task at a time."
+  },
+  {
+   "key": "ENERGY mind · year.heavy.b",
+   "kind": "year_energy",
+   "text": "You carry {el}, the energy of Mind, on for a second year running with a comfort that works against your chart. You talk last year's lingering doubts through with someone close and work them off outdoors with your hands."
+  },
+  {
+   "key": "ENERGY mind · year.need",
+   "kind": "year_energy",
+   "text": "For a whole year you live with {el}, the energy of Mind, a support your chart runs short of. You take your questions to people who know the answers, and they have the patience to give them."
+  },
+  {
+   "key": "ENERGY mind · year.need.b",
+   "kind": "year_energy",
+   "text": "This is the second year running that you draw on {el}, the energy of Mind, which your chart still runs short of. What you started to understand last year now holds weight, and people come to you to check their thinking."
+  },
+  {
+   "key": "ENERGY mind · chapter.year.grow.now",
+   "kind": "chapter_energy",
+   "text": "Since your first years {el} has reached you as the energy of Mind, and your chart soaks it up. Someone at home makes time to answer your questions, and books keep you company on slow days. You think things through before you speak, and what you notice is usually right."
+  },
+  {
+   "key": "ENERGY mind · chapter.year.release.now",
+   "kind": "chapter_energy",
+   "text": "Since your first years you have lived with {el}, the energy of Mind, though your chart does better without it. The grown-ups around you worry on your behalf and smooth each path before you reach it. You grow surer each time you try something on your own and finish it without help."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.grow.coming",
+   "kind": "chapter_energy",
+   "text": "From your late teens {el}, the energy of Mind, comes to meet you with a chart that opens its doors to it. People who know more than you take an interest, and what you study turns into something you use. You find the people worth learning from, and they find you too."
+  },
+  {
+   "key": "ENERGY mind · chapter.month.release.coming",
+   "kind": "chapter_energy",
+   "text": "From your late teens you meet {el}, the energy of Mind, and your chart would rather go without it. There is one more course to finish and one more opinion to ask before you begin. You get going by building and trying things half prepared, and they work more often than you expect."
+  }
+ ]
+}

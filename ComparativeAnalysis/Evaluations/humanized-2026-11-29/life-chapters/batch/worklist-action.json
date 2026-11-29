@@ -1,0 +1,354 @@
+{
+ "units": [
+  {
+   "key": "ENERGY action · chapter.day.grow.coming",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Action, and your chart is glad of it. From your mid-thirties a partner and a household widen your reach, with more coming in and more to look after. You take on the house as a shared project, and the effort shows in every corner of it."
+  },
+  {
+   "key": "ENERGY action · chapter.day.grow.lived",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carried {el}, the energy of Action, and your chart made use of all of it. From your mid-thirties to your late forties the household was a working concern, a partner and you building something with real weight. You left that chapter with a home that stood firmly on its own."
+  },
+  {
+   "key": "ENERGY action · chapter.day.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Action, and your chart takes it in gladly. Since your mid-thirties the household has become a place of making things work, with a partner beside you and more to manage each year. You see each plan through, and the home grows solid around you."
+  },
+  {
+   "key": "ENERGY action · chapter.day.release.coming",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Action, an energy your chart does better without. From your mid-thirties the household asks for steady effort, with bills to meet and plans to fund beside your own. You share the jobs with someone close and get your evenings back."
+  },
+  {
+   "key": "ENERGY action · chapter.day.release.lived",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carried {el}, the energy of Action, and your chart was working against it. From your mid-thirties to your late forties the household kept you running, with costs to cover and plans that pulled in different directions. With a partner's steadiness to lean on, you learned to measure a week by what you finished."
+  },
+  {
+   "key": "ENERGY action · chapter.day.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Action, and your chart pulls the other way. Since your mid-thirties, home has run on errands and accounts, with every week asking you to fetch and fix and pay. Each job you let wait gives you back an evening, and the house runs no worse for it."
+  },
+  {
+   "key": "ENERGY action · chapter.hour.grow.coming",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Action, and your chart still wants it. From your late forties new chances keep coming within reach, and the people after you bring many of them. You pick the few that matter and make them pay off."
+  },
+  {
+   "key": "ENERGY action · chapter.hour.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Action, and your chart is still eager for it. Since your late forties what you built has kept paying out, with fresh plans brought in by the people after you. You stay busy by choice, which is a different thing from being kept busy."
+  },
+  {
+   "key": "ENERGY action · chapter.hour.release.coming",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Action, in a chart that works against it. From your late forties what you have built asks to be tended, along with requests and ventures the people after you set going. You take it task by task, and the rest keeps until tomorrow."
+  },
+  {
+   "key": "ENERGY action · chapter.hour.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Action, though your chart leans away from it. Since your late forties there has been a steady pull to manage, to keep accounts and settle what the people after you ask for. You keep a walk before the day's requests begin, and that quiet hour holds the rest together."
+  },
+  {
+   "key": "ENERGY action · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carried {el}, the energy of Action, and your chart welcomed every bit of it. From your late teens to your mid-thirties there was always something within reach, a chance to earn or a door that opened when you pushed. You came out of those years sure of your own hands."
+  },
+  {
+   "key": "ENERGY action · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Action, and your chart puts it to good use. Since your late teens, work and study have kept handing you things to take hold of, a first wage or a venture that pays its way. You reach a little further each year, and the misses teach as much as the catches."
+  },
+  {
+   "key": "ENERGY action · chapter.month.release.lived",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carried {el}, the energy of Action, and your chart wanted less of it. Between your late teens and your mid-thirties work came with too many openings at once, each one asking for a piece of you. A friend with a level head steadied you, and from them you learned which chances to let pass."
+  },
+  {
+   "key": "ENERGY action · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Action, more than your chart can use. Since your late teens there has been more to chase than you could catch, offers and side ventures and people who want a share. You get through by finishing what you started before saying yes to the next thing."
+  },
+  {
+   "key": "ENERGY action · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carried {el}, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort gets you what you want."
+  },
+  {
+   "key": "ENERGY action · chapter.year.release.lived",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carried {el}, the energy of Action, into a chart that did better without it. Your first home was busy with getting and keeping, and the grown-ups around you counted every effort. You grew up restless, and an older relative's patience taught you to slow your reach."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Career.grow",
+   "kind": "chapter_domain",
+   "current": "In Career, this chapter favours work that pays as it goes over work that pays at the end, and you keep more than one thing running at once."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Career.release",
+   "kind": "chapter_domain",
+   "current": "In Career, this chapter favours one role done well over several begun, and the depth you build earns more than reach."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Family.grow",
+   "kind": "chapter_domain",
+   "current": "At home, this chapter favours shared plans over private ones, and you run the household as a joint venture."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Family.release",
+   "kind": "chapter_domain",
+   "current": "At home, this chapter favours plain help over money, and what you give by showing up counts for more than what you pay."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Growth.grow",
+   "kind": "chapter_domain",
+   "current": "In Growth, this chapter favours learning by doing over learning from a book, and what you pick up comes from tasks set just beyond your reach."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Growth.release",
+   "kind": "chapter_domain",
+   "current": "In Growth, this chapter favours one thing done slowly and well over a fresh start each season, but you grow by staying with what you already have."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Health.grow",
+   "kind": "chapter_domain",
+   "current": "In Health, this chapter favours moving through the day over saving yourself for later, but you have the most energy when your hands are busy with something real."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Health.release",
+   "kind": "chapter_domain",
+   "current": "In Health, this chapter favours a slower pace over one more errand, but you find your appetite once the list stops growing."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Love.grow",
+   "kind": "chapter_domain",
+   "current": "In Love, this chapter favours practical care over fine words, but you show love best through the things you fix and pay for."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Love.release",
+   "kind": "chapter_domain",
+   "current": "In Love, this chapter favours evenings together over plans for more, and you find a partner values your time above anything you bring home."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Mind.grow",
+   "kind": "chapter_domain",
+   "current": "In your thinking, this chapter favours a problem you can solve today over a question with no end, and the ideas you trust are the ones you can test within a week."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Mind.release",
+   "kind": "chapter_domain",
+   "current": "In your thinking, this chapter favours an unplanned afternoon over a longer list, and what you see most clearly arrives when nothing is asked of you."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Social.grow",
+   "kind": "chapter_domain",
+   "current": "With friends, this chapter favours saying yes to the invitation over staying in, and the people you meet in passing open doors you could not reach alone."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Social.release",
+   "kind": "chapter_domain",
+   "current": "With friends, this chapter favours a few close people over a wide circle, and you keep the ones who ask nothing of your money."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Wealth.grow",
+   "kind": "chapter_domain",
+   "current": "In Wealth, this chapter favours putting money to work over letting it sit, and what you plant pays back more than what you save."
+  },
+  {
+   "key": "ENERGY action · chapter_domain.Wealth.release",
+   "kind": "chapter_domain",
+   "current": "In Wealth, this chapter favours a clear budget over a bigger income, but you rest easier once every bill has a name and a date."
+  },
+  {
+   "key": "ENERGY action · chapter_manual.grow",
+   "kind": "manual",
+   "current": "This chapter rewards reaching. You gain most from the offers you take up and put to use straight away."
+  },
+  {
+   "key": "ENERGY action · chapter_manual.release",
+   "kind": "manual",
+   "current": "This chapter spreads you thin. You hold your ground when your own strength comes first and the chase comes second."
+  },
+  {
+   "key": "ENERGY action · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} and steady returns on the care you have put in. You build the kind of security that lets you stop counting."
+  },
+  {
+   "key": "ENERGY action · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} through chances that open sideways, a neighbour's idea or a skill someone wants to pay for. You find money and company in places you had never thought to look."
+  },
+  {
+   "key": "ENERGY action · decade.grow.early.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el}, with chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you."
+  },
+  {
+   "key": "ENERGY action · decade.grow.early.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} through trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} as what you built starting to pay you back. You spend with a clear head and still have enough left to be generous."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} through practical chances, a move, a sale or a plan with friends that takes shape. You say yes to the ones you can hold in both hands."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} as practical plans that came good, a house put in order and savings that held. You took hold of what you had built and made it work for you."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} through projects you could finish with your own hands, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly."
+  },
+  {
+   "key": "ENERGY action · decade.grow.late.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el} and the Action your chart wants, with plans for the house that come together and money that goes where you send it. What you built keeps its value. You take on the projects you choose and see each one through."
+  },
+  {
+   "key": "ENERGY action · decade.grow.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} and a job that paid for effort. You learned to handle money, and it stayed handled."
+  },
+  {
+   "key": "ENERGY action · decade.grow.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} as a stretch of ventures and practical wins. You took hold of chances others passed over, and several of them paid."
+  },
+  {
+   "key": "ENERGY action · decade.grow.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el}, the Action your chart welcomes, with work that pays and chances you can take hold of. Money comes in at a steady pace and practical life gets easier. Each year your reach goes a little further, and most of what you gain stays yours."
+  },
+  {
+   "key": "ENERGY action · decade.release.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} as demands that pull you in several directions at once. You keep your footing by taking one task at a time and finishing it."
+  },
+  {
+   "key": "ENERGY action · decade.release.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} with more to earn and more to spend, and every gain costs an hour. Choosing a slower pace carries you, and you turn down offers that cost more than they give."
+  },
+  {
+   "key": "ENERGY action · decade.release.early.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} as clubs, plans and errands that pulled you different ways at once. With a close friend beside you, you learned to choose one thing at a time."
+  },
+  {
+   "key": "ENERGY action · decade.release.early.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} into a busy home where the grown-ups were always working and counting. You found ease with a cousin or a close friend, though you grew capable sooner than a child needs to."
+  },
+  {
+   "key": "ENERGY action · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want."
+  },
+  {
+   "key": "ENERGY action · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} as a busy house, with things to fix, move and pay for at once. You set your own pace with them, and nothing in the house suffers for it."
+  },
+  {
+   "key": "ENERGY action · decade.release.late.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} in the shape of repairs, errands and accounts that never seemed to shorten. You got through it by doing one job each morning and leaving the rest for the next day."
+  },
+  {
+   "key": "ENERGY action · decade.release.late.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free."
+  },
+  {
+   "key": "ENERGY action · decade.release.late.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el}, an Action that works against your chart, with a house to manage and money the people after you lean on. Each week brings another bill, another repair or another request. You get through it with help from someone close and a slower pace that lets some things wait."
+  },
+  {
+   "key": "ENERGY action · decade.release.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} as bills, offers and chances that all wanted a piece of your time. You got through by saying no, and by dropping whatever did not matter."
+  },
+  {
+   "key": "ENERGY action · decade.release.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} and the weight of practical life, a home to run and costs that kept climbing. What held you up was a friend who pitched in without being asked."
+  },
+  {
+   "key": "ENERGY action · decade.release.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el}, more Action than your chart can use, with money to manage and a household that leans on it. Each gain asks more work of you than it asks of others. Someone close who splits the chores carries you, and you keep a clear count of what your life costs to run."
+  },
+  {
+   "key": "ENERGY action · year.even",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a whole year, an even weight on your chart's practical side. You earn and spend at your usual rate, with no big leap to chase and no gap to fill."
+  },
+  {
+   "key": "ENERGY action · year.even.b",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a second year running, and your practical life keeps level. What you earn, fix and arrange runs as it did last year, without a rush or a shortfall."
+  },
+  {
+   "key": "ENERGY action · year.grow",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a whole year, reach your chart welcomes. Your effort pays back promptly, as practical plans move at the speed you set."
+  },
+  {
+   "key": "ENERGY action · year.grow.b",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a second year running, and the reach holds. A plan you started last year pays its way, which gives you the footing to widen it with care."
+  },
+  {
+   "key": "ENERGY action · year.heavy",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a whole year, more chasing than your chart can use. There are more tasks than hours to give them, but you have a short list and the right to say no."
+  },
+  {
+   "key": "ENERGY action · year.heavy.b",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a second year running, an effort that works against your chart. You carry last year's list into this one, with the freedom to drop what does not matter."
+  },
+  {
+   "key": "ENERGY action · year.need",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a whole year, a reach your chart runs short of. Each effort you make comes back as something you can hold, an offer, a payment or a plan that moves."
+  },
+  {
+   "key": "ENERGY action · year.need.b",
+   "kind": "year_energy",
+   "current": "{el} brings Action for a second year running, a reach your chart wants. What you opened last year turns into steady gains, with more of each one staying in your hands."
+  },
+  {
+   "key": "ENERGY action · chapter.year.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carries {el}, the energy of Action, and your chart takes to it gladly. Since your first years you have wanted to do things rather than watch them, building, fixing and saving up for what you want. You learn by trying, and each thing you finish shows you what your hands can do."
+  },
+  {
+   "key": "ENERGY action · chapter.year.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carries {el}, the energy of Action, and your chart does better without it. Since your first years there has always been something more to want, with a new thing to chase each week. You slow down when an older relative sits with you until one plan is finished."
+  },
+  {
+   "key": "ENERGY action · chapter.month.grow.coming",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Action, and your chart is ready to use it. From your late teens there is work within reach and money you earn yourself, while the first things you try pay their way. You find out early that a plan only counts once you start it."
+  },
+  {
+   "key": "ENERGY action · chapter.month.release.coming",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Action, and your chart works against it. From your late teens there are offers on every side, and each wants your time and a share of what you earn. You do best saying no more often than yes, and finishing one thing before the next."
+  }
+ ]
+}

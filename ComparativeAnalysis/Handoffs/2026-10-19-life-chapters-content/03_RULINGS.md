@@ -164,3 +164,10 @@ Page: https://claude.ai/artifact/W7bquTC5UEmboefxFd3sdF.
   - the energy named first, the sentence rewritten around the reader.
 - **N5 A:** every line stays; the shorter view goes to the design director with the compile (note in `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/FROM_LIFE_CHAPTERS.md`).
 
+## The language sample (owner 2026-11-29, relayed by the coordinator): "S1 A, S2 A, S3 A"
+
+- **S1 A:** the batch, on the sample's model. 404 units (the 80 favours chips kept), by six sealed writers, plus 14 fixes at merge. Gate `--all` PASS. Records: `ComparativeAnalysis/Evaluations/humanized-2026-11-29/life-chapters/batch/` (BRIEF, REPORTS, out files).
+- **S2 A:** the shared year and landing lines were rewritten here. Your Almanac reads them from the same module, so nothing on its side needed rebuilding.
+- **S3 A:** the gate checks that the first sentence has the reader in it and names the energy. The old fixed openings are refused.
+- **Open items:** `04_OPEN_ITEMS.md`.
+

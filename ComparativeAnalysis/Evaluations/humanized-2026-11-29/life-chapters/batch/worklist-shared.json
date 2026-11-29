@@ -1,0 +1,284 @@
+{
+ "units": [
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.day",
+   "kind": "land",
+   "current": "You draw a partner or a household closer this year, and the life you share takes on a firmer shape."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.hour",
+   "kind": "land",
+   "current": "You draw the people after you closer this year, and a younger relative or someone you train comes to count on you."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.month",
+   "kind": "land",
+   "current": "You bind yourself to a workplace or a team this year, by contract or by loyalty, and its plans start to include you."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.month.late",
+   "kind": "land",
+   "current": "You tie yourself more closely to the work you choose this year, and the people beside you come to rely on what you give."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.year",
+   "kind": "land",
+   "current": "You draw closer to an older relative this year, with time together that feels less like duty and more like friendship."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.year.late",
+   "kind": "land",
+   "current": "You draw closer to the family you came from this year, with an old tie turning warm and easy to keep."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.day",
+   "kind": "land",
+   "current": "You change something at home this year, an address or the way the household runs, and the change asks for your patience while it beds in."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.hour",
+   "kind": "land",
+   "current": "Someone among the people after you changes course sharply this year, a move or a new direction, and staying close costs you effort."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.month",
+   "kind": "land",
+   "current": "You leave a role or a team you have outgrown this year, by your own choice or by theirs, with everything you learned there going with you."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.month.late",
+   "kind": "land",
+   "current": "Your work or the part you play in the world changes sharply this year, by choice or by circumstance, and the shift costs you a settled place."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.year",
+   "kind": "land",
+   "current": "Something shifts among your older relatives this year, a new address or a change of plans, and old arrangements ask you to bend."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.year.late",
+   "kind": "land",
+   "current": "Something shifts in an old family tie this year, a new plan or a new place, and it asks you to give ground."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.day",
+   "kind": "land",
+   "current": "Your home draws people in this year, friends who become regulars or family who come to stay, and the household asks more of your time."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.hour",
+   "kind": "land",
+   "current": "You bring the people after you into one shared effort this year, as their energy and yours pull the same way."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.month",
+   "kind": "land",
+   "current": "You gather people and momentum around one idea at work this year, as others lend a hand to something you started."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.month.late",
+   "kind": "land",
+   "current": "Work you care about gathers people and momentum this year, as friends and younger hands bring their energy to what you have built."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.year",
+   "kind": "land",
+   "current": "Your older relatives gather around one family plan this year, with you at its centre."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.year.late",
+   "kind": "land",
+   "current": "Your old family ties draw people together this year, as the wider family gathers around a plan you help to shape."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.day",
+   "kind": "land",
+   "current": "A small resentment grows at home this year without a word said, and the quiet costs you ease in the place you rest."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.hour",
+   "kind": "land",
+   "current": "Someone you have helped along pulls back without a word this year, and the silence costs you more than an open quarrel would."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.month",
+   "kind": "land",
+   "current": "Something at work sours quietly this year, a colleague or an arrangement, but you are the one left working around it."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.month.late",
+   "kind": "land",
+   "current": "A shared effort you value cools quietly this year, an arrangement or a friendship built around it, and no one says why."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.year",
+   "kind": "land",
+   "current": "A quiet coolness settles this year between you and an older relative, and each visit costs you an effort."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.year.late",
+   "kind": "land",
+   "current": "A warmth you counted on in your wider family cools quietly this year, and reaching it costs you effort."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.day",
+   "kind": "land",
+   "current": "Home tests you this year with small frictions that grind on, and the patience they take comes out of your own reserve."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.hour",
+   "kind": "land",
+   "current": "Someone you train or a younger relative tests your standards this year, and holding them firm takes patience you have to find."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month",
+   "kind": "land",
+   "current": "You come under closer scrutiny at work this year, with a rule applied to you more strictly than to others and every slip noticed."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month.late",
+   "kind": "land",
+   "current": "Your work comes under a closer eye this year, from people who share it with you, and the friction grinds at your goodwill."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.year",
+   "kind": "land",
+   "current": "You meet closer watching from the older generation this year, with family expectations that grind on your patience."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.year.late",
+   "kind": "land",
+   "current": "You come up against an old family expectation this year, a standard set long ago that grinds at your patience."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.day",
+   "kind": "land",
+   "current": "Home returns you to an old question this year, a habit or a plan set aside, and going over it costs you an evening or two."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.hour",
+   "kind": "land",
+   "current": "Something you left unfinished with the people after you comes round this year, and going back over it takes time you had set aside."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.month",
+   "kind": "land",
+   "current": "Work brings you back to an old project this year, a question you thought was done that now wants your hours."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.month.late",
+   "kind": "land",
+   "current": "Your work brings an old piece of unfinished business round this year, and finishing it takes hours you had meant for rest."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.year",
+   "kind": "land",
+   "current": "You go back over something from your first home this year, a grievance or a habit you thought was settled."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.year.late",
+   "kind": "land",
+   "current": "You return this year to a story from your first home, an old promise or a family habit that asks for a second look."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.grow",
+   "kind": "ground",
+   "current": "Under it runs {g}, which draws the {e} off, and you keep a thinner share of the gift."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.grow.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, which drew part of the {e} away, but you made good use of the share that stayed."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.release",
+   "kind": "ground",
+   "current": "Under it runs {g}, drawing the {e} away, and the share you carry lightens as it drains."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.release.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, which slowly drew the {e} away, and year by year you carried less of it."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.grow",
+   "kind": "ground",
+   "current": "Under it runs {g}, which feeds the {e} from below, and the supply you draw on keeps coming."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.grow.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, feeding the {e} through those years, and what you drew on never ran short."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.release",
+   "kind": "ground",
+   "current": "Under it runs {g}, which keeps feeding the {e}, and whatever you set down comes back."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.release.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, which kept feeding the {e}, but you learned to set it down as fast as it returned."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.grow",
+   "kind": "ground",
+   "current": "Under it runs more {g}, the same energy at the root, and the gift reaches you whole."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.grow.lived",
+   "kind": "ground",
+   "current": "Under it ran {g} too, doubling the gift, and you had all of it to use."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.release",
+   "kind": "ground",
+   "current": "Under it runs {g} as well, the same pull at the root, and you find no softer layer beneath it."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.release.lived",
+   "kind": "ground",
+   "current": "Under it ran {g} of the same kind, one pull from top to bottom, but you learned its shape by heart."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.grow",
+   "kind": "ground",
+   "current": "Under it runs {g}, which the {e} spends force holding down, and what you receive comes a little lighter."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.grow.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, held down by the {e}, and the gift you had came with work attached."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.release",
+   "kind": "ground",
+   "current": "Under it runs {g}, kept down at a cost to the {e}, and what lands on you is lighter."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.release.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, kept down by the {e} at the price of its force, and you met less of it."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.grow",
+   "kind": "ground",
+   "current": "Under it runs {g}, which pushes back against the {e} at every step, and each share you get is worked for."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.grow.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, pushing back on the {e} at every turn, but you worked for what it gave and kept it."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.release",
+   "kind": "ground",
+   "current": "Under it runs {g}, checking the {e} as it goes, and what you meet from it loses some of its grip."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.release.lived",
+   "kind": "ground",
+   "current": "Under it ran {g}, still pushing back at the {e}, and what you faced lost force while the two fought."
+  }
+ ]
+}

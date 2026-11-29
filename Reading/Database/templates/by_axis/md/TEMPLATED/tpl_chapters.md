@@ -16,68 +16,68 @@
 
 | Variable | Value |
 |---|---|
-| `units.ENERGY action · chapter.day.grow.coming` | Your Home Chapter carries {el}, the energy of Action, and your chart is glad of it. From your mid-thirties a partner and a household widen your reach, with more coming in and more to look after. You take on the house as a shared project, and the effort shows in every corner of it. |
-| `units.ENERGY action · chapter.day.grow.lived` | Your Home Chapter carried {el}, the energy of Action, and your chart made use of all of it. From your mid-thirties to your late forties the household was a working concern, a partner and you building something with real weight. You left that chapter with a home that stood firmly on its own. |
-| `units.ENERGY action · chapter.day.grow.now` | Your Home Chapter carries {el}, the energy of Action, and your chart takes it in gladly. Since your mid-thirties the household has become a place of making things work, with a partner beside you and more to manage each year. You see each plan through, and the home grows solid around you. |
-| `units.ENERGY action · chapter.day.release.coming` | Your Home Chapter carries {el}, the energy of Action, an energy your chart does better without. From your mid-thirties the household asks for steady effort, with bills to meet and plans to fund beside your own. You share the jobs with someone close and get your evenings back. |
-| `units.ENERGY action · chapter.day.release.lived` | Your Home Chapter carried {el}, the energy of Action, and your chart was working against it. From your mid-thirties to your late forties the household kept you running, with costs to cover and plans that pulled in different directions. With a partner's steadiness to lean on, you learned to measure a week by what you finished. |
-| `units.ENERGY action · chapter.day.release.now` | Your Home Chapter carries {el}, the energy of Action, and your chart pulls the other way. Since your mid-thirties, home has run on errands and accounts, with every week asking you to fetch and fix and pay. Each job you let wait gives you back an evening, and the house runs no worse for it. |
-| `units.ENERGY action · chapter.hour.grow.coming` | Your Late Chapter carries {el}, the energy of Action, and your chart still wants it. From your late forties new chances keep coming within reach, and the people after you bring many of them. You pick the few that matter and make them pay off. |
-| `units.ENERGY action · chapter.hour.grow.now` | Your Late Chapter carries {el}, the energy of Action, and your chart is still eager for it. Since your late forties what you built has kept paying out, with fresh plans brought in by the people after you. You stay busy by choice, which is a different thing from being kept busy. |
-| `units.ENERGY action · chapter.hour.release.coming` | Your Late Chapter carries {el}, the energy of Action, in a chart that works against it. From your late forties what you have built asks to be tended, along with requests and ventures the people after you set going. You take it task by task, and the rest keeps until tomorrow. |
-| `units.ENERGY action · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Action, though your chart leans away from it. Since your late forties there has been a steady pull to manage, to keep accounts and settle what the people after you ask for. You keep a walk before the day's requests begin, and that quiet hour holds the rest together. |
-| `units.ENERGY action · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Action, and your chart is ready to use it. From your late teens there is work within reach and money you earn yourself, while the first things you try pay their way. You find out early that a plan only counts once you start it. |
-| `units.ENERGY action · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Action, and your chart welcomed every bit of it. From your late teens to your mid-thirties there was always something within reach, a chance to earn or a door that opened when you pushed. You came out of those years sure of your own hands. |
-| `units.ENERGY action · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Action, and your chart puts it to good use. Since your late teens, work and study have kept handing you things to take hold of, a first wage or a venture that pays its way. You reach a little further each year, and the misses teach as much as the catches. |
-| `units.ENERGY action · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Action, and your chart works against it. From your late teens there are offers on every side, and each wants your time and a share of what you earn. You do best saying no more often than yes, and finishing one thing before the next. |
-| `units.ENERGY action · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Action, and your chart wanted less of it. Between your late teens and your mid-thirties work came with too many openings at once, each one asking for a piece of you. A friend with a level head steadied you, and from them you learned which chances to let pass. |
-| `units.ENERGY action · chapter.month.release.now` | Your Rising Chapter carries {el}, the energy of Action, more than your chart can use. Since your late teens there has been more to chase than you could catch, offers and side ventures and people who want a share. You get through by finishing what you started before saying yes to the next thing. |
-| `units.ENERGY action · chapter.year.grow.lived` | Your Early Chapter carried {el}, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort gets you what you want. |
-| `units.ENERGY action · chapter.year.grow.now` | Your Early Chapter carries {el}, the energy of Action, and your chart takes to it gladly. Since your first years you have wanted to do things rather than watch them, building, fixing and saving up for what you want. You learn by trying, and each thing you finish shows you what your hands can do. |
-| `units.ENERGY action · chapter.year.release.lived` | Your Early Chapter carried {el}, the energy of Action, into a chart that did better without it. Your first home was busy with getting and keeping, and the grown-ups around you counted every effort. You grew up restless, and an older relative's patience taught you to slow your reach. |
-| `units.ENERGY action · chapter.year.release.now` | Your Early Chapter carries {el}, the energy of Action, and your chart does better without it. Since your first years there has always been something more to want, with a new thing to chase each week. You slow down when an older relative sits with you until one plan is finished. |
-| `units.ENERGY action · chapter_domain.Career.grow` | In Career, this chapter favours work that pays as it goes over work that pays at the end, and you keep more than one thing running at once. |
-| `units.ENERGY action · chapter_domain.Career.release` | In Career, this chapter favours one role done well over several begun, and the depth you build earns more than reach. |
-| `units.ENERGY action · chapter_domain.Family.grow` | At home, this chapter favours shared plans over private ones, and you run the household as a joint venture. |
-| `units.ENERGY action · chapter_domain.Family.release` | At home, this chapter favours plain help over money, and what you give by showing up counts for more than what you pay. |
-| `units.ENERGY action · chapter_domain.Growth.grow` | In Growth, this chapter favours learning by doing over learning from a book, and what you pick up comes from tasks set just beyond your reach. |
-| `units.ENERGY action · chapter_domain.Growth.release` | In Growth, this chapter favours one thing done slowly and well over a fresh start each season, but you grow by staying with what you already have. |
-| `units.ENERGY action · chapter_domain.Health.grow` | In Health, this chapter favours moving through the day over saving yourself for later, but you have the most energy when your hands are busy with something real. |
-| `units.ENERGY action · chapter_domain.Health.release` | In Health, this chapter favours a slower pace over one more errand, but you find your appetite once the list stops growing. |
-| `units.ENERGY action · chapter_domain.Love.grow` | In Love, this chapter favours practical care over fine words, but you show love best through the things you fix and pay for. |
-| `units.ENERGY action · chapter_domain.Love.release` | In Love, this chapter favours evenings together over plans for more, and you find a partner values your time above anything you bring home. |
-| `units.ENERGY action · chapter_domain.Mind.grow` | In your thinking, this chapter favours a problem you can solve today over a question with no end, and the ideas you trust are the ones you can test within a week. |
-| `units.ENERGY action · chapter_domain.Mind.release` | In your thinking, this chapter favours an unplanned afternoon over a longer list, and what you see most clearly arrives when nothing is asked of you. |
-| `units.ENERGY action · chapter_domain.Social.grow` | With friends, this chapter favours saying yes to the invitation over staying in, and the people you meet in passing open doors you could not reach alone. |
-| `units.ENERGY action · chapter_domain.Social.release` | With friends, this chapter favours a few close people over a wide circle, and you keep the ones who ask nothing of your money. |
-| `units.ENERGY action · chapter_domain.Wealth.grow` | In Wealth, this chapter favours putting money to work over letting it sit, and what you plant pays back more than what you save. |
-| `units.ENERGY action · chapter_domain.Wealth.release` | In Wealth, this chapter favours a clear budget over a bigger income, but you rest easier once every bill has a name and a date. |
-| `units.ENERGY action · chapter_manual.grow` | This chapter rewards reaching. You gain most from the offers you take up and put to use straight away. |
-| `units.ENERGY action · chapter_manual.release` | This chapter spreads you thin. You hold your ground when your own strength comes first and the chase comes second. |
-| `units.ENERGY action · decade.grow.coming.a` | This decade brings {el} and steady returns on the care you have put in. You build the kind of security that lets you stop counting. |
-| `units.ENERGY action · decade.grow.coming.b` | This decade brings {el} through chances that open sideways, a neighbour's idea or a skill someone wants to pay for. You find money and company in places you had never thought to look. |
-| `units.ENERGY action · decade.grow.early.a` | These years brought {el}, with chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you. |
-| `units.ENERGY action · decade.grow.early.b` | These years brought {el} through trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing. |
-| `units.ENERGY action · decade.grow.late.coming.a` | This decade brings {el} as what you built starting to pay you back. You spend with a clear head and still have enough left to be generous. |
-| `units.ENERGY action · decade.grow.late.coming.b` | This decade brings {el} through practical chances, a move, a sale or a plan with friends that takes shape. You say yes to the ones you can hold in both hands. |
-| `units.ENERGY action · decade.grow.late.lived.a` | These years brought {el} as practical plans that came good, a house put in order and savings that held. You took hold of what you had built and made it work for you. |
-| `units.ENERGY action · decade.grow.late.lived.b` | These years brought {el} through projects you could finish with your own hands, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly. |
-| `units.ENERGY action · decade.grow.late.now` | This decade brings {el} and the Action your chart wants, with plans for the house that come together and money that goes where you send it. What you built keeps its value. You take on the projects you choose and see each one through. |
-| `units.ENERGY action · decade.grow.lived.a` | These years brought {el} and a job that paid for effort. You learned to handle money, and it stayed handled. |
-| `units.ENERGY action · decade.grow.lived.b` | These years brought {el} as a stretch of ventures and practical wins. You took hold of chances others passed over, and several of them paid. |
-| `units.ENERGY action · decade.grow.now` | This decade brings {el}, the Action your chart welcomes, with work that pays and chances you can take hold of. Money comes in at a steady pace and practical life gets easier. Each year your reach goes a little further, and most of what you gain stays yours. |
-| `units.ENERGY action · decade.release.coming.a` | This decade brings {el} as demands that pull you in several directions at once. You keep your footing by taking one task at a time and finishing it. |
-| `units.ENERGY action · decade.release.coming.b` | This decade brings {el} with more to earn and more to spend, and every gain costs an hour. Choosing a slower pace carries you, and you turn down offers that cost more than they give. |
-| `units.ENERGY action · decade.release.early.a` | These years brought {el} as clubs, plans and errands that pulled you different ways at once. With a close friend beside you, you learned to choose one thing at a time. |
-| `units.ENERGY action · decade.release.early.b` | These years brought {el} into a busy home where the grown-ups were always working and counting. You found ease with a cousin or a close friend, though you grew capable sooner than a child needs to. |
-| `units.ENERGY action · decade.release.late.coming.a` | This decade brings {el} as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want. |
-| `units.ENERGY action · decade.release.late.coming.b` | This decade brings {el} as a busy house, with things to fix, move and pay for at once. You set your own pace with them, and nothing in the house suffers for it. |
-| `units.ENERGY action · decade.release.late.lived.a` | These years brought {el} in the shape of repairs, errands and accounts that never seemed to shorten. You got through it by doing one job each morning and leaving the rest for the next day. |
-| `units.ENERGY action · decade.release.late.lived.b` | These years brought {el} through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free. |
-| `units.ENERGY action · decade.release.late.now` | This decade brings {el}, an Action that works against your chart, with a house to manage and money the people after you lean on. Each week brings another bill, another repair or another request. You get through it with help from someone close and a slower pace that lets some things wait. |
-| `units.ENERGY action · decade.release.lived.a` | These years brought {el} as bills, offers and chances that all wanted a piece of your time. You got through by saying no, and by dropping whatever did not matter. |
-| `units.ENERGY action · decade.release.lived.b` | These years brought {el} and the weight of practical life, a home to run and costs that kept climbing. What held you up was a friend who pitched in without being asked. |
-| `units.ENERGY action · decade.release.now` | This decade brings {el}, more Action than your chart can use, with money to manage and a household that leans on it. Each gain asks more work of you than it asks of others. Someone close who splits the chores carries you, and you keep a clear count of what your life costs to run. |
+| `units.ENERGY action · chapter.day.grow.coming` | From your mid-thirties you bring {el} into your household as the energy of Action, and your chart is glad of it. You and a partner widen your reach together, with more coming in and more to look after. You take on the house as a shared project, and the effort shows in every corner of it. |
+| `units.ENERGY action · chapter.day.grow.lived` | From your mid-thirties to your late forties you ran your household on {el}, the energy of Action, and your chart made use of all of it. You and a partner treated the home as a working concern and built something with real weight. You left those years with a home that stood firmly on its own. |
+| `units.ENERGY action · chapter.day.grow.now` | Since your mid-thirties you have kept house with {el}, the energy of Action, and your chart takes it in gladly. You make things work with a partner beside you, and there is more to manage each year. You see each plan through, and the home grows solid around you. |
+| `units.ENERGY action · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Action, which your chart does better without. The household asks you for steady effort, with bills to meet and plans to fund beside your own. You take on fewer of the jobs, share the rest with someone close and get your evenings back. |
+| `units.ENERGY action · chapter.day.release.lived` | Between your mid-thirties and your late forties you kept a household running on {el}, the energy of Action, while your chart worked against it. You covered the costs and juggled plans that pulled in different directions. With a partner's steadiness to lean on, you learned to measure a week by what you finished. |
+| `units.ENERGY action · chapter.day.release.now` | Since your mid-thirties your home has asked you for {el}, the energy of Action, and your chart pulls the other way. Every week you fetch and fix and pay, while the errands and accounts keep coming. You let a job wait and win back an evening, and the house runs no worse for it. |
+| `units.ENERGY action · chapter.hour.grow.coming` | From your late forties you live with {el}, the energy of Action, and your chart is still glad of it. You keep meeting new chances, and the people after you bring many of them. You pick the few that matter and make them pay off. |
+| `units.ENERGY action · chapter.hour.grow.now` | Since your late forties you have run your days on {el}, the energy of Action, and your chart is still eager for it. What you built keeps paying out, with fresh plans brought in by the people after you. You stay busy by choice, which is a different thing from being kept busy. |
+| `units.ENERGY action · chapter.hour.release.coming` | From your late forties you tend what you have built under {el}, the energy of Action, and your chart works against it. Requests and ventures that the people after you set going land with you as well. You take it task by task, and the rest keeps until tomorrow. |
+| `units.ENERGY action · chapter.hour.release.now` | Since your late forties you have lived under a steady pull from {el}, the energy of Action, though your chart leans away from it. You manage the accounts and settle what the people after you ask for. You keep the first hour for a walk before you answer any request, and that quiet hour holds the rest together. |
+| `units.ENERGY action · chapter.month.grow.coming` | From your late teens you go out to meet {el}, the energy of Action, and your chart is ready to use it. You find work and earn your own money, and the first things you try pay their way. You learn early that a plan only counts once you start it. |
+| `units.ENERGY action · chapter.month.grow.lived` | From your late teens to your mid-thirties you reached for {el}, the energy of Action, and your chart welcomed every bit of it. You kept finding a chance to earn or a door that opened when you pushed. You came out of those years sure of your own hands. |
+| `units.ENERGY action · chapter.month.grow.now` | Since your late teens you have taken hold of {el}, the energy of Action, and your chart puts it to good use. Work and study keep handing you things to grasp, a first wage or a venture that pays its way. You stretch a little further each year and learn as much from the misses as from the catches. |
+| `units.ENERGY action · chapter.month.release.coming` | From your late teens you meet offers on every side, because {el} brings the energy of Action into a chart that works against it. Each offer wants your time and a share of what you earn. You do best when you say no more often than yes and finish one thing before the next. |
+| `units.ENERGY action · chapter.month.release.lived` | Between your late teens and your mid-thirties you met {el}, the energy of Action, and your chart wanted less of it. Work came with too many openings at once, each one asking for a piece of you. You leaned on a friend with a level head and learned from them which chances to let pass. |
+| `units.ENERGY action · chapter.month.release.now` | Since your late teens you have had more to chase than you catch because {el}, the energy of Action, works against your chart. Offers and side ventures come at you, along with people who want a share. You get through by finishing what you started before you take on the next thing. |
+| `units.ENERGY action · chapter.year.grow.lived` | From your first years you lived with {el}, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort got you what you wanted. |
+| `units.ENERGY action · chapter.year.grow.now` | Since your first years you have lived with {el}, the energy of Action, and your chart takes to it gladly. You would rather do things than watch them, building and fixing and saving up for what you want. You learn by trying, and each thing you finish shows you what your hands can do. |
+| `units.ENERGY action · chapter.year.release.lived` | As a small child you met {el}, the energy of Action, in a chart that did better without it. Your first home was busy with getting and keeping, and the grown-ups around you counted every effort. You grew up restless, and an older relative's patience taught you to slow your reach. |
+| `units.ENERGY action · chapter.year.release.now` | Since your first years {el}, the energy of Action, has set you chasing one new thing after another. Your chart does better without it, and each week brings something more to want. You slow down when an older relative sits with you until one plan is finished. |
+| `units.ENERGY action · chapter_domain.Career.grow` | In Career, you keep more than one thing running this chapter, choosing work that pays as it goes over work that pays at the end. |
+| `units.ENERGY action · chapter_domain.Career.release` | In Career, you earn more this chapter from one role done well than from several begun, because the depth you build counts for more than reach. |
+| `units.ENERGY action · chapter_domain.Family.grow` | At home, you make shared plans rather than private ones this chapter and run the household as a joint venture. |
+| `units.ENERGY action · chapter_domain.Family.release` | At home, you count for more this chapter by turning up and helping than by putting money toward it. |
+| `units.ENERGY action · chapter_domain.Growth.grow` | In Growth, you learn this chapter by doing rather than from a book, picking things up from tasks set just beyond your reach. |
+| `units.ENERGY action · chapter_domain.Growth.release` | In Growth, you grow this chapter by staying with what you already have, doing one thing slowly and well instead of starting fresh each season. |
+| `units.ENERGY action · chapter_domain.Health.grow` | In Health, you have the most energy this chapter when your hands are busy with something real and you move through the day rather than saving yourself for later. |
+| `units.ENERGY action · chapter_domain.Health.release` | In Health, you find your appetite this chapter once the list stops growing and you take a slower pace over one more errand. |
+| `units.ENERGY action · chapter_domain.Love.grow` | In Love, you show care this chapter through the things you fix and pay for more than through fine words. |
+| `units.ENERGY action · chapter_domain.Love.release` | In Love, you give a partner more this chapter with an evening together than with plans for more, because your time counts above anything you bring home. |
+| `units.ENERGY action · chapter_domain.Mind.grow` | In your thinking, you trust the ideas you test within a week this chapter, and a problem you solve today draws you more than a question with no end. |
+| `units.ENERGY action · chapter_domain.Mind.release` | In your thinking, you see most clearly this chapter on an unplanned afternoon, when the day asks little of you and the list stays short. |
+| `units.ENERGY action · chapter_domain.Social.grow` | With friends, you do better this chapter saying yes to the invitation than staying in, because people you meet in passing open doors you could not reach alone. |
+| `units.ENERGY action · chapter_domain.Social.release` | With friends, you keep a few close people this chapter rather than a wide circle, and the ones you hold on to leave your money out of it. |
+| `units.ENERGY action · chapter_domain.Wealth.grow` | In Wealth, you get more back this chapter from money you put to work than from money left to sit, since what you plant pays better than what you save. |
+| `units.ENERGY action · chapter_domain.Wealth.release` | In Wealth, you rest easier this chapter with a clear budget than with a bigger income, once every bill has a name and a date. |
+| `units.ENERGY action · chapter_manual.grow` | This chapter rewards you for reaching. You gain most from the offers you take up and put to use straight away. |
+| `units.ENERGY action · chapter_manual.release` | This chapter spreads you thin across more chases than your chart can use. You hold your ground when you put your own strength first and say no to the rest. |
+| `units.ENERGY action · decade.grow.coming.a` | This decade you meet {el} as steady returns on the care you have put in. You build the kind of security that lets you stop counting. |
+| `units.ENERGY action · decade.grow.coming.b` | {el} reaches you this decade through chances that open sideways, a neighbour's idea or a skill someone wants to pay for. You find money and company in places you had not thought to look. |
+| `units.ENERGY action · decade.grow.early.a` | In these years you met {el} in chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you. |
+| `units.ENERGY action · decade.grow.early.b` | {el} drew you out of the house in these years, with trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing. |
+| `units.ENERGY action · decade.grow.late.coming.a` | This decade {el} shows up as what you built starting to pay you back. You spend with a clear head and still have enough left to be generous. |
+| `units.ENERGY action · decade.grow.late.coming.b` | {el} comes to you this decade as practical chances, a move, a sale or a plan with friends that takes shape. You say yes to the ones that fit in both your hands. |
+| `units.ENERGY action · decade.grow.late.lived.a` | In these years you lived with {el} as practical plans that came good, a house put in order and savings that held. You took hold of what you had built and made it work for you. |
+| `units.ENERGY action · decade.grow.late.lived.b` | {el} came into your hands in these years through projects you could finish yourself, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly. |
+| `units.ENERGY action · decade.grow.late.now` | Your days run on {el} this decade, the Action your chart wants, with plans for the house that come together and money that goes where you send it. What you built keeps its value. You take on the projects you choose and see each one through. |
+| `units.ENERGY action · decade.grow.lived.a` | You met {el} in these years through a job that paid for effort. You learned to handle money, and it stayed handled. |
+| `units.ENERGY action · decade.grow.lived.b` | {el} gave you a stretch of ventures and practical wins in these years. You took hold of chances others passed over, and several of them paid. |
+| `units.ENERGY action · decade.grow.now` | This decade you live with {el}, the Action your chart welcomes, in work that pays and chances you take hold of. You earn at a steady pace, and practical life gets easier. Each year you reach a little further and keep most of what you gain. |
+| `units.ENERGY action · decade.release.coming.a` | {el} pulls you in several directions at once this decade, with demands from every side. You keep your footing by taking one task at a time and finishing it. |
+| `units.ENERGY action · decade.release.coming.b` | This decade you live with {el} as more to earn and more to spend, and every gain costs you an hour. You choose a slower pace and turn down the offers that cost more than they give. |
+| `units.ENERGY action · decade.release.early.a` | In these years {el} pulled you different ways at once, with clubs, plans and errands. With a close friend beside you, you learned to choose one thing at a time. |
+| `units.ENERGY action · decade.release.early.b` | You grew up with {el} in these years, in a busy home where the grown-ups worked and counted. You found ease with a cousin or a close friend and grew capable sooner than a child needs to. |
+| `units.ENERGY action · decade.release.late.coming.a` | {el} comes at you this decade as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want. |
+| `units.ENERGY action · decade.release.late.coming.b` | You keep a busy house under {el} this decade, with things to fix and move and pay for at once. You set your own pace with them, and the house is no worse off. |
+| `units.ENERGY action · decade.release.late.lived.a` | In these years you met {el} as repairs, errands and accounts that kept piling up. You got through it by doing one job each morning and leaving the rest for the next day. |
+| `units.ENERGY action · decade.release.late.lived.b` | {el} reached you in these years through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free. |
+| `units.ENERGY action · decade.release.late.now` | This decade {el} weighs on you as an Action that works against your chart, with a house to manage and money the people after you lean on. Each week brings another bill, another repair or another request. You get through with help from someone close and by letting some things wait. |
+| `units.ENERGY action · decade.release.lived.a` | {el} came at you in these years as bills, offers and chances that all wanted a piece of your time. You got through by saying no and by dropping whatever did not matter. |
+| `units.ENERGY action · decade.release.lived.b` | In these years you shouldered {el} as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked. |
+| `units.ENERGY action · decade.release.now` | This decade you live with {el}, more Action than your chart can use, with money to manage and a household that leans on it. Each gain asks more work of you than it asks of others. You split the chores with someone close and keep a clear count of what your life costs to run. |
 | `units.ENERGY action · favours.decade.Career.grow` | Two things on the go\|one slow project |
 | `units.ENERGY action · favours.decade.Career.release` | One piece of work finished\|two half started |
 | `units.ENERGY action · favours.decade.Family.grow` | Doing up the house together\|each doing their own |
@@ -88,166 +88,166 @@
 | `units.ENERGY action · favours.decade.Health.release` | A slow afternoon\|a list that keeps growing |
 | `units.ENERGY action · favours.decade.Love.grow` | New plans as a pair\|the usual weekend |
 | `units.ENERGY action · favours.decade.Love.release` | An evening with no plans\|another shared project |
-| `units.ENERGY action · favours.decade.Mind.grow` | A problem you can fix by hand\|an idea on paper |
+| `units.ENERGY action · favours.decade.Mind.grow` | A problem you fix by hand\|an idea on paper |
 | `units.ENERGY action · favours.decade.Mind.release` | One decision at a time\|ten open questions |
 | `units.ENERGY action · favours.decade.Social.grow` | Friends who do business\|friends who just chat |
 | `units.ENERGY action · favours.decade.Social.release` | A walk with a friend\|a networking event |
 | `units.ENERGY action · favours.decade.Wealth.grow` | Money from two places\|more from one |
 | `units.ENERGY action · favours.decade.Wealth.release` | Clearing a debt\|signing for a new one |
-| `units.ENERGY action · year.even` | {el} brings Action for a whole year, an even weight on your chart's practical side. You earn and spend at your usual rate, with no big leap to chase and no gap to fill. |
-| `units.ENERGY action · year.even.b` | {el} brings Action for a second year running, and your practical life keeps level. What you earn, fix and arrange runs as it did last year, without a rush or a shortfall. |
-| `units.ENERGY action · year.grow` | {el} brings Action for a whole year, reach your chart welcomes. Your effort pays back promptly, as practical plans move at the speed you set. |
-| `units.ENERGY action · year.grow.b` | {el} brings Action for a second year running, and the reach holds. A plan you started last year pays its way, which gives you the footing to widen it with care. |
-| `units.ENERGY action · year.heavy` | {el} brings Action for a whole year, more chasing than your chart can use. There are more tasks than hours to give them, but you have a short list and the right to say no. |
-| `units.ENERGY action · year.heavy.b` | {el} brings Action for a second year running, an effort that works against your chart. You carry last year's list into this one, with the freedom to drop what does not matter. |
-| `units.ENERGY action · year.need` | {el} brings Action for a whole year, a reach your chart runs short of. Each effort you make comes back as something you can hold, an offer, a payment or a plan that moves. |
-| `units.ENERGY action · year.need.b` | {el} brings Action for a second year running, a reach your chart wants. What you opened last year turns into steady gains, with more of each one staying in your hands. |
-| `units.ENERGY body · chapter.day.grow.coming` | Your Home Chapter carries {el}, your own energy, after years in which your chart went without it. From your mid-thirties, a partner stands with you on level ground and the household gives your strength a base. You meet the years of home on firmer feet, and the floor under you is your own. |
-| `units.ENERGY body · chapter.day.grow.lived` | Your Home Chapter carried {el}, your own energy, and your chart was the better for it. From your mid-thirties to your late forties a partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice. |
-| `units.ENERGY body · chapter.day.grow.now` | Your Home Chapter carries {el}, your own energy, and your chart takes it in gladly. Since your mid-thirties, a partner has backed you as a true equal and home has become the place your strength gathers. You walk out of your own door each morning surer of where you stand. |
-| `units.ENERGY body · chapter.day.release.coming` | Your Home Chapter carries {el}, your own energy, though your chart is already flush with it. From your mid-thirties two strong wills share one household, and a partner who feels like an equal is also a rival. With an evening to yourself each week to cool off, you get further at home by giving way first. |
-| `units.ENERGY body · chapter.day.release.lived` | Your Home Chapter carried {el}, your own energy, to a chart that held too much of it. Between your mid-thirties and late forties home was a place of strong wills and long standoffs, and you rarely backed down first. You got through on an hour's walk before each row set hard, and on cooling off before you spoke. |
-| `units.ENERGY body · chapter.day.release.now` | Your Home Chapter carries {el}, your own energy, in a chart that is already crowded with it. Since your mid-thirties, the household has felt like a contest of wills, and you rarely give way first. Time apart for your own interests cools it down, and you are learning that yielding at home costs you little. |
-| `units.ENERGY body · chapter.hour.grow.coming` | Your Late Chapter carries {el}, your own energy, and your chart takes to it gladly. From your late forties the people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with every year of it. |
-| `units.ENERGY body · chapter.hour.grow.now` | Your Late Chapter carries {el}, your own energy, and your chart makes good use of it. Since your late forties, the people after you have stood behind you and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide. |
-| `units.ENERGY body · chapter.hour.release.coming` | Your Late Chapter carries {el}, your own energy, on top of a chart already heavy with it. From your late forties you hold tight to what you have built, and the people after you want a hand on it too. Once you say no to the small fights, you keep your strength for the few that count. |
-| `units.ENERGY body · chapter.hour.release.now` | Your Late Chapter carries {el}, your own energy, when your chart already overflows with it. Since your late forties you have guarded what you built closely, even from the people after you who want a hand in it. Passing the work into younger hands spends that strength well, and you are finding that a lighter grip holds more. |
-| `units.ENERGY body · chapter.month.grow.coming` | Your Rising Chapter carries {el}, your own energy, and your chart is ready for it. From your late teens, friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first. |
-| `units.ENERGY body · chapter.month.grow.lived` | Your Rising Chapter carried {el}, your own energy, a strength your chart made good use of. From your late teens to your mid-thirties study and work put you among equals, and friends lent you the nerve you had been missing. You left that chapter able to stand up for yourself. |
-| `units.ENERGY body · chapter.month.grow.now` | Your Rising Chapter carries {el}, your own energy, and your chart thrives on it. Since your late teens, friends and peers have stood beside you, and every rival has made you stronger rather than smaller. You stand your ground without first checking who agrees. |
-| `units.ENERGY body · chapter.month.release.coming` | Your Rising Chapter carries {el}, your own energy, though your chart has plenty already. From your late teens, every class and every job turns into a contest, with friends who are also rivals. You win more by choosing your fights, and an evening on your own each week keeps your temper cool. |
-| `units.ENERGY body · chapter.month.release.lived` | Your Rising Chapter carried {el}, your own energy, for a chart already brimming with it. Between your late teens and mid-thirties friends doubled as rivals and you competed for every piece of work. With time alone at the end of each hard week, you grew tougher and choosier about your fights. |
-| `units.ENERGY body · chapter.month.release.now` | Your Rising Chapter carries {el}, your own energy, into a chart that already runs over with it. Since your late teens, work has asked you to prove yourself, and you push harder than any job needs. On the one slow day you keep each week, you learn where that strength is worth spending. |
-| `units.ENERGY body · chapter.year.grow.lived` | Your Early Chapter carried {el}, your own energy, and your chart grew stronger with it. Up to fifteen, children your age gave you someone to keep up with, in games you had to push your way into. You came out of that first home steadier on your own feet than you began. |
-| `units.ENERGY body · chapter.year.grow.now` | Your Early Chapter carries {el}, your own energy, and your chart is the stronger for it. Since your first years children your age have pulled you into their games, where you learned to hold your own. You speak up for yourself in a crowd, and a friend who disagrees still stays a friend. |
-| `units.ENERGY body · chapter.year.release.lived` | Your Early Chapter carried {el}, more of your own energy than your chart could hold. Through your school years you fought for your place among the children around you and rarely gave an inch. With an older relative who listened when you dug in, you learned to stand alone without standing against everyone. |
-| `units.ENERGY body · chapter.year.release.now` | Your Early Chapter carries {el}, your own energy, which your chart already holds in plenty. Since your first years you have wanted to win every game and have the last word at home. After an afternoon on your own, you come back easier with the children around you. |
-| `units.ENERGY body · chapter_domain.Career.grow` | In Career, this chapter favours a voice in the meeting over a place in the queue, and the footing you find comes from people who work at your level. |
-| `units.ENERGY body · chapter_domain.Career.release` | In Career, this chapter favours making something over beating someone, but you do your best work when the effort goes into the thing itself. |
-| `units.ENERGY body · chapter_domain.Family.grow` | At home, this chapter favours saying what you need over keeping everyone happy, and the place you claim at the table stays yours. |
-| `units.ENERGY body · chapter_domain.Family.release` | At home, this chapter favours letting someone else be right over winning the point, but you keep more peace than any argument would win you. |
-| `units.ENERGY body · chapter_domain.Growth.grow` | In Growth, this chapter favours hard tests over safe lessons, and you come out of each one with a firmer sense of yourself. |
-| `units.ENERGY body · chapter_domain.Growth.release` | In Growth, this chapter favours a skill you build quietly over a test of strength, and what you learn without an opponent stays with you. |
-| `units.ENERGY body · chapter_domain.Health.grow` | In Health, this chapter favours building stamina over spending it, but you gain strength from steady training more than from bursts of effort. |
-| `units.ENERGY body · chapter_domain.Health.release` | In Health, this chapter favours hard exercise over sitting still, and the days you work off the extra force are your calmest. |
-| `units.ENERGY body · chapter_domain.Love.grow` | In Love, this chapter favours standing beside a partner over standing behind them, and you grow surer of your own place in the pair. |
-| `units.ENERGY body · chapter_domain.Love.release` | In Love, this chapter favours meeting a partner halfway over holding your line, but you soften once you stop counting who gave way. |
-| `units.ENERGY body · chapter_domain.Mind.grow` | In your thinking, this chapter favours your own read of a situation over a vote of everyone you know, and the decisions you back alone hold up. |
-| `units.ENERGY body · chapter_domain.Mind.release` | In your thinking, this chapter favours hearing the other side out over defending your first answer, but you think more clearly once you can be wrong out loud. |
-| `units.ENERGY body · chapter_domain.Social.grow` | With friends, this chapter favours peers who challenge you over people who admire you, and you gain nerve from every friendly contest. |
-| `units.ENERGY body · chapter_domain.Social.release` | With friends, this chapter favours a shared meal over a friendly contest, and what you give up in winning comes back as company. |
-| `units.ENERGY body · chapter_domain.Wealth.grow` | In Wealth, this chapter favours money you can say you made over money that comes as a gift, and the sums you trust are the ones you can trace to your own effort. |
-| `units.ENERGY body · chapter_domain.Wealth.release` | In Wealth, this chapter favours an account in your own name over a pot shared with friends, but you keep more when no one else can draw on it. |
-| `units.ENERGY body · chapter_manual.grow` | This chapter adds to a strength your chart welcomes. You get the most from it among equals, in teams and contests where you can measure yourself. |
-| `units.ENERGY body · chapter_manual.release` | This chapter fills you with more of your own strength than you can store. You do best when you spend it, on hard work and on people who need what you know. |
-| `units.ENERGY body · decade.grow.coming.a` | This decade brings {el} and a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you. |
-| `units.ENERGY body · decade.grow.coming.b` | This decade brings {el} through friends and rivals who keep you sharp. You compete in the open and win more often than you lose. |
-| `units.ENERGY body · decade.grow.early.a` | These years brought {el}, a strength your chart was glad of, with games and teams at school. You learned early that you could hold your own among other children. |
-| `units.ENERGY body · decade.grow.early.b` | These years brought {el} through classmates who wanted the same place and the same turn. You learned to stand up for your share, and you never quite stopped. |
-| `units.ENERGY body · decade.grow.late.coming.a` | This decade brings {el} as stamina you can build, a daily walk that grows longer by the month. You hold your own on the hill and in an argument. |
-| `units.ENERGY body · decade.grow.late.coming.b` | This decade brings {el} through old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece. |
-| `units.ENERGY body · decade.grow.late.lived.a` | These years brought {el} into your stride and your say, a strength your chart welcomed. You walked further and took on what others had always done for you. |
-| `units.ENERGY body · decade.grow.late.lived.b` | These years brought {el} through friends your own age who kept pace with you. You held your place at the table among equals and spoke up when it counted. |
-| `units.ENERGY body · decade.grow.late.now` | This decade brings {el}, a backbone your chart welcomes, felt in a steadier stride. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close. |
-| `units.ENERGY body · decade.grow.lived.a` | These years brought {el} and the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself and kept it. |
-| `units.ENERGY body · decade.grow.lived.b` | These years brought {el}, a stretch when you stopped waiting for permission. You struck out on your own terms and held your position against people who doubted you. |
-| `units.ENERGY body · decade.grow.now` | This decade brings {el}, your own energy, and your chart is glad of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, and it is a price worth paying. |
-| `units.ENERGY body · decade.release.coming.a` | This decade brings {el} beyond what your chart needs, a grip that holds on harder than the moment asks. You spend the surplus on a long walk each evening, before it can turn into a quarrel. |
-| `units.ENERGY body · decade.release.coming.b` | This decade brings {el} with a habit of holding on to your own way at home. You find a slower answer eases it, and a draw is worth more to you than a win. |
-| `units.ENERGY body · decade.release.early.a` | These years brought more {el} than a child could hold, and every game turned into a contest. Hours outdoors on your own burned off the surplus, and you learned to win without a fight. |
-| `units.ENERGY body · decade.release.early.b` | These years brought {el} and a stubborn streak that pushed against the grown-ups at home. You found that an hour on your own cooled you faster than any argument won. |
-| `units.ENERGY body · decade.release.late.coming.a` | This decade brings {el} with the urge to carry every load and win every point. You burn off the surplus with an early walk and save your strength for the tasks you choose. |
-| `units.ENERGY body · decade.release.late.coming.b` | This decade brings {el} as a stubborn streak with friends and with the people after you. You let more quarrels go once you keep an hour each day for yourself. |
-| `units.ENERGY body · decade.release.late.lived.a` | These years brought {el} piled onto a chart already running over, with a habit of lifting every heavy thing yourself. You learned to let someone close take the other end of the load. |
-| `units.ENERGY body · decade.release.late.lived.b` | These years brought {el} as a stubborn grip on how things were done at home. Once you slowed your pace, you let the people after you do things their own way. |
-| `units.ENERGY body · decade.release.late.now` | This decade brings {el} through a firm hand on how home and family should run, a surplus your chart does better without. The people after you push back, and every small choice turns into a stand. With an hour to yourself each morning, you meet the day readier to let little things pass. |
-| `units.ENERGY body · decade.release.lived.a` | These years brought {el} to spare, and peers who wanted the same things as you. You kept level by finishing what you started and letting the results argue for you. |
-| `units.ENERGY body · decade.release.lived.b` | These years brought {el} into a chart already full of it, and you went it alone more than you needed to. You learned to share the load once someone close offered a hand and you took it. |
-| `units.ENERGY body · decade.release.now` | This decade brings {el}, a surplus of your own energy, and it makes you stubborn with your equals. People at work want the same ground you do, and every meeting turns into a test of will. What carries you is time alone at the start of each day, before anyone asks anything of you. |
+| `units.ENERGY action · year.even` | For a whole year you live with {el}, the energy of Action, as an even weight on the practical side of your chart. You earn and spend at your usual rate, with no big leap to chase and no gap to fill. |
+| `units.ENERGY action · year.even.b` | For a second year running you meet {el}, the energy of Action, and your practical life keeps level. What you earn, fix and arrange runs as it did last year, without a rush or a shortfall. |
+| `units.ENERGY action · year.grow` | You spend a whole year reaching with {el}, the energy of Action, and your chart welcomes it. You see practical plans move at the speed you set, and your effort pays back promptly. |
+| `units.ENERGY action · year.grow.b` | You go into a second year of {el}, the energy of Action, with your reach still holding. A plan you started last year pays its way and gives you the footing to widen it with care. |
+| `units.ENERGY action · year.heavy` | For a whole year {el} gives you more Action to chase than your chart can use. You face more tasks than hours to give them, and a short list with a plain no keeps your week in hand. |
+| `units.ENERGY action · year.heavy.b` | You live a second year running with {el}, the energy of Action, and your chart pulls against it. You bring last year's list into this one and drop what does not matter. |
+| `units.ENERGY action · year.need` | This whole year you take in {el}, the energy of Action, a reach your chart runs short of. Each effort you make comes back to you as an offer, a payment or a plan that moves. |
+| `units.ENERGY action · year.need.b` | You work with {el} for a second year running, the energy of Action and a reach your chart wants. What you opened last year turns into steady gains as you keep more of each one. |
+| `units.ENERGY body · chapter.day.grow.coming` | From your mid-thirties you take in {el}, your own energy, and your chart welcomes the support. A partner stands with you on level ground, and the household gives your strength a base. You meet the years at home on firmer feet, standing on a floor that is your own. |
+| `units.ENERGY body · chapter.day.grow.lived` | From your mid-thirties to your late forties you drew on {el}, your own energy, and your chart was the better for it. A partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice. |
+| `units.ENERGY body · chapter.day.grow.now` | Since your mid-thirties you have taken in {el}, your own energy, and your chart is glad to have it. A partner backs you as a true equal, and home is where your strength gathers. You walk out of your own door each morning surer of where you stand. |
+| `units.ENERGY body · chapter.day.release.coming` | From your mid-thirties you meet {el}, your own energy, though your chart is already flush with it. Two strong wills share one household, and a partner who feels like an equal is also a rival. You get further at home by giving way first, with an evening to yourself each week to cool off. |
+| `units.ENERGY body · chapter.day.release.lived` | From your mid-thirties to your late forties you took on {el}, your own energy, when your chart already held too much of it. Home was a place of strong wills and long standoffs, where you rarely backed down first. You got through on an hour's walk before each row set hard and on cooling off before you spoke. |
+| `units.ENERGY body · chapter.day.release.now` | Since your mid-thirties you have lived with {el}, your own energy, in a chart that already has plenty of it. At home you rarely give way first, and the household turns into a contest of wills. You cool it down with time apart for your own interests, and you are learning that yielding at home costs you little. |
+| `units.ENERGY body · chapter.hour.grow.coming` | From your late forties you welcome {el}, your own energy, and your chart takes to it gladly. The people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with each year that passes. |
+| `units.ENERGY body · chapter.hour.grow.now` | Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the people after you behind you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide. |
+| `units.ENERGY body · chapter.hour.release.coming` | From your late forties you meet more {el}, your own energy, in a chart already heavy with it. You hold tight to what you have built, while the people after you want a hand on it too. Once you give way in the small fights, you keep your strength for the few that count. |
+| `units.ENERGY body · chapter.hour.release.now` | Since your late forties you have taken on {el}, your own energy, though your chart already overflows with it. You guard what you built closely, even from the people after you who want a hand in it. Each time you yield a piece of the work to younger hands, you find that a lighter grip holds more. |
+| `units.ENERGY body · chapter.month.grow.coming` | From your late teens you take up {el}, your own energy, and your chart is ready for it. Friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first. |
+| `units.ENERGY body · chapter.month.grow.lived` | From your late teens to your mid-thirties you leaned on {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you nerve when you needed it. You left those years able to stand up for yourself. |
+| `units.ENERGY body · chapter.month.grow.now` | Since your late teens you have thrived on {el}, your own energy, and so has your chart. Friends and peers stand beside you, and each rival makes you stronger rather than smaller. You stand your ground without first checking who agrees. |
+| `units.ENERGY body · chapter.month.release.coming` | From your late teens you get more {el}, your own energy, though your chart has plenty already. Every class and every job turns into a contest, with friends who are also rivals. You win more by choosing your fights and cool your temper with a quiet evening alone once a week. |
+| `units.ENERGY body · chapter.month.release.lived` | Between your late teens and your mid-thirties you lived with {el}, your own energy, for a chart already brimming with it. Your friends doubled as rivals while you competed for every piece of work. You grew tougher and choosier about your fights, with time alone at the end of each hard week. |
+| `units.ENERGY body · chapter.month.release.now` | Since your late teens you have worked with {el}, your own energy, pouring into a chart that already runs over with it. Work asks you to prove yourself, and you push harder than any job needs. On the one slow day you keep to yourself each week, you learn where that strength is worth spending. |
+| `units.ENERGY body · chapter.year.grow.lived` | In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You left that first home steadier on your own feet than you began. |
+| `units.ENERGY body · chapter.year.grow.now` | Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. Children your age pull you into their games, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend. |
+| `units.ENERGY body · chapter.year.release.lived` | Through your school years you had more {el}, your own energy, than your chart could hold. You fought for your place among the children around you and rarely gave an inch. With an older relative who listened when you dug in, you learned to stand alone without standing against everyone. |
+| `units.ENERGY body · chapter.year.release.now` | Since your first years {el}, your own energy, has filled you to the brim though your chart already holds plenty. You want to win every game and have the last word at home. After an afternoon on your own, you come back easier with the children around you. |
+| `units.ENERGY body · chapter_domain.Career.grow` | In Career, you get further this chapter with a voice in the meeting than with a place in the queue, finding your footing among people who work at your level. |
+| `units.ENERGY body · chapter_domain.Career.release` | In Career, you do your best work this chapter when the effort goes into making something rather than beating someone. |
+| `units.ENERGY body · chapter_domain.Family.grow` | At home, you do better this chapter by saying what you need than by keeping everyone happy, and the place you claim at the table stays yours. |
+| `units.ENERGY body · chapter_domain.Family.release` | At home, you let someone else be right this chapter, and the peace you keep is worth more than any point you could win. |
+| `units.ENERGY body · chapter_domain.Growth.grow` | In Growth, you learn more this chapter from hard tests than from safe lessons, coming out of each one with a firmer sense of yourself. |
+| `units.ENERGY body · chapter_domain.Growth.release` | In Growth, you build a skill quietly this chapter instead of looking for a test of strength, and what you learn without an opponent stays with you. |
+| `units.ENERGY body · chapter_domain.Health.grow` | In Health, you build stamina this chapter rather than spend it, gaining more from steady training than from bursts of effort. |
+| `units.ENERGY body · chapter_domain.Health.release` | In Health, you are calmest this chapter on the days you work off the extra force with hard exercise instead of sitting still. |
+| `units.ENERGY body · chapter_domain.Love.grow` | In Love, you stand beside a partner this chapter rather than behind them, and you grow surer of your own place in the pair. |
+| `units.ENERGY body · chapter_domain.Love.release` | In Love, you meet a partner halfway this chapter rather than hold your line, softening once you stop counting who gave way. |
+| `units.ENERGY body · chapter_domain.Mind.grow` | In your thinking, you trust your own read of a situation this chapter over a vote of everyone you know, and the decisions you back alone hold up. |
+| `units.ENERGY body · chapter_domain.Mind.release` | In your thinking, you hear the other side out this chapter before defending your first answer, and thinking grows clearer once you allow yourself to be wrong out loud. |
+| `units.ENERGY body · chapter_domain.Social.grow` | With friends, you seek out peers who challenge you this chapter more than people who admire you, gaining nerve from every friendly contest. |
+| `units.ENERGY body · chapter_domain.Social.release` | With friends, you gain more this chapter from a shared meal than from a friendly contest, since what you give up in winning comes back as company. |
+| `units.ENERGY body · chapter_domain.Wealth.grow` | In Wealth, you trust money you made yourself this chapter over money that comes as a gift, because you trace each sum to your own effort. |
+| `units.ENERGY body · chapter_domain.Wealth.release` | In Wealth, you keep more this chapter in an account in your own name than in a pot shared with friends, since only you draw on it. |
+| `units.ENERGY body · chapter_manual.grow` | This chapter adds to the strength you were born with, a gift your chart welcomes. You get the most from it among equals, in teams and friendly contests where you see how you measure up. |
+| `units.ENERGY body · chapter_manual.release` | This chapter fills you with more of your own strength than a day uses up. You are at your best spending it on hard work and on people who need what you know. |
+| `units.ENERGY body · decade.grow.coming.a` | Over this decade {el} lends you a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you. |
+| `units.ENERGY body · decade.grow.coming.b` | You meet {el} this decade through friends and rivals who keep you sharp. You compete in the open and win more often than you lose. |
+| `units.ENERGY body · decade.grow.early.a` | In these years you met {el}, a strength your chart was glad of, in games and teams at school. You found out early that you held your own among other children. |
+| `units.ENERGY body · decade.grow.early.b` | As a child you met {el} through classmates who wanted the same place and the same turn. You learned to stand up for your share and kept the habit. |
+| `units.ENERGY body · decade.grow.late.coming.a` | This decade {el} comes to you as stamina you build, a daily walk that grows longer by the month. You hold your own on the hill and in an argument. |
+| `units.ENERGY body · decade.grow.late.coming.b` | In this decade you find {el} in old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece. |
+| `units.ENERGY body · decade.grow.late.lived.a` | In those years you found {el} in your stride and your say, a strength your chart welcomed. You walked further and took on what others used to do for you. |
+| `units.ENERGY body · decade.grow.late.lived.b` | Friends your own age brought you {el} in that decade and kept pace with you. You held your place at the table among equals and spoke up when it counted. |
+| `units.ENERGY body · decade.grow.late.now` | This decade you walk with {el} in a steadier stride, a backbone your chart welcomes. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close. |
+| `units.ENERGY body · decade.grow.lived.a` | In those years {el} gave you the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself and kept it. |
+| `units.ENERGY body · decade.grow.lived.b` | With {el} came a stretch when you stopped waiting for permission. You struck out on your own terms and held your position against people who doubted you. |
+| `units.ENERGY body · decade.grow.now` | You live this decade with {el}, your own energy, and your chart is glad of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, a price worth paying. |
+| `units.ENERGY body · decade.release.coming.a` | In this decade you take on more {el} than your chart needs, a grip that holds harder than the moment asks. You spend the surplus on a walk alone each evening before it turns into a quarrel. |
+| `units.ENERGY body · decade.release.coming.b` | This decade you meet {el} as a habit of holding on to your own way at home. You find that a slower answer eases it and that a draw is worth more than a win. |
+| `units.ENERGY body · decade.release.early.a` | When you were small you had more {el} than a child could hold, and every game turned into a contest. You worked off the extra in hours outdoors on your own and learned to win without a fight. |
+| `units.ENERGY body · decade.release.early.b` | In your early years {el} gave you a stubborn streak that pushed against the grown-ups at home. You found that an hour by yourself cooled you faster than winning any argument. |
+| `units.ENERGY body · decade.release.late.coming.a` | This decade {el} gives you the urge to carry every load and win every point. You burn off the surplus on an early walk and save your strength for the tasks you choose. |
+| `units.ENERGY body · decade.release.late.coming.b` | {el} arrives this decade as a stubborn streak you show friends and the people after you. You let more quarrels go once you keep an hour each day for yourself. |
+| `units.ENERGY body · decade.release.late.lived.a` | Those years heaped {el} onto a chart already running over, and you made a habit of lifting every heavy thing yourself. You learned to let someone close take the other end of the load. |
+| `units.ENERGY body · decade.release.late.lived.b` | In that decade you held {el} as a stubborn grip on how things were done at home. Once you slowed down, you let the people after you do things their own way. |
+| `units.ENERGY body · decade.release.late.now` | This decade you keep a firm hand on how home and family should run, a surplus of {el} your chart does better without. The people after you push back, and every small choice turns into a stand. With an hour to yourself each morning, you meet the day readier to let little things pass. |
+| `units.ENERGY body · decade.release.lived.a` | You had {el} to spare in those years, along with peers who wanted the same things as you. You kept level by finishing what you started and letting the results speak for you. |
+| `units.ENERGY body · decade.release.lived.b` | When {el} filled a chart already full of it, you went it alone more than you needed to. You learned to share the load once someone close offered a hand and you took it. |
+| `units.ENERGY body · decade.release.now` | This decade you live with {el} as a surplus of your own energy, and it makes you stubborn with equals. People at work want the same ground you do, and every meeting turns into a test of will. You keep time alone at the start of each day, before anyone asks anything of you. |
 | `units.ENERGY body · favours.decade.Career.grow` | Work you own outright\|work someone else signs off |
 | `units.ENERGY body · favours.decade.Career.release` | The work itself\|who gets the credit |
 | `units.ENERGY body · favours.decade.Family.grow` | Saying what you need\|fitting round others |
 | `units.ENERGY body · favours.decade.Family.release` | Letting a point drop\|winning every one |
 | `units.ENERGY body · favours.decade.Growth.grow` | Doing it yourself\|waiting for help |
 | `units.ENERGY body · favours.decade.Growth.release` | Beating your own mark\|beating someone else's |
-| `units.ENERGY body · favours.decade.Health.grow` | Effort you can keep up\|one big burst |
+| `units.ENERGY body · favours.decade.Health.grow` | Effort you keep up\|one big burst |
 | `units.ENERGY body · favours.decade.Health.release` | Sweating it off\|bottling it up |
 | `units.ENERGY body · favours.decade.Love.grow` | Holding your own view\|agreeing to please |
-| `units.ENERGY body · favours.decade.Love.release` | Letting the other choose\|always choosing first |
+| `units.ENERGY body · favours.decade.Love.release` | Letting the other choose\|choosing first every time |
 | `units.ENERGY body · favours.decade.Mind.grow` | Your own conclusions\|what everyone else thinks |
 | `units.ENERGY body · favours.decade.Mind.release` | Checking with someone you trust\|going with your gut |
 | `units.ENERGY body · favours.decade.Social.grow` | Friends who match your pace\|friends who carry you |
 | `units.ENERGY body · favours.decade.Social.release` | Cheering others on\|keeping score |
 | `units.ENERGY body · favours.decade.Wealth.grow` | Paying your own way\|someone else picking up the bill |
 | `units.ENERGY body · favours.decade.Wealth.release` | Separate savings\|a kitty with friends |
-| `units.ENERGY body · year.core_even` | {el} brings Body for a whole year, your own strength at an even level for your chart. You hold your own with equals at your usual pitch, neither pushing for ground nor giving it up. |
-| `units.ENERGY body · year.core_even.b` | {el} brings Body for a second year running, and your strength stays level. Your stamina and your nerve keep last year's measure, with nothing to prove and nothing to hold back. |
-| `units.ENERGY body · year.core_over` | {el} brings Body for a whole year, strength your chart already runs over with. You meet every exchange as a contest of wills, though time alone and letting a small point go stay open to you. |
-| `units.ENERGY body · year.core_over.b` | {el} brings Body for a second year running, strength piled on strength. Each old rivalry you thought had cooled flares up, though a slower pace and help from someone close are yours to call on. |
-| `units.ENERGY body · year.core_under` | {el} brings Body for a whole year, a strength your chart runs short of. You stand your ground more easily, as equals begin to treat you as one of them. |
-| `units.ENERGY body · year.core_under.b` | {el} brings Body for a second year running, a strength your chart wants. Equals take you seriously now, while the place you held back from last year opens to you. |
-| `units.ENERGY expression · chapter.day.grow.coming` | Your Home Chapter carries {el}, the energy of Expression, and your chart is eager for it. From your mid-thirties home becomes a place of good food and music, with a partner who enjoys you at your liveliest. You make the household a warm place to come back to. |
-| `units.ENERGY expression · chapter.day.grow.lived` | Your Home Chapter carried {el}, the energy of Expression, and your chart blossomed under it. From your mid-thirties to your late forties home was lively, with a partner who laughed at your stories and a table set for guests. You came out of it knowing how to make a house feel like yours. |
-| `units.ENERGY expression · chapter.day.grow.now` | Your Home Chapter carries {el}, the energy of Expression, and your chart is warmed by it. Since your mid-thirties, home has been full of cooking, laughter and things you made with a partner. You let yourself enjoy it all in these years without first earning it. |
-| `units.ENERGY expression · chapter.day.release.coming` | Your Home Chapter carries {el}, the energy of Expression, an energy your chart does better without. From your mid-thirties your tongue is quick at home, and a partner hears more of your opinions than they asked for. You find the warmth comes back on a slow walk after dinner, when you listen more than you talk. |
-| `units.ENERGY expression · chapter.day.release.lived` | Your Home Chapter carried {el}, the energy of Expression, in a chart that worked better without it. Between your mid-thirties and late forties you said what you thought at home and spent on whatever pleased you. Long quiet evenings wore the urge down, and you came away choosing your words with more care. |
-| `units.ENERGY expression · chapter.day.release.now` | Your Home Chapter carries {el}, the energy of Expression, and your chart cannot use all of it. Since your mid-thirties, appetite and opinion have filled the house, and your restlessness has set its pace. An hour of quiet each evening settles it, and you are learning to let a partner have the last word. |
-| `units.ENERGY expression · chapter.hour.grow.coming` | Your Late Chapter carries {el}, the energy of Expression, and your chart is ready for all of it. From your late forties, there is time and skill to make what is in your head, and the people after you learn by watching. You stop saving your ideas for later. |
-| `units.ENERGY expression · chapter.hour.grow.now` | Your Late Chapter carries {el}, the energy of Expression, and your chart sings with it. Since your late forties you have taught, performed or made things for the people after you, and they carry your style. You make things for the pleasure of it, with nothing left to prove. |
-| `units.ENERGY expression · chapter.hour.release.coming` | Your Late Chapter carries {el}, the energy of Expression, one that works against your chart. From your late forties you hold opinions on how the people after you live, and you voice them freely. With an hour alone each day to cool your views, you find they listen better when you say less. |
-| `units.ENERGY expression · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Expression, more than your chart can use. Since your late forties you have spent freely on pleasures and told the people after you exactly what you think. With a night between a thought and its saying, you find your words carry further when there are fewer of them. |
-| `units.ENERGY expression · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Expression, and your chart is ready to be heard. From your late teens, the things you make and say find people who want more of them. You find your own way of saying things, and people start to quote it back to you. |
-| `units.ENERGY expression · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Expression, and your chart came alive with it. From your late teens to your mid-thirties you made things, spoke up and found friends who liked your work. You came out of that chapter with a voice people recognised. |
-| `units.ENERGY expression · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Expression, and your chart comes alive with it. Since your late teens, what you make has found listeners at work and among friends who ask what comes next. You show your work before it is perfect, and it lands anyway. |
-| `units.ENERGY expression · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Expression, and your chart pushes against it. From your late teens you want to say everything and try everything, and those in charge do not always welcome it. You do your best talking after a walk on your own, when the first heat has gone. |
-| `units.ENERGY expression · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Expression, against the grain of your chart. Between your late teens and mid-thirties you spoke first, spent freely and chafed at every rule you had not written. Finishing one thing before you started the next carried you, and you left those years knowing which fights deserved your voice. |
-| `units.ENERGY expression · chapter.month.release.now` | Your Rising Chapter carries {el}, the energy of Expression, and your chart has more than it can spend. Since your late teens your voice has outrun your position, and the people in charge have not always enjoyed it. You are learning that finished work speaks louder than talk, and that a day of silence before you object keeps your place. |
-| `units.ENERGY expression · chapter.year.grow.lived` | Your Early Chapter carried {el}, the energy of Expression, and your chart was glad of the outlet. Before you turned sixteen there were drawings, songs and stories, and the grown-ups at home clapped for every one of them. You came out of childhood sure that your voice was worth hearing. |
-| `units.ENERGY expression · chapter.year.grow.now` | Your Early Chapter carries {el}, the energy of Expression, and your chart opens up to it. Since your first years you have sung, drawn, told stories and made up games for anyone who would join in. You speak your mind out loud, and people at home have learned to stop and listen. |
-| `units.ENERGY expression · chapter.year.release.lived` | Your Early Chapter carried {el}, the energy of Expression, into a chart that pulled against it. As a child you talked back, tested every rule and wanted everything at once. With an older relative who heard you out before answering, you learned when to speak and when to wait. |
-| `units.ENERGY expression · chapter.year.release.now` | Your Early Chapter carries {el}, the energy of Expression, and your chart pulls the other way. Since your first years the sharp answer has come out first, along with a wish for every treat at once. You calm down on a long walk with someone who lets you talk it all out. |
-| `units.ENERGY expression · chapter_domain.Career.grow` | In Career, this chapter favours work with your name on it over work that disappears into the whole, and what you make yourself gets you noticed. |
-| `units.ENERGY expression · chapter_domain.Career.release` | In Career, this chapter favours one piece finished over three begun, but you are trusted most for the work you hand in quietly. |
-| `units.ENERGY expression · chapter_domain.Family.grow` | At home, this chapter favours cooking and making things together over keeping the place tidy, and the things you make fill the house. |
-| `units.ENERGY expression · chapter_domain.Family.release` | At home, this chapter favours a kind word over a sharp one, and you keep the household calm by holding back the first reply. |
-| `units.ENERGY expression · chapter_domain.Growth.grow` | In Growth, this chapter favours making something of your own over collecting certificates, and what you show to others teaches you the most. |
-| `units.ENERGY expression · chapter_domain.Growth.release` | In Growth, this chapter favours slow work out of sight over quick display, but you go further with one thing kept back until it is right. |
-| `units.ENERGY expression · chapter_domain.Health.grow` | In Health, this chapter favours good food and play over strict routines, and you recover your energy through the things you enjoy. |
-| `units.ENERGY expression · chapter_domain.Health.release` | In Health, this chapter favours a steady appetite over feasts, but you keep your energy on evenings when you talk less and stop sooner. |
-| `units.ENERGY expression · chapter_domain.Love.grow` | In Love, this chapter favours laughing with a partner over keeping things serious, and the affection you show comes openly and easily. |
-| `units.ENERGY expression · chapter_domain.Love.release` | In Love, this chapter favours hearing a partner out over making your point, and you win more warmth by asking than by telling. |
-| `units.ENERGY expression · chapter_domain.Mind.grow` | In your thinking, this chapter favours ideas you can make real over ideas you only hold, and you think best with a pen in your hand. |
-| `units.ENERGY expression · chapter_domain.Mind.release` | In your thinking, this chapter favours one finished idea over ten half-formed ones, but you give your best thought the time it needs to ripen. |
-| `units.ENERGY expression · chapter_domain.Social.grow` | With friends, this chapter favours a lively table over a quiet evening in, and you become the one who gets everyone talking. |
-| `units.ENERGY expression · chapter_domain.Social.release` | With friends, this chapter favours a long walk with one person over a big night with many, but you are trusted more when you share less. |
-| `units.ENERGY expression · chapter_domain.Wealth.grow` | In Wealth, this chapter favours earning from a skill over earning by the hour, and what you enjoy doing starts to pay. |
-| `units.ENERGY expression · chapter_domain.Wealth.release` | In Wealth, this chapter favours buying once over buying often, but you keep more when a treat waits until the end of the month. |
-| `units.ENERGY expression · chapter_manual.grow` | This chapter opens an outlet your chart enjoys. You gain most when you finish what you start and let other people see it. |
-| `units.ENERGY expression · chapter_manual.release` | This chapter loosens your tongue and your appetite more than your chart can use. Your words land harder the fewer you use, and that keeps your standing. |
-| `units.ENERGY expression · decade.grow.coming.a` | This decade brings {el}, an outlet your chart welcomes. You say what you think at the moment you think it, and the words come out whole. |
-| `units.ENERGY expression · decade.grow.coming.b` | This decade brings {el} and a skill ready to be shown, with people keen to learn it from you. You teach, make or perform, and you are paid in attention as well as thanks. |
-| `units.ENERGY expression · decade.grow.early.a` | These years brought {el}, with drawing, music or games you made up yourself. You found something you were good at and showed it to anyone who would look. |
-| `units.ENERGY expression · decade.grow.early.b` | These years brought {el} and a louder voice at school, in class and among friends. Someone in your first home enjoyed your stories, and you kept telling them. |
-| `units.ENERGY expression · decade.grow.late.coming.a` | This decade brings {el} and the pleasure of showing someone younger how a thing is made. You teach with your hands as much as your words, and the lessons stick. |
-| `units.ENERGY expression · decade.grow.late.coming.b` | This decade brings {el} as an appetite for new tastes, new places and an evening out without a reason. You say yes to the invitation and come home with a story to tell. |
-| `units.ENERGY expression · decade.grow.late.lived.a` | These years brought {el} as time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away. |
-| `units.ENERGY expression · decade.grow.late.lived.b` | These years brought {el} in long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name. |
-| `units.ENERGY expression · decade.grow.late.now` | This decade brings {el} as hours to cook, sew and make, a voice your chart is glad of. The work of your hands finds people who want it, and your stories hold the table. You enjoy what you make without needing it to be perfect. |
-| `units.ENERGY expression · decade.grow.lived.a` | These years brought {el} and work that let you make things your own way. You found your style, and people began to ask for it. |
-| `units.ENERGY expression · decade.grow.lived.b` | These years brought {el}, a lighter stretch of good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first. |
-| `units.ENERGY expression · decade.grow.now` | This decade brings {el}, the Expression your chart welcomes, with ideas that turn into finished things. Food tastes better and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first. |
-| `units.ENERGY expression · decade.release.coming.a` | This decade brings {el} with a voice that runs faster than your patience. You keep your standing by sleeping on the reply and sending the shorter version. |
-| `units.ENERGY expression · decade.release.coming.b` | This decade brings {el} with ideas you want to say aloud before they are ready. What carries you is time alone with each idea, until it can stand without you defending it. |
-| `units.ENERGY expression · decade.release.early.a` | These years brought {el} in a rush, with a quick tongue that got you into trouble in class. You learned to ask before you argued, and the trouble grew rarer. |
-| `units.ENERGY expression · decade.release.early.b` | These years brought {el} to a restless child who wanted to try everything at once. You found the quiet pride of a finished thing, with an older relative sitting patiently beside you. |
-| `units.ENERGY expression · decade.release.late.coming.a` | This decade brings {el} as a restless wish to say everything you have kept to yourself. You choose your moment after an hour alone, and the words land kinder for it. |
-| `units.ENERGY expression · decade.release.late.coming.b` | This decade brings {el} through projects and plans that outrun your energy. You say no to half of them and enjoy the rest for longer. |
-| `units.ENERGY expression · decade.release.late.lived.a` | These years brought {el} to the family table as a sharp tongue, with opinions ready for every topic. You kept your welcome by letting the people after you finish their sentences. |
-| `units.ENERGY expression · decade.release.late.lived.b` | These years brought {el} through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure in finishing one of them than in starting the next. |
-| `units.ENERGY expression · decade.release.late.now` | This decade brings {el}, an Expression that works against your chart, as a busy tongue and an appetite that spends faster than it should. You offer your view on other people's lives before anyone asks for it. Time alone gives you back the patience to listen. |
-| `units.ENERGY expression · decade.release.lived.a` | These years brought {el} as a sharp voice at work, with friction from people above you. You won respect by finishing the job before you spoke about it. |
-| `units.ENERGY expression · decade.release.lived.b` | These years brought {el} through a spell of appetite and easy spending. With friends who kept you honest, you held on to the fun without losing your footing. |
-| `units.ENERGY expression · decade.release.now` | This decade brings {el}, more Expression than your chart can use, a sharp voice and little patience for rules you did not write. You say what others only think, and it costs you goodwill. You keep the friendships that matter by saying a thing once and letting it rest. |
+| `units.ENERGY body · year.core_even` | For a whole year you hold {el}, the energy of Body, at an even level for your chart. You meet equals at your usual pitch, neither pushing for ground nor giving it up. |
+| `units.ENERGY body · year.core_even.b` | You spend a second year running with {el}, the energy of Body, and your strength stays level. You keep last year's measure of stamina and nerve, with no point to prove and no need to hold back. |
+| `units.ENERGY body · year.core_over` | For a whole year you live with {el}, your own energy, on top of a chart that holds plenty. You meet each exchange as a contest of wills, then keep it small by letting minor points go and taking time alone. |
+| `units.ENERGY body · year.core_over.b` | For a second year running you get {el}, the energy of Body, as strength piled on strength. You watch rivalries you thought had cooled flare up, then calm them by giving ground first and slowing down beside someone close. |
+| `units.ENERGY body · year.core_under` | Over a whole year you meet {el}, the energy of Body, a strength your chart runs short of. You stand your ground more easily as equals begin to treat you as one of them. |
+| `units.ENERGY body · year.core_under.b` | For a second year running {el} gives you more of the energy of Body, which your chart wants. You win the respect of equals now and step into the place you held back from last year. |
+| `units.ENERGY expression · chapter.day.grow.coming` | From your mid-thirties you live with {el}, the energy of Expression, and your chart is eager for it. You fill the house with good food and music, beside a partner who enjoys you at your liveliest. You make the household a warm place to come back to. |
+| `units.ENERGY expression · chapter.day.grow.lived` | Between your mid-thirties and your late forties you kept a lively home under {el}, the energy of Expression, and your chart blossomed. You told your stories to a partner who laughed at them, with a table set for guests. You left those years knowing how to make a house feel like yours. |
+| `units.ENERGY expression · chapter.day.grow.now` | Since your mid-thirties {el}, the energy of Expression, has kept you cooking and laughing at home in a chart that warms to it. You make things with a partner, and they spread through the house. You let yourself enjoy all of it in these years without first earning it. |
+| `units.ENERGY expression · chapter.day.release.coming` | From your mid-thirties you bring {el} home as the energy of Expression, an energy your chart does better without. Your tongue runs quick, and a partner hears more of your opinions than they asked for. You bring the warmth back on a slow walk after dinner, listening more than you talk. |
+| `units.ENERGY expression · chapter.day.release.lived` | From your mid-thirties to your late forties {el} came home with you as the energy of Expression, and your chart worked better without it. You said what you thought at home and spent on whatever pleased you. You wore the urge down over long quiet evenings and came away choosing your words with more care. |
+| `units.ENERGY expression · chapter.day.release.now` | Since your mid-thirties you have kept a house full of appetite and opinion under {el}, the energy of Expression, which your chart cannot use in full. Your restlessness sets the pace at home. You settle it with a quiet hour each evening and are learning to let a partner have the last word. |
+| `units.ENERGY expression · chapter.hour.grow.coming` | From your late forties {el}, the energy of Expression, gives you the time and skill to make what is in your head. Your chart is ready for all of it, and the people after you learn by watching. You stop saving your ideas for later. |
+| `units.ENERGY expression · chapter.hour.grow.now` | Since your late forties you have run your days on {el}, the energy of Expression, and your chart sings with it. You teach or perform for the people after you, and they carry your style on. You make things for the pleasure of it, with no point left to prove. |
+| `units.ENERGY expression · chapter.hour.release.coming` | From your late forties you meet {el}, the energy of Expression, as one that works against your chart. You hold opinions on how the people after you live and voice them freely. You let your views cool in an hour alone each day, and they listen better when you say less. |
+| `units.ENERGY expression · chapter.hour.release.now` | Since your late forties you have spent freely on pleasures with {el}, the energy of Expression, more than your chart can use. You tell the people after you exactly what you think. You leave a night between a thought and its saying, and your words carry further when there are fewer of them. |
+| `units.ENERGY expression · chapter.month.grow.coming` | From your late teens what you make and say runs on {el}, the energy of Expression. Your chart is ready to be heard, and people want more of it. You find your own way of saying things, and people start to quote it back to you. |
+| `units.ENERGY expression · chapter.month.grow.lived` | From your late teens to your mid-thirties you made things and spoke up under {el}, the energy of Expression, and your chart came alive with it. You found friends who liked your work. You left that chapter with a voice people recognised. |
+| `units.ENERGY expression · chapter.month.grow.now` | Since your late teens {el}, the energy of Expression, has brought listeners to what you make. You find them at work and among friends who ask what comes next, and your chart comes alive with it. You show your work before it is perfect, and it lands anyway. |
+| `units.ENERGY expression · chapter.month.release.coming` | From your late teens {el}, the energy of Expression, pushes you to say and try it all against the grain of your chart. Those in charge do not welcome all of it. You do your best talking after a quiet walk on your own, when the first heat has gone. |
+| `units.ENERGY expression · chapter.month.release.lived` | From your late teens to your mid-thirties you lived with {el}, the energy of Expression, though your chart did better without it. You spoke first, spent freely and chafed at every rule you had not written. You steadied yourself by listening before you spoke, and you came out knowing which fights deserved your voice. |
+| `units.ENERGY expression · chapter.month.release.now` | Since your late teens you have lived with {el}, the energy of Expression, while your chart wants less of it. Your voice has outrun your position, and some of the people in charge have bristled at it. You are learning that finished work speaks louder than talk, and that a day of silence before you object keeps your place. |
+| `units.ENERGY expression · chapter.year.grow.lived` | Before you turned sixteen {el}, the energy of Expression, gave your chart an outlet it was glad of. You drew, sang and told stories, and the grown-ups at home clapped for each one. You left childhood sure that your voice was worth hearing. |
+| `units.ENERGY expression · chapter.year.grow.now` | Since your first years you have sung and drawn with {el}, the energy of Expression. Your chart opens up to it as you tell stories and make up games for anyone who joins in. You speak your mind out loud, and people at home have learned to stop and listen. |
+| `units.ENERGY expression · chapter.year.release.lived` | As a child you met {el}, the energy of Expression, in a chart that pulled against it. You talked back, tested each rule and wanted it all at once. You learned when to speak and when to wait from an older relative who heard you out before answering. |
+| `units.ENERGY expression · chapter.year.release.now` | Since your first years {el}, the energy of Expression, has put the sharp answer in your mouth before you think. You want every treat at once, though your chart pulls the other way. You calm down on a long quiet walk with someone who listens while you talk it all out. |
+| `units.ENERGY expression · chapter_domain.Career.grow` | In Career, you get noticed this chapter for work with your name on it, more than for work that disappears into the whole. |
+| `units.ENERGY expression · chapter_domain.Career.release` | In Career, you earn more trust by finishing one piece than by starting three, and most of all for the work you hand in quietly. |
+| `units.ENERGY expression · chapter_domain.Family.grow` | At home, you cook and make things together, and a tidy place matters less to you than a house full of what you made. |
+| `units.ENERGY expression · chapter_domain.Family.release` | At home, you keep the household calm by holding back the first reply and choosing the kind word over the sharp one. |
+| `units.ENERGY expression · chapter_domain.Growth.grow` | In Growth, you learn most from making something of your own and showing it, more than from collecting certificates. |
+| `units.ENERGY expression · chapter_domain.Growth.release` | In Growth, you go further this chapter with slow work out of sight than with quick display, holding one thing back until it is right. |
+| `units.ENERGY expression · chapter_domain.Health.grow` | In Health, you recover your energy through good food and play rather than strict routines, and through whatever you enjoy. |
+| `units.ENERGY expression · chapter_domain.Health.release` | In Health, you keep your energy with a steady appetite instead of feasts, on evenings when you talk less and stop sooner. |
+| `units.ENERGY expression · chapter_domain.Love.grow` | In Love, you laugh with a partner more than you keep things serious, and your affection shows openly and easily. |
+| `units.ENERGY expression · chapter_domain.Love.release` | In Love, you win more warmth by hearing a partner out than by making your point, and by asking rather than telling. |
+| `units.ENERGY expression · chapter_domain.Mind.grow` | In your thinking, you work best with a pen in your hand, on ideas you make real rather than ones you only hold. |
+| `units.ENERGY expression · chapter_domain.Mind.release` | In your thinking, you get further with one finished idea than with ten half-formed ones, giving your best thought the time it needs to ripen. |
+| `units.ENERGY expression · chapter_domain.Social.grow` | With friends, you become the one who gets everyone talking, at a lively table more than on a quiet evening in. |
+| `units.ENERGY expression · chapter_domain.Social.release` | With friends, you do better on a long walk with one person than on a big night with many, and people trust you more when you share less. |
+| `units.ENERGY expression · chapter_domain.Wealth.grow` | In Wealth, you start to be paid for what you enjoy doing, earning from a skill more than by the hour. |
+| `units.ENERGY expression · chapter_domain.Wealth.release` | In Wealth, you keep more by buying once rather than often, letting a treat wait until the end of the month. |
+| `units.ENERGY expression · chapter_manual.grow` | This chapter gives you an outlet your chart enjoys. You gain most by finishing what you start and letting other people see it. |
+| `units.ENERGY expression · chapter_manual.release` | You find your tongue and your appetite looser this chapter than your chart can use. Your standing holds when you use fewer words, since each one lands harder. |
+| `units.ENERGY expression · decade.grow.coming.a` | In this decade you find an outlet in {el}, one your chart welcomes. You say what you think the moment you think it, and the words come out whole. |
+| `units.ENERGY expression · decade.grow.coming.b` | With {el} this decade you have a skill ready to show and people keen to learn it from you. You teach, make or perform for them and get paid in attention as well as thanks. |
+| `units.ENERGY expression · decade.grow.early.a` | When you were small you found {el} in drawing, music or games you made up yourself. You found something you were good at and showed it to anyone who would look. |
+| `units.ENERGY expression · decade.grow.early.b` | At school {el} gave you a louder voice, in class and among friends. You kept telling your stories, because someone in your first home enjoyed them. |
+| `units.ENERGY expression · decade.grow.late.coming.a` | This decade you meet {el} in the pleasure of showing someone younger how a thing is made. You teach with your hands as much as your words, and the lessons stick. |
+| `units.ENERGY expression · decade.grow.late.coming.b` | {el} gives you an appetite this decade for new tastes, new places and an evening out for no reason. You say yes to the invitation and come home with a story to tell. |
+| `units.ENERGY expression · decade.grow.late.lived.a` | In these years {el} gave you time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away. |
+| `units.ENERGY expression · decade.grow.late.lived.b` | You met {el} in these years at long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name. |
+| `units.ENERGY expression · decade.grow.late.now` | This decade gives you {el} as hours to cook, sew and make, a voice your chart is glad of. You find people who want the work of your hands, and your stories hold the table. You enjoy what you make without needing it to be perfect. |
+| `units.ENERGY expression · decade.grow.lived.a` | In these years you lived with {el} through work that let you make things your own way. You found your style, and people began to ask for it. |
+| `units.ENERGY expression · decade.grow.lived.b` | {el} made these years a lighter stretch for you, with good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first. |
+| `units.ENERGY expression · decade.grow.now` | This decade you turn ideas into finished things with {el}, the Expression your chart welcomes. Food tastes better to you, and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first. |
+| `units.ENERGY expression · decade.release.coming.a` | This decade {el} gives you a voice that runs faster than your patience. You keep your standing by sleeping on the reply and sending the shorter version. |
+| `units.ENERGY expression · decade.release.coming.b` | In this decade you meet {el} as ideas you want to say aloud before they are ready. You keep each idea to yourself for a while, until it stands up without you defending it. |
+| `units.ENERGY expression · decade.release.early.a` | {el} rushed into your school years as a quick tongue that got you into trouble in class. You learned to ask before you argued, and the trouble grew rarer. |
+| `units.ENERGY expression · decade.release.early.b` | You were a restless child in these years, and {el} made you want to try it all at once. You found the quiet pride of a finished thing, with an older relative sitting patiently beside you. |
+| `units.ENERGY expression · decade.release.late.coming.a` | This decade you live with {el} as a restless wish to say what you have kept to yourself. You choose your moment after an hour alone, and the words land kinder for it. |
+| `units.ENERGY expression · decade.release.late.coming.b` | {el} comes to you this decade through projects and plans that outrun your energy. You give each one a quiet week before you start, then let half of them go and enjoy the rest for longer. |
+| `units.ENERGY expression · decade.release.late.lived.a` | At the family table in these years you showed {el} as a sharp tongue with an opinion on each topic. You kept your welcome by letting the people after you finish their sentences. |
+| `units.ENERGY expression · decade.release.late.lived.b` | {el} reached you in these years through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure in finishing one of them than in starting the next. |
+| `units.ENERGY expression · decade.release.late.now` | This decade you live with {el}, an Expression that works against your chart, as a busy tongue and an appetite that spends quickly. You give your view on other people's lives before anyone asks. You get your patience back after an hour of quiet each day, and you listen better for it. |
+| `units.ENERGY expression · decade.release.lived.a` | You lived with {el} in these years as a sharp voice at work, with friction from the people above you. You won respect by finishing the job before you spoke about it. |
+| `units.ENERGY expression · decade.release.lived.b` | In these years you knew {el} as a spell of appetite and easy spending. You listened to friends who kept you honest and held on to the fun without losing your footing. |
+| `units.ENERGY expression · decade.release.now` | You meet {el} this decade as more Expression than your chart can use, with a sharp voice and little patience for rules you did not write. You say what others only think, and it costs you goodwill. You keep the friendships that matter by saying a thing once and letting it rest. |
 | `units.ENERGY expression · favours.decade.Career.grow` | Showing your work\|keeping it in a drawer |
 | `units.ENERGY expression · favours.decade.Career.release` | Saying it once\|saying it twice |
 | `units.ENERGY expression · favours.decade.Family.grow` | Making a mess together\|keeping it spotless |
@@ -264,76 +264,76 @@
 | `units.ENERGY expression · favours.decade.Social.release` | Listening first\|the last word |
 | `units.ENERGY expression · favours.decade.Wealth.grow` | Selling what you make\|a fixed wage |
 | `units.ENERGY expression · favours.decade.Wealth.release` | Waiting a week before buying\|buying on the spot |
-| `units.ENERGY expression · year.even` | {el} brings Expression for a whole year, output your chart can take or leave. You say what you mean at the length you mean it, and your appetites keep their ordinary size. |
-| `units.ENERGY expression · year.even.b` | {el} brings Expression for a second year running, neither pushing nor holding back your chart. Your voice and your appetites stay where last year left them, as the making you do fits the hours you have. |
-| `units.ENERGY expression · year.grow` | {el} brings Expression for a whole year, a voice your chart welcomes. What you make and say lands where you aim it, with pleasure in the making as well as the result. |
-| `units.ENERGY expression · year.grow.b` | {el} brings Expression for a second year running, and the outlet stays open. A skill you kept for pleasure begins to pay its way, while new work comes faster than last year's did. |
-| `units.ENERGY expression · year.heavy` | {el} brings Expression for a whole year, more output and appetite than your chart can use. You speak more sharply than you mean, though a pause before each reply and a friend who hears it first are always within reach. |
-| `units.ENERGY expression · year.heavy.b` | {el} brings Expression for a second year running, a voice that works against your chart. Your outspokenness last year still costs you some goodwill, while finishing what you started gives you solid ground to stand on. |
-| `units.ENERGY expression · year.need` | {el} brings Expression for a whole year, an outlet your chart runs short of. Words you held back find their way out, while what you make starts to be seen beyond your own circle. |
-| `units.ENERGY expression · year.need.b` | {el} brings Expression for a second year running, an outlet your chart wants. Work you showed last year reaches people who were not there the first time, and your voice gets steadier with use. |
-| `units.ENERGY mind · chapter.day.grow.coming` | Your Home Chapter carries {el}, the energy of Mind, and your chart is ready for it. From your mid-thirties, home becomes a place to rest and think, with a partner who cares for you as much as you care for them. You recover there from whatever the rest of life asks. |
-| `units.ENERGY mind · chapter.day.grow.lived` | Your Home Chapter carried {el}, the energy of Mind, and your chart took all it could. Between your mid-thirties and late forties a partner looked after you, and home became the quiet place where you read and recovered. You left those years able to say what you need without apology. |
-| `units.ENERGY mind · chapter.day.grow.now` | Your Home Chapter carries {el}, the energy of Mind, and your chart is grateful for it. Since your mid-thirties a partner has been your sounding board and home your place to read, rest and recover. You think things through out loud now, and the answers come quicker. |
-| `units.ENERGY mind · chapter.day.release.coming` | Your Home Chapter carries {el}, the energy of Mind, an energy your chart does better without. From your mid-thirties, a careful partner and a quiet household make it easy to think things over too long. You keep the days moving by finishing one small thing before you plan the next. |
-| `units.ENERGY mind · chapter.day.release.lived` | Your Home Chapter carried {el}, the energy of Mind, though your chart worked better without it. From your mid-thirties to your late forties the household was soft and settled, with every choice thought over twice. A practical project shared with a partner got you out of your head, and you left knowing that thinking needs a task. |
-| `units.ENERGY mind · chapter.day.release.now` | Your Home Chapter carries {el}, the energy of Mind, one that works against your chart. Since your mid-thirties, home has offered so much comfort and counsel that your own decisions wait. You make one small decision a day alone, and your judgement comes back with use. |
-| `units.ENERGY mind · chapter.hour.grow.coming` | Your Late Chapter carries {el}, the energy of Mind, and your chart opens to it. From your late forties there is time at last to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with. |
-| `units.ENERGY mind · chapter.hour.grow.now` | Your Late Chapter carries {el}, the energy of Mind, and your chart has needed it for years. Since your late forties, you have read more, rested better and found a patient voice with the people after you. You give good advice now because you finally take your own. |
-| `units.ENERGY mind · chapter.hour.release.coming` | Your Late Chapter carries {el}, the energy of Mind, against the pull of your chart. From your late forties, the people after you fuss over you more than you need and quiet days pile up. You stay sharp on a morning walk and one job finished before noon. |
-| `units.ENERGY mind · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Mind, and your chart holds more than it can use. Since your late forties you have been looked after and advised from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs done at your own pace. |
-| `units.ENERGY mind · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Mind, and your chart opens its doors to it. From your late teens, people who know more than you take an interest, and what you study turns into something you can use. You find the people worth learning from, and they find you too. |
-| `units.ENERGY mind · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Mind, and your chart took it in gladly. Between your late teens and your mid-thirties a teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of those years well taught and well backed. |
-| `units.ENERGY mind · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Mind, and your chart welcomes every bit of it. Since your late teens, mentors and courses have found you at the right moments, and study has turned into standing. You learn in step with what you need, and nothing you study sits unused. |
-| `units.ENERGY mind · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Mind, and your chart would rather go without it. From your late teens there is always one more course to finish and one more opinion to ask before you begin. You get going by trying things half prepared, and they work more often than you think. |
-| `units.ENERGY mind · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Mind, into a chart that pulled the other way. From your late teens to your mid-thirties you studied long and waited longer, with more support around you than push. Once a friend asked what you were waiting for, you started to use what you knew. |
-| `units.ENERGY mind · chapter.month.release.now` | Your Rising Chapter carries {el}, the energy of Mind, and your chart leans away from it. Since your late teens you have gathered qualifications and advice faster than chances to use them. You are learning to move before you feel ready, one small step a week. |
-| `units.ENERGY mind · chapter.year.grow.lived` | Your Early Chapter carried {el}, the energy of Mind, and your chart drank it in. Up to fifteen there were books and teachers and an older relative who made time to explain things. You came out of childhood with a habit of asking why that never left you. |
-| `units.ENERGY mind · chapter.year.grow.now` | Your Early Chapter carries {el}, the energy of Mind, and your chart soaks it up. Since your first years someone at home has made time to answer your questions, and books have kept you company on slow days. You think things through before you speak, and what you notice is usually right. |
-| `units.ENERGY mind · chapter.year.release.lived` | Your Early Chapter carried {el}, the energy of Mind, and your chart did better without it. Through your school years you were looked after closely, and others in your first home decided much for you. With afternoons outdoors on your own, you left childhood able to act as well as think. |
-| `units.ENERGY mind · chapter.year.release.now` | Your Early Chapter carries {el}, the energy of Mind, and your chart does better without it. Since your first years the grown-ups around you have worried on your behalf and smoothed each path before you reached it. You grow surer each time you try something on your own and get it done without help. |
-| `units.ENERGY mind · chapter_domain.Career.grow` | In Career, this chapter favours good advice over a bigger title, and you do your best work among people whose judgement you trust. |
-| `units.ENERGY mind · chapter_domain.Career.release` | In Career, this chapter favours starting before you feel ready over one more round of preparing, but you already know enough to begin. |
-| `units.ENERGY mind · chapter_domain.Family.grow` | At home, this chapter favours a quiet household over a busy one, and what you find there is the ease of being looked after. |
-| `units.ENERGY mind · chapter_domain.Family.release` | At home, this chapter favours doing for others over waiting to be done for, but you grow steadier with every job you take off someone's hands. |
-| `units.ENERGY mind · chapter_domain.Growth.grow` | In Growth, this chapter favours asking for help over working it out alone, and what you learn from someone patient pays you back for years. |
-| `units.ENERGY mind · chapter_domain.Growth.release` | In Growth, this chapter favours practice over theory, and you learn more from one real attempt than from a shelf of advice. |
-| `units.ENERGY mind · chapter_domain.Health.grow` | In Health, this chapter favours resting before you are tired over pushing through, but you gather strength from long sleeps and slow mornings. |
-| `units.ENERGY mind · chapter_domain.Health.release` | In Health, this chapter favours getting up and out over lying low, but you are brightest on days when your body has been busy before noon. |
-| `units.ENERGY mind · chapter_domain.Love.grow` | In Love, this chapter favours being cared for over proving you need nothing, but you let a partner look after you without keeping score. |
-| `units.ENERGY mind · chapter_domain.Love.release` | In Love, this chapter favours giving care over waiting for it, and the closeness you share with a partner comes with your hands on the same job. |
-| `units.ENERGY mind · chapter_domain.Mind.grow` | In your thinking, this chapter favours slow reading over quick answers, and what you take in from books and patient people stays with you. |
-| `units.ENERGY mind · chapter_domain.Mind.release` | In your thinking, this chapter favours a decision made over a question kept open, but you see further once you have taken the first step. |
-| `units.ENERGY mind · chapter_domain.Social.grow` | With friends, this chapter favours a long talk with someone wise over a noisy night, and the few people you lean on are the ones who see you clearly. |
-| `units.ENERGY mind · chapter_domain.Social.release` | With friends, this chapter favours making plans over mulling them over, and you are the one who books the table and turns up first. |
-| `units.ENERGY mind · chapter_domain.Wealth.grow` | In Wealth, this chapter favours slow learning over quick gains, but you earn more once you understand where your money goes. |
-| `units.ENERGY mind · chapter_domain.Wealth.release` | In Wealth, this chapter favours acting on a plan over perfecting it, but you gain more from the first small move than from weeks of reading. |
-| `units.ENERGY mind · chapter_manual.grow` | This chapter feeds you with learning, help and rest. You draw the most from it through slow study and the people who back you. |
-| `units.ENERGY mind · chapter_manual.release` | This chapter wraps you in more thought and shelter than you can use. You are lighter on days when your hands are busy and one question gets settled. |
-| `units.ENERGY mind · decade.grow.coming.a` | This decade brings {el} and the chance to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you. |
-| `units.ENERGY mind · decade.grow.coming.b` | This decade brings {el} with helpers who turn up just when you need them. You accept support without keeping score, and rest comes easily. |
-| `units.ENERGY mind · decade.grow.early.a` | These years brought {el}, and a teacher or a book that opened the world to you. You learned that questions were welcome, and you kept asking them. |
-| `units.ENERGY mind · decade.grow.early.b` | These years brought {el} through an older relative whose care asked nothing back. You learned early what it was to feel safe, and it stayed with you. |
-| `units.ENERGY mind · decade.grow.late.coming.a` | This decade brings {el} as the quiet to learn something new, a language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger. |
-| `units.ENERGY mind · decade.grow.late.coming.b` | This decade brings {el} through friends and younger relatives who call by and stay for tea. You accept their care easily, and the house feels fuller for it. |
-| `units.ENERGY mind · decade.grow.late.lived.a` | These years brought {el} as time to read and think about your own life. You understood old choices better and forgave a few of them. |
-| `units.ENERGY mind · decade.grow.late.lived.b` | These years brought {el} through people who looked out for you, a friend at the door and help that came before you asked. You took the care you were given and slept better for it. |
-| `units.ENERGY mind · decade.grow.late.now` | This decade brings {el}, a Mind your chart welcomes, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks. |
-| `units.ENERGY mind · decade.grow.lived.a` | These years brought {el} through study, a course or a training that finally fitted. You gained a way of thinking that you still use. |
-| `units.ENERGY mind · decade.grow.lived.b` | These years brought {el}, a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you nothing. |
-| `units.ENERGY mind · decade.grow.now` | This decade brings {el}, the Mind your chart welcomes, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology. |
-| `units.ENERGY mind · decade.release.coming.a` | This decade brings {el} as advice you never asked for, from people who mean well. You trust your own reading of things after a walk alone clears the noise. |
-| `units.ENERGY mind · decade.release.coming.b` | This decade brings {el} with endless reading and plans that stall before they start. You get unstuck by closing one small task before you plan another. |
-| `units.ENERGY mind · decade.release.early.a` | These years brought {el}, more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try before you felt sure. |
-| `units.ENERGY mind · decade.release.early.b` | These years brought {el} as grown-ups who did the things you could already do yourself. Out of doors on your own, you found out what you could manage. |
-| `units.ENERGY mind · decade.release.late.coming.a` | This decade brings {el} as long evenings for turning the past over and over. You keep the thinking in its place with a daily walk and a task finished before dark. |
-| `units.ENERGY mind · decade.release.late.coming.b` | This decade brings {el} as plans for the house and the garden that stay on paper. You get them moving one plain step at a time, with someone close lending a hand. |
-| `units.ENERGY mind · decade.release.late.lived.a` | These years brought {el} as more worry than the days called for, and plans that stayed on the kitchen table. You walked each afternoon, and the plans began to move with you. |
-| `units.ENERGY mind · decade.release.late.lived.b` | These years brought {el} as care you did not need, people doing for you what you could still do yourself. You kept your own pace and said no, kindly, to the help you did not want. |
-| `units.ENERGY mind · decade.release.late.now` | This decade brings {el} as worry for the people after you and care pressed on you unasked, a Mind that works against your chart. Days fill with thinking while the doing waits. You find your footing in plain acts, a walk or a meal cooked from scratch. |
-| `units.ENERGY mind · decade.release.lived.a` | These years brought {el} and more study than action, and what you knew sat waiting for use. You got moving one small step at a time, until the knowing began to earn its keep. |
-| `units.ENERGY mind · decade.release.lived.b` | These years brought {el} as a comfortable shelter that made it easy to stay put. You left it when a friend needed a hand, and found you were braver than you thought. |
-| `units.ENERGY mind · decade.release.now` | This decade brings {el}, more Mind than your chart can use, with plans that stay plans and help you never asked for. You think a step too long before each move. You find your footing by doing one thing at a time, and the plans get going. |
+| `units.ENERGY expression · year.even` | You spend a whole year with {el}, the energy of Expression, and your chart can take it or leave it. You say what you mean at the length you mean it, while your appetites keep their ordinary size. |
+| `units.ENERGY expression · year.even.b` | For a second year running you meet {el}, the energy of Expression, which neither pushes your chart nor holds it back. You keep your voice and your appetites where last year left them, and the making you do fits your hours. |
+| `units.ENERGY expression · year.grow` | {el} gives you a whole year of Expression, a voice your chart welcomes. Your words and your work land where you aim them, and the making pleases you as much as the result. |
+| `units.ENERGY expression · year.grow.b` | You keep making and saying what you like through a second year running of {el}, the energy of Expression. You find a skill you kept for pleasure beginning to pay its way, while new work comes faster than last year's did. |
+| `units.ENERGY expression · year.heavy` | For a whole year you live with {el}, the energy of Expression, more of it than your chart can use. You speak more sharply than you mean, and a pause before each reply keeps your words kind. |
+| `units.ENERGY expression · year.heavy.b` | You live with {el} for a second year running as the energy of Expression, a voice that works against your chart. You still pay in goodwill for last year's outspokenness, while listening more than you speak gives you solid ground. |
+| `units.ENERGY expression · year.need` | Across a whole year you meet {el}, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out, while what you make starts to be seen beyond your own circle. |
+| `units.ENERGY expression · year.need.b` | {el} stays with you into a second year as the energy of Expression, an outlet your chart wants. You reach people who missed last year's work the first time, while your voice grows steadier with use. |
+| `units.ENERGY mind · chapter.day.grow.coming` | From your mid-thirties you bring {el}, the energy of Mind, into a home and a chart that are ready for it. You find a place there to rest and think, with a partner who cares for you as much as you care for them. Whatever the rest of life asks of you, you recover from it at home. |
+| `units.ENERGY mind · chapter.day.grow.lived` | Between your mid-thirties and your late forties you lived on {el}, the energy of Mind, as fully as your chart allowed. A partner looked after you, and home was the quiet place where you read and got your strength back. You left those years able to say what you need without apology. |
+| `units.ENERGY mind · chapter.day.grow.now` | Since your mid-thirties you have come home to {el}, the energy of Mind, and your chart is grateful for it. A partner has been your sounding board, and home is where you read, rest and recover. You think things through out loud now, and the answers come quicker. |
+| `units.ENERGY mind · chapter.day.release.coming` | From your mid-thirties you meet {el} at home as the energy of Mind, one your chart does better without. A careful partner and a quiet household make it easy for you to think things over too long. You keep the days moving when you finish one practical thing with your hands before you plan the next. |
+| `units.ENERGY mind · chapter.day.release.lived` | From your mid-thirties to your late forties you lived with {el}, the energy of Mind, while your chart worked better without it. The household was soft and settled, with every choice thought over twice. You got out of your head through a practical project shared with a partner, and learned that thinking needs a task. |
+| `units.ENERGY mind · chapter.day.release.now` | Since your mid-thirties you have lived at home with {el}, the energy of Mind, an energy that works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day alone and see it through with your hands, and your judgement comes back with use. |
+| `units.ENERGY mind · chapter.hour.grow.coming` | From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You have time at last to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with. |
+| `units.ENERGY mind · chapter.hour.grow.now` | Since your late forties you have had {el}, the energy of Mind, and your chart has welcomed it. You read more, rest better and have found a patient voice with the people after you. You give good advice now because you finally take your own. |
+| `units.ENERGY mind · chapter.hour.release.coming` | From your late forties {el} comes into your life as the energy of Mind, and you meet it against the pull of your chart. The people after you fuss over you more than you need, and the quiet days pile up. You stay sharp with a morning walk and one job done with your hands before noon. |
+| `units.ENERGY mind · chapter.hour.release.now` | Since your late forties you have lived with {el}, the energy of Mind, more of it than your chart can use. People look after you and advise you from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs done by hand at your own pace. |
+| `units.ENERGY mind · chapter.month.grow.coming` | From your late teens {el}, the energy of Mind, comes to meet you with a chart that opens its doors to it. People who know more than you take an interest, and what you study turns into something you use. You find the people worth learning from, and they find you too. |
+| `units.ENERGY mind · chapter.month.grow.lived` | From your late teens to your mid-thirties you met {el}, the energy of Mind, and your chart took it in gladly. A teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of that stretch well taught and well backed. |
+| `units.ENERGY mind · chapter.month.grow.now` | Since your late teens you have made good use of {el}, the energy of Mind, and your chart welcomes every bit of it. Mentors and courses have found you at the right moments, and study has turned into standing. You learn in step with what you need, and what you study gets put to use. |
+| `units.ENERGY mind · chapter.month.release.coming` | From your late teens you meet {el}, the energy of Mind, and your chart would rather go without it. There is one more course to finish and one more opinion to ask before you begin. You get going by building and trying things half prepared, and they work more often than you think. |
+| `units.ENERGY mind · chapter.month.release.lived` | From your late teens to your mid-thirties you carried {el}, the energy of Mind, in a chart that pulled the other way. You studied long and waited longer, with more support around you than push. Once a friend asked what you were waiting for, you put what you knew to work with your hands. |
+| `units.ENERGY mind · chapter.month.release.now` | Since your late teens you have lived beside {el}, the energy of Mind, and your chart leans away from it. You gather qualifications and advice faster than chances to use them. You are learning to act before you feel ready, with one small hands-on step each week. |
+| `units.ENERGY mind · chapter.year.grow.lived` | Up to fifteen you grew up with {el}, the energy of Mind, and your chart drank it in. There were books and teachers, and an older relative who made time to explain things. You came out of childhood with a habit of asking why that stayed with you. |
+| `units.ENERGY mind · chapter.year.grow.now` | Since your first years {el} has reached you as the energy of Mind, and your chart soaks it up. Someone at home makes time to answer your questions, and books keep you company on slow days. You think things through before you speak, and what you notice is usually right. |
+| `units.ENERGY mind · chapter.year.release.lived` | Through your school years you lived with {el}, the energy of Mind, and your chart did better without it. You were looked after closely, and others in your first home decided much for you. Building things outdoors with your own hands, you left childhood able to act as well as think. |
+| `units.ENERGY mind · chapter.year.release.now` | Since your first years you have lived with {el}, the energy of Mind, though your chart does better without it. The grown-ups around you worry on your behalf and smooth each path before you reach it. You grow surer each time you try something on your own and finish it without help. |
+| `units.ENERGY mind · chapter_domain.Career.grow` | In Career, you get further this chapter on good advice than on a bigger title, and your best work happens among people whose judgement you trust. |
+| `units.ENERGY mind · chapter_domain.Career.release` | In Career, you gain more this chapter by starting before you feel ready than by one more round of preparing, because you already know enough to begin. |
+| `units.ENERGY mind · chapter_domain.Family.grow` | At home, you settle best this chapter in a quiet household rather than a busy one, where you find the ease of being looked after. |
+| `units.ENERGY mind · chapter_domain.Family.release` | At home, you grow steadier this chapter by doing for others than by waiting to be done for, with every job you take off someone's hands. |
+| `units.ENERGY mind · chapter_domain.Growth.grow` | In Growth, you move faster this chapter by asking for help than by working it out alone, since what you learn from someone patient pays you back for years. |
+| `units.ENERGY mind · chapter_domain.Growth.release` | In Growth, you learn more this chapter from practice than from theory, and one real attempt with your hands teaches more than a shelf of advice. |
+| `units.ENERGY mind · chapter_domain.Health.grow` | In Health, you gather strength this chapter by resting before you are tired rather than pushing through, helped by long sleeps and slow mornings. |
+| `units.ENERGY mind · chapter_domain.Health.release` | In Health, you are brightest this chapter on days your body has been busy before noon, since getting up and out does more for you than lying low. |
+| `units.ENERGY mind · chapter_domain.Love.grow` | In Love, you let a partner look after you this chapter without keeping score, which suits you better than proving you manage alone. |
+| `units.ENERGY mind · chapter_domain.Love.release` | In Love, you grow closer to a partner this chapter by giving care rather than waiting for it, best of all with your hands on the same job. |
+| `units.ENERGY mind · chapter_domain.Mind.grow` | In your thinking, you take in more this chapter through slow reading than quick answers, and what you learn from books and patient people stays with you. |
+| `units.ENERGY mind · chapter_domain.Mind.release` | In your thinking, you see further this chapter once you make a decision than while you keep a question open, because the first step shows you the next. |
+| `units.ENERGY mind · chapter_domain.Social.grow` | With friends, you prefer a long talk with someone wise to a noisy night this chapter, and the few people you lean on are the ones who see you clearly. |
+| `units.ENERGY mind · chapter_domain.Social.release` | With friends, you do more good this chapter by making plans than by mulling them over, as the one who books the table and turns up first. |
+| `units.ENERGY mind · chapter_domain.Wealth.grow` | In Wealth, you build up more this chapter by learning slowly than by chasing quick gains, because your earnings grow once you understand where your money goes. |
+| `units.ENERGY mind · chapter_domain.Wealth.release` | In Wealth, you do better this chapter acting on a plan than perfecting it, because the first small move teaches you more than weeks of reading. |
+| `units.ENERGY mind · chapter_manual.grow` | This chapter feeds you with learning, help and rest. You get the most from it by studying slowly and staying close to the people who back you. |
+| `units.ENERGY mind · chapter_manual.release` | This chapter wraps you in more thought and shelter than your chart can use. You feel lighter on the days you keep your hands busy and settle one question. |
+| `units.ENERGY mind · decade.grow.coming.a` | With {el} this decade you get the chance to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you. |
+| `units.ENERGY mind · decade.grow.coming.b` | {el} arrives this decade with helpers who turn up just when you need them. You accept support without keeping score, and rest comes easily. |
+| `units.ENERGY mind · decade.grow.early.a` | In these years you met {el} in a teacher or a book that opened the world to you. You learned that questions were welcome and kept on asking them. |
+| `units.ENERGY mind · decade.grow.early.b` | In these years {el} reached you through an older relative whose care asked for no return. You learned early what it was to feel safe, and it stayed with you. |
+| `units.ENERGY mind · decade.grow.late.coming.a` | You find {el} this decade as quiet time for learning a new language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger. |
+| `units.ENERGY mind · decade.grow.late.coming.b` | Friends and younger relatives bring {el} to you this decade when they call by and stay for tea. You accept their care easily, and the house feels fuller for it. |
+| `units.ENERGY mind · decade.grow.late.lived.a` | In these years you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them. |
+| `units.ENERGY mind · decade.grow.late.lived.b` | In these years your days held {el} through people who looked out for you, a friend at the door and help before you asked. You took the care you were given and slept better for it. |
+| `units.ENERGY mind · decade.grow.late.now` | This decade you live with {el}, a Mind your chart welcomes, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks. |
+| `units.ENERGY mind · decade.grow.lived.a` | {el} came to you in these years through study, a course or a training that finally fitted. You picked up a way of thinking that you still use. |
+| `units.ENERGY mind · decade.grow.lived.b` | In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you little. |
+| `units.ENERGY mind · decade.grow.now` | Your days this decade run on {el}, the Mind your chart welcomes, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology. |
+| `units.ENERGY mind · decade.release.coming.a` | This decade you meet {el} as advice you did not ask for, from people who mean well. You trust your own reading of things once you have spent an hour working with your hands. |
+| `units.ENERGY mind · decade.release.coming.b` | This decade {el} fills your shelves with reading and leaves you with plans that stall before they start. You get unstuck by making or mending one small thing before you plan another. |
+| `units.ENERGY mind · decade.release.early.a` | In these years {el} gave you more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to get your hands on things before you felt sure. |
+| `units.ENERGY mind · decade.release.early.b` | In these years you lived with {el} as grown-ups who did the things you could already do yourself. Out of doors on your own, you found out what your hands could manage. |
+| `units.ENERGY mind · decade.release.late.coming.a` | This decade {el} hands you long evenings for turning the past over and over. You keep the thinking in its place with a job for your hands, finished before dark. |
+| `units.ENERGY mind · decade.release.late.coming.b` | You meet {el} this decade as plans for the house and the garden that stay on paper. You get them moving one plain step at a time, with someone close lending a hand. |
+| `units.ENERGY mind · decade.release.late.lived.a` | In these years you worried more under {el} than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you. |
+| `units.ENERGY mind · decade.release.late.lived.b` | In these years {el} showed up as care you did not need, people doing for you what you could still do. You kept doing things with your hands and kindly turned down the help you did not want. |
+| `units.ENERGY mind · decade.release.late.now` | This decade {el} comes to you as worry for the people after you and care pressed on you unasked, a Mind that works against your chart. Your days fill with thinking while the doing waits. You find your footing in plain work with your hands, a shelf mended or a meal cooked from scratch. |
+| `units.ENERGY mind · decade.release.lived.a` | In these years you lived with {el} as more study than action, and what you knew sat unused. You got moving with your hands, one small job at a time, until the knowing began to earn its keep. |
+| `units.ENERGY mind · decade.release.lived.b` | {el} gave you a comfortable shelter in these years that made it easy to stay put. You left it when a friend needed a hand, and found you were braver than you thought. |
+| `units.ENERGY mind · decade.release.now` | This decade you meet {el}, more Mind than your chart can use, in plans that stay plans and help that comes unasked. You think a step too long before each move. You get the plans going by doing one thing at a time with your own hands. |
 | `units.ENERGY mind · favours.decade.Career.grow` | Being shown the ropes\|a grander title |
 | `units.ENERGY mind · favours.decade.Career.release` | Making a start\|waiting until you are ready |
 | `units.ENERGY mind · favours.decade.Family.grow` | A quiet evening at home\|a full house |
@@ -350,76 +350,76 @@
 | `units.ENERGY mind · favours.decade.Social.release` | Setting a date to meet\|meaning to get in touch |
 | `units.ENERGY mind · favours.decade.Wealth.grow` | A course that pays off later\|quick cash now |
 | `units.ENERGY mind · favours.decade.Wealth.release` | Moving the money\|reading about where to move it |
-| `units.ENERGY mind · year.even` | {el} brings Mind for a whole year, neither a lift nor a load for your chart. Advice and shelter come at their usual pace, and what you learn sits beside what you know. |
-| `units.ENERGY mind · year.even.b` | {el} brings Mind for a second year running, steady support your chart takes in its stride. Your reading, your rest and the people you ask for advice keep the shape they had last year. |
-| `units.ENERGY mind · year.grow` | {el} brings Mind for a whole year, shelter your chart welcomes. Your thinking slows to a useful pace, with help offered before you ask for it. |
-| `units.ENERGY mind · year.grow.b` | {el} brings Mind for a second year running, and the help holds. Someone you trust stays within reach, while a question you opened last year gets the time it deserves. |
-| `units.ENERGY mind · year.heavy` | {el} brings Mind for a whole year, thought that works against your chart. What you have planned stays on paper, though one plain task at a time puts your hands to work. |
-| `units.ENERGY mind · year.heavy.b` | {el} brings Mind for a second year running, and its comfort works against your chart. Doubts from last year linger, but you have time alone outdoors and someone close who hears them out. |
-| `units.ENERGY mind · year.need` | {el} brings Mind for a whole year, a support your chart runs short of. Each question you carry finds someone who knows the answer and has the patience to give it. |
-| `units.ENERGY mind · year.need.b` | {el} brings Mind for a second year running, support your chart still runs short of. What you started to understand last year now holds weight, and people come to you to check their thinking. |
-| `units.ENERGY order · chapter.day.grow.coming` | Your Home Chapter carries {el}, the energy of Order, and your chart is ready for it. From your mid-thirties, home takes a firmer form, with a partner who keeps you to your word and duties that give the week its frame. You settle into that shape, and the relief surprises you. |
-| `units.ENERGY order · chapter.day.grow.lived` | Your Home Chapter carried {el}, the energy of Order, and your chart welcomed its firm hand. From your mid-thirties to your late forties the household ran on agreements you and a partner kept, and every promise added to your name. You came away with a home in good order and a reputation for doing what you said. |
-| `units.ENERGY order · chapter.day.grow.now` | Your Home Chapter carries {el}, the energy of Order, and your chart has needed it for years. Since your mid-thirties home has given you a clear place, a partner who counts on you and routines that hold the week together. You know what each day asks of you, and the week stands straighter for it. |
-| `units.ENERGY order · chapter.day.release.coming` | Your Home Chapter carries {el}, the energy of Order, and your chart pushes against it. From your mid-thirties the household brings obligation on obligation, a partner's expectations and a calendar that rarely clears. With time alone in a corner of your own, you keep your temper where others lose theirs. |
-| `units.ENERGY order · chapter.day.release.lived` | Your Home Chapter carried {el}, the energy of Order, and your chart was already stretched by it. From your mid-thirties to your late forties home was full of duties, a partner's standards and a household that expected you on time. Someone who looked after you steadied you, and you learned to set down what was never yours to hold. |
-| `units.ENERGY order · chapter.day.release.now` | Your Home Chapter carries {el}, the energy of Order, one that works against your chart. Since your mid-thirties, home has come with rules and duties, a partner with firm views and a household that runs on schedule. You bend more than you would choose, and a walk with someone who hears you out straightens you by morning. |
-| `units.ENERGY order · chapter.hour.grow.coming` | Your Late Chapter carries {el}, the energy of Order, and your chart still has use for it. From your late forties what you have built gives you a standing others look to, and the people after you ask how things should be done. You give them rules worth keeping, the first of which you keep yourself. |
-| `units.ENERGY order · chapter.hour.grow.now` | Your Late Chapter carries {el}, the energy of Order, and your chart has been glad to have it. Since your late forties you have held a settled place, the one whose word decides and whose standards the people after you take up. You give that authority daily attention, and you carry it lightly. |
-| `units.ENERGY order · chapter.hour.release.coming` | Your Late Chapter carries {el}, the energy of Order, though your chart would rather do without it. From your late forties duty follows you, with the people after you to answer for and a name you are expected to uphold. You find quiet hours for something of your own, and the weight is lighter on the days you do. |
-| `units.ENERGY order · chapter.hour.release.now` | Your Late Chapter carries {el}, the energy of Order, and your chart wants less of it. Since your late forties you have been the one held responsible, for what you built and for how the people after you turn out. You turn down the smaller claims, and there is freedom in no longer having the final word. |
-| `units.ENERGY order · chapter.month.grow.coming` | Your Rising Chapter carries {el}, the energy of Order, and your chart stands taller for it. From your late teens, study and work bring clear tasks and someone older who backs you once you prove reliable. You keep your word, and before long people trust you with more. |
-| `units.ENERGY order · chapter.month.grow.lived` | Your Rising Chapter carried {el}, the energy of Order, and your chart took to it at once. Between your late teens and your mid-thirties you found roles that fitted, with standards to meet and someone senior who noticed. You left those years with a name people trusted. |
-| `units.ENERGY order · chapter.month.grow.now` | Your Rising Chapter carries {el}, the energy of Order, and your chart takes to it. Since your late teens, work and study have given you titles to earn and people who hold you to account. You answer to them well, and each role you take on makes you more yourself. |
-| `units.ENERGY order · chapter.month.release.coming` | Your Rising Chapter carries {el}, the energy of Order, and your chart pushes back against it. From your late teens, people in charge watch your work closely and the calendar seldom clears. You stay yourself on the evenings you spend with an old friend, far from any title. |
-| `units.ENERGY order · chapter.month.release.lived` | Your Rising Chapter carried {el}, the energy of Order, and your chart chafed against it. From your late teens to your mid-thirties work came with tight rules and managers who watched closely, and bending to fit cost you more than you showed. With loyal friends to keep you level, you came out able to stand firm under pressure. |
-| `units.ENERGY order · chapter.month.release.now` | Your Rising Chapter carries {el}, the energy of Order, and your chart already strains under it. Since your late teens you have answered to managers, tutors and deadlines that rarely let up. With friends who knew you before any of it, you keep a part of yourself no role can claim. |
-| `units.ENERGY order · chapter.year.grow.lived` | Your Early Chapter carried {el}, the energy of Order, and your chart was the better for it. Your first home had an older relative whose word counted and rules everyone kept, and school gave each day a set shape. You grew up knowing where you stood, and that knowing held you upright. |
-| `units.ENERGY order · chapter.year.grow.now` | Your Early Chapter carries {el}, the energy of Order, and your chart is steadier for it. Since your first years your days have had a clear shape, with set hours at home and a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to. |
-| `units.ENERGY order · chapter.year.release.lived` | Your Early Chapter carried {el}, the energy of Order, into a chart that already bent under it. Your first home asked a great deal of a child, strict hours and an older relative who expected more than you could give. You had one person there who softened things, and their kindness became a quiet strength of your own. |
-| `units.ENERGY order · chapter.year.release.now` | Your Early Chapter carries {el}, the energy of Order, and your chart already bends under it. Since your first years a great deal has been asked of you, with strict hours and marks that never seem high enough. You breathe out on the days a kind friend makes you laugh at all of it. |
-| `units.ENERGY order · chapter_domain.Career.grow` | In Career, this chapter favours a role with clear duties over a free hand, and what you promise and deliver earns you a name for being reliable. |
-| `units.ENERGY order · chapter_domain.Career.release` | In Career, this chapter favours one commitment over several, but you do your best with fewer people to answer to. |
-| `units.ENERGY order · chapter_domain.Family.grow` | At home, this chapter favours set routines over loose ones, and what you decide becomes the way the household runs. |
-| `units.ENERGY order · chapter_domain.Family.release` | At home, this chapter favours letting small things slide over keeping every standard, but you relax in a house that forgives a little mess. |
-| `units.ENERGY order · chapter_domain.Growth.grow` | In Growth, this chapter favours a clear standard over guessing at your progress, but you rise fastest when someone you respect tests what you know. |
-| `units.ENERGY order · chapter_domain.Growth.release` | In Growth, this chapter favours learning at your own pace over chasing approval, but you grow most where nobody is marking you. |
-| `units.ENERGY order · chapter_domain.Health.grow` | In Health, this chapter favours regular meals and set hours over grazing through the day, and the energy you have rises once your days run to a pattern. |
-| `units.ENERGY order · chapter_domain.Health.release` | In Health, this chapter favours rest over endurance, and you recover faster when you stop proving you can take the strain. |
-| `units.ENERGY order · chapter_domain.Love.grow` | In Love, this chapter favours making firm plans with a partner over drifting, and you feel safest when the two of you agree on how the house runs. |
-| `units.ENERGY order · chapter_domain.Love.release` | In Love, this chapter favours saying no out loud over going along in silence, but you stay close by disagreeing in the open. |
-| `units.ENERGY order · chapter_domain.Mind.grow` | In your thinking, this chapter favours a clear method over loose ideas, but you think best with a plain goal and a date to meet it. |
-| `units.ENERGY order · chapter_domain.Mind.release` | In your thinking, this chapter favours your own judgement over other people's expectations, but you think most freely on an afternoon that belongs to no one else. |
-| `units.ENERGY order · chapter_domain.Social.grow` | With friends, this chapter favours people who turn up on time over people who keep you amused, and you gain standing in groups that have a purpose. |
-| `units.ENERGY order · chapter_domain.Social.release` | With friends, this chapter favours easy company over clubs with duties, and you recover from a demanding week among people who expect nothing formal of you. |
-| `units.ENERGY order · chapter_domain.Wealth.grow` | In Wealth, this chapter favours money that arrives on a fixed day over a gamble, and what you build comes from sums you can count on. |
-| `units.ENERGY order · chapter_domain.Wealth.release` | In Wealth, this chapter favours money you control over money tied to someone else's terms, and you breathe easier with fewer loans and contracts in your name. |
-| `units.ENERGY order · chapter_manual.grow` | This chapter puts a frame around your strength, one your chart welcomes. You do your best work inside clear roles and firm deadlines. |
-| `units.ENERGY order · chapter_manual.release` | This chapter bears down on you from outside. You carry it best with something of your own it cannot reach, a friend, a slower pace or a quiet place. |
-| `units.ENERGY order · decade.grow.coming.a` | This decade brings {el} as pressure you can use, a hard deadline or a role with stakes. You think more clearly with the clock running. |
-| `units.ENERGY order · decade.grow.coming.b` | This decade brings {el} and a reputation that arrives before you do, with people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience. |
-| `units.ENERGY order · decade.grow.early.a` | These years brought {el}, with school rules and a teacher who expected a lot. You rose to it, and you liked being measured against a clear standard. |
-| `units.ENERGY order · decade.grow.early.b` | These years brought {el} through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it. |
-| `units.ENERGY order · decade.grow.late.coming.a` | This decade brings {el} as a settled order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you. |
-| `units.ENERGY order · decade.grow.late.coming.b` | This decade brings {el} through a name people respect, with friends and younger relatives turning to you for a fair word. You answer plainly, and your judgement settles more than one quarrel. |
-| `units.ENERGY order · decade.grow.late.lived.a` | These years brought {el} as standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones. |
-| `units.ENERGY order · decade.grow.late.lived.b` | These years brought {el} in a role you took on, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who counted on it. |
-| `units.ENERGY order · decade.grow.late.now` | This decade brings {el} to your place in the family and among friends, the Order your chart wants. People count on you to keep things fair and on time, and the role gives your days a frame. You take the duty seriously and find it asks something of you every week. |
-| `units.ENERGY order · decade.grow.lived.a` | These years brought {el} and a role with a title, a place in a structure that gave your days a shape. You kept your word to the people above you, and they noticed. |
-| `units.ENERGY order · decade.grow.lived.b` | These years brought {el}, a stretch of reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight. |
-| `units.ENERGY order · decade.grow.now` | This decade brings {el}, the Order your chart welcomes. It gives your strength a shape, with a clear role and people who rely on you to keep it. You take on more than you planned, and the weight steadies you. |
-| `units.ENERGY order · decade.release.coming.a` | This decade brings {el} as deadlines that stack up and people above you who want more. A quiet home and real rest carry you, and you meet the pressure fresher than those around you. |
-| `units.ENERGY order · decade.release.coming.b` | This decade brings {el} under a brighter spotlight, with your name on things and people watching how you handle them. What sees you through is saying no to the jobs that are not yours. |
-| `units.ENERGY order · decade.release.early.a` | These years brought {el} as strict rules and grown-ups who were quick to correct you. You kept a corner of calm for yourself, a quiet place no one else entered. |
-| `units.ENERGY order · decade.release.early.b` | These years brought {el}, with tests and comparisons that weighed on you at school. Someone at home who never hurried you helped you through, and you learned that slow was not the same as wrong. |
-| `units.ENERGY order · decade.release.late.coming.a` | This decade brings {el} as the role of keeping everyone else's plans in order. You meet it at your own pace and turn down whatever belongs to someone else. |
-| `units.ENERGY order · decade.release.late.coming.b` | This decade brings {el} with a name to live up to and eyes on how you carry it. You set it down each evening with someone close who wants nothing from your name. |
-| `units.ENERGY order · decade.release.late.lived.a` | These years brought {el} as duties to the people after you and a calendar others filled. You learned to say no without guilt and kept one day a week for yourself. |
-| `units.ENERGY order · decade.release.late.lived.b` | These years brought {el} from family and neighbours, with everyone sure of what you owed them. You found rest with a friend who asked nothing of you. |
-| `units.ENERGY order · decade.release.late.now` | This decade brings {el}, an Order that works against your chart, as duties that land on you because others expect you to take them. The family calendar is yours to fill, and other people set its pace. What carries you is a walk most mornings and one friend you can be idle with. |
-| `units.ENERGY order · decade.release.lived.a` | These years brought {el} from above, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself. |
-| `units.ENERGY order · decade.release.lived.b` | These years brought {el} through obligations you never chose, roles that others expected you to fill. A friend who listened carried you through them, and you kept your own counsel. |
-| `units.ENERGY order · decade.release.now` | This decade brings {el}, more Order than your chart can use, with deadlines and people who judge your work. The pressure comes from every side at once. You get through on the backing of someone you trust and a pace you refuse to rush. |
+| `units.ENERGY mind · year.even` | You meet {el} for a whole year as the energy of Mind, neither a lift nor a load for your chart. Advice and shelter reach you at their usual pace, and what you learn sits beside what you know. |
+| `units.ENERGY mind · year.even.b` | You have {el} for a second year running as the energy of Mind, steady support your chart takes in its stride. Your reading, your rest and the people you ask for advice keep the shape they had last year. |
+| `units.ENERGY mind · year.grow` | For a whole year you rest under {el}, the energy of Mind, a shelter your chart welcomes. Your thinking slows to a useful pace, with help offered before you ask for it. |
+| `units.ENERGY mind · year.grow.b` | For a second year running you lean on {el}, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves. |
+| `units.ENERGY mind · year.heavy` | You spend a whole year with {el}, the energy of Mind, as thought that works against your chart. What you have planned stays on paper until you put your hands to one plain task at a time. |
+| `units.ENERGY mind · year.heavy.b` | You carry {el}, the energy of Mind, on for a second year running with a comfort that works against your chart. You talk last year's lingering doubts through with someone close and work them off outdoors with your hands. |
+| `units.ENERGY mind · year.need` | For a whole year you live with {el}, the energy of Mind, a support your chart runs short of. You take your questions to people who know the answers, and they have the patience to give them. |
+| `units.ENERGY mind · year.need.b` | This is the second year running that you draw on {el}, the energy of Mind, which your chart still runs short of. What you started to understand last year now holds weight, and people come to you to check their thinking. |
+| `units.ENERGY order · chapter.day.grow.coming` | From your mid-thirties you meet {el} at home, the energy of Order, and your chart is ready for it. You give the household a firmer shape, with a partner who keeps you to your word and duties that frame the week. You settle into it, and the relief surprises you. |
+| `units.ENERGY order · chapter.day.grow.lived` | From your mid-thirties to your late forties you kept a home shaped by {el}, the energy of Order, whose firm hand your chart welcomed. You and a partner kept the agreements you made, and each promise kept added to your name. You came away with a household in good order and a reputation for doing what you said. |
+| `units.ENERGY order · chapter.day.grow.now` | Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart had needed for years. You hold a clear place there, with a partner who counts on you and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it. |
+| `units.ENERGY order · chapter.day.release.coming` | From your mid-thirties you run a household on {el}, the energy of Order, against the grain of your chart. You face obligation on obligation, a partner's expectations and a calendar that rarely clears. With time alone in a corner of your own, you keep your temper where others lose theirs. |
+| `units.ENERGY order · chapter.day.release.lived` | Between your mid-thirties and your late forties you lived under {el}, the energy of Order, which worked against your chart. You met duties at home, a partner's standards and a household that expected you on time. You kept an hour each evening for yourself, and learned to put down duties that belonged to others. |
+| `units.ENERGY order · chapter.day.release.now` | Since your mid-thirties you have kept a home under {el}, the energy of Order, one that works against your chart. You live with duties, a partner with strong views and a household that runs to the clock. You bend more than you would choose, and a walk with someone who hears you out straightens you by morning. |
+| `units.ENERGY order · chapter.hour.grow.coming` | From your late forties you live with {el}, the energy of Order, and your chart still has use for it. What you have built gives you a standing others look to, and the people after you ask how things should be done. You give them rules worth keeping and keep the first one yourself. |
+| `units.ENERGY order · chapter.hour.grow.now` | Since your late forties you have lived by {el}, the energy of Order, and your chart has been glad of it. You hold a settled place as the one whose word decides, whose standards the people after you take up. You give that authority daily attention and carry it lightly. |
+| `units.ENERGY order · chapter.hour.release.coming` | From your late forties duty follows you in the form of {el}, the energy of Order, though your chart would rather do without it. You answer for a name you are expected to uphold and for the people after you. You find quiet hours for something of your own, and the weight is lighter on the days you do. |
+| `units.ENERGY order · chapter.hour.release.now` | Since your late forties you have answered to {el}, the energy of Order, more of it than your chart can use. You are the one held responsible for what you built and for how the people after you turn out. You turn down the smaller claims and find a freedom in no longer having the final word. |
+| `units.ENERGY order · chapter.month.grow.coming` | From your late teens you take your shape from {el}, the energy of Order, one your chart wants. You meet clear tasks in study and work, and someone older backs you once you prove reliable. You keep your word, and before long people trust you with more. |
+| `units.ENERGY order · chapter.month.grow.lived` | Between your late teens and your mid-thirties you grew into {el}, the energy of Order, and your chart took to it at once. You found roles that fitted, with standards to meet and someone senior who noticed. You left those years with a name people trusted. |
+| `units.ENERGY order · chapter.month.grow.now` | Since your late teens you have lived with {el}, the energy of Order, and you do your best work inside its clear lines. You have earned titles at work and in study, and answered to people who hold you to account. Each role you take on shows you a little more of who you are. |
+| `units.ENERGY order · chapter.month.release.coming` | From your late teens you come under {el}, the energy of Order, and your chart pushes back against it. You work for people who watch closely, with a calendar that seldom clears. You stay yourself on the evenings you spend with an old friend, far from any title. |
+| `units.ENERGY order · chapter.month.release.lived` | From your late teens to your mid-thirties you worked under {el}, the energy of Order, and your chart chafed against it. You met tight rules and managers who watched closely, and bending to fit cost you more than you showed. You stayed level with loyal friends beside you and came out able to stand firm under pressure. |
+| `units.ENERGY order · chapter.month.release.now` | Since your late teens you have worked and studied under {el}, the energy of Order, in a chart that does better without it. You answer to managers, tutors and deadlines that rarely let up. With friends who knew you before any of it, you keep a part of yourself that no role can claim. |
+| `units.ENERGY order · chapter.year.grow.lived` | You grew up with {el}, the energy of Order, and your chart was the better for it. At home an older relative's word counted and everyone kept the rules, while school gave each day a set shape. You knew where you stood, and that knowing held you upright. |
+| `units.ENERGY order · chapter.year.grow.now` | Since your first years home and school have given you {el}, the energy of Order, which steadies your chart. You keep set hours and have a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to. |
+| `units.ENERGY order · chapter.year.release.lived` | In your early years you came up against {el}, the energy of Order, and your chart did better without it. Your first home asked a great deal of you, strict hours and an older relative who expected more than you could give. You had one person there who softened things, and their kindness became a quiet strength of your own. |
+| `units.ENERGY order · chapter.year.release.now` | Since your first years you have been asked a great deal under {el}, the energy of Order, more than your chart can use. You keep strict hours and chase marks that do not seem high enough. You breathe out on the days a kind friend makes you laugh at all of it. |
+| `units.ENERGY order · chapter_domain.Career.grow` | In Career, you do well this chapter in a role with clear duties rather than a free hand, and you earn a name for keeping your promises. |
+| `units.ENERGY order · chapter_domain.Career.release` | In Career, you work best this chapter with one commitment rather than several and with fewer people to answer to. |
+| `units.ENERGY order · chapter_domain.Family.grow` | At home, you favour set routines over loose ones this chapter, and what you decide becomes the way the household runs. |
+| `units.ENERGY order · chapter_domain.Family.release` | At home, you relax this chapter in a house that forgives a little mess, letting small things slide instead of keeping every standard. |
+| `units.ENERGY order · chapter_domain.Growth.grow` | In Growth, you rise fastest this chapter against a clear standard, when someone you respect tests what you know instead of leaving you to guess at your progress. |
+| `units.ENERGY order · chapter_domain.Growth.release` | In Growth, you learn at your own pace this chapter instead of chasing approval, and grow most in places where your work goes unmarked. |
+| `units.ENERGY order · chapter_domain.Health.grow` | In Health, you have more energy this chapter once your days run to a pattern, with regular meals and set hours instead of grazing. |
+| `units.ENERGY order · chapter_domain.Health.release` | In Health, you recover faster this chapter by resting instead of testing how much strain you take. |
+| `units.ENERGY order · chapter_domain.Love.grow` | In Love, you feel safest this chapter when you and a partner make firm plans and agree on how the house runs. |
+| `units.ENERGY order · chapter_domain.Love.release` | In Love, you stay close this chapter by saying no out loud and disagreeing in the open, instead of going along in silence. |
+| `units.ENERGY order · chapter_domain.Mind.grow` | In your thinking, you get further this chapter with a clear method than with loose ideas, given a plain goal and a date to meet it. |
+| `units.ENERGY order · chapter_domain.Mind.release` | In your thinking, you trust your own judgement over other people's expectations this chapter, and think most freely on an afternoon that belongs to you alone. |
+| `units.ENERGY order · chapter_domain.Social.grow` | With friends, you value people who turn up on time this chapter more than people who keep you amused, and groups with a purpose give you standing. |
+| `units.ENERGY order · chapter_domain.Social.release` | With friends, you prefer easy company to clubs with duties this chapter, and you recover from a demanding week among people who want no formality from you. |
+| `units.ENERGY order · chapter_domain.Wealth.grow` | In Wealth, you build this chapter from sums you count on, money that arrives on a fixed day rather than a gamble. |
+| `units.ENERGY order · chapter_domain.Wealth.release` | In Wealth, you breathe easier this chapter with fewer loans and contracts in your name and money you control rather than money tied to someone else's terms. |
+| `units.ENERGY order · chapter_manual.grow` | This chapter gives you a frame for your strength, one your chart welcomes. You work hardest and best inside clear roles and firm dates. |
+| `units.ENERGY order · chapter_manual.release` | This chapter presses on you from outside. You hold up best with something of your own it cannot reach, a friend, a slower pace or a quiet place. |
+| `units.ENERGY order · decade.grow.coming.a` | This decade you meet {el} as pressure you put to use, a hard deadline or a role with stakes. You think more clearly with the clock running. |
+| `units.ENERGY order · decade.grow.coming.b` | In this decade {el} gives you a reputation that arrives before you do, with people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience. |
+| `units.ENERGY order · decade.grow.early.a` | At school you met {el} in the rules and a teacher who expected a lot. You rose to it and liked being measured against a clear standard. |
+| `units.ENERGY order · decade.grow.early.b` | In these years {el} reached you through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it. |
+| `units.ENERGY order · decade.grow.late.coming.a` | This decade you settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you. |
+| `units.ENERGY order · decade.grow.late.coming.b` | Over this decade {el} comes to you through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel. |
+| `units.ENERGY order · decade.grow.late.lived.a` | In these years {el} gave you standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones. |
+| `units.ENERGY order · decade.grow.late.lived.b` | You took on {el} in these years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you. |
+| `units.ENERGY order · decade.grow.late.now` | This decade you find {el} in your place in the family and among friends, the Order your chart wants. People count on you to keep things fair and on time, which gives your days a frame. You take the duty seriously and find it asks something of you each week. |
+| `units.ENERGY order · decade.grow.lived.a` | In these years you lived with {el} through a role with a title, a place in an organisation that gave your days a shape. You kept your word to the people above you, and they noticed. |
+| `units.ENERGY order · decade.grow.lived.b` | You worked under {el} in these years, through reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight. |
+| `units.ENERGY order · decade.grow.now` | Your strength takes a shape this decade as you live with {el}, the Order your chart welcomes. You hold a clear role, and people rely on you to keep it. You take on more than you planned, and the weight steadies you. |
+| `units.ENERGY order · decade.release.coming.a` | This decade you face {el} as deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and meet the pressure fresher than those around you. |
+| `units.ENERGY order · decade.release.coming.b` | Your name goes on more things this decade as {el} turns a brighter spotlight on you, with people watching how you handle them. You get through by saying no to the jobs that belong to other people. |
+| `units.ENERGY order · decade.release.early.a` | In your school years you lived under {el}, with strict rules and grown-ups who were quick to correct you. You kept a corner of calm for yourself, a quiet place that was yours alone. |
+| `units.ENERGY order · decade.release.early.b` | {el} weighed on you at school in these years, through tests and comparisons. You had help from someone at home who let you go slowly, and learned that slow was not the same as wrong. |
+| `units.ENERGY order · decade.release.late.coming.a` | This decade you take on {el} as the role of keeping everyone else's plans in order. You meet it at your own pace and turn down whatever belongs to someone else. |
+| `units.ENERGY order · decade.release.late.coming.b` | {el} hands you a name to live up to this decade, with eyes on how you carry it. You set it down each evening with someone close who wants you and not your name. |
+| `units.ENERGY order · decade.release.late.lived.a` | In these years {el} came as duties to the people after you and a calendar others filled. You learned to say no without guilt and kept one day a week for yourself. |
+| `units.ENERGY order · decade.release.late.lived.b` | Family and neighbours pressed {el} on you in these years, each of them sure of what you owed. You found rest with a friend who wanted only your company. |
+| `units.ENERGY order · decade.release.late.now` | Duties land on you this decade because others expect you to take them, and they come with {el}, an Order that works against your chart. You fill the family calendar while other people set its pace. You get by on a walk most mornings and one friend who lets you be idle. |
+| `units.ENERGY order · decade.release.lived.a` | You answered to {el} from above in these years, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself. |
+| `units.ENERGY order · decade.release.lived.b` | You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and kept your own counsel. |
+| `units.ENERGY order · decade.release.now` | This decade you live with {el}, more Order than your chart can use, in deadlines and people who judge your work. You answer to pressure from several sides at once. You get through by keeping your own pace and evenings that belong to you. |
 | `units.ENERGY order · favours.decade.Career.grow` | Keeping a role\|starting a new one |
 | `units.ENERGY order · favours.decade.Career.release` | Work you set yourself\|orders from above |
 | `units.ENERGY order · favours.decade.Family.grow` | Your word at home\|winning a point |
@@ -436,70 +436,70 @@
 | `units.ENERGY order · favours.decade.Social.release` | Friends with no agenda\|contacts from work |
 | `units.ENERGY order · favours.decade.Wealth.grow` | Money on the same day each month\|money when it comes |
 | `units.ENERGY order · favours.decade.Wealth.release` | A budget you set\|bills set for you |
-| `units.ENERGY order · year.even` | {el} brings Order for a whole year, neither a prop nor a burden for your chart. Your duties keep their usual size, and those who count on you ask for what you can give. |
-| `units.ENERGY order · year.even.b` | {el} brings Order for a second year running, a steady frame for your chart. You keep the roles you held last year at the same size, with no new title to chase and none to defend. |
-| `units.ENERGY order · year.grow` | {el} brings Order for a whole year, structure your chart welcomes. You take on a role with clear edges, the kind where others know what to bring you. |
-| `units.ENERGY order · year.grow.b` | {el} brings Order for a second year running, and the frame holds. Last year's duties settle into habit, but you still give the newer parts of the role your full attention. |
-| `units.ENERGY order · year.heavy` | {el} brings Order for a whole year, more duty than your chart can use. Your time is claimed from above and from the side, while a quiet hour alone and someone close to talk to stay with you. |
-| `units.ENERGY order · year.heavy.b` | {el} brings Order for a second year running, and the weight does not lift. Demands roll over from last year into this one, but rest you guard on purpose is yours to take. |
-| `units.ENERGY order · year.need` | {el} brings Order for a whole year, a structure your chart runs short of. Your strength takes shape inside a clear role and fair rules, as people learn they can count on your word. |
-| `units.ENERGY order · year.need.b` | {el} brings Order for a second year running, a frame your chart wants. The role you took on last year settles into its proper size, with your name attached to work done well. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.day` | You draw a partner or a household closer this year, and the life you share takes on a firmer shape. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.hour` | You draw the people after you closer this year, and a younger relative or someone you train comes to count on you. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.month` | You bind yourself to a workplace or a team this year, by contract or by loyalty, and its plans start to include you. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.month.late` | You tie yourself more closely to the work you choose this year, and the people beside you come to rely on what you give. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.year` | You draw closer to an older relative this year, with time together that feels less like duty and more like friendship. |
-| `units.TEMPLATED tpl_almanac · land.year.bind.year.late` | You draw closer to the family you came from this year, with an old tie turning warm and easy to keep. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.day` | You change something at home this year, an address or the way the household runs, and the change asks for your patience while it beds in. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.hour` | Someone among the people after you changes course sharply this year, a move or a new direction, and staying close costs you effort. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.month` | You leave a role or a team you have outgrown this year, by your own choice or by theirs, with everything you learned there going with you. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.month.late` | Your work or the part you play in the world changes sharply this year, by choice or by circumstance, and the shift costs you a settled place. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.year` | Something shifts among your older relatives this year, a new address or a change of plans, and old arrangements ask you to bend. |
-| `units.TEMPLATED tpl_almanac · land.year.clash.year.late` | Something shifts in an old family tie this year, a new plan or a new place, and it asks you to give ground. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.day` | Your home draws people in this year, friends who become regulars or family who come to stay, and the household asks more of your time. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.hour` | You bring the people after you into one shared effort this year, as their energy and yours pull the same way. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.month` | You gather people and momentum around one idea at work this year, as others lend a hand to something you started. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.month.late` | Work you care about gathers people and momentum this year, as friends and younger hands bring their energy to what you have built. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.year` | Your older relatives gather around one family plan this year, with you at its centre. |
-| `units.TEMPLATED tpl_almanac · land.year.frame.year.late` | Your old family ties draw people together this year, as the wider family gathers around a plan you help to shape. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.day` | A small resentment grows at home this year without a word said, and the quiet costs you ease in the place you rest. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.hour` | Someone you have helped along pulls back without a word this year, and the silence costs you more than an open quarrel would. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.month` | Something at work sours quietly this year, a colleague or an arrangement, but you are the one left working around it. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.month.late` | A shared effort you value cools quietly this year, an arrangement or a friendship built around it, and no one says why. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.year` | A quiet coolness settles this year between you and an older relative, and each visit costs you an effort. |
-| `units.TEMPLATED tpl_almanac · land.year.harm.year.late` | A warmth you counted on in your wider family cools quietly this year, and reaching it costs you effort. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.day` | Home tests you this year with small frictions that grind on, and the patience they take comes out of your own reserve. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.hour` | Someone you train or a younger relative tests your standards this year, and holding them firm takes patience you have to find. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.month` | You come under closer scrutiny at work this year, with a rule applied to you more strictly than to others and every slip noticed. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.month.late` | Your work comes under a closer eye this year, from people who share it with you, and the friction grinds at your goodwill. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.year` | You meet closer watching from the older generation this year, with family expectations that grind on your patience. |
-| `units.TEMPLATED tpl_almanac · land.year.punish.year.late` | You come up against an old family expectation this year, a standard set long ago that grinds at your patience. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.day` | Home returns you to an old question this year, a habit or a plan set aside, and going over it costs you an evening or two. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.hour` | Something you left unfinished with the people after you comes round this year, and going back over it takes time you had set aside. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.month` | Work brings you back to an old project this year, a question you thought was done that now wants your hours. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.month.late` | Your work brings an old piece of unfinished business round this year, and finishing it takes hours you had meant for rest. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.year` | You go back over something from your first home this year, a grievance or a habit you thought was settled. |
-| `units.TEMPLATED tpl_almanac · land.year.repeat.year.late` | You return this year to a story from your first home, an old promise or a family habit that asks for a second look. |
-| `units.TEMPLATED tpl_chapters · ground.drains.grow` | Under it runs {g}, which draws the {e} off, and you keep a thinner share of the gift. |
-| `units.TEMPLATED tpl_chapters · ground.drains.grow.lived` | Under it ran {g}, which drew part of the {e} away, but you made good use of the share that stayed. |
-| `units.TEMPLATED tpl_chapters · ground.drains.release` | Under it runs {g}, drawing the {e} away, and the share you carry lightens as it drains. |
-| `units.TEMPLATED tpl_chapters · ground.drains.release.lived` | Under it ran {g}, which slowly drew the {e} away, and year by year you carried less of it. |
-| `units.TEMPLATED tpl_chapters · ground.feeds.grow` | Under it runs {g}, which feeds the {e} from below, and the supply you draw on keeps coming. |
-| `units.TEMPLATED tpl_chapters · ground.feeds.grow.lived` | Under it ran {g}, feeding the {e} through those years, and what you drew on never ran short. |
-| `units.TEMPLATED tpl_chapters · ground.feeds.release` | Under it runs {g}, which keeps feeding the {e}, and whatever you set down comes back. |
-| `units.TEMPLATED tpl_chapters · ground.feeds.release.lived` | Under it ran {g}, which kept feeding the {e}, but you learned to set it down as fast as it returned. |
-| `units.TEMPLATED tpl_chapters · ground.matches.grow` | Under it runs more {g}, the same energy at the root, and the gift reaches you whole. |
-| `units.TEMPLATED tpl_chapters · ground.matches.grow.lived` | Under it ran {g} too, doubling the gift, and you had all of it to use. |
-| `units.TEMPLATED tpl_chapters · ground.matches.release` | Under it runs {g} as well, the same pull at the root, and you find no softer layer beneath it. |
-| `units.TEMPLATED tpl_chapters · ground.matches.release.lived` | Under it ran {g} of the same kind, one pull from top to bottom, but you learned its shape by heart. |
-| `units.TEMPLATED tpl_chapters · ground.presses.grow` | Under it runs {g}, which the {e} spends force holding down, and what you receive comes a little lighter. |
-| `units.TEMPLATED tpl_chapters · ground.presses.grow.lived` | Under it ran {g}, held down by the {e}, and the gift you had came with work attached. |
-| `units.TEMPLATED tpl_chapters · ground.presses.release` | Under it runs {g}, kept down at a cost to the {e}, and what lands on you is lighter. |
-| `units.TEMPLATED tpl_chapters · ground.presses.release.lived` | Under it ran {g}, kept down by the {e} at the price of its force, and you met less of it. |
-| `units.TEMPLATED tpl_chapters · ground.resists.grow` | Under it runs {g}, which pushes back against the {e} at every step, and each share you get is worked for. |
-| `units.TEMPLATED tpl_chapters · ground.resists.grow.lived` | Under it ran {g}, pushing back on the {e} at every turn, but you worked for what it gave and kept it. |
-| `units.TEMPLATED tpl_chapters · ground.resists.release` | Under it runs {g}, checking the {e} as it goes, and what you meet from it loses some of its grip. |
-| `units.TEMPLATED tpl_chapters · ground.resists.release.lived` | Under it ran {g}, still pushing back at the {e}, and what you faced lost force while the two fought. |
+| `units.ENERGY order · year.even` | For a whole year you live with {el}, the energy of Order, neither a prop nor a burden for your chart. You keep your duties at their usual size, while those who count on you ask for what you have to give. |
+| `units.ENERGY order · year.even.b` | You keep {el}, the energy of Order, for a second year running as a steady frame for your chart. You hold last year's roles at the same size, with no new title to chase and none to defend. |
+| `units.ENERGY order · year.grow` | You spend a whole year with {el}, the energy of Order, a firm frame your chart welcomes. You take on a role with clear edges, where others know what to bring you. |
+| `units.ENERGY order · year.grow.b` | {el} gives you Order for a second year running, and the frame holds. Last year's duties settle into habit, but you still give the newer parts of the role your full attention. |
+| `units.ENERGY order · year.heavy` | For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close. |
+| `units.ENERGY order · year.heavy.b` | For a second year running you carry {el}, the energy of Order, and the weight does not lift. You meet demands rolled over from last year and guard a few unhurried hours each week on purpose. |
+| `units.ENERGY order · year.need` | You meet {el} for a whole year, the energy of Order and a frame your chart runs short of. You give your strength a shape inside a clear role and fair rules, as people learn to count on your word. |
+| `units.ENERGY order · year.need.b` | {el} stays with you for a second year running, the energy of Order that your chart wants. You watch last year's role settle into its proper size, with your name on work done well. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.day` | You draw a partner or the household closer this year, and the life you share at home takes a firmer shape. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.hour` | You draw the people after you closer this year, as a younger relative or someone you train starts to count on you. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.month` | You tie yourself to a workplace or a team this year, by contract or by loyalty, and its plans start to include you. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.month.late` | You commit more deeply this year to the work you choose, while the people beside you come to rely on what you give. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.year` | You draw closer this year to an older relative, as the time you spend together turns from duty into friendship. |
+| `units.TEMPLATED tpl_almanac · land.year.bind.year.late` | You find an old tie with the family you came from growing warm this year, and it takes little effort to keep. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.day` | You change something at home this year, an address or the way the household runs, and give the change patience while it settles. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.hour` | You watch someone among the people after you change course sharply this year, a move or a new direction, and staying close takes effort. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.month` | You leave a role or a team you have outgrown this year, by your choice or by theirs, and take everything you learned there with you. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.month.late` | You meet a sharp change in your work or the part you play in the world this year, and let a settled place go one step at a time. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.year` | You bend old arrangements this year as plans or an address change among your older relatives, one conversation at a time. |
+| `units.TEMPLATED tpl_almanac · land.year.clash.year.late` | You meet a shift in an old tie to the family you grew up in this year, a new plan or a new place, and give ground slowly. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.day` | You open your home to more people this year, friends who become regulars or family who come to stay, and the household takes more of your time. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.hour` | You bring the people after you into one shared effort this year, with their energy and yours pulling the same way. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.month` | You start something at work this year that gathers people and momentum, with others lending a hand to the idea. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.month.late` | You see friends and younger hands gather this year around work you care about, bringing their energy to what you have built. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.year` | You stand at the centre this year as your older relatives gather around one family plan. |
+| `units.TEMPLATED tpl_almanac · land.year.frame.year.late` | You help shape a plan this year that draws your wider family together, with old ties gathering around it. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.day` | You notice a small resentment growing at home this year, unspoken, and give the place you rest more care. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.hour` | You meet a silence this year from someone you have helped along, harder than an open quarrel, and give it time rather than chasing it. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.month` | You find something at work souring quietly this year, a colleague or an arrangement, and work around it in your own time. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.month.late` | You notice a shared effort you value cooling quietly this year, with no one saying why, and keep doing your own part with care. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.year` | You sense a quiet coolness between you and an older relative this year, and keep each visit short and kind. |
+| `units.TEMPLATED tpl_almanac · land.year.harm.year.late` | You find a warmth you counted on in the family you were born into cooling this year, and reach for it with small gestures. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.day` | You face small frictions at home this year that grind on, and keep some patience in reserve with time that is yours. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.hour` | You have your standards tested this year by someone you train or a younger relative, and hold them firm one calm talk at a time. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.month` | You come under closer scrutiny at work this year, every slip noticed and a rule applied more strictly to you, and take it one task at a time. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.month.late` | You find your work under a closer eye this year from the people who share it, and protect your goodwill with a slower pace. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.year` | You meet closer watching from the older generation this year, with family expectations grinding at you, and keep your patience through time apart. |
+| `units.TEMPLATED tpl_almanac · land.year.punish.year.late` | You come up against an old standard this year, set long ago in your first home, and give it a calm answer. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.day` | You come back to an old question at home this year, a habit or a plan set aside, and give it an evening or two. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.hour` | You pick up something left unfinished with the people after you this year, and go over it a piece at a time. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.month` | You find an old project back on your desk this year, a question you thought was done, and give it the hours it wants. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.month.late` | You see an old piece of unfinished business come round in your work this year, and finish it in short spells that leave your rest alone. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.year` | You go back over something from your first home this year, a grievance or a habit you thought was settled, one memory at a time. |
+| `units.TEMPLATED tpl_almanac · land.year.repeat.year.late` | You return this year to a story from your family's past, an old promise or a family habit, and give it a second look. |
+| `units.TEMPLATED tpl_chapters · ground.drains.grow` | You get a little less of the {e} than it brings, because the {g} underneath draws some of it off. |
+| `units.TEMPLATED tpl_chapters · ground.drains.grow.lived` | You made good use of the {e} that stayed with you, though the {g} underneath drew part of it off. |
+| `units.TEMPLATED tpl_chapters · ground.drains.release` | You carry a lighter share of the {e} as time goes on, since the {g} underneath draws it off. |
+| `units.TEMPLATED tpl_chapters · ground.drains.release.lived` | Year by year you carried less of the {e}, as the {g} underneath slowly drew it off. |
+| `units.TEMPLATED tpl_chapters · ground.feeds.grow` | You keep drawing on the {e} without running short, because the {g} beneath it feeds it steadily. |
+| `units.TEMPLATED tpl_chapters · ground.feeds.grow.lived` | You had a supply of the {e} that held through those years, because the {g} underneath kept feeding it. |
+| `units.TEMPLATED tpl_chapters · ground.feeds.release` | You put the {e} down and it comes back, because the {g} underneath keeps feeding it. |
+| `units.TEMPLATED tpl_chapters · ground.feeds.release.lived` | You learned to set the {e} down as fast as it returned, while the {g} beneath went on feeding it. |
+| `units.TEMPLATED tpl_chapters · ground.matches.grow` | You get the whole of the {e}, since the {g} underneath is the same energy all the way to the root. |
+| `units.TEMPLATED tpl_chapters · ground.matches.grow.lived` | You had all of the gift to use, because the {g} below matched the {e} and doubled it. |
+| `units.TEMPLATED tpl_chapters · ground.matches.release` | You find no softer layer beneath the {e}, because the {g} under it pulls the same way at the root. |
+| `units.TEMPLATED tpl_chapters · ground.matches.release.lived` | You learned the shape of the {e} by heart, since the {g} below it pulled one way from top to bottom. |
+| `units.TEMPLATED tpl_chapters · ground.presses.grow` | You receive the {e} a little lighter, because it spends some of its force holding down the {g} underneath. |
+| `units.TEMPLATED tpl_chapters · ground.presses.grow.lived` | You had the {e} with work attached, because it spent its strength holding down the {g} below. |
+| `units.TEMPLATED tpl_chapters · ground.presses.release` | You meet a lighter {e}, because keeping the {g} underneath held down costs it some of its force. |
+| `units.TEMPLATED tpl_chapters · ground.presses.release.lived` | You met less of the {e} in those years, since it paid in force to hold down the {g} beneath it. |
+| `units.TEMPLATED tpl_chapters · ground.resists.grow` | You work for each share of the {e} you get, because the {g} underneath pushes back against it at every step. |
+| `units.TEMPLATED tpl_chapters · ground.resists.grow.lived` | You worked for what the {e} gave and kept it, though the {g} below pushed back at every turn. |
+| `units.TEMPLATED tpl_chapters · ground.resists.release` | You meet the {e} with some of its grip gone, because the {g} underneath pushes back against it as it goes. |
+| `units.TEMPLATED tpl_chapters · ground.resists.release.lived` | You faced less force from the {e} while the two fought, with the {g} beneath still pushing back. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -2655,3 +2655,2093 @@
 | `retired[429].replaced_by` | polish out-n3.json |
 | `retired[429].why` | owner 2026-11-29: LC-N3 A, welcome words in the grow lines that claimed a lack |
 | `retired[429].date` | 2026-11-29 |
+| `retired[430].key` | ENERGY action · chapter.day.grow.coming |
+| `retired[430].text` | Your Home Chapter carries {el}, the energy of Action, and your chart is glad of it. From your mid-thirties a partner and a household widen your reach, with more coming in and more to look after. You take on the house as a shared project, and the effort shows in every corner of it. |
+| `retired[430].replaced_by` | polish out-action.json |
+| `retired[430].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[430].date` | 2026-11-29 |
+| `retired[431].key` | ENERGY action · chapter.day.grow.lived |
+| `retired[431].text` | Your Home Chapter carried {el}, the energy of Action, and your chart made use of all of it. From your mid-thirties to your late forties the household was a working concern, a partner and you building something with real weight. You left that chapter with a home that stood firmly on its own. |
+| `retired[431].replaced_by` | polish out-action.json |
+| `retired[431].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[431].date` | 2026-11-29 |
+| `retired[432].key` | ENERGY action · chapter.day.grow.now |
+| `retired[432].text` | Your Home Chapter carries {el}, the energy of Action, and your chart takes it in gladly. Since your mid-thirties the household has become a place of making things work, with a partner beside you and more to manage each year. You see each plan through, and the home grows solid around you. |
+| `retired[432].replaced_by` | polish out-action.json |
+| `retired[432].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[432].date` | 2026-11-29 |
+| `retired[433].key` | ENERGY action · chapter.day.release.coming |
+| `retired[433].text` | Your Home Chapter carries {el}, the energy of Action, an energy your chart does better without. From your mid-thirties the household asks for steady effort, with bills to meet and plans to fund beside your own. You share the jobs with someone close and get your evenings back. |
+| `retired[433].replaced_by` | polish out-action.json |
+| `retired[433].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[433].date` | 2026-11-29 |
+| `retired[434].key` | ENERGY action · chapter.day.release.lived |
+| `retired[434].text` | Your Home Chapter carried {el}, the energy of Action, and your chart was working against it. From your mid-thirties to your late forties the household kept you running, with costs to cover and plans that pulled in different directions. With a partner's steadiness to lean on, you learned to measure a week by what you finished. |
+| `retired[434].replaced_by` | polish out-action.json |
+| `retired[434].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[434].date` | 2026-11-29 |
+| `retired[435].key` | ENERGY action · chapter.day.release.now |
+| `retired[435].text` | Your Home Chapter carries {el}, the energy of Action, and your chart pulls the other way. Since your mid-thirties, home has run on errands and accounts, with every week asking you to fetch and fix and pay. Each job you let wait gives you back an evening, and the house runs no worse for it. |
+| `retired[435].replaced_by` | polish out-action.json |
+| `retired[435].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[435].date` | 2026-11-29 |
+| `retired[436].key` | ENERGY action · chapter.hour.grow.coming |
+| `retired[436].text` | Your Late Chapter carries {el}, the energy of Action, and your chart still wants it. From your late forties new chances keep coming within reach, and the people after you bring many of them. You pick the few that matter and make them pay off. |
+| `retired[436].replaced_by` | polish out-action.json |
+| `retired[436].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[436].date` | 2026-11-29 |
+| `retired[437].key` | ENERGY action · chapter.hour.grow.now |
+| `retired[437].text` | Your Late Chapter carries {el}, the energy of Action, and your chart is still eager for it. Since your late forties what you built has kept paying out, with fresh plans brought in by the people after you. You stay busy by choice, which is a different thing from being kept busy. |
+| `retired[437].replaced_by` | polish out-action.json |
+| `retired[437].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[437].date` | 2026-11-29 |
+| `retired[438].key` | ENERGY action · chapter.hour.release.coming |
+| `retired[438].text` | Your Late Chapter carries {el}, the energy of Action, in a chart that works against it. From your late forties what you have built asks to be tended, along with requests and ventures the people after you set going. You take it task by task, and the rest keeps until tomorrow. |
+| `retired[438].replaced_by` | polish out-action.json |
+| `retired[438].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[438].date` | 2026-11-29 |
+| `retired[439].key` | ENERGY action · chapter.hour.release.now |
+| `retired[439].text` | Your Late Chapter carries {el}, the energy of Action, though your chart leans away from it. Since your late forties there has been a steady pull to manage, to keep accounts and settle what the people after you ask for. You keep a walk before the day's requests begin, and that quiet hour holds the rest together. |
+| `retired[439].replaced_by` | polish out-action.json |
+| `retired[439].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[439].date` | 2026-11-29 |
+| `retired[440].key` | ENERGY action · chapter.month.grow.lived |
+| `retired[440].text` | Your Rising Chapter carried {el}, the energy of Action, and your chart welcomed every bit of it. From your late teens to your mid-thirties there was always something within reach, a chance to earn or a door that opened when you pushed. You came out of those years sure of your own hands. |
+| `retired[440].replaced_by` | polish out-action.json |
+| `retired[440].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[440].date` | 2026-11-29 |
+| `retired[441].key` | ENERGY action · chapter.month.grow.now |
+| `retired[441].text` | Your Rising Chapter carries {el}, the energy of Action, and your chart puts it to good use. Since your late teens, work and study have kept handing you things to take hold of, a first wage or a venture that pays its way. You reach a little further each year, and the misses teach as much as the catches. |
+| `retired[441].replaced_by` | polish out-action.json |
+| `retired[441].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[441].date` | 2026-11-29 |
+| `retired[442].key` | ENERGY action · chapter.month.release.lived |
+| `retired[442].text` | Your Rising Chapter carried {el}, the energy of Action, and your chart wanted less of it. Between your late teens and your mid-thirties work came with too many openings at once, each one asking for a piece of you. A friend with a level head steadied you, and from them you learned which chances to let pass. |
+| `retired[442].replaced_by` | polish out-action.json |
+| `retired[442].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[442].date` | 2026-11-29 |
+| `retired[443].key` | ENERGY action · chapter.month.release.now |
+| `retired[443].text` | Your Rising Chapter carries {el}, the energy of Action, more than your chart can use. Since your late teens there has been more to chase than you could catch, offers and side ventures and people who want a share. You get through by finishing what you started before saying yes to the next thing. |
+| `retired[443].replaced_by` | polish out-action.json |
+| `retired[443].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[443].date` | 2026-11-29 |
+| `retired[444].key` | ENERGY action · chapter.year.grow.lived |
+| `retired[444].text` | Your Early Chapter carried {el}, the energy of Action, and your chart took to it at once. The home you grew up in gave you things to do and things to reach for. You learned young that effort gets you what you want. |
+| `retired[444].replaced_by` | polish out-action.json |
+| `retired[444].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[444].date` | 2026-11-29 |
+| `retired[445].key` | ENERGY action · chapter.year.release.lived |
+| `retired[445].text` | Your Early Chapter carried {el}, the energy of Action, into a chart that did better without it. Your first home was busy with getting and keeping, and the grown-ups around you counted every effort. You grew up restless, and an older relative's patience taught you to slow your reach. |
+| `retired[445].replaced_by` | polish out-action.json |
+| `retired[445].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[445].date` | 2026-11-29 |
+| `retired[446].key` | ENERGY action · chapter_domain.Career.grow |
+| `retired[446].text` | In Career, this chapter favours work that pays as it goes over work that pays at the end, and you keep more than one thing running at once. |
+| `retired[446].replaced_by` | polish out-action.json |
+| `retired[446].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[446].date` | 2026-11-29 |
+| `retired[447].key` | ENERGY action · chapter_domain.Career.release |
+| `retired[447].text` | In Career, this chapter favours one role done well over several begun, and the depth you build earns more than reach. |
+| `retired[447].replaced_by` | polish out-action.json |
+| `retired[447].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[447].date` | 2026-11-29 |
+| `retired[448].key` | ENERGY action · chapter_domain.Family.grow |
+| `retired[448].text` | At home, this chapter favours shared plans over private ones, and you run the household as a joint venture. |
+| `retired[448].replaced_by` | polish out-action.json |
+| `retired[448].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[448].date` | 2026-11-29 |
+| `retired[449].key` | ENERGY action · chapter_domain.Family.release |
+| `retired[449].text` | At home, this chapter favours plain help over money, and what you give by showing up counts for more than what you pay. |
+| `retired[449].replaced_by` | polish out-action.json |
+| `retired[449].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[449].date` | 2026-11-29 |
+| `retired[450].key` | ENERGY action · chapter_domain.Growth.grow |
+| `retired[450].text` | In Growth, this chapter favours learning by doing over learning from a book, and what you pick up comes from tasks set just beyond your reach. |
+| `retired[450].replaced_by` | polish out-action.json |
+| `retired[450].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[450].date` | 2026-11-29 |
+| `retired[451].key` | ENERGY action · chapter_domain.Growth.release |
+| `retired[451].text` | In Growth, this chapter favours one thing done slowly and well over a fresh start each season, but you grow by staying with what you already have. |
+| `retired[451].replaced_by` | polish out-action.json |
+| `retired[451].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[451].date` | 2026-11-29 |
+| `retired[452].key` | ENERGY action · chapter_domain.Health.grow |
+| `retired[452].text` | In Health, this chapter favours moving through the day over saving yourself for later, but you have the most energy when your hands are busy with something real. |
+| `retired[452].replaced_by` | polish out-action.json |
+| `retired[452].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[452].date` | 2026-11-29 |
+| `retired[453].key` | ENERGY action · chapter_domain.Health.release |
+| `retired[453].text` | In Health, this chapter favours a slower pace over one more errand, but you find your appetite once the list stops growing. |
+| `retired[453].replaced_by` | polish out-action.json |
+| `retired[453].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[453].date` | 2026-11-29 |
+| `retired[454].key` | ENERGY action · chapter_domain.Love.grow |
+| `retired[454].text` | In Love, this chapter favours practical care over fine words, but you show love best through the things you fix and pay for. |
+| `retired[454].replaced_by` | polish out-action.json |
+| `retired[454].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[454].date` | 2026-11-29 |
+| `retired[455].key` | ENERGY action · chapter_domain.Love.release |
+| `retired[455].text` | In Love, this chapter favours evenings together over plans for more, and you find a partner values your time above anything you bring home. |
+| `retired[455].replaced_by` | polish out-action.json |
+| `retired[455].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[455].date` | 2026-11-29 |
+| `retired[456].key` | ENERGY action · chapter_domain.Mind.grow |
+| `retired[456].text` | In your thinking, this chapter favours a problem you can solve today over a question with no end, and the ideas you trust are the ones you can test within a week. |
+| `retired[456].replaced_by` | polish out-action.json |
+| `retired[456].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[456].date` | 2026-11-29 |
+| `retired[457].key` | ENERGY action · chapter_domain.Mind.release |
+| `retired[457].text` | In your thinking, this chapter favours an unplanned afternoon over a longer list, and what you see most clearly arrives when nothing is asked of you. |
+| `retired[457].replaced_by` | polish out-action.json |
+| `retired[457].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[457].date` | 2026-11-29 |
+| `retired[458].key` | ENERGY action · chapter_domain.Social.grow |
+| `retired[458].text` | With friends, this chapter favours saying yes to the invitation over staying in, and the people you meet in passing open doors you could not reach alone. |
+| `retired[458].replaced_by` | polish out-action.json |
+| `retired[458].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[458].date` | 2026-11-29 |
+| `retired[459].key` | ENERGY action · chapter_domain.Social.release |
+| `retired[459].text` | With friends, this chapter favours a few close people over a wide circle, and you keep the ones who ask nothing of your money. |
+| `retired[459].replaced_by` | polish out-action.json |
+| `retired[459].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[459].date` | 2026-11-29 |
+| `retired[460].key` | ENERGY action · chapter_domain.Wealth.grow |
+| `retired[460].text` | In Wealth, this chapter favours putting money to work over letting it sit, and what you plant pays back more than what you save. |
+| `retired[460].replaced_by` | polish out-action.json |
+| `retired[460].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[460].date` | 2026-11-29 |
+| `retired[461].key` | ENERGY action · chapter_domain.Wealth.release |
+| `retired[461].text` | In Wealth, this chapter favours a clear budget over a bigger income, but you rest easier once every bill has a name and a date. |
+| `retired[461].replaced_by` | polish out-action.json |
+| `retired[461].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[461].date` | 2026-11-29 |
+| `retired[462].key` | ENERGY action · chapter_manual.grow |
+| `retired[462].text` | This chapter rewards reaching. You gain most from the offers you take up and put to use straight away. |
+| `retired[462].replaced_by` | polish out-action.json |
+| `retired[462].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[462].date` | 2026-11-29 |
+| `retired[463].key` | ENERGY action · chapter_manual.release |
+| `retired[463].text` | This chapter spreads you thin. You hold your ground when your own strength comes first and the chase comes second. |
+| `retired[463].replaced_by` | polish out-action.json |
+| `retired[463].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[463].date` | 2026-11-29 |
+| `retired[464].key` | ENERGY action · decade.grow.coming.a |
+| `retired[464].text` | This decade brings {el} and steady returns on the care you have put in. You build the kind of security that lets you stop counting. |
+| `retired[464].replaced_by` | polish out-action.json |
+| `retired[464].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[464].date` | 2026-11-29 |
+| `retired[465].key` | ENERGY action · decade.grow.coming.b |
+| `retired[465].text` | This decade brings {el} through chances that open sideways, a neighbour's idea or a skill someone wants to pay for. You find money and company in places you had never thought to look. |
+| `retired[465].replaced_by` | polish out-action.json |
+| `retired[465].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[465].date` | 2026-11-29 |
+| `retired[466].key` | ENERGY action · decade.grow.early.a |
+| `retired[466].text` | These years brought {el}, with chores and errands that earned you a coin or two. You learned that effort paid, and the feeling stayed with you. |
+| `retired[466].replaced_by` | polish out-action.json |
+| `retired[466].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[466].date` | 2026-11-29 |
+| `retired[467].key` | ENERGY action · decade.grow.early.b |
+| `retired[467].text` | These years brought {el} through trips, outings and things to explore beyond the front door. You came home with pockets full of finds and plans for the next outing. |
+| `retired[467].replaced_by` | polish out-action.json |
+| `retired[467].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[467].date` | 2026-11-29 |
+| `retired[468].key` | ENERGY action · decade.grow.late.coming.a |
+| `retired[468].text` | This decade brings {el} as what you built starting to pay you back. You spend with a clear head and still have enough left to be generous. |
+| `retired[468].replaced_by` | polish out-action.json |
+| `retired[468].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[468].date` | 2026-11-29 |
+| `retired[469].key` | ENERGY action · decade.grow.late.coming.b |
+| `retired[469].text` | This decade brings {el} through practical chances, a move, a sale or a plan with friends that takes shape. You say yes to the ones you can hold in both hands. |
+| `retired[469].replaced_by` | polish out-action.json |
+| `retired[469].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[469].date` | 2026-11-29 |
+| `retired[470].key` | ENERGY action · decade.grow.late.lived.a |
+| `retired[470].text` | These years brought {el} as practical plans that came good, a house put in order and savings that held. You took hold of what you had built and made it work for you. |
+| `retired[470].replaced_by` | polish out-action.json |
+| `retired[470].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[470].date` | 2026-11-29 |
+| `retired[471].key` | ENERGY action · decade.grow.late.lived.b |
+| `retired[471].text` | These years brought {el} through projects you could finish with your own hands, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly. |
+| `retired[471].replaced_by` | polish out-action.json |
+| `retired[471].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[471].date` | 2026-11-29 |
+| `retired[472].key` | ENERGY action · decade.grow.late.now |
+| `retired[472].text` | This decade brings {el} and the Action your chart wants, with plans for the house that come together and money that goes where you send it. What you built keeps its value. You take on the projects you choose and see each one through. |
+| `retired[472].replaced_by` | polish out-action.json |
+| `retired[472].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[472].date` | 2026-11-29 |
+| `retired[473].key` | ENERGY action · decade.grow.lived.a |
+| `retired[473].text` | These years brought {el} and a job that paid for effort. You learned to handle money, and it stayed handled. |
+| `retired[473].replaced_by` | polish out-action.json |
+| `retired[473].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[473].date` | 2026-11-29 |
+| `retired[474].key` | ENERGY action · decade.grow.lived.b |
+| `retired[474].text` | These years brought {el} as a stretch of ventures and practical wins. You took hold of chances others passed over, and several of them paid. |
+| `retired[474].replaced_by` | polish out-action.json |
+| `retired[474].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[474].date` | 2026-11-29 |
+| `retired[475].key` | ENERGY action · decade.grow.now |
+| `retired[475].text` | This decade brings {el}, the Action your chart welcomes, with work that pays and chances you can take hold of. Money comes in at a steady pace and practical life gets easier. Each year your reach goes a little further, and most of what you gain stays yours. |
+| `retired[475].replaced_by` | polish out-action.json |
+| `retired[475].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[475].date` | 2026-11-29 |
+| `retired[476].key` | ENERGY action · decade.release.coming.a |
+| `retired[476].text` | This decade brings {el} as demands that pull you in several directions at once. You keep your footing by taking one task at a time and finishing it. |
+| `retired[476].replaced_by` | polish out-action.json |
+| `retired[476].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[476].date` | 2026-11-29 |
+| `retired[477].key` | ENERGY action · decade.release.coming.b |
+| `retired[477].text` | This decade brings {el} with more to earn and more to spend, and every gain costs an hour. Choosing a slower pace carries you, and you turn down offers that cost more than they give. |
+| `retired[477].replaced_by` | polish out-action.json |
+| `retired[477].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[477].date` | 2026-11-29 |
+| `retired[478].key` | ENERGY action · decade.release.early.a |
+| `retired[478].text` | These years brought {el} as clubs, plans and errands that pulled you different ways at once. With a close friend beside you, you learned to choose one thing at a time. |
+| `retired[478].replaced_by` | polish out-action.json |
+| `retired[478].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[478].date` | 2026-11-29 |
+| `retired[479].key` | ENERGY action · decade.release.early.b |
+| `retired[479].text` | These years brought {el} into a busy home where the grown-ups were always working and counting. You found ease with a cousin or a close friend, though you grew capable sooner than a child needs to. |
+| `retired[479].replaced_by` | polish out-action.json |
+| `retired[479].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[479].date` | 2026-11-29 |
+| `retired[480].key` | ENERGY action · decade.release.late.coming.a |
+| `retired[480].text` | This decade brings {el} as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want. |
+| `retired[480].replaced_by` | polish out-action.json |
+| `retired[480].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[480].date` | 2026-11-29 |
+| `retired[481].key` | ENERGY action · decade.release.late.coming.b |
+| `retired[481].text` | This decade brings {el} as a busy house, with things to fix, move and pay for at once. You set your own pace with them, and nothing in the house suffers for it. |
+| `retired[481].replaced_by` | polish out-action.json |
+| `retired[481].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[481].date` | 2026-11-29 |
+| `retired[482].key` | ENERGY action · decade.release.late.lived.a |
+| `retired[482].text` | These years brought {el} in the shape of repairs, errands and accounts that never seemed to shorten. You got through it by doing one job each morning and leaving the rest for the next day. |
+| `retired[482].replaced_by` | polish out-action.json |
+| `retired[482].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[482].date` | 2026-11-29 |
+| `retired[483].key` | ENERGY action · decade.release.late.lived.b |
+| `retired[483].text` | These years brought {el} through money matters that wanted your attention, a house to keep up and costs that crept upward. You shared the paperwork with someone close and kept your evenings free. |
+| `retired[483].replaced_by` | polish out-action.json |
+| `retired[483].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[483].date` | 2026-11-29 |
+| `retired[484].key` | ENERGY action · decade.release.late.now |
+| `retired[484].text` | This decade brings {el}, an Action that works against your chart, with a house to manage and money the people after you lean on. Each week brings another bill, another repair or another request. You get through it with help from someone close and a slower pace that lets some things wait. |
+| `retired[484].replaced_by` | polish out-action.json |
+| `retired[484].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[484].date` | 2026-11-29 |
+| `retired[485].key` | ENERGY action · decade.release.lived.a |
+| `retired[485].text` | These years brought {el} as bills, offers and chances that all wanted a piece of your time. You got through by saying no, and by dropping whatever did not matter. |
+| `retired[485].replaced_by` | polish out-action.json |
+| `retired[485].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[485].date` | 2026-11-29 |
+| `retired[486].key` | ENERGY action · decade.release.lived.b |
+| `retired[486].text` | These years brought {el} and the weight of practical life, a home to run and costs that kept climbing. What held you up was a friend who pitched in without being asked. |
+| `retired[486].replaced_by` | polish out-action.json |
+| `retired[486].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[486].date` | 2026-11-29 |
+| `retired[487].key` | ENERGY action · decade.release.now |
+| `retired[487].text` | This decade brings {el}, more Action than your chart can use, with money to manage and a household that leans on it. Each gain asks more work of you than it asks of others. Someone close who splits the chores carries you, and you keep a clear count of what your life costs to run. |
+| `retired[487].replaced_by` | polish out-action.json |
+| `retired[487].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[487].date` | 2026-11-29 |
+| `retired[488].key` | ENERGY action · year.even |
+| `retired[488].text` | {el} brings Action for a whole year, an even weight on your chart's practical side. You earn and spend at your usual rate, with no big leap to chase and no gap to fill. |
+| `retired[488].replaced_by` | polish out-action.json |
+| `retired[488].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[488].date` | 2026-11-29 |
+| `retired[489].key` | ENERGY action · year.even.b |
+| `retired[489].text` | {el} brings Action for a second year running, and your practical life keeps level. What you earn, fix and arrange runs as it did last year, without a rush or a shortfall. |
+| `retired[489].replaced_by` | polish out-action.json |
+| `retired[489].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[489].date` | 2026-11-29 |
+| `retired[490].key` | ENERGY action · year.grow |
+| `retired[490].text` | {el} brings Action for a whole year, reach your chart welcomes. Your effort pays back promptly, as practical plans move at the speed you set. |
+| `retired[490].replaced_by` | polish out-action.json |
+| `retired[490].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[490].date` | 2026-11-29 |
+| `retired[491].key` | ENERGY action · year.grow.b |
+| `retired[491].text` | {el} brings Action for a second year running, and the reach holds. A plan you started last year pays its way, which gives you the footing to widen it with care. |
+| `retired[491].replaced_by` | polish out-action.json |
+| `retired[491].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[491].date` | 2026-11-29 |
+| `retired[492].key` | ENERGY action · year.heavy |
+| `retired[492].text` | {el} brings Action for a whole year, more chasing than your chart can use. There are more tasks than hours to give them, but you have a short list and the right to say no. |
+| `retired[492].replaced_by` | polish out-action.json |
+| `retired[492].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[492].date` | 2026-11-29 |
+| `retired[493].key` | ENERGY action · year.heavy.b |
+| `retired[493].text` | {el} brings Action for a second year running, an effort that works against your chart. You carry last year's list into this one, with the freedom to drop what does not matter. |
+| `retired[493].replaced_by` | polish out-action.json |
+| `retired[493].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[493].date` | 2026-11-29 |
+| `retired[494].key` | ENERGY action · year.need |
+| `retired[494].text` | {el} brings Action for a whole year, a reach your chart runs short of. Each effort you make comes back as something you can hold, an offer, a payment or a plan that moves. |
+| `retired[494].replaced_by` | polish out-action.json |
+| `retired[494].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[494].date` | 2026-11-29 |
+| `retired[495].key` | ENERGY action · year.need.b |
+| `retired[495].text` | {el} brings Action for a second year running, a reach your chart wants. What you opened last year turns into steady gains, with more of each one staying in your hands. |
+| `retired[495].replaced_by` | polish out-action.json |
+| `retired[495].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[495].date` | 2026-11-29 |
+| `retired[496].key` | ENERGY action · chapter.year.grow.now |
+| `retired[496].text` | Your Early Chapter carries {el}, the energy of Action, and your chart takes to it gladly. Since your first years you have wanted to do things rather than watch them, building, fixing and saving up for what you want. You learn by trying, and each thing you finish shows you what your hands can do. |
+| `retired[496].replaced_by` | polish out-action.json |
+| `retired[496].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[496].date` | 2026-11-29 |
+| `retired[497].key` | ENERGY action · chapter.year.release.now |
+| `retired[497].text` | Your Early Chapter carries {el}, the energy of Action, and your chart does better without it. Since your first years there has always been something more to want, with a new thing to chase each week. You slow down when an older relative sits with you until one plan is finished. |
+| `retired[497].replaced_by` | polish out-action.json |
+| `retired[497].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[497].date` | 2026-11-29 |
+| `retired[498].key` | ENERGY action · chapter.month.grow.coming |
+| `retired[498].text` | Your Rising Chapter carries {el}, the energy of Action, and your chart is ready to use it. From your late teens there is work within reach and money you earn yourself, while the first things you try pay their way. You find out early that a plan only counts once you start it. |
+| `retired[498].replaced_by` | polish out-action.json |
+| `retired[498].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[498].date` | 2026-11-29 |
+| `retired[499].key` | ENERGY action · chapter.month.release.coming |
+| `retired[499].text` | Your Rising Chapter carries {el}, the energy of Action, and your chart works against it. From your late teens there are offers on every side, and each wants your time and a share of what you earn. You do best saying no more often than yes, and finishing one thing before the next. |
+| `retired[499].replaced_by` | polish out-action.json |
+| `retired[499].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[499].date` | 2026-11-29 |
+| `retired[500].key` | ENERGY body · chapter.day.grow.coming |
+| `retired[500].text` | Your Home Chapter carries {el}, your own energy, after years in which your chart went without it. From your mid-thirties, a partner stands with you on level ground and the household gives your strength a base. You meet the years of home on firmer feet, and the floor under you is your own. |
+| `retired[500].replaced_by` | polish out-body.json |
+| `retired[500].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[500].date` | 2026-11-29 |
+| `retired[501].key` | ENERGY body · chapter.day.grow.lived |
+| `retired[501].text` | Your Home Chapter carried {el}, your own energy, and your chart was the better for it. From your mid-thirties to your late forties a partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice. |
+| `retired[501].replaced_by` | polish out-body.json |
+| `retired[501].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[501].date` | 2026-11-29 |
+| `retired[502].key` | ENERGY body · chapter.day.grow.now |
+| `retired[502].text` | Your Home Chapter carries {el}, your own energy, and your chart takes it in gladly. Since your mid-thirties, a partner has backed you as a true equal and home has become the place your strength gathers. You walk out of your own door each morning surer of where you stand. |
+| `retired[502].replaced_by` | polish out-body.json |
+| `retired[502].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[502].date` | 2026-11-29 |
+| `retired[503].key` | ENERGY body · chapter.day.release.coming |
+| `retired[503].text` | Your Home Chapter carries {el}, your own energy, though your chart is already flush with it. From your mid-thirties two strong wills share one household, and a partner who feels like an equal is also a rival. With an evening to yourself each week to cool off, you get further at home by giving way first. |
+| `retired[503].replaced_by` | polish out-body.json |
+| `retired[503].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[503].date` | 2026-11-29 |
+| `retired[504].key` | ENERGY body · chapter.day.release.lived |
+| `retired[504].text` | Your Home Chapter carried {el}, your own energy, to a chart that held too much of it. Between your mid-thirties and late forties home was a place of strong wills and long standoffs, and you rarely backed down first. You got through on an hour's walk before each row set hard, and on cooling off before you spoke. |
+| `retired[504].replaced_by` | polish out-body.json |
+| `retired[504].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[504].date` | 2026-11-29 |
+| `retired[505].key` | ENERGY body · chapter.day.release.now |
+| `retired[505].text` | Your Home Chapter carries {el}, your own energy, in a chart that is already crowded with it. Since your mid-thirties, the household has felt like a contest of wills, and you rarely give way first. Time apart for your own interests cools it down, and you are learning that yielding at home costs you little. |
+| `retired[505].replaced_by` | polish out-body.json |
+| `retired[505].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[505].date` | 2026-11-29 |
+| `retired[506].key` | ENERGY body · chapter.hour.grow.coming |
+| `retired[506].text` | Your Late Chapter carries {el}, your own energy, and your chart takes to it gladly. From your late forties the people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with every year of it. |
+| `retired[506].replaced_by` | polish out-body.json |
+| `retired[506].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[506].date` | 2026-11-29 |
+| `retired[507].key` | ENERGY body · chapter.hour.grow.now |
+| `retired[507].text` | Your Late Chapter carries {el}, your own energy, and your chart makes good use of it. Since your late forties, the people after you have stood behind you and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide. |
+| `retired[507].replaced_by` | polish out-body.json |
+| `retired[507].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[507].date` | 2026-11-29 |
+| `retired[508].key` | ENERGY body · chapter.hour.release.coming |
+| `retired[508].text` | Your Late Chapter carries {el}, your own energy, on top of a chart already heavy with it. From your late forties you hold tight to what you have built, and the people after you want a hand on it too. Once you say no to the small fights, you keep your strength for the few that count. |
+| `retired[508].replaced_by` | polish out-body.json |
+| `retired[508].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[508].date` | 2026-11-29 |
+| `retired[509].key` | ENERGY body · chapter.hour.release.now |
+| `retired[509].text` | Your Late Chapter carries {el}, your own energy, when your chart already overflows with it. Since your late forties you have guarded what you built closely, even from the people after you who want a hand in it. Passing the work into younger hands spends that strength well, and you are finding that a lighter grip holds more. |
+| `retired[509].replaced_by` | polish out-body.json |
+| `retired[509].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[509].date` | 2026-11-29 |
+| `retired[510].key` | ENERGY body · chapter.month.grow.lived |
+| `retired[510].text` | Your Rising Chapter carried {el}, your own energy, a strength your chart made good use of. From your late teens to your mid-thirties study and work put you among equals, and friends lent you the nerve you had been missing. You left that chapter able to stand up for yourself. |
+| `retired[510].replaced_by` | polish out-body.json |
+| `retired[510].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[510].date` | 2026-11-29 |
+| `retired[511].key` | ENERGY body · chapter.month.grow.now |
+| `retired[511].text` | Your Rising Chapter carries {el}, your own energy, and your chart thrives on it. Since your late teens, friends and peers have stood beside you, and every rival has made you stronger rather than smaller. You stand your ground without first checking who agrees. |
+| `retired[511].replaced_by` | polish out-body.json |
+| `retired[511].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[511].date` | 2026-11-29 |
+| `retired[512].key` | ENERGY body · chapter.month.release.lived |
+| `retired[512].text` | Your Rising Chapter carried {el}, your own energy, for a chart already brimming with it. Between your late teens and mid-thirties friends doubled as rivals and you competed for every piece of work. With time alone at the end of each hard week, you grew tougher and choosier about your fights. |
+| `retired[512].replaced_by` | polish out-body.json |
+| `retired[512].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[512].date` | 2026-11-29 |
+| `retired[513].key` | ENERGY body · chapter.month.release.now |
+| `retired[513].text` | Your Rising Chapter carries {el}, your own energy, into a chart that already runs over with it. Since your late teens, work has asked you to prove yourself, and you push harder than any job needs. On the one slow day you keep each week, you learn where that strength is worth spending. |
+| `retired[513].replaced_by` | polish out-body.json |
+| `retired[513].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[513].date` | 2026-11-29 |
+| `retired[514].key` | ENERGY body · chapter.year.grow.lived |
+| `retired[514].text` | Your Early Chapter carried {el}, your own energy, and your chart grew stronger with it. Up to fifteen, children your age gave you someone to keep up with, in games you had to push your way into. You came out of that first home steadier on your own feet than you began. |
+| `retired[514].replaced_by` | polish out-body.json |
+| `retired[514].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[514].date` | 2026-11-29 |
+| `retired[515].key` | ENERGY body · chapter.year.release.lived |
+| `retired[515].text` | Your Early Chapter carried {el}, more of your own energy than your chart could hold. Through your school years you fought for your place among the children around you and rarely gave an inch. With an older relative who listened when you dug in, you learned to stand alone without standing against everyone. |
+| `retired[515].replaced_by` | polish out-body.json |
+| `retired[515].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[515].date` | 2026-11-29 |
+| `retired[516].key` | ENERGY body · chapter_domain.Career.grow |
+| `retired[516].text` | In Career, this chapter favours a voice in the meeting over a place in the queue, and the footing you find comes from people who work at your level. |
+| `retired[516].replaced_by` | polish out-body.json |
+| `retired[516].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[516].date` | 2026-11-29 |
+| `retired[517].key` | ENERGY body · chapter_domain.Career.release |
+| `retired[517].text` | In Career, this chapter favours making something over beating someone, but you do your best work when the effort goes into the thing itself. |
+| `retired[517].replaced_by` | polish out-body.json |
+| `retired[517].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[517].date` | 2026-11-29 |
+| `retired[518].key` | ENERGY body · chapter_domain.Family.grow |
+| `retired[518].text` | At home, this chapter favours saying what you need over keeping everyone happy, and the place you claim at the table stays yours. |
+| `retired[518].replaced_by` | polish out-body.json |
+| `retired[518].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[518].date` | 2026-11-29 |
+| `retired[519].key` | ENERGY body · chapter_domain.Family.release |
+| `retired[519].text` | At home, this chapter favours letting someone else be right over winning the point, but you keep more peace than any argument would win you. |
+| `retired[519].replaced_by` | polish out-body.json |
+| `retired[519].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[519].date` | 2026-11-29 |
+| `retired[520].key` | ENERGY body · chapter_domain.Growth.grow |
+| `retired[520].text` | In Growth, this chapter favours hard tests over safe lessons, and you come out of each one with a firmer sense of yourself. |
+| `retired[520].replaced_by` | polish out-body.json |
+| `retired[520].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[520].date` | 2026-11-29 |
+| `retired[521].key` | ENERGY body · chapter_domain.Growth.release |
+| `retired[521].text` | In Growth, this chapter favours a skill you build quietly over a test of strength, and what you learn without an opponent stays with you. |
+| `retired[521].replaced_by` | polish out-body.json |
+| `retired[521].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[521].date` | 2026-11-29 |
+| `retired[522].key` | ENERGY body · chapter_domain.Health.grow |
+| `retired[522].text` | In Health, this chapter favours building stamina over spending it, but you gain strength from steady training more than from bursts of effort. |
+| `retired[522].replaced_by` | polish out-body.json |
+| `retired[522].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[522].date` | 2026-11-29 |
+| `retired[523].key` | ENERGY body · chapter_domain.Health.release |
+| `retired[523].text` | In Health, this chapter favours hard exercise over sitting still, and the days you work off the extra force are your calmest. |
+| `retired[523].replaced_by` | polish out-body.json |
+| `retired[523].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[523].date` | 2026-11-29 |
+| `retired[524].key` | ENERGY body · chapter_domain.Love.grow |
+| `retired[524].text` | In Love, this chapter favours standing beside a partner over standing behind them, and you grow surer of your own place in the pair. |
+| `retired[524].replaced_by` | polish out-body.json |
+| `retired[524].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[524].date` | 2026-11-29 |
+| `retired[525].key` | ENERGY body · chapter_domain.Love.release |
+| `retired[525].text` | In Love, this chapter favours meeting a partner halfway over holding your line, but you soften once you stop counting who gave way. |
+| `retired[525].replaced_by` | polish out-body.json |
+| `retired[525].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[525].date` | 2026-11-29 |
+| `retired[526].key` | ENERGY body · chapter_domain.Mind.grow |
+| `retired[526].text` | In your thinking, this chapter favours your own read of a situation over a vote of everyone you know, and the decisions you back alone hold up. |
+| `retired[526].replaced_by` | polish out-body.json |
+| `retired[526].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[526].date` | 2026-11-29 |
+| `retired[527].key` | ENERGY body · chapter_domain.Mind.release |
+| `retired[527].text` | In your thinking, this chapter favours hearing the other side out over defending your first answer, but you think more clearly once you can be wrong out loud. |
+| `retired[527].replaced_by` | polish out-body.json |
+| `retired[527].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[527].date` | 2026-11-29 |
+| `retired[528].key` | ENERGY body · chapter_domain.Social.grow |
+| `retired[528].text` | With friends, this chapter favours peers who challenge you over people who admire you, and you gain nerve from every friendly contest. |
+| `retired[528].replaced_by` | polish out-body.json |
+| `retired[528].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[528].date` | 2026-11-29 |
+| `retired[529].key` | ENERGY body · chapter_domain.Social.release |
+| `retired[529].text` | With friends, this chapter favours a shared meal over a friendly contest, and what you give up in winning comes back as company. |
+| `retired[529].replaced_by` | polish out-body.json |
+| `retired[529].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[529].date` | 2026-11-29 |
+| `retired[530].key` | ENERGY body · chapter_domain.Wealth.grow |
+| `retired[530].text` | In Wealth, this chapter favours money you can say you made over money that comes as a gift, and the sums you trust are the ones you can trace to your own effort. |
+| `retired[530].replaced_by` | polish out-body.json |
+| `retired[530].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[530].date` | 2026-11-29 |
+| `retired[531].key` | ENERGY body · chapter_domain.Wealth.release |
+| `retired[531].text` | In Wealth, this chapter favours an account in your own name over a pot shared with friends, but you keep more when no one else can draw on it. |
+| `retired[531].replaced_by` | polish out-body.json |
+| `retired[531].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[531].date` | 2026-11-29 |
+| `retired[532].key` | ENERGY body · chapter_manual.grow |
+| `retired[532].text` | This chapter adds to a strength your chart welcomes. You get the most from it among equals, in teams and contests where you can measure yourself. |
+| `retired[532].replaced_by` | polish out-body.json |
+| `retired[532].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[532].date` | 2026-11-29 |
+| `retired[533].key` | ENERGY body · chapter_manual.release |
+| `retired[533].text` | This chapter fills you with more of your own strength than you can store. You do best when you spend it, on hard work and on people who need what you know. |
+| `retired[533].replaced_by` | polish out-body.json |
+| `retired[533].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[533].date` | 2026-11-29 |
+| `retired[534].key` | ENERGY body · decade.grow.coming.a |
+| `retired[534].text` | This decade brings {el} and a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you. |
+| `retired[534].replaced_by` | polish out-body.json |
+| `retired[534].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[534].date` | 2026-11-29 |
+| `retired[535].key` | ENERGY body · decade.grow.coming.b |
+| `retired[535].text` | This decade brings {el} through friends and rivals who keep you sharp. You compete in the open and win more often than you lose. |
+| `retired[535].replaced_by` | polish out-body.json |
+| `retired[535].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[535].date` | 2026-11-29 |
+| `retired[536].key` | ENERGY body · decade.grow.early.a |
+| `retired[536].text` | These years brought {el}, a strength your chart was glad of, with games and teams at school. You learned early that you could hold your own among other children. |
+| `retired[536].replaced_by` | polish out-body.json |
+| `retired[536].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[536].date` | 2026-11-29 |
+| `retired[537].key` | ENERGY body · decade.grow.early.b |
+| `retired[537].text` | These years brought {el} through classmates who wanted the same place and the same turn. You learned to stand up for your share, and you never quite stopped. |
+| `retired[537].replaced_by` | polish out-body.json |
+| `retired[537].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[537].date` | 2026-11-29 |
+| `retired[538].key` | ENERGY body · decade.grow.late.coming.a |
+| `retired[538].text` | This decade brings {el} as stamina you can build, a daily walk that grows longer by the month. You hold your own on the hill and in an argument. |
+| `retired[538].replaced_by` | polish out-body.json |
+| `retired[538].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[538].date` | 2026-11-29 |
+| `retired[539].key` | ENERGY body · decade.grow.late.coming.b |
+| `retired[539].text` | This decade brings {el} through old friends and new ones who meet you as an equal. You take your seat where the family decisions get made and say your piece. |
+| `retired[539].replaced_by` | polish out-body.json |
+| `retired[539].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[539].date` | 2026-11-29 |
+| `retired[540].key` | ENERGY body · decade.grow.late.lived.a |
+| `retired[540].text` | These years brought {el} into your stride and your say, a strength your chart welcomed. You walked further and took on what others had always done for you. |
+| `retired[540].replaced_by` | polish out-body.json |
+| `retired[540].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[540].date` | 2026-11-29 |
+| `retired[541].key` | ENERGY body · decade.grow.late.lived.b |
+| `retired[541].text` | These years brought {el} through friends your own age who kept pace with you. You held your place at the table among equals and spoke up when it counted. |
+| `retired[541].replaced_by` | polish out-body.json |
+| `retired[541].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[541].date` | 2026-11-29 |
+| `retired[542].key` | ENERGY body · decade.grow.late.now |
+| `retired[542].text` | This decade brings {el}, a backbone your chart welcomes, felt in a steadier stride. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close. |
+| `retired[542].replaced_by` | polish out-body.json |
+| `retired[542].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[542].date` | 2026-11-29 |
+| `retired[543].key` | ENERGY body · decade.grow.lived.a |
+| `retired[543].text` | These years brought {el} and the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself and kept it. |
+| `retired[543].replaced_by` | polish out-body.json |
+| `retired[543].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[543].date` | 2026-11-29 |
+| `retired[544].key` | ENERGY body · decade.grow.lived.b |
+| `retired[544].text` | These years brought {el}, a stretch when you stopped waiting for permission. You struck out on your own terms and held your position against people who doubted you. |
+| `retired[544].replaced_by` | polish out-body.json |
+| `retired[544].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[544].date` | 2026-11-29 |
+| `retired[545].key` | ENERGY body · decade.grow.now |
+| `retired[545].text` | This decade brings {el}, your own energy, and your chart is glad of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, and it is a price worth paying. |
+| `retired[545].replaced_by` | polish out-body.json |
+| `retired[545].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[545].date` | 2026-11-29 |
+| `retired[546].key` | ENERGY body · decade.release.coming.a |
+| `retired[546].text` | This decade brings {el} beyond what your chart needs, a grip that holds on harder than the moment asks. You spend the surplus on a long walk each evening, before it can turn into a quarrel. |
+| `retired[546].replaced_by` | polish out-body.json |
+| `retired[546].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[546].date` | 2026-11-29 |
+| `retired[547].key` | ENERGY body · decade.release.coming.b |
+| `retired[547].text` | This decade brings {el} with a habit of holding on to your own way at home. You find a slower answer eases it, and a draw is worth more to you than a win. |
+| `retired[547].replaced_by` | polish out-body.json |
+| `retired[547].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[547].date` | 2026-11-29 |
+| `retired[548].key` | ENERGY body · decade.release.early.a |
+| `retired[548].text` | These years brought more {el} than a child could hold, and every game turned into a contest. Hours outdoors on your own burned off the surplus, and you learned to win without a fight. |
+| `retired[548].replaced_by` | polish out-body.json |
+| `retired[548].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[548].date` | 2026-11-29 |
+| `retired[549].key` | ENERGY body · decade.release.early.b |
+| `retired[549].text` | These years brought {el} and a stubborn streak that pushed against the grown-ups at home. You found that an hour on your own cooled you faster than any argument won. |
+| `retired[549].replaced_by` | polish out-body.json |
+| `retired[549].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[549].date` | 2026-11-29 |
+| `retired[550].key` | ENERGY body · decade.release.late.coming.a |
+| `retired[550].text` | This decade brings {el} with the urge to carry every load and win every point. You burn off the surplus with an early walk and save your strength for the tasks you choose. |
+| `retired[550].replaced_by` | polish out-body.json |
+| `retired[550].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[550].date` | 2026-11-29 |
+| `retired[551].key` | ENERGY body · decade.release.late.coming.b |
+| `retired[551].text` | This decade brings {el} as a stubborn streak with friends and with the people after you. You let more quarrels go once you keep an hour each day for yourself. |
+| `retired[551].replaced_by` | polish out-body.json |
+| `retired[551].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[551].date` | 2026-11-29 |
+| `retired[552].key` | ENERGY body · decade.release.late.lived.a |
+| `retired[552].text` | These years brought {el} piled onto a chart already running over, with a habit of lifting every heavy thing yourself. You learned to let someone close take the other end of the load. |
+| `retired[552].replaced_by` | polish out-body.json |
+| `retired[552].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[552].date` | 2026-11-29 |
+| `retired[553].key` | ENERGY body · decade.release.late.lived.b |
+| `retired[553].text` | These years brought {el} as a stubborn grip on how things were done at home. Once you slowed your pace, you let the people after you do things their own way. |
+| `retired[553].replaced_by` | polish out-body.json |
+| `retired[553].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[553].date` | 2026-11-29 |
+| `retired[554].key` | ENERGY body · decade.release.late.now |
+| `retired[554].text` | This decade brings {el} through a firm hand on how home and family should run, a surplus your chart does better without. The people after you push back, and every small choice turns into a stand. With an hour to yourself each morning, you meet the day readier to let little things pass. |
+| `retired[554].replaced_by` | polish out-body.json |
+| `retired[554].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[554].date` | 2026-11-29 |
+| `retired[555].key` | ENERGY body · decade.release.lived.a |
+| `retired[555].text` | These years brought {el} to spare, and peers who wanted the same things as you. You kept level by finishing what you started and letting the results argue for you. |
+| `retired[555].replaced_by` | polish out-body.json |
+| `retired[555].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[555].date` | 2026-11-29 |
+| `retired[556].key` | ENERGY body · decade.release.lived.b |
+| `retired[556].text` | These years brought {el} into a chart already full of it, and you went it alone more than you needed to. You learned to share the load once someone close offered a hand and you took it. |
+| `retired[556].replaced_by` | polish out-body.json |
+| `retired[556].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[556].date` | 2026-11-29 |
+| `retired[557].key` | ENERGY body · decade.release.now |
+| `retired[557].text` | This decade brings {el}, a surplus of your own energy, and it makes you stubborn with your equals. People at work want the same ground you do, and every meeting turns into a test of will. What carries you is time alone at the start of each day, before anyone asks anything of you. |
+| `retired[557].replaced_by` | polish out-body.json |
+| `retired[557].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[557].date` | 2026-11-29 |
+| `retired[558].key` | ENERGY body · year.core_even |
+| `retired[558].text` | {el} brings Body for a whole year, your own strength at an even level for your chart. You hold your own with equals at your usual pitch, neither pushing for ground nor giving it up. |
+| `retired[558].replaced_by` | polish out-body.json |
+| `retired[558].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[558].date` | 2026-11-29 |
+| `retired[559].key` | ENERGY body · year.core_even.b |
+| `retired[559].text` | {el} brings Body for a second year running, and your strength stays level. Your stamina and your nerve keep last year's measure, with nothing to prove and nothing to hold back. |
+| `retired[559].replaced_by` | polish out-body.json |
+| `retired[559].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[559].date` | 2026-11-29 |
+| `retired[560].key` | ENERGY body · year.core_over |
+| `retired[560].text` | {el} brings Body for a whole year, strength your chart already runs over with. You meet every exchange as a contest of wills, though time alone and letting a small point go stay open to you. |
+| `retired[560].replaced_by` | polish out-body.json |
+| `retired[560].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[560].date` | 2026-11-29 |
+| `retired[561].key` | ENERGY body · year.core_over.b |
+| `retired[561].text` | {el} brings Body for a second year running, strength piled on strength. Each old rivalry you thought had cooled flares up, though a slower pace and help from someone close are yours to call on. |
+| `retired[561].replaced_by` | polish out-body.json |
+| `retired[561].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[561].date` | 2026-11-29 |
+| `retired[562].key` | ENERGY body · year.core_under |
+| `retired[562].text` | {el} brings Body for a whole year, a strength your chart runs short of. You stand your ground more easily, as equals begin to treat you as one of them. |
+| `retired[562].replaced_by` | polish out-body.json |
+| `retired[562].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[562].date` | 2026-11-29 |
+| `retired[563].key` | ENERGY body · year.core_under.b |
+| `retired[563].text` | {el} brings Body for a second year running, a strength your chart wants. Equals take you seriously now, while the place you held back from last year opens to you. |
+| `retired[563].replaced_by` | polish out-body.json |
+| `retired[563].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[563].date` | 2026-11-29 |
+| `retired[564].key` | ENERGY body · chapter.year.grow.now |
+| `retired[564].text` | Your Early Chapter carries {el}, your own energy, and your chart is the stronger for it. Since your first years children your age have pulled you into their games, where you learned to hold your own. You speak up for yourself in a crowd, and a friend who disagrees still stays a friend. |
+| `retired[564].replaced_by` | polish out-body.json |
+| `retired[564].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[564].date` | 2026-11-29 |
+| `retired[565].key` | ENERGY body · chapter.year.release.now |
+| `retired[565].text` | Your Early Chapter carries {el}, your own energy, which your chart already holds in plenty. Since your first years you have wanted to win every game and have the last word at home. After an afternoon on your own, you come back easier with the children around you. |
+| `retired[565].replaced_by` | polish out-body.json |
+| `retired[565].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[565].date` | 2026-11-29 |
+| `retired[566].key` | ENERGY body · chapter.month.grow.coming |
+| `retired[566].text` | Your Rising Chapter carries {el}, your own energy, and your chart is ready for it. From your late teens, friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first. |
+| `retired[566].replaced_by` | polish out-body.json |
+| `retired[566].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[566].date` | 2026-11-29 |
+| `retired[567].key` | ENERGY body · chapter.month.release.coming |
+| `retired[567].text` | Your Rising Chapter carries {el}, your own energy, though your chart has plenty already. From your late teens, every class and every job turns into a contest, with friends who are also rivals. You win more by choosing your fights, and an evening on your own each week keeps your temper cool. |
+| `retired[567].replaced_by` | polish out-body.json |
+| `retired[567].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[567].date` | 2026-11-29 |
+| `retired[568].key` | ENERGY expression · chapter.day.grow.coming |
+| `retired[568].text` | Your Home Chapter carries {el}, the energy of Expression, and your chart is eager for it. From your mid-thirties home becomes a place of good food and music, with a partner who enjoys you at your liveliest. You make the household a warm place to come back to. |
+| `retired[568].replaced_by` | polish out-expression.json |
+| `retired[568].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[568].date` | 2026-11-29 |
+| `retired[569].key` | ENERGY expression · chapter.day.grow.lived |
+| `retired[569].text` | Your Home Chapter carried {el}, the energy of Expression, and your chart blossomed under it. From your mid-thirties to your late forties home was lively, with a partner who laughed at your stories and a table set for guests. You came out of it knowing how to make a house feel like yours. |
+| `retired[569].replaced_by` | polish out-expression.json |
+| `retired[569].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[569].date` | 2026-11-29 |
+| `retired[570].key` | ENERGY expression · chapter.day.grow.now |
+| `retired[570].text` | Your Home Chapter carries {el}, the energy of Expression, and your chart is warmed by it. Since your mid-thirties, home has been full of cooking, laughter and things you made with a partner. You let yourself enjoy it all in these years without first earning it. |
+| `retired[570].replaced_by` | polish out-expression.json |
+| `retired[570].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[570].date` | 2026-11-29 |
+| `retired[571].key` | ENERGY expression · chapter.day.release.coming |
+| `retired[571].text` | Your Home Chapter carries {el}, the energy of Expression, an energy your chart does better without. From your mid-thirties your tongue is quick at home, and a partner hears more of your opinions than they asked for. You find the warmth comes back on a slow walk after dinner, when you listen more than you talk. |
+| `retired[571].replaced_by` | polish out-expression.json |
+| `retired[571].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[571].date` | 2026-11-29 |
+| `retired[572].key` | ENERGY expression · chapter.day.release.lived |
+| `retired[572].text` | Your Home Chapter carried {el}, the energy of Expression, in a chart that worked better without it. Between your mid-thirties and late forties you said what you thought at home and spent on whatever pleased you. Long quiet evenings wore the urge down, and you came away choosing your words with more care. |
+| `retired[572].replaced_by` | polish out-expression.json |
+| `retired[572].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[572].date` | 2026-11-29 |
+| `retired[573].key` | ENERGY expression · chapter.day.release.now |
+| `retired[573].text` | Your Home Chapter carries {el}, the energy of Expression, and your chart cannot use all of it. Since your mid-thirties, appetite and opinion have filled the house, and your restlessness has set its pace. An hour of quiet each evening settles it, and you are learning to let a partner have the last word. |
+| `retired[573].replaced_by` | polish out-expression.json |
+| `retired[573].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[573].date` | 2026-11-29 |
+| `retired[574].key` | ENERGY expression · chapter.hour.grow.coming |
+| `retired[574].text` | Your Late Chapter carries {el}, the energy of Expression, and your chart is ready for all of it. From your late forties, there is time and skill to make what is in your head, and the people after you learn by watching. You stop saving your ideas for later. |
+| `retired[574].replaced_by` | polish out-expression.json |
+| `retired[574].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[574].date` | 2026-11-29 |
+| `retired[575].key` | ENERGY expression · chapter.hour.grow.now |
+| `retired[575].text` | Your Late Chapter carries {el}, the energy of Expression, and your chart sings with it. Since your late forties you have taught, performed or made things for the people after you, and they carry your style. You make things for the pleasure of it, with nothing left to prove. |
+| `retired[575].replaced_by` | polish out-expression.json |
+| `retired[575].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[575].date` | 2026-11-29 |
+| `retired[576].key` | ENERGY expression · chapter.hour.release.coming |
+| `retired[576].text` | Your Late Chapter carries {el}, the energy of Expression, one that works against your chart. From your late forties you hold opinions on how the people after you live, and you voice them freely. With an hour alone each day to cool your views, you find they listen better when you say less. |
+| `retired[576].replaced_by` | polish out-expression.json |
+| `retired[576].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[576].date` | 2026-11-29 |
+| `retired[577].key` | ENERGY expression · chapter.hour.release.now |
+| `retired[577].text` | Your Late Chapter carries {el}, the energy of Expression, more than your chart can use. Since your late forties you have spent freely on pleasures and told the people after you exactly what you think. With a night between a thought and its saying, you find your words carry further when there are fewer of them. |
+| `retired[577].replaced_by` | polish out-expression.json |
+| `retired[577].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[577].date` | 2026-11-29 |
+| `retired[578].key` | ENERGY expression · chapter.month.grow.lived |
+| `retired[578].text` | Your Rising Chapter carried {el}, the energy of Expression, and your chart came alive with it. From your late teens to your mid-thirties you made things, spoke up and found friends who liked your work. You came out of that chapter with a voice people recognised. |
+| `retired[578].replaced_by` | polish out-expression.json |
+| `retired[578].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[578].date` | 2026-11-29 |
+| `retired[579].key` | ENERGY expression · chapter.month.grow.now |
+| `retired[579].text` | Your Rising Chapter carries {el}, the energy of Expression, and your chart comes alive with it. Since your late teens, what you make has found listeners at work and among friends who ask what comes next. You show your work before it is perfect, and it lands anyway. |
+| `retired[579].replaced_by` | polish out-expression.json |
+| `retired[579].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[579].date` | 2026-11-29 |
+| `retired[580].key` | ENERGY expression · chapter.month.release.lived |
+| `retired[580].text` | Your Rising Chapter carried {el}, the energy of Expression, against the grain of your chart. Between your late teens and mid-thirties you spoke first, spent freely and chafed at every rule you had not written. Finishing one thing before you started the next carried you, and you left those years knowing which fights deserved your voice. |
+| `retired[580].replaced_by` | polish out-expression.json |
+| `retired[580].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[580].date` | 2026-11-29 |
+| `retired[581].key` | ENERGY expression · chapter.month.release.now |
+| `retired[581].text` | Your Rising Chapter carries {el}, the energy of Expression, and your chart has more than it can spend. Since your late teens your voice has outrun your position, and the people in charge have not always enjoyed it. You are learning that finished work speaks louder than talk, and that a day of silence before you object keeps your place. |
+| `retired[581].replaced_by` | polish out-expression.json |
+| `retired[581].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[581].date` | 2026-11-29 |
+| `retired[582].key` | ENERGY expression · chapter.year.grow.lived |
+| `retired[582].text` | Your Early Chapter carried {el}, the energy of Expression, and your chart was glad of the outlet. Before you turned sixteen there were drawings, songs and stories, and the grown-ups at home clapped for every one of them. You came out of childhood sure that your voice was worth hearing. |
+| `retired[582].replaced_by` | polish out-expression.json |
+| `retired[582].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[582].date` | 2026-11-29 |
+| `retired[583].key` | ENERGY expression · chapter.year.release.lived |
+| `retired[583].text` | Your Early Chapter carried {el}, the energy of Expression, into a chart that pulled against it. As a child you talked back, tested every rule and wanted everything at once. With an older relative who heard you out before answering, you learned when to speak and when to wait. |
+| `retired[583].replaced_by` | polish out-expression.json |
+| `retired[583].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[583].date` | 2026-11-29 |
+| `retired[584].key` | ENERGY expression · chapter_domain.Career.grow |
+| `retired[584].text` | In Career, this chapter favours work with your name on it over work that disappears into the whole, and what you make yourself gets you noticed. |
+| `retired[584].replaced_by` | polish out-expression.json |
+| `retired[584].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[584].date` | 2026-11-29 |
+| `retired[585].key` | ENERGY expression · chapter_domain.Career.release |
+| `retired[585].text` | In Career, this chapter favours one piece finished over three begun, but you are trusted most for the work you hand in quietly. |
+| `retired[585].replaced_by` | polish out-expression.json |
+| `retired[585].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[585].date` | 2026-11-29 |
+| `retired[586].key` | ENERGY expression · chapter_domain.Family.grow |
+| `retired[586].text` | At home, this chapter favours cooking and making things together over keeping the place tidy, and the things you make fill the house. |
+| `retired[586].replaced_by` | polish out-expression.json |
+| `retired[586].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[586].date` | 2026-11-29 |
+| `retired[587].key` | ENERGY expression · chapter_domain.Family.release |
+| `retired[587].text` | At home, this chapter favours a kind word over a sharp one, and you keep the household calm by holding back the first reply. |
+| `retired[587].replaced_by` | polish out-expression.json |
+| `retired[587].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[587].date` | 2026-11-29 |
+| `retired[588].key` | ENERGY expression · chapter_domain.Growth.grow |
+| `retired[588].text` | In Growth, this chapter favours making something of your own over collecting certificates, and what you show to others teaches you the most. |
+| `retired[588].replaced_by` | polish out-expression.json |
+| `retired[588].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[588].date` | 2026-11-29 |
+| `retired[589].key` | ENERGY expression · chapter_domain.Growth.release |
+| `retired[589].text` | In Growth, this chapter favours slow work out of sight over quick display, but you go further with one thing kept back until it is right. |
+| `retired[589].replaced_by` | polish out-expression.json |
+| `retired[589].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[589].date` | 2026-11-29 |
+| `retired[590].key` | ENERGY expression · chapter_domain.Health.grow |
+| `retired[590].text` | In Health, this chapter favours good food and play over strict routines, and you recover your energy through the things you enjoy. |
+| `retired[590].replaced_by` | polish out-expression.json |
+| `retired[590].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[590].date` | 2026-11-29 |
+| `retired[591].key` | ENERGY expression · chapter_domain.Health.release |
+| `retired[591].text` | In Health, this chapter favours a steady appetite over feasts, but you keep your energy on evenings when you talk less and stop sooner. |
+| `retired[591].replaced_by` | polish out-expression.json |
+| `retired[591].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[591].date` | 2026-11-29 |
+| `retired[592].key` | ENERGY expression · chapter_domain.Love.grow |
+| `retired[592].text` | In Love, this chapter favours laughing with a partner over keeping things serious, and the affection you show comes openly and easily. |
+| `retired[592].replaced_by` | polish out-expression.json |
+| `retired[592].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[592].date` | 2026-11-29 |
+| `retired[593].key` | ENERGY expression · chapter_domain.Love.release |
+| `retired[593].text` | In Love, this chapter favours hearing a partner out over making your point, and you win more warmth by asking than by telling. |
+| `retired[593].replaced_by` | polish out-expression.json |
+| `retired[593].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[593].date` | 2026-11-29 |
+| `retired[594].key` | ENERGY expression · chapter_domain.Mind.grow |
+| `retired[594].text` | In your thinking, this chapter favours ideas you can make real over ideas you only hold, and you think best with a pen in your hand. |
+| `retired[594].replaced_by` | polish out-expression.json |
+| `retired[594].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[594].date` | 2026-11-29 |
+| `retired[595].key` | ENERGY expression · chapter_domain.Mind.release |
+| `retired[595].text` | In your thinking, this chapter favours one finished idea over ten half-formed ones, but you give your best thought the time it needs to ripen. |
+| `retired[595].replaced_by` | polish out-expression.json |
+| `retired[595].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[595].date` | 2026-11-29 |
+| `retired[596].key` | ENERGY expression · chapter_domain.Social.grow |
+| `retired[596].text` | With friends, this chapter favours a lively table over a quiet evening in, and you become the one who gets everyone talking. |
+| `retired[596].replaced_by` | polish out-expression.json |
+| `retired[596].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[596].date` | 2026-11-29 |
+| `retired[597].key` | ENERGY expression · chapter_domain.Social.release |
+| `retired[597].text` | With friends, this chapter favours a long walk with one person over a big night with many, but you are trusted more when you share less. |
+| `retired[597].replaced_by` | polish out-expression.json |
+| `retired[597].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[597].date` | 2026-11-29 |
+| `retired[598].key` | ENERGY expression · chapter_domain.Wealth.grow |
+| `retired[598].text` | In Wealth, this chapter favours earning from a skill over earning by the hour, and what you enjoy doing starts to pay. |
+| `retired[598].replaced_by` | polish out-expression.json |
+| `retired[598].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[598].date` | 2026-11-29 |
+| `retired[599].key` | ENERGY expression · chapter_domain.Wealth.release |
+| `retired[599].text` | In Wealth, this chapter favours buying once over buying often, but you keep more when a treat waits until the end of the month. |
+| `retired[599].replaced_by` | polish out-expression.json |
+| `retired[599].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[599].date` | 2026-11-29 |
+| `retired[600].key` | ENERGY expression · chapter_manual.grow |
+| `retired[600].text` | This chapter opens an outlet your chart enjoys. You gain most when you finish what you start and let other people see it. |
+| `retired[600].replaced_by` | polish out-expression.json |
+| `retired[600].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[600].date` | 2026-11-29 |
+| `retired[601].key` | ENERGY expression · chapter_manual.release |
+| `retired[601].text` | This chapter loosens your tongue and your appetite more than your chart can use. Your words land harder the fewer you use, and that keeps your standing. |
+| `retired[601].replaced_by` | polish out-expression.json |
+| `retired[601].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[601].date` | 2026-11-29 |
+| `retired[602].key` | ENERGY expression · decade.grow.coming.a |
+| `retired[602].text` | This decade brings {el}, an outlet your chart welcomes. You say what you think at the moment you think it, and the words come out whole. |
+| `retired[602].replaced_by` | polish out-expression.json |
+| `retired[602].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[602].date` | 2026-11-29 |
+| `retired[603].key` | ENERGY expression · decade.grow.coming.b |
+| `retired[603].text` | This decade brings {el} and a skill ready to be shown, with people keen to learn it from you. You teach, make or perform, and you are paid in attention as well as thanks. |
+| `retired[603].replaced_by` | polish out-expression.json |
+| `retired[603].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[603].date` | 2026-11-29 |
+| `retired[604].key` | ENERGY expression · decade.grow.early.a |
+| `retired[604].text` | These years brought {el}, with drawing, music or games you made up yourself. You found something you were good at and showed it to anyone who would look. |
+| `retired[604].replaced_by` | polish out-expression.json |
+| `retired[604].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[604].date` | 2026-11-29 |
+| `retired[605].key` | ENERGY expression · decade.grow.early.b |
+| `retired[605].text` | These years brought {el} and a louder voice at school, in class and among friends. Someone in your first home enjoyed your stories, and you kept telling them. |
+| `retired[605].replaced_by` | polish out-expression.json |
+| `retired[605].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[605].date` | 2026-11-29 |
+| `retired[606].key` | ENERGY expression · decade.grow.late.coming.a |
+| `retired[606].text` | This decade brings {el} and the pleasure of showing someone younger how a thing is made. You teach with your hands as much as your words, and the lessons stick. |
+| `retired[606].replaced_by` | polish out-expression.json |
+| `retired[606].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[606].date` | 2026-11-29 |
+| `retired[607].key` | ENERGY expression · decade.grow.late.coming.b |
+| `retired[607].text` | This decade brings {el} as an appetite for new tastes, new places and an evening out without a reason. You say yes to the invitation and come home with a story to tell. |
+| `retired[607].replaced_by` | polish out-expression.json |
+| `retired[607].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[607].date` | 2026-11-29 |
+| `retired[608].key` | ENERGY expression · decade.grow.late.lived.a |
+| `retired[608].text` | These years brought {el} as time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away. |
+| `retired[608].replaced_by` | polish out-expression.json |
+| `retired[608].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[608].date` | 2026-11-29 |
+| `retired[609].key` | ENERGY expression · decade.grow.late.lived.b |
+| `retired[609].text` | These years brought {el} in long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name. |
+| `retired[609].replaced_by` | polish out-expression.json |
+| `retired[609].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[609].date` | 2026-11-29 |
+| `retired[610].key` | ENERGY expression · decade.grow.late.now |
+| `retired[610].text` | This decade brings {el} as hours to cook, sew and make, a voice your chart is glad of. The work of your hands finds people who want it, and your stories hold the table. You enjoy what you make without needing it to be perfect. |
+| `retired[610].replaced_by` | polish out-expression.json |
+| `retired[610].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[610].date` | 2026-11-29 |
+| `retired[611].key` | ENERGY expression · decade.grow.lived.a |
+| `retired[611].text` | These years brought {el} and work that let you make things your own way. You found your style, and people began to ask for it. |
+| `retired[611].replaced_by` | polish out-expression.json |
+| `retired[611].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[611].date` | 2026-11-29 |
+| `retired[612].key` | ENERGY expression · decade.grow.lived.b |
+| `retired[612].text` | These years brought {el}, a lighter stretch of good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first. |
+| `retired[612].replaced_by` | polish out-expression.json |
+| `retired[612].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[612].date` | 2026-11-29 |
+| `retired[613].key` | ENERGY expression · decade.grow.now |
+| `retired[613].text` | This decade brings {el}, the Expression your chart welcomes, with ideas that turn into finished things. Food tastes better and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first. |
+| `retired[613].replaced_by` | polish out-expression.json |
+| `retired[613].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[613].date` | 2026-11-29 |
+| `retired[614].key` | ENERGY expression · decade.release.coming.a |
+| `retired[614].text` | This decade brings {el} with a voice that runs faster than your patience. You keep your standing by sleeping on the reply and sending the shorter version. |
+| `retired[614].replaced_by` | polish out-expression.json |
+| `retired[614].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[614].date` | 2026-11-29 |
+| `retired[615].key` | ENERGY expression · decade.release.coming.b |
+| `retired[615].text` | This decade brings {el} with ideas you want to say aloud before they are ready. What carries you is time alone with each idea, until it can stand without you defending it. |
+| `retired[615].replaced_by` | polish out-expression.json |
+| `retired[615].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[615].date` | 2026-11-29 |
+| `retired[616].key` | ENERGY expression · decade.release.early.a |
+| `retired[616].text` | These years brought {el} in a rush, with a quick tongue that got you into trouble in class. You learned to ask before you argued, and the trouble grew rarer. |
+| `retired[616].replaced_by` | polish out-expression.json |
+| `retired[616].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[616].date` | 2026-11-29 |
+| `retired[617].key` | ENERGY expression · decade.release.early.b |
+| `retired[617].text` | These years brought {el} to a restless child who wanted to try everything at once. You found the quiet pride of a finished thing, with an older relative sitting patiently beside you. |
+| `retired[617].replaced_by` | polish out-expression.json |
+| `retired[617].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[617].date` | 2026-11-29 |
+| `retired[618].key` | ENERGY expression · decade.release.late.coming.a |
+| `retired[618].text` | This decade brings {el} as a restless wish to say everything you have kept to yourself. You choose your moment after an hour alone, and the words land kinder for it. |
+| `retired[618].replaced_by` | polish out-expression.json |
+| `retired[618].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[618].date` | 2026-11-29 |
+| `retired[619].key` | ENERGY expression · decade.release.late.coming.b |
+| `retired[619].text` | This decade brings {el} through projects and plans that outrun your energy. You say no to half of them and enjoy the rest for longer. |
+| `retired[619].replaced_by` | polish out-expression.json |
+| `retired[619].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[619].date` | 2026-11-29 |
+| `retired[620].key` | ENERGY expression · decade.release.late.lived.a |
+| `retired[620].text` | These years brought {el} to the family table as a sharp tongue, with opinions ready for every topic. You kept your welcome by letting the people after you finish their sentences. |
+| `retired[620].replaced_by` | polish out-expression.json |
+| `retired[620].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[620].date` | 2026-11-29 |
+| `retired[621].key` | ENERGY expression · decade.release.late.lived.b |
+| `retired[621].text` | These years brought {el} through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure in finishing one of them than in starting the next. |
+| `retired[621].replaced_by` | polish out-expression.json |
+| `retired[621].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[621].date` | 2026-11-29 |
+| `retired[622].key` | ENERGY expression · decade.release.late.now |
+| `retired[622].text` | This decade brings {el}, an Expression that works against your chart, as a busy tongue and an appetite that spends faster than it should. You offer your view on other people's lives before anyone asks for it. Time alone gives you back the patience to listen. |
+| `retired[622].replaced_by` | polish out-expression.json |
+| `retired[622].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[622].date` | 2026-11-29 |
+| `retired[623].key` | ENERGY expression · decade.release.lived.a |
+| `retired[623].text` | These years brought {el} as a sharp voice at work, with friction from people above you. You won respect by finishing the job before you spoke about it. |
+| `retired[623].replaced_by` | polish out-expression.json |
+| `retired[623].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[623].date` | 2026-11-29 |
+| `retired[624].key` | ENERGY expression · decade.release.lived.b |
+| `retired[624].text` | These years brought {el} through a spell of appetite and easy spending. With friends who kept you honest, you held on to the fun without losing your footing. |
+| `retired[624].replaced_by` | polish out-expression.json |
+| `retired[624].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[624].date` | 2026-11-29 |
+| `retired[625].key` | ENERGY expression · decade.release.now |
+| `retired[625].text` | This decade brings {el}, more Expression than your chart can use, a sharp voice and little patience for rules you did not write. You say what others only think, and it costs you goodwill. You keep the friendships that matter by saying a thing once and letting it rest. |
+| `retired[625].replaced_by` | polish out-expression.json |
+| `retired[625].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[625].date` | 2026-11-29 |
+| `retired[626].key` | ENERGY expression · year.even |
+| `retired[626].text` | {el} brings Expression for a whole year, output your chart can take or leave. You say what you mean at the length you mean it, and your appetites keep their ordinary size. |
+| `retired[626].replaced_by` | polish out-expression.json |
+| `retired[626].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[626].date` | 2026-11-29 |
+| `retired[627].key` | ENERGY expression · year.even.b |
+| `retired[627].text` | {el} brings Expression for a second year running, neither pushing nor holding back your chart. Your voice and your appetites stay where last year left them, as the making you do fits the hours you have. |
+| `retired[627].replaced_by` | polish out-expression.json |
+| `retired[627].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[627].date` | 2026-11-29 |
+| `retired[628].key` | ENERGY expression · year.grow |
+| `retired[628].text` | {el} brings Expression for a whole year, a voice your chart welcomes. What you make and say lands where you aim it, with pleasure in the making as well as the result. |
+| `retired[628].replaced_by` | polish out-expression.json |
+| `retired[628].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[628].date` | 2026-11-29 |
+| `retired[629].key` | ENERGY expression · year.grow.b |
+| `retired[629].text` | {el} brings Expression for a second year running, and the outlet stays open. A skill you kept for pleasure begins to pay its way, while new work comes faster than last year's did. |
+| `retired[629].replaced_by` | polish out-expression.json |
+| `retired[629].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[629].date` | 2026-11-29 |
+| `retired[630].key` | ENERGY expression · year.heavy |
+| `retired[630].text` | {el} brings Expression for a whole year, more output and appetite than your chart can use. You speak more sharply than you mean, though a pause before each reply and a friend who hears it first are always within reach. |
+| `retired[630].replaced_by` | polish out-expression.json |
+| `retired[630].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[630].date` | 2026-11-29 |
+| `retired[631].key` | ENERGY expression · year.heavy.b |
+| `retired[631].text` | {el} brings Expression for a second year running, a voice that works against your chart. Your outspokenness last year still costs you some goodwill, while finishing what you started gives you solid ground to stand on. |
+| `retired[631].replaced_by` | polish out-expression.json |
+| `retired[631].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[631].date` | 2026-11-29 |
+| `retired[632].key` | ENERGY expression · year.need |
+| `retired[632].text` | {el} brings Expression for a whole year, an outlet your chart runs short of. Words you held back find their way out, while what you make starts to be seen beyond your own circle. |
+| `retired[632].replaced_by` | polish out-expression.json |
+| `retired[632].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[632].date` | 2026-11-29 |
+| `retired[633].key` | ENERGY expression · year.need.b |
+| `retired[633].text` | {el} brings Expression for a second year running, an outlet your chart wants. Work you showed last year reaches people who were not there the first time, and your voice gets steadier with use. |
+| `retired[633].replaced_by` | polish out-expression.json |
+| `retired[633].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[633].date` | 2026-11-29 |
+| `retired[634].key` | ENERGY expression · chapter.year.grow.now |
+| `retired[634].text` | Your Early Chapter carries {el}, the energy of Expression, and your chart opens up to it. Since your first years you have sung, drawn, told stories and made up games for anyone who would join in. You speak your mind out loud, and people at home have learned to stop and listen. |
+| `retired[634].replaced_by` | polish out-expression.json |
+| `retired[634].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[634].date` | 2026-11-29 |
+| `retired[635].key` | ENERGY expression · chapter.year.release.now |
+| `retired[635].text` | Your Early Chapter carries {el}, the energy of Expression, and your chart pulls the other way. Since your first years the sharp answer has come out first, along with a wish for every treat at once. You calm down on a long walk with someone who lets you talk it all out. |
+| `retired[635].replaced_by` | polish out-expression.json |
+| `retired[635].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[635].date` | 2026-11-29 |
+| `retired[636].key` | ENERGY expression · chapter.month.grow.coming |
+| `retired[636].text` | Your Rising Chapter carries {el}, the energy of Expression, and your chart is ready to be heard. From your late teens, the things you make and say find people who want more of them. You find your own way of saying things, and people start to quote it back to you. |
+| `retired[636].replaced_by` | polish out-expression.json |
+| `retired[636].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[636].date` | 2026-11-29 |
+| `retired[637].key` | ENERGY expression · chapter.month.release.coming |
+| `retired[637].text` | Your Rising Chapter carries {el}, the energy of Expression, and your chart pushes against it. From your late teens you want to say everything and try everything, and those in charge do not always welcome it. You do your best talking after a walk on your own, when the first heat has gone. |
+| `retired[637].replaced_by` | polish out-expression.json |
+| `retired[637].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[637].date` | 2026-11-29 |
+| `retired[638].key` | ENERGY mind · chapter.day.grow.coming |
+| `retired[638].text` | Your Home Chapter carries {el}, the energy of Mind, and your chart is ready for it. From your mid-thirties, home becomes a place to rest and think, with a partner who cares for you as much as you care for them. You recover there from whatever the rest of life asks. |
+| `retired[638].replaced_by` | polish out-mind.json |
+| `retired[638].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[638].date` | 2026-11-29 |
+| `retired[639].key` | ENERGY mind · chapter.day.grow.lived |
+| `retired[639].text` | Your Home Chapter carried {el}, the energy of Mind, and your chart took all it could. Between your mid-thirties and late forties a partner looked after you, and home became the quiet place where you read and recovered. You left those years able to say what you need without apology. |
+| `retired[639].replaced_by` | polish out-mind.json |
+| `retired[639].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[639].date` | 2026-11-29 |
+| `retired[640].key` | ENERGY mind · chapter.day.grow.now |
+| `retired[640].text` | Your Home Chapter carries {el}, the energy of Mind, and your chart is grateful for it. Since your mid-thirties a partner has been your sounding board and home your place to read, rest and recover. You think things through out loud now, and the answers come quicker. |
+| `retired[640].replaced_by` | polish out-mind.json |
+| `retired[640].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[640].date` | 2026-11-29 |
+| `retired[641].key` | ENERGY mind · chapter.day.release.coming |
+| `retired[641].text` | Your Home Chapter carries {el}, the energy of Mind, an energy your chart does better without. From your mid-thirties, a careful partner and a quiet household make it easy to think things over too long. You keep the days moving by finishing one small thing before you plan the next. |
+| `retired[641].replaced_by` | polish out-mind.json |
+| `retired[641].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[641].date` | 2026-11-29 |
+| `retired[642].key` | ENERGY mind · chapter.day.release.lived |
+| `retired[642].text` | Your Home Chapter carried {el}, the energy of Mind, though your chart worked better without it. From your mid-thirties to your late forties the household was soft and settled, with every choice thought over twice. A practical project shared with a partner got you out of your head, and you left knowing that thinking needs a task. |
+| `retired[642].replaced_by` | polish out-mind.json |
+| `retired[642].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[642].date` | 2026-11-29 |
+| `retired[643].key` | ENERGY mind · chapter.day.release.now |
+| `retired[643].text` | Your Home Chapter carries {el}, the energy of Mind, one that works against your chart. Since your mid-thirties, home has offered so much comfort and counsel that your own decisions wait. You make one small decision a day alone, and your judgement comes back with use. |
+| `retired[643].replaced_by` | polish out-mind.json |
+| `retired[643].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[643].date` | 2026-11-29 |
+| `retired[644].key` | ENERGY mind · chapter.hour.grow.coming |
+| `retired[644].text` | Your Late Chapter carries {el}, the energy of Mind, and your chart opens to it. From your late forties there is time at last to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with. |
+| `retired[644].replaced_by` | polish out-mind.json |
+| `retired[644].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[644].date` | 2026-11-29 |
+| `retired[645].key` | ENERGY mind · chapter.hour.grow.now |
+| `retired[645].text` | Your Late Chapter carries {el}, the energy of Mind, and your chart has needed it for years. Since your late forties, you have read more, rested better and found a patient voice with the people after you. You give good advice now because you finally take your own. |
+| `retired[645].replaced_by` | polish out-mind.json |
+| `retired[645].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[645].date` | 2026-11-29 |
+| `retired[646].key` | ENERGY mind · chapter.hour.release.coming |
+| `retired[646].text` | Your Late Chapter carries {el}, the energy of Mind, against the pull of your chart. From your late forties, the people after you fuss over you more than you need and quiet days pile up. You stay sharp on a morning walk and one job finished before noon. |
+| `retired[646].replaced_by` | polish out-mind.json |
+| `retired[646].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[646].date` | 2026-11-29 |
+| `retired[647].key` | ENERGY mind · chapter.hour.release.now |
+| `retired[647].text` | Your Late Chapter carries {el}, the energy of Mind, and your chart holds more than it can use. Since your late forties you have been looked after and advised from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs done at your own pace. |
+| `retired[647].replaced_by` | polish out-mind.json |
+| `retired[647].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[647].date` | 2026-11-29 |
+| `retired[648].key` | ENERGY mind · chapter.month.grow.lived |
+| `retired[648].text` | Your Rising Chapter carried {el}, the energy of Mind, and your chart took it in gladly. Between your late teens and your mid-thirties a teacher and an older hand at work vouched for you, and what you studied opened doors. You came out of those years well taught and well backed. |
+| `retired[648].replaced_by` | polish out-mind.json |
+| `retired[648].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[648].date` | 2026-11-29 |
+| `retired[649].key` | ENERGY mind · chapter.month.grow.now |
+| `retired[649].text` | Your Rising Chapter carries {el}, the energy of Mind, and your chart welcomes every bit of it. Since your late teens, mentors and courses have found you at the right moments, and study has turned into standing. You learn in step with what you need, and nothing you study sits unused. |
+| `retired[649].replaced_by` | polish out-mind.json |
+| `retired[649].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[649].date` | 2026-11-29 |
+| `retired[650].key` | ENERGY mind · chapter.month.release.lived |
+| `retired[650].text` | Your Rising Chapter carried {el}, the energy of Mind, into a chart that pulled the other way. From your late teens to your mid-thirties you studied long and waited longer, with more support around you than push. Once a friend asked what you were waiting for, you started to use what you knew. |
+| `retired[650].replaced_by` | polish out-mind.json |
+| `retired[650].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[650].date` | 2026-11-29 |
+| `retired[651].key` | ENERGY mind · chapter.month.release.now |
+| `retired[651].text` | Your Rising Chapter carries {el}, the energy of Mind, and your chart leans away from it. Since your late teens you have gathered qualifications and advice faster than chances to use them. You are learning to move before you feel ready, one small step a week. |
+| `retired[651].replaced_by` | polish out-mind.json |
+| `retired[651].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[651].date` | 2026-11-29 |
+| `retired[652].key` | ENERGY mind · chapter.year.grow.lived |
+| `retired[652].text` | Your Early Chapter carried {el}, the energy of Mind, and your chart drank it in. Up to fifteen there were books and teachers and an older relative who made time to explain things. You came out of childhood with a habit of asking why that never left you. |
+| `retired[652].replaced_by` | polish out-mind.json |
+| `retired[652].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[652].date` | 2026-11-29 |
+| `retired[653].key` | ENERGY mind · chapter.year.release.lived |
+| `retired[653].text` | Your Early Chapter carried {el}, the energy of Mind, and your chart did better without it. Through your school years you were looked after closely, and others in your first home decided much for you. With afternoons outdoors on your own, you left childhood able to act as well as think. |
+| `retired[653].replaced_by` | polish out-mind.json |
+| `retired[653].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[653].date` | 2026-11-29 |
+| `retired[654].key` | ENERGY mind · chapter_domain.Career.grow |
+| `retired[654].text` | In Career, this chapter favours good advice over a bigger title, and you do your best work among people whose judgement you trust. |
+| `retired[654].replaced_by` | polish out-mind.json |
+| `retired[654].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[654].date` | 2026-11-29 |
+| `retired[655].key` | ENERGY mind · chapter_domain.Career.release |
+| `retired[655].text` | In Career, this chapter favours starting before you feel ready over one more round of preparing, but you already know enough to begin. |
+| `retired[655].replaced_by` | polish out-mind.json |
+| `retired[655].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[655].date` | 2026-11-29 |
+| `retired[656].key` | ENERGY mind · chapter_domain.Family.grow |
+| `retired[656].text` | At home, this chapter favours a quiet household over a busy one, and what you find there is the ease of being looked after. |
+| `retired[656].replaced_by` | polish out-mind.json |
+| `retired[656].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[656].date` | 2026-11-29 |
+| `retired[657].key` | ENERGY mind · chapter_domain.Family.release |
+| `retired[657].text` | At home, this chapter favours doing for others over waiting to be done for, but you grow steadier with every job you take off someone's hands. |
+| `retired[657].replaced_by` | polish out-mind.json |
+| `retired[657].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[657].date` | 2026-11-29 |
+| `retired[658].key` | ENERGY mind · chapter_domain.Growth.grow |
+| `retired[658].text` | In Growth, this chapter favours asking for help over working it out alone, and what you learn from someone patient pays you back for years. |
+| `retired[658].replaced_by` | polish out-mind.json |
+| `retired[658].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[658].date` | 2026-11-29 |
+| `retired[659].key` | ENERGY mind · chapter_domain.Growth.release |
+| `retired[659].text` | In Growth, this chapter favours practice over theory, and you learn more from one real attempt than from a shelf of advice. |
+| `retired[659].replaced_by` | polish out-mind.json |
+| `retired[659].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[659].date` | 2026-11-29 |
+| `retired[660].key` | ENERGY mind · chapter_domain.Health.grow |
+| `retired[660].text` | In Health, this chapter favours resting before you are tired over pushing through, but you gather strength from long sleeps and slow mornings. |
+| `retired[660].replaced_by` | polish out-mind.json |
+| `retired[660].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[660].date` | 2026-11-29 |
+| `retired[661].key` | ENERGY mind · chapter_domain.Health.release |
+| `retired[661].text` | In Health, this chapter favours getting up and out over lying low, but you are brightest on days when your body has been busy before noon. |
+| `retired[661].replaced_by` | polish out-mind.json |
+| `retired[661].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[661].date` | 2026-11-29 |
+| `retired[662].key` | ENERGY mind · chapter_domain.Love.grow |
+| `retired[662].text` | In Love, this chapter favours being cared for over proving you need nothing, but you let a partner look after you without keeping score. |
+| `retired[662].replaced_by` | polish out-mind.json |
+| `retired[662].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[662].date` | 2026-11-29 |
+| `retired[663].key` | ENERGY mind · chapter_domain.Love.release |
+| `retired[663].text` | In Love, this chapter favours giving care over waiting for it, and the closeness you share with a partner comes with your hands on the same job. |
+| `retired[663].replaced_by` | polish out-mind.json |
+| `retired[663].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[663].date` | 2026-11-29 |
+| `retired[664].key` | ENERGY mind · chapter_domain.Mind.grow |
+| `retired[664].text` | In your thinking, this chapter favours slow reading over quick answers, and what you take in from books and patient people stays with you. |
+| `retired[664].replaced_by` | polish out-mind.json |
+| `retired[664].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[664].date` | 2026-11-29 |
+| `retired[665].key` | ENERGY mind · chapter_domain.Mind.release |
+| `retired[665].text` | In your thinking, this chapter favours a decision made over a question kept open, but you see further once you have taken the first step. |
+| `retired[665].replaced_by` | polish out-mind.json |
+| `retired[665].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[665].date` | 2026-11-29 |
+| `retired[666].key` | ENERGY mind · chapter_domain.Social.grow |
+| `retired[666].text` | With friends, this chapter favours a long talk with someone wise over a noisy night, and the few people you lean on are the ones who see you clearly. |
+| `retired[666].replaced_by` | polish out-mind.json |
+| `retired[666].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[666].date` | 2026-11-29 |
+| `retired[667].key` | ENERGY mind · chapter_domain.Social.release |
+| `retired[667].text` | With friends, this chapter favours making plans over mulling them over, and you are the one who books the table and turns up first. |
+| `retired[667].replaced_by` | polish out-mind.json |
+| `retired[667].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[667].date` | 2026-11-29 |
+| `retired[668].key` | ENERGY mind · chapter_domain.Wealth.grow |
+| `retired[668].text` | In Wealth, this chapter favours slow learning over quick gains, but you earn more once you understand where your money goes. |
+| `retired[668].replaced_by` | polish out-mind.json |
+| `retired[668].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[668].date` | 2026-11-29 |
+| `retired[669].key` | ENERGY mind · chapter_domain.Wealth.release |
+| `retired[669].text` | In Wealth, this chapter favours acting on a plan over perfecting it, but you gain more from the first small move than from weeks of reading. |
+| `retired[669].replaced_by` | polish out-mind.json |
+| `retired[669].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[669].date` | 2026-11-29 |
+| `retired[670].key` | ENERGY mind · chapter_manual.grow |
+| `retired[670].text` | This chapter feeds you with learning, help and rest. You draw the most from it through slow study and the people who back you. |
+| `retired[670].replaced_by` | polish out-mind.json |
+| `retired[670].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[670].date` | 2026-11-29 |
+| `retired[671].key` | ENERGY mind · chapter_manual.release |
+| `retired[671].text` | This chapter wraps you in more thought and shelter than you can use. You are lighter on days when your hands are busy and one question gets settled. |
+| `retired[671].replaced_by` | polish out-mind.json |
+| `retired[671].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[671].date` | 2026-11-29 |
+| `retired[672].key` | ENERGY mind · decade.grow.coming.a |
+| `retired[672].text` | This decade brings {el} and the chance to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you. |
+| `retired[672].replaced_by` | polish out-mind.json |
+| `retired[672].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[672].date` | 2026-11-29 |
+| `retired[673].key` | ENERGY mind · decade.grow.coming.b |
+| `retired[673].text` | This decade brings {el} with helpers who turn up just when you need them. You accept support without keeping score, and rest comes easily. |
+| `retired[673].replaced_by` | polish out-mind.json |
+| `retired[673].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[673].date` | 2026-11-29 |
+| `retired[674].key` | ENERGY mind · decade.grow.early.a |
+| `retired[674].text` | These years brought {el}, and a teacher or a book that opened the world to you. You learned that questions were welcome, and you kept asking them. |
+| `retired[674].replaced_by` | polish out-mind.json |
+| `retired[674].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[674].date` | 2026-11-29 |
+| `retired[675].key` | ENERGY mind · decade.grow.early.b |
+| `retired[675].text` | These years brought {el} through an older relative whose care asked nothing back. You learned early what it was to feel safe, and it stayed with you. |
+| `retired[675].replaced_by` | polish out-mind.json |
+| `retired[675].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[675].date` | 2026-11-29 |
+| `retired[676].key` | ENERGY mind · decade.grow.late.coming.a |
+| `retired[676].text` | This decade brings {el} as the quiet to learn something new, a language, an instrument or a subject that pulls at you. You read slowly and teach a little of what you know to someone younger. |
+| `retired[676].replaced_by` | polish out-mind.json |
+| `retired[676].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[676].date` | 2026-11-29 |
+| `retired[677].key` | ENERGY mind · decade.grow.late.coming.b |
+| `retired[677].text` | This decade brings {el} through friends and younger relatives who call by and stay for tea. You accept their care easily, and the house feels fuller for it. |
+| `retired[677].replaced_by` | polish out-mind.json |
+| `retired[677].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[677].date` | 2026-11-29 |
+| `retired[678].key` | ENERGY mind · decade.grow.late.lived.a |
+| `retired[678].text` | These years brought {el} as time to read and think about your own life. You understood old choices better and forgave a few of them. |
+| `retired[678].replaced_by` | polish out-mind.json |
+| `retired[678].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[678].date` | 2026-11-29 |
+| `retired[679].key` | ENERGY mind · decade.grow.late.lived.b |
+| `retired[679].text` | These years brought {el} through people who looked out for you, a friend at the door and help that came before you asked. You took the care you were given and slept better for it. |
+| `retired[679].replaced_by` | polish out-mind.json |
+| `retired[679].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[679].date` | 2026-11-29 |
+| `retired[680].key` | ENERGY mind · decade.grow.late.now |
+| `retired[680].text` | This decade brings {el}, a Mind your chart welcomes, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks. |
+| `retired[680].replaced_by` | polish out-mind.json |
+| `retired[680].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[680].date` | 2026-11-29 |
+| `retired[681].key` | ENERGY mind · decade.grow.lived.a |
+| `retired[681].text` | These years brought {el} through study, a course or a training that finally fitted. You gained a way of thinking that you still use. |
+| `retired[681].replaced_by` | polish out-mind.json |
+| `retired[681].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[681].date` | 2026-11-29 |
+| `retired[682].key` | ENERGY mind · decade.grow.lived.b |
+| `retired[682].text` | These years brought {el}, a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you nothing. |
+| `retired[682].replaced_by` | polish out-mind.json |
+| `retired[682].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[682].date` | 2026-11-29 |
+| `retired[683].key` | ENERGY mind · decade.grow.now |
+| `retired[683].text` | This decade brings {el}, the Mind your chart welcomes, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology. |
+| `retired[683].replaced_by` | polish out-mind.json |
+| `retired[683].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[683].date` | 2026-11-29 |
+| `retired[684].key` | ENERGY mind · decade.release.coming.a |
+| `retired[684].text` | This decade brings {el} as advice you never asked for, from people who mean well. You trust your own reading of things after a walk alone clears the noise. |
+| `retired[684].replaced_by` | polish out-mind.json |
+| `retired[684].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[684].date` | 2026-11-29 |
+| `retired[685].key` | ENERGY mind · decade.release.coming.b |
+| `retired[685].text` | This decade brings {el} with endless reading and plans that stall before they start. You get unstuck by closing one small task before you plan another. |
+| `retired[685].replaced_by` | polish out-mind.json |
+| `retired[685].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[685].date` | 2026-11-29 |
+| `retired[686].key` | ENERGY mind · decade.release.early.a |
+| `retired[686].text` | These years brought {el}, more thinking than your chart could use, while other children jumped in before you. With a friend who went first, you learned to try before you felt sure. |
+| `retired[686].replaced_by` | polish out-mind.json |
+| `retired[686].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[686].date` | 2026-11-29 |
+| `retired[687].key` | ENERGY mind · decade.release.early.b |
+| `retired[687].text` | These years brought {el} as grown-ups who did the things you could already do yourself. Out of doors on your own, you found out what you could manage. |
+| `retired[687].replaced_by` | polish out-mind.json |
+| `retired[687].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[687].date` | 2026-11-29 |
+| `retired[688].key` | ENERGY mind · decade.release.late.coming.a |
+| `retired[688].text` | This decade brings {el} as long evenings for turning the past over and over. You keep the thinking in its place with a daily walk and a task finished before dark. |
+| `retired[688].replaced_by` | polish out-mind.json |
+| `retired[688].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[688].date` | 2026-11-29 |
+| `retired[689].key` | ENERGY mind · decade.release.late.coming.b |
+| `retired[689].text` | This decade brings {el} as plans for the house and the garden that stay on paper. You get them moving one plain step at a time, with someone close lending a hand. |
+| `retired[689].replaced_by` | polish out-mind.json |
+| `retired[689].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[689].date` | 2026-11-29 |
+| `retired[690].key` | ENERGY mind · decade.release.late.lived.a |
+| `retired[690].text` | These years brought {el} as more worry than the days called for, and plans that stayed on the kitchen table. You walked each afternoon, and the plans began to move with you. |
+| `retired[690].replaced_by` | polish out-mind.json |
+| `retired[690].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[690].date` | 2026-11-29 |
+| `retired[691].key` | ENERGY mind · decade.release.late.lived.b |
+| `retired[691].text` | These years brought {el} as care you did not need, people doing for you what you could still do yourself. You kept your own pace and said no, kindly, to the help you did not want. |
+| `retired[691].replaced_by` | polish out-mind.json |
+| `retired[691].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[691].date` | 2026-11-29 |
+| `retired[692].key` | ENERGY mind · decade.release.late.now |
+| `retired[692].text` | This decade brings {el} as worry for the people after you and care pressed on you unasked, a Mind that works against your chart. Days fill with thinking while the doing waits. You find your footing in plain acts, a walk or a meal cooked from scratch. |
+| `retired[692].replaced_by` | polish out-mind.json |
+| `retired[692].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[692].date` | 2026-11-29 |
+| `retired[693].key` | ENERGY mind · decade.release.lived.a |
+| `retired[693].text` | These years brought {el} and more study than action, and what you knew sat waiting for use. You got moving one small step at a time, until the knowing began to earn its keep. |
+| `retired[693].replaced_by` | polish out-mind.json |
+| `retired[693].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[693].date` | 2026-11-29 |
+| `retired[694].key` | ENERGY mind · decade.release.lived.b |
+| `retired[694].text` | These years brought {el} as a comfortable shelter that made it easy to stay put. You left it when a friend needed a hand, and found you were braver than you thought. |
+| `retired[694].replaced_by` | polish out-mind.json |
+| `retired[694].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[694].date` | 2026-11-29 |
+| `retired[695].key` | ENERGY mind · decade.release.now |
+| `retired[695].text` | This decade brings {el}, more Mind than your chart can use, with plans that stay plans and help you never asked for. You think a step too long before each move. You find your footing by doing one thing at a time, and the plans get going. |
+| `retired[695].replaced_by` | polish out-mind.json |
+| `retired[695].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[695].date` | 2026-11-29 |
+| `retired[696].key` | ENERGY mind · year.even |
+| `retired[696].text` | {el} brings Mind for a whole year, neither a lift nor a load for your chart. Advice and shelter come at their usual pace, and what you learn sits beside what you know. |
+| `retired[696].replaced_by` | polish out-mind.json |
+| `retired[696].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[696].date` | 2026-11-29 |
+| `retired[697].key` | ENERGY mind · year.even.b |
+| `retired[697].text` | {el} brings Mind for a second year running, steady support your chart takes in its stride. Your reading, your rest and the people you ask for advice keep the shape they had last year. |
+| `retired[697].replaced_by` | polish out-mind.json |
+| `retired[697].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[697].date` | 2026-11-29 |
+| `retired[698].key` | ENERGY mind · year.grow |
+| `retired[698].text` | {el} brings Mind for a whole year, shelter your chart welcomes. Your thinking slows to a useful pace, with help offered before you ask for it. |
+| `retired[698].replaced_by` | polish out-mind.json |
+| `retired[698].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[698].date` | 2026-11-29 |
+| `retired[699].key` | ENERGY mind · year.grow.b |
+| `retired[699].text` | {el} brings Mind for a second year running, and the help holds. Someone you trust stays within reach, while a question you opened last year gets the time it deserves. |
+| `retired[699].replaced_by` | polish out-mind.json |
+| `retired[699].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[699].date` | 2026-11-29 |
+| `retired[700].key` | ENERGY mind · year.heavy |
+| `retired[700].text` | {el} brings Mind for a whole year, thought that works against your chart. What you have planned stays on paper, though one plain task at a time puts your hands to work. |
+| `retired[700].replaced_by` | polish out-mind.json |
+| `retired[700].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[700].date` | 2026-11-29 |
+| `retired[701].key` | ENERGY mind · year.heavy.b |
+| `retired[701].text` | {el} brings Mind for a second year running, and its comfort works against your chart. Doubts from last year linger, but you have time alone outdoors and someone close who hears them out. |
+| `retired[701].replaced_by` | polish out-mind.json |
+| `retired[701].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[701].date` | 2026-11-29 |
+| `retired[702].key` | ENERGY mind · year.need |
+| `retired[702].text` | {el} brings Mind for a whole year, a support your chart runs short of. Each question you carry finds someone who knows the answer and has the patience to give it. |
+| `retired[702].replaced_by` | polish out-mind.json |
+| `retired[702].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[702].date` | 2026-11-29 |
+| `retired[703].key` | ENERGY mind · year.need.b |
+| `retired[703].text` | {el} brings Mind for a second year running, support your chart still runs short of. What you started to understand last year now holds weight, and people come to you to check their thinking. |
+| `retired[703].replaced_by` | polish out-mind.json |
+| `retired[703].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[703].date` | 2026-11-29 |
+| `retired[704].key` | ENERGY mind · chapter.year.grow.now |
+| `retired[704].text` | Your Early Chapter carries {el}, the energy of Mind, and your chart soaks it up. Since your first years someone at home has made time to answer your questions, and books have kept you company on slow days. You think things through before you speak, and what you notice is usually right. |
+| `retired[704].replaced_by` | polish out-mind.json |
+| `retired[704].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[704].date` | 2026-11-29 |
+| `retired[705].key` | ENERGY mind · chapter.year.release.now |
+| `retired[705].text` | Your Early Chapter carries {el}, the energy of Mind, and your chart does better without it. Since your first years the grown-ups around you have worried on your behalf and smoothed each path before you reached it. You grow surer each time you try something on your own and get it done without help. |
+| `retired[705].replaced_by` | polish out-mind.json |
+| `retired[705].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[705].date` | 2026-11-29 |
+| `retired[706].key` | ENERGY mind · chapter.month.grow.coming |
+| `retired[706].text` | Your Rising Chapter carries {el}, the energy of Mind, and your chart opens its doors to it. From your late teens, people who know more than you take an interest, and what you study turns into something you can use. You find the people worth learning from, and they find you too. |
+| `retired[706].replaced_by` | polish out-mind.json |
+| `retired[706].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[706].date` | 2026-11-29 |
+| `retired[707].key` | ENERGY mind · chapter.month.release.coming |
+| `retired[707].text` | Your Rising Chapter carries {el}, the energy of Mind, and your chart would rather go without it. From your late teens there is always one more course to finish and one more opinion to ask before you begin. You get going by trying things half prepared, and they work more often than you think. |
+| `retired[707].replaced_by` | polish out-mind.json |
+| `retired[707].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[707].date` | 2026-11-29 |
+| `retired[708].key` | ENERGY order · chapter.day.grow.coming |
+| `retired[708].text` | Your Home Chapter carries {el}, the energy of Order, and your chart is ready for it. From your mid-thirties, home takes a firmer form, with a partner who keeps you to your word and duties that give the week its frame. You settle into that shape, and the relief surprises you. |
+| `retired[708].replaced_by` | polish out-order.json |
+| `retired[708].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[708].date` | 2026-11-29 |
+| `retired[709].key` | ENERGY order · chapter.day.grow.lived |
+| `retired[709].text` | Your Home Chapter carried {el}, the energy of Order, and your chart welcomed its firm hand. From your mid-thirties to your late forties the household ran on agreements you and a partner kept, and every promise added to your name. You came away with a home in good order and a reputation for doing what you said. |
+| `retired[709].replaced_by` | polish out-order.json |
+| `retired[709].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[709].date` | 2026-11-29 |
+| `retired[710].key` | ENERGY order · chapter.day.grow.now |
+| `retired[710].text` | Your Home Chapter carries {el}, the energy of Order, and your chart has needed it for years. Since your mid-thirties home has given you a clear place, a partner who counts on you and routines that hold the week together. You know what each day asks of you, and the week stands straighter for it. |
+| `retired[710].replaced_by` | polish out-order.json |
+| `retired[710].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[710].date` | 2026-11-29 |
+| `retired[711].key` | ENERGY order · chapter.day.release.coming |
+| `retired[711].text` | Your Home Chapter carries {el}, the energy of Order, and your chart pushes against it. From your mid-thirties the household brings obligation on obligation, a partner's expectations and a calendar that rarely clears. With time alone in a corner of your own, you keep your temper where others lose theirs. |
+| `retired[711].replaced_by` | polish out-order.json |
+| `retired[711].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[711].date` | 2026-11-29 |
+| `retired[712].key` | ENERGY order · chapter.day.release.lived |
+| `retired[712].text` | Your Home Chapter carried {el}, the energy of Order, and your chart was already stretched by it. From your mid-thirties to your late forties home was full of duties, a partner's standards and a household that expected you on time. Someone who looked after you steadied you, and you learned to set down what was never yours to hold. |
+| `retired[712].replaced_by` | polish out-order.json |
+| `retired[712].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[712].date` | 2026-11-29 |
+| `retired[713].key` | ENERGY order · chapter.day.release.now |
+| `retired[713].text` | Your Home Chapter carries {el}, the energy of Order, one that works against your chart. Since your mid-thirties, home has come with rules and duties, a partner with firm views and a household that runs on schedule. You bend more than you would choose, and a walk with someone who hears you out straightens you by morning. |
+| `retired[713].replaced_by` | polish out-order.json |
+| `retired[713].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[713].date` | 2026-11-29 |
+| `retired[714].key` | ENERGY order · chapter.hour.grow.coming |
+| `retired[714].text` | Your Late Chapter carries {el}, the energy of Order, and your chart still has use for it. From your late forties what you have built gives you a standing others look to, and the people after you ask how things should be done. You give them rules worth keeping, the first of which you keep yourself. |
+| `retired[714].replaced_by` | polish out-order.json |
+| `retired[714].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[714].date` | 2026-11-29 |
+| `retired[715].key` | ENERGY order · chapter.hour.grow.now |
+| `retired[715].text` | Your Late Chapter carries {el}, the energy of Order, and your chart has been glad to have it. Since your late forties you have held a settled place, the one whose word decides and whose standards the people after you take up. You give that authority daily attention, and you carry it lightly. |
+| `retired[715].replaced_by` | polish out-order.json |
+| `retired[715].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[715].date` | 2026-11-29 |
+| `retired[716].key` | ENERGY order · chapter.hour.release.coming |
+| `retired[716].text` | Your Late Chapter carries {el}, the energy of Order, though your chart would rather do without it. From your late forties duty follows you, with the people after you to answer for and a name you are expected to uphold. You find quiet hours for something of your own, and the weight is lighter on the days you do. |
+| `retired[716].replaced_by` | polish out-order.json |
+| `retired[716].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[716].date` | 2026-11-29 |
+| `retired[717].key` | ENERGY order · chapter.hour.release.now |
+| `retired[717].text` | Your Late Chapter carries {el}, the energy of Order, and your chart wants less of it. Since your late forties you have been the one held responsible, for what you built and for how the people after you turn out. You turn down the smaller claims, and there is freedom in no longer having the final word. |
+| `retired[717].replaced_by` | polish out-order.json |
+| `retired[717].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[717].date` | 2026-11-29 |
+| `retired[718].key` | ENERGY order · chapter.month.grow.lived |
+| `retired[718].text` | Your Rising Chapter carried {el}, the energy of Order, and your chart took to it at once. Between your late teens and your mid-thirties you found roles that fitted, with standards to meet and someone senior who noticed. You left those years with a name people trusted. |
+| `retired[718].replaced_by` | polish out-order.json |
+| `retired[718].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[718].date` | 2026-11-29 |
+| `retired[719].key` | ENERGY order · chapter.month.grow.now |
+| `retired[719].text` | Your Rising Chapter carries {el}, the energy of Order, and your chart takes to it. Since your late teens, work and study have given you titles to earn and people who hold you to account. You answer to them well, and each role you take on makes you more yourself. |
+| `retired[719].replaced_by` | polish out-order.json |
+| `retired[719].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[719].date` | 2026-11-29 |
+| `retired[720].key` | ENERGY order · chapter.month.release.lived |
+| `retired[720].text` | Your Rising Chapter carried {el}, the energy of Order, and your chart chafed against it. From your late teens to your mid-thirties work came with tight rules and managers who watched closely, and bending to fit cost you more than you showed. With loyal friends to keep you level, you came out able to stand firm under pressure. |
+| `retired[720].replaced_by` | polish out-order.json |
+| `retired[720].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[720].date` | 2026-11-29 |
+| `retired[721].key` | ENERGY order · chapter.month.release.now |
+| `retired[721].text` | Your Rising Chapter carries {el}, the energy of Order, and your chart already strains under it. Since your late teens you have answered to managers, tutors and deadlines that rarely let up. With friends who knew you before any of it, you keep a part of yourself no role can claim. |
+| `retired[721].replaced_by` | polish out-order.json |
+| `retired[721].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[721].date` | 2026-11-29 |
+| `retired[722].key` | ENERGY order · chapter.year.grow.lived |
+| `retired[722].text` | Your Early Chapter carried {el}, the energy of Order, and your chart was the better for it. Your first home had an older relative whose word counted and rules everyone kept, and school gave each day a set shape. You grew up knowing where you stood, and that knowing held you upright. |
+| `retired[722].replaced_by` | polish out-order.json |
+| `retired[722].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[722].date` | 2026-11-29 |
+| `retired[723].key` | ENERGY order · chapter.year.release.lived |
+| `retired[723].text` | Your Early Chapter carried {el}, the energy of Order, into a chart that already bent under it. Your first home asked a great deal of a child, strict hours and an older relative who expected more than you could give. You had one person there who softened things, and their kindness became a quiet strength of your own. |
+| `retired[723].replaced_by` | polish out-order.json |
+| `retired[723].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[723].date` | 2026-11-29 |
+| `retired[724].key` | ENERGY order · chapter_domain.Career.grow |
+| `retired[724].text` | In Career, this chapter favours a role with clear duties over a free hand, and what you promise and deliver earns you a name for being reliable. |
+| `retired[724].replaced_by` | polish out-order.json |
+| `retired[724].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[724].date` | 2026-11-29 |
+| `retired[725].key` | ENERGY order · chapter_domain.Career.release |
+| `retired[725].text` | In Career, this chapter favours one commitment over several, but you do your best with fewer people to answer to. |
+| `retired[725].replaced_by` | polish out-order.json |
+| `retired[725].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[725].date` | 2026-11-29 |
+| `retired[726].key` | ENERGY order · chapter_domain.Family.grow |
+| `retired[726].text` | At home, this chapter favours set routines over loose ones, and what you decide becomes the way the household runs. |
+| `retired[726].replaced_by` | polish out-order.json |
+| `retired[726].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[726].date` | 2026-11-29 |
+| `retired[727].key` | ENERGY order · chapter_domain.Family.release |
+| `retired[727].text` | At home, this chapter favours letting small things slide over keeping every standard, but you relax in a house that forgives a little mess. |
+| `retired[727].replaced_by` | polish out-order.json |
+| `retired[727].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[727].date` | 2026-11-29 |
+| `retired[728].key` | ENERGY order · chapter_domain.Growth.grow |
+| `retired[728].text` | In Growth, this chapter favours a clear standard over guessing at your progress, but you rise fastest when someone you respect tests what you know. |
+| `retired[728].replaced_by` | polish out-order.json |
+| `retired[728].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[728].date` | 2026-11-29 |
+| `retired[729].key` | ENERGY order · chapter_domain.Growth.release |
+| `retired[729].text` | In Growth, this chapter favours learning at your own pace over chasing approval, but you grow most where nobody is marking you. |
+| `retired[729].replaced_by` | polish out-order.json |
+| `retired[729].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[729].date` | 2026-11-29 |
+| `retired[730].key` | ENERGY order · chapter_domain.Health.grow |
+| `retired[730].text` | In Health, this chapter favours regular meals and set hours over grazing through the day, and the energy you have rises once your days run to a pattern. |
+| `retired[730].replaced_by` | polish out-order.json |
+| `retired[730].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[730].date` | 2026-11-29 |
+| `retired[731].key` | ENERGY order · chapter_domain.Health.release |
+| `retired[731].text` | In Health, this chapter favours rest over endurance, and you recover faster when you stop proving you can take the strain. |
+| `retired[731].replaced_by` | polish out-order.json |
+| `retired[731].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[731].date` | 2026-11-29 |
+| `retired[732].key` | ENERGY order · chapter_domain.Love.grow |
+| `retired[732].text` | In Love, this chapter favours making firm plans with a partner over drifting, and you feel safest when the two of you agree on how the house runs. |
+| `retired[732].replaced_by` | polish out-order.json |
+| `retired[732].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[732].date` | 2026-11-29 |
+| `retired[733].key` | ENERGY order · chapter_domain.Love.release |
+| `retired[733].text` | In Love, this chapter favours saying no out loud over going along in silence, but you stay close by disagreeing in the open. |
+| `retired[733].replaced_by` | polish out-order.json |
+| `retired[733].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[733].date` | 2026-11-29 |
+| `retired[734].key` | ENERGY order · chapter_domain.Mind.grow |
+| `retired[734].text` | In your thinking, this chapter favours a clear method over loose ideas, but you think best with a plain goal and a date to meet it. |
+| `retired[734].replaced_by` | polish out-order.json |
+| `retired[734].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[734].date` | 2026-11-29 |
+| `retired[735].key` | ENERGY order · chapter_domain.Mind.release |
+| `retired[735].text` | In your thinking, this chapter favours your own judgement over other people's expectations, but you think most freely on an afternoon that belongs to no one else. |
+| `retired[735].replaced_by` | polish out-order.json |
+| `retired[735].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[735].date` | 2026-11-29 |
+| `retired[736].key` | ENERGY order · chapter_domain.Social.grow |
+| `retired[736].text` | With friends, this chapter favours people who turn up on time over people who keep you amused, and you gain standing in groups that have a purpose. |
+| `retired[736].replaced_by` | polish out-order.json |
+| `retired[736].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[736].date` | 2026-11-29 |
+| `retired[737].key` | ENERGY order · chapter_domain.Social.release |
+| `retired[737].text` | With friends, this chapter favours easy company over clubs with duties, and you recover from a demanding week among people who expect nothing formal of you. |
+| `retired[737].replaced_by` | polish out-order.json |
+| `retired[737].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[737].date` | 2026-11-29 |
+| `retired[738].key` | ENERGY order · chapter_domain.Wealth.grow |
+| `retired[738].text` | In Wealth, this chapter favours money that arrives on a fixed day over a gamble, and what you build comes from sums you can count on. |
+| `retired[738].replaced_by` | polish out-order.json |
+| `retired[738].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[738].date` | 2026-11-29 |
+| `retired[739].key` | ENERGY order · chapter_domain.Wealth.release |
+| `retired[739].text` | In Wealth, this chapter favours money you control over money tied to someone else's terms, and you breathe easier with fewer loans and contracts in your name. |
+| `retired[739].replaced_by` | polish out-order.json |
+| `retired[739].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[739].date` | 2026-11-29 |
+| `retired[740].key` | ENERGY order · chapter_manual.grow |
+| `retired[740].text` | This chapter puts a frame around your strength, one your chart welcomes. You do your best work inside clear roles and firm deadlines. |
+| `retired[740].replaced_by` | polish out-order.json |
+| `retired[740].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[740].date` | 2026-11-29 |
+| `retired[741].key` | ENERGY order · chapter_manual.release |
+| `retired[741].text` | This chapter bears down on you from outside. You carry it best with something of your own it cannot reach, a friend, a slower pace or a quiet place. |
+| `retired[741].replaced_by` | polish out-order.json |
+| `retired[741].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[741].date` | 2026-11-29 |
+| `retired[742].key` | ENERGY order · decade.grow.coming.a |
+| `retired[742].text` | This decade brings {el} as pressure you can use, a hard deadline or a role with stakes. You think more clearly with the clock running. |
+| `retired[742].replaced_by` | polish out-order.json |
+| `retired[742].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[742].date` | 2026-11-29 |
+| `retired[743].key` | ENERGY order · decade.grow.coming.b |
+| `retired[743].text` | This decade brings {el} and a reputation that arrives before you do, with people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience. |
+| `retired[743].replaced_by` | polish out-order.json |
+| `retired[743].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[743].date` | 2026-11-29 |
+| `retired[744].key` | ENERGY order · decade.grow.early.a |
+| `retired[744].text` | These years brought {el}, with school rules and a teacher who expected a lot. You rose to it, and you liked being measured against a clear standard. |
+| `retired[744].replaced_by` | polish out-order.json |
+| `retired[744].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[744].date` | 2026-11-29 |
+| `retired[745].key` | ENERGY order · decade.grow.early.b |
+| `retired[745].text` | These years brought {el} through a duty someone in your first home trusted you with. You took it seriously and grew up a little faster for it. |
+| `retired[745].replaced_by` | polish out-order.json |
+| `retired[745].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[745].date` | 2026-11-29 |
+| `retired[746].key` | ENERGY order · decade.grow.late.coming.a |
+| `retired[746].text` | This decade brings {el} as a settled order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you. |
+| `retired[746].replaced_by` | polish out-order.json |
+| `retired[746].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[746].date` | 2026-11-29 |
+| `retired[747].key` | ENERGY order · decade.grow.late.coming.b |
+| `retired[747].text` | This decade brings {el} through a name people respect, with friends and younger relatives turning to you for a fair word. You answer plainly, and your judgement settles more than one quarrel. |
+| `retired[747].replaced_by` | polish out-order.json |
+| `retired[747].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[747].date` | 2026-11-29 |
+| `retired[748].key` | ENERGY order · decade.grow.late.lived.a |
+| `retired[748].text` | These years brought {el} as standing among friends and neighbours, a voice others consulted on what was fair. You kept your word in small things, and people trusted you with large ones. |
+| `retired[748].replaced_by` | polish out-order.json |
+| `retired[748].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[748].date` | 2026-11-29 |
+| `retired[749].key` | ENERGY order · decade.grow.late.lived.b |
+| `retired[749].text` | These years brought {el} in a role you took on, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who counted on it. |
+| `retired[749].replaced_by` | polish out-order.json |
+| `retired[749].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[749].date` | 2026-11-29 |
+| `retired[750].key` | ENERGY order · decade.grow.late.now |
+| `retired[750].text` | This decade brings {el} to your place in the family and among friends, the Order your chart wants. People count on you to keep things fair and on time, and the role gives your days a frame. You take the duty seriously and find it asks something of you every week. |
+| `retired[750].replaced_by` | polish out-order.json |
+| `retired[750].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[750].date` | 2026-11-29 |
+| `retired[751].key` | ENERGY order · decade.grow.lived.a |
+| `retired[751].text` | These years brought {el} and a role with a title, a place in a structure that gave your days a shape. You kept your word to the people above you, and they noticed. |
+| `retired[751].replaced_by` | polish out-order.json |
+| `retired[751].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[751].date` | 2026-11-29 |
+| `retired[752].key` | ENERGY order · decade.grow.lived.b |
+| `retired[752].text` | These years brought {el}, a stretch of reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight. |
+| `retired[752].replaced_by` | polish out-order.json |
+| `retired[752].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[752].date` | 2026-11-29 |
+| `retired[753].key` | ENERGY order · decade.grow.now |
+| `retired[753].text` | This decade brings {el}, the Order your chart welcomes. It gives your strength a shape, with a clear role and people who rely on you to keep it. You take on more than you planned, and the weight steadies you. |
+| `retired[753].replaced_by` | polish out-order.json |
+| `retired[753].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[753].date` | 2026-11-29 |
+| `retired[754].key` | ENERGY order · decade.release.coming.a |
+| `retired[754].text` | This decade brings {el} as deadlines that stack up and people above you who want more. A quiet home and real rest carry you, and you meet the pressure fresher than those around you. |
+| `retired[754].replaced_by` | polish out-order.json |
+| `retired[754].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[754].date` | 2026-11-29 |
+| `retired[755].key` | ENERGY order · decade.release.coming.b |
+| `retired[755].text` | This decade brings {el} under a brighter spotlight, with your name on things and people watching how you handle them. What sees you through is saying no to the jobs that are not yours. |
+| `retired[755].replaced_by` | polish out-order.json |
+| `retired[755].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[755].date` | 2026-11-29 |
+| `retired[756].key` | ENERGY order · decade.release.early.a |
+| `retired[756].text` | These years brought {el} as strict rules and grown-ups who were quick to correct you. You kept a corner of calm for yourself, a quiet place no one else entered. |
+| `retired[756].replaced_by` | polish out-order.json |
+| `retired[756].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[756].date` | 2026-11-29 |
+| `retired[757].key` | ENERGY order · decade.release.early.b |
+| `retired[757].text` | These years brought {el}, with tests and comparisons that weighed on you at school. Someone at home who never hurried you helped you through, and you learned that slow was not the same as wrong. |
+| `retired[757].replaced_by` | polish out-order.json |
+| `retired[757].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[757].date` | 2026-11-29 |
+| `retired[758].key` | ENERGY order · decade.release.late.coming.a |
+| `retired[758].text` | This decade brings {el} as the role of keeping everyone else's plans in order. You meet it at your own pace and turn down whatever belongs to someone else. |
+| `retired[758].replaced_by` | polish out-order.json |
+| `retired[758].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[758].date` | 2026-11-29 |
+| `retired[759].key` | ENERGY order · decade.release.late.coming.b |
+| `retired[759].text` | This decade brings {el} with a name to live up to and eyes on how you carry it. You set it down each evening with someone close who wants nothing from your name. |
+| `retired[759].replaced_by` | polish out-order.json |
+| `retired[759].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[759].date` | 2026-11-29 |
+| `retired[760].key` | ENERGY order · decade.release.late.lived.a |
+| `retired[760].text` | These years brought {el} as duties to the people after you and a calendar others filled. You learned to say no without guilt and kept one day a week for yourself. |
+| `retired[760].replaced_by` | polish out-order.json |
+| `retired[760].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[760].date` | 2026-11-29 |
+| `retired[761].key` | ENERGY order · decade.release.late.lived.b |
+| `retired[761].text` | These years brought {el} from family and neighbours, with everyone sure of what you owed them. You found rest with a friend who asked nothing of you. |
+| `retired[761].replaced_by` | polish out-order.json |
+| `retired[761].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[761].date` | 2026-11-29 |
+| `retired[762].key` | ENERGY order · decade.release.late.now |
+| `retired[762].text` | This decade brings {el}, an Order that works against your chart, as duties that land on you because others expect you to take them. The family calendar is yours to fill, and other people set its pace. What carries you is a walk most mornings and one friend you can be idle with. |
+| `retired[762].replaced_by` | polish out-order.json |
+| `retired[762].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[762].date` | 2026-11-29 |
+| `retired[763].key` | ENERGY order · decade.release.lived.a |
+| `retired[763].text` | These years brought {el} from above, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself. |
+| `retired[763].replaced_by` | polish out-order.json |
+| `retired[763].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[763].date` | 2026-11-29 |
+| `retired[764].key` | ENERGY order · decade.release.lived.b |
+| `retired[764].text` | These years brought {el} through obligations you never chose, roles that others expected you to fill. A friend who listened carried you through them, and you kept your own counsel. |
+| `retired[764].replaced_by` | polish out-order.json |
+| `retired[764].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[764].date` | 2026-11-29 |
+| `retired[765].key` | ENERGY order · decade.release.now |
+| `retired[765].text` | This decade brings {el}, more Order than your chart can use, with deadlines and people who judge your work. The pressure comes from every side at once. You get through on the backing of someone you trust and a pace you refuse to rush. |
+| `retired[765].replaced_by` | polish out-order.json |
+| `retired[765].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[765].date` | 2026-11-29 |
+| `retired[766].key` | ENERGY order · year.even |
+| `retired[766].text` | {el} brings Order for a whole year, neither a prop nor a burden for your chart. Your duties keep their usual size, and those who count on you ask for what you can give. |
+| `retired[766].replaced_by` | polish out-order.json |
+| `retired[766].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[766].date` | 2026-11-29 |
+| `retired[767].key` | ENERGY order · year.even.b |
+| `retired[767].text` | {el} brings Order for a second year running, a steady frame for your chart. You keep the roles you held last year at the same size, with no new title to chase and none to defend. |
+| `retired[767].replaced_by` | polish out-order.json |
+| `retired[767].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[767].date` | 2026-11-29 |
+| `retired[768].key` | ENERGY order · year.grow |
+| `retired[768].text` | {el} brings Order for a whole year, structure your chart welcomes. You take on a role with clear edges, the kind where others know what to bring you. |
+| `retired[768].replaced_by` | polish out-order.json |
+| `retired[768].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[768].date` | 2026-11-29 |
+| `retired[769].key` | ENERGY order · year.grow.b |
+| `retired[769].text` | {el} brings Order for a second year running, and the frame holds. Last year's duties settle into habit, but you still give the newer parts of the role your full attention. |
+| `retired[769].replaced_by` | polish out-order.json |
+| `retired[769].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[769].date` | 2026-11-29 |
+| `retired[770].key` | ENERGY order · year.heavy |
+| `retired[770].text` | {el} brings Order for a whole year, more duty than your chart can use. Your time is claimed from above and from the side, while a quiet hour alone and someone close to talk to stay with you. |
+| `retired[770].replaced_by` | polish out-order.json |
+| `retired[770].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[770].date` | 2026-11-29 |
+| `retired[771].key` | ENERGY order · year.heavy.b |
+| `retired[771].text` | {el} brings Order for a second year running, and the weight does not lift. Demands roll over from last year into this one, but rest you guard on purpose is yours to take. |
+| `retired[771].replaced_by` | polish out-order.json |
+| `retired[771].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[771].date` | 2026-11-29 |
+| `retired[772].key` | ENERGY order · year.need |
+| `retired[772].text` | {el} brings Order for a whole year, a structure your chart runs short of. Your strength takes shape inside a clear role and fair rules, as people learn they can count on your word. |
+| `retired[772].replaced_by` | polish out-order.json |
+| `retired[772].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[772].date` | 2026-11-29 |
+| `retired[773].key` | ENERGY order · year.need.b |
+| `retired[773].text` | {el} brings Order for a second year running, a frame your chart wants. The role you took on last year settles into its proper size, with your name attached to work done well. |
+| `retired[773].replaced_by` | polish out-order.json |
+| `retired[773].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[773].date` | 2026-11-29 |
+| `retired[774].key` | ENERGY order · chapter.year.grow.now |
+| `retired[774].text` | Your Early Chapter carries {el}, the energy of Order, and your chart is steadier for it. Since your first years your days have had a clear shape, with set hours at home and a teacher who notices your best work. You like knowing what is asked of you, because it gives you something to rise to. |
+| `retired[774].replaced_by` | polish out-order.json |
+| `retired[774].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[774].date` | 2026-11-29 |
+| `retired[775].key` | ENERGY order · chapter.year.release.now |
+| `retired[775].text` | Your Early Chapter carries {el}, the energy of Order, and your chart already bends under it. Since your first years a great deal has been asked of you, with strict hours and marks that never seem high enough. You breathe out on the days a kind friend makes you laugh at all of it. |
+| `retired[775].replaced_by` | polish out-order.json |
+| `retired[775].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[775].date` | 2026-11-29 |
+| `retired[776].key` | ENERGY order · chapter.month.grow.coming |
+| `retired[776].text` | Your Rising Chapter carries {el}, the energy of Order, and your chart stands taller for it. From your late teens, study and work bring clear tasks and someone older who backs you once you prove reliable. You keep your word, and before long people trust you with more. |
+| `retired[776].replaced_by` | polish out-order.json |
+| `retired[776].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[776].date` | 2026-11-29 |
+| `retired[777].key` | ENERGY order · chapter.month.release.coming |
+| `retired[777].text` | Your Rising Chapter carries {el}, the energy of Order, and your chart pushes back against it. From your late teens, people in charge watch your work closely and the calendar seldom clears. You stay yourself on the evenings you spend with an old friend, far from any title. |
+| `retired[777].replaced_by` | polish out-order.json |
+| `retired[777].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[777].date` | 2026-11-29 |
+| `retired[778].key` | TEMPLATED tpl_almanac · land.year.bind.day |
+| `retired[778].text` | You draw a partner or a household closer this year, and the life you share takes on a firmer shape. |
+| `retired[778].replaced_by` | polish out-shared.json |
+| `retired[778].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[778].date` | 2026-11-29 |
+| `retired[779].key` | TEMPLATED tpl_almanac · land.year.bind.hour |
+| `retired[779].text` | You draw the people after you closer this year, and a younger relative or someone you train comes to count on you. |
+| `retired[779].replaced_by` | polish out-shared.json |
+| `retired[779].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[779].date` | 2026-11-29 |
+| `retired[780].key` | TEMPLATED tpl_almanac · land.year.bind.month |
+| `retired[780].text` | You bind yourself to a workplace or a team this year, by contract or by loyalty, and its plans start to include you. |
+| `retired[780].replaced_by` | polish out-shared.json |
+| `retired[780].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[780].date` | 2026-11-29 |
+| `retired[781].key` | TEMPLATED tpl_almanac · land.year.bind.month.late |
+| `retired[781].text` | You tie yourself more closely to the work you choose this year, and the people beside you come to rely on what you give. |
+| `retired[781].replaced_by` | polish out-shared.json |
+| `retired[781].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[781].date` | 2026-11-29 |
+| `retired[782].key` | TEMPLATED tpl_almanac · land.year.bind.year |
+| `retired[782].text` | You draw closer to an older relative this year, with time together that feels less like duty and more like friendship. |
+| `retired[782].replaced_by` | polish out-shared.json |
+| `retired[782].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[782].date` | 2026-11-29 |
+| `retired[783].key` | TEMPLATED tpl_almanac · land.year.bind.year.late |
+| `retired[783].text` | You draw closer to the family you came from this year, with an old tie turning warm and easy to keep. |
+| `retired[783].replaced_by` | polish out-shared.json |
+| `retired[783].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[783].date` | 2026-11-29 |
+| `retired[784].key` | TEMPLATED tpl_almanac · land.year.clash.day |
+| `retired[784].text` | You change something at home this year, an address or the way the household runs, and the change asks for your patience while it beds in. |
+| `retired[784].replaced_by` | polish out-shared.json |
+| `retired[784].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[784].date` | 2026-11-29 |
+| `retired[785].key` | TEMPLATED tpl_almanac · land.year.clash.hour |
+| `retired[785].text` | Someone among the people after you changes course sharply this year, a move or a new direction, and staying close costs you effort. |
+| `retired[785].replaced_by` | polish out-shared.json |
+| `retired[785].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[785].date` | 2026-11-29 |
+| `retired[786].key` | TEMPLATED tpl_almanac · land.year.clash.month |
+| `retired[786].text` | You leave a role or a team you have outgrown this year, by your own choice or by theirs, with everything you learned there going with you. |
+| `retired[786].replaced_by` | polish out-shared.json |
+| `retired[786].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[786].date` | 2026-11-29 |
+| `retired[787].key` | TEMPLATED tpl_almanac · land.year.clash.month.late |
+| `retired[787].text` | Your work or the part you play in the world changes sharply this year, by choice or by circumstance, and the shift costs you a settled place. |
+| `retired[787].replaced_by` | polish out-shared.json |
+| `retired[787].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[787].date` | 2026-11-29 |
+| `retired[788].key` | TEMPLATED tpl_almanac · land.year.clash.year |
+| `retired[788].text` | Something shifts among your older relatives this year, a new address or a change of plans, and old arrangements ask you to bend. |
+| `retired[788].replaced_by` | polish out-shared.json |
+| `retired[788].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[788].date` | 2026-11-29 |
+| `retired[789].key` | TEMPLATED tpl_almanac · land.year.clash.year.late |
+| `retired[789].text` | Something shifts in an old family tie this year, a new plan or a new place, and it asks you to give ground. |
+| `retired[789].replaced_by` | polish out-shared.json |
+| `retired[789].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[789].date` | 2026-11-29 |
+| `retired[790].key` | TEMPLATED tpl_almanac · land.year.frame.day |
+| `retired[790].text` | Your home draws people in this year, friends who become regulars or family who come to stay, and the household asks more of your time. |
+| `retired[790].replaced_by` | polish out-shared.json |
+| `retired[790].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[790].date` | 2026-11-29 |
+| `retired[791].key` | TEMPLATED tpl_almanac · land.year.frame.hour |
+| `retired[791].text` | You bring the people after you into one shared effort this year, as their energy and yours pull the same way. |
+| `retired[791].replaced_by` | polish out-shared.json |
+| `retired[791].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[791].date` | 2026-11-29 |
+| `retired[792].key` | TEMPLATED tpl_almanac · land.year.frame.month |
+| `retired[792].text` | You gather people and momentum around one idea at work this year, as others lend a hand to something you started. |
+| `retired[792].replaced_by` | polish out-shared.json |
+| `retired[792].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[792].date` | 2026-11-29 |
+| `retired[793].key` | TEMPLATED tpl_almanac · land.year.frame.month.late |
+| `retired[793].text` | Work you care about gathers people and momentum this year, as friends and younger hands bring their energy to what you have built. |
+| `retired[793].replaced_by` | polish out-shared.json |
+| `retired[793].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[793].date` | 2026-11-29 |
+| `retired[794].key` | TEMPLATED tpl_almanac · land.year.frame.year |
+| `retired[794].text` | Your older relatives gather around one family plan this year, with you at its centre. |
+| `retired[794].replaced_by` | polish out-shared.json |
+| `retired[794].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[794].date` | 2026-11-29 |
+| `retired[795].key` | TEMPLATED tpl_almanac · land.year.frame.year.late |
+| `retired[795].text` | Your old family ties draw people together this year, as the wider family gathers around a plan you help to shape. |
+| `retired[795].replaced_by` | polish out-shared.json |
+| `retired[795].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[795].date` | 2026-11-29 |
+| `retired[796].key` | TEMPLATED tpl_almanac · land.year.harm.day |
+| `retired[796].text` | A small resentment grows at home this year without a word said, and the quiet costs you ease in the place you rest. |
+| `retired[796].replaced_by` | polish out-shared.json |
+| `retired[796].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[796].date` | 2026-11-29 |
+| `retired[797].key` | TEMPLATED tpl_almanac · land.year.harm.hour |
+| `retired[797].text` | Someone you have helped along pulls back without a word this year, and the silence costs you more than an open quarrel would. |
+| `retired[797].replaced_by` | polish out-shared.json |
+| `retired[797].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[797].date` | 2026-11-29 |
+| `retired[798].key` | TEMPLATED tpl_almanac · land.year.harm.month |
+| `retired[798].text` | Something at work sours quietly this year, a colleague or an arrangement, but you are the one left working around it. |
+| `retired[798].replaced_by` | polish out-shared.json |
+| `retired[798].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[798].date` | 2026-11-29 |
+| `retired[799].key` | TEMPLATED tpl_almanac · land.year.harm.month.late |
+| `retired[799].text` | A shared effort you value cools quietly this year, an arrangement or a friendship built around it, and no one says why. |
+| `retired[799].replaced_by` | polish out-shared.json |
+| `retired[799].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[799].date` | 2026-11-29 |
+| `retired[800].key` | TEMPLATED tpl_almanac · land.year.harm.year |
+| `retired[800].text` | A quiet coolness settles this year between you and an older relative, and each visit costs you an effort. |
+| `retired[800].replaced_by` | polish out-shared.json |
+| `retired[800].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[800].date` | 2026-11-29 |
+| `retired[801].key` | TEMPLATED tpl_almanac · land.year.harm.year.late |
+| `retired[801].text` | A warmth you counted on in your wider family cools quietly this year, and reaching it costs you effort. |
+| `retired[801].replaced_by` | polish out-shared.json |
+| `retired[801].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[801].date` | 2026-11-29 |
+| `retired[802].key` | TEMPLATED tpl_almanac · land.year.punish.day |
+| `retired[802].text` | Home tests you this year with small frictions that grind on, and the patience they take comes out of your own reserve. |
+| `retired[802].replaced_by` | polish out-shared.json |
+| `retired[802].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[802].date` | 2026-11-29 |
+| `retired[803].key` | TEMPLATED tpl_almanac · land.year.punish.hour |
+| `retired[803].text` | Someone you train or a younger relative tests your standards this year, and holding them firm takes patience you have to find. |
+| `retired[803].replaced_by` | polish out-shared.json |
+| `retired[803].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[803].date` | 2026-11-29 |
+| `retired[804].key` | TEMPLATED tpl_almanac · land.year.punish.month |
+| `retired[804].text` | You come under closer scrutiny at work this year, with a rule applied to you more strictly than to others and every slip noticed. |
+| `retired[804].replaced_by` | polish out-shared.json |
+| `retired[804].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[804].date` | 2026-11-29 |
+| `retired[805].key` | TEMPLATED tpl_almanac · land.year.punish.month.late |
+| `retired[805].text` | Your work comes under a closer eye this year, from people who share it with you, and the friction grinds at your goodwill. |
+| `retired[805].replaced_by` | polish out-shared.json |
+| `retired[805].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[805].date` | 2026-11-29 |
+| `retired[806].key` | TEMPLATED tpl_almanac · land.year.punish.year |
+| `retired[806].text` | You meet closer watching from the older generation this year, with family expectations that grind on your patience. |
+| `retired[806].replaced_by` | polish out-shared.json |
+| `retired[806].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[806].date` | 2026-11-29 |
+| `retired[807].key` | TEMPLATED tpl_almanac · land.year.punish.year.late |
+| `retired[807].text` | You come up against an old family expectation this year, a standard set long ago that grinds at your patience. |
+| `retired[807].replaced_by` | polish out-shared.json |
+| `retired[807].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[807].date` | 2026-11-29 |
+| `retired[808].key` | TEMPLATED tpl_almanac · land.year.repeat.day |
+| `retired[808].text` | Home returns you to an old question this year, a habit or a plan set aside, and going over it costs you an evening or two. |
+| `retired[808].replaced_by` | polish out-shared.json |
+| `retired[808].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[808].date` | 2026-11-29 |
+| `retired[809].key` | TEMPLATED tpl_almanac · land.year.repeat.hour |
+| `retired[809].text` | Something you left unfinished with the people after you comes round this year, and going back over it takes time you had set aside. |
+| `retired[809].replaced_by` | polish out-shared.json |
+| `retired[809].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[809].date` | 2026-11-29 |
+| `retired[810].key` | TEMPLATED tpl_almanac · land.year.repeat.month |
+| `retired[810].text` | Work brings you back to an old project this year, a question you thought was done that now wants your hours. |
+| `retired[810].replaced_by` | polish out-shared.json |
+| `retired[810].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[810].date` | 2026-11-29 |
+| `retired[811].key` | TEMPLATED tpl_almanac · land.year.repeat.month.late |
+| `retired[811].text` | Your work brings an old piece of unfinished business round this year, and finishing it takes hours you had meant for rest. |
+| `retired[811].replaced_by` | polish out-shared.json |
+| `retired[811].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[811].date` | 2026-11-29 |
+| `retired[812].key` | TEMPLATED tpl_almanac · land.year.repeat.year |
+| `retired[812].text` | You go back over something from your first home this year, a grievance or a habit you thought was settled. |
+| `retired[812].replaced_by` | polish out-shared.json |
+| `retired[812].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[812].date` | 2026-11-29 |
+| `retired[813].key` | TEMPLATED tpl_almanac · land.year.repeat.year.late |
+| `retired[813].text` | You return this year to a story from your first home, an old promise or a family habit that asks for a second look. |
+| `retired[813].replaced_by` | polish out-shared.json |
+| `retired[813].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[813].date` | 2026-11-29 |
+| `retired[814].key` | TEMPLATED tpl_chapters · ground.drains.grow |
+| `retired[814].text` | Under it runs {g}, which draws the {e} off, and you keep a thinner share of the gift. |
+| `retired[814].replaced_by` | polish out-shared.json |
+| `retired[814].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[814].date` | 2026-11-29 |
+| `retired[815].key` | TEMPLATED tpl_chapters · ground.drains.grow.lived |
+| `retired[815].text` | Under it ran {g}, which drew part of the {e} away, but you made good use of the share that stayed. |
+| `retired[815].replaced_by` | polish out-shared.json |
+| `retired[815].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[815].date` | 2026-11-29 |
+| `retired[816].key` | TEMPLATED tpl_chapters · ground.drains.release |
+| `retired[816].text` | Under it runs {g}, drawing the {e} away, and the share you carry lightens as it drains. |
+| `retired[816].replaced_by` | polish out-shared.json |
+| `retired[816].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[816].date` | 2026-11-29 |
+| `retired[817].key` | TEMPLATED tpl_chapters · ground.drains.release.lived |
+| `retired[817].text` | Under it ran {g}, which slowly drew the {e} away, and year by year you carried less of it. |
+| `retired[817].replaced_by` | polish out-shared.json |
+| `retired[817].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[817].date` | 2026-11-29 |
+| `retired[818].key` | TEMPLATED tpl_chapters · ground.feeds.grow |
+| `retired[818].text` | Under it runs {g}, which feeds the {e} from below, and the supply you draw on keeps coming. |
+| `retired[818].replaced_by` | polish out-shared.json |
+| `retired[818].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[818].date` | 2026-11-29 |
+| `retired[819].key` | TEMPLATED tpl_chapters · ground.feeds.grow.lived |
+| `retired[819].text` | Under it ran {g}, feeding the {e} through those years, and what you drew on never ran short. |
+| `retired[819].replaced_by` | polish out-shared.json |
+| `retired[819].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[819].date` | 2026-11-29 |
+| `retired[820].key` | TEMPLATED tpl_chapters · ground.feeds.release |
+| `retired[820].text` | Under it runs {g}, which keeps feeding the {e}, and whatever you set down comes back. |
+| `retired[820].replaced_by` | polish out-shared.json |
+| `retired[820].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[820].date` | 2026-11-29 |
+| `retired[821].key` | TEMPLATED tpl_chapters · ground.feeds.release.lived |
+| `retired[821].text` | Under it ran {g}, which kept feeding the {e}, but you learned to set it down as fast as it returned. |
+| `retired[821].replaced_by` | polish out-shared.json |
+| `retired[821].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[821].date` | 2026-11-29 |
+| `retired[822].key` | TEMPLATED tpl_chapters · ground.matches.grow |
+| `retired[822].text` | Under it runs more {g}, the same energy at the root, and the gift reaches you whole. |
+| `retired[822].replaced_by` | polish out-shared.json |
+| `retired[822].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[822].date` | 2026-11-29 |
+| `retired[823].key` | TEMPLATED tpl_chapters · ground.matches.grow.lived |
+| `retired[823].text` | Under it ran {g} too, doubling the gift, and you had all of it to use. |
+| `retired[823].replaced_by` | polish out-shared.json |
+| `retired[823].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[823].date` | 2026-11-29 |
+| `retired[824].key` | TEMPLATED tpl_chapters · ground.matches.release |
+| `retired[824].text` | Under it runs {g} as well, the same pull at the root, and you find no softer layer beneath it. |
+| `retired[824].replaced_by` | polish out-shared.json |
+| `retired[824].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[824].date` | 2026-11-29 |
+| `retired[825].key` | TEMPLATED tpl_chapters · ground.matches.release.lived |
+| `retired[825].text` | Under it ran {g} of the same kind, one pull from top to bottom, but you learned its shape by heart. |
+| `retired[825].replaced_by` | polish out-shared.json |
+| `retired[825].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[825].date` | 2026-11-29 |
+| `retired[826].key` | TEMPLATED tpl_chapters · ground.presses.grow |
+| `retired[826].text` | Under it runs {g}, which the {e} spends force holding down, and what you receive comes a little lighter. |
+| `retired[826].replaced_by` | polish out-shared.json |
+| `retired[826].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[826].date` | 2026-11-29 |
+| `retired[827].key` | TEMPLATED tpl_chapters · ground.presses.grow.lived |
+| `retired[827].text` | Under it ran {g}, held down by the {e}, and the gift you had came with work attached. |
+| `retired[827].replaced_by` | polish out-shared.json |
+| `retired[827].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[827].date` | 2026-11-29 |
+| `retired[828].key` | TEMPLATED tpl_chapters · ground.presses.release |
+| `retired[828].text` | Under it runs {g}, kept down at a cost to the {e}, and what lands on you is lighter. |
+| `retired[828].replaced_by` | polish out-shared.json |
+| `retired[828].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[828].date` | 2026-11-29 |
+| `retired[829].key` | TEMPLATED tpl_chapters · ground.presses.release.lived |
+| `retired[829].text` | Under it ran {g}, kept down by the {e} at the price of its force, and you met less of it. |
+| `retired[829].replaced_by` | polish out-shared.json |
+| `retired[829].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[829].date` | 2026-11-29 |
+| `retired[830].key` | TEMPLATED tpl_chapters · ground.resists.grow |
+| `retired[830].text` | Under it runs {g}, which pushes back against the {e} at every step, and each share you get is worked for. |
+| `retired[830].replaced_by` | polish out-shared.json |
+| `retired[830].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[830].date` | 2026-11-29 |
+| `retired[831].key` | TEMPLATED tpl_chapters · ground.resists.grow.lived |
+| `retired[831].text` | Under it ran {g}, pushing back on the {e} at every turn, but you worked for what it gave and kept it. |
+| `retired[831].replaced_by` | polish out-shared.json |
+| `retired[831].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[831].date` | 2026-11-29 |
+| `retired[832].key` | TEMPLATED tpl_chapters · ground.resists.release |
+| `retired[832].text` | Under it runs {g}, checking the {e} as it goes, and what you meet from it loses some of its grip. |
+| `retired[832].replaced_by` | polish out-shared.json |
+| `retired[832].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[832].date` | 2026-11-29 |
+| `retired[833].key` | TEMPLATED tpl_chapters · ground.resists.release.lived |
+| `retired[833].text` | Under it ran {g}, still pushing back at the {e}, and what you faced lost force while the two fought. |
+| `retired[833].replaced_by` | polish out-shared.json |
+| `retired[833].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[833].date` | 2026-11-29 |
+| `retired[834].key` | ENERGY body · chapter.day.grow.coming |
+| `retired[834].text` | From your mid-thirties you take in {el}, your own energy, after years when your chart went without it. A partner stands with you on level ground, and the household gives your strength a base. You meet the years at home on firmer feet, standing on a floor that is your own. |
+| `retired[834].replaced_by` | polish out-zz-fixes.json |
+| `retired[834].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[834].date` | 2026-11-29 |
+| `retired[835].key` | ENERGY body · chapter.month.grow.lived |
+| `retired[835].text` | From your late teens to your mid-thirties you leaned on {el}, your own energy, a strength your chart made good use of. Study and work put you among equals, and friends lent you the nerve you had been missing. You left those years able to stand up for yourself. |
+| `retired[835].replaced_by` | polish out-zz-fixes.json |
+| `retired[835].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[835].date` | 2026-11-29 |
+| `retired[836].key` | ENERGY mind · chapter.hour.grow.now |
+| `retired[836].text` | Since your late forties you have had {el}, the energy of Mind, after years in which your chart went short of it. You read more, rest better and have found a patient voice with the people after you. You give good advice now because you finally take your own. |
+| `retired[836].replaced_by` | polish out-zz-fixes.json |
+| `retired[836].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[836].date` | 2026-11-29 |
+| `retired[837].key` | ENERGY body · decade.release.now |
+| `retired[837].text` | This decade you live with {el} as a surplus of your own energy, and it makes you stubborn with equals. People at work want the same ground you do, and every meeting turns into a test of will. What carries you is time alone at the start of each day, before anyone asks anything of you. |
+| `retired[837].replaced_by` | polish out-zz-fixes.json |
+| `retired[837].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[837].date` | 2026-11-29 |
+| `retired[838].key` | ENERGY mind · chapter.month.release.coming |
+| `retired[838].text` | From your late teens you meet {el}, the energy of Mind, and your chart would rather go without it. There is one more course to finish and one more opinion to ask before you begin. You get going by building and trying things half prepared, and they work more often than you expect. |
+| `retired[838].replaced_by` | polish out-zz-fixes.json |
+| `retired[838].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[838].date` | 2026-11-29 |
+| `retired[839].key` | ENERGY action · chapter_domain.Mind.release |
+| `retired[839].text` | In your thinking, you see most clearly this chapter on an unplanned afternoon, when nobody asks anything of you and the list stays short. |
+| `retired[839].replaced_by` | polish out-zz-fixes.json |
+| `retired[839].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[839].date` | 2026-11-29 |
+| `retired[840].key` | ENERGY action · chapter_domain.Social.release |
+| `retired[840].text` | With friends, you keep a few close people this chapter rather than a wide circle, and the ones you hold on to ask nothing of your money. |
+| `retired[840].replaced_by` | polish out-zz-fixes.json |
+| `retired[840].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[840].date` | 2026-11-29 |
+| `retired[841].key` | ENERGY body · favours.decade.Love.release |
+| `retired[841].text` | Letting the other choose\|always choosing first |
+| `retired[841].replaced_by` | polish out-zz-fixes.json |
+| `retired[841].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[841].date` | 2026-11-29 |
+| `retired[842].key` | ENERGY action · chapter.month.release.now |
+| `retired[842].text` | Since your late teens you have had more to chase than you can catch because {el}, the energy of Action, works against your chart. Offers and side ventures come at you, along with people who want a share. You get through by finishing what you started before you take on the next thing. |
+| `retired[842].replaced_by` | polish out-zz-fixes.json |
+| `retired[842].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[842].date` | 2026-11-29 |
+| `retired[843].key` | ENERGY action · chapter_domain.Mind.grow |
+| `retired[843].text` | In your thinking, you trust the ideas you can test within a week this chapter, and a problem you solve today draws you more than a question with no end. |
+| `retired[843].replaced_by` | polish out-zz-fixes.json |
+| `retired[843].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[843].date` | 2026-11-29 |
+| `retired[844].key` | ENERGY action · decade.grow.late.coming.b |
+| `retired[844].text` | {el} comes to you this decade as practical chances, a move, a sale or a plan with friends that takes shape. You say yes to the ones you can hold in both hands. |
+| `retired[844].replaced_by` | polish out-zz-fixes.json |
+| `retired[844].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[844].date` | 2026-11-29 |
+| `retired[845].key` | ENERGY expression · chapter_domain.Mind.grow |
+| `retired[845].text` | In your thinking, you work best with a pen in your hand, on ideas you can make real rather than ones you only hold. |
+| `retired[845].replaced_by` | polish out-zz-fixes.json |
+| `retired[845].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[845].date` | 2026-11-29 |
+| `retired[846].key` | ENERGY action · favours.decade.Mind.grow |
+| `retired[846].text` | A problem you can fix by hand\|an idea on paper |
+| `retired[846].replaced_by` | polish out-zz-fixes.json |
+| `retired[846].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[846].date` | 2026-11-29 |
+| `retired[847].key` | ENERGY body · favours.decade.Health.grow |
+| `retired[847].text` | Effort you can keep up\|one big burst |
+| `retired[847].replaced_by` | polish out-zz-fixes.json |
+| `retired[847].why` | owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A) |
+| `retired[847].date` | 2026-11-29 |

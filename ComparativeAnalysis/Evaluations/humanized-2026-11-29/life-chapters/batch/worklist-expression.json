@@ -1,0 +1,354 @@
+{
+ "units": [
+  {
+   "key": "ENERGY expression · chapter.day.grow.coming",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Expression, and your chart is eager for it. From your mid-thirties home becomes a place of good food and music, with a partner who enjoys you at your liveliest. You make the household a warm place to come back to."
+  },
+  {
+   "key": "ENERGY expression · chapter.day.grow.lived",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carried {el}, the energy of Expression, and your chart blossomed under it. From your mid-thirties to your late forties home was lively, with a partner who laughed at your stories and a table set for guests. You came out of it knowing how to make a house feel like yours."
+  },
+  {
+   "key": "ENERGY expression · chapter.day.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Expression, and your chart is warmed by it. Since your mid-thirties, home has been full of cooking, laughter and things you made with a partner. You let yourself enjoy it all in these years without first earning it."
+  },
+  {
+   "key": "ENERGY expression · chapter.day.release.coming",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Expression, an energy your chart does better without. From your mid-thirties your tongue is quick at home, and a partner hears more of your opinions than they asked for. You find the warmth comes back on a slow walk after dinner, when you listen more than you talk."
+  },
+  {
+   "key": "ENERGY expression · chapter.day.release.lived",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carried {el}, the energy of Expression, in a chart that worked better without it. Between your mid-thirties and late forties you said what you thought at home and spent on whatever pleased you. Long quiet evenings wore the urge down, and you came away choosing your words with more care."
+  },
+  {
+   "key": "ENERGY expression · chapter.day.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Home Chapter carries {el}, the energy of Expression, and your chart cannot use all of it. Since your mid-thirties, appetite and opinion have filled the house, and your restlessness has set its pace. An hour of quiet each evening settles it, and you are learning to let a partner have the last word."
+  },
+  {
+   "key": "ENERGY expression · chapter.hour.grow.coming",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Expression, and your chart is ready for all of it. From your late forties, there is time and skill to make what is in your head, and the people after you learn by watching. You stop saving your ideas for later."
+  },
+  {
+   "key": "ENERGY expression · chapter.hour.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Expression, and your chart sings with it. Since your late forties you have taught, performed or made things for the people after you, and they carry your style. You make things for the pleasure of it, with nothing left to prove."
+  },
+  {
+   "key": "ENERGY expression · chapter.hour.release.coming",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Expression, one that works against your chart. From your late forties you hold opinions on how the people after you live, and you voice them freely. With an hour alone each day to cool your views, you find they listen better when you say less."
+  },
+  {
+   "key": "ENERGY expression · chapter.hour.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Late Chapter carries {el}, the energy of Expression, more than your chart can use. Since your late forties you have spent freely on pleasures and told the people after you exactly what you think. With a night between a thought and its saying, you find your words carry further when there are fewer of them."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.grow.lived",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carried {el}, the energy of Expression, and your chart came alive with it. From your late teens to your mid-thirties you made things, spoke up and found friends who liked your work. You came out of that chapter with a voice people recognised."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Expression, and your chart comes alive with it. Since your late teens, what you make has found listeners at work and among friends who ask what comes next. You show your work before it is perfect, and it lands anyway."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.release.lived",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carried {el}, the energy of Expression, against the grain of your chart. Between your late teens and mid-thirties you spoke first, spent freely and chafed at every rule you had not written. Finishing one thing before you started the next carried you, and you left those years knowing which fights deserved your voice."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Expression, and your chart has more than it can spend. Since your late teens your voice has outrun your position, and the people in charge have not always enjoyed it. You are learning that finished work speaks louder than talk, and that a day of silence before you object keeps your place."
+  },
+  {
+   "key": "ENERGY expression · chapter.year.grow.lived",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carried {el}, the energy of Expression, and your chart was glad of the outlet. Before you turned sixteen there were drawings, songs and stories, and the grown-ups at home clapped for every one of them. You came out of childhood sure that your voice was worth hearing."
+  },
+  {
+   "key": "ENERGY expression · chapter.year.release.lived",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carried {el}, the energy of Expression, into a chart that pulled against it. As a child you talked back, tested every rule and wanted everything at once. With an older relative who heard you out before answering, you learned when to speak and when to wait."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Career.grow",
+   "kind": "chapter_domain",
+   "current": "In Career, this chapter favours work with your name on it over work that disappears into the whole, and what you make yourself gets you noticed."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Career.release",
+   "kind": "chapter_domain",
+   "current": "In Career, this chapter favours one piece finished over three begun, but you are trusted most for the work you hand in quietly."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Family.grow",
+   "kind": "chapter_domain",
+   "current": "At home, this chapter favours cooking and making things together over keeping the place tidy, and the things you make fill the house."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Family.release",
+   "kind": "chapter_domain",
+   "current": "At home, this chapter favours a kind word over a sharp one, and you keep the household calm by holding back the first reply."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Growth.grow",
+   "kind": "chapter_domain",
+   "current": "In Growth, this chapter favours making something of your own over collecting certificates, and what you show to others teaches you the most."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Growth.release",
+   "kind": "chapter_domain",
+   "current": "In Growth, this chapter favours slow work out of sight over quick display, but you go further with one thing kept back until it is right."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Health.grow",
+   "kind": "chapter_domain",
+   "current": "In Health, this chapter favours good food and play over strict routines, and you recover your energy through the things you enjoy."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Health.release",
+   "kind": "chapter_domain",
+   "current": "In Health, this chapter favours a steady appetite over feasts, but you keep your energy on evenings when you talk less and stop sooner."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Love.grow",
+   "kind": "chapter_domain",
+   "current": "In Love, this chapter favours laughing with a partner over keeping things serious, and the affection you show comes openly and easily."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Love.release",
+   "kind": "chapter_domain",
+   "current": "In Love, this chapter favours hearing a partner out over making your point, and you win more warmth by asking than by telling."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Mind.grow",
+   "kind": "chapter_domain",
+   "current": "In your thinking, this chapter favours ideas you can make real over ideas you only hold, and you think best with a pen in your hand."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Mind.release",
+   "kind": "chapter_domain",
+   "current": "In your thinking, this chapter favours one finished idea over ten half-formed ones, but you give your best thought the time it needs to ripen."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Social.grow",
+   "kind": "chapter_domain",
+   "current": "With friends, this chapter favours a lively table over a quiet evening in, and you become the one who gets everyone talking."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Social.release",
+   "kind": "chapter_domain",
+   "current": "With friends, this chapter favours a long walk with one person over a big night with many, but you are trusted more when you share less."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Wealth.grow",
+   "kind": "chapter_domain",
+   "current": "In Wealth, this chapter favours earning from a skill over earning by the hour, and what you enjoy doing starts to pay."
+  },
+  {
+   "key": "ENERGY expression · chapter_domain.Wealth.release",
+   "kind": "chapter_domain",
+   "current": "In Wealth, this chapter favours buying once over buying often, but you keep more when a treat waits until the end of the month."
+  },
+  {
+   "key": "ENERGY expression · chapter_manual.grow",
+   "kind": "manual",
+   "current": "This chapter opens an outlet your chart enjoys. You gain most when you finish what you start and let other people see it."
+  },
+  {
+   "key": "ENERGY expression · chapter_manual.release",
+   "kind": "manual",
+   "current": "This chapter loosens your tongue and your appetite more than your chart can use. Your words land harder the fewer you use, and that keeps your standing."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el}, an outlet your chart welcomes. You say what you think at the moment you think it, and the words come out whole."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} and a skill ready to be shown, with people keen to learn it from you. You teach, make or perform, and you are paid in attention as well as thanks."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.early.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el}, with drawing, music or games you made up yourself. You found something you were good at and showed it to anyone who would look."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.early.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} and a louder voice at school, in class and among friends. Someone in your first home enjoyed your stories, and you kept telling them."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} and the pleasure of showing someone younger how a thing is made. You teach with your hands as much as your words, and the lessons stick."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} as an appetite for new tastes, new places and an evening out without a reason. You say yes to the invitation and come home with a story to tell."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} as time to make things for pleasure, a garden, a quilt or a tune at the piano. You made what you liked and gave much of it away."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} in long dinners with friends who stayed late. You told your stories well, and the younger ones at the table asked for them by name."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.late.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el} as hours to cook, sew and make, a voice your chart is glad of. The work of your hands finds people who want it, and your stories hold the table. You enjoy what you make without needing it to be perfect."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} and work that let you make things your own way. You found your style, and people began to ask for it."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el}, a lighter stretch of good food, good company and things done for pleasure. You laughed easily and said what you thought without rehearsing it first."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el}, the Expression your chart welcomes, with ideas that turn into finished things. Food tastes better and the work in your hands goes well. You enjoy more, worry less and show your work without asking anyone first."
+  },
+  {
+   "key": "ENERGY expression · decade.release.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} with a voice that runs faster than your patience. You keep your standing by sleeping on the reply and sending the shorter version."
+  },
+  {
+   "key": "ENERGY expression · decade.release.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} with ideas you want to say aloud before they are ready. What carries you is time alone with each idea, until it can stand without you defending it."
+  },
+  {
+   "key": "ENERGY expression · decade.release.early.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} in a rush, with a quick tongue that got you into trouble in class. You learned to ask before you argued, and the trouble grew rarer."
+  },
+  {
+   "key": "ENERGY expression · decade.release.early.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} to a restless child who wanted to try everything at once. You found the quiet pride of a finished thing, with an older relative sitting patiently beside you."
+  },
+  {
+   "key": "ENERGY expression · decade.release.late.coming.a",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} as a restless wish to say everything you have kept to yourself. You choose your moment after an hour alone, and the words land kinder for it."
+  },
+  {
+   "key": "ENERGY expression · decade.release.late.coming.b",
+   "kind": "decade_energy",
+   "current": "This decade brings {el} through projects and plans that outrun your energy. You say no to half of them and enjoy the rest for longer."
+  },
+  {
+   "key": "ENERGY expression · decade.release.late.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} to the family table as a sharp tongue, with opinions ready for every topic. You kept your welcome by letting the people after you finish their sentences."
+  },
+  {
+   "key": "ENERGY expression · decade.release.late.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} through appetite and spending, a new hobby each season and a cupboard of half-done things. You found more pleasure in finishing one of them than in starting the next."
+  },
+  {
+   "key": "ENERGY expression · decade.release.late.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el}, an Expression that works against your chart, as a busy tongue and an appetite that spends faster than it should. You offer your view on other people's lives before anyone asks for it. Time alone gives you back the patience to listen."
+  },
+  {
+   "key": "ENERGY expression · decade.release.lived.a",
+   "kind": "decade_energy",
+   "current": "These years brought {el} as a sharp voice at work, with friction from people above you. You won respect by finishing the job before you spoke about it."
+  },
+  {
+   "key": "ENERGY expression · decade.release.lived.b",
+   "kind": "decade_energy",
+   "current": "These years brought {el} through a spell of appetite and easy spending. With friends who kept you honest, you held on to the fun without losing your footing."
+  },
+  {
+   "key": "ENERGY expression · decade.release.now",
+   "kind": "decade_now",
+   "current": "This decade brings {el}, more Expression than your chart can use, a sharp voice and little patience for rules you did not write. You say what others only think, and it costs you goodwill. You keep the friendships that matter by saying a thing once and letting it rest."
+  },
+  {
+   "key": "ENERGY expression · year.even",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a whole year, output your chart can take or leave. You say what you mean at the length you mean it, and your appetites keep their ordinary size."
+  },
+  {
+   "key": "ENERGY expression · year.even.b",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a second year running, neither pushing nor holding back your chart. Your voice and your appetites stay where last year left them, as the making you do fits the hours you have."
+  },
+  {
+   "key": "ENERGY expression · year.grow",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a whole year, a voice your chart welcomes. What you make and say lands where you aim it, with pleasure in the making as well as the result."
+  },
+  {
+   "key": "ENERGY expression · year.grow.b",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a second year running, and the outlet stays open. A skill you kept for pleasure begins to pay its way, while new work comes faster than last year's did."
+  },
+  {
+   "key": "ENERGY expression · year.heavy",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a whole year, more output and appetite than your chart can use. You speak more sharply than you mean, though a pause before each reply and a friend who hears it first are always within reach."
+  },
+  {
+   "key": "ENERGY expression · year.heavy.b",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a second year running, a voice that works against your chart. Your outspokenness last year still costs you some goodwill, while finishing what you started gives you solid ground to stand on."
+  },
+  {
+   "key": "ENERGY expression · year.need",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a whole year, an outlet your chart runs short of. Words you held back find their way out, while what you make starts to be seen beyond your own circle."
+  },
+  {
+   "key": "ENERGY expression · year.need.b",
+   "kind": "year_energy",
+   "current": "{el} brings Expression for a second year running, an outlet your chart wants. Work you showed last year reaches people who were not there the first time, and your voice gets steadier with use."
+  },
+  {
+   "key": "ENERGY expression · chapter.year.grow.now",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carries {el}, the energy of Expression, and your chart opens up to it. Since your first years you have sung, drawn, told stories and made up games for anyone who would join in. You speak your mind out loud, and people at home have learned to stop and listen."
+  },
+  {
+   "key": "ENERGY expression · chapter.year.release.now",
+   "kind": "chapter_energy",
+   "current": "Your Early Chapter carries {el}, the energy of Expression, and your chart pulls the other way. Since your first years the sharp answer has come out first, along with a wish for every treat at once. You calm down on a long walk with someone who lets you talk it all out."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.grow.coming",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Expression, and your chart is ready to be heard. From your late teens, the things you make and say find people who want more of them. You find your own way of saying things, and people start to quote it back to you."
+  },
+  {
+   "key": "ENERGY expression · chapter.month.release.coming",
+   "kind": "chapter_energy",
+   "current": "Your Rising Chapter carries {el}, the energy of Expression, and your chart pushes against it. From your late teens you want to say everything and try everything, and those in charge do not always welcome it. You do your best talking after a walk on your own, when the first heat has gone."
+  }
+ ]
+}
