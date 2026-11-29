@@ -1,0 +1,380 @@
+{
+ "units": [
+  {
+   "key": "GOD bijian · season_need.hidden",
+   "text": "You carry a thin seam of your own element deep down, enough to keep you upright when the season weighs heavily on you."
+  },
+  {
+   "key": "GOD bijian · season_need.rooted",
+   "text": "Out of sight, you brace yourself with your own element, and that private footing keeps the season from pushing you off balance."
+  },
+  {
+   "key": "GOD bijian · season_need.shown",
+   "text": "You lean on yourself in plain view and work side by side with equals, and that open self-reliance gives your birth season the balance it calls for."
+  },
+  {
+   "key": "GOD jiecai · season_need.hidden",
+   "text": "Deep down, you hold a sliver of your element's other half, a quiet will to win that answers the season when it pushes hardest against you."
+  },
+  {
+   "key": "GOD jiecai · season_need.rooted",
+   "text": "Out of sight, you keep your element in its second form as a competitive reserve, ready to stand your ground when the season pushes back."
+  },
+  {
+   "key": "GOD jiecai · season_need.shown",
+   "text": "In the open, you compete hard and share what you win with the people around you, a bold streak that steadies a season leaning against you."
+  },
+  {
+   "key": "GOD piancai · season_need.hidden",
+   "text": "Hidden deep, you keep a small taste for range, and the rare chance you take far from home gives your season something to work on."
+  },
+  {
+   "key": "GOD piancai · season_need.rooted",
+   "text": "Quietly, you keep a side door open to deals and chances, a steady source of new openings that keeps your season in balance."
+  },
+  {
+   "key": "GOD piancai · season_need.shown",
+   "text": "You take chances in full view, widening your circle with every deal, and that wide reach is the opening your season wants."
+  },
+  {
+   "key": "GOD pianyin · season_need.hidden",
+   "text": "Underneath it all, you keep a thin thread of private study, a trickle that feeds you through the season."
+  },
+  {
+   "key": "GOD pianyin · season_need.rooted",
+   "text": "In private, you feed yourself by a back route, an unusual method or subject that gives your season the support it calls for."
+  },
+  {
+   "key": "GOD pianyin · season_need.shown",
+   "text": "You work openly from an unusual angle and feed yourself from sources few people use, the support your season looks for."
+  },
+  {
+   "key": "GOD qisha · season_need.hidden",
+   "text": "Asleep under everything else, you carry a thin edge of discipline that wakes when it counts and tempers a season that would go slack."
+  },
+  {
+   "key": "GOD qisha · season_need.rooted",
+   "text": "Inside, you hold yourself to a demanding standard, and that unseen pressure gives you the backbone your season calls for."
+  },
+  {
+   "key": "GOD qisha · season_need.shown",
+   "text": "Up front and in plain sight, you take on demanding work, and its pressure shapes you into the firmness your season wants."
+  },
+  {
+   "key": "GOD shangguan · season_need.hidden",
+   "text": "Buried deep, you keep a faint vent for your sharp voice, enough to release the force a closed season would otherwise trap."
+  },
+  {
+   "key": "GOD shangguan · season_need.rooted",
+   "text": "Behind the scenes, you sharpen your talent and your opinions, a steady vent for the pressure your season builds up in you."
+  },
+  {
+   "key": "GOD shangguan · season_need.shown",
+   "text": "You speak up in front of everyone, letting your talent cut a channel for the force your season keeps pent up in you."
+  },
+  {
+   "key": "GOD shishen · season_need.hidden",
+   "text": "Far below the surface, you keep a narrow outlet, a small habit of making things that lets out some of what the season holds in."
+  },
+  {
+   "key": "GOD shishen · season_need.rooted",
+   "text": "Away from view, you keep making things at an easy pace, a steady release for the force the season stores in you."
+  },
+  {
+   "key": "GOD shishen · season_need.shown",
+   "text": "With your making on show, you turn what builds up in you into things people enjoy, the outlet your season calls for."
+  },
+  {
+   "key": "GOD zhengcai · season_need.hidden",
+   "text": "Deep in reserve, you hold a small and solid store of earned value, something steady to work with whatever the season brings."
+  },
+  {
+   "key": "GOD zhengcai · season_need.rooted",
+   "text": "You keep a steady store out of sight, money earned and kept with care, and that quiet order gives your season firm ground."
+  },
+  {
+   "key": "GOD zhengcai · season_need.shown",
+   "text": "You earn steadily and keep good order in plain view, and that careful habit gives the season something solid to hold."
+  },
+  {
+   "key": "GOD zhengguan · season_need.hidden",
+   "text": "Tucked into one deep corner, you keep a slight sense of measure, a quiet check that gives your season some shape."
+  },
+  {
+   "key": "GOD zhengguan · season_need.rooted",
+   "text": "Without making a show of it, you keep your commitments and your role in order, the frame that steadies your season."
+  },
+  {
+   "key": "GOD zhengguan · season_need.shown",
+   "text": "In plain sight, you keep to the rules and the role you hold, and that visible order gives your season the measure it needs."
+  },
+  {
+   "key": "GOD zhengyin · season_need.hidden",
+   "text": "Somewhere deep, you hold a faint source of care and learning that you go back to whenever the season turns hard."
+  },
+  {
+   "key": "GOD zhengyin · season_need.rooted",
+   "text": "Underneath, you draw on a quiet source of learning and care, the steady nourishment your season leans on."
+  },
+  {
+   "key": "GOD zhengyin · season_need.shown",
+   "text": "You take help and learning openly, from people who teach and look after you, and that care feeds you the way your season wants."
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none",
+   "text": "Your strength has a place to go, a role that pays your effort or a trade that turns it into money. You put your own drive into that work and stand on what it earns you."
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.strained.unchecked",
+   "text": "Pressure reaches you raw, with nothing in your chart to turn it into finished work. You take each test head on and alone, spending more force on it than it needed."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured",
+   "text": "Something in your chart strains the deals you chase, and something else in it already steadies them. You keep your range wide and hold on to what you find."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.none",
+   "text": "Chances reach you from well outside your usual circle, and the deals you strike in passing pay out. You lean on your range, because a new contact turns up whenever an old one closes."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.strained.peers",
+   "text": "Friends and equals stand close to every deal you find, and they join each venture before it is fully yours. You still find the chances, though each one is thinner by the time it reaches you."
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.strained.money",
+   "text": "Money tugs at your private study, and the subject only you understand gives way to whatever pays. You set the puzzle aside for paid work, and it sits untouched a little longer each time."
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.strained.starved",
+   "text": "Your private study eats into the part of you that finishes things and enjoys them, and second thoughts take the work before it is made. You know far more than you have ever shown."
+  },
+  {
+   "key": "STRUCTURE qisha_ge · reading",
+   "text": "Your chart answers to pressure, the hard test and the person who pushes back. You rise when the risk is real and the deadline is close. In the thick of a fight, you are at your steadiest."
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.none",
+   "text": "The pressure in your chart has a handle on it, and every demand turns into proof of your skill. You lean on your steadiness when the stakes climb."
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.strained.mixed",
+   "text": "Polite rules and raw pressure reach you together, pulling your effort two ways at once. Your force splits between asking permission and taking ground, and neither move lands with its whole weight."
+  },
+  {
+   "key": "STRUCTURE self · status.formed.none",
+   "text": "Your own strength carries you, and you have real work to spend it on. You finish what you start without waiting for help, and you stand firm when others wobble."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured",
+   "text": "Something in your chart pushes back against your voice, and something else in it already answers. You keep your edge without paying for every sharp remark."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.strained.excess",
+   "text": "You say the sharp thing out loud, and the bigger work behind it stays in drafts while you study one more angle. You keep your talent waiting for a stage you are already ready for."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.strained.magistrate",
+   "text": "Your sharp voice keeps running into the rules at work, and each correction you make to the people above you costs you standing. You keep your place by choosing which remark is worth that price."
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.cured",
+   "text": "Second thoughts eat into your ease, and your chart turns that study toward hard tests instead. You make less for pleasure and get through demanding work on what you know."
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none",
+   "text": "Your will to win has a fair field and a real prize, and the contest pays you instead of draining you. You compete hard by clear rules for something worth having."
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.strained.unchecked",
+   "text": "Pressure comes at you unchecked, and every rivalry becomes a test of nerve. You win most of those tests, and each win costs you rest and goodwill you meant for other things."
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured",
+   "text": "Something in your chart strains what you earn, and something else in it already holds your money steady. What you have built stays put while you add to it at your own pace."
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.strained.heavywealth",
+   "text": "There is more to earn and manage than you have the strength for, and keeping it all in order wears you thin. You take on more than you are able to tend."
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.formed.cured",
+   "text": "Something in your chart pushes against the order you keep, and something else in it settles the matter before it costs you the role. You hold your standing through the friction."
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.strained.mixed",
+   "text": "Two kinds of authority press on you at once, a rule that wants compliance and a push that wants proof. You switch between asking for ground and taking it, and the credit goes elsewhere."
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.none",
+   "text": "Support holds steady around you, from teachers, credentials and people who speak up for you. You lean on what you have learned, and on the people who taught you, whenever a setback comes."
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.branch",
+   "text": "Your strength finds steady use below the surface, in a skill you practise or a role you hold without fuss. You put your effort there yourself and it pays you back over time."
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.general",
+   "text": "Tough demands come at you in the open, and your own skill breaks each one into work you know how to do. You meet them yourself and finish with a result to show."
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.officer",
+   "text": "A clear role puts your strength to work, with rules you respect and people who count on what you deliver. You do your part without being asked and earn your place by doing it."
+  },
+  {
+   "key": "STRUCTURE jianlu_ge · status.formed.none.wealth",
+   "text": "Your strength has money to work on, and the more effort you put in the more comes back to you. You go after it yourself and keep what you earn by your own hand."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.guarded",
+   "text": "Equals reach for the deals you find, and your own skill or a firm rule keeps them from taking what is yours. What comes to you through a side door stays yours."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.output",
+   "text": "Pressure rides on every deal you chase, and your own skill takes it in hand and turns it into more business. You keep moving because the demand works for you."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.peers",
+   "text": "The chances that reach you outnumber what you could work alone, and friends and equals carry part of the load with you. You keep your reach wide because the work is shared."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.cured.seal",
+   "text": "More deals come your way than your own strength could chase, and backing and good advice carry part of the weight. You go after wide openings knowing support stands behind you."
+  },
+  {
+   "key": "STRUCTURE piancai_ge · status.formed.none.officer",
+   "text": "The deals you strike far and wide build you a name, and the money you make turns into standing with people who matter. You lean on that reputation when the next chance comes."
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.cured.officer",
+   "text": "The pull of money on your attention passes through a role you hold, which ends up backing your private study. You keep your unusual angle and are paid for it."
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.cured.peers",
+   "text": "Money pulls at your attention, and the equals around you take most of that pull before it reaches your study. You keep digging into your own subject in peace."
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.none.drained",
+   "text": "You know more than you need for yourself, and you put that unusual knowledge to work in things you make or money you earn. You keep your odd angle sharp by using it."
+  },
+  {
+   "key": "STRUCTURE pianyin_ge · status.formed.none.officer",
+   "text": "The demands and roles you answer to keep feeding your private study, and each one gives what you know a real use. You meet each one with a method of your own."
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.cured.output",
+   "text": "Two kinds of demand land on you at once, and your own skill clears one of them away before it splits your effort. You meet what remains with one clear aim."
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.cured.seal",
+   "text": "Demands come at you from two sides, and the backing and learning around you turn them into lessons instead of blows. You leave each demanding stretch with a new qualification."
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.none.output",
+   "text": "Pressure comes at you, and your own skill takes it in hand, turning each demand into finished work. You keep a cool head while others scramble."
+  },
+  {
+   "key": "STRUCTURE qisha_ge · status.formed.none.seal",
+   "text": "Every demand you face sends you to learn something, and the backing around you turns pressure into skill. You grow steadier with each round you take on."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured.jinshui",
+   "text": "The rules you push against bring the warmth your chart needs, and the person in charge steadies your talent instead of silencing it. You keep your edge and use it inside a frame that holds."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured.seal",
+   "text": "Study and good advice temper your sharp voice, and you make your point to the people in charge without losing their trust. You hold on to both your edge and your place."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.cured.shuimu",
+   "text": "Your talent earns money, and that money wins you standing with the people who set the rules. You speak your mind and stay on good terms with authority."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.none.seal",
+   "text": "Your talent rests on real study, and your sharp voice carries because you know what you are talking about. You say what others keep quiet about, with the study to prove it."
+  },
+  {
+   "key": "STRUCTURE shangguan_ge · status.formed.none.wealth",
+   "text": "People pay for your talent, and your sharp eye spots work worth charging for. You turn what you do well into income on your own terms."
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.none.general",
+   "text": "Pressure comes your way, and your calm, practical skill takes the heat out of it. You make good work under demands that rattle other people."
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.none.shielded",
+   "text": "A careful, private streak guards your energy, and you make things at a pace that suits you. You rest before you run dry and keep making at your own speed."
+  },
+  {
+   "key": "STRUCTURE shishen_ge · status.formed.none.wealth",
+   "text": "What you make sells, and the work you enjoy most turns into steady income. You get paid for the things you would make anyway."
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.branch",
+   "text": "Your competitive streak has quiet work to do, a skill you keep sharpening or a role you hold without announcing it. You race yourself there and keep score of your own progress."
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.general",
+   "text": "Tough rivals and real pressure meet you in the open, and your own skill keeps each contest from getting out of hand. You win the hard races by craft rather than by force."
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.officer",
+   "text": "Clear rules keep your contests clean, and the role you hold turns your will to win into work people trust. You compete hard inside that frame and earn your place in the team."
+  },
+  {
+   "key": "STRUCTURE yuejie_ge · status.formed.none.wealth",
+   "text": "Money worth racing for sits in front of you, and your will to win turns it into earnings. You compete with your equals for it and come away with your share."
+  },
+  {
+   "key": "STRUCTURE yueren_ge · status.formed.none.officer",
+   "text": "Strict rules or a tough opponent hold your hard edge in check, and you turn your refusal to yield into guarding what is yours. You stand firm where others give ground."
+  },
+  {
+   "key": "STRUCTURE yueren_ge · status.formed.none.wealth",
+   "text": "Your hard edge has money to go after, and your skill turns that drive into earnings. You compete for what you want and keep a firm grip on what you win."
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.guarded",
+   "text": "Equals reach for what you earn, and your chart already holds the lock that keeps it shut. You keep what you have built, whoever comes asking for it."
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.output",
+   "text": "Pressure comes with the money you earn, and your own skill turns each demand into better pay. You keep earning steadily because the pressure works in your favour."
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.peers",
+   "text": "Your earnings ask more of you than one person could carry, and friends and equals take part of the load. You hold on to what you build because you manage it together."
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.cured.seal",
+   "text": "More money and work reach you than your strength could carry, and backing and advice take part of the weight. You keep what you earn because you do not carry it alone."
+  },
+  {
+   "key": "STRUCTURE zhengcai_ge · status.formed.none.officer",
+   "text": "Steady earnings build you a good name, and the money you keep turns into standing at work. You count on that trust whenever a bigger role comes up."
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.formed.cured.output",
+   "text": "A harsher kind of pressure mixes with the rules you follow, and your practical skill clears it away before it muddies your role. You keep one clear standing and the trust that goes with it."
+  },
+  {
+   "key": "STRUCTURE zhengguan_ge · status.formed.cured.seal",
+   "text": "Friction reaches the role you hold, and the learning and backing behind you soften it into lessons. You keep your standing and grow more qualified as you go."
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.cured.officer",
+   "text": "Work and earnings tug at your learning, and the role you hold turns that tug into support for it. You keep studying with your backing intact."
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.cured.peers",
+   "text": "When money pulls at your time, friends and equals take part of that pull on themselves. You keep learning while they help with the earning."
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.none.drained",
+   "text": "More support and learning surround you than you need, and you put them to work in what you make or earn. You stay well taught and busy, turning what you learn into results."
+  },
+  {
+   "key": "STRUCTURE zhengyin_ge · status.formed.none.officer",
+   "text": "Your role and your learning back each other, and each new demand sends you back to study. You count on what you know and on the respect it earns you."
+  }
+ ]
+}
