@@ -10,6 +10,7 @@ Add these, then fix any unit they newly catch:
 - Month seats written in finished-career tense (the brief's 18 to 34 rule).
 - From the Virtuoso's writer: "Balance it" and "Unclench" (health lines) passed as description. "Close" on the list catches "Close supervision drains you", which is not an order. Check sentence-initial adjectives before adding words.
 - Advice inside relations lines ("State that condition", "Collect them", "Forgive the ones") is caught only at a sentence start. The mid-sentence check above covers it.
+- From the Alchemist's writer: "Be the one who…" passes (no "Be" on the list); "so explain the difference early" and "so trust the strange teachers" pass (mid-sentence). The US-spelling check `labor\w*` catches "laboratory": narrow it to `labor(s|ed|ing|er|ers)?\b`.
 
 ## Notes for the done note
 - The Steward's writer rewrote six of seven teasers. The station's 2026-08-19 lock covers the corpus shape; AU-12 A ("teasers say what the reader does") is the later ruling that reopens the teasers. No owner question needed.
