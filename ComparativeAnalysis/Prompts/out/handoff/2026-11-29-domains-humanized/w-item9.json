@@ -1,0 +1,39 @@
+{
+ "writer": "item9",
+ "character": "three teasers (Domains session, 2026-11-29)",
+ "lines": [
+  {
+   "key": "POSITION piancai_month_stem · teaser",
+   "field": "teaser",
+   "seat": "piancai_month_stem",
+   "where": "item 9 of 05_OPEN_ITEMS: the teaser shared a five-word run with the seat's defline or reading",
+   "words": [
+    10,
+    30
+   ],
+   "now": "The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests."
+  },
+  {
+   "key": "POSITION pianyin_month_branch · teaser",
+   "field": "teaser",
+   "seat": "pianyin_month_branch",
+   "where": "item 9 of 05_OPEN_ITEMS: the teaser shared a five-word run with the seat's defline or reading",
+   "words": [
+    10,
+    30
+   ],
+   "now": "Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will."
+  },
+  {
+   "key": "POSITION bijian_hour_stem · teaser",
+   "field": "teaser",
+   "seat": "bijian_hour_stem",
+   "where": "item 9 of 05_OPEN_ITEMS: the teaser shared a five-word run with the seat's defline or reading",
+   "words": [
+    10,
+    30
+   ],
+   "now": "You will age on your own terms and make it look easy. The young learn self-reliance from watching you, so leave the door open while you stand alone."
+  }
+ ]
+}

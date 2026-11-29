@@ -25,7 +25,7 @@
 | `domains` | Career · Wealth · Social |
 | `defline` | The Horizon stands at your Month Gate, in plain view: at work you are known as the one who spots the opening first. |
 | `reading` | You find work and money through people, the tip and the contact and the good timing. Because chances reach you that way, you spend your working years meeting people, and your circle and your income grow together. Money comes in through friends and movement, and it leaves the same way, through gifts and plans that drift. You are richest in the years when some of each windfall stays put. |
-| `teaser` | The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests. |
+| `teaser` | At work you notice the opening before anyone else, and your career pays in windfalls and good timing. Keep a steady hand on what each harvest brings in. |
 | `domain_readings.Career` | At work people know you for catching the tip, the timing and the door others walked past. You earn what your instinct is worth in deals, scouting or connecting people, any work where you chase a lead. A still, salaried job dulls you, so keep at least one pursuit going on the side. |
 | `domain_readings.Wealth` | Your money comes in through windfalls and good timing and goes out through generosity and drift. Both flows are real, but you hold the valve on only one of them, the money going out. Put each windfall into something boring before you celebrate. Your instinct finds the money, and your discipline keeps enough to go after the next one. |
 | `domain_readings.Social` | Your network is one of your real assets, with contacts in every corner, favors moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you. |
@@ -72,4 +72,5 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, the hunter cannot stop: enough never arriving, the next opening always louder. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the nose goes unused: openings scented, doors unopened. Chase one lead to its end this month. The instinct sharpens on use. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, everything is an angle: relationships priced, gatherings scanned. Attend one gathering with nothing to gain. |
+| `retired_2026-11-29_humanized.teaser` | The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter hunts: the prime decades run on openings spotted and seized, money in surges, reputation as the one who knows first. Expect timing to be your edge and drift to be your tax. Harvest discipline turns this era’s stories into this era’s estate. |

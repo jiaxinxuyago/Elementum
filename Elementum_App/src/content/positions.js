@@ -131,7 +131,7 @@ export const POSITION_READINGS = {
     health_line: 'Your body settles when home is calm and knots with stress when home becomes a contest. Keeping the peace at your table is how you look after your body.',
   },
   bijian_hour_stem: {
-    teaser: 'You will age on your own terms and make it look easy. The young learn self-reliance from watching you, so leave the door open while you stand alone.',
+    teaser: 'You grow older on your own terms and make it look easy. Younger people learn your independence by watching, so keep a door open while you stand alone.',
     domains: ['Growth', 'Family'],
     defline: 'The Twin stands at your Hour Gate, in plain view: people see you run your later life on your own terms.',
     reading: 'In later life you run your own affairs and turn down help politely, and the people around you notice. Because standing on your own is how you show who you are, children or younger relatives or someone you train learn self-reliance from watching you. You go on learning new skills long after most people stop. You pay for that independence with a distance the young find hard to cross.',
@@ -508,7 +508,7 @@ export const POSITION_READINGS = {
     health_line: 'You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. Change your scenery before the sameness starts to wear on you.',
   },
   piancai_month_stem: {
-    teaser: 'The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests.',
+    teaser: 'At work you notice the opening before anyone else, and your career pays in windfalls and good timing. Keep a steady hand on what each harvest brings in.',
     domains: ['Career', 'Wealth', 'Social'],
     defline: 'The Horizon stands at your Month Gate, in plain view: at work you are known as the one who spots the opening first.',
     reading: 'You find work and money through people, the tip and the contact and the good timing. Because chances reach you that way, you spend your working years meeting people, and your circle and your income grow together. Money comes in through friends and movement, and it leaves the same way, through gifts and plans that drift. You are richest in the years when some of each windfall stays put.',
@@ -952,7 +952,7 @@ export const POSITION_READINGS = {
     health_line: 'At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Set up quiet for yourself and your stamina follows.',
   },
   pianyin_month_branch: {
-    teaser: 'Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will.',
+    teaser: 'You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not.',
     domains: ['Mind', 'Growth', 'Career'],
     defline: 'The Alchemist holds your strongest seat, inside your Month Gate: your working years run on thinking done in private.',
     reading: 'You do your real thinking alone, on questions most people find strange, and your work is built on it. Because you trust what you have worked out yourself more than what you were taught, you look quiet from outside while the real work happens inside. You found your important teachers off the usual path, and you are slowly becoming the odd teacher someone else needs.',

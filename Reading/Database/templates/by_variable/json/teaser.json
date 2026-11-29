@@ -37,7 +37,7 @@
         "id": "bijian_hour_stem",
         "key": "比肩在时干",
         "canonical_name": "The Twin at the Hour Gate",
-        "value": "You will age on your own terms and make it look easy. The young learn self-reliance from watching you, so leave the door open while you stand alone."
+        "value": "You grow older on your own terms and make it look easy. Younger people learn your independence by watching, so keep a door open while you stand alone."
       },
       {
         "id": "bijian_hour_branch",
@@ -187,7 +187,7 @@
         "id": "piancai_month_stem",
         "key": "偏财在月干",
         "canonical_name": "The Horizon at the Month Gate",
-        "value": "The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests."
+        "value": "At work you notice the opening before anyone else, and your career pays in windfalls and good timing. Keep a steady hand on what each harvest brings in."
       },
       {
         "id": "piancai_month_branch",
@@ -361,7 +361,7 @@
         "id": "pianyin_month_branch",
         "key": "偏印在月支",
         "canonical_name": "The Alchemist inside the Month Gate",
-        "value": "Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will."
+        "value": "You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not."
       },
       {
         "id": "pianyin_day_branch",

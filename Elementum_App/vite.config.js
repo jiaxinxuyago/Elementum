@@ -79,6 +79,19 @@ export default defineConfig({
   // Honor a harness-assigned dev port (launch.json autoPort sets PORT); Vite
   // ignores the PORT env var by default. No PORT → Vite's usual 5173+.
   server: { port: Number(process.env.PORT) || undefined },
+  // The reading content (station-built data modules, about 1.4 MB of source) ships in its
+  // own chunk, so the app shell stays well under workbox's 2 MiB per-file default (the main
+  // chunk was 2.21 MB with it, 2026-11-29). Data modules only: none of them imports app code.
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (/[\\/]src[\\/]content[\\/](k2|archetypeSource|domains|positions|pairs|depthChaptersEnergy|depth|depthStars|almanac|dmPools)\.js$/.test(id)) return 'content';
+          return undefined;
+        },
+      },
+    },
+  },
   plugins: [
     react(),
     pruneDevAssets(),

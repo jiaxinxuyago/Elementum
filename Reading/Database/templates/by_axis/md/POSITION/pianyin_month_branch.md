@@ -25,7 +25,7 @@
 | `domains` | Mind · Growth · Career |
 | `defline` | The Alchemist holds your strongest seat, inside your Month Gate: your working years run on thinking done in private. |
 | `reading` | You do your real thinking alone, on questions most people find strange, and your work is built on it. Because you trust what you have worked out yourself more than what you were taught, you look quiet from outside while the real work happens inside. You found your important teachers off the usual path, and you are slowly becoming the odd teacher someone else needs. |
-| `teaser` | Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will. |
+| `teaser` | You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not. |
 | `domain_readings.Mind` | You think in a private laboratory, taking ideas in from the side, letting them develop in silence and then reaching conclusions that look sudden to anyone who missed the years of work underneath. Trust that slow incubation. Feed your thinking instead of rushing it, and it repays each strange book and quiet hour with interest. |
 | `domain_readings.Growth` | You grow in sudden leaps after long quiet spells of gathering, and the jump surprises people who did not see it building. Stop comparing yourself with people who climb at a steady pace. Your progress goes up like a staircase, and the landings are where the real work gets done, so keep faith on the flat stretches. |
 | `domain_readings.Career` | Professionally, you are the specialist people call when the usual answers fail. Your niche pays you what the mainstream will not, and your name grows with each problem you solve that others called unsolvable. Name your specialty in public and let the strange work find you, because it is already looking for you. |
@@ -69,4 +69,5 @@
 | `retired_2026-11-29_humanized.shadow_line` | Overloaded, insight sours into suspicion: reading motives where there is only weather. |
 | `retired_2026-11-29_humanized.turn_catalyst` | Run thin, the seat asks for study: claim one hour of deep reading daily and guard it like income. |
 | `retired_2026-11-29_humanized.turn_friction` | Run heavy, thought eats action here: research becomes the errand that never ends. Ship one thing before the next book. |
+| `retired_2026-11-29_humanized.teaser` | Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will. |
 | `retired_2026-11-29_unshown.life_chapter` | Your rising chapter runs underground: the years from adolescence through your thirties look quiet from outside while the real construction happens within. Late blooming is the design, and the strange knowledge gathered in this era becomes the authority of the next. |

@@ -13,7 +13,7 @@
 | **The Twin at the Month Gate** | 比肩在月干 | You do your best work as nobody’s junior. Midlife rewards your independence, though shared money with friends will need clearer lines than friendship likes. |
 | **The Twin inside the Month Gate** | 比肩在月支 | In your prime you run on your own engine, and careers built alone hold while those built on rescue stall. Write equity and credit down early to keep them clean. |
 | **The Twin inside the Day Gate** | 比肩在日支 | In love you need an equal, someone with a spine that matches yours. Marriage will feel like a partnership of captains, and it works when neither keeps score. |
-| **The Twin at the Hour Gate** | 比肩在时干 | You will age on your own terms and make it look easy. The young learn self-reliance from watching you, so leave the door open while you stand alone. |
+| **The Twin at the Hour Gate** | 比肩在时干 | You grow older on your own terms and make it look easy. Younger people learn your independence by watching, so keep a door open while you stand alone. |
 | **The Twin inside the Hour Gate** | 比肩在时支 | You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension. |
 | **The Rival at the Year Gate** | 劫财在年干 | Daring runs in your bloodline and shows early. Money moves fast around you, in and out, so back your nerve with a ledger someone honest keeps. |
 | **The Rival inside the Year Gate** | 劫财在年支 | You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first. |
@@ -38,7 +38,7 @@
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | Your self-expression does not retire in your later years. You keep making, correcting and dazzling right to the end, and that is how you stay young. |
 | **The Horizon at the Year Gate** | 偏财在年干 | As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still. |
 | **The Horizon inside the Year Gate** | 偏财在年支 | You carry the restlessness of a wanderer somewhere back in your family. You find more of your openings far from home, farther than feels comfortable. |
-| **The Horizon at the Month Gate** | 偏财在月干 | The working world reads you as the one who spots the opening. Your career pays in windfalls and timing, so keep a steady hand on the harvests. |
+| **The Horizon at the Month Gate** | 偏财在月干 | At work you notice the opening before anyone else, and your career pays in windfalls and good timing. Keep a steady hand on what each harvest brings in. |
 | **The Horizon inside the Month Gate** | 偏财在月支 | In your prime you work on a trader’s instinct, sensing value moving before it moves. Trust it out in the field, and let someone patient keep the vault. |
 | **The Horizon inside the Day Gate** | 偏财在日支 | You are drawn to partners with range, people who open doors you would not find alone. Marriage, for you, is also where opportunity walks in. |
 | **The Horizon at the Hour Gate** | 偏财在时干 | You keep a wide door open to the end, for late ventures and late windfalls. Map your estate early, because your generosity outruns your paperwork. |
@@ -67,7 +67,7 @@
 | **The Alchemist at the Year Gate** | 偏印在年干 | You were the watchful child who learned differently, and your path stays unusual. Your living comes from the strange skills you gathered early, in a way few people predicted. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small. |
 | **The Alchemist at the Month Gate** | 偏印在月干 | You come across at work as the specialist with an odd angle, the diagnostician who reads between lines. Build your career inside your niche instead of climbing a ladder. |
-| **The Alchemist inside the Month Gate** | 偏印在月支 | Your mind works in private, on things most people find strange, and that is exactly where your career is made. The niche will pay what the mainstream never will. |
+| **The Alchemist inside the Month Gate** | 偏印在月支 | You think best in private, on subjects few people care about, and your career grows out of that niche. Stay with it, because it pays what the mainstream does not. |
 | **The Alchemist inside the Day Gate** | 偏印在日支 | You do best with a partner who respects your moods and keeps some breathing space inside the closeness. Your marriage works like two studies joined by a single door. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | Late life sharpens your insight instead of dulling it. You will mentor the strange and gifted, and your best ideas may arrive after everyone expects them. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |

@@ -1,0 +1,87 @@
+// ===================================================================
+// ELEMENTUM · qa-domains-gate — the Domains + Blueprint rulings gate, in npm run check
+// ===================================================================
+// Walks the station the way the rulings round's worklist maker did
+// (ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/make-worklists.mjs):
+// the seat beats, the decade and year lines, the templated domain lines and pattern
+// lines, and the Blueprint's structures, missing, seen, season needs, bonds and pairing
+// lines. It then runs tools/domains-gate/gate.mjs (owner R1–R17, G1, MN all A, 2026-11-14:
+// budgets, punctuation and bans, the reader as subject, tense by key, R10–R16) over them.
+//   node tools/qa-domains-gate.mjs      exit 1 on any problem
+// Added 2026-11-29 (Domains open item 7), so a later edit to Domains content is gated.
+// ===================================================================
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { execFileSync } from 'node:child_process';
+
+const HERE = path.dirname(new URL(import.meta.url).pathname) + '/';
+const ST = path.resolve(HERE, '../../Reading/Database/templates/by_axis/json') + '/';
+const rd = (p) => JSON.parse(fs.readFileSync(p, 'utf8'));
+const units = [];
+const add = (u) => { if (u.text) units.push(u); };
+const GODS = ['bijian', 'jiecai', 'shishen', 'shangguan', 'piancai', 'zhengcai', 'qisha', 'zhengguan', 'pianyin', 'zhengyin'];
+
+// 1 · the seat beats: a seat's units in one domain are one page (R10)
+for (const f of fs.readdirSync(ST + 'POSITION').filter((x) => x.endsWith('.json')).sort()) {
+  const id = f.replace('.json', ''); const c = rd(ST + 'POSITION/' + f).candidates; if (!c.domain_climb) continue;
+  for (const [d, u] of Object.entries(c.domain_climb)) {
+    const base = `POSITION ${id} · domain_climb.${d}`; const page = `seat:${id}.${d}`;
+    for (const k of ['headline', 'recognition', 'lived', 'ahead', 'lived_past']) {
+      add({ key: `${base}.${k}`, kind: k, page, family: k === 'headline' ? 'headline' : k === 'recognition' ? 'recognition' : 'seatbeat', text: u[k] });
+    }
+  }
+}
+// 2 · the decade and year lines, by domain
+for (const gid of GODS) {
+  const c = rd(ST + `GOD/${gid}.json`).candidates;
+  for (const [d, poles] of Object.entries(c.decade_lines || {})) for (const [pole, ts] of Object.entries(poles)) for (const [tense, t] of Object.entries(ts)) {
+    add({ key: `GOD ${gid} · decade_lines.${d}.${pole}.${tense}`, kind: 'decade', page: `decade:${d}`, family: `decade.${d}`, text: t });
+  }
+}
+const depth = rd(ST + 'TEMPLATED/tpl_depth.json').candidates.units;
+for (const [k, t] of Object.entries(depth)) {
+  const m = k.match(/^GOD (\w+) · year_domain\.(\w+)$/);
+  if (m) add({ key: k, kind: 'year_domain', page: `year:${m[2]}`, family: `year.${m[2]}`, text: t });
+}
+// 3 · the templated domain lines and the pattern lines
+const tpl = rd(ST + 'TEMPLATED/tpl_domains.json').candidates;
+for (const [d, gs] of Object.entries(tpl.domain_gaps || {})) for (const [g, t] of Object.entries(gs)) add({ key: `TEMPLATED tpl_domains · domain_gaps.${d}.${g}`, kind: 'gap', page: `gap:${d}`, family: 'gap', text: t });
+for (const [d, t] of Object.entries(tpl.domain_unruled || {})) add({ key: `TEMPLATED tpl_domains · domain_unruled.${d}`, kind: 'unruled', page: `tpl:${d}`, family: 'unruled', text: t });
+for (const [d, t] of Object.entries(tpl.domain_unruled_headline || {})) add({ key: `TEMPLATED tpl_domains · domain_unruled_headline.${d}`, kind: 'headline', page: `tpl:${d}`, family: 'headline', text: t });
+for (const [d, t] of Object.entries(tpl.domain_waiting || {})) add({ key: `TEMPLATED tpl_domains · domain_waiting.${d}`, kind: 'unruled', page: `tpl:${d}`, family: 'waiting', text: t });
+for (const [d, t] of Object.entries(tpl.domain_waiting_headline || {})) add({ key: `TEMPLATED tpl_domains · domain_waiting_headline.${d}`, kind: 'headline', page: `tpl:${d}`, family: 'headline', text: t });
+for (const f of fs.readdirSync(ST + 'TG_PATTERN').filter((x) => x.endsWith('.json')).sort()) {
+  const k = f.replace('.json', ''); const c = rd(ST + 'TG_PATTERN/' + f).candidates;
+  for (const [d, t] of Object.entries(c.domain_lines || {})) add({ key: `TG_PATTERN ${k} · domain_lines.${d}`, kind: 'pattern', page: `pattern:${k}`, family: 'pattern', text: t });
+  add({ key: `TG_PATTERN ${k} · fused_line`, kind: 'fused', page: `pattern:${k}`, family: 'fused', text: c.fused_line });
+}
+// 4 · the Blueprint: the structures and their state notes
+for (const [k, t] of Object.entries(depth)) {
+  const m = k.match(/^STRUCTURE (\w+_ge) · (reading|status\.[\w.]+)$/);
+  if (m) add({ key: k, kind: m[2] === 'reading' ? 'structure' : 'status', page: `structure:${m[1]}`, family: m[2] === 'reading' ? 'structure' : 'status', text: t });
+}
+// 5 · the Blueprint: missing (and its no-hour version), seen, the season needs, the close
+for (const gid of GODS) {
+  add({ key: `GOD ${gid} · missing`, kind: 'missing', page: 'bp-missing', family: 'missing', text: depth[`GOD ${gid} · missing`] });
+  add({ key: `GOD ${gid} · missing.open`, kind: 'missing', page: 'bp-missing', family: 'missing.open', text: depth[`GOD ${gid} · missing.open`] });
+  for (const k of ['seen.plain', 'seen.inside']) add({ key: `GOD ${gid} · ${k}`, kind: 'seen', page: `bp-${k}`, family: k.replace('.', '-'), text: depth[`GOD ${gid} · ${k}`] });
+  for (const s of ['shown', 'rooted', 'hidden']) add({ key: `GOD ${gid} · season_need.${s}`, kind: 'season_need', page: 'bp-need', family: `need.${s}`, text: depth[`GOD ${gid} · season_need.${s}`] });
+}
+add({ key: 'TEMPLATED tpl_depth · seen.close', kind: 'seen_close', page: 'bp-seen.inside', family: 'close', text: depth['TEMPLATED tpl_depth · seen.close'] });
+// 6 · the Blueprint: the bonds and the pairing lines
+for (const [k, t] of Object.entries(depth)) {
+  if (/^TEMPLATED tpl_depth · bond\.none_hard$/.test(k)) add({ key: k, kind: 'bond_none', page: 'bp-bonds', family: 'bond', text: t });
+  else if (/^TEMPLATED tpl_depth · bond\.\w+\.\w+$/.test(k)) add({ key: k, kind: 'bond', page: 'bp-bonds', family: 'bond', text: t });
+  else if (/^TG_PATTERN \w+ · blueprint_line$/.test(k)) add({ key: k, kind: 'pattern_bp', page: 'bp-pairs', family: 'pattern_bp', text: t });
+}
+
+const tmp = path.join(os.tmpdir(), `qa-domains-gate-${process.pid}.json`);
+fs.writeFileSync(tmp, JSON.stringify({ units }));
+try {
+  execFileSync('node', [HERE + 'domains-gate/gate.mjs', tmp], { stdio: 'inherit' });
+} catch {
+  process.exitCode = 1;
+} finally {
+  fs.rmSync(tmp, { force: true });
+}
