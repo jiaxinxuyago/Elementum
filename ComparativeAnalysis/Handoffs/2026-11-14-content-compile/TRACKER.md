@@ -22,3 +22,28 @@
 ## Notes
 
 - `src/content/positions.js` is the Domains session's (its note, 2026-11-14). Left there: 7 shown lines with "luck" and 8 in `life_chapter`, which no screen shows. If the owner rules DM-FW2 to cover "luck", Domains applies it.
+
+## Remaining reading content (2026-11-29)
+
+Owner 2026-11-29: "let's make sure all the reading content for all sections are written, ruled, and generated for all the archetypes before we proceed to language polishing." The humanized-language pass (H1 A, H2 A) waits on this list.
+
+Found by scanning the station's `field_status`, null candidates and `draft_` fields, REA_16 §2c, and where each field is read on screen. The other sections' rows come from their notes, not from a scan by this session.
+
+| # | Item | Section | State | Count | Shown today |
+|---|---|---|---|---|---|
+| 1 | `ELEMENT_PAIR.head`, `.story` (the energy sheet's headline and story between the core element and each energy) | Day Master | Metal core: drafts, unruled. Other four cores: unwritten | 5 + 5 drafts; 20 + 20 to write | Yes: the headline falls back to a generic line, the story is hidden |
+| 2 | `ELEMENT_PAIR.head_yin`, `.story_yin` (the same for the five Yin stems) | Day Master | Unwritten | 25 + 25 | Yes: the generic headline, no story |
+| 3 | `CONDITION.run_line`, `.run_headline`, `.run_short` | Day Master | Drafts, unruled | 9 | Yes: the album and "How am I running?" |
+| 4 | `tpl_now_line`, `tpl_rx_ribbon`, `tpl_codex_tests` | Day Master | Drafts, unruled | 3 templates | Yes |
+| 5 | `tpl_presence_frames` | Day Master | Draft, unruled | 1 template | No screen reads it now |
+| 6 | `STEM.who` | Day Master | 庚 draft, nine unwritten | 1 + 9 | No: the ladder replaced it. Retire or write |
+| 7 | `CONDITION.balanced.remedy`, `tpl_pattern_conclusion` | Day Master | Null, planned | 2 | Not checked |
+| 8 | The stem × band paragraphs (`STEM_BAND.yourNature_desc`) | Day Master | All 30 written and live; the approved R2 rewrite exists for 庚 Overfueled only | 29 to rewrite | Yes |
+| 9 | The energy pages on the ladder's five rungs | Day Master | Proposed, not started | 5 functions × the page top | Yes, on the old wording |
+| 10 | REA_16 §2c PLANNED rows: `dm_mechanism`, `self_card` presence, the K2 energy-card face and 50 register bodies | Day Master | Planned, never written | about 60 | No. Decide: write or drop |
+| 11 | The legacy archetype texts (`archetypeSource.js` card data, the ten-god card data) | Day Master | Live, never ruled; 551 voice findings | whole corpus | Partly; which fields are still read is not checked |
+| 12 | DOM-P2: 51 "ahead" beats and 7 empty-seat lines; the 7 "luck" rewrites | Domains | Waiting on the owner | 65 | Yes |
+| 13 | ALM-AR1: one action rule per energy | Your Almanac | 11 lines drafted, waiting on the owner | 11 | No |
+| 14 | Life Chapters M2–M9 and one polish round | Life Chapters | Waiting on the owner; no note from its session | 8 rulings | Yes |
+| 15 | Stars section audit | Stars | In progress in its session | | Yes |
+

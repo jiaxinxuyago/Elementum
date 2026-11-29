@@ -442,3 +442,8 @@ The layout and paintings are the design session's, unchanged. Dev only (TYPE_V1)
 - **The owner on the wording:** "the example lines do not read humanized to me, make sure we need to do a humanized language check pass on the reading content using The pattern and MBTI language as the benchmark."
 - **Next:** a humanized-language pass on the reading content, benchmarked against The Pattern and 16Personalities. Scope and a sample go to the owner before any batch is rewritten.
 
+**Ruled 2026-11-29 · H1 A, H2 A, and the order of work.**
+- **H1 A:** the humanized-language pass covers all reading content in every section. This session writes the checklist from The Pattern and 16Personalities; each section's session rewrites its own text and shows the owner a sample before its batch ships.
+- **H2 A:** each line keeps its meaning and its one best image; the sentence is rewritten around what the reader does.
+- **Order (owner):** "let's make sure all the reading content for all sections are written, ruled, and generated for all the archetypes before we proceed to language polishing." The remaining-content list is in `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/TRACKER.md`.
+
