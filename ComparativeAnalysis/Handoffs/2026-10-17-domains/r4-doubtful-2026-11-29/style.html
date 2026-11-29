@@ -1,0 +1,42 @@
+<style>
+/* Layout: a single phone column, two decision cards on top, the before-and-after lines below in folding groups. */
+:root { --silk:#F1E9D6; --card:#F8F2E4; --edge:#DCCFB2; --hair:#CDBE9E; --ink:#2B2722; --soft:#4A433B; --light:#7A7267; --seal:#A04030; --delbg:#F2D9D1; --insbg:#DCE6D3; --ins:#3F5E36;
+  --display:'Cormorant Garamond','Iowan Old Style',Georgia,serif; --body:'EB Garamond','Iowan Old Style',Georgia,serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --silk:#1C1915; --card:#26221D; --edge:#3B352C; --hair:#4C4437; --ink:#EDE5D6; --soft:#CFC6B6; --light:#9C9384; --seal:#E08A72; --delbg:#4A2A22; --insbg:#2C3A27; --ins:#B5D3A8; color-scheme:dark; } }
+:root[data-theme="dark"] { --silk:#1C1915; --card:#26221D; --edge:#3B352C; --hair:#4C4437; --ink:#EDE5D6; --soft:#CFC6B6; --light:#9C9384; --seal:#E08A72; --delbg:#4A2A22; --insbg:#2C3A27; --ins:#B5D3A8; color-scheme:dark; }
+*,*::before,*::after { box-sizing:border-box; font-style:normal; }
+body { background:var(--silk); color:var(--ink); font-family:var(--body); font-size:17px; line-height:1.5; padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-block:24px 120px; }
+.wrap { max-width:680px; margin:0 auto; display:flex; flex-direction:column; gap:18px; }
+.ey { font-size:12px; letter-spacing:2px; text-transform:uppercase; color:var(--seal); }
+h1 { font-family:var(--display); font-weight:600; font-size:clamp(30px,7vw,40px); line-height:1.05; margin:4px 0 6px; text-wrap:balance; }
+.lede { margin:0; color:var(--soft); }
+.card { background:var(--card); border:1px solid var(--edge); border-radius:12px; padding:18px; display:flex; flex-direction:column; gap:10px; }
+.code { display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; }
+.code b { font-family:var(--display); font-size:24px; }
+.code span { font-size:13px; letter-spacing:1.4px; text-transform:uppercase; color:var(--light); }
+.q { margin:0; }
+.opts { display:flex; flex-direction:column; gap:8px; }
+.opt { all:unset; cursor:pointer; display:grid; grid-template-columns:28px minmax(0,1fr); gap:8px; padding:10px 12px; border:1px solid var(--edge); border-radius:10px; }
+.opt:focus-visible { outline:2px solid var(--seal); outline-offset:2px; }
+.opt[aria-pressed="true"] { border-color:var(--seal); background:var(--silk); }
+.opt .l { font-family:var(--display); font-weight:600; font-size:20px; color:var(--seal); }
+.opt .t { min-width:0; }
+.rec { font-size:11px; letter-spacing:1.4px; text-transform:uppercase; color:var(--ins); margin-left:6px; }
+.grp { background:var(--card); border:1px solid var(--edge); border-radius:12px; padding:4px 16px; }
+.grp summary { cursor:pointer; display:flex; justify-content:space-between; align-items:baseline; gap:12px; padding:12px 0; font-family:var(--display); font-weight:600; font-size:20px; list-style:none; }
+.grp summary::-webkit-details-marker { display:none; }
+.grp summary .n { font-family:var(--body); font-size:14px; color:var(--light); font-variant-numeric:tabular-nums; }
+.note { margin:0 0 6px; font-size:15px; color:var(--light); }
+.pair { border-top:1px solid var(--hair); padding:12px 0; display:flex; flex-direction:column; gap:6px; }
+.lab { margin:0; font-size:12.5px; letter-spacing:1.2px; text-transform:uppercase; color:var(--light); }
+.bef, .aft { margin:0; }
+.bef { color:var(--soft); }
+.tag { display:inline-block; min-width:46px; font-size:11px; letter-spacing:1.4px; text-transform:uppercase; color:var(--light); margin-right:6px; }
+del { background:var(--delbg); text-decoration:line-through; text-decoration-color:var(--seal); border-radius:3px; }
+ins { background:var(--insbg); color:var(--ins); text-decoration:none; border-radius:3px; }
+.bar { position:fixed; left:0; right:0; bottom:0; background:var(--card); border-top:1px solid var(--edge); padding-left:max(16px,env(safe-area-inset-left,0px)); padding-right:max(16px,env(safe-area-inset-right,0px)); padding-top:10px; padding-bottom:calc(10px + env(safe-area-inset-bottom,0px)); }
+.bar .in { max-width:680px; margin:0 auto; display:flex; gap:10px; align-items:center; }
+.bar output { flex:1; min-width:0; font-size:17px; font-weight:600; }
+.bar button { font:inherit; font-size:15px; padding:8px 14px; border-radius:999px; border:1px solid var(--seal); background:var(--seal); color:var(--card); cursor:pointer; }
+.bar button:focus-visible { outline:2px solid var(--ink); outline-offset:2px; }
+</style>
