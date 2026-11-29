@@ -501,3 +501,5 @@ button.ty-cc{ cursor:pointer; }
 /* P3 · the energy sheet shows the stem's scroll strip (PB-A1 A) */
 .jny .mg-ill.mg-strip{ height:190px; border:0; border-radius:14px; background-color:transparent; background-size:cover; background-position:center 44%; mix-blend-mode:multiply;
   -webkit-mask-image:linear-gradient(to bottom,#000 70%,transparent 100%); mask-image:linear-gradient(to bottom,#000 70%,transparent 100%); }
+/* P7 · Life Chapters, the shorter page (N5 A): the switch back to every line */
+.jny .lc-full{ align-self:center; margin:6px auto 2px; display:block; border:1px dashed rgba(139,115,85,.5); background:none; border-radius:999px; padding:8px 16px; font-family:'EB Garamond',Georgia,serif; font-size:13.5px; color:#4a433b; cursor:pointer; }

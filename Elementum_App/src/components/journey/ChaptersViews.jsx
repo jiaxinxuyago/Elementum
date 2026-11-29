@@ -1,3 +1,4 @@
+import { useState } from 'react';
 // ===================================================================
 // ELEMENTUM · ChaptersViews — Life Chapters, energy first
 // ===================================================================
@@ -70,6 +71,13 @@ function YearCard({ y, U, Use, onOpenStars }) {
 export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade, onOpenDomain, onDiscoverHour, onOpenStars, Use, U, Lock, LifeLine }) {
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const nowYear = L.years[0];
+  // THE SHORTER PAGE (owner N5 A, 2026-11-29; Pre-Beta design pass): the current chapter in full, the
+  // current and the next decade with their lines, every other decade as a label with its lift meter,
+  // and a lived chapter keeps its energy line. Every line stays reachable behind one switch.
+  const [full, setFull] = useState(false);
+  const allDec = L.chapters.flatMap((c) => c.decades).sort((x, y) => x.startYear - y.startYear);
+  const nowIdx = allDec.findIndex((d) => d.tense === 'now');
+  const nextStart = nowIdx >= 0 && allDec[nowIdx + 1] ? allDec[nowIdx + 1].startYear : null;
   return (
     <>
       <div className="cardstock dp-head"><span className="laylab"><Use id="tab-today" className="dp-labic" />YOUR LIFE CHAPTERS</span>
@@ -93,9 +101,10 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
             </div>
             <Lift lift={c.energy.lift} />
             {seeker ? <>
-              <Sec>The energy</Sec><U u={c.energyU} />
-              {c.groundU ? <><Sec>Underneath · {c.energy.ground.el}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> : null}
+              {full || c.status !== 'coming' ? <><Sec>The energy</Sec><U u={c.energyU} /></> : null}
+              {(full || c.status === 'now') && c.groundU ? <><Sec>Underneath · {c.energy.ground.el}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> : null}
             </> : <p className="dp-locked">This chapter’s reading opens with Seeker.</p>}
+            {full || c.status === 'now' ? <>
             <Sec>Where it lands</Sec>
             <Board board={c.board} picks={c.lines.map((x) => x.domain)} onOpenDomain={onOpenDomain} Use={Use} />
             {seeker && c.lines.map((x) => (
@@ -105,11 +114,12 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
               <Sec>Working with it</Sec><U u={c.manual} />
               {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((s) => <span key={s.el} className="lc-seekel"><El el={s.el} size="s" Use={Use} />{s.el}, {s.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
             </> : null}
+            </> : null}
           </>)}
           {c.decades.map((d) => (
             <div key={d.startYear} className={`dp-dec lc-dec${d.tense === 'now' ? ' now' : ''}`}>
               <div className="lc-dh"><El el={d.el} dir={d.dir} size="s" Use={Use} /><span className="dp-when">{d.label} · {d.fn}</span><Lift lift={d.lift} label={false} /></div>
-              {seeker ? <U u={d} /> : null}
+              {seeker && (full || d.tense === 'now' || d.startYear === nextStart) ? <U u={d} /> : null}
               {d.tense === 'now' && seeker && d.ground ? <><Sec>Underneath · {d.groundEl}</Sec><U u={d.ground} /></> : null}
               {d.tense === 'now' && seeker && d.favours?.length ? <>
                 <Sec>This decade favours</Sec>
@@ -126,6 +136,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
           ))}
         </div>
       ))}
+      {seeker ? <button type="button" className="lc-full" onClick={() => setFull((v) => !v)}>{full ? 'Show the short page' : 'Show every chapter in full'}</button> : null}
       {!seeker && <Lock what="Your chapter and decade readings open with Seeker." onUpgrade={onUpgrade} />}
     </>
   );
