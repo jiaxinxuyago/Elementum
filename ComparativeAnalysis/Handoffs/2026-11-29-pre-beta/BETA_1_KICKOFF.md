@@ -105,3 +105,13 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 8. Marketing's three queued rows in PM_04 (M1, M2, M3) are outside the reading sections and still open.
 
 Note (2026-11-29 21:21 UTC): the Domains session is working through its other ten open items now, on the owner's word ("Do the ten remain[ing] items now"). Its second done note will say which of the items above are closed; one, the six season conditions (an engine question), comes to the owner as a ruling.
+
+### Domains re-audit (2026-11-29) · detail in `ComparativeAnalysis/Handoffs/2026-10-17-domains/05_OPEN_ITEMS.md` and `ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/FOLLOWUPS.md`
+The sixteen AU rulings and R4-1 to R4-15 all landed before Pre-Beta (owner, 2026-11-30). What remains is engine or code that no ruling covers:
+1. Two beats of one gate telling two pasts (DB-003).
+2. The three-gate punish trios.
+3. BB-28's label; BB-23's no-hour bond line.
+4. An Hour lived version for readers aged 48 and 49 (DC-018).
+5. Four strained notes; two routes that serve two paths.
+Scores at the re-audit, before these batches: Domains 3.44, Blueprint 2.84, seat readings 3.33 (mean B of 5). Not re-scored since.
+

@@ -109,7 +109,13 @@ Stage 2, the design pass, starts now on the owner's standing instruction.
 | DP-OB2 | Superseded by the owner's B in the design session: the ten plates show one at a time as a cross-fade, not a grid | design session | live |
 | DP-AL1 | A: the wheel straight after the type line, the chips under it | both sessions | to build |
 | R4-1 to R4-15 | R4-1 B, R4-7 B, R4-15 B, the rest A | Domains session | live (b3f4f4a) |
-| AU-1 to AU-16 | A on each, in the Domains session. Live: AU-1, 3, 4, 5, 8, 10, 11, 14, 16 and the AU-7 engine half. Drafted and held: AU-2, 6, 7 notes, 9, 12, 13, rest of 5. Timing (AU-WHEN) and the Day-seat definition wording (AU-3D) are with the owner | Domains session | part live |
+| AU-1 to AU-16 | A on each; timing: all sixteen now (owner AU-WHEN A here, and "All sixteen now, keep the naming" in the Domains session). AU-3D A: the Day-seat definitions keep "the seat of your partner" | both sessions | landed (4e39d95): 746 units, 82 new keys |
 
 Note: the owner sometimes answers a packet in the section's own session as well as here. Where the two differ, the later and more specific answer stands, and the session that received it tells the coordinator.
+
+## Re-check after the Domains audit batch (coordinator, 2026-11-30 01:00 UTC, main at 4e39d95)
+
+Export check in sync across 253 files; voice audit clean; `npm run check` exit 0 (it now runs the Domains gate, 1,138 units, and the seat gate, 650 units, per Domains); build passes; `qa-reading-coverage --n 1200`: 1,203 charts, 0 threw, every line written. Gate 1 still holds.
+
+Left by Domains for Beta 1, engine or code that no ruling covers (`ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/FOLLOWUPS.md`, "Code or engine, not text"): two beats of one gate telling two pasts (DB-003); the three-gate punish trios; BB-28's label; BB-23's no-hour bond line; an Hour lived version for readers aged 48 and 49 (DC-018); four strained notes; two routes that serve two paths.
 
