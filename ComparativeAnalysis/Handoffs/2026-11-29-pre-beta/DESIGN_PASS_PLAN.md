@@ -140,7 +140,7 @@ Tooling note: this container's pre-installed Chromium no longer matches the proj
 | Share card | 84 | 84 | Unchanged |
 | Profile, pillar chart | 60 | 70 | Not redesigned |
 
-Nine of fifteen reach 80. Below the bar: onboarding, Stars, Blueprint, Almanac, Guidance, compatibility, profile.
+Eight of fifteen reach 80. Below the bar: onboarding, Stars, Blueprint, Almanac, Guidance, compatibility, profile.
 
 **Decided by the director (inside the design laws, no flow changed).** One `SectionArt` component for every section painting; star paintings on the first card of each family only; compatibility painting only where one sign feeds the other; the Guidance paintings used only in start states that were bare, never over an existing header; the Blueprint head uses the stem's own D1 painting; locked Blueprint rows carry one plain line each (interface text); the dev-only switch `DP2_LIVE`.
 
