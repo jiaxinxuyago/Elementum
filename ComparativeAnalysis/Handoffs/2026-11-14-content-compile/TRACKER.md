@@ -132,5 +132,6 @@ The owner's words: "DP-REL1 A, PB-CLOSE A. However, I'd not approve this type of
 - DP-REL1 A: the parked design changes go to dev.elementum.life only.
 - PB-CLOSE A: Pre-Beta is accepted as it stands; the seven sections under 80 are Beta 1's first design work.
 - A new design rule: no painting as a circular snippet; a box thumbnail or a vertical strip. Sent to the design director, who fixes the "How you run" card and any other round crop before merging, and adds the rule to `Ink_Painting_System.md`.
+- A second design rule, same day: "The function page illustration must have imageries related to its day master and the energy. For example, if fire is the order energy of the blade, the image should be illustrated as the blade forged in fire as what we've done for the revelation journey." Sent to the design director (22:29 UTC) to apply with the first correction before the dev merge: the function page uses the stem's own scroll strip, and the five generic function paintings leave the app.
 - `BETA_1_KICKOFF.md` is filled in.
 
