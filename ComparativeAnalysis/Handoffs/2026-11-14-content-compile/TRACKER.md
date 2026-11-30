@@ -109,7 +109,28 @@ Stage 2, the design pass, starts now on the owner's standing instruction.
 | DP-OB2 | Superseded by the owner's B in the design session: the ten plates show one at a time as a cross-fade, not a grid | design session | live |
 | DP-AL1 | A: the wheel straight after the type line, the chips under it | both sessions | to build |
 | R4-1 to R4-15 | R4-1 B, R4-7 B, R4-15 B, the rest A | Domains session | live (b3f4f4a) |
-| AU-1 to AU-16 | A on each, in the Domains session. Live: AU-1, 3, 4, 5, 8, 10, 11, 14, 16 and the AU-7 engine half. Drafted and held: AU-2, 6, 7 notes, 9, 12, 13, rest of 5. Timing (AU-WHEN) and the Day-seat definition wording (AU-3D) are with the owner | Domains session | part live |
+| AU-1 to AU-16 | A on each; timing: all sixteen now (owner AU-WHEN A here, and "All sixteen now, keep the naming" in the Domains session). AU-3D A: the Day-seat definitions keep "the seat of your partner" | both sessions | landed (4e39d95): 746 units, 82 new keys |
 
 Note: the owner sometimes answers a packet in the section's own session as well as here. Where the two differ, the later and more specific answer stands, and the session that received it tells the coordinator.
+
+## Re-check after the Domains audit batch (coordinator, 2026-11-30 01:00 UTC, main at 4e39d95)
+
+Export check in sync across 253 files; voice audit clean; `npm run check` exit 0 (it now runs the Domains gate, 1,138 units, and the seat gate, 650 units, per Domains); build passes; `qa-reading-coverage --n 1200`: 1,203 charts, 0 threw, every line written. Gate 1 still holds.
+
+Left by Domains for Beta 1, engine or code that no ruling covers (`ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/FOLLOWUPS.md`, "Code or engine, not text"): two beats of one gate telling two pasts (DB-003); the three-gate punish trios; BB-28's label; BB-23's no-hour bond line; an Hour lived version for readers aged 48 and 49 (DC-018); four strained notes; two routes that serve two paths.
+
+## Gate 2 · the design director's done note (2026-11-30; on branch `claude/design-pass-gate2`, DESIGN_PASS_PLAN.md §7)
+
+- **Live on both sites (to f781ffc):** the welcome carousel and line, the pillar strip, the wheel-first album, 43 paintings in six sections, the shorter Life Chapters, the Almanac's "Use it" box.
+- **Parked, not merged:** branch `claude/design-pass-gate2`, behind `DP2_LIVE = false`: the Blueprint painting and plain row lines, the run page painting, the wide function painting, the Draw, Manual and Self-Report start paintings, a taller locked year band. Waits on the owner (DP-REL1).
+- **Scores, the director's own reading, bar 80:** onboarding 76, revelation 84, album 81, Day Master page 81, How you run 80, energy pages 83, Domains 80, Life Chapters 81, Stars 78, Blueprint 66 free and 70 Advisor, Almanac 79, Guidance 74, compatibility 73, share card 84, profile and pillar chart 70. Eight of fifteen reach 80. **Gate 2's target is not met on seven.**
+- **Not done in this pass (Beta 1):** the energy pages' five-rung card; the void-day explanation (needs one line of words); the Blueprint Advisor pages with route notes at 390×667; Life Chapters' "In Career," chips; the birth chart screen's empty Patterns layer; the small element sign and uneven percentage on the energy cards.
+
+## Pre-Beta accepted (owner, 2026-11-30)
+
+The owner's words: "DP-REL1 A, PB-CLOSE A. However, I'd not approve this type of composition with a circular snippet of the illustration, it should either be a box thumbnail or vertical, take our revelation journey as an example".
+- DP-REL1 A: the parked design changes go to dev.elementum.life only.
+- PB-CLOSE A: Pre-Beta is accepted as it stands; the seven sections under 80 are Beta 1's first design work.
+- A new design rule: no painting as a circular snippet; a box thumbnail or a vertical strip. Sent to the design director, who fixes the "How you run" card and any other round crop before merging, and adds the rule to `Ink_Painting_System.md`.
+- `BETA_1_KICKOFF.md` is filled in.
 
