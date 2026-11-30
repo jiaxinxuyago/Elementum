@@ -14,7 +14,21 @@
   "pagesBelow4onB": 108,
   "pagesBelow4onAnyA": 111,
   "meanB": 3.27,
-  "lastMeanB": 3.11
+  "lastMeanB": 3.11,
+  "adults16plus": {
+   "pages": 96,
+   "mean": {
+    "A1": 3.59,
+    "A2": 3.59,
+    "A3": 3.35,
+    "A4": 3.98,
+    "A5": 3.7,
+    "B": 3.38,
+    "C": 2.71,
+    "D": 3.37
+   },
+   "note": "the like-for-like figure: the last audit had no page for a reader under 16"
+  }
  },
  "last": {
   "audit": "re-audit of 2026-11-14 (section-audit-2026-10-21/life-chapters/reaudit), before the polish adoption, N3 and the humanized batch",
@@ -1579,5 +1593,159 @@
    "D": 3.5,
    "verdict": "Accurate; two energies both read as running short."
   }
- ]
+ ],
+ "cuts": {
+  "byAge": {
+   "35 to 47": {
+    "pages": 13,
+    "B": 3.42,
+    "A1": 3.65,
+    "C": 2.62
+   },
+   "16 to 34": {
+    "pages": 42,
+    "B": 3.36,
+    "A1": 3.61,
+    "C": 2.6
+   },
+   "48 to 68": {
+    "pages": 29,
+    "B": 3.4,
+    "A1": 3.57,
+    "C": 2.83
+   },
+   "under 16": {
+    "pages": 15,
+    "B": 2.6,
+    "A1": 2.2,
+    "C": 2.6
+   },
+   "69 to 80": {
+    "pages": 12,
+    "B": 3.38,
+    "A1": 3.5,
+    "C": 2.92
+   }
+  },
+  "byCondition": {
+   "Underfueled": {
+    "pages": 56,
+    "B": 3.3,
+    "A1": 3.39,
+    "C": 2.74
+   },
+   "Overfueled": {
+    "pages": 46,
+    "B": 3.3,
+    "A1": 3.43,
+    "C": 2.65
+   },
+   "Balanced": {
+    "pages": 9,
+    "B": 2.94,
+    "A1": 3.28,
+    "C": 2.61
+   }
+  },
+  "byHour": {
+   "hour known": {
+    "pages": 101,
+    "B": 3.28,
+    "A1": 3.4,
+    "C": 2.67
+   },
+   "hour unknown": {
+    "pages": 10,
+    "B": 3.25,
+    "A1": 3.45,
+    "C": 2.9
+   }
+  },
+  "byDayMaster": {
+   "Yin Earth": {
+    "pages": 13,
+    "B": 3.12,
+    "A1": 3.12,
+    "C": 2.58
+   },
+   "Yin Metal": {
+    "pages": 14,
+    "B": 3.25,
+    "A1": 3.29,
+    "C": 2.68
+   },
+   "Yang Wood": {
+    "pages": 11,
+    "B": 3.36,
+    "A1": 3.36,
+    "C": 2.91
+   },
+   "Yang Fire": {
+    "pages": 12,
+    "B": 3.08,
+    "A1": 3.33,
+    "C": 2.5
+   },
+   "Yang Earth": {
+    "pages": 13,
+    "B": 3.31,
+    "A1": 3.42,
+    "C": 2.81
+   },
+   "Yin Wood": {
+    "pages": 16,
+    "B": 3.41,
+    "A1": 3.56,
+    "C": 2.66
+   },
+   "Yin Water": {
+    "pages": 8,
+    "B": 3.25,
+    "A1": 3.44,
+    "C": 2.63
+   },
+   "Yang Metal": {
+    "pages": 11,
+    "B": 3.32,
+    "A1": 3.59,
+    "C": 2.59
+   },
+   "Yin Fire": {
+    "pages": 7,
+    "B": 3.29,
+    "A1": 3.36,
+    "C": 2.86
+   },
+   "Yang Water": {
+    "pages": 6,
+    "B": 3.42,
+    "A1": 3.67,
+    "C": 2.92
+   }
+  }
+ },
+ "findings": {
+  "MAJOR": 11,
+  "MINOR": 73,
+  "TWEAK": 19,
+  "rawFiled": {
+   "MAJOR": 39,
+   "MINOR": 130,
+   "TWEAK": 45
+  }
+ },
+ "repeatedLine": {
+  "pagesWithARepeatedKey": 43,
+  "ofPages": 111,
+  "groundKeyPages": 37,
+  "landingKeyPages": 6,
+  "auditorsCounted": {
+   "G1": "11 of 28",
+   "G2": "15 of 28",
+   "G3": "9 of 28",
+   "G4": "8 of 27"
+  },
+  "crossReaderKeysNeedingB": 32,
+  "openListSize": 56
+ }
 }

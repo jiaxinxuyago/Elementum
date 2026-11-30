@@ -1,0 +1,3252 @@
+[
+ {
+  "id": "STAR-A1",
+  "severity": "MAJOR",
+  "criterion": "A1 (a claim the chart cannot know) · hard-news edge · A5",
+  "pages": [
+   "T003",
+   "T004",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "… 96 pages in all"
+  ],
+  "page_count": 96,
+  "key": [
+   "STAR guasu · reading.day.coming",
+   "STAR guasu · reading.day.lived",
+   "STAR guasu · reading.day.now",
+   "STAR guchen · reading.day.coming",
+   "STAR guchen · reading.day.lived",
+   "STAR guchen · reading.day.now",
+   "STAR hongluan · reading.day.coming",
+   "STAR hongluan · reading.day.lived",
+   "STAR hongluan · reading.day.now",
+   "STAR huagai · reading.day.coming",
+   "STAR huagai · reading.day.lived",
+   "STAR huagai · reading.day.now",
+   "STAR jiangxing · reading.day.coming",
+   "STAR jiangxing · reading.day.lived",
+   "STAR jiangxing · reading.day.now",
+   "STAR jiesha · reading.day.coming",
+   "STAR jiesha · reading.day.lived",
+   "STAR jiesha · reading.day.now",
+   "STAR jinyu · reading.day.coming",
+   "STAR jinyu · reading.day.lived",
+   "STAR jinyu · reading.day.now",
+   "STAR kuigang · reading.day.coming",
+   "STAR kuigang · reading.day.lived",
+   "STAR kuigang · reading.day.now",
+   "STAR lu · reading.day.coming",
+   "STAR lu · reading.day.lived",
+   "STAR lu · reading.day.now",
+   "STAR taohua · reading.day.coming",
+   "STAR taohua · reading.day.lived",
+   "STAR taohua · reading.day.now",
+   "STAR tiande · reading.day.coming",
+   "STAR tiande · reading.day.lived",
+   "STAR tiande · reading.day.now",
+   "STAR tianxi · reading.day.coming",
+   "STAR tianxi · reading.day.lived",
+   "STAR tianxi · reading.day.now",
+   "STAR tianyi · reading.day.coming",
+   "STAR tianyi · reading.day.lived",
+   "STAR tianyi · reading.day.now",
+   "STAR wangshen · reading.day.coming",
+   "STAR wangshen · reading.day.lived",
+   "STAR wangshen · reading.day.now",
+   "STAR wenchang · reading.day.coming",
+   "STAR wenchang · reading.day.lived",
+   "STAR wenchang · reading.day.now",
+   "STAR yangren · reading.day.coming",
+   "STAR yangren · reading.day.lived",
+   "STAR yangren · reading.day.now",
+   "STAR yima · reading.day.coming",
+   "STAR yima · reading.day.lived",
+   "STAR yima · reading.day.now",
+   "STAR yuede · reading.day.coming",
+   "STAR yuede · reading.day.lived",
+   "STAR yuede · reading.day.now"
+  ],
+  "quote": "you and a partner stayed strongly drawn to each other",
+  "problem": "53 of the 54 Day Gate readings state a partner as a fact of the reader's life (has, had or will have one, and what that partner did). A single reader is told something false on every Day card, and an older reader is told what \"a partner\" did in a marriage that may have ended. Q10 lets the Day Gate name \"a partner\"; it does not make the partner a fact.",
+  "fix": "Rule: a Day Gate reading has the reader at home as its subject. \"A partner\" is never the subject of a fact in a now or lived reading; the other person appears as \"the people you live with\" or \"whoever is closest to you\". Coming readings may keep \"a partner\". Rebuild the 35 now and lived Day readings (model: STAR guasu · reading.day.now).",
+  "auditors": [
+   "SA",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-001",
+   "X-004"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "STAR-A2",
+  "severity": "MAJOR",
+  "criterion": "A1 (each guest reads as itself) · D2",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T010",
+   "T011",
+   "T012",
+   "T013",
+   "T014",
+   "… 74 pages in all"
+  ],
+  "page_count": 74,
+  "key": [
+   "STAR hongluan · arriving.decade.coming",
+   "STAR hongluan · arriving.decade.now",
+   "STAR hongluan · arriving.year",
+   "STAR hongluan · reading.day.coming",
+   "STAR hongluan · reading.day.lived",
+   "STAR hongluan · reading.day.now",
+   "STAR hongluan · reading.hour.coming",
+   "STAR hongluan · reading.hour.lived",
+   "STAR hongluan · reading.hour.now",
+   "STAR hongluan · reading.month.coming",
+   "STAR hongluan · reading.month.lived",
+   "STAR hongluan · reading.month.now"
+  ],
+  "quote": "drew attention you never chose",
+  "problem": "The Red Matchmaker (红鸾, the wedding star: one bond and its joy) carries the Blossom Charmer's cost (attention not asked for) and the Blossom Charmer's close (choosing who gets close) in most of its units, so the two guests read as one. All five auditors filed it. The two share a page often, and at one gate on some pages. The cause is in the writer's brief, whose table gives both guests \"you choose who gets close\". Source: 三命通会 卷三 论咸池 for 桃花; 红鸾 in the later 神煞 lists (神峰通考) rules marriage and wedding joy.",
+  "fix": "Rule: the Red Matchmaker is one to one. Gift: a strong feeling for one person. Cost: the feeling kept unsaid. Close: wanting to be loved, or saying it. \"Attention you did not choose\", \"people\", \"admirers\" and \"who gets close\" belong to the Blossom Charmer only. Rebuild the Red Matchmaker's readings and decade units (about 10 units; the chip line and the first sentence of the year unit can stay) and correct the brief's table.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-006",
+   "SB-003",
+   "SC-002",
+   "SD-003",
+   "X-003",
+   "SA-017",
+   "SC-033",
+   "SD-024"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "STAR-A3",
+  "severity": "MAJOR",
+  "criterion": "A1 (a gate's reading fits its ages) · hard-news law (old age) · A5",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T004",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T011",
+   "T012",
+   "… 112 pages in all"
+  ],
+  "page_count": 112,
+  "key": [
+   "STAR guasu · reading.hour.now",
+   "STAR guasu · reading.month.lived",
+   "STAR guasu · reading.month.now",
+   "STAR guchen · reading.hour.now",
+   "STAR guchen · reading.month.lived",
+   "STAR hongluan · reading.hour.now",
+   "STAR hongluan · reading.month.lived",
+   "STAR hongluan · reading.month.now",
+   "STAR huagai · reading.hour.now",
+   "STAR huagai · reading.month.coming",
+   "STAR huagai · reading.month.lived",
+   "STAR huagai · reading.month.now",
+   "STAR jiangxing · reading.hour.now",
+   "STAR jiangxing · reading.month.lived",
+   "STAR jiesha · reading.hour.now",
+   "STAR jiesha · reading.month.lived",
+   "STAR jiesha · reading.month.now",
+   "STAR jinyu · reading.hour.now",
+   "STAR jinyu · reading.month.lived",
+   "STAR jinyu · reading.month.now",
+   "STAR kongwang · reading.hour.now",
+   "STAR kongwang · reading.month.lived",
+   "STAR kongwang · reading.month.now",
+   "STAR lu · reading.hour.now",
+   "STAR lu · reading.month.lived",
+   "STAR lu · reading.month.now",
+   "STAR taohua · reading.hour.lived",
+   "STAR taohua · reading.hour.now",
+   "STAR taohua · reading.month.lived",
+   "STAR taohua · reading.month.now",
+   "STAR tiande · reading.hour.now",
+   "STAR tiande · reading.month.coming",
+   "STAR tiande · reading.month.lived",
+   "STAR tiande · reading.month.now",
+   "STAR tianxi · reading.hour.lived",
+   "STAR tianxi · reading.hour.now",
+   "STAR tianxi · reading.month.lived",
+   "STAR tianxi · reading.month.now",
+   "STAR tianyi · reading.hour.now",
+   "STAR tianyi · reading.month.lived",
+   "STAR wangshen · reading.hour.now",
+   "STAR wangshen · reading.month.coming",
+   "STAR wangshen · reading.month.lived",
+   "STAR wangshen · reading.month.now",
+   "STAR wenchang · reading.hour.now",
+   "STAR wenchang · reading.month.lived",
+   "STAR yangren · reading.month.coming",
+   "STAR yangren · reading.month.lived",
+   "STAR yima · reading.hour.lived",
+   "STAR yima · reading.hour.now",
+   "STAR yima · reading.month.lived",
+   "STAR yima · reading.month.now",
+   "STAR yuede · reading.hour.now",
+   "STAR yuede · reading.month.coming",
+   "STAR yuede · reading.month.lived"
+  ],
+  "quote": "In your later years",
+  "problem": "Three gate phrases misstate the span. (a) \"Through your twenties\" opens every Month Gate lived reading, and the Month Gate is 16 to 34. (b) \"In your later years\" / \"In these later years\" opens 16 of the 18 Hour Gate now readings (and 3 lived ones); the Hour Gate opens at 48, so readers of 48 to 55 are told they are old, which is also the old-age wording the hard-news law keeps out. (c) \"working years\" / \"working life\" names the Month Gate in 18 units and is false for a student of 16 to 22 and for a reader past 70 (jiesha · reading.hour.now). The phrases came in with HS1, which replaced the chapter names.",
+  "fix": "Rule: a gate phrase is true at both ends of its span. Month: \"from your late teens into your early thirties\", \"in your years of study and first jobs\"; \"your twenties\" alone in at most a third of the lived units. Hour: \"from your late forties\", \"at this stage\", never \"later years\". Month now: study and work together, never \"working years\". Swap the opening clause in about 55 units (the bodies mostly stand), with STAR-A4.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-002",
+   "SA-003",
+   "SC-005",
+   "SD-004",
+   "SD-007",
+   "SB-015",
+   "SC-012"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "STAR-A4",
+  "severity": "MAJOR",
+  "criterion": "C (compound readability) · R16 (closes vary) · humanized test 2",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T004",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T011",
+   "T012",
+   "… 120 pages in all"
+  ],
+  "page_count": 120,
+  "key": [
+   "STAR guasu · arriving.year",
+   "STAR guasu · reading.day.coming",
+   "STAR guasu · reading.day.now",
+   "STAR guasu · reading.hour.coming",
+   "STAR guasu · reading.hour.now",
+   "STAR guasu · reading.month.lived",
+   "STAR guasu · reading.month.now",
+   "STAR guchen · arriving.year",
+   "STAR guchen · reading.day.coming",
+   "STAR guchen · reading.day.now",
+   "STAR guchen · reading.hour.coming",
+   "STAR guchen · reading.hour.now",
+   "STAR guchen · reading.month.lived",
+   "STAR guchen · reading.month.now",
+   "STAR hongluan · arriving.year",
+   "STAR hongluan · reading.day.coming",
+   "STAR hongluan · reading.day.now",
+   "STAR hongluan · reading.hour.coming",
+   "STAR hongluan · reading.hour.now",
+   "STAR hongluan · reading.month.lived",
+   "STAR hongluan · reading.month.now",
+   "STAR huagai · arriving.year",
+   "STAR huagai · reading.day.coming",
+   "STAR huagai · reading.day.now",
+   "STAR huagai · reading.hour.coming",
+   "STAR huagai · reading.hour.now",
+   "STAR huagai · reading.month.lived",
+   "STAR huagai · reading.month.now",
+   "STAR huagai · reading.year.lived",
+   "STAR jiangxing · arriving.year",
+   "STAR jiangxing · reading.day.coming",
+   "STAR jiangxing · reading.day.now",
+   "STAR jiangxing · reading.hour.coming",
+   "STAR jiangxing · reading.hour.now",
+   "STAR jiangxing · reading.month.lived",
+   "STAR jiangxing · reading.month.now",
+   "STAR jiangxing · reading.year.lived",
+   "STAR jiesha · arriving.year",
+   "STAR jiesha · reading.day.coming",
+   "STAR jiesha · reading.day.now",
+   "STAR jiesha · reading.hour.coming",
+   "STAR jiesha · reading.hour.now",
+   "STAR jiesha · reading.month.lived",
+   "STAR jiesha · reading.month.now",
+   "STAR jiesha · reading.year.lived",
+   "STAR jinyu · arriving.year",
+   "STAR jinyu · reading.day.coming",
+   "STAR jinyu · reading.day.now",
+   "STAR jinyu · reading.hour.coming",
+   "STAR jinyu · reading.hour.now",
+   "STAR jinyu · reading.month.lived",
+   "STAR jinyu · reading.month.now",
+   "STAR jinyu · reading.year.lived",
+   "STAR kongwang · arriving.year",
+   "STAR kongwang · reading.hour.coming",
+   "STAR kongwang · reading.hour.now",
+   "STAR kongwang · reading.month.lived",
+   "STAR kongwang · reading.month.now",
+   "STAR kongwang · reading.year.lived",
+   "STAR kuigang · reading.day.coming",
+   "STAR kuigang · reading.day.now",
+   "STAR lu · arriving.year",
+   "STAR lu · reading.day.coming",
+   "STAR lu · reading.day.now",
+   "STAR lu · reading.hour.coming",
+   "STAR lu · reading.hour.now",
+   "STAR lu · reading.month.lived",
+   "STAR lu · reading.month.now",
+   "STAR lu · reading.year.lived",
+   "STAR taohua · arriving.year",
+   "STAR taohua · reading.day.coming",
+   "STAR taohua · reading.day.now",
+   "STAR taohua · reading.hour.coming",
+   "STAR taohua · reading.hour.now",
+   "STAR taohua · reading.month.lived",
+   "STAR taohua · reading.month.now",
+   "STAR taohua · reading.year.lived",
+   "STAR tiande · arriving.year",
+   "STAR tiande · reading.day.coming",
+   "STAR tiande · reading.day.now",
+   "STAR tiande · reading.hour.coming",
+   "STAR tiande · reading.hour.now",
+   "STAR tiande · reading.month.lived",
+   "STAR tiande · reading.month.now",
+   "STAR tiande · reading.year.lived",
+   "STAR tianxi · arriving.year",
+   "STAR tianxi · reading.day.coming",
+   "STAR tianxi · reading.day.now",
+   "STAR tianxi · reading.hour.coming",
+   "STAR tianxi · reading.hour.now",
+   "STAR tianxi · reading.month.lived",
+   "STAR tianxi · reading.month.now",
+   "STAR tianyi · arriving.year",
+   "STAR tianyi · reading.day.coming",
+   "STAR tianyi · reading.day.now",
+   "STAR tianyi · reading.hour.coming",
+   "STAR tianyi · reading.hour.now",
+   "STAR tianyi · reading.month.lived",
+   "STAR tianyi · reading.month.now",
+   "STAR tianyi · reading.year.lived",
+   "STAR wangshen · arriving.year",
+   "STAR wangshen · reading.day.coming",
+   "STAR wangshen · reading.day.now",
+   "STAR wangshen · reading.hour.coming",
+   "STAR wangshen · reading.hour.now",
+   "STAR wangshen · reading.month.lived",
+   "STAR wangshen · reading.month.now",
+   "STAR wangshen · reading.year.lived",
+   "STAR wenchang · arriving.year",
+   "STAR wenchang · reading.day.coming",
+   "STAR wenchang · reading.day.now",
+   "STAR wenchang · reading.hour.coming",
+   "STAR wenchang · reading.hour.now",
+   "STAR wenchang · reading.month.lived",
+   "STAR wenchang · reading.month.now",
+   "STAR wenchang · reading.year.lived",
+   "STAR yangren · arriving.year",
+   "STAR yangren · reading.day.coming",
+   "STAR yangren · reading.day.now",
+   "STAR yangren · reading.hour.coming",
+   "STAR yangren · reading.hour.now",
+   "STAR yangren · reading.month.lived",
+   "STAR yangren · reading.month.now",
+   "STAR yangren · reading.year.lived",
+   "STAR yima · arriving.year",
+   "STAR yima · reading.day.coming",
+   "STAR yima · reading.day.now",
+   "STAR yima · reading.hour.coming",
+   "STAR yima · reading.hour.now",
+   "STAR yima · reading.month.lived",
+   "STAR yima · reading.month.now",
+   "STAR yima · reading.year.lived",
+   "STAR yuede · arriving.year",
+   "STAR yuede · reading.day.coming",
+   "STAR yuede · reading.day.now",
+   "STAR yuede · reading.hour.coming",
+   "STAR yuede · reading.hour.now",
+   "STAR yuede · reading.month.lived",
+   "STAR yuede · reading.month.now",
+   "STAR yuede · reading.year.lived"
+  ],
+  "quote": "That year",
+  "problem": "One stock phrase opens almost every unit of a gate and tense (\"Through your twenties\" 18 of 18 Month lived, \"As a child\" every Year lived, \"Since your mid-thirties\" 16 of 18 Day now, \"From your mid-thirties\" 18 of 18 Day coming, \"That year\" 18 of 18 year units), and 40 of the 68 lived readings close \"You still …\". Each guest also reuses one close in every gate (the Quiet Hermit \"who you miss\", the Masked Actor \"who sees the plan\", the Joyful Herald \"the next occasion\"). A page is built from many units of one tense, so it reads as one sentence frame down the screen; this is the main reason criterion C is the section's lowest score (2.59). The handoff gate caps a closing opener per writer, not per page or per gate and tense.",
+  "fix": "Rule: within one gate and tense, no opening phrase on more than a third of the units and \"You still\" on at most a third of the lived closes; within one guest, no close type more than three times; year units get at least four openers. Add the caps to the handoff gate across the corpus, give writers a bank of true span phrases per gate, and rewrite to the rule (about 120 units, openers and closes only for most).",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-001",
+   "X-006",
+   "SA-004",
+   "SB-001",
+   "SC-004",
+   "SD-005",
+   "SD-029",
+   "SA-030",
+   "SD-030",
+   "SD-032",
+   "SD-034",
+   "SD-035",
+   "SA-024",
+   "SB-021",
+   "SC-018"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "STAR-A5",
+  "severity": "MAJOR",
+  "criterion": "Pillar 3 (PL2 A: no forecast of an event)",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T004",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T011",
+   "T012",
+   "… 117 pages in all"
+  ],
+  "page_count": 117,
+  "key": [
+   "STAR jiangxing · arriving.decade.coming",
+   "STAR jiangxing · arriving.decade.now",
+   "STAR jiangxing · arriving.year",
+   "STAR jiangxing · line.arriving",
+   "STAR jinyu · arriving.decade.coming",
+   "STAR jinyu · arriving.decade.now",
+   "STAR jinyu · arriving.year",
+   "STAR jinyu · line.arriving",
+   "STAR lu · arriving.decade.coming",
+   "STAR lu · arriving.decade.now",
+   "STAR lu · arriving.year",
+   "STAR lu · line.arriving",
+   "STAR taohua · arriving.decade.coming",
+   "STAR taohua · arriving.decade.now",
+   "STAR taohua · arriving.year",
+   "STAR taohua · line.arriving",
+   "STAR tiande · arriving.decade.coming",
+   "STAR tiande · arriving.decade.now",
+   "STAR tiande · arriving.year",
+   "STAR tiande · line.arriving",
+   "STAR tianxi · arriving.decade.coming",
+   "STAR tianxi · arriving.decade.now",
+   "STAR tianxi · arriving.year",
+   "STAR tianxi · line.arriving",
+   "STAR tianyi · arriving.decade.coming",
+   "STAR tianyi · arriving.decade.now",
+   "STAR tianyi · arriving.year",
+   "STAR tianyi · line.arriving",
+   "STAR yima · arriving.decade.coming",
+   "STAR yima · arriving.decade.now",
+   "STAR yima · arriving.year",
+   "STAR yima · line.arriving",
+   "STAR yuede · arriving.decade.coming",
+   "STAR yuede · arriving.decade.now",
+   "STAR yuede · arriving.year",
+   "STAR yuede · line.arriving"
+  ],
+  "quote": "That year someone senior takes your side right when you need it.",
+  "problem": "The decade and year units of the help guests say what will happen to the reader in a dated period: a senior person takes your side, bad news arrives softened, good news reaches you, you get paid, a crowd of admirers gathers, fresh towns pull you on. That is the forecast pillar 3 rules out, under a calendar year. Four group auditors filed it as a pattern (9 to 11 units each). The gate readings mostly keep the law; the test guests' year units show it can be kept (\"That year you turn hard and quick whenever something of yours is threatened\").",
+  "fix": "Rule: in every arriving unit and arriving chip line the reader is the subject of the first clause and the verb is what the reader does or is like in that period; nothing arrives, reaches, finds or is brought, and no third person acts. Add \"brings\", \"reaches you\", \"finds you\" to the gate's PL2 list for these kinds. Rewrite about 14 units (tianyi ×4, tiande, tianxi ×3 with its chip line, lu, jiangxing, yuede, taohua ×2, jinyu ×2, yima).",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-007",
+   "SB-004",
+   "SC-003",
+   "SD-006",
+   "X-018",
+   "SA-009",
+   "SA-010",
+   "SC-009",
+   "SB-034",
+   "SA-011",
+   "SB-026",
+   "SB-028",
+   "SC-016",
+   "SD-036",
+   "X-016",
+   "X-017",
+   "SC-014",
+   "SB-023",
+   "SA-033"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "STAR-A6",
+  "severity": "MAJOR",
+  "criterion": "A1 (no contradiction on a card; tense) · C · for the engine too",
+  "pages": [
+   "T001",
+   "T004",
+   "T007",
+   "T008",
+   "T010",
+   "T022",
+   "T025",
+   "T026",
+   "T028",
+   "T031",
+   "T033",
+   "T034",
+   "… 47 pages in all"
+  ],
+  "page_count": 47,
+  "key": [
+   "TEMPLATED tpl_stars · star_void.help",
+   "TEMPLATED tpl_stars · star_void.test"
+  ],
+  "quote": "Its gift reaches you late and light, because it shares a place with the Empty Seat.",
+  "problem": "The Empty Seat note (S4) has three faults. (a) It says \"late\" directly under readings that say the gift came early, fast or in full (\"their good opinion of you arrives before your work does\", \"You learned grace early\"). (b) It is in the present tense under lived readings. (c) The resolver prints it under every reading on a void branch, so it repeats up to eight times on one page (T001) and twice on one card when a guest visits two void gates. 三命通会 论空亡 has the void lessen a star, good or hard; it does not move it in time. The Empty Seat's own texts say late or light, the note says late and light.",
+  "fix": "Rule, content and engine. Content: the note speaks of size, not time, and has a lived form. Proposed help now and coming: \"The Empty Seat shares its place, and this gift runs lighter for you than it reads.\" Help lived: \"Its gift ran lighter in those years, because the Empty Seat shared its place.\" Test now and coming: \"With the Empty Seat beside it, its cost weighs on you more lightly.\" Test lived: \"With the Empty Seat beside it, its cost weighed on you more lightly.\" Engine: key the note by tense, print it once per card, and when three or more cards carry it print it once on the Empty Seat's own card.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-005",
+   "SB-002",
+   "SC-001",
+   "SD-002",
+   "SA-025",
+   "X-030"
+  ],
+  "for": "content + engine"
+ },
+ {
+  "id": "STAR-A7",
+  "severity": "MAJOR",
+  "criterion": "A1 (reads true for the reader's age) · A5 · audience",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T004",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T011",
+   "T012",
+   "… 113 pages in all"
+  ],
+  "page_count": 113,
+  "key": [
+   "STAR hongluan · arriving.decade.now",
+   "STAR hongluan · arriving.year",
+   "STAR hongluan · line.arriving",
+   "STAR lu · arriving.decade.now",
+   "STAR lu · arriving.year",
+   "STAR lu · line.arriving",
+   "STAR taohua · arriving.decade.now",
+   "STAR taohua · arriving.year",
+   "STAR taohua · line.arriving",
+   "STAR tianyi · arriving.decade.now",
+   "STAR tianyi · arriving.year",
+   "STAR tianyi · line.arriving",
+   "STAR wenchang · arriving.decade.now",
+   "STAR wenchang · arriving.year",
+   "STAR wenchang · line.arriving",
+   "STAR yima · arriving.decade.now",
+   "STAR yima · arriving.year",
+   "STAR yima · line.arriving"
+  ],
+  "quote": "That year you handle exams, applications and anything written with ease.",
+  "problem": "The decade and year units are keyed by guest only, so they are shown at any age. All 8 pages of readers under sixteen show the Red Matchmaker's love line or the Blossom Charmer's unwanted-notice line under a year (a reader of 8 on T119), and one child's first decade is \"a crowd of admirers\" (T120). Readers of 66 to 82 get \"you get paid\", \"exams, applications\", \"someone senior\", \"older hands notice you early\" and \"a new line of work\". S8 ruled the Year Gate readings for readers under sixteen; it did not cover the decade and year units.",
+  "fix": "Rule, two parts. Engine: do not show the Red Matchmaker or the Blossom Charmer as a decade or year unit for any year in which the reader is under 16 (or key an under-sixteen variant in the S8 voice). Content: no year or decade unit names an age-bound thing (paid, exams, applications, line of work, senior, older hands, admirers); each says what the reader does more easily in that period. Example, lu · arriving.year: \"That year you lean on what you already know how to do, and it holds your weight. You feel steadier for having built it yourself.\"",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "SD-001",
+   "X-027",
+   "X-019",
+   "SA-012",
+   "SB-025",
+   "SC-013"
+  ],
+  "for": "content + engine"
+ },
+ {
+  "id": "STAR-A8",
+  "severity": "MAJOR",
+  "criterion": "A1 (tense) · D1 (the chip repeats the reading)",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T004",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T011",
+   "T012",
+   "… 118 pages in all"
+  ],
+  "page_count": 118,
+  "key": [
+   "STAR guasu · line.arriving",
+   "STAR guchen · line.arriving",
+   "STAR hongluan · line.arriving",
+   "STAR huagai · line.arriving",
+   "STAR jiangxing · line.arriving",
+   "STAR jiesha · line.arriving",
+   "STAR jinyu · line.arriving",
+   "STAR kongwang · line.arriving",
+   "STAR lu · line.arriving",
+   "STAR taohua · line.arriving",
+   "STAR tiande · line.arriving",
+   "STAR tianxi · line.arriving",
+   "STAR tianyi · line.arriving",
+   "STAR wangshen · line.arriving",
+   "STAR wenchang · line.arriving",
+   "STAR yangren · line.arriving",
+   "STAR yima · line.arriving",
+   "STAR yuede · line.arriving"
+  ],
+  "quote": "This decade brings",
+  "problem": "Every decade chip line says \"This decade\". The same chip prints on a card labelled with the reader's next decade, where it contradicts the reading below it (\"Your next decade…\"), and on a current decade it repeats the reading's own opener (\"This decade\" opens up to 14 blocks on one page). The writer's brief asked for \"tense-free about this decade\".",
+  "fix": "Rule: the arriving chip line carries no time word; the label already gives the decade. Write it as the gift in one breath for a period (\"Ten years of living from your own skill.\"). Rewrite all 18 (5 to 14 words). Alternative: key the chip by now and coming, as the readings are.",
+  "auditors": [
+   "SA",
+   "SD"
+  ],
+  "raw_ids": [
+   "SA-005",
+   "SD-031"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "STAR-A9",
+  "severity": "MAJOR",
+  "criterion": "A1 (no claim the chart cannot know) · benchmark: no biography",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T007",
+   "T009",
+   "T011",
+   "T012",
+   "T016",
+   "T017",
+   "T019",
+   "T020",
+   "T025",
+   "… 59 pages in all"
+  ],
+  "page_count": 59,
+  "key": [
+   "STAR yima · reading.year.lived",
+   "STAR yima · reading.month.lived",
+   "STAR yima · reading.day.now",
+   "STAR lu · reading.year.lived",
+   "STAR tianyi · reading.month.now",
+   "STAR tianyi · reading.day.now",
+   "STAR tianyi · reading.day.coming",
+   "STAR jiangxing · reading.year.lived",
+   "STAR wenchang · reading.day.lived",
+   "STAR jinyu · reading.year.lived",
+   "STAR taohua · reading.day.coming",
+   "STAR jiesha · reading.day.lived"
+  ],
+  "quote": "As a child you moved houses or schools several times, and your first home kept changing its shape.",
+  "problem": "About 16 lived and now units state an outside circumstance as a fact of the reader's life: house or school moves, childhood jobs, younger siblings, a senior colleague who exists today, a partner's family, a kitchen table. The classics give a tendency (驿马 主动, 禄 主自食其力, 天乙 主贵人扶助; 三命通会 神煞 chapters), not a record. One wrong fact loses a reader who screenshots the lines that name her. Q9 allows \"definite past patterns tied to an age span\"; these are events and household facts. The unit rows N01 to N12 below carry the rewrites.",
+  "fix": "Rule for lived and now units: \"a definite pattern\" is the reader's own repeated behaviour or disposition in that span (what you reached for, how you answered), never an event, a possession, a household member or a third person who must have existed. Test: a reader with a different history can still say \"yes, that was me\". Add the test to the writers' brief; rewrite the units in N01 to N12.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-002"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "STAR-A10",
+  "severity": "MAJOR",
+  "criterion": "C (compound readability) · for the engine",
+  "pages": [
+   "T001",
+   "T002",
+   "T003",
+   "T004",
+   "T005",
+   "T006",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T011",
+   "T012",
+   "… 120 pages in all"
+  ],
+  "page_count": 120,
+  "key": [
+   "STAR guasu · arriving.year",
+   "STAR guchen · arriving.year",
+   "STAR hongluan · arriving.year",
+   "STAR huagai · arriving.year",
+   "STAR jiangxing · arriving.year",
+   "STAR jiesha · arriving.year",
+   "STAR jinyu · arriving.year",
+   "STAR kongwang · arriving.year",
+   "STAR lu · arriving.year",
+   "STAR taohua · arriving.year",
+   "STAR tiande · arriving.year",
+   "STAR tianxi · arriving.year",
+   "STAR tianyi · arriving.year",
+   "STAR wangshen · arriving.year",
+   "STAR wenchang · arriving.year",
+   "STAR yangren · arriving.year",
+   "STAR yima · arriving.year",
+   "STAR yuede · arriving.year",
+   "STAR kongwang · line.arriving"
+  ],
+  "quote": null,
+  "problem": "When a guest visits two or three of the five years shown, or two decades running, the same unit prints word for word under each (14 of the 30 pages in one group; T043 prints two year units twice each among twelve year cards). A few year units fill the bottom third of most pages, so two readers' pages look alike.",
+  "fix": "Engine: one row per guest under \"by year\", with every year in its label (\"2027 and 2030 · the Temple Poet\"), and one Empty Seat chip when it visits this decade and the next. No new text is needed. Alternative: a second variant per year unit.",
+  "auditors": [
+   "SB",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-007",
+   "SB-005"
+  ],
+  "for": "engine"
+ },
+ {
+  "id": "N01",
+  "severity": "MINOR",
+  "criterion": "A1, P3",
+  "pages": [
+   "T011",
+   "T026",
+   "T033",
+   "T048",
+   "T057",
+   "T091",
+   "T095",
+   "T110"
+  ],
+  "page_count": 8,
+  "key": "STAR yima · reading.year.lived",
+  "quote": "As a child you moved houses or schools several times, and your first home kept changing its shape.",
+  "problem": "A fact about the reader's childhood that the chart cannot know.",
+  "fix": "\"As a child you were restless in your first home, and you took to new places and new faces faster than other children. Staying put was the hard part, and you were slow to call one place yours. You still have an ease with change that others have to work for.\"",
+  "auditors": [
+   "SA",
+   "SB",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-020",
+   "SA-018",
+   "SB-006",
+   "SD-009"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "As a child you were restless in your first home, and you took to new places and new faces faster than other children. Staying put was the hard part, and you were slow to call one place yours. You still have an ease with change that others have to work for."
+ },
+ {
+  "id": "N02",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "T011",
+   "T037",
+   "T084"
+  ],
+  "page_count": 3,
+  "key": "STAR yima · reading.day.now",
+  "quote": "you and a partner have moved house or changed your routine more often than most couples",
+  "problem": "States a partner and a record of moves as fact, to a reader who may be one year into the span.",
+  "fix": "\"Since your mid-thirties you keep wanting a change of address or routine at home, and you act on it more readily than most. You put down roots more slowly than you hoped. You stay closest to the people you live with when you make each move together.\"",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-021",
+   "SA-021",
+   "SB-008",
+   "SC-007"
+  ],
+  "for": "content",
+  "under": "STAR-A9, STAR-A1",
+  "rewrite": "Since your mid-thirties you keep wanting a change of address or routine at home, and you act on it more readily than most. You put down roots more slowly than you hoped. You stay closest to the people you live with when you make each move together."
+ },
+ {
+  "id": "N03",
+  "severity": "MINOR",
+  "criterion": "A1 (claim)",
+  "pages": [
+   "T001",
+   "T017",
+   "T019",
+   "T031",
+   "T037",
+   "T059",
+   "T061",
+   "T067",
+   "T069",
+   "T075",
+   "T078",
+   "T084",
+   "… 15 pages in all"
+  ],
+  "page_count": 15,
+  "key": "STAR yima · reading.month.lived",
+  "quote": "You came out of those years having lived in more places than most people your age.",
+  "problem": "A checkable count of addresses, stated as fact.",
+  "fix": "Through your twenties you kept moving, for study, for work or just for new ground. The settled life you pictured kept sliding a little further off. You came out of those years quick to start again in a new place.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC"
+  ],
+  "raw_ids": [
+   "SA-020",
+   "SB-007",
+   "SC-006"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "Through your twenties you kept moving, for study, for work or just for new ground. The settled life you pictured kept sliding a little further off. You came out of those years quick to start again in a new place."
+ },
+ {
+  "id": "N04",
+  "severity": "MINOR",
+  "criterion": "A1 (claim)",
+  "pages": [
+   "T003",
+   "T007",
+   "T051",
+   "T079",
+   "T098"
+  ],
+  "page_count": 5,
+  "key": "STAR tianyi · reading.month.now",
+  "quote": "Right now you have a senior colleague or tutor in your corner at work or in study",
+  "problem": "It asserts that a particular person exists in the reader's life today.",
+  "fix": "Right now senior colleagues and tutors take to you quickly at work and in study, and their good opinion of you arrives before your work does. That help is real, and it makes the slower proving easy to skip. What you want most is to be seen by someone who can open a door, and you already are.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD"
+  ],
+  "raw_ids": [
+   "SA-014",
+   "SB-011",
+   "SC-008",
+   "SD-012"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "Right now senior colleagues and tutors take to you quickly at work and in study, and their good opinion of you arrives before your work does. That help is real, and it makes the slower proving easy to skip. What you want most is to be seen by someone who can open a door, and you already are."
+ },
+ {
+  "id": "N05",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "T012",
+   "T030",
+   "T040",
+   "T042",
+   "T054",
+   "T060",
+   "T067",
+   "T074",
+   "T090",
+   "T100",
+   "T102",
+   "T103",
+   "… 13 pages in all"
+  ],
+  "page_count": 13,
+  "key": "STAR jiangxing · reading.year.lived",
+  "quote": "Someone in your first home counted on you to keep the younger ones in line",
+  "problem": "Assumes younger siblings.",
+  "fix": "\"As a child you had other children following you at school and at play. The adults around you counted on you to keep the group in line, and you took on that weight early. You still step forward when a group stalls.\"",
+  "auditors": [
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-023",
+   "SB-009",
+   "SC-015",
+   "SD-010"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "As a child you had other children following you at school and at play. The adults around you counted on you to keep the group in line, and you took on that weight early. You still step forward when a group stalls."
+ },
+ {
+  "id": "N06",
+  "severity": "MINOR",
+  "criterion": "A1 (claim, span)",
+  "pages": [
+   "T009",
+   "T042",
+   "T061",
+   "T074",
+   "T078",
+   "T088",
+   "T096",
+   "T102",
+   "T112"
+  ],
+  "page_count": 9,
+  "key": "STAR wenchang · reading.day.lived",
+  "quote": "Through your mid-thirties you studied at the kitchen table",
+  "problem": "A scene the chart cannot know, and \"Through your mid-thirties\" is not the 35 to 47 span.",
+  "fix": "From your mid-thirties into your forties you settled most of what came up at home in words. When talking felt harder, you wrote things down, and the page got hours the household wanted. You kept a clear head from those years, and a habit of explaining yourself well.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-022",
+   "X-039",
+   "SB-010",
+   "SC-021",
+   "SD-011"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "From your mid-thirties into your forties you settled most of what came up at home in words. When talking felt harder, you wrote things down, and the page got hours the household wanted. You kept a clear head from those years, and a habit of explaining yourself well."
+ },
+ {
+  "id": "N07",
+  "severity": "MINOR",
+  "criterion": "A1 (claim), PL2",
+  "pages": [
+   "T003",
+   "T026",
+   "T071"
+  ],
+  "page_count": 3,
+  "key": "STAR tianyi · reading.day.coming",
+  "quote": "a partner's family takes your side quickly",
+  "problem": "It forecasts a partner, a partner's family and their attitude for a reader of 19 or 22.",
+  "fix": "From your mid-thirties you build your home with backing from people who speak up for you, and doors open for your household quickly. The cost is leaning on outside favour more than on what you have built. You are at your best when the help you get becomes something you made your own.",
+  "auditors": [
+   "SA",
+   "SC",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-015",
+   "X-022",
+   "SC-017"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "From your mid-thirties you build your home with backing from people who speak up for you, and doors open for your household quickly. The cost is leaning on outside favour more than on what you have built. You are at your best when the help you get becomes something you made your own."
+ },
+ {
+  "id": "N08",
+  "severity": "MINOR",
+  "criterion": "A1 (claim), tone",
+  "pages": [
+   "T020",
+   "T030"
+  ],
+  "page_count": 2,
+  "key": "STAR tianyi · reading.day.now",
+  "quote": "someone with weight in the world has kept an eye on you and your partner",
+  "problem": "It asserts a watcher and a partner as facts, and \"kept an eye on you\" reads as being watched.",
+  "fix": "Since your mid-thirties people with weight in the world have been quick to back you and your household. Their good word smooths the way for the life you are building, and you are tempted to wait for it. You find that what you build with your own hands lasts longer than what is handed to you.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-016"
+  ],
+  "for": "content",
+  "under": "STAR-A9, STAR-A1",
+  "rewrite": "Since your mid-thirties people with weight in the world have been quick to back you and your household. Their good word smooths the way for the life you are building, and you are tempted to wait for it. You find that what you build with your own hands lasts longer than what is handed to you."
+ },
+ {
+  "id": "N09",
+  "severity": "MINOR",
+  "criterion": "A1 (claim)",
+  "pages": [
+   "T002",
+   "T025",
+   "T043",
+   "T058",
+   "T067",
+   "T069",
+   "T078",
+   "T088"
+  ],
+  "page_count": 8,
+  "key": "STAR lu · reading.year.lived",
+  "quote": "As a child you earned early, with small jobs and chores that made you proud.",
+  "problem": "It states childhood earning as fact.",
+  "fix": "As a child you liked to earn things yourself, and small jobs and chores made you proud. Someone in your first home showed you that work done well pays its way. You still carry that, along with a stubborn dislike of being helped.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-019"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "As a child you liked to earn things yourself, and small jobs and chores made you proud. Someone in your first home showed you that work done well pays its way. You still carry that, along with a stubborn dislike of being helped."
+ },
+ {
+  "id": "N10",
+  "severity": "MINOR",
+  "criterion": "Pillar 3 (PL2 A): a forecast of an event",
+  "pages": [
+   "T003",
+   "T053",
+   "T094",
+   "T113"
+  ],
+  "page_count": 4,
+  "key": "STAR taohua · reading.day.coming",
+  "quote": "you build a partnership with someone who finds you easy to love",
+  "problem": "It forecasts that a reader of 20 will form a partnership.",
+  "fix": "\"From your mid-thirties you bring your charm home, and the people you live with find you easy to love. Other people keep noticing you as well, more than you ask for. You decide who gets close, and that choice keeps the house warm.\"",
+  "auditors": [
+   "SB",
+   "SD"
+  ],
+  "raw_ids": [
+   "SB-012",
+   "SD-013"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "From your mid-thirties you bring your charm home, and the people you live with find you easy to love. Other people keep noticing you as well, more than you ask for. You decide who gets close, and that choice keeps the house warm."
+ },
+ {
+  "id": "N11",
+  "severity": "MINOR",
+  "criterion": "Pillar 3 (event)",
+  "pages": [
+   "T113"
+  ],
+  "page_count": 1,
+  "key": "STAR yima · reading.month.coming",
+  "quote": "study or first jobs take you somewhere new in quick succession",
+  "problem": "It forecasts moves; \"in quick succession\" is above B2.",
+  "fix": "\"From your late teens you feel a strong urge to move, and you say yes to study or first jobs that are somewhere new. Each move pushes a settled life further away. You find your feet in a new place faster than the people around you.\"",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-014"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "From your late teens you feel a strong urge to move, and you say yes to study or first jobs that are somewhere new. Each move pushes a settled life further away. You find your feet in a new place faster than the people around you."
+ },
+ {
+  "id": "N12",
+  "severity": "MINOR",
+  "criterion": "Pillar 3 (a dated event), A2",
+  "pages": [
+   "T113",
+   "T117"
+  ],
+  "page_count": 2,
+  "key": "STAR jiesha · reading.month.coming",
+  "quote": "Once you start work and study in your late teens, you close on a chance before it slips past.",
+  "problem": "A single event on a day is forecast; \"close on a chance\" is not the idiom; the reader is already in study.",
+  "fix": "\"From your late teens, in work and in study, you close in on a chance before it slips past. Work you leave unmarked passes under someone else's name, and you feel it when a colleague presents an idea that began with you. You move faster than anyone around you in those years, and that speed is yours to keep.\"",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-015"
+  ],
+  "for": "content",
+  "under": "STAR-A9",
+  "rewrite": "From your late teens, in work and in study, you close in on a chance before it slips past. Work you leave unmarked passes under someone else's name, and you feel it when a colleague presents an idea that began with you. You move faster than anyone around you in those years, and that speed is yours to keep."
+ },
+ {
+  "id": "N13",
+  "severity": "MINOR",
+  "criterion": "H1–H10 (no close on a charge), A1",
+  "pages": [
+   "T001",
+   "T005",
+   "T012",
+   "T039",
+   "T044",
+   "T067"
+  ],
+  "page_count": 6,
+  "key": "STAR jiesha · reading.hour.now",
+  "quote": "You care more about being the first to move than about seeing a thing through.",
+  "problem": "A test guest closes on a judgement of the reader's character, and \"working life\" is wrong at 72 and 78.",
+  "fix": "At this stage of life you still see a chance first and act before anyone else has thought it through. You hand much of what you start to the people after you, and your part in it goes unnamed unless you name it yourself. You want to be the first to move, and you still are.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-008",
+   "X-024",
+   "SB-013",
+   "SC-010"
+  ],
+  "for": "content",
+  "rewrite": "At this stage of life you still see a chance first and act before anyone else has thought it through. You hand much of what you start to the people after you, and your part in it goes unnamed unless you name it yourself. You want to be the first to move, and you still are."
+ },
+ {
+  "id": "N14",
+  "severity": "MINOR",
+  "criterion": "A1, D2",
+  "pages": [
+   "T009",
+   "T013",
+   "T024",
+   "T062",
+   "T069",
+   "T076"
+  ],
+  "page_count": 6,
+  "key": [
+   "STAR jiesha · reading.day.coming",
+   "STAR jiesha · reading.day.now",
+   "STAR jiesha · reading.day.lived"
+  ],
+  "quote": "you make the big home decisions fast, and you settle where to live before a partner has finished thinking it over",
+  "problem": "The Swift Hunter's three Day Gate readings read as the Thunder Champion (fast, whole decisions at home, a partner left out of them), not 劫煞, whose mark is seizing a chance and having things taken (三命通会 卷三 论劫煞亡神: 劫者夺也).",
+  "fix": "\"From your mid-thirties you spot a good chance for your household early, and you close on it while others are still weighing it. The home you already have gets less of your watch while you chase the next thing. You hold on to more of what you win when the people you live with hear the plan first.\"",
+  "auditors": [
+   "cross"
+  ],
+  "raw_ids": [
+   "X-008",
+   "X-009",
+   "X-010"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "N15",
+  "severity": "MINOR",
+  "criterion": "A2, D2 (the Ram Warrior with the Thunder Champion's cost)",
+  "pages": [
+   "T013",
+   "T055"
+  ],
+  "page_count": 2,
+  "key": "STAR yangren · reading.month.now",
+  "quote": "At work and with friends right now you defend your work and your friends before anyone asks. Colleagues stop arguing with you, and their doubts no longer reach you.",
+  "problem": "\"Work … friends … work … friends\" in one sentence, and \"stop arguing with you\" is the Thunder Champion's cost (魁罡); 羊刃's cost is pushing people back.",
+  "fix": "At work and among friends right now you defend your work and your people before anyone asks. People who wanted a say step back from you, and you miss what they would have told you. You hold the line because you want to keep what is yours safe.",
+  "auditors": [
+   "SA",
+   "SB",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-029",
+   "X-012",
+   "SB-016"
+  ],
+  "for": "content",
+  "rewrite": "At work and among friends right now you defend your work and your people before anyone asks. People who wanted a say step back from you, and you miss what they would have told you. You hold the line because you want to keep what is yours safe."
+ },
+ {
+  "id": "N16",
+  "severity": "MINOR",
+  "criterion": "A1 (chip against reading), D2",
+  "pages": [
+   "T003",
+   "T008",
+   "T019",
+   "T089",
+   "T093",
+   "T115"
+  ],
+  "page_count": 6,
+  "key": "STAR tianyi · reading.hour.coming",
+  "quote": "From your late forties you become the backer that others once were for you, and younger people come hoping you will speak for them.",
+  "problem": "The reading turns the Noble Helper round (the reader gives the help) under a chip line that says \"Help from people of standing reaches you before you have proved yourself.\"; it also leans on earlier backing the chart may not hold. 天乙贵人 is help received (三命通会, 论天乙贵人).",
+  "fix": "\"From your late forties people of standing still open doors for you, and their word carries your later work further than effort alone. The risk is being known for whom you know more than for what you made. You stand tallest in these years when you hold each door open for the people after you.\"",
+  "auditors": [
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "SD-008",
+   "X-013"
+  ],
+  "for": "content",
+  "rewrite": "From your late forties people of standing still open doors for you, and their word carries your later work further than effort alone. The risk is being known for whom you know more than for what you made. You stand tallest in these years when you hold each door open for the people after you."
+ },
+ {
+  "id": "N17",
+  "severity": "MINOR",
+  "criterion": "D2",
+  "pages": [
+   "T002",
+   "T012",
+   "T030",
+   "T032",
+   "T036",
+   "T088",
+   "T101",
+   "T108",
+   "T112"
+  ],
+  "page_count": 9,
+  "key": "STAR huagai · reading.month.lived",
+  "quote": "Through your twenties you took work and study seriously",
+  "problem": "No art, belief or inner life: the canopy star (三命通会, 论华盖: art, faith, solitude) reads as a diligent student.",
+  "fix": "\"Through your twenties you gave your free hours to art, belief or one long line of study, and what you made went deeper than anyone in your circles asked for. Few of them understood it at the time. You still have work from those years that means something to you.\"",
+  "auditors": [
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-015",
+   "SD-033"
+  ],
+  "for": "content",
+  "rewrite": "Through your twenties you gave your free hours to art, belief or one long line of study, and what you made went deeper than anyone in your circles asked for. Few of them understood it at the time. You still have work from those years that means something to you."
+ },
+ {
+  "id": "N18",
+  "severity": "MINOR",
+  "criterion": "D2 (guests distinct)",
+  "pages": [
+   "T025"
+  ],
+  "page_count": 1,
+  "key": "STAR huagai · reading.day.now",
+  "quote": "Since your mid-thirties you have needed hours of your own at home",
+  "problem": "The Temple Poet in the Day Gate opens as the Lone Watcher: the same need, the same four words; 华盖 is the work and belief done alone, 孤辰 is quiet inside closeness.",
+  "fix": "Since your mid-thirties you have kept part of your home for art, belief or long thought, and a partner meets a depth in you they cannot always follow. Your house runs quieter than your friends' houses, and some of what you make goes unexplained. You mind being alone less than you once thought, and it keeps you whole.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-026"
+  ],
+  "for": "content",
+  "rewrite": "Since your mid-thirties you have kept part of your home for art, belief or long thought, and a partner meets a depth in you they cannot always follow. Your house runs quieter than your friends' houses, and some of what you make goes unexplained. You mind being alone less than you once thought, and it keeps you whole."
+ },
+ {
+  "id": "N19",
+  "severity": "MINOR",
+  "criterion": "D2",
+  "pages": [
+   "T004",
+   "T024",
+   "T037",
+   "T084"
+  ],
+  "page_count": 4,
+  "key": "STAR guchen · reading.day.now",
+  "quote": "you need hours of your own inside a shared life, and you see more than you show",
+  "problem": "\"See more than you show\" is the Masked Actor's chip line, and on T004 the two cards then give the same partner sentence (\"feels that quiet as distance\" / \"takes the silence as being shut out\").",
+  "fix": "\"At home these years you watch the people you love closely, and you need some quiet even on a good evening. A partner feels that quiet as distance, even when nothing is wrong between you. You feel closest to the one who lets you slip away for an hour and welcomes you back.\"",
+  "auditors": [
+   "cross"
+  ],
+  "raw_ids": [
+   "X-011"
+  ],
+  "for": "content",
+  "rewrite": "At home these years you watch the people you love closely, and you need some quiet even on a good evening. A partner feels that quiet as distance, even when nothing is wrong between you. You feel closest to the one who lets you slip away for an hour and welcomes you back."
+ },
+ {
+  "id": "N20",
+  "severity": "MINOR",
+  "criterion": "D2 (the nineteen read as nineteen)",
+  "pages": [
+   "T002",
+   "T006",
+   "T012",
+   "T020",
+   "T023",
+   "T032",
+   "T043",
+   "T047",
+   "T062",
+   "T065",
+   "T073",
+   "T076",
+   "… 16 pages in all"
+  ],
+  "page_count": 16,
+  "key": "STAR guchen · arriving.year",
+  "quote": "That year you turn inward and watch the people around you more than you join them.",
+  "problem": "\"Turn inward\" is the Temple Poet's phrase (`[STAR huagai · arriving.decade.now]` \"This decade you turn inward\", `[STAR huagai · line.arriving]`), and `[STAR wangshen · arriving.decade.coming]` uses it too (\"turns more of your thinking inward\"), so three guests share one verb. 孤辰 (三命通会, 论孤辰寡宿) is apartness inside company, not inwardness.",
+  "fix": "That year you go quiet and watch the people around you more than you join them. People close to you take the silence as a step away, and what you want is time alone that leaves the closeness intact. (Give `[STAR wangshen · arriving.decade.coming]` \"Your next decade keeps more of your thinking to yourself\" in the same round.)",
+  "auditors": [
+   "SC"
+  ],
+  "raw_ids": [
+   "SC-020"
+  ],
+  "for": "content",
+  "rewrite": "That year you go quiet and watch the people around you more than you join them. People close to you take the silence as a step away, and what you want is time alone that leaves the closeness intact."
+ },
+ {
+  "id": "N21",
+  "severity": "MINOR",
+  "criterion": "D2",
+  "pages": [
+   "T016",
+   "T089"
+  ],
+  "page_count": 2,
+  "key": "STAR wenchang · reading.month.now",
+  "quote": "You pay for it in long evenings with books while friends go out without you.",
+  "problem": "The cost is the Quiet Hermit's (`guasu · reading.month.coming`: \"the parties and trips of those years go on without you\").",
+  "fix": "\"In study and at work you get through exams and reports faster than most people around you. You trust what is written more than what colleagues tell you, and you miss what they know. You want to understand things, and language is how you get there.\"",
+  "auditors": [
+   "cross"
+  ],
+  "raw_ids": [
+   "X-014"
+  ],
+  "for": "content",
+  "rewrite": "In study and at work you get through exams and reports faster than most people around you. You trust what is written more than what colleagues tell you, and you miss what they know. You want to understand things, and language is how you get there."
+ },
+ {
+  "id": "N22",
+  "severity": "MINOR",
+  "criterion": "D2",
+  "pages": [
+   "T001",
+   "T023",
+   "T028",
+   "T033",
+   "T038",
+   "T052",
+   "T058",
+   "T061",
+   "T078",
+   "T080",
+   "T084",
+   "T087",
+   "… 20 pages in all"
+  ],
+  "page_count": 20,
+  "key": "STAR kongwang · reading.month.lived",
+  "quote": "The hard knocks of those years landed lightly too.",
+  "problem": "The Empty Seat's second clause is worded like the Heavenly Guardian's gift (\"passes over lightly\", \"softens the hard turns\"), so the tester reads as the helper on a page that holds both. 空亡 delays and thins (三命通会, 论空亡); 天德 turns harm aside (三命通会, 论天月德).",
+  "fix": "Keep the clause on delay and thinness, not on being spared. For this unit: \"Through your twenties the results you pushed for in study and first jobs arrived late or smaller than you hoped. The setbacks of those years took longer to reach you and weighed less when they did. You came away with a habit of building on what you already had, instead of waiting on what others said was coming.\"",
+  "auditors": [
+   "cross"
+  ],
+  "raw_ids": [
+   "X-028"
+  ],
+  "for": "content",
+  "rewrite": "Through your twenties the results you pushed for in study and first jobs arrived late or smaller than you hoped. The setbacks of those years took longer to reach you and weighed less when they did. You came away with a habit of building on what you already had, instead of waiting on what others said was coming."
+ },
+ {
+  "id": "N23",
+  "severity": "MINOR",
+  "criterion": "A1 (contradiction on a page)",
+  "pages": [
+   "T015",
+   "T024",
+   "T052"
+  ],
+  "page_count": 3,
+  "key": [
+   "STAR tianxi · reading.day.now",
+   "STAR guasu · reading.day.now"
+  ],
+  "quote": "Since your mid-thirties friends have brought their news to your home first.",
+  "problem": "Two guests in one gate state opposite facts about the same friends and the same house, and the page note does not cover a flat contradiction.",
+  "fix": "Make the Joyful Herald's line the reader's act, so both can hold: Since your mid-thirties you have made your home the place where good news gets marked. You give up quiet evenings for it, and the people you live with feel the visits eating into time meant for them. You are most at ease when the gatherings include the person you live with.",
+  "auditors": [
+   "SA",
+   "cross"
+  ],
+  "raw_ids": [
+   "SA-023",
+   "X-026"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "N24",
+  "severity": "MINOR",
+  "criterion": "A1 (two guests contradict on one page)",
+  "pages": [
+   "T002",
+   "T003",
+   "T006",
+   "T012",
+   "T018",
+   "T023",
+   "T025",
+   "T030",
+   "T032",
+   "T040",
+   "T047",
+   "T058",
+   "… 36 pages in all"
+  ],
+  "page_count": 36,
+  "key": "STAR hongluan · arriving.year",
+  "quote": "That year you feel drawn to people more strongly than usual, and they feel drawn back to you.",
+  "problem": "Two units under one year each claim the whole year \"than usual\" in opposite directions; the page note does not cover a contradiction inside one year.",
+  "fix": "Rewrite the Hermit so it claims a part of the year: \"That year you keep one part of each week for yourself, and the calm suits you. Some invitations go unanswered and the evenings stay still, and you finish the year knowing which friends you want near.\" The Matchmaker line changes under SD-003.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-016"
+  ],
+  "for": "content",
+  "rewrite": "That year you keep one part of each week for yourself, and the calm suits you. Some invitations go unanswered and the evenings stay still, and you finish the year knowing which friends you want near."
+ },
+ {
+  "id": "N25",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "T015",
+   "T037",
+   "T059"
+  ],
+  "page_count": 3,
+  "key": "STAR tiande · reading.day.now",
+  "quote": "Because it passes so easily, the same strain comes back to the household before you and a partner look at it.",
+  "problem": "Trouble that keeps returning contradicts the chip line above it (\"passes over lightly\"), and the sentence needs a second read.",
+  "fix": "\"Since your mid-thirties you get through trouble at home without much harm, and it leaves quickly. Because it passes so easily, you move on without asking what caused it. You want safety at home, and you have more of it than you think.\"",
+  "auditors": [
+   "cross"
+  ],
+  "raw_ids": [
+   "X-025"
+  ],
+  "for": "content",
+  "rewrite": "Since your mid-thirties you get through trouble at home without much harm, and it leaves quickly. Because it passes so easily, you move on without asking what caused it. You want safety at home, and you have more of it than you think."
+ },
+ {
+  "id": "N26",
+  "severity": "MINOR",
+  "criterion": "A1 (chip against reading), C, D2",
+  "pages": [
+   "T006",
+   "T009",
+   "T031",
+   "T044",
+   "T076",
+   "T107",
+   "T108"
+  ],
+  "page_count": 7,
+  "key": "STAR tiande · reading.month.lived",
+  "quote": "trouble kept missing you by a short distance, at work and among friends",
+  "problem": "The chip line says \"Trouble reaches you, and passes over lightly.\" and the reading says it missed; \"by a short distance\" is stiff; the two twin guests share \"at work and among friends\" in adjacent cards.",
+  "fix": "tiande: \"From your late teens into your early thirties trouble reached you in your jobs and your circles, and it left less of a mark than it could have. You moved on fast each time and rarely asked why it went well. You still carry an easy steadiness in a crisis.\"",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-028"
+  ],
+  "for": "content",
+  "rewrite": "From your late teens into your early thirties trouble reached you in your jobs and your circles, and it left less of a mark than it could have. You moved on fast each time and rarely asked why it went well. You still carry an easy steadiness in a crisis."
+ },
+ {
+  "id": "N27",
+  "severity": "MINOR",
+  "criterion": "A2 (grammar; sense on first read)",
+  "pages": [
+   "T006",
+   "T018",
+   "T047",
+   "T049",
+   "T068",
+   "T106",
+   "T107"
+  ],
+  "page_count": 7,
+  "key": "STAR taohua · reading.hour.now",
+  "quote": "Some of the notice comes from places you would rather it did not. You hand on the warmth itself, and you give it to the people you choose.",
+  "problem": "The second sentence does not parse, and \"hand on the warmth itself\" does not say what the reader does.",
+  "fix": "\"In these later years people keep coming to you, and the younger ones in your family like being near you. Some of the notice comes from people you would rather keep at arm's length. You give your warmth to the people you choose, and the younger ones learn it from you.\"",
+  "auditors": [
+   "SB",
+   "SC",
+   "SD"
+  ],
+  "raw_ids": [
+   "SB-019",
+   "SC-019",
+   "SD-025"
+  ],
+  "for": "content",
+  "rewrite": "In these later years people keep coming to you, and the younger ones in your family like being near you. Some of the notice comes from people you would rather keep at arm's length. You give your warmth to the people you choose, and the younger ones learn it from you."
+ },
+ {
+  "id": "N28",
+  "severity": "MINOR",
+  "criterion": "A2 (sense on first read)",
+  "pages": [
+   "T022",
+   "T041",
+   "T082",
+   "T086",
+   "T110"
+  ],
+  "page_count": 5,
+  "key": "STAR yuede · reading.month.now",
+  "quote": "The kindness you give colleagues comes back to you, and so do their repairs.",
+  "problem": "\"so do their repairs\" reads as repairs coming back to the reader, and the cost (carrying other people's repairs) is lost.",
+  "fix": "\"At work and in study you turn each setback into your next step. The kindness you give colleagues comes back to you, and so do the things they need mended. You want to make things whole, and you are good at it.\"",
+  "auditors": [
+   "SB",
+   "SD"
+  ],
+  "raw_ids": [
+   "SB-027",
+   "SD-018"
+  ],
+  "for": "content",
+  "rewrite": "At work and in study you turn each setback into your next step. The kindness you give colleagues comes back to you, and so do the things they need mended. You want to make things whole, and you are good at it."
+ },
+ {
+  "id": "N29",
+  "severity": "MINOR",
+  "criterion": "D1 (a unit must not repeat the chip line), A3, P3 (no cost)",
+  "pages": [
+   "T002",
+   "T020",
+   "T024",
+   "T026",
+   "T028",
+   "T029",
+   "T030",
+   "T033",
+   "T036",
+   "T037",
+   "T038",
+   "T040",
+   "… 36 pages in all"
+  ],
+  "page_count": 36,
+  "key": "STAR yuede · arriving.year",
+  "quote": "That year you turn a bad patch into something useful, and you put it to work.",
+  "problem": "The first sentence repeats the chip line (\"You turn a bad turn into something useful, quietly.\") and then says it again (\"put it to work\"), and the unit leaves out the guest's cost, carrying other people's repairs.",
+  "fix": "That year you make something of whatever goes wrong, and little of a bad patch is wasted on you. You find the kindness you showed others coming back around, along with a few repairs that are not yours.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC"
+  ],
+  "raw_ids": [
+   "SC-022",
+   "SB-029",
+   "SA-060"
+  ],
+  "for": "content",
+  "rewrite": "That year you make something of whatever goes wrong, and little of a bad patch is wasted on you. You find the kindness you showed others coming back around, along with a few repairs that are not yours."
+ },
+ {
+  "id": "N30",
+  "severity": "MINOR",
+  "criterion": "A2 (sense on first read)",
+  "pages": [
+   "T001",
+   "T009",
+   "T014",
+   "T019",
+   "T030",
+   "T031",
+   "T036",
+   "T039",
+   "T041",
+   "T046",
+   "T047",
+   "T056",
+   "… 22 pages in all"
+  ],
+  "page_count": 22,
+  "key": "STAR tianyi · reading.year.lived",
+  "quote": "it left you slow to ask on your own",
+  "problem": "\"Slow to ask on your own\" does not say what the reader was slow to ask for, so the cost of the gift is lost.",
+  "fix": "As a child you had an older relative or a kind adult at school who took your side. Their backing gave you a start before you had done anything to earn it, and it left you slower to push for things yourself. You still know how much one person's faith can do.",
+  "auditors": [
+   "SC",
+   "SD"
+  ],
+  "raw_ids": [
+   "SC-011",
+   "SD-027"
+  ],
+  "for": "content",
+  "rewrite": "As a child you had an older relative or a kind adult at school who took your side. Their backing gave you a start before you had done anything to earn it, and it left you slower to push for things yourself. You still know how much one person's faith can do."
+ },
+ {
+  "id": "N31",
+  "severity": "MINOR",
+  "criterion": "voice (\"you can\") · A2 (a close the reader parses twice)",
+  "pages": [
+   "T021",
+   "T043"
+  ],
+  "page_count": 2,
+  "key": "STAR lu · reading.month.now",
+  "quote": "adds a little more to what you can do",
+  "problem": "\"you can\" is banned, \"here\" has no referent, and \"best earning … when the skill grows faster than the pay\" reads as a contradiction.",
+  "fix": "\"Your working years run on skill, and every job you take adds a little more to what you know how to do. You measure your worth in finished work, which makes slow weeks feel heavier than they are. You earn best in these years from work that keeps teaching you.\"",
+  "auditors": [
+   "SA",
+   "SB"
+  ],
+  "raw_ids": [
+   "SB-017",
+   "SA-027"
+  ],
+  "for": "content",
+  "rewrite": "Your working years run on skill, and every job you take adds a little more to what you know how to do. You measure your worth in finished work, which makes slow weeks feel heavier than they are. You earn best in these years from work that keeps teaching you."
+ },
+ {
+  "id": "N32",
+  "severity": "MINOR",
+  "criterion": "HS3 (the image, with its meaning) · A2 (mixed image)",
+  "pages": [
+   "T002",
+   "T005",
+   "T009",
+   "T010",
+   "T012",
+   "T013",
+   "T014",
+   "T024",
+   "T029",
+   "T037",
+   "T039",
+   "T040",
+   "… 23 pages in all"
+  ],
+  "page_count": 23,
+  "key": [
+   "STAR kongwang · arriving.decade.now",
+   "STAR tiande · arriving.decade.coming"
+  ],
+  "quote": "This decade an empty seat trails your efforts",
+  "problem": "A seat cannot trail anything, so the one permitted image breaks.",
+  "fix": "\"This decade an empty seat stands where your efforts land, and much of what you reach for comes slowly or small. You get tired waiting on it, and you stand firmest on work already finished.\"",
+  "auditors": [
+   "SB",
+   "SD"
+  ],
+  "raw_ids": [
+   "SB-024",
+   "SD-037"
+  ],
+  "for": "content"
+ },
+ {
+  "id": "N33",
+  "severity": "MINOR",
+  "criterion": "PL2, A4",
+  "pages": [
+   "T004",
+   "T007",
+   "T010",
+   "T022",
+   "T026",
+   "T052",
+   "T060",
+   "T089",
+   "T115"
+  ],
+  "page_count": 9,
+  "key": "STAR kongwang · reading.hour.coming",
+  "quote": "The people after you take up less of your work than you planned, and waiting on them goes nowhere.",
+  "problem": "It forecasts what other people will do and reads as a sentence passed on the reader's children.",
+  "fix": "From your late forties an empty seat stands near what you hope to hand on, and the reward of it comes slowly. You wait longer than you planned for the people after you to take up your work, and the waiting wears on you. You pass on most through the things you have already made.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-028"
+  ],
+  "for": "content",
+  "rewrite": "From your late forties an empty seat stands near what you hope to hand on, and the reward of it comes slowly. You wait longer than you planned for the people after you to take up your work, and the waiting wears on you. You pass on most through the things you have already made."
+ },
+ {
+  "id": "N34",
+  "severity": "MINOR",
+  "criterion": "hard-news edge (death)",
+  "pages": [
+   "T005"
+  ],
+  "page_count": 1,
+  "key": "STAR wenchang · reading.hour.now",
+  "quote": "What you write now is how the people after you remember your thinking.",
+  "problem": "\"Remember\" in the present, said to a reader of 78, reads as after her death.",
+  "fix": "In your later years you stay quick on paper, and you put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you come to know your thinking. (The opener falls under SA-003.)",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-031"
+  ],
+  "for": "content",
+  "rewrite": "In your later years you stay quick on paper, and you put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you come to know your thinking."
+ },
+ {
+  "id": "N35",
+  "severity": "MINOR",
+  "criterion": "Voice (hedge), A2",
+  "pages": [
+   "T003",
+   "T063",
+   "T071",
+   "T090",
+   "T100"
+  ],
+  "page_count": 5,
+  "key": "STAR wenchang · reading.day.coming",
+  "quote": "when you talk it through instead of reading about it",
+  "problem": "\"at times\" is a hedge; nobody reads about their own home, so the close does not make sense.",
+  "fix": "\"From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and less of your attention than the page gets. You understand your home best when you talk a question through before you write it down.\"",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-026"
+  ],
+  "for": "content",
+  "rewrite": "From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and less of your attention than the page gets. You understand your home best when you talk a question through before you write it down."
+ },
+ {
+  "id": "N36",
+  "severity": "MINOR",
+  "criterion": "voice (capacity \"can\") · \"a text never names its guest\" · P3 (advice close)",
+  "pages": [
+   "T007",
+   "T053",
+   "T060",
+   "T086"
+  ],
+  "page_count": 4,
+  "key": "STAR tiande · reading.day.coming",
+  "quote": "your home has a steady guard over it",
+  "problem": "\"guard\" all but names the Heavenly Guardian, \"can skip\" is a capacity hedge where the cost should be flat, and the close instructs.",
+  "fix": "\"From your mid-thirties rough seasons in your household pass without leaving deep marks. Because trouble passes easily, you and a partner skip the lesson inside it. You keep what matters most at home when you talk each scare through after it has gone.\"",
+  "auditors": [
+   "SB"
+  ],
+  "raw_ids": [
+   "SB-018"
+  ],
+  "for": "content",
+  "rewrite": "From your mid-thirties rough seasons in your household pass without leaving deep marks. Because trouble passes easily, you and a partner skip the lesson inside it. You keep what matters most at home when you talk each scare through after it has gone."
+ },
+ {
+  "id": "N37",
+  "severity": "MINOR",
+  "criterion": "A2 · humanized test 2 (could a friend say it)",
+  "pages": [
+   "T009",
+   "T032",
+   "T048",
+   "T057",
+   "T081",
+   "T083"
+  ],
+  "page_count": 6,
+  "key": "STAR huagai · reading.hour.now",
+  "quote": "You pass on less an explanation than an example of a full inner life.",
+  "problem": "The close is an inverted \"less X than Y\" that a reader has to parse twice, and it is the fourth \"You pass on\" close in the Hour Gate set.",
+  "fix": "\"In these later years you take your art or faith deeper than ever, and the work grows quieter and more exact. The people after you understand only part of it, though they can tell it matters. You leave them an example of a full inner life, and it teaches more than an explanation would.\"",
+  "auditors": [
+   "SB"
+  ],
+  "raw_ids": [
+   "SB-020"
+  ],
+  "for": "content",
+  "rewrite": "In these later years you take your art or faith deeper than ever, and the work grows quieter and more exact. The people after you understand only part of it, though they can tell it matters. You leave them an example of a full inner life, and it teaches more than an explanation would."
+ },
+ {
+  "id": "N38",
+  "severity": "MINOR",
+  "criterion": "A2, humanized test 4",
+  "pages": [
+   "T010",
+   "T053",
+   "T110",
+   "T114"
+  ],
+  "page_count": 4,
+  "key": "STAR lu · reading.day.coming",
+  "quote": "the hours it takes show at the table",
+  "problem": "An image with no meaning given; the reader cannot tell what shows at which table.",
+  "fix": "\"From your mid-thirties your home rests on what you earn with your own hands. A partner sees how much of your worth you tie to the work, and the long hours take you away from the people you live with. What you build in these years holds because you made every part of it.\"",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-019"
+  ],
+  "for": "content",
+  "rewrite": "From your mid-thirties your home rests on what you earn with your own hands. A partner sees how much of your worth you tie to the work, and the long hours take you away from the people you live with. What you build in these years holds because you made every part of it."
+ },
+ {
+  "id": "N39",
+  "severity": "MINOR",
+  "criterion": "A2 (mixed image)",
+  "pages": [
+   "T002",
+   "T035",
+   "T054",
+   "T055",
+   "T060",
+   "T088",
+   "T090",
+   "T102",
+   "T110"
+  ],
+  "page_count": 9,
+  "key": "STAR tianyi · arriving.decade.coming",
+  "quote": "you add your own work to every door they open",
+  "problem": "Work cannot be added to a door.",
+  "fix": "\"Your next decade brings people of standing within reach, and a word from one of them carries further than your own record. You do best in it when you walk through each door they open with work of your own.\"",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-022"
+  ],
+  "for": "content",
+  "rewrite": "Your next decade brings people of standing within reach, and a word from one of them carries further than your own record. You do best in it when you walk through each door they open with work of your own."
+ },
+ {
+  "id": "N40",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "T001",
+   "T014",
+   "T015",
+   "T036",
+   "T048",
+   "T109"
+  ],
+  "page_count": 6,
+  "key": "STAR yangren · arriving.decade.now",
+  "quote": "you guard what you do with a fierce will",
+  "problem": "\"guard what you do\" is not the sense; the guest guards what is the reader's.",
+  "fix": "\"This decade you hold your ground where others give way, and you protect what matters to you with a fierce will. People who push against you find that you do not move, and underneath it you want your own people kept safe.\"",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-020"
+  ],
+  "for": "content",
+  "rewrite": "This decade you hold your ground where others give way, and you protect what matters to you with a fierce will. People who push against you find that you do not move, and underneath it you want your own people kept safe."
+ },
+ {
+  "id": "N41",
+  "severity": "MINOR",
+  "criterion": "H1–H10 (close on the want), PL2",
+  "pages": [
+   "T005",
+   "T009",
+   "T014",
+   "T015",
+   "T021",
+   "T025",
+   "T036",
+   "T042",
+   "T043",
+   "T057",
+   "T061",
+   "T078",
+   "… 25 pages in all"
+  ],
+  "page_count": 25,
+  "key": "STAR yangren · arriving.year",
+  "quote": "You stand firm sooner than usual, and the people near you feel the push of it.",
+  "problem": "A test guest closes on the cost to others with no want, and \"is threatened\" forecasts threats.",
+  "fix": "That year you turn hard and quick whenever something of yours feels at risk. The people near you feel the push of it, and you stand firm because you want what is yours kept safe.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-013"
+  ],
+  "for": "content",
+  "rewrite": "That year you turn hard and quick whenever something of yours feels at risk. The people near you feel the push of it, and you stand firm because you want what is yours kept safe."
+ },
+ {
+  "id": "N42",
+  "severity": "MINOR",
+  "criterion": "humanized test 1 and 2 · the writer's brief showing through",
+  "pages": [
+   "T008",
+   "T019",
+   "T022",
+   "T056",
+   "T058",
+   "T072",
+   "T112"
+  ],
+  "page_count": 7,
+  "key": "STAR guasu · arriving.decade.now",
+  "quote": "The cost is plain in the missed invitations and the evenings nobody calls",
+  "problem": "\"The cost is plain in\" is the brief's vocabulary, not something a friend says, and its subject is \"the cost\".",
+  "fix": "\"In this decade you spend long stretches alone and you stand firmer inside yourself. You miss invitations and sit through evenings when nobody calls, and you know better each season which people you want back.\"",
+  "auditors": [
+   "SB"
+  ],
+  "raw_ids": [
+   "SB-022"
+  ],
+  "for": "content",
+  "rewrite": "In this decade you spend long stretches alone and you stand firmer inside yourself. You miss invitations and sit through evenings when nobody calls, and you know better each season which people you want back."
+ },
+ {
+  "id": "N43",
+  "severity": "MINOR",
+  "criterion": "A2 (a sentence read twice)",
+  "pages": [
+   "T001",
+   "T031",
+   "T038",
+   "T042",
+   "T044",
+   "T065",
+   "T103"
+  ],
+  "page_count": 7,
+  "key": "STAR yima · reading.hour.now",
+  "quote": "The people after you catch you between moves.",
+  "problem": "With \"catch\", \"the people after you\" reads as people chasing the reader.",
+  "fix": "In these later years you keep moving into new places or new kinds of work, while others your age stay put. The people who come after you catch you between moves. You pass on a readiness for new ground at any stage of life. (The opening is covered by SC-005.)",
+  "auditors": [
+   "SC"
+  ],
+  "raw_ids": [
+   "SC-030"
+  ],
+  "for": "content",
+  "rewrite": "In these later years you keep moving into new places or new kinds of work, while others your age stay put. The people who come after you catch you between moves. You pass on a readiness for new ground at any stage of life."
+ },
+ {
+  "id": "N44",
+  "severity": "MINOR",
+  "criterion": "B (test 3, whole sentences), D1",
+  "pages": [
+   "T002",
+   "T007",
+   "T008",
+   "T009",
+   "T010",
+   "T012",
+   "T014",
+   "T016",
+   "T022",
+   "T023",
+   "T024",
+   "T025",
+   "… 40 pages in all"
+  ],
+  "page_count": 40,
+  "key": "STAR huagai · line",
+  "quote": "A deep inner life that feeds art, faith and quiet work.",
+  "problem": "One of the only two chip lines with no verb and no \"you\" (with SA-033), among 17 that are sentences about the reader.",
+  "fix": "You have a deep inner life that feeds art, faith and quiet work.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-032"
+  ],
+  "for": "content",
+  "rewrite": "You have a deep inner life that feeds art, faith and quiet work."
+ },
+ {
+  "id": "N45",
+  "severity": "MINOR",
+  "criterion": "Voice (hedges, \"you can\") · the handoff gate",
+  "pages": [
+   "T021",
+   "T043"
+  ],
+  "page_count": 2,
+  "key": "STAR lu · reading.month.now",
+  "quote": "what you can do",
+  "problem": "The landed gate bans \"often you\" and \"sometimes you\" but not \"often\", \"at times\" or \"you can\" inside a sentence, so 14 units carry a hedge or \"you can\". Thirteen are fixed by the TWEAK rows; lu · reading.month.now (\"what you can do\") has its own MINOR row.",
+  "fix": "Add \"often\", \"at times\", \"rarely\" as hedges and \"you can\" / \"you both can\" to the gate's ban list, so the next batch cannot land them.",
+  "auditors": [
+   "cross"
+  ],
+  "raw_ids": [
+   "X-029"
+  ],
+  "for": "process"
+ },
+ {
+  "id": "T01",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T004",
+   "T014",
+   "T015",
+   "T031",
+   "T043",
+   "T044",
+   "T064",
+   "T066",
+   "T078",
+   "T088",
+   "T093"
+  ],
+  "page_count": 11,
+  "key": "STAR jiesha · reading.year.lived",
+  "quote": "classmate often got",
+  "problem": "\"often\" is a banned hedge.",
+  "fix": "As a child you grabbed a chance in class and at home before anyone else had noticed it. An older relative or a classmate got the credit for ideas that started with you. You kept that speed, and you still reach for a chance before the people around you do.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-036",
+   "SA-043",
+   "SB-040",
+   "SC-026",
+   "SD-040"
+  ],
+  "for": "content",
+  "fix_text": "As a child you grabbed a chance in class and at home before anyone else had noticed it. An older relative or a classmate got the credit for ideas that started with you. You kept that speed, and you still reach for a chance before the people around you do."
+ },
+ {
+  "id": "T02",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T005",
+   "T031",
+   "T038",
+   "T072"
+  ],
+  "page_count": 4,
+  "key": "STAR wangshen · reading.hour.now",
+  "quote": ", often after",
+  "problem": "\"often\" is a banned hedge.",
+  "fix": "In these later years you think further on than anyone around you guesses. The people who follow you in the work learn your reasons last, after the plan has already landed. You stay partly hidden by choice, and you picked the few who know all of it.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-038",
+   "SA-044",
+   "SB-041",
+   "SC-027"
+  ],
+  "for": "content",
+  "fix_text": "In these later years you think further on than anyone around you guesses. The people who follow you in the work learn your reasons last, after the plan has already landed. You stay partly hidden by choice, and you picked the few who know all of it."
+ },
+ {
+  "id": "T03",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T013",
+   "T055",
+   "T095",
+   "T110"
+  ],
+  "page_count": 4,
+  "key": "STAR jiangxing · reading.month.now",
+  "quote": ", often before",
+  "problem": "\"often\" is a banned hedge.",
+  "fix": "At work these years you are the one colleagues gather around, before anyone asks you to lead. Most days the team leans its whole weight on you. You want to lead, and you lead well when the load is spread across more people.",
+  "auditors": [
+   "SA",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-037",
+   "SA-045",
+   "SD-041"
+  ],
+  "for": "content",
+  "fix_text": "At work these years you are the one colleagues gather around, before anyone asks you to lead. Most days the team leans its whole weight on you. You want to lead, and you lead well when the load is spread across more people."
+ },
+ {
+  "id": "T04",
+  "severity": "TWEAK",
+  "criterion": "HS1 (no chapter word inside a sentence)",
+  "pages": [
+   "T006",
+   "T036",
+   "T046",
+   "T056",
+   "T068",
+   "T091",
+   "T101"
+  ],
+  "page_count": 7,
+  "key": "STAR jiangxing · reading.hour.now",
+  "quote": "in this chapter",
+  "problem": "\"This chapter\" is the system's word for the gate inside a sentence (HS1). The \"later years\" opener falls under STAR-A3.",
+  "fix": "In your later years people still rally when you lead, with the people after you taking their cue from how you hold a group. Carrying everyone wears on you more than it once did. You gain the most in these years by training someone to lead beside you.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-031",
+   "SA-057",
+   "SC-031",
+   "SB-014",
+   "SD-023"
+  ],
+  "for": "content",
+  "fix_text": "In your later years people still rally when you lead, with the people after you taking their cue from how you hold a group. Carrying everyone wears on you more than it once did. You gain the most in these years by training someone to lead beside you."
+ },
+ {
+  "id": "T05",
+  "severity": "TWEAK",
+  "criterion": "A2 (grammar)",
+  "pages": [
+   "T003",
+   "T016",
+   "T080",
+   "T083",
+   "T092",
+   "T093",
+   "T105"
+  ],
+  "page_count": 7,
+  "key": "STAR jinyu · reading.year.lived",
+  "quote": "As a child someone in your first home made sure",
+  "problem": "Dangling opener: \"As a child\" attaches to \"someone\", so the someone is the child.",
+  "fix": "As a child you had someone in your first home who made sure you had nice things and good manners. You learned grace early, and hard effort came to you later than to others. You still bring that early polish into every place you walk into.",
+  "auditors": [
+   "SA",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-032",
+   "SA-042",
+   "SC-028",
+   "SD-039"
+  ],
+  "for": "content",
+  "fix_text": "As a child you had someone in your first home who made sure you had nice things and good manners. You learned grace early, and hard effort came to you later than to others. You still bring that early polish into every place you walk into."
+ },
+ {
+  "id": "T06",
+  "severity": "TWEAK",
+  "criterion": "A2 (a broken reference)",
+  "pages": [
+   "T008",
+   "T010",
+   "T018",
+   "T020",
+   "T025",
+   "T028",
+   "T034",
+   "T056",
+   "T066",
+   "T086",
+   "T088",
+   "T092",
+   "… 13 pages in all"
+  ],
+  "page_count": 13,
+  "key": "STAR kongwang · reading.year.lived",
+  "quote": "more lightly for the same reason",
+  "problem": "No reason has been given in the unit, so \"for the same reason\" points at nothing.",
+  "fix": "As a child you reached for things at school and in your first home that came late or came small. You got through hard days at home more lightly too. You took from those years a feel for what is solid in your hands.",
+  "auditors": [
+   "SA",
+   "SC",
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-034",
+   "SA-054",
+   "SC-034",
+   "SD-017"
+  ],
+  "for": "content",
+  "fix_text": "As a child you reached for things at school and in your first home that came late or came small. You got through hard days at home more lightly too. You took from those years a feel for what is solid in your hands."
+ },
+ {
+  "id": "T07",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\")",
+  "pages": [
+   "T005",
+   "T010",
+   "T026",
+   "T060",
+   "T067",
+   "T088"
+  ],
+  "page_count": 6,
+  "key": "STAR hongluan · arriving.decade.now",
+  "quote": "with a pull you can feel",
+  "problem": "\"You can\" is banned.",
+  "fix": "This decade warms your heart and draws people toward you with a pull you feel plainly. What you feel mostly stays unspoken, and you hold more love inside than you show.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC"
+  ],
+  "raw_ids": [
+   "SA-049",
+   "SB-039",
+   "SC-024"
+  ],
+  "for": "content",
+  "fix_text": "This decade warms your heart and draws people toward you with a pull you feel plainly. What you feel mostly stays unspoken, and you hold more love inside than you show."
+ },
+ {
+  "id": "T08",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\")",
+  "pages": [
+   "T009",
+   "T032",
+   "T033",
+   "T037",
+   "T042",
+   "T059",
+   "T063",
+   "T068"
+  ],
+  "page_count": 8,
+  "key": "STAR lu · arriving.decade.now",
+  "quote": "what you can ask for it",
+  "problem": "\"You can\" is banned.",
+  "fix": "This decade ties your living to your skill, and each piece of work you finish adds to what you ask for it. You find help hard to accept in these years, even when it is offered freely.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC"
+  ],
+  "raw_ids": [
+   "SA-051",
+   "SB-037",
+   "SC-023"
+  ],
+  "for": "content",
+  "fix_text": "This decade ties your living to your skill, and each piece of work you finish adds to what you ask for it. You find help hard to accept in these years, even when it is offered freely."
+ },
+ {
+  "id": "T09",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\")",
+  "pages": [
+   "T008",
+   "T025",
+   "T035",
+   "T043",
+   "T051",
+   "T055",
+   "T084",
+   "T088",
+   "T102",
+   "T105",
+   "T108",
+   "T112",
+   "… 15 pages in all"
+  ],
+  "page_count": 15,
+  "key": "STAR taohua · arriving.decade.coming",
+  "quote": "faster than you can sort through it",
+  "problem": "\"You can\" is banned.",
+  "fix": "In your next decade you draw people in, and more of them like you and seek you out than before. You get noticed faster than you sort through it, and you choose carefully who gets close.",
+  "auditors": [
+   "SA",
+   "SB",
+   "SC"
+  ],
+  "raw_ids": [
+   "SA-050",
+   "SB-038",
+   "SC-025"
+  ],
+  "for": "content",
+  "fix_text": "In your next decade you draw people in, and more of them like you and seek you out than before. You get noticed faster than you sort through it, and you choose carefully who gets close."
+ },
+ {
+  "id": "T10",
+  "severity": "TWEAK",
+  "criterion": "A2 (an idiom that says the opposite)",
+  "pages": [
+   "T002",
+   "T008",
+   "T021",
+   "T027",
+   "T029",
+   "T043",
+   "T044",
+   "T047",
+   "T050",
+   "T057",
+   "T079",
+   "T083",
+   "… 14 pages in all"
+  ],
+  "page_count": 14,
+  "key": "STAR jiangxing · arriving.decade.coming",
+  "quote": "puts people behind you",
+  "problem": "\"Puts people behind you\" is the idiom for leaving people in the past, the opposite of the guest's gift.",
+  "fix": "Your next decade puts people behind your lead, and groups turn to you when they need a direction. You carry the weight of everyone who follows, and you hold steady under it.",
+  "auditors": [
+   "SB",
+   "SC",
+   "SD"
+  ],
+  "raw_ids": [
+   "SB-036",
+   "SC-032",
+   "SD-021"
+  ],
+  "for": "content",
+  "fix_text": "Your next decade puts people behind your lead, and groups turn to you when they need a direction. You carry the weight of everyone who follows, and you hold steady under it."
+ },
+ {
+  "id": "T11",
+  "severity": "TWEAK",
+  "criterion": "A1 (gate ages)",
+  "pages": [
+   "T007",
+   "T071",
+   "T113"
+  ],
+  "page_count": 3,
+  "key": "STAR lu · reading.hour.coming",
+  "quote": "In your fifties you earn",
+  "problem": "The gate opens at 48 and the card label beside it says so; \"In your fifties\" misstates it.",
+  "fix": "From your late forties you earn more from the craft you know best than from any employer. The years you spent learning it start to pay you back, and people notice them. You are strongest in these years doing the work you already know.",
+  "auditors": [
+   "SD",
+   "cross"
+  ],
+  "raw_ids": [
+   "X-033",
+   "SD-047"
+  ],
+  "for": "content",
+  "fix_text": "From your late forties you earn more from the craft you know best than from any employer. The years you spent learning it start to pay you back, and people notice them. You are strongest in these years doing the work you already know."
+ },
+ {
+  "id": "T12",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T015",
+   "T037",
+   "T059"
+  ],
+  "page_count": 3,
+  "key": "STAR tiande · reading.day.now",
+  "quote": "you get through",
+  "problem": "\"Since\" with a starting point takes the present perfect.",
+  "fix": "Since your mid-thirties you have got through trouble at home without much harm, and it leaves quickly. Because it passes so easily, the same strain comes back to the household before you and a partner look at it. You want safety at home, and you have more of it than you think.",
+  "auditors": [
+   "SA",
+   "SB"
+  ],
+  "raw_ids": [
+   "SA-036",
+   "SB-030"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have got through trouble at home without much harm, and it leaves quickly. Because it passes so easily, the same strain comes back to the household before you and a partner look at it. You want safety at home, and you have more of it than you think."
+ },
+ {
+  "id": "T13",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T011",
+   "T020",
+   "T030",
+   "T084"
+  ],
+  "page_count": 4,
+  "key": "STAR wenchang · reading.day.now",
+  "quote": "you solve",
+  "problem": "\"Since\" with a starting point takes the present perfect.",
+  "fix": "Since your mid-thirties you have solved household problems by writing them out, and your mind stays sharp on paper. The same habit pulls you into study when a partner wants you present. Your best thinking at home happens when the person across the table hears it first.",
+  "auditors": [
+   "SA",
+   "SC"
+  ],
+  "raw_ids": [
+   "SA-038",
+   "SC-029"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have solved household problems by writing them out, and your mind stays sharp on paper. The same habit pulls you into study when a partner wants you present. Your best thinking at home happens when the person across the table hears it first."
+ },
+ {
+  "id": "T14",
+  "severity": "TWEAK",
+  "criterion": "A2 (word clash) · hard-news edge",
+  "pages": [
+   "T012",
+   "T018",
+   "T035",
+   "T039",
+   "T102",
+   "T108"
+  ],
+  "page_count": 6,
+  "key": "STAR yuede · reading.day.lived",
+  "quote": "each break at home",
+  "problem": "\"Each break at home\" beside \"a partner\" and \"live together\" reads as a break-up.",
+  "fix": "Through your mid-thirties and forties you met each setback at home by finding a better way to live together. Much of the mending fell to you, more than a partner noticed. You still see what a loss gave you before anyone else does.",
+  "auditors": [
+   "SA",
+   "SD"
+  ],
+  "raw_ids": [
+   "SA-058",
+   "SD-052"
+  ],
+  "for": "content",
+  "fix_text": "Through your mid-thirties and forties you met each setback at home by finding a better way to live together. Much of the mending fell to you, more than a partner noticed. You still see what a loss gave you before anyone else does."
+ },
+ {
+  "id": "T15",
+  "severity": "TWEAK",
+  "criterion": "A2 (comma splice)",
+  "pages": [
+   "T018",
+   "T028",
+   "T031",
+   "T044",
+   "T064",
+   "T078",
+   "T088"
+  ],
+  "page_count": 7,
+  "key": "STAR guchen · reading.day.lived",
+  "quote": "You watched from the edge, people at home took it as coolness, and it cost you",
+  "problem": "Two main clauses are joined by a comma.",
+  "fix": "Through your mid-thirties and forties you kept part of yourself apart, even inside the life you shared with a partner. You watched from the edge, and people at home took it as coolness, which cost you some of the warmth you wanted. You know now that the right person lets you be quiet.",
+  "auditors": [
+   "SA",
+   "SB"
+  ],
+  "raw_ids": [
+   "SA-055",
+   "SB-032"
+  ],
+  "for": "content",
+  "fix_text": "Through your mid-thirties and forties you kept part of yourself apart, even inside the life you shared with a partner. You watched from the edge, and people at home took it as coolness, which cost you some of the warmth you wanted. You know now that the right person lets you be quiet."
+ },
+ {
+  "id": "T16",
+  "severity": "TWEAK",
+  "criterion": "A2 (B1–B2 English)",
+  "pages": [
+   "T003",
+   "T012",
+   "T029",
+   "T041",
+   "T052",
+   "T058",
+   "T069",
+   "T073",
+   "T074",
+   "T077",
+   "T083"
+  ],
+  "page_count": 11,
+  "key": "STAR tianxi · arriving.decade.now",
+  "quote": "glad tidings",
+  "problem": "\"Glad tidings\" is archaic, above B2.",
+  "fix": "This decade gives your days a festive edge, and friends carry their good news to you before anyone else. What you lose in quiet weeks you gain in a circle that knows how to celebrate.",
+  "auditors": [
+   "SA",
+   "SB"
+  ],
+  "raw_ids": [
+   "SA-053",
+   "SB-033"
+  ],
+  "for": "content",
+  "fix_text": "This decade gives your days a festive edge, and friends carry their good news to you before anyone else. What you lose in quiet weeks you gain in a circle that knows how to celebrate."
+ },
+ {
+  "id": "T17",
+  "severity": "TWEAK",
+  "criterion": "A2 (idiom)",
+  "pages": [
+   "T011",
+   "T017",
+   "T018",
+   "T042",
+   "T072",
+   "T088",
+   "T096"
+  ],
+  "page_count": 7,
+  "key": "STAR tianxi · reading.month.lived",
+  "quote": "the following party",
+  "problem": "\"The following party\" is not the idiom.",
+  "fix": "Through your twenties you were the one who turned a good result into a night out. Some of that energy went into planning the next party instead of the work behind it. You still sense when a moment deserves marking, and you mark it.",
+  "auditors": [
+   "SB",
+   "SD"
+  ],
+  "raw_ids": [
+   "SB-043",
+   "SD-046"
+  ],
+  "for": "content",
+  "fix_text": "Through your twenties you were the one who turned a good result into a night out. Some of that energy went into planning the next party instead of the work behind it. You still sense when a moment deserves marking, and you mark it."
+ },
+ {
+  "id": "T18",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T024"
+  ],
+  "page_count": 1,
+  "key": "STAR jiesha · reading.day.now",
+  "quote": "you act on",
+  "problem": "\"Since\" takes the present perfect, and \"you both can\" is the wrong order and a \"you can\".",
+  "fix": "Since your mid-thirties you have acted on a good chance for the household the day it turns up. A partner who needs longer to decide feels left behind by your pace. You do your best at home when you make those fast calls together, at a speed that suits you both.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-041"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have acted on a good chance for the household the day it turns up. A partner who needs longer to decide feels left behind by your pace. You do your best at home when you make those fast calls together, at a speed that suits you both."
+ },
+ {
+  "id": "T19",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T004",
+   "T015",
+   "T109"
+  ],
+  "page_count": 3,
+  "key": "STAR yuede · reading.day.now",
+  "quote": "you mend",
+  "problem": "\"Since\" with a starting point takes the present perfect.",
+  "fix": "Since your mid-thirties you have mended what goes wrong at home without being asked, and the kindness you give there comes back. The cost is that you carry a partner's repairs along with your own. You want a home made whole, and you are making one.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-034"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have mended what goes wrong at home without being asked, and the kindness you give there comes back. The cost is that you carry a partner's repairs along with your own. You want a home made whole, and you are making one."
+ },
+ {
+  "id": "T20",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T004"
+  ],
+  "page_count": 1,
+  "key": "STAR wangshen · reading.day.now",
+  "quote": "you think through",
+  "problem": "\"Since\" with a starting point takes the present perfect.",
+  "fix": "Since your mid-thirties you have thought through far more at home than you put into words. A partner hears about your plans late and takes the silence as being shut out. You want the safety of not being fully seen, and home feels steadier once you let one person see your whole plan.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-035"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have thought through far more at home than you put into words. A partner hears about your plans late and takes the silence as being shut out. You want the safety of not being fully seen, and home feels steadier once you let one person see your whole plan."
+ },
+ {
+  "id": "T21",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T015",
+   "T025"
+  ],
+  "page_count": 2,
+  "key": "STAR kuigang · reading.day.now",
+  "quote": "you make",
+  "problem": "\"Since\" with a starting point takes the present perfect.",
+  "fix": "Since your mid-thirties you have made the household's decisions quickly and completely, with no half measures. A partner gives up the argument before it starts, and you lose their view because of it. You want to decide and be right, and the people at home bring you the hardest choices.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-037"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have made the household's decisions quickly and completely, with no half measures. A partner gives up the argument before it starts, and you lose their view because of it. You want to decide and be right, and the people at home bring you the hardest choices."
+ },
+ {
+  "id": "T22",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T019",
+   "T058"
+  ],
+  "page_count": 2,
+  "key": "STAR yangren · reading.day.now",
+  "quote": "you guard",
+  "problem": "\"Since\" with a starting point takes the present perfect.",
+  "fix": "Since your mid-thirties you have guarded the people under your roof with a stubborn, fierce will. You hold your ground in every disagreement at home, and a partner feels the push as distance. You are at your best here when the stand you take protects a person and not a point.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-039"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have guarded the people under your roof with a stubborn, fierce will. You hold your ground in every disagreement at home, and a partner feels the push as distance. You are at your best here when the stand you take protects a person and not a point."
+ },
+ {
+  "id": "T23",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense: \"since\" takes the present perfect)",
+  "pages": [
+   "T020",
+   "T030"
+  ],
+  "page_count": 2,
+  "key": "STAR jiangxing · reading.day.now",
+  "quote": "you set",
+  "problem": "\"Since\" with a starting point takes the present perfect.",
+  "fix": "Since your mid-thirties you have set the direction at home, and a partner goes along with your plans more than they question them. Keeping everyone together uses up much of your strength. You lead home life best when you hand some of the weight back to a partner.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-040"
+  ],
+  "for": "content",
+  "fix_text": "Since your mid-thirties you have set the direction at home, and a partner goes along with your plans more than they question them. Keeping everyone together uses up much of your strength. You lead home life best when you hand some of the weight back to a partner."
+ },
+ {
+  "id": "T24",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T114"
+  ],
+  "page_count": 1,
+  "key": "STAR huagai · reading.month.coming",
+  "quote": "making, often further",
+  "problem": "\"often\" is a banned hedge.",
+  "fix": "In your working years you go deep into study or making, further than the people around you can follow. The cost is that fewer friends understand what you are working on. You find in those years that you like the quiet better than the crowd.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-043"
+  ],
+  "for": "content",
+  "fix_text": "In your working years you go deep into study or making, further than the people around you can follow. The cost is that fewer friends understand what you are working on. You find in those years that you like the quiet better than the crowd."
+ },
+ {
+  "id": "T25",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T113"
+  ],
+  "page_count": 1,
+  "key": "STAR tianyi · reading.month.coming",
+  "quote": "study, often before",
+  "problem": "\"often\" is a banned hedge.",
+  "fix": "Through your twenties and early thirties you get backing from senior people at work and in study, before you have shown them much. A manager or tutor is ready to speak for you, and that ease tempts you to put in less. You grow fastest in these years when each favour rests on work you did yourself.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-042"
+  ],
+  "for": "content",
+  "fix_text": "Through your twenties and early thirties you get backing from senior people at work and in study, before you have shown them much. A manager or tutor is ready to speak for you, and that ease tempts you to put in less. You grow fastest in these years when each favour rests on work you did yourself."
+ },
+ {
+  "id": "T26",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T114",
+   "T119"
+  ],
+  "page_count": 2,
+  "key": "STAR tianyi · reading.year.now",
+  "quote": ", at times before you even ask",
+  "problem": "\"At times\" is a hedge.",
+  "fix": "Right now you have someone at home or at school who stands up for you, before you even ask. You get a head start from it, and you find it easy to let that help do the work. You do best when your own effort sits next to the help you are given.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-044"
+  ],
+  "for": "content",
+  "fix_text": "Right now you have someone at home or at school who stands up for you, before you even ask. You get a head start from it, and you find it easy to let that help do the work. You do best when your own effort sits next to the help you are given."
+ },
+ {
+  "id": "T27",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T999"
+  ],
+  "page_count": 1,
+  "key": "STAR tianyi · reading.hour.lived",
+  "quote": "and at times you leaned",
+  "problem": "\"At times\" is a hedge.",
+  "fix": "From your late forties you were backed by people of standing when little else went your way. Their help kept your later work moving, and you leaned on it harder than on your own plans. You passed that same open door on to the people after you.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-045"
+  ],
+  "for": "content",
+  "fix_text": "From your late forties you were backed by people of standing when little else went your way. Their help kept your later work moving, and you leaned on it harder than on your own plans. You passed that same open door on to the people after you."
+ },
+ {
+  "id": "T28",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T005",
+   "T036",
+   "T047",
+   "T083"
+  ],
+  "page_count": 4,
+  "key": "STAR guasu · reading.day.lived",
+  "quote": "too still at times",
+  "problem": "\"At times\" is a hedge.",
+  "fix": "From your mid-thirties into your forties you kept long spells at home to yourself, and you chose each one. Some invitations lapsed, and a partner found the house too still. You still carry a calm that does not need a crowd around you.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-048"
+  ],
+  "for": "content",
+  "fix_text": "From your mid-thirties into your forties you kept long spells at home to yourself, and you chose each one. Some invitations lapsed, and a partner found the house too still. You still carry a calm that does not need a crowd around you."
+ },
+ {
+  "id": "T29",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T003",
+   "T063",
+   "T071",
+   "T090",
+   "T100"
+  ],
+  "page_count": 5,
+  "key": "STAR wenchang · reading.day.coming",
+  "quote": "and at times less",
+  "problem": "\"At times\" is a hedge.",
+  "fix": "From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and less of your attention than the page gets. You understand your home best when you talk it through instead of reading about it.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-046"
+  ],
+  "for": "content",
+  "fix_text": "From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and less of your attention than the page gets. You understand your home best when you talk it through instead of reading about it."
+ },
+ {
+  "id": "T30",
+  "severity": "TWEAK",
+  "criterion": "Voice (no hedge)",
+  "pages": [
+   "T005",
+   "T024",
+   "T038",
+   "T083"
+  ],
+  "page_count": 4,
+  "key": "STAR wenchang · reading.month.lived",
+  "quote": "from people at times",
+  "problem": "\"At times\" is a hedge.",
+  "fix": "Through your twenties you were the one who read the brief properly and wrote it up well. Study came easily and became a place to hide from people. You still trust words to get you through a hard problem, and they do.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-047"
+  ],
+  "for": "content",
+  "fix_text": "Through your twenties you were the one who read the brief properly and wrote it up well. Study came easily and became a place to hide from people. You still trust words to get you through a hard problem, and they do."
+ },
+ {
+  "id": "T31",
+  "severity": "TWEAK",
+  "criterion": "A1 (gate ages)",
+  "pages": [
+   "T012",
+   "T018",
+   "T039",
+   "T064",
+   "T108"
+  ],
+  "page_count": 5,
+  "key": "STAR tiande · reading.day.lived",
+  "quote": "mid-thirties and early forties",
+  "problem": "The Day Gate runs to 47.",
+  "fix": "Across your mid-thirties and forties you weathered the hard seasons at home better than you had reason to. Quarrels with a partner passed quickly, and some of them you never looked at closely. You still carry the calm of knowing your home held through it.",
+  "auditors": [
+   "cross"
+  ],
+  "raw_ids": [
+   "X-035"
+  ],
+  "for": "content",
+  "fix_text": "Across your mid-thirties and forties you weathered the hard seasons at home better than you had reason to. Quarrels with a partner passed quickly, and some of them you never looked at closely. You still carry the calm of knowing your home held through it."
+ },
+ {
+  "id": "T32",
+  "severity": "TWEAK",
+  "criterion": "A1 (gate ages)",
+  "pages": [
+   "T018",
+   "T091"
+  ],
+  "page_count": 2,
+  "key": "STAR yangren · reading.hour.now",
+  "quote": "Now that you are past your late forties, you hold",
+  "problem": "The Hour Gate opens at 48, so a reader of 48 is in her late forties, not past them.",
+  "fix": "From your late forties on, you hold to what you have built with a hard, protective edge. The people after you lean on that strength, and they also bump against it when they want to change things. You choose your stands with more care now, and the ones you take carry real weight.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-056"
+  ],
+  "for": "content",
+  "fix_text": "From your late forties on, you hold to what you have built with a hard, protective edge. The people after you lean on that strength, and they also bump against it when they want to change things. You choose your stands with more care now, and the ones you take carry real weight."
+ },
+ {
+  "id": "T33",
+  "severity": "TWEAK",
+  "criterion": "A1 (tense slip)",
+  "pages": [
+   "T114"
+  ],
+  "page_count": 1,
+  "key": "STAR tiande · reading.year.now",
+  "quote": "or in your first home",
+  "problem": "A child who lives there now does not have a \"first home\" yet; the other now units say \"at home\".",
+  "fix": "Right now hard days at school or at home pass you more gently than they pass others. Because they go so easily, you hardly stop to think about them. You come through rough weeks less shaken than you fear.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-048"
+  ],
+  "for": "content",
+  "fix_text": "Right now hard days at school or at home pass you more gently than they pass others. Because they go so easily, you hardly stop to think about them. You come through rough weeks less shaken than you fear."
+ },
+ {
+  "id": "T34",
+  "severity": "TWEAK",
+  "criterion": "A1 (tense slip)",
+  "pages": [
+   "T115",
+   "T119"
+  ],
+  "page_count": 2,
+  "key": "STAR kongwang · reading.year.now",
+  "quote": "In your first home and at school",
+  "problem": "The same slip: \"your first home\" said to a child who lives in it.",
+  "fix": "At home and at school you try for things that come later than you want. Hard days at school weigh less on you as well. You stand surest on the things you already know how to do.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-049"
+  ],
+  "for": "content",
+  "fix_text": "At home and at school you try for things that come later than you want. Hard days at school weigh less on you as well. You stand surest on the things you already know how to do."
+ },
+ {
+  "id": "T35",
+  "severity": "TWEAK",
+  "criterion": "A1 (tense slip)",
+  "pages": [
+   "T117"
+  ],
+  "page_count": 1,
+  "key": "STAR yima · reading.year.now",
+  "quote": "the first home or the school around you shifts",
+  "problem": "The same slip: \"the first home\" said to a child who lives in it.",
+  "fix": "As a child you carry a restless streak, and your home or your school shifts more than other children's do. Settling in takes you less time than it takes most. You are quick to find your footing wherever you land.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-050"
+  ],
+  "for": "content",
+  "fix_text": "As a child you carry a restless streak, and your home or your school shifts more than other children's do. Settling in takes you less time than it takes most. You are quick to find your footing wherever you land."
+ },
+ {
+  "id": "T36",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense)",
+  "pages": [
+   "T001",
+   "T005",
+   "T011",
+   "T012",
+   "T031",
+   "T032",
+   "T036",
+   "T046",
+   "T060",
+   "T061",
+   "T064",
+   "T067",
+   "… 16 pages in all"
+  ],
+  "page_count": 16,
+  "key": "STAR taohua · arriving.decade.now",
+  "quote": "than you wanted",
+  "problem": "Past tense inside a present-tense unit.",
+  "fix": "This decade makes you easy to like, and invitations and interest gather around you. More eyes turn your way than you want, and you learn which of them to answer.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-052"
+  ],
+  "for": "content",
+  "fix_text": "This decade makes you easy to like, and invitations and interest gather around you. More eyes turn your way than you want, and you learn which of them to answer."
+ },
+ {
+  "id": "T37",
+  "severity": "TWEAK",
+  "criterion": "A2 (word clash)",
+  "pages": [
+   "T999"
+  ],
+  "page_count": 1,
+  "key": "STAR hongluan · reading.hour.lived",
+  "quote": "affection came from people",
+  "problem": "\"Came … coming\" in six words.",
+  "fix": "From your late forties you stayed open to romance, and affection arrived from people you did not see coming. You kept some of what you felt private, and the people after you saw only part of it. You still have a warmth that makes people want to sit near you.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-051"
+  ],
+  "for": "content",
+  "fix_text": "From your late forties you stayed open to romance, and affection arrived from people you did not see coming. You kept some of what you felt private, and the people after you saw only part of it. You still have a warmth that makes people want to sit near you."
+ },
+ {
+  "id": "T38",
+  "severity": "TWEAK",
+  "criterion": "R15 (a character's word)",
+  "pages": [
+   "T006",
+   "T039",
+   "T046",
+   "T049"
+  ],
+  "page_count": 4,
+  "key": "STAR tianxi · reading.day.lived",
+  "quote": "hosted",
+  "problem": "\"Host\" is the Artisan's word; the guest was renamed the Joyful Herald to avoid it (rulings v5).",
+  "fix": "From your mid-thirties you made your house the place where people gathered, and you held more celebrations than most. A partner wanted some of the quiet evenings that the visitors crowded out. You learned in those years how to make people feel welcome at your door.",
+  "auditors": [
+   "SB"
+  ],
+  "raw_ids": [
+   "SB-042"
+  ],
+  "for": "content",
+  "fix_text": "From your mid-thirties you made your house the place where people gathered, and you held more celebrations than most. A partner wanted some of the quiet evenings that the visitors crowded out. You learned in those years how to make people feel welcome at your door."
+ },
+ {
+  "id": "T39",
+  "severity": "TWEAK",
+  "criterion": "Voice (the reader is the subject of the last sentence)",
+  "pages": [
+   "T007",
+   "T010",
+   "T020",
+   "T021",
+   "T029",
+   "T033",
+   "T042",
+   "T052",
+   "T057",
+   "T106",
+   "T107",
+   "T115"
+  ],
+  "page_count": 12,
+  "key": "STAR jiesha · arriving.decade.now",
+  "quote": "Your own work is left open for anyone to claim",
+  "problem": "The last sentence is a passive whose subject is \"Your own work\", not the reader.",
+  "fix": "This decade you spot a chance quickly and take it while others are still weighing it up. You leave your own work open for anyone to claim, because what you want most is the next chance before it shuts.",
+  "auditors": [
+   "SB"
+  ],
+  "raw_ids": [
+   "SB-031"
+  ],
+  "for": "content",
+  "fix_text": "This decade you spot a chance quickly and take it while others are still weighing it up. You leave your own work open for anyone to claim, because what you want most is the next chance before it shuts."
+ },
+ {
+  "id": "T40",
+  "severity": "TWEAK",
+  "criterion": "A2 (a pronoun with no clear referent)",
+  "pages": [
+   "T002",
+   "T013",
+   "T014",
+   "T017",
+   "T021",
+   "T027",
+   "T029",
+   "T032",
+   "T035",
+   "T037",
+   "T039",
+   "T040",
+   "… 27 pages in all"
+  ],
+  "page_count": 27,
+  "key": "STAR kongwang · arriving.year",
+  "quote": "The hard parts of it thin",
+  "problem": "\"It\" has nothing to point to but \"things\".",
+  "fix": "That year you chase things that arrive later or lighter than you planned. The hard parts of the year thin out the same way, and you hold best to what is already done.",
+  "auditors": [
+   "SB"
+  ],
+  "raw_ids": [
+   "SB-035"
+  ],
+  "for": "content",
+  "fix_text": "That year you chase things that arrive later or lighter than you planned. The hard parts of the year thin out the same way, and you hold best to what is already done."
+ },
+ {
+  "id": "T41",
+  "severity": "TWEAK",
+  "criterion": "A2 (idiom)",
+  "pages": [
+   "T001",
+   "T002",
+   "T021",
+   "T024",
+   "T029",
+   "T030",
+   "T033",
+   "T043",
+   "T053",
+   "T056",
+   "T057",
+   "T062",
+   "… 22 pages in all"
+  ],
+  "page_count": 22,
+  "key": "STAR wangshen · line.arriving",
+  "quote": "behind your face",
+  "problem": "\"Behind your face\" is not an idiom; the guest's own lived reading has \"behind a calm face\". (The chip line also falls under STAR-A8.)",
+  "fix": "This decade sharpens the strategy you keep behind a calm face.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-053"
+  ],
+  "for": "content",
+  "fix_text": "This decade sharpens the strategy you keep behind a calm face."
+ },
+ {
+  "id": "T42",
+  "severity": "TWEAK",
+  "criterion": "A2 (word clash)",
+  "pages": [
+   "T001",
+   "T003",
+   "T004",
+   "T006",
+   "T007",
+   "T008",
+   "T011",
+   "T012",
+   "T013",
+   "T015",
+   "T018",
+   "T022",
+   "… 52 pages in all"
+  ],
+  "page_count": 52,
+  "key": "STAR yuede · line",
+  "quote": "You turn a bad turn into something useful, quietly.",
+  "problem": "\"Turn a bad turn\": the verb and the noun clash.",
+  "fix": "You make something useful out of a bad turn, quietly.",
+  "auditors": [
+   "SD"
+  ],
+  "raw_ids": [
+   "SD-038"
+  ],
+  "for": "content",
+  "fix_text": "You make something useful out of a bad turn, quietly."
+ },
+ {
+  "id": "T43",
+  "severity": "TWEAK",
+  "criterion": "A1 (tense in a tense-free chip)",
+  "pages": [
+   "T001",
+   "T004",
+   "T007",
+   "T008",
+   "T010",
+   "T018",
+   "T020",
+   "T022",
+   "T023",
+   "T025",
+   "T026",
+   "T028",
+   "… 54 pages in all"
+  ],
+  "page_count": 54,
+  "key": "STAR kongwang · line",
+  "quote": "than you hoped",
+  "problem": "A past tense in the tense-free chip line, which also sits over a gate still ahead.",
+  "fix": "What you push for here arrives late, or lighter than you hope.",
+  "auditors": [
+   "SA"
+  ],
+  "raw_ids": [
+   "SA-059"
+  ],
+  "for": "content",
+  "fix_text": "What you push for here arrives late, or lighter than you hope."
+ }
+]

@@ -1,0 +1,114 @@
+[
+ {
+  "ids": [
+   "G2-044"
+  ],
+  "key": "ENERGY order · chapter_domain.Wealth.grow",
+  "why": "the replacement reads \"build on sums you count on\", with \"on\" twice in five words",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "XR-026"
+  ],
+  "key": "TEMPLATED tpl_chapters · ground.matches.grow.lived",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"the whole of the metal\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G1-007"
+  ],
+  "key": "ENERGY body · year.core_under",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"your chart is glad of\")",
+  "to": "MINOR, inside its MAJOR row"
+ },
+ {
+  "ids": [
+   "G1-008"
+  ],
+  "key": "ENERGY expression · chapter.year.grow.lived",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"energy of expression as an\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G1-009"
+  ],
+  "key": "ENERGY expression · chapter.year.release.now",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"since your first years you\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G1-011"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.year.clash.year.late",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (a landing says \"this year\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G1-014"
+  ],
+  "key": "ENERGY body · chapter.month.release.lived",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"energy in a chart already\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G1-016"
+  ],
+  "key": "TEMPLATED tpl_chapters · ground.presses.release.lived",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"some of its force holding\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G1-017"
+  ],
+  "key": "ENERGY mind · year.heavy.b",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"a second year running you\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G2-048"
+  ],
+  "key": "ENERGY order · year.heavy",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (43 words (20-42))",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G2-049"
+  ],
+  "key": "ENERGY body · chapter.month.release.now",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (1 of 1 units use \", and you\" (cap 0, M2): close more of them on a sentence that opens with \"You\" or another shape)",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G4-031"
+  ],
+  "key": "ENERGY order · year.heavy",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (43 words (20-42))",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G4-032"
+  ],
+  "key": "ENERGY mind · year.heavy.b",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"a second year running you\")",
+  "to": "MINOR"
+ },
+ {
+  "ids": [
+   "G4-041"
+  ],
+  "key": "ENERGY expression · chapter.month.grow.coming",
+  "why": "filed as a TWEAK, downgraded: the replacement fails the gate (shared run \"your chart is ready for\")",
+  "to": "MINOR"
+ }
+]

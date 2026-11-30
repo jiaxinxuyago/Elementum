@@ -855,7 +855,7 @@
   "key": "ENERGY action · decade.release.now` (L086); `ENERGY order · decade.grow.now` (L098); `ENERGY action · chapter_domain.Career.release` and `chapter_domain.Wealth.release` (L090); `ENERGY order · chapter_domain.Career.grow` and `chapter_domain.Family.grow` (L094); `ENERGY expression · chapter_domain.Career.release` (L098); `ENERGY action · favours.decade.Wealth.release` and `favours.decade.Career.release` (L086); `ENERGY order · favours.decade.Growth.grow` (L098); `TEMPLATED tpl_almanac · land.year.bind.day` (L086, L090), `land.year.punish.month` (L086), `land.year.harm.month` (L098), `land.year.clash.month` and `land.year.bind.month` (L094)",
   "quote": "\"with money to manage and a household that leans on it\" · \"keep a clear count of what your life costs to run\" · \"In Career, you earn more this chapter from one role done well\" · \"once every bill has a name and a date\" · \"what you decide becomes the way the household runs\" · \"Clearing a debt over signing for a new one\" · \"A title to earn over a path of your own\" · \"You draw a partner or the household closer this year\" · \"You find something at work souring quietly this year, a colleague or an arrangement\" · \"You tie yourself to a workplace or a team this year, by contract or by loyalty\"",
   "problem": "A reader of 11 to 15 gets a good child chapter line and then adult text in every other part: the current decade, the domain lines, the favours chips and the Month- and Day-Gate landings (三命通会 \"论小儿\": a child is read through the first home and schooling, not through career, wealth or marriage).",
-  "fix": "Rule: extend M9 to every part a reader under 16 sees. (a) Write ten child `decade.<dir>.now` units and serve them while the reader is under 16. (b) For `chapter.year.*.now`, draw WHERE IT LANDS only from Family, Social, Growth, Mind and Health, and write those lines so a child can read them (no household decisions). (c) Favours skip Career, Wealth and Love under 16. (d) Add an under-16 variant of the Month- and Day-Gate landings (school and the home the reader grows up in), as `.late` does from 55. Evidence: 4 of 4 under-16 pages, 17 unit placements."
+  "fix": "Rule: extend M9 to every part a reader under 16 sees. (a) Write ten child `decade.<dir>.now` units and serve them while the reader is under 16. (b) For `chapter.year.*.now`, draw WHERE IT LANDS only from Family, Social, Growth, Mind and Health, and write those lines so a child can read them (no household decisions). (c) Favours skip Career, Wealth and Love under 16. (d) Add an under-16 variant of the Month- and Day-Gate landings (school and the home the reader grows up in), as `.late` does from 55. Evidence: 4 of 4 under-16 pages, 16 unit placements."
  },
  {
   "source": "group-G2",
@@ -917,7 +917,7 @@
   "id": "G2-007",
   "severity": "MAJOR",
   "criterion": "A1 tense · C opener",
-  "pages": "all 28 pages; worst L030 (6 of 9 decade cards), L010 (5 of 8), L094 (6 of 8)",
+  "pages": "the 24 pages with a coming decade (all but L050, L102, L106, L110); worst L030 (6 of 8 decade cards), L010 (5 of 8), L094 (5 of 7)",
   "key": "every `decade.<dir>.coming.a`, `.coming.b`, `.late.coming.a` and `.late.coming.b` unit that opens on \"This decade\" or \"In this decade\", for example `ENERGY order · decade.release.coming.a`, `ENERGY action · decade.grow.coming.a`, `ENERGY body · decade.release.late.coming.a",
   "quote": "\"This decade you face Fire as deadlines that stack up\" (ages 39 to 48, reader 35) · \"This decade you meet Metal as steady returns\" · \"This decade Wood gives you the urge to carry every load\" (ages 56 to 65, reader 26)",
   "problem": "A decade that starts ten to sixty years from now is written with \"This decade\" in the present tense, the same frame as the reader's current decade (\"This decade you live with…\"), so the words do not tell the reader which decade is theirs, and one opener heads up to six cards on a page.",
@@ -1159,7 +1159,7 @@
   "id": "G2-029",
   "severity": "MINOR",
   "criterion": "D1 · C",
-  "pages": "L014, L038, L094",
+  "pages": "L014, L038",
   "key": "ENERGY mind · chapter_domain.Career.release",
   "quote": "\"by starting before you feel ready\"",
   "problem": "The domain line repeats the chapter line above it (\"act before you feel ready\") almost word for word.",
