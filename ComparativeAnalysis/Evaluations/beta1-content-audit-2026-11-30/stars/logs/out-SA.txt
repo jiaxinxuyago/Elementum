@@ -1,1 +1,20 @@
 Ignoring 74 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/user/Elementum"].hasTrustDialogAccepted: true in /root/.claude.json.
+Report written. One known slip remains in it that I could not correct (in-place edits to the file were refused): the T018 verdict line in the scores table says three readings use "these later years" and one says "past your late forties"; the right count is two and one, as finding SA-003 states.
+
+**Counts by severity:** 7 MAJOR · 26 MINOR · 27 TWEAK (60 findings)
+
+**Mean B score:** 3.50 (15 pages at 4, 15 at 3)
+
+**Report:** `/home/user/Elementum/ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/audit/group-SA.md`
+
+The seven MAJOR findings:
+- **SA-001:** 53 of 54 Day Gate readings state a partner as fact.
+- **SA-002:** 16 units state biography the chart cannot know (house moves, childhood jobs, a named backer).
+- **SA-003:** 16 of 18 Hour Gate "now" readings open on "later years", which is false at 48.
+- **SA-004:** one stock time phrase per gate and tense, including "working years" shown to 19-year-olds.
+- **SA-005:** every decade chip line says "This decade", even under a next-decade label.
+- **SA-006:** the Red Matchmaker reads as the Blossom Charmer.
+- **SA-007:** 11 decade and year units forecast events.
+
+T999 is not in this group, so the Hour Gate "lived" units were not read.
+exit 0

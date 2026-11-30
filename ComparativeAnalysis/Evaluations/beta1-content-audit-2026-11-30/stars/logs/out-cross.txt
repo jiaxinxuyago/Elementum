@@ -1,1 +1,25 @@
 Ignoring 74 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/user/Elementum"].hasTrustDialogAccepted: true in /root/.claude.json.
+The report is written, but three counts in it are slightly wrong: my follow-up edits to the file were refused by the permission prompt, so the corrections below are not yet in it.
+
+**Counts by severity:** 7 MAJOR, 22 MINOR, 10 TWEAK (39 findings, X-001 to X-039).
+
+**Corrections still to apply to the report:**
+- **Section 3, P5:** "steady / steadier" appears in 14 units across seven guests, not 16 across eight.
+- **Guest table, X-006 and P2:** the Masked Actor's repeated close is in 11 of its 14 readings and arriving units, not 12 of 16.
+- **Section 3, P6:** "five units state moves" should read "at least five", and the Noble Helper's "seven units" should read "several"; I did not count either exactly.
+
+**What the cross-read found:**
+- **Guests:** thirteen of the nineteen hold as one force everywhere. The Red Matchmaker does not: seven of its fourteen units carry the Blossom Charmer's cost and close. The Swift Hunter's three Day Gate readings are the Thunder Champion.
+- **Gate phrases:** one phrase opens 18 of 18 readings in several gate-and-tense cells, and three phrases misstate the span. "Through your twenties" stands for 16 to 34, "In your later years" is said to a reader of 48, and "working years" does not bound the Month Gate.
+- **Partner as fact:** 53 of 54 Day Gate readings name a partner, most of them as a fact about the reader.
+- **Empty Seat note:** it prints up to eight times on one page (T001), often under a reading that states the gift at full strength.
+- **Pages:** different Day Masters do not read as different people for that reason; pages differ only by which guests are present. Same-age readers share whole readings, and the year list at the bottom is drawn from the same few units on most pages.
+
+**Limits:**
+- **Counts:** they come from pattern searches and reading, because I could not run scripts here.
+- **Replacement texts:** none has been run through `gate.mjs`; run it before adopting any.
+- **Page coverage:** I read fifteen whole pages across nine Day Masters; no 癸 page was read whole.
+- **Mean B score:** not given, because this cross-read does not score pages.
+
+Report: `/home/user/Elementum/ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/audit/cross.md`
+exit 0

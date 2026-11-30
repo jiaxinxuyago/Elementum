@@ -1,1 +1,28 @@
 Ignoring 74 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/user/Elementum"].hasTrustDialogAccepted: true in /root/.claude.json.
+The report is written, but five small corrections I found on a self-check are not in it: the edit tool was refused permission on the file after the first write.
+
+**Counts by severity:** 5 MAJOR · 24 MINOR · 14 TWEAK (43 findings, SB-001 to SB-043).
+
+**Mean B:** 3.87 (26 pages at 4, 4 pages at 3: T032, T049, T054, T057).
+
+**Report:** `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/audit/group-SB.md`
+
+The five MAJORs:
+- **SB-001:** one stock time phrase per gate and tense, so every reading in a gate opens the same and most lived readings close "You still …".
+- **SB-002:** the Empty Seat help note is present tense for every reading and contradicts lived and now readings that say the gift came early.
+- **SB-003:** the Red Matchmaker carries the Blossom Charmer's cost and close in 8 of its 11 units; 12 pages hold both guests.
+- **SB-004:** arriving units forecast events, with a third party or the world as the actor.
+- **SB-005:** the same year unit or chip prints twice on one page (14 of 30 pages); this one is for the engine.
+
+Corrections still to apply to the report:
+- **Means line, section 1:** A5 should read 3.8, not 3.9.
+- **SB-021:** "the frame returns on T051 and T055" overstates it; only the Empty Seat unit carries that close on those pages, once each.
+- **Section 3, pattern 2:** "on 9 of them" should read "at least five (T033, T038, T051, T052, T056)".
+- **Section 3, pattern 3:** "About 10 of the 54 arriving units" should read "nine arriving units (listed in SB-004)"; the 54 was not counted.
+- **Section 3, pattern 3:** the Swift Hunter year unit is shown to readers of 75 (T054) and 66 (T056), not "75 and 77".
+
+Limits on the work:
+- I could not run `gate.mjs`, so the proposed rewrites were checked by hand against the budgets and laws and still need the gate.
+- Page lists for about half the findings come from a line-number search of the group file; the rest are from my reading notes, because shell scripting was blocked.
+- I read nothing else under `audit/`, edited no other file and ran no git.
+exit 0

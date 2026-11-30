@@ -1,1 +1,22 @@
 Ignoring 74 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/user/Elementum"].hasTrustDialogAccepted: true in /root/.claude.json.
+The report is written; all 30 pages are scored and T999 was read raw.
+
+- **Counts by severity:** 7 MAJOR · 30 MINOR · 16 TWEAK (53 findings, SD-001 to SD-053)
+- **Mean B score:** 3.40 (12 pages at 4, 18 at 3, none at 5)
+- **Report:** `/home/user/Elementum/ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/audit/group-SD.md`
+
+The seven MAJORs:
+1. **SD-001:** year and decade units ignore the reader's age. All 8 under-sixteen pages show a romance or unwanted-notice line for ages 8 to 15, and readers of 79 to 82 get pay, exams and "someone senior".
+2. **SD-002:** the Empty Seat note contradicts the reading above it ("late" under "early" or "before") and repeats up to six times on a page.
+3. **SD-003:** the Red Matchmaker reads as the Blossom Charmer; both appear together on 14 pages.
+4. **SD-004:** "In your later years" opens 10 of 11 Hour Gate "now" readings, including for readers of 48 and 54.
+5. **SD-005:** each tense has one stock opener and close ("That year" opens up to 10 units on a page, "You still" closes up to 6).
+6. **SD-006:** six year units and one decade chip line forecast an outside event rather than a capacity.
+7. **SD-007:** all 14 Month Gate lived readings call the 16-to-34 span "your twenties".
+
+Two things to know about the report:
+- I could not run scripts in this session, so word counts in the proposed texts were counted by hand. The handoff gate should re-check each one before it lands.
+- The classical citations name the source chapter only (for example 三命通会, 论空亡); none quotes the classical text.
+
+I wrote only the report file, read nothing else under `audit/`, and did not run git.
+exit 0

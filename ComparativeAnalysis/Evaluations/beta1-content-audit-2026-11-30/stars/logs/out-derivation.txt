@@ -1,1 +1,23 @@
 Ignoring 74 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/user/Elementum"].hasTrustDialogAccepted: true in /root/.claude.json.
+**5 differences**, none in a lookup table. All 19 stars match the classical table in every cell (204 cells, 0 differ). The engine's natal stars equal an independent derivation from the tables in all 32 charts and in a 3,000-birth sweep, and my hand derivation agrees in 25 of 25 charts.
+
+The three that matter most:
+
+1. **E-02 · Hour unknown: guests vanish from the decade and year lists.** `arrivingStars` counts stars on the unread hour pillar as natal, so a guest that sits only there gets no card and no arriving line. This hit 5 of the 6 hour-unknown charts and 466 of 802 in the sweep. Example: for 1992-05-25 with the hour unknown, 2026 should bring 天乙贵人 and 桃花, and the page shows no guest for 2026. It reads as a bug, not a school choice; Life Chapters and the Almanac call `arrivingStars` the same way.
+2. **E-03 · A guest already in the chart is never listed again.** When a decade or year meets a natal star, the page stays silent, and nothing tells the reader the list holds new guests only. The classics read the decade and year for every star (三命通会 on 驿马: "年月日时发应"). It touches 31 of 32 charts and 2,858 of 3,000.
+3. **E-01 · 空亡 is read from the day pillar only.** The table marks the year pillar as a second common base, and calls year and day voiding each other (互换空亡) the heaviest case (三命通会, 五行精纪). It touches 12 of 32 charts and 1,166 of 3,000, with 互换空亡 in 93.
+
+The other two are smaller:
+- **E-04:** 桃花 sits under "Guests who help" though the table calls it inauspicious, and the title's "a helper is on the way" can rest on 桃花, 华盖 or 驿马 alone.
+- **E-05:** under W13, a base branch still carries its own star when the other base points at it.
+
+Engine observations:
+- **Year pillar before 立春:** correct for all 8 such births, to the hour.
+- **Cards and title:** no guest has two cards, and the title count equals the cards everywhere.
+- **Empty Seat note:** it can print twice on one card. None of the 32 charts has it; the sweep has 107 cards.
+- **立春 question:** restated in the report with the dates a reader is affected. In the app the year rows turn at 立春, so from 1 January to about 3 February the list still starts with last year's number.
+
+One deviation from the QA tool: its file still has today as '2026-11-14'; I used '2026-11-30' as you specified. No engine or content file was touched, and nothing was committed.
+
+Report: `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/derivation/DERIVATION.md` (script `derive.mjs` and full printout `derive-output.txt` are in the same folder).
+exit 0

@@ -1,1 +1,22 @@
 Ignoring 74 permissions.allow entries from .claude/settings.json: this workspace has not been trusted. Run Claude Code interactively here once and accept the trust dialog, or set projects["/home/user/Elementum"].hasTrustDialogAccepted: true in /root/.claude.json.
+**Group SC audit is written, with three small corrections I could not apply.** The report was saved in full, but my follow-up edits to it were refused by the permission system, so these remain in the file:
+
+- **A3 mean:** the means line under the scores table says 3.13; the correct figure from the table is 3.17.
+- **Pattern 6 in part 3:** one clumsy sentence about T080 should read: T080 (80) `[STAR jiesha · arriving.decade.coming]` "Work you start that fast goes out with no name on it", for a decade that covers ages 90 to 99.
+- **SC-012:** "her 48th year" should read "when she is 48".
+
+**Counts by severity:** 34 findings — 5 MAJOR, 17 MINOR, 12 TWEAK.
+
+**Mean B score:** 3.40 (12 pages at 4, 18 pages at 3).
+
+The five MAJORs:
+- **SC-001:** the Empty Seat help note contradicts the reading above it (22 showings on 13 pages).
+- **SC-002:** the Red Matchmaker reads as the Blossom Charmer in five of six units.
+- **SC-003:** nine arriving units for help guests forecast events.
+- **SC-004:** every unit of one kind opens on the same words, and most lived readings close on "You still".
+- **SC-005:** eleven Hour Gate "now" readings say "later years" to readers from 48.
+
+I could not run scripts in this session, so counts and page lists come from reading and text searches of the group file, and the word counts of proposed rewrites were done by hand. The report says this at the top.
+
+**Report:** `/home/user/Elementum/ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/audit/group-SC.md`
+exit 0
