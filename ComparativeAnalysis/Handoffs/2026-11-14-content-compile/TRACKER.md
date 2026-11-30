@@ -133,5 +133,6 @@ The owner's words: "DP-REL1 A, PB-CLOSE A. However, I'd not approve this type of
 - PB-CLOSE A: Pre-Beta is accepted as it stands; the seven sections under 80 are Beta 1's first design work.
 - A new design rule: no painting as a circular snippet; a box thumbnail or a vertical strip. Sent to the design director, who fixes the "How you run" card and any other round crop before merging, and adds the rule to `Ink_Painting_System.md`.
 - A second design rule, same day: "The function page illustration must have imageries related to its day master and the energy. For example, if fire is the order energy of the blade, the image should be illustrated as the blade forged in fire as what we've done for the revelation journey." Sent to the design director (22:29 UTC) to apply with the first correction before the dev merge: the function page uses the stem's own scroll strip, and the five generic function paintings leave the app.
+- **NP-1 A** (owner, 2026-11-30): the current design session finishes the two corrections, merges to dev and closes; the next full design pass runs in the new Beta 1 session. "Keep it on the dev link so that I can use dev link version and the current elementum.life version as a comparison": design changes stay dev only, production keeps its current design until the owner releases.
 - `BETA_1_KICKOFF.md` is filled in.
 
