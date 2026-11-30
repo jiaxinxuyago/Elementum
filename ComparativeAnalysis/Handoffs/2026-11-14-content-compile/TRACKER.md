@@ -144,3 +144,4 @@ The owner spoke to the design director directly ("Proceed to the Beta 1 design p
 - The design director session (session_01KJDZ1kMntpuhi1pR192vYL) has handed over and is closing. Its store-build reminder moved to the coordinator session.
 - Open: Part 1 of the kickoff (the automated content audit) has no session yet. Put to the owner as AUDIT-1.
 
+- **AUDIT-1 A** (owner, 2026-11-30): the coordinator (Day Master session) runs Part 1 of the kickoff, the Beta 1 content audit, in parallel with the design pass. Records: `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/`.
