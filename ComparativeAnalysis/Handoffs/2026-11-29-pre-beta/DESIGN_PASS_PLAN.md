@@ -114,3 +114,39 @@ Tooling note: this container's pre-installed Chromium no longer matches the proj
 - **Not wired: the five Guidance paintings.** Each Guidance screen already has its own header painting (`/art/fhdr-*.png`), and the owner's law forbids changing existing background art. The five are kept as masters (`guide_*.jpg`) for a slot that is bare today, to be chosen in Beta 1.
 - Compatibility paints only the five feeding steps. A pair that controls or matches shows no painting yet (five control paintings and one same-element painting would complete the set).
 
+## 7 · Gate 2 done note (design director, 2026-11-30)
+
+**Release state.** The owner ruled on 2026-11-30: park further design changes on the dev link, and ask before either link changes. Everything up to commit f781ffc is live on both sites. The second half sits on branch `claude/design-pass-gate2` behind `DP2_LIVE = false` (`liveFlags.js`), so after a merge it shows on dev.elementum.life only. Nothing on that branch has been merged or deployed. It waits for the owner's approval.
+
+**Checked.** Three charts (golden 1995-04-29 18:00, B 1990-09-17 05:00, Balanced 1995-05-13 16:00) at 390×844 and 390×667, free tier, plus the golden chart as Advisor: 27 screens each, no page errors, no missing images. Lint 0 errors, engine regression, build, `npm run check`, journey sweep 17/17, route sweep clean.
+
+**Scores (the director's own reading of the captures against the EVAL rubric; bar 80; not an outside audit).**
+
+| Section | Before | Now | Note |
+|---|---|---|---|
+| Onboarding | 42 | 76 | Welcome carousel and line, pillar strip. The seven birth steps are still plain |
+| Revelation | 82 | 84 | Unchanged this round |
+| Album (Your reading) | 66 | 81 | Wheel first; whole wheel on a short phone |
+| Day Master page | 80 | 81 | Blade edge repainted |
+| How you run | 68 | 80 | Edge painting on the first card (dev only) |
+| Energy pages and sheet | 58 | 83 | Hero per energy, strip on the sheet, wide function painting (dev only) |
+| Domains | 60 | 80 | Painted tiles and page heads. Wording still moving (Domains session) |
+| Life Chapters | 55 | 81 | Shorter page, a season painting per chapter |
+| Stars | 45 | 78 | One painting per guest family; cards are otherwise text |
+| Blueprint | 30 | 66 free, 70 Advisor | Painting and plain row meanings (dev only). Advisor pages are long text |
+| Almanac | 64 | 79 | Use-it box, year painting. Month page has no painting |
+| Guidance | 50 | 74 | Draw, Manual and Self-Report start states painted (dev only). Consultant and Codex unchanged |
+| Compatibility | 58 | 73 | Painting on feeding pairs only. Result page is the older inline design |
+| Share card | 84 | 84 | Unchanged |
+| Profile, pillar chart | 60 | 70 | Not redesigned |
+
+Nine of fifteen reach 80. Below the bar: onboarding, Stars, Blueprint, Almanac, Guidance, compatibility, profile.
+
+**Decided by the director (inside the design laws, no flow changed).** One `SectionArt` component for every section painting; star paintings on the first card of each family only; compatibility painting only where one sign feeds the other; the Guidance paintings used only in start states that were bare, never over an existing header; the Blueprint head uses the stem's own D1 painting; locked Blueprint rows carry one plain line each (interface text); the dev-only switch `DP2_LIVE`.
+
+**Unpainted slots, with prompts.** Compatibility control pairs (5) and same element (1): T-PAIR, the controlling thing acting on the other (water on a fire, fire softening metal, an axe in wood, roots splitting earth, a dyke holding water; two of the same thing side by side). Almanac month (5, one per element): T-BAND, the element as weather over one day. Onboarding steps (4): T-BAND, a gate for each pillar. Stars per guest (19) if a painting per card is wanted. `guide_consultant` and `guide_codex` are painted and unplaced.
+
+**Build order for what is left.** 1 onboarding steps (illustrate, keep the seven steps). 2 Blueprint Advisor pages (structure diagrams, break up long text). 3 compatibility result rebuilt in the journey's card language, with the six missing paintings. 4 Almanac month and day paintings. 5 Stars card layout. 6 Guidance Consultant and Codex. 7 profile and pillar chart. 8 an outside EVAL audit to replace the director's own scores.
+
+**What Beta 1 inherits.** The switch `DP2_LIVE`; the paintings pipeline (`tools/build-ink-art.mjs`, masters in `Design/Assets`, prompts in `Ink_Painting_Prompts.json`); P6 final captures of Domains and Blueprint, to retake once the Domains wording settles; the seven sections under 80.
+
