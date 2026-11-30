@@ -1,0 +1,3369 @@
+[
+ {
+  "key": "TEMPLATED tpl_ladder · function_short.Mind",
+  "head": "row · Earth, your Mind",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "How you take things in: learning, rest, the support you lean on.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · function_short.Action",
+  "head": "row · Wood, your Action",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "What you go after: work, money, results.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · function_short.Body",
+  "head": "row · Metal, your Body",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "You yourself: your confidence, your limits, how you stand your ground.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · function_short.Expression",
+  "head": "row · Water, your Expression",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "How you put yourself out: speaking, making, showing what you feel.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · condition.Overfueled.heading",
+  "head": "HOW YOU RUN · heading",
+  "pages": [
+   "D001",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021"
+  ],
+  "text": "You run Overfueled: more comes into you than goes out.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · condition.Overfueled.try",
+  "head": "HOW YOU RUN · try",
+  "pages": [
+   "D001",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021"
+  ],
+  "text": "Let one thing out each day: a decision, a sentence, a finished draft.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · mode_plain.Mind",
+  "head": "YOUR MODE",
+  "pages": [
+   "D001",
+   "D009",
+   "D014",
+   "D016",
+   "D020",
+   "D027",
+   "D027",
+   "D028",
+   "D028"
+  ],
+  "text": "Mind mode: you take in and prepare before you act.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · naming_footnote",
+  "head": "DAY MASTER · what a Day Master is",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "Your Day Master is the element of the day you were born, read as your core self. It is not your year animal.",
+  "hits": [
+   "system word in a sentence: \"Day Master\""
+  ]
+ },
+ {
+  "key": "CONDITION overfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D001",
+   "D019"
+  ],
+  "text": "You run Overfueled: your Metal takes in more than it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D001"
+  ],
+  "text": "You score 6 of 7. Your season and your root both feed your Metal, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"6\""
+  ]
+ },
+ {
+  "key": "CONDITION overfueled · reading.helps",
+  "head": "RUN · WHAT HELPS · Channel",
+  "pages": [
+   "D001",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021"
+  ],
+  "text": "Give your extra force a place to go — aim it, don’t store it.",
+  "hits": [
+   "em or en dash: \"—\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Metal.Earth",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D001",
+   "D009",
+   "D010",
+   "D019",
+   "D027",
+   "D028"
+  ],
+  "text": "Earth is the ground: it holds and it absorbs.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · function_plain.Mind",
+  "head": "RUNG 2 · function",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "Mind is how you take things in: learning, thinking, rest, the people you lean on.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D001",
+   "D019"
+  ],
+  "text": "Your Metal core is overfueled, and Earth pours more in. More fuel on a full fire is friction. Ease off Earth.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · function_plain.Action",
+  "head": "RUNG 2 · function",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "Action is what you go after: work, money, results you can point to.",
+  "hits": [
+   "colon: \":\"",
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 金_木 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "text": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it: timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D001",
+   "D019"
+  ],
+  "text": "Your Metal core is overfueled, and shaping Wood spends the extra force. A full core wants work to do, so Wood is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "STEM 庚 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "text": "Metal is your own element: the edge itself.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · function_plain.Body",
+  "head": "RUNG 2 · function",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "Body is you yourself: confidence, limits, standing your ground.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · in_you.Body.abundant",
+  "head": "RUNG 3 · in you",
+  "pages": [
+   "D001",
+   "D008",
+   "D015",
+   "D016",
+   "D020",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D030"
+  ],
+  "text": "You have more than enough. You rely on yourself, sometimes past the point it helps.",
+  "hits": [
+   "hedge: \"sometimes\""
+  ]
+ },
+ {
+  "key": "PAIR 金_金 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "text": "Metal answers metal, the old texts say: strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D001",
+   "D019"
+  ],
+  "text": "This is your core itself, and it runs overfueled: more Metal than your chart can spend. The surplus is the friction. Channel it.",
+  "hits": [
+   "colon: \":\"",
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Metal.Water",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D001",
+   "D009",
+   "D010",
+   "D019",
+   "D027",
+   "D028"
+  ],
+  "text": "Water is flow: the river that carries things out.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · function_plain.Expression",
+  "head": "RUNG 2 · function",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "Expression is how you put yourself out: speaking, making, showing what you feel.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_水 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "text": "Metal feeds water, as the old texts have it: dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D001",
+   "D019"
+  ],
+  "text": "Your Metal core is overfueled, and Water draws that surplus out. A full core wants spending, so Water is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Metal.Fire",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D001",
+   "D009",
+   "D010",
+   "D019",
+   "D027",
+   "D028"
+  ],
+  "text": "Fire is heat and light: the forge that shapes metal.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_火 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "text": "Fire tames metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
+  "hits": [
+   "\"tames\": \"tames\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D001",
+   "D019"
+  ],
+  "text": "Your Metal core is overfueled, and Fire presses against it. Force with nowhere to go wants exactly that shaping, so Fire is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "STEM 乙 · inscription",
+  "head": "WHO · inscription",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "text": "You find a way around what stops other people, and they call it luck.",
+  "hits": [
+   "fate or courtroom word: \"luck\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · condition.Underfueled.heading",
+  "head": "HOW YOU RUN · heading",
+  "pages": [
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012"
+  ],
+  "text": "You run Underfueled: more goes out of you than comes in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · condition.Underfueled.try",
+  "head": "HOW YOU RUN · try",
+  "pages": [
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012"
+  ],
+  "text": "Take one thing in each day: a slow meal, an hour of rest, a word of help.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · mode_plain.Order",
+  "head": "YOUR MODE",
+  "pages": [
+   "D002",
+   "D006",
+   "D008",
+   "D011",
+   "D012",
+   "D029",
+   "D029",
+   "D030",
+   "D030"
+  ],
+  "text": "Order mode: you hold yourself to rules and to the standards others set.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D002"
+  ],
+  "text": "Your chart leans on Order. The Water you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION underfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "text": "You run Underfueled: your Wood spends more than it takes in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.neither",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D002"
+  ],
+  "text": "You score 0 of 7. Neither your season nor your root feeds your Wood, and they are the two heaviest tests. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"0\""
+  ]
+ },
+ {
+  "key": "CONDITION underfueled · reading.helps",
+  "head": "RUN · WHAT HELPS · Refill",
+  "pages": [
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012"
+  ],
+  "text": "Take in what feeds you — intake isn’t a crutch, it’s your engine.",
+  "hits": [
+   "em or en dash: \"—\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Wood.Metal",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D002",
+   "D003",
+   "D004",
+   "D013",
+   "D014",
+   "D022"
+  ],
+  "text": "Metal is the blade: the pruning edge that shapes a tree.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 木_金 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "text": "The hard prevails over the soft, and so metal comes for wood: the shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "text": "Your Wood core is underfueled, and Metal presses on it anyway. Pressure on a low flame is friction. Ease off Metal.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "STEM 乙 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "text": "Wood is your own element: the green that climbs.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 木_木 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "text": "Things gather by kind, the Book of Changes says, and so wood stands with wood: one hedge sharing one root system, every vine raising the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "text": "This is your core itself, and it runs underfueled: your Wood spends more than it takes in. Refilling it is the first work of your chart.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Wood.Earth",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D002",
+   "D003",
+   "D004",
+   "D013",
+   "D014",
+   "D022"
+  ],
+  "text": "Earth is the ground: the soil a tree's roots break open.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 木_土 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "text": "The concentrated prevails over the scattered, and so wood governs earth: the root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden, land worth naming.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "text": "Your Wood core is underfueled, and shaping Earth costs force it barely has. That spending is friction for now. Ease off Earth.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "PAIR 木_土 · function.advise_friction (part)",
+  "head": "ENERGY PAGE · THE REMEDY",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "text": "Wood is the trunk under everything you reach for, the body that stands before it carries. Let it hold what Earth piles up. Your load has grown past what you can bear. Start each week by clearing out one thing you no longer use. Say no to one request before you say yes again.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Wood.Fire",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D002",
+   "D003",
+   "D004",
+   "D013",
+   "D014",
+   "D022"
+  ],
+  "text": "Fire is heat and light: the flame that a tree's wood becomes.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 木_火 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "text": "Wood is warm by nature, the classics say, and fire sleeps inside it: strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "text": "Your Wood core is underfueled, and Fire keeps drawing it out. Spending what is already scarce is friction. Ease off Fire.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Wood.Water",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D002",
+   "D003",
+   "D004",
+   "D013",
+   "D014",
+   "D022"
+  ],
+  "text": "Water is rain and river: it soaks the roots that feed a tree.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 木_水 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "text": "Water gives life to wood, the old texts say, because it moistens: rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "text": "Your Wood core is underfueled, and Water pours fuel in. A hungry core wants exactly this, so Water is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "STEM 甲 · inscription",
+  "head": "WHO · inscription",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "text": "You grow toward a light you can't prove yet, and never stop to rest under it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · condition.Balanced.heading",
+  "head": "HOW YOU RUN · heading",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "You run Balanced: what comes in roughly matches what goes out.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · mode_plain.Expression",
+  "head": "YOUR MODE",
+  "pages": [
+   "D003",
+   "D003",
+   "D005",
+   "D010",
+   "D018",
+   "D023",
+   "D023",
+   "D025",
+   "D025",
+   "D026",
+   "D026"
+  ],
+  "text": "Expression mode: you put yourself out, in words, work and feeling.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D003",
+   "D022"
+  ],
+  "text": "You run Balanced: your Wood takes in about what it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D003",
+   "D022"
+  ],
+  "text": "You score 3 of 7. Your root holds up your Wood and your season does not. They are the two heaviest tests, and you pass one. Balanced means your core takes in about what it spends.",
+  "hits": [
+   "digit: \"3\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · reading.gifts[2]",
+  "head": "RUN · gift 3",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "You can push hard or hold back, as the moment asks.",
+  "hits": [
+   "\"you can\": \"You can\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · reading.scenes[0][1]",
+  "head": "RUN · YOU WILL RECOGNISE IT · At work",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "You can lead a project or support one, and both feel natural.",
+  "hits": [
+   "\"you can\": \"You can\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · reading.helps",
+  "head": "RUN · WHAT HELPS · Keep",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "text": "Intake and burn hold each other; protect the equilibrium.",
+  "hits": [
+   "semicolon: \";\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D003",
+   "D022"
+  ],
+  "text": "Your Wood core runs balanced, so nothing here needs forcing. Fire plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D003",
+   "D022"
+  ],
+  "text": "Your Wood core runs balanced, so nothing here needs forcing. Metal plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 木_土 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "text": "Wood tames earth, the old texts say, because the gathered thing wins over the scattered one: a single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
+  "hits": [
+   "colon: \":\"",
+   "\"tames\": \"tames\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D003",
+   "D022"
+  ],
+  "text": "Your Wood core runs balanced, so nothing here needs forcing. Earth plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "K2 土_偏财 · edge.lead",
+  "head": "ENERGY PAGE · THE EDGE",
+  "pages": [
+   "D003",
+   "D014"
+  ],
+  "text": "Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift for everyone at home, and the luck you hand round before it has cooled.",
+  "hits": [
+   "fate or courtroom word: \"luck\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D003",
+   "D022"
+  ],
+  "text": "Your Wood core runs balanced, so nothing here needs forcing. Water plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "STEM 甲 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "text": "Wood is your own element: the trunk itself.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · mode_plain.Action",
+  "head": "YOUR MODE",
+  "pages": [
+   "D004",
+   "D007",
+   "D022",
+   "D022",
+   "D024",
+   "D024"
+  ],
+  "text": "Action mode: you go after results and measure the day by what got done.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D004"
+  ],
+  "text": "Your chart leans on Action. The Water you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D004"
+  ],
+  "text": "You score 3 of 7. Your root holds up your Wood and your season does not. They are the two heaviest tests, and you pass one. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"3\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D005"
+  ],
+  "text": "Your chart leans on Expression. The Wood you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION underfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "You run Underfueled: your Fire spends more than it takes in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "You score 2 of 7. Your root holds up your Fire and your season does not. They are the two heaviest tests, and you pass one. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"2\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Fire.Earth",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "Earth is the ground: the hearth where a fire leaves its warmth.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "Your Fire core is underfueled, and Earth keeps drawing it out. Spending what is already scarce is friction. Ease off Earth.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "PAIR 火_土 · cta_verdict",
+  "head": "ENERGY PAGE · THE FUNCTION (teaser card)",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "You show what you feel by making something solid rather than saying it, and what you build tends to outlast the moment.",
+  "hits": [
+   "hedge: \"tends to\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Fire.Metal",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "Metal is ore and steel: what a fire softens and shapes.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 火_金 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "Fire works metal, the old texts say: the forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore, it loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "Your Fire core is underfueled, and shaping Metal costs force it barely has. That spending is friction for now. Ease off Metal.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "STEM 丙 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "text": "Fire is your own element: the sunlight itself.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 火_火 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "Fire meets fire and neither has to fight the other for air, the old texts say: like lights shine on each other, and like seeks like. One flame set beside another takes nothing from it. Each feeds on what it was given and both grow brighter for the company, until the shared heat outruns what any single hearth can hold. Fire is the one element fed by its own kind and spent by it.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "This is your core itself, and it runs underfueled: your Fire spends more than it takes in. Refilling it is the first work of your chart.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Fire.Water",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "Water is rain and river: what keeps a fire in bounds.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 火_水 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "Water ends fire, the old texts say: the many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "Your Fire core is underfueled, and Water presses on it anyway. Pressure on a low flame is friction. Ease off Water.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "PAIR 火_水 · function.advise_friction (part)",
+  "head": "ENERGY PAGE · THE REMEDY",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "Wood is fuel that grows: it drinks the rain and turns it into something a fire can burn. Let it use what Water pours on you. You take every rule to heart and grow nothing of your own. Begin one thing this month that is only yours. Leave it off every list.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Fire.Wood",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "text": "Wood is fuel: the kindling a fire lives on.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "text": "Your Fire core is underfueled, and Wood pours fuel in. A hungry core wants exactly this, so Wood is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D006"
+  ],
+  "text": "Your chart leans on Order. The Wood you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM 丁 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D006",
+   "D016",
+   "D024"
+  ],
+  "text": "Fire is your own element: the flame you keep.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 火_木 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D006",
+   "D016",
+   "D024"
+  ],
+  "text": "Wood is warm by nature and fire sleeps inside it, the classics say, so every flame is fed by what was gathered before it: dry branches, stacked seasons, years of quiet growth surrendered to one bright hour. A flame is only ever as tall as its fuel. The small light borrows everything from what was gathered.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D007"
+  ],
+  "text": "Your chart leans on Action. The Fire you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION underfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D007",
+   "D008"
+  ],
+  "text": "You run Underfueled: your Earth spends more than it takes in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D007"
+  ],
+  "text": "You score 2 of 7. Your root holds up your Earth and your season does not. They are the two heaviest tests, and you pass one. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"2\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Earth.Water",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "text": "Water is rain and river: what the ground holds and channels.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 土_水 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "text": "Earth tames water, the old texts say. The solid wins over the empty, and the bank decides where the river goes. Water on its own spreads thin and finds every low place. Held by ground, it gathers into a channel deep enough to carry boats and turn a mill. The river keeps all its force against the bank and comes away with a direction, while the ground gains a field that drinks.",
+  "hits": [
+   "\"tames\": \"tames\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D007",
+   "D008"
+  ],
+  "text": "Your Earth core is underfueled, and shaping Water costs force it barely has. That spending is friction for now. Ease off Water.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "STEM 戊 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D007",
+   "D017",
+   "D025"
+  ],
+  "text": "Earth is your own element: the mountain itself.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D007",
+   "D008"
+  ],
+  "text": "This is your core itself, and it runs underfueled: your Earth spends more than it takes in. Refilling it is the first work of your chart.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 土_土 · cta_verdict",
+  "head": "ENERGY PAGE · THE FUNCTION (teaser card)",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "text": "You would rather go the distance than win a sprint, and you tend to do your best in the second half of anything long.",
+  "hits": [
+   "hedge: \"tend to\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Earth.Metal",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "text": "Metal is ore: what the ground brings up from inside it.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D007",
+   "D008"
+  ],
+  "text": "Your Earth core is underfueled, and Metal keeps drawing it out. Spending what is already scarce is friction. Ease off Metal.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Earth.Wood",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "text": "Wood is a tree: the roots that hold a hillside in place.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D007",
+   "D008"
+  ],
+  "text": "Your Earth core is underfueled, and Wood presses on it anyway. Pressure on a low flame is friction. Ease off Wood.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Earth.Fire",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "text": "Fire is heat and light: the sun that warms the ground.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D007",
+   "D008"
+  ],
+  "text": "Your Earth core is underfueled, and Fire pours fuel in. A hungry core wants exactly this, so Fire is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "PAIR 土_火 · cta_verdict",
+  "head": "ENERGY PAGE · THE FUNCTION (teaser card)",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "text": "You take a thing in once you see why it matters to you, so you tend to ask what it is for more than how it works.",
+  "hits": [
+   "hedge: \"tend to\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D008"
+  ],
+  "text": "Your chart leans on Order. The Fire you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D008"
+  ],
+  "text": "You score 3 of 7. Your root holds up your Earth and your season does not. They are the two heaviest tests, and you pass one. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"3\""
+  ]
+ },
+ {
+  "key": "PAIR 土_木 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "text": "The concentrated prevails over the scattered, and so wood grips earth: roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM 己 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "text": "Earth is your own element: the soil that grows things.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 土_土 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "text": "Thick virtue carries all things, the Book of Changes says of earth: ground laid upon ground, bedrock under soil, the one element whose nature is simply to hold. Nothing reacts here. Ground settles onto ground, and the stillness deepens until whole harvests stand on it without complaint. What everything else moves through, earth remains.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 土_金 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "text": "Metal is born of earth: it gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 土_火 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "text": "Ash is earth, the old texts say: everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Body",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D009"
+  ],
+  "text": "Your chart leans on Mind. The Metal you need is your own footing: time and space that are yours.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION underfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D009",
+   "D010"
+  ],
+  "text": "You run Underfueled: your Metal spends more than it takes in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM_BAND 庚_open · yourNature_desc",
+  "head": "RUN · THE BAND PARAGRAPH",
+  "pages": [
+   "D009"
+  ],
+  "text": "You keep the sword wrapped in cloth and out of view. You have less Metal on hand than your days demand, so you see the flaw at once and take days to say so. More often than not, you leave the meeting quiet and replay the true thing on the way home. When you do speak, people listen closely, and the cost falls on the truths that arrive after the decision was made.",
+  "hits": [
+   "hedge: \"often\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.neither",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D009",
+   "D010"
+  ],
+  "text": "You score 1 of 7. Neither your season nor your root feeds your Metal, and they are the two heaviest tests. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"1\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D009",
+   "D010"
+  ],
+  "text": "Your Metal core is underfueled, and Earth pours fuel in. A hungry core wants exactly this, so Earth is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D009",
+   "D010"
+  ],
+  "text": "Your Metal core is underfueled, and Fire presses on it anyway. Pressure on a low flame is friction. Ease off Fire.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D009",
+   "D010"
+  ],
+  "text": "Your Metal core is underfueled, and Water keeps drawing it out. Spending what is already scarce is friction. Ease off Water.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D009",
+   "D010"
+  ],
+  "text": "Your Metal core is underfueled, and shaping Wood costs force it barely has. That spending is friction for now. Ease off Wood.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D009",
+   "D010"
+  ],
+  "text": "This is your core itself, and it runs underfueled: your Metal spends more than it takes in. Refilling it is the first work of your chart.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D010"
+  ],
+  "text": "Your chart leans on Expression. The Earth you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM 辛 · dm_overview",
+  "head": "DAY MASTER · THE SIGN",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "text": "The Jewel is Yin Metal, the metal that survived refinement and came out beautiful. The last of autumn belongs to it, when everything coarse has been carried off and what remains is finish: the ornament, the needle, the struck coin. Under a patient hand it is cut small and exact, holding more light than its size should allow, and it refuses to call the work done early.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_水 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "text": "In the old reckoning water is metal's child: cold silver beads the morning dew, and metal, melted, runs bright as any river. The hard thing does not stay hard. At its finest facet it turns liquid, and what was fixed begins to flow, the clear stream carrying the stone's brightness out into the world.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_木 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "text": "The hard prevails over the soft, the classics say, and so metal governs wood. The engraver's point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin: rough stock becomes inlay, bramble becomes orchard, under a point that knows what to spare.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM 辛 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "text": "Metal is your own element: the cut stone itself.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_金 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "text": "Like answers like, the classics say: the same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_火 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "text": "The refined prevails over the stubborn: fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_土 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "text": "Metal is born of earth, the old texts say: it lies in the mountain, gathered in stone, grown by slow pressure and the moisture of deep ground. Nothing hurries it. The mountain holds the ore for ages before any stone is cut from it, and every jewel remembers the patience of the rock that made it.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM 壬 · inscription",
+  "head": "WHO · inscription",
+  "pages": [
+   "D011",
+   "D020",
+   "D029"
+  ],
+  "text": "You understand more than you can explain, and live with the distance that leaves.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Mind",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D011",
+   "D012"
+  ],
+  "text": "Your chart leans on Order. The Metal you need is rest and support: time to take things in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION underfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D011",
+   "D012"
+  ],
+  "text": "You run Underfueled: your Water spends more than it takes in.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D011"
+  ],
+  "text": "You score 2 of 7. Your root holds up your Water and your season does not. They are the two heaviest tests, and you pass one. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"2\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Water.Earth",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "text": "Earth is the ground: the banks that give a river its course.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D011",
+   "D012"
+  ],
+  "text": "Your Water core is underfueled, and Earth presses on it anyway. Pressure on a low flame is friction. Ease off Earth.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "STEM 壬 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D011",
+   "D020",
+   "D029"
+  ],
+  "text": "Water is your own element: the open sea itself.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 水_水 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D011",
+   "D020",
+   "D029"
+  ],
+  "text": "Water meets water and nothing new is added, only more of the same. Nothing moistens all things like it, the old texts say. Two currents that join learn no new direction: they just run deeper. Depth is the gift and the danger of this pair, since a spring and a flood share one nature and differ in how much there is. The same element alone is its own supply and its own limit.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D011",
+   "D012"
+  ],
+  "text": "This is your core itself, and it runs underfueled: your Water spends more than it takes in. Refilling it is the first work of your chart.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 水_水 · cta_verdict",
+  "head": "ENERGY PAGE · THE FUNCTION (teaser card)",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "text": "Your stamina rises and falls in long swings, and you spend the low stretches on your own more often than in company.",
+  "hits": [
+   "hedge: \"often\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Water.Wood",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "text": "Wood is a tree: what grows wherever water goes.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D011",
+   "D012"
+  ],
+  "text": "Your Water core is underfueled, and Wood keeps drawing it out. Spending what is already scarce is friction. Ease off Wood.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Water.Fire",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "text": "Fire is heat and light: what water cools and turns to steam.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 水_火 · mechanism.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "text": "Water puts out fire, the old texts say, the way the many overcome the few: rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D011",
+   "D012"
+  ],
+  "text": "Your Water core is underfueled, and shaping Fire costs force it barely has. That spending is friction for now. Ease off Fire.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · nature_pair.Water.Metal",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "text": "Metal is stone and ore: the rock a spring rises from.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D011",
+   "D012"
+  ],
+  "text": "Your Water core is underfueled, and Metal pours fuel in. A hungry core wants exactly this, so Metal is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.neither",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D012"
+  ],
+  "text": "You score 0 of 7. Neither your season nor your root feeds your Water, and they are the two heaviest tests. Underfueled means your core spends more than it takes in.",
+  "hits": [
+   "digit: \"0\""
+  ]
+ },
+ {
+  "key": "PAIR 水_土 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "text": "The solid prevails over the flowing, and so earth contains water: banks make the stream, walls make the well, and rain without a vessel is only weather. Contained, rain becomes current, direction, force. The old texts do not call the banks a prison. They call them the reason the stream arrives.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM 癸 · ladder.self_nature",
+  "head": "RUNG 1 · nature",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "text": "Water is your own element: the rain itself.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 水_水 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "text": "Nothing moistens all things like water, the Book of Changes says: depth joined to depth, clouds feeding the rain that returns as cloud. There is no reaction here, only gathering. Still water clarifies, soft rain remembers, and the same softness that yields to every stone eventually wears the stone away.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 水_金 · mechanism_yin.base",
+  "head": "ENERGY PAGE · THE RELATION",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "text": "Water is metal's child, the old reckoning says: dew beads on cold iron, molten metal runs like a river, and the exact hard thing releases the flowing one. So clarity feeds depth. What the whetted edge concentrates, the rain inherits, sharpness dissolved into drops and carried further than any blade could reach.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · mode_plain.Body",
+  "head": "YOUR MODE",
+  "pages": [
+   "D013",
+   "D015",
+   "D017",
+   "D019",
+   "D021"
+  ],
+  "text": "Body mode: you trust yourself first and lean on your own strength.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D013"
+  ],
+  "text": "Your chart leans on Body. The Metal you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION overfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D013",
+   "D014"
+  ],
+  "text": "You run Overfueled: your Wood takes in more than it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D013"
+  ],
+  "text": "You score 6 of 7. Your season and your root both feed your Wood, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"6\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D013",
+   "D014"
+  ],
+  "text": "This is your core itself, and it runs overfueled: more Wood than your chart can spend. The surplus is the friction. Channel it.",
+  "hits": [
+   "colon: \":\"",
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D013",
+   "D014"
+  ],
+  "text": "Your Wood core is overfueled, and Fire draws that surplus out. A full core wants spending, so Fire is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D013",
+   "D014"
+  ],
+  "text": "Your Wood core is overfueled, and shaping Earth spends the extra force. A full core wants work to do, so Earth is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D013",
+   "D014"
+  ],
+  "text": "Your Wood core is overfueled, and Water pours more in. More fuel on a full fire is friction. Ease off Water.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D013",
+   "D014"
+  ],
+  "text": "Your Wood core is overfueled, and Metal presses against it. Force with nowhere to go wants exactly that shaping, so Metal is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D014"
+  ],
+  "text": "Your chart leans on Mind. The Metal you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D014"
+  ],
+  "text": "You score 5 of 7. Your season feeds your Wood and your root does not. They are the two heaviest tests, and you pass one. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"5\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D015"
+  ],
+  "text": "Your chart leans on Body. The Water you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION overfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D015",
+   "D016"
+  ],
+  "text": "You run Overfueled: your Fire takes in more than it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D015"
+  ],
+  "text": "You score 6 of 7. Your season and your root both feed your Fire, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"6\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D015",
+   "D016"
+  ],
+  "text": "This is your core itself, and it runs overfueled: more Fire than your chart can spend. The surplus is the friction. Channel it.",
+  "hits": [
+   "colon: \":\"",
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D015",
+   "D016"
+  ],
+  "text": "Your Fire core is overfueled, and Earth draws that surplus out. A full core wants spending, so Earth is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D015",
+   "D016"
+  ],
+  "text": "Your Fire core is overfueled, and Wood pours more in. More fuel on a full fire is friction. Ease off Wood.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D015",
+   "D016"
+  ],
+  "text": "Your Fire core is overfueled, and shaping Metal spends the extra force. A full core wants work to do, so Metal is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D015",
+   "D016"
+  ],
+  "text": "Your Fire core is overfueled, and Water presses against it. Force with nowhere to go wants exactly that shaping, so Water is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D016"
+  ],
+  "text": "Your chart leans on Mind. The Water you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D016"
+  ],
+  "text": "You score 7 of 7. Your season and your root both feed your Fire, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"7\""
+  ]
+ },
+ {
+  "key": "PAIR 火_火 · mechanism_yin.friction_turn",
+  "head": "ENERGY PAGE · WHAT IT MEANS NOW",
+  "pages": [
+   "D016"
+  ],
+  "text": "When your Fire burns too strongly, you take the whole table. You shine so brightly up close that you outshine the people you warm. Dim yourself on purpose sometimes. Leave the far corners dark.",
+  "hits": [
+   "hedge: \"sometimes\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D017"
+  ],
+  "text": "Your chart leans on Body. The Wood you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION overfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D017",
+   "D018"
+  ],
+  "text": "You run Overfueled: your Earth takes in more than it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D017"
+  ],
+  "text": "You score 7 of 7. Your season and your root both feed your Earth, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"7\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D017",
+   "D018"
+  ],
+  "text": "This is your core itself, and it runs overfueled: more Earth than your chart can spend. The surplus is the friction. Channel it.",
+  "hits": [
+   "colon: \":\"",
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D017",
+   "D018"
+  ],
+  "text": "Your Earth core is overfueled, and Metal draws that surplus out. A full core wants spending, so Metal is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D017",
+   "D018"
+  ],
+  "text": "Your Earth core is overfueled, and Fire pours more in. More fuel on a full fire is friction. Ease off Fire.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D017",
+   "D018"
+  ],
+  "text": "Your Earth core is overfueled, and shaping Water spends the extra force. A full core wants work to do, so Water is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D017",
+   "D018"
+  ],
+  "text": "Your Earth core is overfueled, and Wood presses against it. Force with nowhere to go wants exactly that shaping, so Wood is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D018"
+  ],
+  "text": "Your chart leans on Expression. The Wood you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D018"
+  ],
+  "text": "You score 6 of 7. Your season and your root both feed your Earth, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"6\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D019"
+  ],
+  "text": "Your chart leans on Body. The Fire you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D019"
+  ],
+  "text": "You score 7 of 7. Your season and your root both feed your Metal, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"7\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D020"
+  ],
+  "text": "Your chart leans on Mind. The Earth you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "CONDITION overfueled · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D020",
+   "D021"
+  ],
+  "text": "You run Overfueled: your Water takes in more than it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D020"
+  ],
+  "text": "You score 7 of 7. Your season and your root both feed your Water, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"7\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D020",
+   "D021"
+  ],
+  "text": "Your Water core is overfueled, and Metal pours more in. More fuel on a full fire is friction. Ease off Metal.",
+  "hits": [
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D020",
+   "D021"
+  ],
+  "text": "This is your core itself, and it runs overfueled: more Water than your chart can spend. The surplus is the friction. Channel it.",
+  "hits": [
+   "colon: \":\"",
+   "system word in a sentence: \"friction\""
+  ]
+ },
+ {
+  "key": "PAIR 水_水 · function.advise_friction (part)",
+  "head": "ENERGY PAGE · THE REMEDY",
+  "pages": [
+   "D020",
+   "D021"
+  ],
+  "text": "Earth is the bank: it gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D020",
+   "D021"
+  ],
+  "text": "Your Water core is overfueled, and Wood draws that surplus out. A full core wants spending, so Wood is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D020",
+   "D021"
+  ],
+  "text": "Your Water core is overfueled, and shaping Fire spends the extra force. A full core wants work to do, so Fire is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D020",
+   "D021"
+  ],
+  "text": "Your Water core is overfueled, and Earth presses against it. Force with nowhere to go wants exactly that shaping, so Earth is a catalyst. Seek it.",
+  "hits": [
+   "system word in a sentence: \"catalyst\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_pattern + TEMPLATED tpl_ladder · need_phrase.Order",
+  "head": "WHAT YOU NEED",
+  "pages": [
+   "D021"
+  ],
+  "text": "Your chart leans on Body. The Earth you need is real stakes from outside: someone or something to answer to.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_and_root",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D021"
+  ],
+  "text": "You score 6 of 7. Your season and your root both feed your Water, and they are the two heaviest tests. Overfueled means your core takes in more than it spends.",
+  "hits": [
+   "digit: \"6\""
+  ]
+ },
+ {
+  "key": "STEM_BAND 乙_balanced · yourNature_desc",
+  "head": "RUN · THE BAND PARAGRAPH",
+  "pages": [
+   "D022"
+  ],
+  "text": "You climb the way wisteria climbs, bending all day and still heading for the same spot. Your Wood about fits what a day uses, so you bend when the obstacle is real and hold your line when it is only someone's preference. For that reason, you change your plans often and your goal rarely. People find you easy to work with, though few of them know how fixed your aim is.",
+  "hits": [
+   "hedge: \"often\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D023",
+   "D024"
+  ],
+  "text": "You run Balanced: your Fire takes in about what it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D023",
+   "D024"
+  ],
+  "text": "You score 3 of 7. Your root holds up your Fire and your season does not. They are the two heaviest tests, and you pass one. Balanced means your core takes in about what it spends.",
+  "hits": [
+   "digit: \"3\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D023",
+   "D024"
+  ],
+  "text": "Your Fire core runs balanced, so nothing here needs forcing. Earth plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D023",
+   "D024"
+  ],
+  "text": "Your Fire core runs balanced, so nothing here needs forcing. Metal plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D023",
+   "D024"
+  ],
+  "text": "Your Fire core runs balanced, so nothing here needs forcing. Wood plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D023",
+   "D024"
+  ],
+  "text": "Your Fire core runs balanced, so nothing here needs forcing. Water plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D025",
+   "D026"
+  ],
+  "text": "You run Balanced: your Earth takes in about what it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D025",
+   "D026"
+  ],
+  "text": "You score 3 of 7. Your root holds up your Earth and your season does not. They are the two heaviest tests, and you pass one. Balanced means your core takes in about what it spends.",
+  "hits": [
+   "digit: \"3\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D025",
+   "D026"
+  ],
+  "text": "Your Earth core runs balanced, so nothing here needs forcing. Metal plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D025",
+   "D026"
+  ],
+  "text": "Your Earth core runs balanced, so nothing here needs forcing. Water plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D025",
+   "D026"
+  ],
+  "text": "Your Earth core runs balanced, so nothing here needs forcing. Fire plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D025",
+   "D026"
+  ],
+  "text": "Your Earth core runs balanced, so nothing here needs forcing. Wood plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D027",
+   "D028"
+  ],
+  "text": "You run Balanced: your Metal takes in about what it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "STEM_BAND 庚_balanced · yourNature_desc",
+  "head": "RUN · THE BAND PARAGRAPH",
+  "pages": [
+   "D027"
+  ],
+  "text": "You carry the sword in its sheath and draw it on purpose. Your Metal roughly matches a day's demand, so the true thing gets said when it helps and held when it does not. So you spot the flaw in the plan on Monday and wait until Wednesday to raise it. People trust your judgment because they have seen you hold back, and what you give up is the honest remark you sometimes swallow.",
+  "hits": [
+   "hedge: \"sometimes\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.season_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D027",
+   "D028"
+  ],
+  "text": "You score 4 of 7. Your season feeds your Metal and your root does not. They are the two heaviest tests, and you pass one. Balanced means your core takes in about what it spends.",
+  "hits": [
+   "digit: \"4\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D027",
+   "D028"
+  ],
+  "text": "Your Metal core runs balanced, so nothing here needs forcing. Earth plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D027",
+   "D028"
+  ],
+  "text": "Your Metal core runs balanced, so nothing here needs forcing. Wood plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D027",
+   "D028"
+  ],
+  "text": "Your Metal core runs balanced, so nothing here needs forcing. Fire plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D027",
+   "D028"
+  ],
+  "text": "Your Metal core runs balanced, so nothing here needs forcing. Water plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "CONDITION balanced · run_headline",
+  "head": "RUN · headline",
+  "pages": [
+   "D029",
+   "D030"
+  ],
+  "text": "You run Balanced: your Water takes in about what it spends.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.root_only",
+  "head": "RUN · FROM THE CODEX (behind a tap) · score",
+  "pages": [
+   "D029",
+   "D030"
+  ],
+  "text": "You score 3 of 7. Your root holds up your Water and your season does not. They are the two heaviest tests, and you pass one. Balanced means your core takes in about what it spends.",
+  "hits": [
+   "digit: \"3\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D029",
+   "D030"
+  ],
+  "text": "Your Water core runs balanced, so nothing here needs forcing. Earth plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D029",
+   "D030"
+  ],
+  "text": "Your Water core runs balanced, so nothing here needs forcing. Fire plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D029",
+   "D030"
+  ],
+  "text": "Your Water core runs balanced, so nothing here needs forcing. Wood plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
+  "head": "ENERGY PAGE · THE RELATION · in your chart",
+  "pages": [
+   "D029",
+   "D030"
+  ],
+  "text": "Your Water core runs balanced, so nothing here needs forcing. Metal plays its part in the cycle, and you can let it.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_phrase.Expression",
+  "head": "UNIT",
+  "pages": [
+   "D999"
+  ],
+  "text": "a way out: words, work, something you make",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_phrase.Action",
+  "head": "UNIT",
+  "pages": [
+   "D999"
+  ],
+  "text": "a real goal: something to go after and finish",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 土_水 · function.advise_catalyst",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Your Action grows when it has somewhere to go and something to bring back. Put one plan into motion this season, a trip booked or a small venture opened with money you can spare. Follow one lead you heard about and see what it turns up.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 木_土 · function.advise_friction",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Seek Wood, your own Body energy. Wood is the trunk under everything you reach for, the body that stands before it carries. Let it hold what Earth piles up. Your load has grown past what you can bear. Start each week by clearing out one thing you no longer use. Say no to one request before you say yes again.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 水_水 · function.advise_friction",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Seek Earth, the Order energy. Earth is the bank: it gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 火_水 · function.advise_friction",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Seek Wood, the Mind energy. Wood is fuel that grows: it drinks the rain and turns it into something a fire can burn. Let it use what Water pours on you. You take every rule to heart and grow nothing of your own. Begin one thing this month that is only yours. Leave it off every list.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_木 · function.advise_balanced",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Your work keeps growing while each new start stays in step with your strength. Begin one new venture this month at a size you can tend. Plant one thing this week, a seed or a habit, and watch it grow.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 金_火 · function.advise_balanced",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "The demands that reach you come at a pace you can meet, and you stay sharp while one fair standard stays in view. Join one team this month where another person calls the plays. Volunteer for the most visible job at the next gathering.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_phrase.Expression",
+  "head": "UNIT",
+  "pages": [
+   "D999"
+  ],
+  "text": "a way out: words, work, something you make",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "TEMPLATED tpl_ladder · need_phrase.Action",
+  "head": "UNIT",
+  "pages": [
+   "D999"
+  ],
+  "text": "a real goal: something to go after and finish",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 土_水 · function.advise_catalyst",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Your Action grows when it has somewhere to go and something to bring back. Put one plan into motion this season, a trip booked or a small venture opened with money you can spare. Follow one lead you heard about and see what it turns up.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 木_土 · function.advise_friction",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Seek Wood, your own Body energy. Wood is the trunk under everything you reach for, the body that stands before it carries. Let it hold what Earth piles up. Your load has grown past what you can bear. Start each week by clearing out one thing you no longer use. Say no to one request before you say yes again.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 水_水 · function.advise_friction",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Seek Earth, the Order energy. Earth is the bank: it gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 火_水 · function.advise_friction",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Seek Wood, the Mind energy. Wood is fuel that grows: it drinks the rain and turns it into something a fire can burn. Let it use what Water pours on you. You take every rule to heart and grow nothing of your own. Begin one thing this month that is only yours. Leave it off every list.",
+  "hits": [
+   "colon: \":\""
+  ]
+ },
+ {
+  "key": "PAIR 金_木 · function.advise_balanced",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "Your work keeps growing while each new start stays in step with your strength. Begin one new venture this month at a size you can tend. Plant one thing this week, a seed or a habit, and watch it grow.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ },
+ {
+  "key": "PAIR 金_火 · function.advise_balanced",
+  "head": "UNIT",
+  "pages": [
+   "D998"
+  ],
+  "text": "The demands that reach you come at a pace you can meet, and you stay sharp while one fair standard stays in view. Join one team this month where another person calls the plays. Volunteer for the most visible job at the next gathering.",
+  "hits": [
+   "\"you can\": \"you can\""
+  ]
+ }
+]

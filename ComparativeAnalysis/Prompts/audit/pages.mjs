@@ -189,11 +189,14 @@ async function chaptersSurface() {
     return sec;
   };
   const all = new Set(Object.keys(ENERGY_CHAPTER_UNITS)); const seen = new Set(); const pages = []; let i = 0;
-  const YEARS = [...Array.from({ length: 18 }, (_, k) => 1991 + k), ...Array.from({ length: 33 }, (_, k) => 1958 + k)];
+  // Beta 1 audit (2026-11-30): two tails appended, so the earlier page ids stay as they were: readers under 16 (M9, the
+  // under-16 keys) and readers of 71 to 80, who are kept (FORCE) even when they reach no new unit.
+  const YEARS = [...Array.from({ length: 18 }, (_, k) => 1991 + k), ...Array.from({ length: 33 }, (_, k) => 1958 + k), 2011, 2012, 2013, 2014, 2015, 2016, 1946, 1949, 1952, 1955];
+  const FORCE = (y, mo) => y <= 1955 && (mo === 2 || mo === 8);
   for (const y of YEARS) for (const [mo, hr] of [[2, 3], [5, 9], [8, 15], [11, 21]]) { if (pages.length >= 160) break;
     i++; const hu = i % 9 === 0; const c = { year: y, month: mo, day: 1 + ((y * 7 + mo) % 27), hour: hr, location: 'Beijing', gender: i % 2 ? 'male' : 'female' };
     let res; try { res = compose(c, hu); } catch { continue; }
-    const sec = sectionsOf(res.L); const fresh = sec.filter((s) => s.key && all.has(s.key) && !seen.has(s.key)); if (!fresh.length) continue;
+    const sec = sectionsOf(res.L); const fresh = sec.filter((s) => s.key && all.has(s.key) && !seen.has(s.key)); if (!fresh.length && !FORCE(y, mo)) continue;
     sec.forEach((s) => s.key && seen.add(s.key));
     pages.push({ id: `L${String(pages.length + 1).padStart(3, '0')}`, group: 'chapters', title: `Life Chapters · ${res.m.condition} · age ${res.L.age}${hu ? ' · no birth hour' : ''} · born ${c.year}-${c.month}-${c.day} ${c.hour}:00`, sections: sec, exempt: [] });
   }
@@ -252,7 +255,233 @@ async function almanacSurface() {
   return pages;
 }
 
+// THE DAY MASTER SECTION (Beta 1 content audit, 2026-11-30): one reader's whole Day Master reading in screen order, for
+// real charts, through the live resolvers (buildJourneyModel, buildMergedModel, buildElementScreen, ladder.js, the band
+// resolver): the revelation's cards, the Day Master page, "How am I running?", the type on the album, then each of the
+// five energies with its sheet, its five rungs and the energy page under them. At least one chart per Day Master and
+// condition where the engine yields it (the three review charts always in), then a few more that reach fresh units.
+// Keys: STEM <stem> · <path>, STEM_BAND <stem_band> · <path>, PAIR <cell> · <path>, K2 <cell> · <path>,
+// CONDITION <file> · <path>, TEMPLATED <file> · <path> (all under `candidates`). A page text that is not held whole in the
+// station (engine-filled or joined) carries every station leaf found inside it. D999 lists the section's own units no
+// sampled chart reaches; D998 the pair cells' turn and carry lines no sampled energy page shows. Both are read raw.
+async function dayMasterSurface() {
+  const APP = ROOT + 'Elementum_App/src/';
+  const { calculateBaziChart } = await import(APP + 'engine/calculator.js');
+  const { buildEnergyChart } = await import(APP + 'engine/buildEnergyChart.js');
+  const J = await import(APP + 'components/journey/journeyData.js');
+  const { buildIdentity } = await import(APP + 'components/reading/identity.js');
+  const { resolveDayMasterReading } = await import(APP + 'components/reading/readingResolve.js');
+  const { STEM_CARD_DATA } = await import(A + 'index.js'); const { DM_READING } = await import(A + 'reading/index.js');
+  const { LADDER, STEM_LADDER, LADDER_NOTICE_BAND, ladderTry } = await import(A + 'ladder.js');
+  const cap = (x) => (x ? x.charAt(0).toUpperCase() + x.slice(1) : x);
+  // the station, read only: every text leaf under `candidates`, for the keys and the unreached pages
+  const ST = ROOT + 'Reading/Database/templates/by_axis/json/'; const PRE = { STEM: 'STEM', STEM_BAND: 'STEM_BAND', ELEMENT_PAIR: 'PAIR', ELEMENT_GOD: 'K2', CONDITION: 'CONDITION', TEMPLATED: 'TEMPLATED' };
+  const leaves = {}; const byText = {};
+  const walk = (o, p, pre) => { if (typeof o === 'string') { const k = `${pre} · ${p}`; leaves[k] = o; if (o.length >= 24) (byText[o] ||= k); return; }
+    if (Array.isArray(o)) return o.forEach((x, i) => walk(x, `${p}[${i}]`, pre));
+    if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) if (!k.startsWith('__') && !k.startsWith('$')) walk(v, p ? `${p}.${k}` : k, pre); };
+  for (const [ax, pre] of Object.entries(PRE)) for (const f of fs.readdirSync(ST + ax)) { if (!f.endsWith('.json')) continue;
+    const d = JSON.parse(fs.readFileSync(ST + ax + '/' + f, 'utf8')); const id = ['CONDITION', 'TEMPLATED'].includes(ax) ? f.replace('.json', '') : (d.key || f.replace('.json', ''));
+    if (ax === 'TEMPLATED' && !/^tpl_(ladder|type|codex_tests|now_line|rx_ribbon|cycle_line|dx_line)$/.test(id)) continue;
+    walk(d.candidates || {}, '', `${pre} ${id}`); }
+  const long = Object.entries(byText).filter(([t]) => t.length >= 30);
+  // the key of a rendered text: the given address when the station holds the text there, else the leaf that equals it, else the leaves inside it
+  const keyOf = (text, given) => { if (given && leaves[given] != null) return given; if (byText[text]) return byText[text];
+    const inside = long.filter(([t]) => text.includes(t)).map(([, k]) => k); if (inside.length) return inside.join(' + ');
+    const holder = text.length >= 30 ? long.find(([t]) => t.includes(text)) : null; return holder ? `${holder[1]} (part)` : (given || ''); };
+  const BANDF = { Overfueled: 'concentrated', Balanced: 'balanced', Underfueled: 'open' }; const CONDF = { Overfueled: 'overfueled', Balanced: 'balanced', Underfueled: 'underfueled' };
+  const POLAR = (s) => ('乙丁己辛癸'.includes(s) ? 'Yin' : 'Yang'); const PILL = { friction: 'Release it', catalyst: 'Grow it', balanced: 'Keep' };
+
+  const compose = (birth, hu) => {
+    const chart = calculateBaziChart({ ...birth, hourUnknown: hu }); const ec = buildEnergyChart(chart); const stem = chart.pillars.day.stem; const card = STEM_CARD_DATA[stem];
+    const m = J.buildJourneyModel({ chart, ec, identity: buildIdentity(chart, card, { ...birth, hourUnknown: hu }), card }); const g = J.buildMergedModel(m, chart);
+    return { chart, m, g, stem, card };
+  };
+  const sectionsOf = ({ chart, m, g, stem, card }) => {
+    const sec = []; const add = (head, sub, key, text, nonProse) => { if (text == null || text === '') return; sec.push({ head, sub: sub || '', key: nonProse ? (key || '') : keyOf(text, key), text, ...(nonProse ? { nonProse: true } : {}) }); };
+    const note = (head, text) => add(head, '', '', text, true);
+    const sl = STEM_LADDER[stem] || {}; const core = m.core.name; const t = g.type; const cond = g.condition; const S = `STEM ${stem}`; const TL = 'TEMPLATED tpl_ladder'; const C = `CONDITION ${CONDF[cond]}`;
+    const row = (table, fn, band) => (sl.overrides?.[`${table}.${fn}.${band}`] != null ? [sl.overrides[`${table}.${fn}.${band}`], `${S} · ladder.overrides.${table}.${fn}.${band}`] : [LADDER[table]?.[fn]?.[band], `${TL} · ${table}.${fn}.${band}`]);
+    const byAmount = [...m.els].sort((x, y) => y.presence - x.presence).map((r) => r.el); const order = g.first ? [...byAmount.filter((el) => el !== g.first), g.first] : byAmount;
+    const need = t?.need ? g.rows[t.need.el] : null; const claims = DM_READING[stem]?.claims || []; const lc = LADDER.condition[cond] || LADDER.condition.Balanced;
+    const tryKey = (fn, pole, vol) => { const k = pole === 'friction' && ['absent', 'thin'].includes(vol) ? 'low_release' : pole === 'catalyst' && ['abundant', 'dominant'].includes(vol) ? 'high_grow' : null;
+      return k && LADDER.try_bridged[fn]?.[k] ? `${TL} · bridge.${k} + ${TL} · try_bridged.${fn}.${k}` : `${TL} · try.${fn}.${{ catalyst: 'grow', friction: 'release', balanced: 'keep' }[pole]}`; };
+    const typeBlock = (where) => {
+      add(`${where} · TYPE NAME`, '', 'TEMPLATED tpl_type · name', t.name, true);
+      add(`${where} · YOUR MODE`, `${t.mode.name} ${t.mode.presence}%`, `${TL} · mode_plain.${t.mode.fn}`, LADDER.mode_plain[t.mode.fn]);
+      if (need) { const np = sl.overrides?.[`need_phrase.${need.fn}`]; const phrase = np ?? LADDER.need_phrase[need.fn];
+        add(`${where} · WHAT YOU NEED`, `${need.name} ${need.presence}%, ${need.volume}`, `${TL} · need_pattern + ${np != null ? `${S} · ladder.overrides.need_phrase.${need.fn}` : `${TL} · need_phrase.${need.fn}`}`, LADDER.need_pattern.replace('{Mode}', t.mode.fn).replace('{El}', need.name).replace('{phrase}', phrase), false);
+        sec[sec.length - 1].key = `${TL} · need_pattern + ${np != null ? `${S} · ladder.overrides.need_phrase.${need.fn}` : `${TL} · need_phrase.${need.fn}`}`;
+        const tk = tryKey(need.fn, 'catalyst', need.volume); add(`${where} · START HERE (try)`, `pill "Start here" · ${need.name}, your ${need.fn}, ${need.volume}`, tk, ladderTry(need.fn, 'catalyst', need.volume)); sec[sec.length - 1].key = tk;
+        add(`${where} · YOUR CIRCLE`, '', `TEMPLATED tpl_type · circle.head + ${TL} · circle_close`, `${t.circle.head}. ${LADDER.circle_close}`); sec[sec.length - 1].key = `TEMPLATED tpl_type · circle.head + ${TL} · circle_close`;
+      } else if (where === 'REVELATION 9') { add(`${where} · YOUR CIRCLE`, 'Balanced chart: the Bond', 'TEMPLATED tpl_type · circle.balanced', `${t.circle.head}.`); sec[sec.length - 1].key = 'TEMPLATED tpl_type · circle.balanced'; }
+    };
+    // ── 1 · the revelation (LadderViews.LadderReading), after the Naming ──
+    note('SCREEN 1 · THE REVELATION', `Nine cards after the Naming, tapped through one at a time. The archetype: ${m.archetype}.`);
+    add('REVELATION 1 · WHO · the element', `${core} · your core energy`, `${TL} · element_heading.${core}`, LADDER.element_heading[core]);
+    add('REVELATION 1 · WHO · as a…', 'followed on screen by the label "You might notice:"', `${S} · ladder.as_line`, sl.as_line);
+    add('REVELATION 1 · WHO · notice 1', '', `${S} · ladder.behaviour`, sl.behaviour);
+    claims.slice(0, 2).forEach((c, i) => add(`REVELATION 1 · WHO · notice ${i + 2}`, 'locked claim', `${S} · dm_claims[${i}]`, c));
+    add('REVELATION 1 · WHO · contrast', '', `${S} · ladder.contrast`, sl.contrast);
+    add('REVELATION 1 · WHO · inscription', 'locked', `${S} · inscription`, m.inscription);
+    add('REVELATION 2 · THE FIVE ENERGIES · heading', '', `${TL} · model_heading`, LADDER.model_heading);
+    for (const el of order) { const r = g.rows[el]; add(`REVELATION 2 · row · ${r.name}, your ${r.fn}`, `${r.presence}%`, `${TL} · function_short.${r.fn}`, LADDER.function_short[r.fn]); }
+    add('REVELATION 2 · close', '', `${TL} · model_close`, LADDER.model_close);
+    add('REVELATION 3 · HOW YOU RUN · heading', `dial at ${g.score} of 7 · ${cond}`, `${TL} · condition.${cond}.heading`, lc.heading);
+    add('REVELATION 3 · HOW YOU RUN · body', '', `${TL} · condition.${cond}.body`, lc.body);
+    add('REVELATION 3 · HOW YOU RUN · try', 'label "Try this:"', `${TL} · condition.${cond}.try`, lc.try);
+    note('REVELATION 4 to 8 · ONE CARD PER ENERGY', `In this order: ${order.map((el) => `${g.rows[el].name} (${g.rows[el].fn})`).join(', ')}. Each card is the five rungs printed under that energy below (nature, function, in you, you might notice, try).`);
+    typeBlock('REVELATION 9');
+    // ── 2 · the Day Master page (MergedViews.DayMasterPage) ──
+    note('SCREEN 2 · THE DAY MASTER PAGE', `"Your Day Master" · ${m.archetype}`);
+    add('DAY MASTER · element line', '', `${S} · ladder.element_line`, sl.element_line || m.stemLit);
+    add('DAY MASTER · recognition', '', `${S} · ladder.recognition`, sl.recognition);
+    add('DAY MASTER · manifesto', 'locked; the station holds it as "L1 · L2"', `${S} · manifesto`, m.manifesto);
+    add('DAY MASTER · what a Day Master is', '', `${TL} · naming_footnote`, LADDER.naming_footnote);
+    add('DAY MASTER · THE SIGN', `opens on the element heading again ("${LADDER.element_heading[core]}")`, `${S} · dm_overview`, card?.identity?.overview);
+    add('DAY MASTER · YOUR NATURE', 'opens on the inscription again; the same for every condition', `${S} · yourNature_desc`, card?.yourNature?.desc);
+    note('DAY MASTER · YOUR NATURE, continued', 'Then the "as a…" line, "You might notice" with the same three notices, and the contrast line, as on revelation card 1.');
+    add('DAY MASTER · THROUGH YOUR FIVE ENERGIES · lead', '', `${TL} · model_heading`, LADDER.model_heading, true);
+    note('DAY MASTER · THROUGH YOUR FIVE ENERGIES · rows', 'One row per energy in the revelation order, each the five rungs printed under that energy below. Then "How you run" (the same heading, body and try as revelation card 3) with a door to "How am I running?".');
+    add('DAY MASTER · HOW YOUR EDGE IS BUILT', 'locked', `${S} · dm_mechanism`, DM_READING[stem]?.edge);
+    if (need) note('DAY MASTER · YOUR TYPE', `"Your type · ${t.name}", then the same mode sentence, need sentence, Start here step and circle line as revelation card 9.`);
+    else { add('DAY MASTER · YOUR TYPE · mode', `Your type · ${t.name}`, `${TL} · mode_plain.${t.mode.fn}`, LADDER.mode_plain[t.mode.fn]); add('DAY MASTER · YOUR TYPE · line', 'Balanced chart', 'TEMPLATED tpl_type · pattern + TEMPLATED tpl_type · needs.balanced', t.line); sec[sec.length - 1].key = `TEMPLATED tpl_type · pattern + TEMPLATED tpl_type · mode.${g.rows[t.mode.el].rel} + TEMPLATED tpl_type · needs.balanced`; }
+    // ── 3 · "How am I running?" (MergedViews.RunPage) ──
+    note('SCREEN 3 · HOW AM I RUNNING?', `Pill: ${cond}. A balance drawing: "Adds to you" (Body, Mind) against "Spends you".`);
+    add('RUN · headline', '', `${C} · run_headline`, g.runHeadline); sec[sec.length - 1].key = `${C} · run_headline`;
+    const nature = resolveDayMasterReading(stem, chart, m.band)?.nature || card?.yourNature?.desc || '';
+    add('RUN · THE BAND PARAGRAPH', `${m.archetype} · ${cond}`, `STEM_BAND ${stem}_${BANDF[cond]} · yourNature_desc`, nature);
+    const R = g.reading; const sT = chart?.dayMaster?.strengthTests;
+    if (R) {
+      R.mech.forEach((x, i) => add(`RUN · WHAT ${cond.toUpperCase()} MEANS · how it works ${i + 1}`, '', `${C} · reading.mech[${i}]`, x));
+      if (g.mind) note('RUN · on your chart', `For you, Body is ${g.body} and Mind is ${g.mind}.`);
+      if (g.codex) { add('RUN · FROM THE CODEX (behind a tap) · score', '', 'TEMPLATED tpl_codex_tests · score', g.codex.score);
+        sec[sec.length - 1].key = `TEMPLATED tpl_codex_tests · score + TEMPLATED tpl_codex_tests · reason.${sT.season.ok && sT.root.ok ? 'season_and_root' : !sT.season.ok && !sT.root.ok ? 'neither' : sT.season.ok ? 'season_only' : 'root_only'}`;
+        const ck = { Season: sT.season.ok ? (sT.season.monthEl === core ? 'season.pass_same' : 'season.pass') : 'season.fail', Root: sT.root.ok ? 'root.pass' : 'root.fail', Allies: sT.allies.ok ? 'allies.pass' : 'allies.fail' };
+        for (const x of g.codex.tests) { add(`RUN · CODEX · ${x.key} ${x.ok ? 'passed' : 'not passed'} ${x.pts}`, '', '', x.text); sec[sec.length - 1].key = `TEMPLATED tpl_codex_tests · ${ck[x.key]}`; } }
+      R.gifts.forEach((x, i) => add(`RUN · gift ${i + 1}`, '', `${C} · reading.gifts[${i}]`, x)); R.costs.forEach((x, i) => add(`RUN · cost ${i + 1}`, '', `${C} · reading.costs[${i}]`, x));
+      R.scenes.forEach(([k, x], i) => add(`RUN · YOU WILL RECOGNISE IT · ${k}`, '', `${C} · reading.scenes[${i}][1]`, x));
+      add(`RUN · WHAT HELPS · ${R.verb}`, '', `${C} · reading.helps`, R.helps);
+      if (R.grow) note('RUN · WHAT HELPS · rows', `Grow: ${R.grow}. Release: ${R.release}.`);
+    }
+    // ── 4 · the type on the album (V5Views, TypeChips, TypeLine) ──
+    note('SCREEN 4 · THE TYPE ON THE ALBUM', `Chips: Archetype ${m.archetype} · Run ${cond}, ${g.score} of 7 · Mode ${t.mode.fn} (${t.mode.name} ${t.mode.presence}%)${t.need ? ` · Needs ${t.need.name} (${t.need.fn} ${t.need.presence}%)` : ''}. Run tile: "${g.runShort}".`);
+    add('TYPE · the line', t.name, '', t.line); sec[sec.length - 1].key = `TEMPLATED tpl_type · pattern + TEMPLATED tpl_type · mode.${g.rows[t.mode.el].rel} + TEMPLATED tpl_type · needs.${g.balanced || !need ? 'balanced' : need.el === t.mode.el ? 'same' : need.volume}`;
+    add('TYPE · what your chart asks for', 'tile "Start here"', '', g.rx); sec[sec.length - 1].key = g.balanced ? 'TEMPLATED tpl_rx_ribbon · clauses.balanced' : 'TEMPLATED tpl_rx_ribbon · pattern';
+    add('TYPE · your circle', `button: ${t.circle.cta}`, '', t.circle.head); sec[sec.length - 1].key = `TEMPLATED tpl_type · circle.${need ? 'head' : 'balanced'}`;
+    // ── 5 · the five energies: the sheet, the five rungs, the energy page under them ──
+    const yin = POLAR(stem) === 'Yin';
+    for (const el of order) {
+      const r = g.rows[el]; const jr = m.byEl[el]; const cell = `${m.core.hz}_${r.hz}`; const s = J.buildElementScreen(m, el); const E = `ENERGY ${r.name}`;
+      note(`SCREEN 5 · ${r.name.toUpperCase()}, YOUR ${r.fn.toUpperCase()}`, `${r.presence}% of the chart · amount band "${r.volume}" · pill "${PILL[r.pole]}" · relation label "${r.relLabel}"${g.first === el ? ' · the energy to start with' : ''}${t.mode.el === el ? ' · the mode' : ''}`);
+      add(`${E} · SHEET · headline`, `${r.name} is your ${r.fn}${r.isCore ? ' · yourself' : ''}`, `PAIR ${cell} · ${yin ? 'head_yin' : 'head'}`, r.head); sec[sec.length - 1].key = `PAIR ${cell} · ${yin ? 'head_yin' : 'head'}`;
+      add(`${E} · SHEET · story`, '', `PAIR ${cell} · ${yin ? 'story_yin' : 'story'}`, r.story);
+      if (r.cycle) add(`${E} · SHEET · caption`, '', '', r.cycle, true);
+      const nat = r.isCore ? [sl.self_nature, `${S} · ladder.self_nature`] : [LADDER.nature_pair[core]?.[r.name], `${TL} · nature_pair.${core}.${r.name}`];
+      add(`${E} · RUNG 1 · nature`, '', nat[1], nat[0]);
+      add(`${E} · RUNG 2 · function`, '', `${TL} · function_plain.${r.fn}`, LADDER.function_plain[r.fn]);
+      const iy = row('in_you', r.fn, r.volume); add(`${E} · RUNG 3 · in you`, `${r.presence}% of your chart · ${r.volume}`, iy[1], iy[0]);
+      const nt = row('notice', r.fn, LADDER_NOTICE_BAND[r.volume]); add(`${E} · RUNG 4 · you might notice`, `${LADDER_NOTICE_BAND[r.volume]} band`, nt[1], cap(nt[0])); sec[sec.length - 1].key = nt[1];
+      const tk = tryKey(r.fn, r.pole, r.volume); add(`${E} · RUNG 5 · try`, `pill "${PILL[r.pole]}"`, tk, ladderTry(r.fn, r.pole, r.volume)); sec[sec.length - 1].key = tk;
+      if (s) {
+        note(`${E} · ENERGY PAGE · cover`, `${s.elName} is your ${s.fnLabel} energy.${jr?.head ? ` ${jr.head}` : ''}${s.mech?.image ? ` · ${s.mech.image}` : ''} Then the five rungs above.`);
+        if (s.mech?.base) add(`${E} · ENERGY PAGE · THE RELATION`, r.isCore ? 'your core' : `${cap(s.mech.a)} ${s.mech.verb === 'feeds' ? 'feeds' : 'shapes'} ${cap(s.mech.b)}${s.mech.classic ? ` · 「${s.mech.classic}」` : ''}`, '', s.mech.base);
+        if (s.diag) { add(`${E} · ENERGY PAGE · THE RELATION · in your chart`, '', '', s.diag); if (!sec[sec.length - 1].key) sec[sec.length - 1].key = 'code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)'; }
+        if (s.verdict) add(`${E} · ENERGY PAGE · THE FUNCTION (teaser card)`, `${s.elName} is your ${s.fnLabel}.`, '', s.verdict);
+        if (s.mech?.turn) add(`${E} · ENERGY PAGE · WHAT IT MEANS NOW`, s.mech.turnLab || '', '', s.mech.turn);
+        const fr = s.fnReading || {}; const friction = jr.role === 'friction' || jr.coreExcess;
+        if (friction && fr.remedy && m.byEl[fr.remedy.el]) add(`${E} · ENERGY PAGE · THE REMEDY`, `${fr.characterLine?.verb || 'release'} ${s.elName} through ${fr.remedy.name}${fr.remedy.fn ? `, the ${fr.remedy.fn} energy` : ''}`, '', fr.remedy.rest);
+        else if (!friction && fr.edge && (fr.edge.lead || fr.edge.body)) add(`${E} · ENERGY PAGE · THE EDGE`, (fr.edge.domains || []).join(' · '), '', fr.edge.lead || fr.edge.body);
+        else if (fr.advise) add(`${E} · ENERGY PAGE · THE ADVICE`, '', '', fr.advise);
+      }
+    }
+    return sec;
+  };
+  // the charts: the three review charts, then births from 1946 to 2008 (a reader of 18 to 80) until every Day Master has each condition the engine yields
+  const pages = []; const seen = new Set(); const have = {}; const used = new Set();
+  const STEMS = '甲乙丙丁戊己庚辛壬癸'; const OWN = (k) => /^(STEM|STEM_BAND|CONDITION) |^PAIR \S+ · (head|story)|^TEMPLATED tpl_(ladder|type|codex_tests|rx_ribbon)/.test(k);
+  const push = (birth, hu, res, why) => { const { chart, m, g, stem } = res; const sec = sectionsOf(res); sec.forEach((x) => x.key && x.key.split(' + ').forEach((k) => seen.add(k)));
+    const age = 2026 - birth.year - (birth.month > 11 ? 1 : 0); const p = chart.pillars;
+    pages.push({ id: `D${String(pages.length + 1).padStart(3, '0')}`, group: 'daymaster', stem, condition: g.condition,
+      title: `${stem} ${m.archetype} (${POLAR(stem)} ${m.core.name}) · ${g.condition}, ${g.score} of 7 · ${g.type.name} · born ${birth.year}-${String(birth.month).padStart(2, '0')}-${String(birth.day).padStart(2, '0')} ${hu ? 'no birth hour' : `${birth.hour}:00`} · ${birth.gender} · age ${age} · pillars ${['year', 'month', 'day', 'hour'].map((k) => (p[k].stem || '·') + (p[k].branch || '·')).join(' ')}${why ? ` · ${why}` : ''}`,
+      sections: sec, exempt: ['Wood', 'Fire', 'Earth', 'Metal', 'Water', 'Body', 'Mind', 'Expression', 'Action', 'Order', ...(m.archetype || '').split(' ')] }); };
+  const REVIEW = [[{ year: 1995, month: 4, day: 29, hour: 18, location: 'Beijing', gender: 'male' }, 'the golden chart'], [{ year: 1990, month: 9, day: 17, hour: 5, location: 'Beijing', gender: 'male' }, 'chart B'], [{ year: 1995, month: 5, day: 13, hour: 16, location: 'Beijing', gender: 'female' }, 'the Balanced review chart']];
+  for (const [b, why] of REVIEW) { const res = compose(b, false); have[`${res.stem}|${res.g.condition}`] = 1; used.add(JSON.stringify(b)); push(b, false, res, why); }
+  let sd = 20261130; const rnd = () => ((sd = (sd * 1103515245 + 12345) % 2147483648) / 2147483648); const pool = [];
+  for (let i = 0; i < 6000; i++) { const y = 1946 + Math.floor(rnd() * 63); const birth = { year: y, month: 1 + Math.floor(rnd() * 12), day: 1 + Math.floor(rnd() * 28), hour: Math.floor(rnd() * 24), location: 'Beijing', gender: i % 2 ? 'male' : 'female' }; const hu = i % 5 === 0;
+    let res; try { res = compose(birth, hu); } catch { continue; } pool.push([birth, hu, res]); }
+  for (const c of ['Underfueled', 'Overfueled', 'Balanced']) for (const st of STEMS) { if (have[`${st}|${c}`]) continue;
+    // of the charts with this Day Master and condition, the one that reaches the most fresh units
+    let best = null; let bn = -1; for (const x of pool.filter((x) => x[2].stem === st && x[2].g.condition === c).slice(0, 12)) { const n = new Set(sectionsOf(x[2]).flatMap((q) => (q.key ? q.key.split(' + ') : [])).filter((k) => !seen.has(k))).size; if (n > bn) { bn = n; best = x; } }
+    if (best) { have[`${st}|${c}`] = 1; used.add(JSON.stringify(best[0])); push(best[0], best[1], best[2], ''); } }
+  for (let extra = 0; extra < 6; extra++) { let best = null; let bn = 0;
+    for (const x of pool.slice(0, 1500)) { if (used.has(JSON.stringify(x[0]))) continue; const n = new Set(sectionsOf(x[2]).flatMap((q) => (q.key ? q.key.split(' + ') : [])).filter((k) => OWN(k) && !seen.has(k))).size; if (n > bn) { bn = n; best = x; } }
+    if (!best || bn < 3) break; used.add(JSON.stringify(best[0])); push(best[0], best[1], best[2], `added for ${bn} fresh units`); }
+  // the unreached units, read raw
+  const SHOWN = /^STEM \S+ · (ladder\.|dm_claims|dm_mechanism|dm_overview|yourNature_desc|inscription|manifesto)|^STEM_BAND \S+ · yourNature_desc|^PAIR \S+ · (head|story)(_yin)?$|^CONDITION (overfueled|underfueled|balanced) · (run_headline|reading\.(mech|gifts|costs|scenes|helps))|^TEMPLATED tpl_ladder · |^TEMPLATED tpl_type · (pattern|mode\.|needs\.|circle\.)|^TEMPLATED tpl_codex_tests · |^TEMPLATED tpl_rx_ribbon · |^TEMPLATED tpl_now_line · /;
+  const miss = Object.keys(leaves).filter((k) => SHOWN.test(k) && !seen.has(k) && !/scenes\[\d\]\[0\]$/.test(k));
+  if (miss.length) pages.push({ id: 'D999', group: 'unreached', title: `Units of the section no sampled chart reaches (${miss.length}), read raw. tpl_now_line is not shown on the live sheet (the cover replaced it); tpl_codex_tests rows are engine-filled, so a row listed here may be reached in filled form`, sections: miss.map((k) => ({ head: 'UNIT', sub: '', key: k, text: leaves[k] })), exempt: [] });
+  const miss2 = Object.keys(leaves).filter((k) => /^PAIR \S+ · (carry(_yin)?\.\w+\.(clause|remedy)|mechanism(_yin)?\.(base|catalyst_turn|friction_turn)|cta_verdict|function\.advise_\w+)$/.test(k) && !seen.has(k));
+  if (miss2.length) pages.push({ id: 'D998', group: 'unreached', title: `Energy-page lines of the pair cells no sampled energy page shows (${miss2.length}), read raw`, sections: miss2.map((k) => ({ head: 'UNIT', sub: '', key: k, text: leaves[k] })), exempt: [] });
+  return pages;
+}
+
 export const SURFACES = { blueprint: { describe: 'THE ENERGY BLUEPRINT: the four parts as composed for real charts (greedy cover of the tpl_depth Blueprint units) plus the unreached units', build: blueprintSurface }, almanac: { describe: 'YOUR ALMANAC: the Day, Month and Year pages and the reminder as composed for real charts and dates (greedy cover of tpl_almanac) plus the unreached units', build: almanacSurface }, chapters: { describe: 'LIFE CHAPTERS, energy first: the chapters page as composed for real charts (greedy cover of every unit) plus the unreached units', build: chaptersSurface }, domains: { describe: 'THE DOMAINS By position: domain pages as the app renders them (By decade and By year included), greedy cover of every unit, plus the unreached units', build: domainsSurface }, function: { describe: 'the function page: definition, character, metric bars, keywords, remedy or advice and edge (150 compositions + 25 Balanced-chart pages)', build: functionSurface } };
+SURFACES.daymaster = { describe: 'THE DAY MASTER SECTION: one reader\'s whole Day Master reading in screen order (the revelation, the Day Master page, How am I running, the type, the five energies with sheet, rungs and energy page) for real charts, every Day Master and condition, plus the unreached units', build: dayMasterSurface };
+
+// STARS (神煞, the guests at the four gates; Beta 1 content audit 2026-11-30): one reader's Stars page in screen order
+// (DepthViews.jsx StarsPage, an Advisor reader): the title and the page note, the guests who help, the guests who test
+// (each with its name, its gate, its line and a reading per gate by tense, and the Empty Seat note), then the guests on
+// their way with the decades and the years. Composed by depthResolve.resolveStars for real births, as
+// tools/qa-reading-coverage.mjs builds them. Readers of 18 to 80 first (greedy until every unit they can reach is
+// read, then topped up to a spread of ten Day Masters × three conditions, both genders, hour known and unknown), then
+// a few readers under sixteen for the Year Gate "now" and Month Gate "coming" readings (S8). The rest is "unreached".
+async function starsSurface() {
+  const { calculateBaziChart } = await import(ROOT + 'Elementum_App/src/engine/calculator.js');
+  const { buildEnergyChart } = await import(ROOT + 'Elementum_App/src/engine/buildEnergyChart.js');
+  const { buildJourneyModel } = await import(ROOT + 'Elementum_App/src/components/journey/journeyData.js');
+  const { STEM_CARD_DATA } = await import(A + 'index.js');
+  const { resolveStars } = await import(ROOT + 'Elementum_App/src/components/reading/depthResolve.js');
+  const { STAR_UNITS } = await import(A + 'depthStars.js');
+  const TODAY = '2026-11-30'; const YEAR = 2026; const NOTE = 'The stars are an older, lighter layer of your reading. Each one is a guest that colours one part of your life at certain ages, and none of them outweighs the rest of your chart.';
+  const all = new Set(Object.keys(STAR_UNITS));
+  const sectionsOf = (S) => {
+    const sec = []; const add = (head, sub, u) => u && sec.push({ head, sub, key: u.key, text: u.draft ? '(placeholder)' : u.text });
+    add('TITLE', '', S.claim); sec.push({ head: 'PAGE NOTE', sub: '(fixed text on the screen)', key: '', text: NOTE, nonProse: true });
+    for (const [label, list] of [['GUESTS WHO HELP', S.help], ['GUESTS WHO TEST', S.test]]) for (const s of list) {
+      add(`${label} · ${s.en} (a star · ${s.zh})`, `${s.where} · chip line`, s.line);
+      for (const r of s.readings) { add(`READING · ${s.en}`, r.label || s.where, r); if (r.emptyNote) add(`EMPTY SEAT NOTE · under ${s.en}`, '', r.emptyNote); }
+    }
+    for (const s of S.arriving) { add(`GUESTS ON THEIR WAY · decade · ${s.en} (a star · ${s.zh})`, `${s.where} · chip line`, s.line); add(`READING · ${s.en}`, s.where, s.reading); }
+    for (const s of S.yearStars) add(`GUESTS ON THEIR WAY · year ${s.year} · ${s.en} · ${s.zh}`, '', s.reading);
+    return sec;
+  };
+  let sd = 20261130; const rnd = () => ((sd = (sd * 1103515245 + 12345) % 2147483648) / 2147483648);
+  const compose = (from, to) => {
+    const c = { year: from + Math.floor(rnd() * (to - from + 1)), month: 1 + Math.floor(rnd() * 12), day: 1 + Math.floor(rnd() * 28), hour: Math.floor(rnd() * 24), location: 'Beijing', gender: rnd() < 0.5 ? 'male' : 'female' }; const hu = rnd() < 0.25;
+    let chart; try { chart = calculateBaziChart(c); } catch { return null; }
+    const ec = buildEnergyChart(chart); const m = buildJourneyModel({ chart, ec, identity: {}, card: STEM_CARD_DATA[chart.pillars.day.stem] });
+    const S = resolveStars(chart, { hourUnknown: hu, condition: m.condition, roles: Object.fromEntries(Object.entries(m.byEl).map(([k, v]) => [k, v.role])), year: YEAR, today: TODAY });
+    const p = chart.pillars; const sec = sectionsOf(S);
+    return { c, hu, S, sec, stem: p.day.stem, condition: m.condition, cell: `${p.day.stem} ${m.condition}`,
+      title: `Stars · ${p.day.stem} ${EN[{ 甲: '木', 乙: '木', 丙: '火', 丁: '火', 戊: '土', 己: '土', 庚: '金', 辛: '金', 壬: '水', 癸: '水' }[p.day.stem]]} Day Master · ${m.condition} · ${c.gender} · age ${S.age} · ${hu ? 'no birth hour' : 'hour known'} · born ${c.year}-${c.month}-${c.day} ${c.hour}:00 · pillars ${['year', 'month', 'day', ...(hu ? [] : ['hour'])].map((g) => p[g].stem + p[g].branch).join(' ')}` };
+  };
+  const seen = new Set(); const pages = []; const cells = {}; const push = (x, group) => { x.sec.forEach((s) => s.key && seen.add(s.key)); cells[x.cell] = (cells[x.cell] || 0) + 1; pages.push({ id: `T${String(pages.length + 1).padStart(3, '0')}`, group, title: x.title, sections: x.sec, exempt: [] }); };
+  const fresh = (x) => x.sec.filter((s) => s.key && all.has(s.key) && !seen.has(s.key)).length;
+  // 1 · readers of 18 to 80: greedy, the page that reaches the most unread units first
+  const pool = []; for (let i = 0; i < 5000; i++) { const x = compose(1946, 2008); if (x && x.S.age >= 18 && x.S.age <= 80) pool.push(x); }
+  for (;;) { let best = null; let bn = 0; for (const x of pool) { if (x.used) continue; const n = fresh(x); if (n > bn) { bn = n; best = x; } } if (!best) break; best.used = true; push(best, 'adult'); }
+  // 2 · the spread: every Day Master × condition cell read at least three times, 112 adult pages in all
+  for (const x of pool) { if (pages.length >= 112) break; if (x.used || (cells[x.cell] || 0) >= 3) continue; x.used = true; push(x, 'adult'); }
+  for (const x of pool) { if (pages.length >= 112) break; if (x.used) continue; x.used = true; push(x, 'adult'); }
+  // 3 · readers under sixteen (S8): greedy over the units only they reach, at most 8 pages
+  const young = []; for (let i = 0; i < 1500; i++) { const x = compose(2011, 2018); if (x && x.S.age < 16) young.push(x); }
+  for (let k = 0; k < 8; k++) { let best = null; let bn = 0; for (const x of young) { if (x.used) continue; const n = fresh(x); if (n > bn) { bn = n; best = x; } } if (!best) break; best.used = true; push(best, 'young'); }
+  const miss = [...all].filter((k) => !seen.has(k)).sort();
+  if (miss.length) pages.push({ id: 'T999', group: 'unreached', title: `Units no sampled page reaches (${miss.length}), read raw`, sections: miss.map((k) => ({ head: 'UNIT', sub: '', key: k, text: STAR_UNITS[k] })), exempt: [] });
+  return pages;
+}
+SURFACES.stars = { describe: 'STARS: one reader\'s Stars page in screen order (guests who help, who test, on their way by decade and year) as composed by resolveStars for real births (greedy cover of tpl_stars, a spread of Day Masters, conditions, genders and ages 18 to 80, a few readers under sixteen) plus the unreached units', build: starsSurface };
 
 export function toMarkdown(pages, group) {
   const parts = [`# ${group} · pages as read`, ''];
