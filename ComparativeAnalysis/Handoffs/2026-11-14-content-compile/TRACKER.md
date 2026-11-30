@@ -98,3 +98,18 @@ Stage 2, the design pass, starts now on the owner's standing instruction.
 - With the owner: R4-1 to R4-15 (season rules, https://claude.ai/artifact/11eQHMmEXHe6VauefzpAge) and AU-1 to AU-16 (the re-audit's decisions, https://claude.ai/artifact/BkYQfBRiukVBC9yMZMMvym).
 - Reader-visible since the design director's last capture: the three teasers, the 248 audit fixes, straight apostrophes in the depth station.
 
+## Design pass rulings (stage 2)
+
+| Code | Ruling | Where ruled | State |
+|---|---|---|---|
+| PB-A1 | A: the scroll strips take the energy sheet slot | coordinator session | built |
+| PB-A2 | A: the Blueprint's locked rows stay locked | coordinator session | to build (P6) |
+| DP-ART1 | A: the eight test sets' look approved; paint the remaining 43 | both sessions | in progress |
+| DP-OB1 | Superseded. The owner, in the design session: "I don't like the line of Find Your Day Master"; then DP-OB1b C: the welcome line is "Ten signs. Five energies. Which one are you?" | design session | live |
+| DP-OB2 | Superseded by the owner's B in the design session: the ten plates show one at a time as a cross-fade, not a grid | design session | live |
+| DP-AL1 | A: the wheel straight after the type line, the chips under it | both sessions | to build |
+| R4-1 to R4-15 | R4-1 B, R4-7 B, R4-15 B, the rest A | Domains session | live (b3f4f4a) |
+| AU-1 to AU-16 | A on each, in the Domains session. Live: AU-1, 3, 4, 5, 8, 10, 11, 14, 16 and the AU-7 engine half. Drafted and held: AU-2, 6, 7 notes, 9, 12, 13, rest of 5. Timing (AU-WHEN) and the Day-seat definition wording (AU-3D) are with the owner | Domains session | part live |
+
+Note: the owner sometimes answers a packet in the section's own session as well as here. Where the two differ, the later and more specific answer stands, and the session that received it tells the coordinator.
+
