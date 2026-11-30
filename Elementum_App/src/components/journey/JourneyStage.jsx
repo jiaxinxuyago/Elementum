@@ -81,7 +81,7 @@ import { K2_FUNCTIONS } from '../../content/k2.js';
 import { JOURNEY_DEFS } from './journeyDefs.js';
 import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
-import { EnergyLadder, NameRung, DomainMap, ArtSlot, FN_ART, PERSONA_ART } from './EnergyJourney.jsx';
+import { EnergyLadder, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
 import { resolveAlmanac } from '../dashboard/almanac/almanacResolve.js';
@@ -1154,19 +1154,13 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         (the three-beat construct, D14), and the chips come
                         after it. */}
                     {EJ_LIVE ? (
-                      DP2 ? (
-                        /* owner 2026-11-30: the function page's painting is the reader's Day Master meeting this
-                           energy (the stem's scroll strip), as a vertical strip beside the text */
-                        <div className="ej-fnrow strip">
-                          <p className="body2 el-fnbody">{elScreen.fnReading.define}</p>
-                          <SectionArt src={stripArt(dmStem, elScreen.el)} shape="strip" />
-                        </div>
-                      ) : (
-                      <div className="ej-fnrow">
-                        <ArtSlot src={FN_ART(elScreen.fnKey)} className="ej-fnart" alt={`${elScreen.fnLabel}, painted`} />
+                      /* owner 2026-11-30: the function page's painting is the reader's Day Master meeting this
+                         energy (the stem's scroll strip), as a vertical strip beside the text. Live on both
+                         sites (owner DP-REL2 A, 2026-11-30): the generic round function painting is retired. */
+                      <div className="ej-fnrow strip">
                         <p className="body2 el-fnbody">{elScreen.fnReading.define}</p>
+                        <SectionArt src={stripArt(dmStem, elScreen.el)} shape="strip" />
                       </div>
-                      )
                     ) : <p className="body2 el-fnbody" style={{ margin: '8px 0 0' }}>{elScreen.fnReading.define}</p>}
                     {/* THE CHARACTER (owner 2026-10-14, the eyebrow rulings):
                         the page is three moves under three eyebrows, THE

@@ -184,3 +184,13 @@ Open for the Beta 1 design pass, from the design director's closing note:
 - Painted and unplaced: guide_consultant, guide_codex, and the five fn_* masters (not for function pages).
 - Captures: Chromium is at /opt/pw-browsers/chromium; pass executablePath, and start the dev server in the same shell command as the script.
 - The weekly store-build reminder lives in the Day Master session (coordinator); if that session closes, the Beta 1 session takes it over (PM_02 STORE-3).
+
+## Owner rulings for the Beta 1 design pass (given to the design director, 2026-11-30)
+
+The owner said "Proceed to the Beta 1 design pass" and answered four questions. These override anything above that differs.
+
+1. **Where it runs: a fresh session.** The design director's session hands over and closes.
+2. **Order: design now.** The design pass starts at once, on layout and paintings only, without waiting for Part 1 (the content audit). Screens whose words the audit later changes are re-captured at the end. Do not edit reading words; a line that does not fit goes to the coordinator.
+3. **New paintings: one test per set first.** The seven unfinished sections need about 15 to 20 new paintings (birth steps, Almanac month, compatibility control and same-element pairs, an energy page cover per Day Master). Paint one test for each new set, show the owner, and paint the rest of a set only after the owner approves its look. Each painting spends paid Figma AI credits.
+4. **Release: dev link only, and the one round painting fixed now.** All Beta 1 design work sits behind the dev-only switch; ask the owner before anything reaches elementum.life. The round generic function painting on elementum.life was replaced on both sites with the Day Master strip the same day (DP-REL2 A), so the function page is now the same on both links and no round painting is live.
+
