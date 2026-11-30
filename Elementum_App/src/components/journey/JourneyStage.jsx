@@ -991,12 +991,12 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   <LeafReader id="run" title="How am I running?" route="section:run" Use={Use}
                     units=".mg-runhead, .mg-cr > .mg-sec, .mg-bpdoor"
                     next={depth ? { label: 'Your domains', title: v5Next.domains, art: SECTION_ART.domains, onGo: () => openDepth('domains', null, 'catalogue') } : null}>
-                    <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon} art={DP2 ? dmArt(dmStem, 3) : null}
+                    <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon} art={DP2 ? dmArt(dmStem, 2) : null}
                       balance={<Balance m={m} g={merged} sealSrc={sealSrc} fnNoun={fnNoun} Use={Use} />}
                       onBlueprint={depth ? () => openDepth('blueprint', null, 'run') : null} />
                   </LeafReader>
                 ) : (
-                <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon} art={DP2 ? dmArt(dmStem, 3) : null}
+                <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon} art={DP2 ? dmArt(dmStem, 2) : null}
                   onBlueprint={depth ? () => openDepth('blueprint', null, 'run') : null} />
                 )}
               </div></div>

@@ -150,3 +150,5 @@ Eight of fifteen reach 80. Below the bar: onboarding, Stars, Blueprint, Almanac,
 
 **What Beta 1 inherits.** The switch `DP2_LIVE`; the paintings pipeline (`tools/build-ink-art.mjs`, masters in `Design/Assets`, prompts in `Ink_Painting_Prompts.json`); P6 final captures of Domains and Blueprint, to retake once the Domains wording settles; the seven sections under 80.
 
+**After the note (2026-11-30).** The owner ruled DP-REL1 A (dev link only) and PB-CLOSE A (Pre-Beta accepted as it stands; the seven sections under 80 open Beta 1), with one correction: no painting as a circular snippet; a box thumbnail or a vertical strip, as on the revelation. The "How you run" card now carries the stem's D2 painting as a vertical boxed strip beside the text. The rule is recorded in `Ink_Painting_System.md`. Beta 1 also inherits one release step: when `DP2_LIVE` goes true, the small round function painting on elementum.life is replaced by the wide band.
+

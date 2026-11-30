@@ -403,8 +403,8 @@ export function RunPage({ m, g, nature, Use, condIcon, onBlueprint, balance = nu
         {/* V5 (R11): the page opens on the balance — what adds to you, what spends you */}
         {balance || <Dial score={g.score} condition={g.condition} />}
         <h2 className="mg-h">{g.runHeadline}</h2>
-        {art ? <SectionArt src={art} shape="leaf" /> : null}
-        {nature ? <p className="mg-nature">{nature}</p> : null}
+        {/* the painting runs down one side as a vertical strip, as on the revelation's energy cards (owner 2026-11-30) */}
+        {art && nature ? <div className="mg-natrow"><p className="mg-nature">{nature}</p><SectionArt src={art} shape="strip" /></div> : nature ? <p className="mg-nature">{nature}</p> : null}
       </div>
       {R ? (
         <div className="cardstock mg-cr">

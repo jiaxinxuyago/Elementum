@@ -202,3 +202,14 @@ The images in these pages are embedded JPEGs, so each file is self-contained.
 3. **Energy heroes.** Test Metal yang and yin, then batch 8.
 4. **D-geng-3 repaint.** The branch must bow against the blade's edge.
 5. **Function vignettes and persona seals.** Write the spec first, with the owner, then test.
+
+## The composition rule: a box or a vertical strip, never a round crop (owner 2026-11-30)
+
+The owner's words, on the first "How you run" card, where a painting had been cropped to a soft circle: "I'd not approve this type of composition with a circular snippet of the illustration, it should either be a box thumbnail or vertical, take our revelation journey as an example".
+
+- A painting is shown as a **box thumbnail** (a rectangle with the card's corner radius), a **band** across a card, or a **vertical strip** down one side of a card, as the scroll strips sit on the revelation's energy cards.
+- No circular crop and no radial fade to a circle, on any painting.
+- This is about paintings only. The ink dots, the stem plates, the seal and the wheel are signs and keep their round forms.
+- In code: `SectionArt` shapes `band`, `tile`, `leaf` (now a box) and `strip` in `src/components/journey/sectionArt.css`. Do not add a radial mask.
+- Still round on elementum.life until `DP2_LIVE` is released: the small function painting (`.ej-fnart`). On the dev site it is already the wide band.
+

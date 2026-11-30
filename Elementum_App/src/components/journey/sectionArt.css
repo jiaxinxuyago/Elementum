@@ -30,3 +30,11 @@
 /* a wide one-corner painting (the Day Master's D1): show its whole width */
 .sec-art.band.wide{ height:150px; background-size:cover; background-position:center 70%; }
 @media (max-height: 700px){ .sec-art.band.tall{ height:150px; } .sec-art.band.wide{ height:118px; } }
+/* THE COMPOSITION RULE (owner 2026-11-30): "I'd not approve this type of composition with a circular
+   snippet of the illustration, it should either be a box thumbnail or vertical, take our revelation
+   journey as an example". A painting is a box thumbnail or a vertical strip, never a round crop. */
+.sec-art.leaf{ -webkit-mask-image:none; mask-image:none; shape-outside:none; border-radius:12px; margin:2px 0 6px 12px; }
+.sec-art.strip{ width:104px; align-self:stretch; min-height:170px; border-radius:12px; background-position:center; }
+.jny .mg-natrow{ display:flex; gap:12px; align-items:stretch; border-top:1px dotted rgba(139,115,85,.3); padding-top:10px; }
+.jny .mg-natrow .mg-nature{ border-top:0; padding-top:0; flex:1; min-width:0; }
+@media (max-height: 700px){ .sec-art.strip{ width:88px; } }
