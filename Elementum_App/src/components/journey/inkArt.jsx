@@ -16,6 +16,11 @@
 import { useEffect, useState } from 'react';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 import './sectionArt.css';
+import { DP2_LIVE } from '../../liveFlags.js';
+
+// the second half of the design pass: the dev site only until the owner releases it
+export const DP2 = DP2_LIVE || IS_DEV_TOOLS;
+if (DP2 && typeof document !== 'undefined') document.documentElement.classList.add('dp2');
 
 const STEM_PY = { 甲: 'jia', 乙: 'yi', 丙: 'bing', 丁: 'ding', 戊: 'wu', 己: 'ji', 庚: 'geng', 辛: 'xin', 壬: 'ren', 癸: 'gui' };
 const YANG = { 甲: 1, 丙: 1, 戊: 1, 庚: 1, 壬: 1 };

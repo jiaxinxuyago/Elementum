@@ -16,7 +16,7 @@
 import { useState } from 'react';
 import './depth.css';
 import { EnergyChaptersPage } from './ChaptersViews.jsx';
-import { SectionArt, STAR_FAMILY } from './inkArt.jsx';
+import { DP2, SectionArt, STAR_FAMILY } from './inkArt.jsx';
 
 const GATE_NAME = { year: 'Early', month: 'Rising', day: 'Home', hour: 'Late' };
 const GATE_AGES = { year: 'birth–15', month: '16–34', day: '35–47', hour: '48 on' };
@@ -251,15 +251,16 @@ export function StarsPage({ S, tier, onUpgrade, Use }) {
 // ── Energy Blueprint ─────────────────────────────────────────────────
 const Lab = ({ children }) => <b className="el-funclab">{children}</b>;
 const Meta = ({ children }) => <span className="dp-seatmeta">{children}</span>;
-export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use }) {
+export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null }) {
   const head = (
-    <div className="cardstock dp-head dp-deep"><span className="laylab">{tier !== 'advisor' && <Use id="ico-lock" className="dp-labic" />}YOUR ENERGY BLUEPRINT</span><span className="serifline el-teasetitle dp-title">{B.title}</span>
+    <div className="cardstock dp-head dp-deep">{art ? <SectionArt src={art} shape="band wide" /> : null}<span className="laylab">{tier !== 'advisor' && <Use id="ico-lock" className="dp-labic" />}YOUR ENERGY BLUEPRINT</span><span className="serifline el-teasetitle dp-title">{B.title}</span>
       <p className="body2" style={{ margin: 0 }}>The decoding of your chart: why the rest of your reading comes out the way it does.</p></div>
   );
   if (tier !== 'advisor') return (
     <>
       {head}
-      {['Your structure', 'What your chart runs on and lacks', 'Seen and unseen', 'Pairings and clashes'].map((t) => <div key={t} className="cardstock dp-lockrow"><Use id="ico-lock" className="dp-labic" />{t}</div>)}
+      {/* PB-A2 A (owner 2026-11-29): the rows stay locked, and each says in plain words what it holds */}
+      {[['Your structure', 'The shape your chart takes and the force that leads it.'], ['What your chart runs on and lacks', 'The energy your chart needs most and the one it holds too much of.'], ['Seen and unseen', 'What shows on the surface of your chart and what works underneath.'], ['Pairings and clashes', 'Where your gates join forces and where they pull against each other.']].map(([t, d]) => <div key={t} className="cardstock dp-lockrow"><Use id="ico-lock" className="dp-labic" />{DP2 ? <span className="dp-lockt"><b>{t}</b><small>{d}</small></span> : t}</div>)}
       <Lock tier="Advisor" what="The four parts of your Blueprint open with Advisor." onUpgrade={onUpgrade} />
     </>
   );

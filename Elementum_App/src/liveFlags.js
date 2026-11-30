@@ -66,3 +66,12 @@ export const BLUEPRINT_RULES_LIVE = true;
 // the Day Master page, the type share card), which stays the Day Master
 // session's switch.
 export const RS_LIVE = true;
+
+// DP2_LIVE — the second half of the Pre-Beta design pass (the Blueprint's
+// painting and plain row meanings, the run page's edge painting, the wide
+// function painting, the Daily Draw painting, the taller locked year band).
+// Owner 2026-11-30: "do not push to Elementum.life but park the updates in the
+// dev link first", and ask before either link changes. Off here means the dev
+// site only (DP2 = DP2_LIVE || IS_DEV_TOOLS in inkArt.jsx). Flip to true only on
+// the owner's word.
+export const DP2_LIVE = false;

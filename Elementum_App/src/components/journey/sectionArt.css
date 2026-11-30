@@ -21,3 +21,12 @@
 @media (max-height: 700px){ .sec-art.band{ height:112px; } .sec-art.leaf{ width:108px; height:108px; } }
 /* inside a button card the journey's own background rules outrank the ones above */
 .jny .sec-art.tile{ background-size:cover !important; background-position:center 56% !important; background-color:transparent !important; background-repeat:no-repeat !important; border-radius:10px; }
+/* the Blueprint's locked rows say what each holds (PB-A2 A) */
+.jny .dp-lockrow .dp-lockt{ display:flex; flex-direction:column; gap:2px; min-width:0; text-align:left; }
+.jny .dp-lockrow .dp-lockt b{ font-weight:600; }
+.jny .dp-lockrow .dp-lockt small{ font-family:'EB Garamond',Georgia,serif; font-size:13.5px; line-height:1.35; color:var(--inkSoft, #5a5048); letter-spacing:0; text-transform:none; font-weight:400; }
+/* a taller band for a screen whose lower half would otherwise be bare */
+.sec-art.band.tall{ height:230px; background-position:center 58%; }
+/* a wide one-corner painting (the Day Master's D1): show its whole width */
+.sec-art.band.wide{ height:150px; background-size:cover; background-position:center 70%; }
+@media (max-height: 700px){ .sec-art.band.tall{ height:150px; } .sec-art.band.wide{ height:118px; } }
