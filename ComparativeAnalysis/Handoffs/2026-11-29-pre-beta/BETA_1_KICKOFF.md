@@ -162,3 +162,25 @@ The sixteen AU rulings and R4-1 to R4-15 all landed before Pre-Beta (owner, 2026
 5. Four strained notes; two routes that serve two paths.
 Scores at the re-audit, before these batches: Domains 3.44, Blueprint 2.84, seat readings 3.33 (mean B of 5). Not re-scored since.
 
+
+
+## Dev versus live at Pre-Beta close (2026-11-30, main d7a10414)
+
+Both painting corrections are on dev. `DP2_LIVE = false`, so elementum.life is unchanged; release is that one switch, on the owner's word only.
+
+Visible on dev.elementum.life and not on elementum.life:
+1. Your reading, the run chip, "How you run", first card: a vertical painting strip beside the paragraph.
+2. Any energy, the function page: the Day Master's scroll strip beside the text. Production still shows a small round generic painting (`.ej-fnart`), which both of the owner's rules reject; it is left there for the side-by-side comparison and goes when DP2 is released.
+3. Energy Blueprint: a painting heads the page; each locked row has a plain line under its title.
+4. Guidance, Elemental Draw start state: a painting under the button.
+5. Guidance, Energy Manual start state: a painting under the button.
+6. Guidance, Self-Report start state: a painting at the foot.
+7. Almanac, Year, locked view: a taller painting.
+
+Open for the Beta 1 design pass, from the design director's closing note:
+- The energy page cover still uses the ten element heroes (by element and polarity, not by stem). Under the owner's rule it should show the Day Master meeting the energy; a tall strip in that wide band needs a layout.
+- The Pre-Beta scores are the design director's own reading, not an outside audit.
+- SectionArt shapes: band, band low, band tall, band wide, tile, leaf (now a box), strip. Never add a radial mask.
+- Painted and unplaced: guide_consultant, guide_codex, and the five fn_* masters (not for function pages).
+- Captures: Chromium is at /opt/pw-browsers/chromium; pass executablePath, and start the dev server in the same shell command as the script.
+- The weekly store-build reminder lives in the Day Master session (coordinator); if that session closes, the Beta 1 session takes it over (PM_02 STORE-3).
