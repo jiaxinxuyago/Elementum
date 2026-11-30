@@ -38,3 +38,5 @@
 .jny .mg-natrow{ display:flex; gap:12px; align-items:stretch; border-top:1px dotted rgba(139,115,85,.3); padding-top:10px; }
 .jny .mg-natrow .mg-nature{ border-top:0; padding-top:0; flex:1; min-width:0; }
 @media (max-height: 700px){ .sec-art.strip{ width:88px; } }
+/* the tall Day Master painting often sits right of centre */
+.jny .mg-natrow .sec-art.strip{ background-position:68% center; }

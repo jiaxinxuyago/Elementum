@@ -64,7 +64,7 @@ import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
 import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs } from './MergedViews.jsx';
-import { DP2, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
+import { DP2, SectionArt, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
 import { LADDER, STEM_LADDER } from '../../content/ladder.js';
 import { MERGE_V1 } from './mergeFlag.js';
@@ -1154,10 +1154,19 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         (the three-beat construct, D14), and the chips come
                         after it. */}
                     {EJ_LIVE ? (
+                      DP2 ? (
+                        /* owner 2026-11-30: the function page's painting is the reader's Day Master meeting this
+                           energy (the stem's scroll strip), as a vertical strip beside the text */
+                        <div className="ej-fnrow strip">
+                          <p className="body2 el-fnbody">{elScreen.fnReading.define}</p>
+                          <SectionArt src={stripArt(dmStem, elScreen.el)} shape="strip" />
+                        </div>
+                      ) : (
                       <div className="ej-fnrow">
                         <ArtSlot src={FN_ART(elScreen.fnKey)} className="ej-fnart" alt={`${elScreen.fnLabel}, painted`} />
                         <p className="body2 el-fnbody">{elScreen.fnReading.define}</p>
                       </div>
+                      )
                     ) : <p className="body2 el-fnbody" style={{ margin: '8px 0 0' }}>{elScreen.fnReading.define}</p>}
                     {/* THE CHARACTER (owner 2026-10-14, the eyebrow rulings):
                         the page is three moves under three eyebrows, THE

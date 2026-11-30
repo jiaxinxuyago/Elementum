@@ -213,3 +213,12 @@ The owner's words, on the first "How you run" card, where a painting had been cr
 - In code: `SectionArt` shapes `band`, `tile`, `leaf` (now a box) and `strip` in `src/components/journey/sectionArt.css`. Do not add a radial mask.
 - Still round on elementum.life until `DP2_LIVE` is released: the small function painting (`.ej-fnart`). On the dev site it is already the wide band.
 
+## The subject rule on energy surfaces: the reader's Day Master meeting that energy (owner 2026-11-30)
+
+The owner's words, on a function page that showed a pavilion and a bridge for Order: "The function page illustration must have imageries related to its day master and the energy. For example, if fire is the order energy of the blade, the image should be illustrated as the blade forged in fire as what we've done for the revelation journey."
+
+- On any energy surface (the function page, the energy sheet, the energy page, any energy card) the painting is the stem's own object meeting that element: the fifty scroll strips, `stripArt(stem, el)`.
+- The function page shows that strip as a vertical boxed strip beside the text (dev site, behind `DP2_LIVE`).
+- The five generic function paintings (`fn_body`, `fn_mind`, `fn_expression`, `fn_action`, `fn_order`) are **not approved for use**. Their masters stay in `Design/Assets/DesignPass/`. elementum.life still shows them, small and round, until the owner releases the change.
+- Open for Beta 1: the energy page's cover band still uses the ten element heroes (`hero_{el}_{yang|yin}`), which are by element and polarity, not by stem. Under this rule it should carry the stem's strip; that needs a layout for a tall painting in a wide band.
+
