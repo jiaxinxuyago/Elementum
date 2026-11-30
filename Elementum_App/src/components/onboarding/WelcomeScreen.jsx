@@ -7,6 +7,7 @@
 // ===================================================================
 
 import { useEffect, useState } from 'react';
+import { DP1 } from '../../designPass.js';
 import { INK, INK_SOFT, SILK, BRONZE_DARK, StatusBar } from '../../styles/tokens.jsx';
 import { useAuth } from '../../store/authContext.jsx';
 import { useChart } from '../../store/chartContext.jsx';
@@ -104,7 +105,7 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
       {/* Pre-Beta P1 (owner DP-OB2 B, 2026-11-29): the ten Day Masters shown one at a time, each
           plate cross-fading into the next with its name. One large plate, not a ring, so it does
           not read as the loading screen. The plates are the stems' own; nothing is redrawn. */}
-      <WelcomePlates />
+      {DP1 ? <WelcomePlates /> : null}
 
       {/* Wordmark + tagline — ELEMENTUM sets the mark, single italic line below */}
       <div
@@ -144,7 +145,7 @@ export default function WelcomeScreen({ onContinue, onEnterApp }) {
             letterSpacing: 0.1,
           }}
         >
-          Ten signs. Five energies.<br />Which one are you?
+          {DP1 ? <>Ten signs. Five energies.<br />Which one are you?</> : <>Your elemental energy,<br />read from the moment you were born.</>}
         </p>
       </div>
 

@@ -64,7 +64,7 @@ import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
 import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs } from './MergedViews.jsx';
-import { DP2, SectionArt, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
+import { DP1, DP2, SectionArt, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
 import { LADDER, STEM_LADDER } from '../../content/ladder.js';
 import { MERGE_V1 } from './mergeFlag.js';
@@ -203,10 +203,10 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   // the energy hero (owner 2026-11-05, migrate to the minimal style now): the painted hero per energy and
   // yin/yang when it exists, the library landscape until it does (inkArt.jsx)
   const dmStem = chart?.dayMaster?.stem;
-  const heroPage = useArtSrc(elOpen ? energyHero(elOpen, dmStem) : null, elOpen ? elementArt(elOpen, dmStem) : null);
-  const heroSheet = useArtSrc(sheetEl ? energyHero(sheetEl, dmStem) : null, sheetEl ? elementArt(sheetEl, dmStem) : null);
+  const heroPage = useArtSrc(DP1 && elOpen ? energyHero(elOpen, dmStem) : null, elOpen ? elementArt(elOpen, dmStem) : null);
+  const heroSheet = useArtSrc(DP1 && sheetEl ? energyHero(sheetEl, dmStem) : null, sheetEl ? elementArt(sheetEl, dmStem) : null);
   // the energy sheet shows the stem's scroll strip for this energy (owner PB-A1 A, 2026-11-29: the strips take the pair paintings' slot)
-  const stripSheet = useArtSrc(sheetEl ? stripArt(dmStem, sheetEl) : null, null);
+  const stripSheet = useArtSrc(DP1 && sheetEl ? stripArt(dmStem, sheetEl) : null, null);
   const finishRef = useRef(null);
   const [posOpen, setPosOpen] = useState(null);    // element-page position accordion (position id)
   const [elSec, setElSec] = useState(null);        // element section detail ('mech' | 'fn' | 'dom') — fn re-split as the function reading's home (owner re-org 2026-09-02)
@@ -1157,7 +1157,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                       /* owner 2026-11-30: the function page's painting is the reader's Day Master meeting this
                          energy (the stem's scroll strip), as a vertical strip beside the text. Live on both
                          sites (owner DP-REL2 A, 2026-11-30): the generic round function painting is retired. */
-                      <div className="ej-fnrow strip">
+                      <div className={`ej-fnrow${DP1 ? ' strip' : ''}`}>
                         <p className="body2 el-fnbody">{elScreen.fnReading.define}</p>
                         <SectionArt src={stripArt(dmStem, elScreen.el)} shape="strip" />
                       </div>

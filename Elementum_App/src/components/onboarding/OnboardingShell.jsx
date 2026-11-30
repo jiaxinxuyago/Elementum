@@ -16,6 +16,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useTransform, useMotionValueEvent, animate } from 'framer-motion';
 import { INK, INK_SOFT, INK_LIGHT, SILK, SILK_FOLD, BRONZE_MID, BRONZE_DARK, StatusBar } from '../../styles/tokens.jsx';
+import { DP1 } from '../../designPass.js';
 
 // -------------------------------------------------------------
 // PickerRow — one wheel value. Opacity + scale fall off smoothly
@@ -363,12 +364,13 @@ export function OnboardingShell({
   stepLabel,
   progressValue,
   eyebrow,   // overrides the "Step N of Y" counter line (e.g. friend flow: "Their birth · 1 of 5")
-  pillar = null,   // 0-3: which of the four pillars this step fills (Pre-Beta P1); null hides the strip
+  pillar: pillarProp = null,   // 0-3: which of the four pillars this step fills (Pre-Beta P1); null hides the strip
 }) {
   const progress =
     typeof progressValue === 'number' ? progressValue : step / total;
   const displayStep = stepLabel != null ? stepLabel : step;
   // short phones (iPhone SE height): the pillar strip shrinks so Back and Continue stay on screen
+  const pillar = DP1 ? pillarProp : null;   // the dev bar's "before" view hides the strip
   const shortScreen = typeof window !== 'undefined' && window.innerHeight < 720;
 
   return (

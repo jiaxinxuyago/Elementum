@@ -194,3 +194,12 @@ The owner said "Proceed to the Beta 1 design pass" and answered four questions. 
 3. **New paintings: one test per set first.** The seven unfinished sections need about 15 to 20 new paintings (birth steps, Almanac month, compatibility control and same-element pairs, an energy page cover per Day Master). Paint one test for each new set, show the owner, and paint the rest of a set only after the owner approves its look. Each painting spends paid Figma AI credits.
 4. **Release: dev link only, and the one round painting fixed now.** All Beta 1 design work sits behind the dev-only switch; ask the owner before anything reaches elementum.life. The round generic function painting on elementum.life was replaced on both sites with the Day Master strip the same day (DP-REL2 A), so the function page is now the same on both links and no round painting is live.
 
+## The dev bar's "before" view (owner 2026-11-30)
+
+The owner asked for a switch in the dev bar that shows the app as it was before the design pass, to compare on the dev link. It is built: dev bar, "Design pass", "New design" or "Before the pass". It stores `elm.dev.design` and reloads.
+
+- The switches live in one file, `Elementum_App/src/designPass.js`: `DP1` (the first half, live on both sites), `DP2` (the second half and all Beta 1 work, dev only), `DESIGN_BEFORE`. The classes `dp1`, `dp2` and `dp-before` are set on `<html>` for CSS.
+- **Every new design change must read `DP2` (or a CSS rule under `.dp2`)**, so "before" keeps meaning "before the whole pass" and elementum.life stays unchanged. `SectionArt` already returns nothing in the before view.
+- It compares layout and paintings only. The reading words are today's. Two things are approximate: the function page shows no painting (the old build showed an empty slot marker), and the Blade's repainted edge painting cannot switch back.
+- Production never reads the stored choice.
+

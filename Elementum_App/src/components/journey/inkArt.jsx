@@ -16,11 +16,10 @@
 import { useEffect, useState } from 'react';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 import './sectionArt.css';
-import { DP2_LIVE } from '../../liveFlags.js';
+import { DP1, DP2 } from '../../designPass.js';
 
-// the second half of the design pass: the dev site only until the owner releases it
-export const DP2 = DP2_LIVE || IS_DEV_TOOLS;
-if (DP2 && typeof document !== 'undefined') document.documentElement.classList.add('dp2');
+// the design pass switches live in src/designPass.js; re-exported for the views
+export { DP1, DP2 };
 
 const STEM_PY = { 甲: 'jia', 乙: 'yi', 丙: 'bing', 丁: 'ding', 戊: 'wu', 己: 'ji', 庚: 'geng', 辛: 'xin', 壬: 'ren', 癸: 'gui' };
 const YANG = { 甲: 1, 丙: 1, 戊: 1, 庚: 1, 壬: 1 };
@@ -65,7 +64,8 @@ const FEEDS = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', meta
 export const compatArt = (a, b) => { const x = String(a || '').toLowerCase(); const y = String(b || '').toLowerCase(); return FEEDS[x] === y ? sectionArt('compat', `${x}_${y}`) : FEEDS[y] === x ? sectionArt('compat', `${y}_${x}`) : null; };
 export function SectionArt({ kind, name, src = null, shape = 'band', className = '' }) {
   const path = src || sectionArt(kind, name);
-  const a = useArtSrc(path, null);
+  const a = useArtSrc(DP1 ? path : null, null);
+  if (!DP1) return null;   // the dev bar's "before" view: no section painting
   if (!a.painted) return <ArtTodo path={path} className="sec-todo" />;
   return <div className={`sec-art ${shape} ${className}`} style={{ backgroundImage: `url('${a.src}')` }} aria-hidden="true" />;
 }

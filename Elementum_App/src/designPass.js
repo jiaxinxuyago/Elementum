@@ -1,0 +1,30 @@
+// ===================================================================
+// ELEMENTUM · the design pass switches (one place)
+// ===================================================================
+// DP1  the first half of the Pre-Beta design pass (live on both sites): the
+//      welcome plates and line, the pillar strip on the birth steps, the
+//      wheel-first album, every section painting, the scroll strip on the
+//      energy sheet and the function page, the shorter Life Chapters page,
+//      the Almanac's Use-it box.
+// DP2  the second half and all Beta 1 design work: the dev site only, until
+//      the owner releases it (DP2_LIVE in liveFlags.js).
+//
+// THE DEV BAR'S "BEFORE" VIEW (owner 2026-11-30: "Post the older version on dev
+// using a switch button to present it from the dev bar"). On the dev site the
+// dev bar can turn both off, so the same screen shows as it was before the
+// pass. It is a layout and painting comparison: the reading words are today's.
+// New design work must read DP1 or DP2 from here so "before" keeps meaning
+// "before the whole pass". Production never reads the stored choice.
+// ===================================================================
+import { IS_DEV_TOOLS } from './devtools.js';
+import { DP2_LIVE } from './liveFlags.js';
+
+export const DESIGN_KEY = 'elm.dev.design';
+const stored = () => { try { return localStorage.getItem(DESIGN_KEY); } catch { return null; } };
+export const DESIGN_BEFORE = IS_DEV_TOOLS && stored() === 'before';
+export const DP1 = !DESIGN_BEFORE;
+export const DP2 = (DP2_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
+if (typeof document !== 'undefined') {
+  const c = document.documentElement.classList;
+  c.toggle('dp1', DP1); c.toggle('dp2', DP2); c.toggle('dp-before', DESIGN_BEFORE);
+}

@@ -22,6 +22,7 @@ import { buildEnergyChart } from '../../engine/index.js';
 import { buildIdentity } from '../reading/identity.js';
 import { buildJourneyModel } from '../journey/journeyData.js';
 import { buildVariableGroups, VARIABLE_REGISTRY_NOTE } from './devVariables.js';
+import { DESIGN_BEFORE, DESIGN_KEY } from '../../designPass.js';
 
 // Tier → pigment. Matches the pricing card gradients in DES_04 §19.
 const TIER_ACCENT = {
@@ -149,6 +150,23 @@ function DeviceShellToggle() {
           {d.label}{d.top !== null ? <span style={{ float: 'right', fontSize: 10, color: '#8b8172' }}>{d.top} · {d.bottom}</span> : null}
         </button>
       ))}
+    </div>
+  );
+}
+
+// THE DESIGN PASS, NEW OR BEFORE (owner 2026-11-30): flips every design-pass change off or on and
+// reloads, so the same screen can be compared. The switches are read once, in src/designPass.js.
+function DesignPassToggle() {
+  const pick = (v) => { try { if (v === 'before') localStorage.setItem(DESIGN_KEY, 'before'); else localStorage.removeItem(DESIGN_KEY); } catch { /* storage off */ } window.location.reload(); };
+  const opts = [['new', 'New design', 'the design pass, as built'], ['before', 'Before the pass', 'layout and art as on 29 Nov']];
+  return (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
+      {opts.map(([k, label, note]) => { const on = (k === 'before') === DESIGN_BEFORE; return (
+        <button key={k} type="button" onClick={() => pick(k)} aria-pressed={on}
+          style={{ textAlign: 'left', padding: '7px 10px', borderRadius: 6, border: `1px solid ${on ? '#8b7355' : '#3a342d'}`, background: on ? 'rgba(139,115,85,0.22)' : '#2a2621', color: on ? '#e0d5c1' : '#b8ad9a', cursor: 'pointer', fontSize: 12 }}>
+          {label}<span style={{ float: 'right', fontSize: 10, color: '#8b8172' }}>{note}</span>
+        </button>
+      ); })}
     </div>
   );
 }
@@ -326,6 +344,10 @@ function ChartView({ birthData, chart, tier, setTier, currentScreen, goto, seed,
           <Row k="Gender" v={birthData.gender || '—'} />
           {birthData.polarity && <Row k="Polarity" v={birthData.polarity} />}
         </div>
+      </DevSection>
+
+      <DevSection label="Design pass">
+        <DesignPassToggle />
       </DevSection>
 
       <DevSection label="Device shell">

@@ -17,7 +17,7 @@ import { useState } from 'react';
 // ===================================================================
 
 import './chapters.css';
-import { SectionArt } from './inkArt.jsx';
+import { DP1, SectionArt } from './inkArt.jsx';
 
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const FNI = { Body: 'fn-body', Mind: 'fn-mind', Expression: 'fn-expression', Action: 'fn-action', Order: 'fn-order' };
@@ -75,7 +75,8 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
   // THE SHORTER PAGE (owner N5 A, 2026-11-29; Pre-Beta design pass): the current chapter in full, the
   // current and the next decade with their lines, every other decade as a label with its lift meter,
   // and a lived chapter keeps its energy line. Every line stays reachable behind one switch.
-  const [full, setFull] = useState(false);
+  const [fullPick, setFull] = useState(false);
+  const full = fullPick || !DP1;   // the dev bar's "before" view: every line, as it was
   const allDec = L.chapters.flatMap((c) => c.decades).sort((x, y) => x.startYear - y.startYear);
   const nowIdx = allDec.findIndex((d) => d.tense === 'now');
   const nextStart = nowIdx >= 0 && allDec[nowIdx + 1] ? allDec[nowIdx + 1].startYear : null;
@@ -138,7 +139,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
           ))}
         </div>
       ))}
-      {seeker ? <button type="button" className="lc-full" onClick={() => setFull((v) => !v)}>{full ? 'Show the short page' : 'Show every chapter in full'}</button> : null}
+      {seeker && DP1 ? <button type="button" className="lc-full" onClick={() => setFull((v) => !v)}>{full ? 'Show the short page' : 'Show every chapter in full'}</button> : null}
       {!seeker && <Lock what="Your chapter and decade readings open with Seeker." onUpgrade={onUpgrade} />}
     </>
   );
