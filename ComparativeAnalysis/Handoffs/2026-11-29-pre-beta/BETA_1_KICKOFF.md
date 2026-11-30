@@ -1,6 +1,6 @@
 # Beta 1 · kickoff prompt for a new cloud session
 
-> **Status: DRAFT, filled in as the Pre-Beta stages close.** Do not start Beta 1 from this until the "Pre-Beta state" section says all three gates passed.
+> **Status: READY to use once the "Pre-Beta state" section below says the design correction has landed** (owner PB-CLOSE A, 2026-11-30: Pre-Beta is accepted as it stands).
 > **How to use:** start a new cloud session on `jiaxinxuyago/elementum` (branch `main`) and paste everything below the line.
 
 ---
@@ -30,16 +30,61 @@ You are starting the Beta 1 build of Elementum, a BaZi app (app in `Elementum_Ap
 - Anything that changes elementum.life for readers in a way they would notice, and anything about money, the engine or legal, is the owner's to rule.
 
 ## Part 1 · the automated content audit
-[TO FILL at the end of Pre-Beta: the audit's scope per section, the tools to run (`qa-reading-coverage`, the voice audit, each section's own audit), the scoring rubric, and what a pass is.]
+Pre-Beta's content was written by writer agents under scripted checks and sample-first rulings from the owner. Nobody has read all of it line by line, and only Domains has been audited since the humanized-language pass. Part 1 is that audit, for every section, run by sealed auditors: independent subagents that read assembled pages and never edit.
+
+**Method** (the established one: `ComparativeAnalysis/Evaluations/section-audit-2026-10-21/BRIEF.md`; page builder `ComparativeAnalysis/Prompts/audit/pages.mjs`; the most recent run is `…/section-audit-2026-10-21/domains/reaudit-2026-11-29/`):
+1. Build assembled pages per section for a spread of charts (all ten Day Masters, the three conditions, both genders, hour known and unknown, readers from 18 to 80).
+2. Sealed auditors, about 30 pages each, plus one cross-reader for consistency across pages. Each finding is MAJOR, MINOR or TWEAK with the station key, the quote and a proposed fix.
+3. TWEAK and MINOR fixes are adopted by the session when its gates pass and listed in PM_04 §4. MAJOR findings, and anything touching the engine, money or legal, go to the owner as rulings: one phone page, codes, recommended option first.
+4. Score each section (mean B of 5) and compare with its last score.
+
+**Scope, in this order** (least audited first):
+| Section | Last sealed audit | Add to the audit |
+|---|---|---|
+| Day Master: the revelation, the Day Master page, How am I running?, the energy sheet and pages, the type | none on the current text | the 495 humanized lines, the 30 band paragraphs, the 50 pair cells, the ladder rows |
+| Stars | never (R3 not run) | each derivation against the classical tables (`Handoffs/2026-10-17-domains/research/shensha-rules.md`); Stars needs a surface in `pages.mjs` |
+| Life Chapters | before the humanized batch | the 404 rewritten units; the `.b` variant for repeated lines |
+| Your Almanac | 2026-11-14 (B 3.38) | round two, the action lines, the humanized batch |
+| Compatibility, the Elemental Draw, the Self-Report | never | these three also need the humanized-language pass first (sample to the owner), then voice-registry rows |
+| Domains, the Blueprint, the seat readings | 2026-11-29 (3.44, 2.84, 3.33), before its AU batch | re-score after the AU batch; the seven engine follow-ups |
+
+**Tools that must pass before and after every batch:** `npm run check` (lint, engine regressions, every content generator's `--check`, the export check, the Domains gate, the seat gate), `node tools/voice-audit.mjs`, `node tools/qa-reading-coverage.mjs --n 1200` (0 failing lines on every section), `npm run build`. The language standard is `ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST.md`.
+
+**A pass is:** no MAJOR finding open, every section's mean B at 3.5 or above (propose the bar to the owner if this one is wrong), and the tools above clean.
 
 ## Part 2 · the design implementation
-[TO FILL at the end of the design pass: the design director's final brief per section, the art slots still to paint with their prompts, and the build order.]
+The design director's pass ended on 2026-11-30 with eight of fifteen sections at the owner's bar of 80, by the director's own scoring. Its plan, inventory, scores, decisions and Beta 1 inheritance are in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (read §7 first). The content that sits under every screen, and what changed, is in `CONTENT_HANDOFF_TO_DESIGN.md` in the same folder.
+
+**The owner's design rules, all in force:**
+- Do not redesign the dominance wheel, the five element signs, the stem signs or the background arts. No italic. Every ink dot carries its element sign. The taichi symbol appears wherever Yin or Yang is named. No screen more than 40% bare. Only ink lands on the paper.
+- **Paintings are never shown as a circular snippet** (owner 2026-11-30: "I'd not approve this type of composition with a circular snippet of the illustration, it should either be a box thumbnail or vertical, take our revelation journey as an example"). A painting is a box thumbnail or a vertical strip, as on the revelation's energy cards. Signs (ink dots, plates, the seal, the wheel) stay round.
+- Words are the station's. A line that does not fit a layout is changed through the station, not in the screen.
+- Show the owner real screens, on the golden chart, chart B and the Balanced chart, at 390×844 and 390×667, before a flow change goes live. Test one painting, then batch.
+
+**Where the design stands:** part of the pass is live on both sites; the second half is on dev.elementum.life only, behind `DP2_LIVE = false` in `src/liveFlags.js` (owner DP-REL1 A). Putting it on elementum.life is the owner's ruling.
+
+**Build order for what is left** (the seven sections under 80, lowest first where it matters most to a new reader):
+1. Onboarding (76): illustrate the seven birth steps; keep seven.
+2. The Blueprint (66 free, 70 paid): structure diagrams; break up the long paid pages; check the route notes at 390×667.
+3. Compatibility (73): the result rebuilt in the journey's card language; six paintings missing (five controlling pairs, one same-element).
+4. Your Almanac (79): month and day paintings; the void-day explanation (needs one line of words).
+5. Stars (78): the card layout; a painting per guest only if the owner wants one.
+6. Guidance (74): the Consultant and the Codex.
+7. Profile and the birth chart (70): not yet redesigned; the "Patterns" layer is empty.
+8. Left from the content handoff: the five-rung card on the energy pages; the small element sign and uneven percentage on the energy cards; Life Chapters' "In Career," chips.
+9. An outside audit against the rubric in `ComparativeAnalysis/Evaluations/revelation-2026-11-05/EVAL.md`, to replace the director's own scores.
+
+**Painting pipeline:** `Elementum_App/tools/build-ink-art.mjs`; masters in `Design/Assets`; prompts in `Design/Library/Design_Pass_2026-10/Ink_Painting_Prompts.json`; the system in `Ink_Painting_System.md`. Unpainted slots and their prompt families are listed in DESIGN_PASS_PLAN.md §7.
 
 ## Pre-Beta state
-[TO FILL: the commit Pre-Beta was cut at, the three gates' results, each section's pillar score.]
+**Accepted by the owner on 2026-11-30 (PB-CLOSE A).**
+- **Gate 1, content: PASSED** (coordinator's own check, re-run after the last batch on main at 4e39d95): no open content ruling; every section's language batch landed; station and code in sync across 253 files; every generated file current; coverage on 1,203 charts with every line written; station scan clean; voice audit, `npm run check` and the build pass. Record: `ComparativeAnalysis/Handoffs/2026-11-14-content-compile/TRACKER.md`.
+- **Gate 2, design: NOT MET, accepted as is.** Eight of fifteen sections reach 80 (the director's own scores): revelation 84, share card 84, energy pages 83, album 81, Day Master page 81, Life Chapters 81, How you run 80, Domains 80. Under 80: Almanac 79, Stars 78, onboarding 76, Guidance 74, compatibility 73, profile and birth chart 70, Blueprint 66 free and 70 paid.
+- **Gate 3, live:** the content and the first half of the design pass are on both sites. The second half is on dev only. **Pending at the time of writing:** the design director is removing circular painting crops and merging its branch to dev (owner 2026-11-30). Check `TRACKER.md` for the note that this landed before starting.
+- **Sessions:** the Domains, Life Chapters, Stars and Your Almanac sessions are archived. The Day Master session (coordinator) and the design director session hold the remaining context; their records are in the repo.
 
 ## Pending items carried into Beta 1
-[TO FILL: every open item from PM_02 and PM_04 and the tracker, one line each, with its owner and where its detail lives.]
+One list per section follows. Also read `Operations/Project_Management/PM_02_Pending_Tasks.md` and the queued rows of `PM_04_Ruling_Queue.md` (marketing's M1, M2 and M3 are still open and are outside the reading sections).
 
 ### Your Almanac (the Today tab) · detail in `ComparativeAnalysis/Handoffs/2026-10-19-event-signature/08_OPEN_ITEMS.md`
 1. Reminders are off (owner ALM-P4 C). Turning them on needs the owner's migration 0004, the worker variable and a wrangler deploy, then the app flag (`P4_STEPS.md`), plus two choices: where the permission ask goes, and whether the reminder body uses the "Use it" line.

@@ -126,3 +126,11 @@ Left by Domains for Beta 1, engine or code that no ruling covers (`ComparativeAn
 - **Scores, the director's own reading, bar 80:** onboarding 76, revelation 84, album 81, Day Master page 81, How you run 80, energy pages 83, Domains 80, Life Chapters 81, Stars 78, Blueprint 66 free and 70 Advisor, Almanac 79, Guidance 74, compatibility 73, share card 84, profile and pillar chart 70. Eight of fifteen reach 80. **Gate 2's target is not met on seven.**
 - **Not done in this pass (Beta 1):** the energy pages' five-rung card; the void-day explanation (needs one line of words); the Blueprint Advisor pages with route notes at 390×667; Life Chapters' "In Career," chips; the birth chart screen's empty Patterns layer; the small element sign and uneven percentage on the energy cards.
 
+## Pre-Beta accepted (owner, 2026-11-30)
+
+The owner's words: "DP-REL1 A, PB-CLOSE A. However, I'd not approve this type of composition with a circular snippet of the illustration, it should either be a box thumbnail or vertical, take our revelation journey as an example".
+- DP-REL1 A: the parked design changes go to dev.elementum.life only.
+- PB-CLOSE A: Pre-Beta is accepted as it stands; the seven sections under 80 are Beta 1's first design work.
+- A new design rule: no painting as a circular snippet; a box thumbnail or a vertical strip. Sent to the design director, who fixes the "How you run" card and any other round crop before merging, and adds the rule to `Ink_Painting_System.md`.
+- `BETA_1_KICKOFF.md` is filled in.
+
