@@ -136,3 +136,11 @@ The owner's words: "DP-REL1 A, PB-CLOSE A. However, I'd not approve this type of
 - **NP-1 A** (owner, 2026-11-30): the current design session finishes the two corrections, merges to dev and closes; the next full design pass runs in the new Beta 1 session. "Keep it on the dev link so that I can use dev link version and the current elementum.life version as a comparison": design changes stay dev only, production keeps its current design until the owner releases.
 - `BETA_1_KICKOFF.md` is filled in.
 
+## Beta 1 started (2026-11-30, 23:06 UTC)
+
+The owner spoke to the design director directly ("Proceed to the Beta 1 design pass, ask me any questions if you have so before proceed") and ruled: a fresh session; design now, without waiting for the content audit; one test painting per new set before the rest; dev link only, and DP-REL2 A (the round function painting replaced on elementum.life too, commit eac97e25). Recorded by the design director at the end of BETA_1_KICKOFF.md.
+
+- Beta 1 design pass: session_01YXTNNT8DuewSUcaXr48n1b ("Elementum · Beta 1 design pass"). Part 2 of the kickoff only. Wording questions come to the coordinator.
+- The design director session (session_01KJDZ1kMntpuhi1pR192vYL) has handed over and is closing. Its store-build reminder moved to the coordinator session.
+- Open: Part 1 of the kickoff (the automated content audit) has no session yet. Put to the owner as AUDIT-1.
+

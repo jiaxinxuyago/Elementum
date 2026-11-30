@@ -170,7 +170,7 @@ Both painting corrections are on dev. `DP2_LIVE = false`, so elementum.life is u
 
 Visible on dev.elementum.life and not on elementum.life:
 1. Your reading, the run chip, "How you run", first card: a vertical painting strip beside the paragraph.
-2. Any energy, the function page: the Day Master's scroll strip beside the text. Production still shows a small round generic painting (`.ej-fnart`), which both of the owner's rules reject; it is left there for the side-by-side comparison and goes when DP2 is released.
+2. (No longer a difference.) The function page shows the Day Master's scroll strip on both sites since eac97e25 (owner DP-REL2 A, given to the design director); the round generic painting is retired and no round painting is live.
 3. Energy Blueprint: a painting heads the page; each locked row has a plain line under its title.
 4. Guidance, Elemental Draw start state: a painting under the button.
 5. Guidance, Energy Manual start state: a painting under the button.
