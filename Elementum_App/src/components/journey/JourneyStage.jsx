@@ -64,7 +64,7 @@ import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
 import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs } from './MergedViews.jsx';
-import { dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
+import { DP2, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
 import { LADDER, STEM_LADDER } from '../../content/ladder.js';
 import { MERGE_V1 } from './mergeFlag.js';
@@ -991,12 +991,12 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   <LeafReader id="run" title="How am I running?" route="section:run" Use={Use}
                     units=".mg-runhead, .mg-cr > .mg-sec, .mg-bpdoor"
                     next={depth ? { label: 'Your domains', title: v5Next.domains, art: SECTION_ART.domains, onGo: () => openDepth('domains', null, 'catalogue') } : null}>
-                    <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon}
+                    <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon} art={DP2 ? dmArt(dmStem, 2) : null}
                       balance={<Balance m={m} g={merged} sealSrc={sealSrc} fnNoun={fnNoun} Use={Use} />}
                       onBlueprint={depth ? () => openDepth('blueprint', null, 'run') : null} />
                   </LeafReader>
                 ) : (
-                <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon}
+                <RunPage m={m} g={merged} nature={runNature} Use={Use} condIcon={condIcon} art={DP2 ? dmArt(dmStem, 2) : null}
                   onBlueprint={depth ? () => openDepth('blueprint', null, 'run') : null} />
                 )}
               </div></div>
@@ -1550,13 +1550,13 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
                 {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} />}
                 {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} />}
-                {name === 'blueprint' && <BlueprintPage B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
                   </LeafReader>
                 ) : (<>
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
                 {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} />}
                 {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} />}
-                {name === 'blueprint' && <BlueprintPage B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
                 </>)}
               </div></div>
             </div>

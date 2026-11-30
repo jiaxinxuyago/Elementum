@@ -17,7 +17,7 @@
 // ===================================================================
 
 import { LADDER, STEM_LADDER, LADDER_NOTICE_BAND, ladderTry } from '../../content/ladder.js';
-import { dmArt, dmStage, stripArt, useArtSrc, ArtTodo } from './inkArt.jsx';
+import { dmArt, dmStage, stripArt, useArtSrc, ArtTodo, SectionArt } from './inkArt.jsx';
 
 // the five washes (Ink_Painting_System.md): the dominance bar's segments
 const WASH = { metal: '#8ba3b8', wood: '#7a9e6e', fire: '#c4745a', earth: '#b89a6a', water: '#5a7fa8' };
@@ -391,7 +391,7 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
 }
 
 // ── "How am I running?" ───────────────────────────────────────────
-export function RunPage({ m, g, nature, Use, condIcon, onBlueprint, balance = null, mani = null }) {
+export function RunPage({ m, g, nature, Use, condIcon, onBlueprint, balance = null, mani = null, art = null }) {
   const [codex, setCodex] = useState(false);
   const R = g.reading;
   return (
@@ -403,7 +403,8 @@ export function RunPage({ m, g, nature, Use, condIcon, onBlueprint, balance = nu
         {/* V5 (R11): the page opens on the balance — what adds to you, what spends you */}
         {balance || <Dial score={g.score} condition={g.condition} />}
         <h2 className="mg-h">{g.runHeadline}</h2>
-        {nature ? <p className="mg-nature">{nature}</p> : null}
+        {/* the painting runs down one side as a vertical strip, as on the revelation's energy cards (owner 2026-11-30) */}
+        {art && nature ? <div className="mg-natrow"><p className="mg-nature">{nature}</p><SectionArt src={art} shape="strip" /></div> : nature ? <p className="mg-nature">{nature}</p> : null}
       </div>
       {R ? (
         <div className="cardstock mg-cr">

@@ -21,6 +21,7 @@ import {
   paperHair, cardstockBg, pigments, withAlpha,
 } from '../../styles/tokens';
 import { track } from '../../infra/analytics.js';
+import { DP2, SectionArt } from '../journey/inkArt.jsx';
 
 const KEY = 'elementum_selfreport_v1';
 const CHAPTERS = ['Transition', 'Building', 'Thriving', 'Challenging', 'Exploring'];
@@ -346,6 +347,7 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
           }}>Become a Seeker to unlock</button>
         </div>
       )}
+      {DP2 ? <div style={{ marginTop: 14 }}><SectionArt kind="guide" name="selfreport" shape="band" /></div> : null}
     </div>
   );
 }
