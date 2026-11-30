@@ -119,3 +119,10 @@ Export check in sync across 253 files; voice audit clean; `npm run check` exit 0
 
 Left by Domains for Beta 1, engine or code that no ruling covers (`ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/FOLLOWUPS.md`, "Code or engine, not text"): two beats of one gate telling two pasts (DB-003); the three-gate punish trios; BB-28's label; BB-23's no-hour bond line; an Hour lived version for readers aged 48 and 49 (DC-018); four strained notes; two routes that serve two paths.
 
+## Gate 2 · the design director's done note (2026-11-30; on branch `claude/design-pass-gate2`, DESIGN_PASS_PLAN.md §7)
+
+- **Live on both sites (to f781ffc):** the welcome carousel and line, the pillar strip, the wheel-first album, 43 paintings in six sections, the shorter Life Chapters, the Almanac's "Use it" box.
+- **Parked, not merged:** branch `claude/design-pass-gate2`, behind `DP2_LIVE = false`: the Blueprint painting and plain row lines, the run page painting, the wide function painting, the Draw, Manual and Self-Report start paintings, a taller locked year band. Waits on the owner (DP-REL1).
+- **Scores, the director's own reading, bar 80:** onboarding 76, revelation 84, album 81, Day Master page 81, How you run 80, energy pages 83, Domains 80, Life Chapters 81, Stars 78, Blueprint 66 free and 70 Advisor, Almanac 79, Guidance 74, compatibility 73, share card 84, profile and pillar chart 70. Eight of fifteen reach 80. **Gate 2's target is not met on seven.**
+- **Not done in this pass (Beta 1):** the energy pages' five-rung card; the void-day explanation (needs one line of words); the Blueprint Advisor pages with route notes at 390×667; Life Chapters' "In Career," chips; the birth chart screen's empty Patterns layer; the small element sign and uneven percentage on the energy cards.
+
