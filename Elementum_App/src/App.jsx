@@ -8,7 +8,7 @@ import {
   resolveLocationName,
 } from './store/chartContext.jsx';
 import { AuthProvider, useAuth } from './store/authContext.jsx';
-import { calculateBaziChart } from './engine/index.js';
+import { calculateBaziChart, computeCompatibility } from './engine/index.js';
 import WelcomeScreen from './components/onboarding/WelcomeScreen.jsx';
 import {
   Step1_Year,
@@ -763,7 +763,18 @@ export default function App() {
 // by N positions in HS (甲乙丙丁戊己庚辛壬癸). The DEV_01 reference date
 // 1995-04-29 lands on 庚 (index 6); each subsequent day advances by 1.
 function DevHelpers() {
-  const { updateBirthData, setChart, setTier, setHasSelfReport, purchaseSelfReport } = useChart();
+  const { chart: devChart, updateBirthData, setChart, setTier, setHasSelfReport, purchaseSelfReport, setCompatResult } = useChart();
+  // Dev hook (design captures): window.__seedCompat({ year, month, day, hour }) lays a second chart beside the seeded one.
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    window.__seedCompat = async (b) => {
+      const u = devChart?.dayMaster; if (!u) return;
+      const { STEM_CARD_DATA } = await import('./content/index.js');
+      const o = calculateBaziChart({ year: b.year, month: b.month, day: b.day, hour: b.hour ?? 12, hourUnknown: false, gender: b.gender || 'female', longitude: 116.4074, location: 'Beijing' }).dayMaster;
+      const nm = (d) => STEM_CARD_DATA[d.stem]?.identity?.archetypeName || `${d.element} Day Master`;
+      setCompatResult({ ...computeCompatibility({ stem: u.stem, element: u.element, polarity: u.polarity, archetype: nm(u) }, { stem: o.stem, element: o.element, polarity: o.polarity, archetype: nm(o) }), name: b.name || 'Them' });
+    };
+  }, [devChart, setCompatResult]);
   const { playWelcomeBack, openUpgrade } = useUpgrade();
   // Dev hook: demo the §21 "Welcome to Seeker" returning-user screen.
   useEffect(() => {

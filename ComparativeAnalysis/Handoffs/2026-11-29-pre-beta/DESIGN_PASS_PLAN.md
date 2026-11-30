@@ -154,3 +154,16 @@ Eight of fifteen reach 80. Below the bar: onboarding, Stars, Blueprint, Almanac,
 
 **Second correction and NP-1 A (2026-11-30).** The owner: function page paintings must show the reader's Day Master meeting that energy, as on the revelation. On dev the function page now carries the stem's scroll strip as a vertical strip beside the text; the five generic function paintings are out of use. The owner ruled NP-1 A: the next pass runs in the Beta 1 session, and dev stays ahead of elementum.life so the two can be compared. **For Beta 1:** elementum.life still shows the generic function paintings, small and round (live since 29 Nov, both corrections apply to it); releasing `DP2_LIVE` fixes it, or it can be fixed alone on the owner's word. The energy page cover still uses the element heroes, not the stem; see the subject rule in `Ink_Painting_System.md`.
 
+
+## 8 · Beta 1 design pass (new design director session, started 2026-11-30)
+
+**For the coordinator: the Beta 1 design pass has started.** Session session_01YXTNNT8DuewSUcaXr48n1b took over from session_01KJDZ1kMntpuhi1pR192vYL. This session could not reach the coordinator by message, so this note is the notice.
+
+**Done so far.** The briefs read. The seven sections and the energy cover captured from the dev build (golden chart, 390×844 and 390×667, no page errors). A plan page sent to the owner with rulings and three proposed test paintings: https://claude.ai/artifact/FYc36XUFcwnWce4SYQJEvH. No layout changed and no painting painted. One dev-only hook added for captures: `window.__seedCompat({ year, month, day, hour })` in `App.jsx` (DevHelpers).
+
+**Rulings waiting on the owner.** OB1 (birth step paintings), BP1 (split the long Blueprint cards), CP1 and CP2 (compatibility result flow, what a free reader sees), AL1 (Day and Month take the Day Master strip), ST1 (family painting on every Stars card), EN1 (energy cover takes the strip as a vertical box), ART1 (paint three tests: the Day step gate, Fire on Metal, the same-element pair). Guidance and profile are built without a ruling, inside the design laws.
+
+**Words for the coordinator (not changed by this session).**
+1. Onboarding quotes: step 3 carries a dash ("Your day is your core — the essence…"). Step 6 names "Life Chapters (大运)" before the reader knows them. Steps 1 and 2 are poetic, not explanatory.
+2. Compatibility: the reading lines carry dashes ("Fire meets Metal — the most productive tension…", "Metal feeds Water — a generative, easy current."), and the share line "We're 78% compatible —".
+3. Almanac: a void day needs one plain line saying why no favours rows show.
