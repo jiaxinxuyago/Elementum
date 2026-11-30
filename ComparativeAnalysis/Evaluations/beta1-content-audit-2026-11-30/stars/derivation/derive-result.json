@@ -1,0 +1,1813 @@
+{
+ "tableB": [
+  {
+   "id": "tianyi",
+   "zh": "天乙贵人",
+   "codeBase": "dayStem",
+   "codeOn": "branch",
+   "jsonBases": "day stem + year stem",
+   "allJsonBases": "day stem; year stem; year branch (reverse lookup) (uncommon)",
+   "match": "the branches of all four pillars (year, month, day, hour); also luck-pillar and annual branches when reading timing. 辰 and 戌 can never hold 天乙 (魁罡之地，贵人不临).",
+   "cells": 10,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "wenchang",
+   "zh": "文昌",
+   "codeBase": "dayStem",
+   "codeOn": "branch",
+   "jsonBases": "day stem + year stem",
+   "allJsonBases": "day stem; year stem",
+   "match": "the branches of all four pillars (year, month, day, hour); also luck-pillar and annual branches when reading timing",
+   "cells": 10,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "tiande",
+   "zh": "天德贵人",
+   "codeBase": "monthBranch",
+   "codeOn": "any",
+   "jsonBases": "month branch",
+   "allJsonBases": "month branch",
+   "match": "For 12 of the months the target is a stem, matched against the stems of the four pillars. For 卯/午/酉/子 months the target is a trigram (坤/乾/艮/巽), matched as the branch 申/亥/寅/巳.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "yuede",
+   "zh": "月德贵人",
+   "codeBase": "monthBranch",
+   "codeOn": "stem",
+   "jsonBases": "month branch",
+   "allJsonBases": "month branch",
+   "match": "The stems of the four pillars.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "lu",
+   "zh": "禄神",
+   "codeBase": "dayStem",
+   "codeOn": "branch",
+   "jsonBases": "day stem",
+   "allJsonBases": "day stem; year stem (uncommon)",
+   "match": "the branches of all four pillars (year, month, day, hour); also luck-pillar and annual branches when reading timing",
+   "cells": 10,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "jinyu",
+   "zh": "金舆",
+   "codeBase": "dayStem",
+   "codeOn": "branch",
+   "jsonBases": "day stem",
+   "allJsonBases": "day stem; year stem (uncommon)",
+   "match": "the branches of all four pillars (year, month, day, hour); also luck-pillar and annual branches when reading timing",
+   "cells": 10,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "jiangxing",
+   "zh": "将星",
+   "codeBase": "yearBranch + dayBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch + day branch",
+   "allJsonBases": "year branch; day branch",
+   "match": "The other branches.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "hongluan",
+   "zh": "红鸾",
+   "codeBase": "yearBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch",
+   "allJsonBases": "year branch",
+   "match": "The other branches, and especially annual (流年) branches.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "tianxi",
+   "zh": "天喜",
+   "codeBase": "yearBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch",
+   "allJsonBases": "year branch; month branch (season) (uncommon)",
+   "match": "The other branches; annual branches for timing.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "auspicious"
+  },
+  {
+   "id": "huagai",
+   "zh": "华盖",
+   "codeBase": "yearBranch + dayBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch + day branch",
+   "allJsonBases": "year branch; day branch",
+   "match": "The other branches.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "mixed"
+  },
+  {
+   "id": "yima",
+   "zh": "驿马",
+   "codeBase": "yearBranch + dayBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch + day branch",
+   "allJsonBases": "year branch; day branch",
+   "match": "The other branches of the chart; triggered by luck and annual branches (SMTH: '以上巳酉丑申年月日时发应').",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "mixed"
+  },
+  {
+   "id": "taohua",
+   "zh": "桃花",
+   "codeBase": "yearBranch + dayBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch + day branch",
+   "allJsonBases": "year branch; day branch",
+   "match": "The other branches; SFTK: '此杀有在日时上者为紧' (strongest in the day or hour). Annual or luck branches equal to the 桃花 branch are the popular '走桃花' years.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "help",
+   "valence": "inauspicious"
+  },
+  {
+   "id": "yangren",
+   "zh": "羊刃",
+   "codeBase": "dayStem",
+   "codeOn": "branch",
+   "jsonBases": "day stem",
+   "allJsonBases": "day stem; year stem (uncommon)",
+   "match": "the branches of all four pillars (year, month, day, hour); also luck-pillar and annual branches when reading timing. 日刃 = the day pillar sitting on its own 刃 (丙午, 戊午, 壬子).",
+   "cells": 10,
+   "diffs": [],
+   "kind": "test",
+   "valence": "mixed"
+  },
+  {
+   "id": "jiesha",
+   "zh": "劫煞",
+   "codeBase": "yearBranch + dayBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch + day branch",
+   "allJsonBases": "year branch; day branch",
+   "match": "The other branches; timing by luck and annual branches.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "test",
+   "valence": "inauspicious"
+  },
+  {
+   "id": "wangshen",
+   "zh": "亡神",
+   "codeBase": "yearBranch + dayBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch + day branch",
+   "allJsonBases": "year branch; day branch",
+   "match": "The other branches.",
+   "cells": 12,
+   "diffs": [],
+   "kind": "test",
+   "valence": "inauspicious"
+  },
+  {
+   "id": "guchen",
+   "zh": "孤辰",
+   "codeBase": "yearBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch",
+   "allJsonBases": "year branch",
+   "match": "The other branches; also annual (太岁) branches ('岁星莫犯于孤辰').",
+   "cells": 12,
+   "diffs": [],
+   "kind": "test",
+   "valence": "inauspicious"
+  },
+  {
+   "id": "guasu",
+   "zh": "寡宿",
+   "codeBase": "yearBranch",
+   "codeOn": "branch",
+   "jsonBases": "year branch",
+   "allJsonBases": "year branch",
+   "match": "The other branches; annual branches ('天年忌逢于寡宿').",
+   "cells": 12,
+   "diffs": [],
+   "kind": "test",
+   "valence": "inauspicious"
+  },
+  {
+   "id": "kongwang",
+   "zh": "空亡",
+   "codeBase": "dayPillar",
+   "codeOn": "branch (year, month, hour)",
+   "jsonBases": "day pillar + year pillar",
+   "cells": 60,
+   "diffs": [],
+   "kind": "test",
+   "valence": "mixed",
+   "match": "The branches of the other pillars (and luck or annual branches). Whatever star or 十神 sits on a void branch is weakened."
+  },
+  {
+   "id": "kuigang",
+   "zh": "魁罡",
+   "codeBase": "dayPillar",
+   "codeOn": "day pillar",
+   "jsonBases": "day pillar",
+   "cells": 4,
+   "diffs": [],
+   "kind": "test",
+   "valence": "mixed",
+   "match": "The day pillar itself. Other pillars only count as reinforcement."
+  }
+ ],
+ "result": [
+  {
+   "id": "C01",
+   "birth": "1995-04-29",
+   "hour": 18,
+   "gender": "male",
+   "hu": false,
+   "note": "qa review chart",
+   "pillars": "乙亥 庚辰 庚寅 乙酉",
+   "void": "午未",
+   "ypNote": "",
+   "engine": [
+    "wenchang@year",
+    "hongluan@month",
+    "yangren@hour",
+    "jiesha@year",
+    "wangshen@day",
+    "guchen@day"
+   ],
+   "table": [
+    "wenchang@year",
+    "hongluan@month",
+    "yangren@hour",
+    "jiesha@year",
+    "wangshen@day",
+    "guchen@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Six guests sit in your chart, and a helper is on the way.",
+   "cards": 6,
+   "notes": [],
+   "arriving": [
+    "天乙@丁丑",
+    "桃花@丙子"
+   ],
+   "years": [
+    "空亡@2026",
+    "将星@2026",
+    "空亡@2027",
+    "天乙@2027",
+    "华盖@2027",
+    "禄@2028",
+    "驿马@2028",
+    "金舆@2030",
+    "天喜@2030",
+    "华盖@2030",
+    "寡宿@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C02",
+   "birth": "1990-09-17",
+   "hour": 5,
+   "gender": "male",
+   "hu": false,
+   "note": "qa review chart",
+   "pillars": "庚午 乙酉 乙酉 己卯",
+   "void": "午未",
+   "ypNote": "",
+   "engine": [
+    "wenchang@year",
+    "yuede@year",
+    "lu@hour",
+    "jiangxing@month",
+    "hongluan@month",
+    "hongluan@day",
+    "tianxi@hour",
+    "taohua@hour",
+    "taohua@year",
+    "kongwang@year"
+   ],
+   "table": [
+    "wenchang@year",
+    "yuede@year",
+    "lu@hour",
+    "jiangxing@month",
+    "hongluan@month",
+    "hongluan@day",
+    "tianxi@hour",
+    "taohua@hour",
+    "taohua@year",
+    "kongwang@year"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Eight guests sit in your chart, and a helper is on the way.",
+   "cards": 8,
+   "notes": [
+    "taohua@year",
+    "wenchang@year"
+   ],
+   "arriving": [
+    "天乙@戊子",
+    "华盖@己丑"
+   ],
+   "years": [
+    "天乙@2028",
+    "驿马@2028",
+    "亡神@2028",
+    "孤辰@2028",
+    "华盖@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C03",
+   "birth": "1992-05-25",
+   "hour": 12,
+   "gender": "female",
+   "hu": true,
+   "note": "qa review chart · hour unknown",
+   "pillars": "壬申 乙巳 辛丑 甲午",
+   "void": "辰巳",
+   "ypNote": "",
+   "engine": [
+    "tiande@day",
+    "tianxi@day",
+    "jiesha@month",
+    "wangshen@year",
+    "kongwang@month"
+   ],
+   "table": [
+    "tiande@day",
+    "tianxi@day",
+    "jiesha@month",
+    "wangshen@year",
+    "kongwang@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Five guests sit in your chart, and a helper is on the way.",
+   "cards": 5,
+   "notes": [
+    "jiesha@month"
+   ],
+   "arriving": [
+    "驿马@壬寅",
+    "华盖@辛丑"
+   ],
+   "years": [
+    "红鸾@2027",
+    "寡宿@2027",
+    "禄@2029",
+    "将星@2029",
+    "月德@2030"
+   ],
+   "arrDiff": true
+  },
+  {
+   "id": "C04",
+   "birth": "1985-04-29",
+   "hour": 10,
+   "gender": "female",
+   "hu": false,
+   "note": "魁罡 戊戌",
+   "pillars": "乙丑 庚辰 戊戌 丁巳",
+   "void": "辰巳",
+   "ypNote": "",
+   "engine": [
+    "tianyi@year",
+    "lu@hour",
+    "wangshen@hour",
+    "guasu@day",
+    "kuigang@day",
+    "kongwang@month",
+    "kongwang@hour"
+   ],
+   "table": [
+    "tianyi@year",
+    "lu@hour",
+    "wangshen@hour",
+    "guasu@day",
+    "kuigang@day",
+    "kongwang@month",
+    "kongwang@hour"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Six guests sit in your chart, and a helper is on the way.",
+   "cards": 6,
+   "notes": [
+    "lu@hour",
+    "wangshen@hour"
+   ],
+   "arriving": [
+    "文昌@甲申",
+    "天喜@甲申",
+    "驿马@甲申",
+    "将星@乙酉"
+   ],
+   "years": [
+    "将星@2026",
+    "桃花@2026",
+    "羊刃@2026",
+    "金舆@2027",
+    "文昌@2028",
+    "天喜@2028",
+    "驿马@2028",
+    "将星@2029",
+    "华盖@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C05",
+   "birth": "1992-01-05",
+   "hour": 10,
+   "gender": "male",
+   "hu": false,
+   "note": "魁罡 庚辰 · born before 立春",
+   "pillars": "辛未 庚子 庚辰 辛巳",
+   "void": "申酉",
+   "ypNote": "before 立春 1992-02-04 ~21h → expect 辛未: OK",
+   "engine": [
+    "tianyi@year",
+    "tiande@hour",
+    "jiangxing@month",
+    "yima@hour",
+    "taohua@month",
+    "jiesha@hour",
+    "guasu@day",
+    "kuigang@day"
+   ],
+   "table": [
+    "tianyi@year",
+    "tiande@hour",
+    "jiangxing@month",
+    "yima@hour",
+    "taohua@month",
+    "jiesha@hour",
+    "guasu@day",
+    "kuigang@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Eight guests sit in your chart, and a helper is on the way.",
+   "cards": 8,
+   "notes": [],
+   "arriving": [
+    "空亡@丁酉",
+    "羊刃@丁酉",
+    "空亡@丙申",
+    "禄@丙申",
+    "红鸾@丙申",
+    "孤辰@丙申"
+   ],
+   "years": [
+    "华盖@2027",
+    "空亡@2028",
+    "禄@2028",
+    "红鸾@2028",
+    "孤辰@2028",
+    "空亡@2029",
+    "羊刃@2029",
+    "金舆@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C06",
+   "birth": "1970-09-27",
+   "hour": 10,
+   "gender": "female",
+   "hu": false,
+   "note": "魁罡 庚戌",
+   "pillars": "庚戌 乙酉 庚戌 辛巳",
+   "void": "寅卯",
+   "ypNote": "",
+   "engine": [
+    "yuede@year",
+    "yuede@day",
+    "jinyu@year",
+    "jinyu@day",
+    "hongluan@hour",
+    "huagai@day",
+    "huagai@year",
+    "yangren@month",
+    "wangshen@hour",
+    "kuigang@day"
+   ],
+   "table": [
+    "yuede@year",
+    "yuede@day",
+    "jinyu@year",
+    "jinyu@day",
+    "hongluan@hour",
+    "huagai@day",
+    "huagai@year",
+    "yangren@month",
+    "wangshen@hour",
+    "kuigang@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Seven guests sit in your chart, and a helper is on the way.",
+   "cards": 7,
+   "notes": [],
+   "arriving": [
+    "空亡@己卯",
+    "桃花@己卯",
+    "空亡@戊寅",
+    "天德@戊寅"
+   ],
+   "years": [
+    "将星@2026",
+    "天乙@2027",
+    "寡宿@2027",
+    "禄@2028",
+    "驿马@2028"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C07",
+   "birth": "1995-08-29",
+   "hour": 10,
+   "gender": "male",
+   "hu": false,
+   "note": "魁罡 壬辰",
+   "pillars": "乙亥 甲申 壬辰 乙巳",
+   "void": "午未",
+   "ypNote": "",
+   "engine": [
+    "tianyi@hour",
+    "yuede@day",
+    "lu@year",
+    "hongluan@day",
+    "yima@hour",
+    "jiesha@month",
+    "jiesha@hour",
+    "wangshen@year",
+    "kuigang@day"
+   ],
+   "table": [
+    "tianyi@hour",
+    "yuede@day",
+    "lu@year",
+    "hongluan@day",
+    "yima@hour",
+    "jiesha@month",
+    "jiesha@hour",
+    "wangshen@year",
+    "kuigang@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Eight guests sit in your chart, and a helper is on the way.",
+   "cards": 8,
+   "notes": [],
+   "arriving": [
+    "华盖@庚辰"
+   ],
+   "years": [
+    "空亡@2026",
+    "空亡@2027",
+    "华盖@2027",
+    "桃花@2029",
+    "天喜@2030",
+    "寡宿@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C08",
+   "birth": "1990-02-03",
+   "hour": 12,
+   "gender": "female",
+   "hu": false,
+   "note": "born before 立春",
+   "pillars": "己巳 丁丑 己亥 庚午",
+   "void": "辰巳",
+   "ypNote": "before 立春 1990-02-04 ~10h → expect 己巳: OK",
+   "engine": [
+    "tiande@hour",
+    "yuede@hour",
+    "lu@hour",
+    "huagai@month",
+    "yima@day",
+    "yima@year",
+    "taohua@hour",
+    "kongwang@year"
+   ],
+   "table": [
+    "tiande@hour",
+    "yuede@hour",
+    "lu@hour",
+    "huagai@month",
+    "yima@day",
+    "yima@year",
+    "taohua@hour",
+    "kongwang@year"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Seven guests sit in your chart.",
+   "cards": 7,
+   "notes": [
+    "yima@year"
+   ],
+   "arriving": [],
+   "years": [
+    "天乙@2028",
+    "金舆@2028",
+    "劫煞@2028",
+    "亡神@2028",
+    "孤辰@2028",
+    "文昌@2029",
+    "将星@2029",
+    "红鸾@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C09",
+   "birth": "1984-02-04",
+   "hour": 12,
+   "gender": "male",
+   "hu": false,
+   "note": "born on the 立春 day, before its hour",
+   "pillars": "癸亥 乙丑 戊辰 戊午",
+   "void": "戌亥",
+   "ypNote": "before 立春 1984-02-04 ~23h → expect 癸亥: OK",
+   "engine": [
+    "tianyi@month",
+    "hongluan@day",
+    "yangren@hour",
+    "wangshen@year",
+    "kongwang@year"
+   ],
+   "table": [
+    "tianyi@month",
+    "hongluan@day",
+    "yangren@hour",
+    "wangshen@year",
+    "kongwang@year"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Five guests sit in your chart, and a helper is on the way.",
+   "cards": 5,
+   "notes": [
+    "wangshen@year"
+   ],
+   "arriving": [
+    "桃花@辛酉",
+    "文昌@庚申",
+    "天德@庚申",
+    "月德@庚申",
+    "劫煞@庚申"
+   ],
+   "years": [
+    "金舆@2027",
+    "华盖@2027",
+    "文昌@2028",
+    "劫煞@2028",
+    "桃花@2029",
+    "天德@2030",
+    "月德@2030",
+    "天喜@2030",
+    "寡宿@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C10",
+   "birth": "2000-01-01",
+   "hour": 8,
+   "gender": "female",
+   "hu": false,
+   "note": "born before 立春",
+   "pillars": "己卯 丙子 戊午 丙辰",
+   "void": "子丑",
+   "ypNote": "before 立春 2000-02-04 ~20h → expect 己卯: OK",
+   "engine": [
+    "hongluan@month",
+    "tianxi@day",
+    "taohua@month",
+    "taohua@year",
+    "yangren@day",
+    "kongwang@month"
+   ],
+   "table": [
+    "hongluan@month",
+    "tianxi@day",
+    "taohua@month",
+    "taohua@year",
+    "yangren@day",
+    "kongwang@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Five guests sit in your chart, and a helper is on the way.",
+   "cards": 5,
+   "notes": [
+    "hongluan@month",
+    "taohua@month"
+   ],
+   "arriving": [
+    "将星@己卯"
+   ],
+   "years": [
+    "将星@2026",
+    "天乙@2027",
+    "金舆@2027",
+    "华盖@2027",
+    "文昌@2028",
+    "驿马@2028",
+    "劫煞@2028",
+    "华盖@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C11",
+   "birth": "1967-02-03",
+   "hour": 15,
+   "gender": "male",
+   "hu": true,
+   "note": "born before 立春 · hour unknown",
+   "pillars": "丙午 辛丑 戊戌 庚申",
+   "void": "辰巳",
+   "ypNote": "before 立春 1967-02-04 ~20h → expect 丙午: OK",
+   "engine": [
+    "tianyi@month",
+    "jiangxing@year",
+    "huagai@day",
+    "yangren@year",
+    "kuigang@day"
+   ],
+   "table": [
+    "tianyi@month",
+    "jiangxing@year",
+    "huagai@day",
+    "yangren@year",
+    "kuigang@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Five guests sit in your chart, and a helper is on the way.",
+   "cards": 5,
+   "notes": [],
+   "arriving": [
+    "金舆@丁未"
+   ],
+   "years": [
+    "金舆@2027",
+    "红鸾@2029"
+   ],
+   "arrDiff": true
+  },
+  {
+   "id": "C12",
+   "birth": "1998-02-02",
+   "hour": 20,
+   "gender": "female",
+   "hu": false,
+   "note": "born before 立春 · 魁罡 庚辰",
+   "pillars": "丁丑 癸丑 庚辰 丙戌",
+   "void": "申酉",
+   "ypNote": "before 立春 1998-02-04 ~8h → expect 丁丑: OK",
+   "engine": [
+    "tianyi@year",
+    "tianyi@month",
+    "tiande@day",
+    "yuede@day",
+    "jinyu@hour",
+    "huagai@month",
+    "guasu@hour",
+    "kuigang@day"
+   ],
+   "table": [
+    "tianyi@year",
+    "tianyi@month",
+    "tiande@day",
+    "yuede@day",
+    "jinyu@hour",
+    "huagai@month",
+    "guasu@hour",
+    "kuigang@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Seven guests sit in your chart.",
+   "cards": 7,
+   "notes": [],
+   "arriving": [
+    "劫煞@丁巳"
+   ],
+   "years": [
+    "桃花@2026",
+    "空亡@2028",
+    "禄@2028",
+    "天喜@2028",
+    "亡神@2028",
+    "空亡@2029",
+    "将星@2029",
+    "桃花@2029",
+    "羊刃@2029"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C13",
+   "birth": "1990-02-04",
+   "hour": 12,
+   "gender": "male",
+   "hu": false,
+   "note": "born on the 立春 day, after its hour (control)",
+   "pillars": "庚午 戊寅 庚子 壬午",
+   "void": "辰巳",
+   "ypNote": "after 立春 1990-02-04 ~10h → expect 庚午: OK",
+   "engine": [
+    "jiangxing@hour",
+    "yima@month"
+   ],
+   "table": [
+    "jiangxing@hour",
+    "yima@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Two guests sit in your chart.",
+   "cards": 2,
+   "notes": [],
+   "arriving": [
+    "空亡@辛巳",
+    "劫煞@辛巳",
+    "亡神@辛巳"
+   ],
+   "years": [
+    "月德@2026",
+    "天乙@2027",
+    "天德@2027",
+    "禄@2028",
+    "孤辰@2028",
+    "红鸾@2029",
+    "桃花@2029",
+    "羊刃@2029",
+    "金舆@2030",
+    "华盖@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C14",
+   "birth": "1995-01-19",
+   "hour": 9,
+   "gender": "female",
+   "hu": false,
+   "note": "born before 立春 · 魁罡 庚戌",
+   "pillars": "甲戌 丁丑 庚戌 辛巳",
+   "void": "寅卯",
+   "ypNote": "before 立春 1995-02-04 ~15h → expect 甲戌: OK",
+   "engine": [
+    "tianyi@month",
+    "tiande@day",
+    "yuede@day",
+    "jinyu@year",
+    "jinyu@day",
+    "hongluan@hour",
+    "huagai@day",
+    "huagai@year",
+    "wangshen@hour",
+    "kuigang@day"
+   ],
+   "table": [
+    "tianyi@month",
+    "tiande@day",
+    "yuede@day",
+    "jinyu@year",
+    "jinyu@day",
+    "hongluan@hour",
+    "huagai@day",
+    "huagai@year",
+    "wangshen@hour",
+    "kuigang@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Eight guests sit in your chart.",
+   "cards": 8,
+   "notes": [],
+   "arriving": [
+    "羊刃@癸酉"
+   ],
+   "years": [
+    "将星@2026",
+    "寡宿@2027",
+    "禄@2028",
+    "驿马@2028",
+    "羊刃@2029"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C15",
+   "birth": "1976-07-15",
+   "hour": 3,
+   "gender": "female",
+   "hu": false,
+   "note": "",
+   "pillars": "丙辰 乙未 戊辰 甲寅",
+   "void": "戌亥",
+   "ypNote": "",
+   "engine": [
+    "tianyi@month",
+    "tiande@hour",
+    "yuede@hour",
+    "jinyu@month",
+    "huagai@day",
+    "huagai@year",
+    "yima@hour"
+   ],
+   "table": [
+    "tianyi@month",
+    "tiande@hour",
+    "yuede@hour",
+    "jinyu@month",
+    "huagai@day",
+    "huagai@year",
+    "yima@hour"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Six guests sit in your chart.",
+   "cards": 6,
+   "notes": [],
+   "arriving": [
+    "寡宿@己丑"
+   ],
+   "years": [
+    "羊刃@2026",
+    "文昌@2028",
+    "桃花@2029",
+    "空亡@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C16",
+   "birth": "1988-11-08",
+   "hour": 14,
+   "gender": "male",
+   "hu": false,
+   "note": "",
+   "pillars": "戊辰 癸亥 丁卯 丁未",
+   "void": "戌亥",
+   "ypNote": "",
+   "engine": [
+    "tianyi@month",
+    "hongluan@month",
+    "huagai@hour",
+    "wangshen@month",
+    "kongwang@month"
+   ],
+   "table": [
+    "tianyi@month",
+    "hongluan@month",
+    "huagai@hour",
+    "wangshen@month",
+    "kongwang@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Five guests sit in your chart, and a helper is on the way.",
+   "cards": 5,
+   "notes": [
+    "hongluan@month",
+    "tianyi@month",
+    "wangshen@month"
+   ],
+   "arriving": [
+    "驿马@丙寅",
+    "将星@丁卯"
+   ],
+   "years": [
+    "禄@2026",
+    "金舆@2028",
+    "劫煞@2028",
+    "文昌@2029",
+    "桃花@2029"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C17",
+   "birth": "2003-03-21",
+   "hour": 7,
+   "gender": "female",
+   "hu": true,
+   "note": "hour unknown",
+   "pillars": "癸未 乙卯 癸巳 丙辰",
+   "void": "午未",
+   "ypNote": "",
+   "engine": [
+    "tianyi@month",
+    "tianyi@day",
+    "wenchang@month",
+    "jiangxing@month",
+    "yima@day",
+    "kongwang@year"
+   ],
+   "table": [
+    "tianyi@month",
+    "tianyi@day",
+    "wenchang@month",
+    "jiangxing@month",
+    "yima@day",
+    "kongwang@year"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Five guests sit in your chart, and a helper is on the way.",
+   "cards": 5,
+   "notes": [],
+   "arriving": [
+    "桃花@戊午"
+   ],
+   "years": [
+    "桃花@2026",
+    "华盖@2027",
+    "天德@2028",
+    "红鸾@2028",
+    "劫煞@2028",
+    "亡神@2028",
+    "孤辰@2028"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C18",
+   "birth": "1961-06-10",
+   "hour": 22,
+   "gender": "male",
+   "hu": false,
+   "note": "",
+   "pillars": "辛丑 甲午 甲戌 乙亥",
+   "void": "申酉",
+   "ypNote": "",
+   "engine": [
+    "tianyi@year",
+    "tiande@hour",
+    "jiangxing@month",
+    "yima@hour",
+    "taohua@month",
+    "jiesha@hour",
+    "guasu@day"
+   ],
+   "table": [
+    "tianyi@year",
+    "tiande@hour",
+    "jiangxing@month",
+    "yima@hour",
+    "taohua@month",
+    "jiesha@hour",
+    "guasu@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Seven guests sit in your chart, and a helper is on the way.",
+   "cards": 7,
+   "notes": [],
+   "arriving": [
+    "月德@丙戌",
+    "华盖@丙戌"
+   ],
+   "years": [
+    "月德@2026",
+    "空亡@2028",
+    "天喜@2028",
+    "亡神@2028",
+    "空亡@2029",
+    "华盖@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C19",
+   "birth": "1979-12-25",
+   "hour": 16,
+   "gender": "female",
+   "hu": false,
+   "note": "",
+   "pillars": "己未 丙子 丙寅 丙申",
+   "void": "戌亥",
+   "ypNote": "",
+   "engine": [
+    "wenchang@hour",
+    "jinyu@year",
+    "hongluan@hour",
+    "tianxi@day",
+    "yima@hour",
+    "taohua@month",
+    "jiesha@hour",
+    "wangshen@day",
+    "guchen@hour"
+   ],
+   "table": [
+    "wenchang@hour",
+    "jinyu@year",
+    "hongluan@hour",
+    "tianxi@day",
+    "yima@hour",
+    "taohua@month",
+    "jiesha@hour",
+    "wangshen@day",
+    "guchen@hour"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Nine guests sit in your chart, and a helper is on the way.",
+   "cards": 9,
+   "notes": [],
+   "arriving": [
+    "天德@辛巳",
+    "禄@辛巳",
+    "月德@壬午",
+    "将星@壬午",
+    "羊刃@壬午"
+   ],
+   "years": [
+    "将星@2026",
+    "羊刃@2026",
+    "华盖@2027",
+    "天乙@2029",
+    "空亡@2030",
+    "华盖@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C20",
+   "birth": "2008-10-02",
+   "hour": 11,
+   "gender": "male",
+   "hu": false,
+   "note": "",
+   "pillars": "戊子 辛酉 乙亥 壬午",
+   "void": "申酉",
+   "ypNote": "",
+   "engine": [
+    "tianyi@year",
+    "wenchang@hour",
+    "tianxi@month",
+    "taohua@month",
+    "taohua@year",
+    "wangshen@day",
+    "kongwang@month"
+   ],
+   "table": [
+    "tianyi@year",
+    "wenchang@hour",
+    "tianxi@month",
+    "taohua@month",
+    "taohua@year",
+    "wangshen@day",
+    "kongwang@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Six guests sit in your chart, and a helper is on the way.",
+   "cards": 6,
+   "notes": [
+    "taohua@month",
+    "tianxi@month"
+   ],
+   "arriving": [
+    "将星@甲子"
+   ],
+   "years": [
+    "华盖@2027",
+    "劫煞@2028",
+    "月德@2030",
+    "寡宿@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C21",
+   "birth": "1954-05-05",
+   "hour": 6,
+   "gender": "female",
+   "hu": false,
+   "note": "",
+   "pillars": "甲午 戊辰 辛酉 辛卯",
+   "void": "子丑",
+   "ypNote": "",
+   "engine": [
+    "tianyi@year",
+    "lu@day",
+    "hongluan@day",
+    "tianxi@hour",
+    "taohua@hour",
+    "taohua@year",
+    "guasu@month"
+   ],
+   "table": [
+    "tianyi@year",
+    "lu@day",
+    "hongluan@day",
+    "tianxi@hour",
+    "taohua@hour",
+    "taohua@year",
+    "guasu@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Six guests sit in your chart, and a helper is on the way.",
+   "cards": 6,
+   "notes": [],
+   "arriving": [
+    "将星@辛酉",
+    "驿马@庚申",
+    "亡神@庚申",
+    "孤辰@庚申"
+   ],
+   "years": [
+    "将星@2026",
+    "驿马@2028",
+    "亡神@2028",
+    "孤辰@2028",
+    "将星@2029",
+    "华盖@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C22",
+   "birth": "1999-06-30",
+   "hour": 1,
+   "gender": "male",
+   "hu": true,
+   "note": "hour unknown",
+   "pillars": "己卯 庚午 癸丑 癸丑",
+   "void": "寅卯",
+   "ypNote": "",
+   "engine": [
+    "tianyi@year",
+    "wenchang@year",
+    "tianxi@month",
+    "taohua@month",
+    "guasu@day",
+    "kongwang@year"
+   ],
+   "table": [
+    "tianyi@year",
+    "wenchang@year",
+    "tianxi@month",
+    "taohua@month",
+    "guasu@day",
+    "kongwang@year"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Six guests sit in your chart, and a helper is on the way.",
+   "cards": 6,
+   "notes": [
+    "tianyi@year",
+    "wenchang@year"
+   ],
+   "arriving": [
+    "将星@丁卯"
+   ],
+   "years": [
+    "月德@2026",
+    "劫煞@2028",
+    "亡神@2028",
+    "将星@2029"
+   ],
+   "arrDiff": true
+  },
+  {
+   "id": "C23",
+   "birth": "1982-08-18",
+   "hour": 19,
+   "gender": "female",
+   "hu": false,
+   "note": "",
+   "pillars": "壬戌 戊申 癸酉 壬戌",
+   "void": "戌亥",
+   "ypNote": "",
+   "engine": [
+    "tiande@day",
+    "yuede@year",
+    "yuede@hour",
+    "huagai@hour",
+    "yima@month",
+    "wangshen@month",
+    "kongwang@year",
+    "kongwang@hour"
+   ],
+   "table": [
+    "tiande@day",
+    "yuede@year",
+    "yuede@hour",
+    "huagai@hour",
+    "yima@month",
+    "wangshen@month",
+    "kongwang@year",
+    "kongwang@hour"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Six guests sit in your chart, and a helper is on the way.",
+   "cards": 6,
+   "notes": [
+    "huagai@hour"
+   ],
+   "arriving": [
+    "天乙@癸卯",
+    "文昌@癸卯",
+    "桃花@癸卯",
+    "金舆@壬寅",
+    "劫煞@壬寅"
+   ],
+   "years": [
+    "将星@2026",
+    "桃花@2026",
+    "寡宿@2027",
+    "将星@2029"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C24",
+   "birth": "2012-04-12",
+   "hour": 9,
+   "gender": "male",
+   "hu": false,
+   "note": "reader under sixteen",
+   "pillars": "壬辰 甲辰 癸卯 丁巳",
+   "void": "辰巳",
+   "ypNote": "",
+   "engine": [
+    "tianyi@day",
+    "tianyi@hour",
+    "wenchang@day",
+    "tiande@year",
+    "yuede@year",
+    "tianxi@hour",
+    "huagai@month",
+    "yima@hour",
+    "jiesha@hour",
+    "guchen@hour",
+    "kongwang@year",
+    "kongwang@month",
+    "kongwang@hour"
+   ],
+   "table": [
+    "tianyi@day",
+    "tianyi@hour",
+    "wenchang@day",
+    "tiande@year",
+    "yuede@year",
+    "tianxi@hour",
+    "huagai@month",
+    "yima@hour",
+    "jiesha@hour",
+    "guchen@hour",
+    "kongwang@year",
+    "kongwang@month",
+    "kongwang@hour"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Ten guests sit in your chart.",
+   "cards": 10,
+   "notes": [
+    "guchen@hour",
+    "huagai@month",
+    "jiesha@hour",
+    "tianxi@hour",
+    "tianyi@hour",
+    "yima@hour"
+   ],
+   "arriving": [],
+   "years": [
+    "桃花@2029"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C25",
+   "birth": "2019-09-09",
+   "hour": 13,
+   "gender": "female",
+   "hu": false,
+   "note": "reader under sixteen",
+   "pillars": "己亥 癸酉 己酉 辛未",
+   "void": "寅卯",
+   "ypNote": "",
+   "engine": [
+    "wenchang@month",
+    "wenchang@day",
+    "jiangxing@month",
+    "huagai@hour",
+    "yima@year"
+   ],
+   "table": [
+    "wenchang@month",
+    "wenchang@day",
+    "jiangxing@month",
+    "huagai@hour",
+    "yima@year"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Four guests sit in your chart, and a helper is on the way.",
+   "cards": 4,
+   "notes": [],
+   "arriving": [
+    "天喜@甲戌",
+    "寡宿@甲戌"
+   ],
+   "years": [
+    "禄@2026",
+    "桃花@2026",
+    "天乙@2028",
+    "金舆@2028",
+    "劫煞@2028",
+    "亡神@2028",
+    "月德@2030",
+    "天喜@2030",
+    "寡宿@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C26",
+   "birth": "1947-03-09",
+   "hour": 17,
+   "gender": "male",
+   "hu": false,
+   "note": "",
+   "pillars": "丁亥 癸卯 丁亥 己酉",
+   "void": "午未",
+   "ypNote": "",
+   "engine": [
+    "tianyi@year",
+    "tianyi@day",
+    "tianyi@hour",
+    "wenchang@hour",
+    "jiangxing@month"
+   ],
+   "table": [
+    "tianyi@year",
+    "tianyi@day",
+    "tianyi@hour",
+    "wenchang@hour",
+    "jiangxing@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Three guests sit in your chart, and a helper is on the way.",
+   "cards": 3,
+   "notes": [],
+   "arriving": [
+    "空亡@乙未",
+    "华盖@乙未",
+    "空亡@甲午",
+    "月德@甲午",
+    "禄@甲午"
+   ],
+   "years": [
+    "空亡@2026",
+    "禄@2026",
+    "空亡@2027",
+    "华盖@2027",
+    "天德@2028",
+    "金舆@2028",
+    "劫煞@2028",
+    "天喜@2030",
+    "寡宿@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C27",
+   "birth": "1993-12-12",
+   "hour": 23,
+   "gender": "female",
+   "hu": false,
+   "note": "late 子 hour",
+   "pillars": "癸酉 甲子 戊辰 壬子",
+   "void": "戌亥",
+   "ypNote": "",
+   "engine": [
+    "yuede@hour",
+    "jiangxing@month",
+    "jiangxing@hour",
+    "tianxi@month",
+    "tianxi@hour",
+    "taohua@year"
+   ],
+   "table": [
+    "yuede@hour",
+    "jiangxing@month",
+    "jiangxing@hour",
+    "tianxi@month",
+    "tianxi@hour",
+    "taohua@year"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Four guests sit in your chart, and a helper is on the way.",
+   "cards": 4,
+   "notes": [],
+   "arriving": [
+    "华盖@戊辰"
+   ],
+   "years": [
+    "红鸾@2026",
+    "羊刃@2026",
+    "天乙@2027",
+    "金舆@2027",
+    "寡宿@2027",
+    "文昌@2028",
+    "亡神@2028",
+    "空亡@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C28",
+   "birth": "2005-07-07",
+   "hour": 0,
+   "gender": "male",
+   "hu": false,
+   "note": "",
+   "pillars": "乙酉 壬午 壬辰 庚子",
+   "void": "午未",
+   "ypNote": "",
+   "engine": [
+    "jiangxing@hour",
+    "hongluan@month",
+    "tianxi@hour",
+    "taohua@month",
+    "taohua@year",
+    "yangren@hour",
+    "kuigang@day",
+    "kongwang@month"
+   ],
+   "table": [
+    "jiangxing@hour",
+    "hongluan@month",
+    "tianxi@hour",
+    "taohua@month",
+    "taohua@year",
+    "yangren@hour",
+    "kuigang@day",
+    "kongwang@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Seven guests sit in your chart, and a helper is on the way.",
+   "cards": 7,
+   "notes": [
+    "hongluan@month",
+    "taohua@month"
+   ],
+   "arriving": [
+    "华盖@庚辰",
+    "天乙@己卯"
+   ],
+   "years": [
+    "月德@2026",
+    "寡宿@2027",
+    "亡神@2028"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C29",
+   "birth": "1986-03-03",
+   "hour": 21,
+   "gender": "female",
+   "hu": true,
+   "note": "hour unknown",
+   "pillars": "丙寅 庚寅 丙午 己亥",
+   "void": "寅卯",
+   "ypNote": "",
+   "engine": [
+    "yuede@year",
+    "yuede@day",
+    "jiangxing@day",
+    "yangren@day",
+    "kongwang@year",
+    "kongwang@month"
+   ],
+   "table": [
+    "yuede@year",
+    "yuede@day",
+    "jiangxing@day",
+    "yangren@day",
+    "kongwang@year",
+    "kongwang@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Four guests sit in your chart, and a helper is on the way.",
+   "cards": 4,
+   "notes": [],
+   "arriving": [
+    "华盖@丙戌"
+   ],
+   "years": [
+    "天德@2027",
+    "金舆@2027",
+    "天喜@2027",
+    "文昌@2028",
+    "驿马@2028",
+    "华盖@2030"
+   ],
+   "arrDiff": true
+  },
+  {
+   "id": "C30",
+   "birth": "1972-10-30",
+   "hour": 4,
+   "gender": "male",
+   "hu": false,
+   "note": "",
+   "pillars": "壬子 庚戌 甲午 丙寅",
+   "void": "辰巳",
+   "ypNote": "",
+   "engine": [
+    "tiande@hour",
+    "yuede@hour",
+    "lu@hour",
+    "huagai@month",
+    "yima@hour",
+    "guchen@hour",
+    "guasu@month"
+   ],
+   "table": [
+    "tiande@hour",
+    "yuede@hour",
+    "lu@hour",
+    "huagai@month",
+    "yima@hour",
+    "guchen@hour",
+    "guasu@month"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Seven guests sit in your chart, and a helper is on the way.",
+   "cards": 7,
+   "notes": [],
+   "arriving": [
+    "空亡@丙辰",
+    "金舆@丙辰",
+    "空亡@丁巳",
+    "文昌@丁巳",
+    "劫煞@丁巳",
+    "亡神@丁巳"
+   ],
+   "years": [
+    "将星@2026",
+    "天乙@2027",
+    "天喜@2029",
+    "桃花@2029"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C31",
+   "birth": "2006-01-20",
+   "hour": 14,
+   "gender": "female",
+   "hu": false,
+   "note": "born before 立春",
+   "pillars": "乙酉 己丑 己酉 辛未",
+   "void": "寅卯",
+   "ypNote": "before 立春 2006-02-04 ~7h → expect 乙酉: OK",
+   "engine": [
+    "wenchang@year",
+    "wenchang@day",
+    "jiangxing@day",
+    "jiangxing@year",
+    "huagai@month",
+    "guasu@hour"
+   ],
+   "table": [
+    "wenchang@year",
+    "wenchang@day",
+    "jiangxing@day",
+    "jiangxing@year",
+    "huagai@month",
+    "guasu@hour"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Four guests sit in your chart.",
+   "cards": 4,
+   "notes": [],
+   "arriving": [
+    "空亡@辛卯"
+   ],
+   "years": [
+    "禄@2026",
+    "红鸾@2026",
+    "桃花@2026",
+    "天乙@2028",
+    "金舆@2028",
+    "亡神@2028",
+    "天德@2030",
+    "月德@2030"
+   ],
+   "arrDiff": false
+  },
+  {
+   "id": "C32",
+   "birth": "1964-11-22",
+   "hour": 8,
+   "gender": "male",
+   "hu": true,
+   "note": "hour unknown",
+   "pillars": "甲辰 乙亥 乙亥 庚辰",
+   "void": "申酉",
+   "ypNote": "",
+   "engine": [
+    "tiande@month",
+    "tiande@day",
+    "yuede@year",
+    "hongluan@month",
+    "hongluan@day",
+    "wangshen@month",
+    "wangshen@day"
+   ],
+   "table": [
+    "tiande@month",
+    "tiande@day",
+    "yuede@year",
+    "hongluan@month",
+    "hongluan@day",
+    "wangshen@month",
+    "wangshen@day"
+   ],
+   "onlyE": [],
+   "onlyT": [],
+   "title": "Four guests sit in your chart, and a helper is on the way.",
+   "cards": 4,
+   "notes": [],
+   "arriving": [
+    "金舆@辛巳",
+    "天喜@辛巳",
+    "驿马@辛巳",
+    "劫煞@辛巳",
+    "孤辰@辛巳",
+    "文昌@壬午"
+   ],
+   "years": [
+    "文昌@2026",
+    "空亡@2028",
+    "天乙@2028",
+    "劫煞@2028",
+    "空亡@2029",
+    "桃花@2029"
+   ],
+   "arrDiff": true
+  }
+ ]
+}

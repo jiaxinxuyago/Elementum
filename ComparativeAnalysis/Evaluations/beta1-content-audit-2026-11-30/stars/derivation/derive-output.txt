@@ -1,0 +1,841 @@
+=== A · transcription (T) vs shensha-rules.json, cell by cell ===
+  204 cells, 0 differ
+
+=== B · engine tables (stars.js) vs shensha-rules.json, cell by cell ===
+  天乙贵人　 base dayStem                on branch cells 10 differ 0   | table common bases: day stem + year stem | kind help · table valence auspicious
+  文昌　　　 base dayStem                on branch cells 10 differ 0   | table common bases: day stem + year stem | kind help · table valence auspicious
+  天德贵人　 base monthBranch            on any    cells 12 differ 0   | table common bases: month branch | kind help · table valence auspicious
+  月德贵人　 base monthBranch            on stem   cells 12 differ 0   | table common bases: month branch | kind help · table valence auspicious
+  禄神　　　 base dayStem                on branch cells 10 differ 0   | table common bases: day stem | kind help · table valence auspicious
+  金舆　　　 base dayStem                on branch cells 10 differ 0   | table common bases: day stem | kind help · table valence auspicious
+  将星　　　 base yearBranch+dayBranch   on branch cells 12 differ 0   | table common bases: year branch + day branch | kind help · table valence auspicious
+  红鸾　　　 base yearBranch             on branch cells 12 differ 0   | table common bases: year branch | kind help · table valence auspicious
+  天喜　　　 base yearBranch             on branch cells 12 differ 0   | table common bases: year branch | kind help · table valence auspicious
+  华盖　　　 base yearBranch+dayBranch   on branch cells 12 differ 0   | table common bases: year branch + day branch | kind help · table valence mixed
+  驿马　　　 base yearBranch+dayBranch   on branch cells 12 differ 0   | table common bases: year branch + day branch | kind help · table valence mixed
+  桃花　　　 base yearBranch+dayBranch   on branch cells 12 differ 0   | table common bases: year branch + day branch | kind help · table valence inauspicious
+  羊刃　　　 base dayStem                on branch cells 10 differ 0   | table common bases: day stem | kind test · table valence mixed
+  劫煞　　　 base yearBranch+dayBranch   on branch cells 12 differ 0   | table common bases: year branch + day branch | kind test · table valence inauspicious
+  亡神　　　 base yearBranch+dayBranch   on branch cells 12 differ 0   | table common bases: year branch + day branch | kind test · table valence inauspicious
+  孤辰　　　 base yearBranch             on branch cells 12 differ 0   | table common bases: year branch | kind test · table valence inauspicious
+  寡宿　　　 base yearBranch             on branch cells 12 differ 0   | table common bases: year branch | kind test · table valence inauspicious
+  空亡　　　 voidOf over the 60 pillars: differ 0 | table common bases: day pillar + year pillar | kind test · table valence mixed
+  魁罡　　　 days 庚辰 庚戌 壬辰 戊戌: differ 0 (60 pillars checked: 0 differ) | kind test · table valence mixed
+  alternates kept in code (alt, not shown on the page):
+    天乙 alt 庚 → 寅午 · json variant 庚 → 寅午
+    羊刃 alt {"乙":"辰","丁":"未","己":"未","辛":"戌","癸":"丑"} · json variant {"乙":"辰","丁":"未","己":"未","辛":"戌","癸":"丑"}
+
+=== C · 32 charts (resolveStars options as qa-reading-coverage.mjs: year 2026, today '2026-11-30') ===
+
+── C01 · 1995-04-29 18:00 male · qa review chart
+   pillars  year 乙亥 · month 庚辰 · day 庚寅 · hour 乙酉   void of the day: 午未
+   engine starsOf : 文昌@year(branch, dayStem) · 红鸾@month(branch, yearBranch) · 羊刃@hour(branch, dayStem) · 劫煞@year(branch, dayBranch) · 亡神@day(branch, yearBranch) · 孤辰@day(branch, yearBranch)
+   table natal    : 文昌贵人@year(branch, dayStem) · 红鸾@month(branch, yearBranch) · 羊刃@hour(branch, dayStem) · 劫煞@year(branch, dayBranch) · 亡神@day(branch, yearBranch) · 孤辰@day(branch, yearBranch)
+   natal diff     : none
+   page title     : "Six guests sit in your chart, and a helper is on the way."   (age 31; count 6; cards 6: help 2, test 4)
+     help card  文昌 the Bright Scholar · where "Year Gate · Early Chapter" · readings year.lived
+     help card  红鸾 the Red Matchmaker · where "Month Gate · Rising Chapter · now" · readings month.now
+     test card  羊刃 the Ram Warrior · where "Hour Gate · Late Chapter · from 2043" · readings hour.coming
+     test card  劫煞 the Swift Hunter · where "Year Gate · Early Chapter" · readings year.lived
+     test card  亡神 the Masked Actor · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+     test card  孤辰 the Lone Watcher · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+   Empty Seat notes: none (as the table gives)
+   decade now    丁丑 2023–2032: engine 天乙贵人 | page shows 天乙 | table (not natal on the page) 天乙
+   decade coming 丙子 2033–2042: engine 桃花 | page shows 桃花 | table (not natal on the page) 桃花
+   year 2026 丙午: page shows 空亡 将星 | table (not natal on the page) 空亡 将星
+   year 2027 丁未: page shows 空亡 天乙 华盖 | table (not natal on the page) 空亡 天乙 华盖
+   year 2028 戊申: page shows 禄 驿马 | table (not natal on the page) 禄 驿马
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 金舆 天喜 华盖 寡宿 | table (not natal on the page) 金舆 天喜 华盖 寡宿
+   natal filter   : met again by a decade or a year but not listed (already a card): 劫煞@2028 羊刃@2029
+   table extra    : year-pillar 空亡 (申酉) falls on hour; the engine reads the day pillar only
+
+── C02 · 1990-09-17 05:00 male · qa review chart
+   pillars  year 庚午 · month 乙酉 · day 乙酉 · hour 己卯   void of the day: 午未
+   engine starsOf : 文昌@year(branch, dayStem) · 月德贵人@year(stem, monthBranch) · 禄神@hour(branch, dayStem) · 将星@month(branch, dayBranch) · 红鸾@month(branch, yearBranch) · 红鸾@day(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@hour(branch, yearBranch) · 桃花@year(branch, dayBranch) · 空亡@year(branch, dayPillar)
+   table natal    : 文昌贵人@year(branch, dayStem) · 月德贵人@year(stem, monthBranch) · 禄神@hour(branch, dayStem) · 将星@month(branch, dayBranch) · 红鸾@month(branch, yearBranch) · 红鸾@day(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@hour(branch, yearBranch) · 桃花@year(branch, dayBranch) · 空亡@year(branch, dayPillar)
+   natal diff     : none
+   page title     : "Eight guests sit in your chart, and a helper is on the way."   (age 36; count 8; cards 8: help 7, test 1)
+     help card  文昌 the Bright Scholar · where "Year Gate · Early Chapter" · readings year.lived +EMPTY-SEAT-NOTE
+     help card  月德贵人 the Moon Mender · where "Year Gate · Early Chapter" · readings year.lived
+     help card  禄神 the Rice Planter · where "Hour Gate · Late Chapter · from 2038" · readings hour.coming
+     help card  将星 the Banner Captain · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  红鸾 the Red Matchmaker · where "Month Gate · Day Gate" · readings month.lived, day.now
+     help card  天喜 the Joyful Herald · where "Hour Gate · Late Chapter · from 2038" · readings hour.coming
+     help card  桃花 the Blossom Charmer · where "Hour Gate · Year Gate" · readings hour.coming, year.lived +EMPTY-SEAT-NOTE
+     test card  空亡 the Empty Seat · where "Year Gate · Early Chapter" · readings year.lived
+   Empty Seat notes: taohua@year, wenchang@year (as the table gives)
+   note: stem-matched star on a pillar whose branch is void, no note printed: yuede@year
+   decade now    戊子 2017–2026: engine 天乙贵人 | page shows 天乙 | table (not natal on the page) 天乙
+   decade coming 己丑 2027–2036: engine 华盖 | page shows 华盖 | table (not natal on the page) 华盖
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 天乙 驿马 亡神 孤辰 | table (not natal on the page) 天乙 驿马 亡神 孤辰
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 华盖 | table (not natal on the page) 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 空亡@2026 文昌@2026 将星@2026 桃花@2026 空亡@2027 将星@2029 红鸾@2029 月德@2030
+   W13 (ruled)    : not lit on its own base: 将星@year, 将星@day
+
+── C03 · 1992-05-25 12:00 female · HOUR UNKNOWN · qa review chart · hour unknown
+   pillars  year 壬申 · month 乙巳 · day 辛丑 · hour 甲午 (not read)   void of the day: 辰巳
+   engine starsOf : 天德贵人@day(stem, monthBranch) · 天喜@day(branch, yearBranch) · 劫煞@month(branch, yearBranch) · 亡神@year(branch, dayBranch) · 空亡@month(branch, dayPillar)
+   table natal    : 天德贵人@day(stem, monthBranch) · 天喜@day(branch, yearBranch) · 劫煞@month(branch, yearBranch) · 亡神@year(branch, dayBranch) · 空亡@month(branch, dayPillar)
+   natal diff     : none
+   page title     : "Five guests sit in your chart, and a helper is on the way."   (age 34; count 5; cards 5: help 2, test 3)
+     help card  天德贵人 the Heavenly Guardian · where "Day Gate · Home Chapter · from 2027" · readings day.coming
+     help card  天喜 the Joyful Herald · where "Day Gate · Home Chapter · from 2027" · readings day.coming
+     test card  劫煞 the Swift Hunter · where "Month Gate · Rising Chapter · now" · readings month.now +EMPTY-SEAT-NOTE
+     test card  亡神 the Masked Actor · where "Year Gate · Early Chapter" · readings year.lived
+     test card  空亡 the Empty Seat · where "Month Gate · Rising Chapter · now" · readings month.now
+   Empty Seat notes: jiesha@month (as the table gives)
+   hour unknown   : stars that sit only on the unread hour pillar (not shown as cards): 天乙贵人,桃花
+   decade now    壬寅 2019–2028: engine 天乙贵人(natal) 驿马 劫煞(natal) | page shows 驿马 | table (not natal on the page) 天乙 驿马
+   ARRIVING DIFF  : decade 壬寅: table has, page lacks [天乙贵人] · page has, table lacks []  ← natal only on the unread hour pillar
+   decade coming 辛丑 2029–2038: engine 天德贵人(natal) 天喜(natal) 华盖 | page shows 华盖 | table (not natal on the page) 华盖
+   year 2026 丙午: page shows — | table (not natal on the page) 天乙 桃花
+   ARRIVING DIFF  : year 2026: table has, page lacks [天乙贵人,桃花] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2027 丁未: page shows 红鸾 寡宿 | table (not natal on the page) 红鸾 寡宿
+   year 2028 戊申: page shows — | table (not natal on the page) —
+   year 2029 己酉: page shows 禄 将星 | table (not natal on the page) 禄 将星 桃花
+   ARRIVING DIFF  : year 2029: table has, page lacks [桃花] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2030 庚戌: page shows 月德 | table (not natal on the page) 月德
+   natal filter   : met again by a decade or a year but not listed (already a card): 劫煞@壬寅 天德@辛丑 天喜@辛丑 亡神@2028
+   W13 (ruled)    : not lit on its own base: 华盖@day
+   title          : "a helper is on the way" rests only on 驿马, 华盖 (table valence mixed or inauspicious)
+
+── C04 · 1985-04-29 10:00 female · 魁罡 戊戌
+   pillars  year 乙丑 · month 庚辰 · day 戊戌 · hour 丁巳   void of the day: 辰巳
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 禄神@hour(branch, dayStem) · 亡神@hour(branch, dayBranch) · 寡宿@day(branch, yearBranch) · 魁罡@day(pillar, dayPillar) · 空亡@month(branch, dayPillar) · 空亡@hour(branch, dayPillar)
+   table natal    : 天乙贵人@year(branch, dayStem) · 禄神@hour(branch, dayStem) · 亡神@hour(branch, dayBranch) · 寡宿@day(branch, yearBranch) · 魁罡@day(pillar, dayPillar) · 空亡@month(branch, dayPillar) · 空亡@hour(branch, dayPillar)
+   natal diff     : none
+   page title     : "Six guests sit in your chart, and a helper is on the way."   (age 41; count 6; cards 6: help 2, test 4)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Early Chapter" · readings year.lived
+     help card  禄神 the Rice Planter · where "Hour Gate · Late Chapter · from 2033" · readings hour.coming +EMPTY-SEAT-NOTE
+     test card  亡神 the Masked Actor · where "Hour Gate · Late Chapter · from 2033" · readings hour.coming +EMPTY-SEAT-NOTE
+     test card  寡宿 the Quiet Hermit · where "Day Gate · Home Chapter · now" · readings day.now
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter · now" · readings day.now
+     test card  空亡 the Empty Seat · where "Month Gate · Hour Gate" · readings month.lived, hour.coming
+   Empty Seat notes: lu@hour, wangshen@hour (as the table gives)
+   decade now    甲申 2017–2026: engine 文昌 天喜 驿马 亡神(natal) | page shows 文昌 天喜 驿马 | table (not natal on the page) 文昌 天喜 驿马
+   decade coming 乙酉 2027–2036: engine 将星 | page shows 将星 | table (not natal on the page) 将星
+   year 2026 丙午: page shows 将星 桃花 羊刃 | table (not natal on the page) 将星 桃花 羊刃
+   year 2027 丁未: page shows 金舆 | table (not natal on the page) 金舆
+   year 2028 戊申: page shows 文昌 天喜 驿马 | table (not natal on the page) 文昌 天喜 驿马
+   year 2029 己酉: page shows 将星 | table (not natal on the page) 将星
+   year 2030 庚戌: page shows 华盖 | table (not natal on the page) 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 亡神@甲申 天乙@2027 亡神@2028 寡宿@2030
+   table extra    : year-pillar 空亡 (戌亥) falls on day; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 华盖@year, 华盖@day
+
+── C05 · 1992-01-05 10:00 male · 魁罡 庚辰 · born before 立春
+   pillars  year 辛未 · month 庚子 · day 庚辰 · hour 辛巳   void of the day: 申酉
+   year pillar check: before 立春 1992-02-04 ~21h → expect 辛未: OK
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 天德贵人@hour(branch, monthBranch) · 将星@month(branch, dayBranch) · 驿马@hour(branch, yearBranch) · 桃花@month(branch, yearBranch) · 劫煞@hour(branch, dayBranch) · 寡宿@day(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   table natal    : 天乙贵人@year(branch, dayStem) · 天德贵人@hour(branch, monthBranch) · 将星@month(branch, dayBranch) · 驿马@hour(branch, yearBranch) · 桃花@month(branch, yearBranch) · 劫煞@hour(branch, dayBranch) · 寡宿@day(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   natal diff     : none
+   page title     : "Eight guests sit in your chart, and a helper is on the way."   (age 34; count 8; cards 8: help 5, test 3)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Early Chapter" · readings year.lived
+     help card  天德贵人 the Heavenly Guardian · where "Hour Gate · Late Chapter · from 2040" · readings hour.coming
+     help card  将星 the Banner Captain · where "Month Gate · Rising Chapter · now" · readings month.now
+     help card  驿马 the Post Rider · where "Hour Gate · Late Chapter · from 2040" · readings hour.coming
+     help card  桃花 the Blossom Charmer · where "Month Gate · Rising Chapter · now" · readings month.now
+     test card  劫煞 the Swift Hunter · where "Hour Gate · Late Chapter · from 2040" · readings hour.coming
+     test card  寡宿 the Quiet Hermit · where "Day Gate · Home Chapter · from 2027" · readings day.coming
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter · from 2027" · readings day.coming
+   Empty Seat notes: none (as the table gives)
+   decade now    丁酉 2021–2030: engine 空亡 桃花(natal) 羊刃 | page shows 空亡 羊刃 | table (not natal on the page) 空亡 羊刃
+   decade coming 丙申 2031–2040: engine 空亡 禄神 红鸾 劫煞(natal) 孤辰 | page shows 空亡 禄 红鸾 孤辰 | table (not natal on the page) 空亡 禄 红鸾 孤辰
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows 华盖 | table (not natal on the page) 华盖
+   year 2028 戊申: page shows 空亡 禄 红鸾 孤辰 | table (not natal on the page) 空亡 禄 红鸾 孤辰
+   year 2029 己酉: page shows 空亡 羊刃 | table (not natal on the page) 空亡 羊刃
+   year 2030 庚戌: page shows 金舆 | table (not natal on the page) 金舆
+   page: a guest is listed under both decades: 空亡
+   natal filter   : met again by a decade or a year but not listed (already a card): 桃花@丁酉 劫煞@丙申 天乙@2027 劫煞@2028 桃花@2029
+   W13 (ruled)    : not lit on its own base: 华盖@year, 华盖@day
+
+── C06 · 1970-09-27 10:00 female · 魁罡 庚戌
+   pillars  year 庚戌 · month 乙酉 · day 庚戌 · hour 辛巳   void of the day: 寅卯
+   engine starsOf : 月德贵人@year(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 金舆@year(branch, dayStem) · 金舆@day(branch, dayStem) · 红鸾@hour(branch, yearBranch) · 华盖@day(branch, yearBranch) · 华盖@year(branch, dayBranch) · 羊刃@month(branch, dayStem) · 亡神@hour(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   table natal    : 月德贵人@year(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 金舆@year(branch, dayStem) · 金舆@day(branch, dayStem) · 红鸾@hour(branch, yearBranch) · 华盖@day(branch, yearBranch) · 华盖@year(branch, dayBranch) · 羊刃@month(branch, dayStem) · 亡神@hour(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   natal diff     : none
+   page title     : "Seven guests sit in your chart, and a helper is on the way."   (age 56; count 7; cards 7: help 4, test 3)
+     help card  月德贵人 the Moon Mender · where "Year Gate · Day Gate" · readings year.lived, day.lived
+     help card  金舆 the Golden Courtier · where "Year Gate · Day Gate" · readings year.lived, day.lived
+     help card  红鸾 the Red Matchmaker · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  华盖 the Temple Poet · where "Day Gate · Year Gate" · readings day.lived, year.lived
+     test card  羊刃 the Ram Warrior · where "Month Gate · Rising Chapter" · readings month.lived
+     test card  亡神 the Masked Actor · where "Hour Gate · Late Chapter · now" · readings hour.now
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter" · readings day.lived
+   Empty Seat notes: none (as the table gives)
+   decade now    己卯 2026–2035: engine 空亡 桃花 | page shows 空亡 桃花 | table (not natal on the page) 空亡 桃花
+   decade coming 戊寅 2036–2045: engine 空亡 天德贵人 | page shows 空亡 天德 | table (not natal on the page) 空亡 天德
+   year 2026 丙午: page shows 将星 | table (not natal on the page) 将星
+   year 2027 丁未: page shows 天乙 寡宿 | table (not natal on the page) 天乙 寡宿
+   year 2028 戊申: page shows 禄 驿马 | table (not natal on the page) 禄 驿马
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   page: a guest is listed under both decades: 空亡
+   natal filter   : met again by a decade or a year but not listed (already a card): 羊刃@2029 月德@2030 金舆@2030 华盖@2030
+   W13 nuance     : a base branch carries its own star through the other base: 华盖@day, 华盖@year
+
+── C07 · 1995-08-29 10:00 male · 魁罡 壬辰
+   pillars  year 乙亥 · month 甲申 · day 壬辰 · hour 乙巳   void of the day: 午未
+   engine starsOf : 天乙贵人@hour(branch, dayStem) · 月德贵人@day(stem, monthBranch) · 禄神@year(branch, dayStem) · 红鸾@day(branch, yearBranch) · 驿马@hour(branch, yearBranch) · 劫煞@month(branch, yearBranch) · 劫煞@hour(branch, dayBranch) · 亡神@year(branch, dayBranch) · 魁罡@day(pillar, dayPillar)
+   table natal    : 天乙贵人@hour(branch, dayStem) · 月德贵人@day(stem, monthBranch) · 禄神@year(branch, dayStem) · 红鸾@day(branch, yearBranch) · 驿马@hour(branch, yearBranch) · 劫煞@month(branch, yearBranch) · 劫煞@hour(branch, dayBranch) · 亡神@year(branch, dayBranch) · 魁罡@day(pillar, dayPillar)
+   natal diff     : none
+   page title     : "Eight guests sit in your chart, and a helper is on the way."   (age 31; count 8; cards 8: help 5, test 3)
+     help card  天乙贵人 the Noble Helper · where "Hour Gate · Late Chapter · from 2043" · readings hour.coming
+     help card  月德贵人 the Moon Mender · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+     help card  禄神 the Rice Planter · where "Year Gate · Early Chapter" · readings year.lived
+     help card  红鸾 the Red Matchmaker · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+     help card  驿马 the Post Rider · where "Hour Gate · Late Chapter · from 2043" · readings hour.coming
+     test card  劫煞 the Swift Hunter · where "Month Gate · Hour Gate" · readings month.now, hour.coming
+     test card  亡神 the Masked Actor · where "Year Gate · Early Chapter" · readings year.lived
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+   Empty Seat notes: none (as the table gives)
+   decade now    辛巳 2022–2031: engine 天乙贵人(natal) 驿马(natal) 劫煞(natal) | page shows — | table (not natal on the page) —
+   decade coming 庚辰 2032–2041: engine 红鸾(natal) 华盖 | page shows 华盖 | table (not natal on the page) 华盖
+   year 2026 丙午: page shows 空亡 | table (not natal on the page) 空亡
+   year 2027 丁未: page shows 空亡 华盖 | table (not natal on the page) 空亡 华盖
+   year 2028 戊申: page shows — | table (not natal on the page) —
+   year 2029 己酉: page shows 桃花 | table (not natal on the page) 桃花
+   year 2030 庚戌: page shows 天喜 寡宿 | table (not natal on the page) 天喜 寡宿
+   natal filter   : met again by a decade or a year but not listed (already a card): 天乙@辛巳 驿马@辛巳 劫煞@辛巳 红鸾@庚辰 劫煞@2028
+   table extra    : year-pillar 空亡 (申酉) falls on month; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 华盖@day
+   title          : "a helper is on the way" rests only on 华盖 (table valence mixed or inauspicious)
+
+── C08 · 1990-02-03 12:00 female · born before 立春
+   pillars  year 己巳 · month 丁丑 · day 己亥 · hour 庚午   void of the day: 辰巳
+   year pillar check: before 立春 1990-02-04 ~10h → expect 己巳: OK
+   engine starsOf : 天德贵人@hour(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 禄神@hour(branch, dayStem) · 华盖@month(branch, yearBranch) · 驿马@day(branch, yearBranch) · 驿马@year(branch, dayBranch) · 桃花@hour(branch, yearBranch) · 空亡@year(branch, dayPillar)
+   table natal    : 天德贵人@hour(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 禄神@hour(branch, dayStem) · 华盖@month(branch, yearBranch) · 驿马@day(branch, yearBranch) · 驿马@year(branch, dayBranch) · 桃花@hour(branch, yearBranch) · 空亡@year(branch, dayPillar)
+   natal diff     : none
+   page title     : "Seven guests sit in your chart."   (age 36; count 7; cards 7: help 6, test 1)
+     help card  天德贵人 the Heavenly Guardian · where "Hour Gate · Late Chapter · from 2038" · readings hour.coming
+     help card  月德贵人 the Moon Mender · where "Hour Gate · Late Chapter · from 2038" · readings hour.coming
+     help card  禄神 the Rice Planter · where "Hour Gate · Late Chapter · from 2038" · readings hour.coming
+     help card  华盖 the Temple Poet · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  驿马 the Post Rider · where "Day Gate · Year Gate" · readings day.now, year.lived +EMPTY-SEAT-NOTE
+     help card  桃花 the Blossom Charmer · where "Hour Gate · Late Chapter · from 2038" · readings hour.coming
+     test card  空亡 the Empty Seat · where "Year Gate · Early Chapter" · readings year.lived
+   Empty Seat notes: yima@year (as the table gives)
+   decade now    辛巳 2021–2030: engine 空亡(natal) 驿马(natal) | page shows — | table (not natal on the page) —
+   decade coming 壬午 2031–2040: engine 禄神(natal) 桃花(natal) | page shows — | table (not natal on the page) —
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 天乙 金舆 劫煞 亡神 孤辰 | table (not natal on the page) 天乙 金舆 劫煞 亡神 孤辰
+   year 2029 己酉: page shows 文昌 将星 | table (not natal on the page) 文昌 将星
+   year 2030 庚戌: page shows 红鸾 | table (not natal on the page) 红鸾
+   natal filter   : met again by a decade or a year but not listed (already a card): 空亡@辛巳 驿马@辛巳 禄@壬午 桃花@壬午 禄@2026 桃花@2026 华盖@2027 天德@2030 月德@2030
+   table extra    : year-pillar 空亡 (戌亥) falls on day · 互换空亡 (year and day void each other); the engine reads the day pillar only
+
+── C09 · 1984-02-04 12:00 male · born on the 立春 day, before its hour
+   pillars  year 癸亥 · month 乙丑 · day 戊辰 · hour 戊午   void of the day: 戌亥
+   year pillar check: before 立春 1984-02-04 ~23h → expect 癸亥: OK
+   engine starsOf : 天乙贵人@month(branch, dayStem) · 红鸾@day(branch, yearBranch) · 羊刃@hour(branch, dayStem) · 亡神@year(branch, dayBranch) · 空亡@year(branch, dayPillar)
+   table natal    : 天乙贵人@month(branch, dayStem) · 红鸾@day(branch, yearBranch) · 羊刃@hour(branch, dayStem) · 亡神@year(branch, dayBranch) · 空亡@year(branch, dayPillar)
+   natal diff     : none
+   page title     : "Five guests sit in your chart, and a helper is on the way."   (age 42; count 5; cards 5: help 2, test 3)
+     help card  天乙贵人 the Noble Helper · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  红鸾 the Red Matchmaker · where "Day Gate · Home Chapter · now" · readings day.now
+     test card  羊刃 the Ram Warrior · where "Hour Gate · Late Chapter · from 2032" · readings hour.coming
+     test card  亡神 the Masked Actor · where "Year Gate · Early Chapter" · readings year.lived +EMPTY-SEAT-NOTE
+     test card  空亡 the Empty Seat · where "Year Gate · Early Chapter" · readings year.lived
+   Empty Seat notes: wangshen@year (as the table gives)
+   decade now    辛酉 2024–2033: engine 桃花 | page shows 桃花 | table (not natal on the page) 桃花
+   decade coming 庚申 2034–2043: engine 文昌 天德贵人 月德贵人 劫煞 | page shows 文昌 天德 月德 劫煞 | table (not natal on the page) 文昌 天德 月德 劫煞
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows 金舆 华盖 | table (not natal on the page) 金舆 华盖
+   year 2028 戊申: page shows 文昌 劫煞 | table (not natal on the page) 文昌 劫煞
+   year 2029 己酉: page shows 桃花 | table (not natal on the page) 桃花
+   year 2030 庚戌: page shows 天德 月德 天喜 寡宿 | table (not natal on the page) 天德 月德 天喜 寡宿
+   natal filter   : met again by a decade or a year but not listed (already a card): 羊刃@2026 天乙@2027 空亡@2030
+   table extra    : year-pillar 空亡 (子丑) falls on month; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 华盖@day
+
+── C10 · 2000-01-01 08:00 female · born before 立春
+   pillars  year 己卯 · month 丙子 · day 戊午 · hour 丙辰   void of the day: 子丑
+   year pillar check: before 立春 2000-02-04 ~20h → expect 己卯: OK
+   engine starsOf : 红鸾@month(branch, yearBranch) · 天喜@day(branch, yearBranch) · 桃花@month(branch, yearBranch) · 桃花@year(branch, dayBranch) · 羊刃@day(branch, dayStem) · 空亡@month(branch, dayPillar)
+   table natal    : 红鸾@month(branch, yearBranch) · 天喜@day(branch, yearBranch) · 桃花@month(branch, yearBranch) · 桃花@year(branch, dayBranch) · 羊刃@day(branch, dayStem) · 空亡@month(branch, dayPillar)
+   natal diff     : none
+   page title     : "Five guests sit in your chart, and a helper is on the way."   (age 26; count 5; cards 5: help 3, test 2)
+     help card  红鸾 the Red Matchmaker · where "Month Gate · Rising Chapter · now" · readings month.now +EMPTY-SEAT-NOTE
+     help card  天喜 the Joyful Herald · where "Day Gate · Home Chapter · from 2035" · readings day.coming
+     help card  桃花 the Blossom Charmer · where "Month Gate · Year Gate" · readings month.now +EMPTY-SEAT-NOTE, year.lived
+     test card  羊刃 the Ram Warrior · where "Day Gate · Home Chapter · from 2035" · readings day.coming
+     test card  空亡 the Empty Seat · where "Month Gate · Rising Chapter · now" · readings month.now
+   Empty Seat notes: hongluan@month, taohua@month (as the table gives)
+   decade now    己卯 2022–2031: engine 将星 桃花(natal) | page shows 将星 | table (not natal on the page) 将星
+   decade coming 庚辰 2032–2041: engine — | page shows — | table (not natal on the page) —
+   year 2026 丙午: page shows 将星 | table (not natal on the page) 将星
+   year 2027 丁未: page shows 天乙 金舆 华盖 | table (not natal on the page) 天乙 金舆 华盖
+   year 2028 戊申: page shows 文昌 驿马 劫煞 | table (not natal on the page) 文昌 驿马 劫煞
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 华盖 | table (not natal on the page) 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 桃花@己卯 天喜@2026 羊刃@2026
+   W13 (ruled)    : not lit on its own base: 将星@year, 将星@day
+
+── C11 · 1967-02-03 15:00 male · HOUR UNKNOWN · born before 立春 · hour unknown
+   pillars  year 丙午 · month 辛丑 · day 戊戌 · hour 庚申 (not read)   void of the day: 辰巳
+   year pillar check: before 立春 1967-02-04 ~20h → expect 丙午: OK
+   engine starsOf : 天乙贵人@month(branch, dayStem) · 将星@year(branch, dayBranch) · 华盖@day(branch, yearBranch) · 羊刃@year(branch, dayStem) · 魁罡@day(pillar, dayPillar)
+   table natal    : 天乙贵人@month(branch, dayStem) · 将星@year(branch, dayBranch) · 华盖@day(branch, yearBranch) · 羊刃@year(branch, dayStem) · 魁罡@day(pillar, dayPillar)
+   natal diff     : none
+   page title     : "Five guests sit in your chart, and a helper is on the way."   (age 59; count 5; cards 5: help 3, test 2)
+     help card  天乙贵人 the Noble Helper · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  将星 the Banner Captain · where "Year Gate · Early Chapter" · readings year.lived
+     help card  华盖 the Temple Poet · where "Day Gate · Home Chapter" · readings day.lived
+     test card  羊刃 the Ram Warrior · where "Year Gate · Early Chapter" · readings year.lived
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter" · readings day.lived
+   Empty Seat notes: none (as the table gives)
+   hour unknown   : stars that sit only on the unread hour pillar (not shown as cards): 文昌贵人,天德贵人,月德贵人,驿马,孤辰
+   decade now    丁未 2018–2027: engine 天乙贵人(natal) 金舆 | page shows 金舆 | table (not natal on the page) 金舆
+   decade coming 戊申 2028–2037: engine 文昌(natal) 驿马(natal) 孤辰(natal) | page shows — | table (not natal on the page) 文昌 驿马 孤辰
+   ARRIVING DIFF  : decade 戊申: table has, page lacks [文昌贵人,驿马,孤辰] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows 金舆 | table (not natal on the page) 金舆
+   year 2028 戊申: page shows — | table (not natal on the page) 文昌 驿马 孤辰
+   ARRIVING DIFF  : year 2028: table has, page lacks [文昌贵人,驿马,孤辰] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2029 己酉: page shows 红鸾 | table (not natal on the page) 红鸾
+   year 2030 庚戌: page shows — | table (not natal on the page) 天德 月德
+   ARRIVING DIFF  : year 2030: table has, page lacks [天德贵人,月德贵人] · page has, table lacks []  ← natal only on the unread hour pillar
+   natal filter   : met again by a decade or a year but not listed (already a card): 天乙@丁未 将星@2026 羊刃@2026 天乙@2027 华盖@2030
+   W13 nuance     : a base branch carries its own star through the other base: 将星@year, 华盖@day
+
+── C12 · 1998-02-02 20:00 female · born before 立春 · 魁罡 庚辰
+   pillars  year 丁丑 · month 癸丑 · day 庚辰 · hour 丙戌   void of the day: 申酉
+   year pillar check: before 立春 1998-02-04 ~8h → expect 丁丑: OK
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 天乙贵人@month(branch, dayStem) · 天德贵人@day(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 金舆@hour(branch, dayStem) · 华盖@month(branch, yearBranch) · 寡宿@hour(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   table natal    : 天乙贵人@year(branch, dayStem) · 天乙贵人@month(branch, dayStem) · 天德贵人@day(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 金舆@hour(branch, dayStem) · 华盖@month(branch, yearBranch) · 寡宿@hour(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   natal diff     : none
+   page title     : "Seven guests sit in your chart."   (age 28; count 7; cards 7: help 5, test 2)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Month Gate" · readings year.lived, month.now
+     help card  天德贵人 the Heavenly Guardian · where "Day Gate · Home Chapter · from 2033" · readings day.coming
+     help card  月德贵人 the Moon Mender · where "Day Gate · Home Chapter · from 2033" · readings day.coming
+     help card  金舆 the Golden Courtier · where "Hour Gate · Late Chapter · from 2046" · readings hour.coming
+     help card  华盖 the Temple Poet · where "Month Gate · Rising Chapter · now" · readings month.now
+     test card  寡宿 the Quiet Hermit · where "Hour Gate · Late Chapter · from 2046" · readings hour.coming
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter · from 2033" · readings day.coming
+   Empty Seat notes: none (as the table gives)
+   decade now    丙辰 2019–2028: engine 华盖(natal) | page shows — | table (not natal on the page) —
+   decade coming 丁巳 2029–2038: engine 劫煞 | page shows 劫煞 | table (not natal on the page) 劫煞
+   year 2026 丙午: page shows 桃花 | table (not natal on the page) 桃花
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 空亡 禄 天喜 亡神 | table (not natal on the page) 空亡 禄 天喜 亡神
+   year 2029 己酉: page shows 空亡 将星 桃花 羊刃 | table (not natal on the page) 空亡 将星 桃花 羊刃
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 华盖@丙辰 天乙@2027 天德@2030 月德@2030 金舆@2030 寡宿@2030
+   W13 (ruled)    : not lit on its own base: 华盖@year, 华盖@day
+
+── C13 · 1990-02-04 12:00 male · born on the 立春 day, after its hour (control)
+   pillars  year 庚午 · month 戊寅 · day 庚子 · hour 壬午   void of the day: 辰巳
+   year pillar check: after 立春 1990-02-04 ~10h → expect 庚午: OK
+   engine starsOf : 将星@hour(branch, yearBranch) · 驿马@month(branch, dayBranch)
+   table natal    : 将星@hour(branch, yearBranch) · 驿马@month(branch, dayBranch)
+   natal diff     : none
+   page title     : "Two guests sit in your chart."   (age 36; count 2; cards 2: help 2, test 0)
+     help card  将星 the Banner Captain · where "Hour Gate · Late Chapter · from 2038" · readings hour.coming
+     help card  驿马 the Post Rider · where "Month Gate · Rising Chapter" · readings month.lived
+   Empty Seat notes: none (as the table gives)
+   decade now    辛巳 2020–2029: engine 空亡 劫煞 亡神 | page shows 空亡 劫煞 亡神 | table (not natal on the page) 空亡 劫煞 亡神
+   decade coming 壬午 2030–2039: engine 将星(natal) | page shows — | table (not natal on the page) —
+   year 2026 丙午: page shows 月德 | table (not natal on the page) 月德
+   year 2027 丁未: page shows 天乙 天德 | table (not natal on the page) 天乙 天德
+   year 2028 戊申: page shows 禄 孤辰 | table (not natal on the page) 禄 孤辰
+   year 2029 己酉: page shows 红鸾 桃花 羊刃 | table (not natal on the page) 红鸾 桃花 羊刃
+   year 2030 庚戌: page shows 金舆 华盖 | table (not natal on the page) 金舆 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 将星@壬午 将星@2026 驿马@2028
+   W13 (ruled)    : not lit on its own base: 将星@year, 将星@day
+
+── C14 · 1995-01-19 09:00 female · born before 立春 · 魁罡 庚戌
+   pillars  year 甲戌 · month 丁丑 · day 庚戌 · hour 辛巳   void of the day: 寅卯
+   year pillar check: before 立春 1995-02-04 ~15h → expect 甲戌: OK
+   engine starsOf : 天乙贵人@month(branch, dayStem) · 天德贵人@day(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 金舆@year(branch, dayStem) · 金舆@day(branch, dayStem) · 红鸾@hour(branch, yearBranch) · 华盖@day(branch, yearBranch) · 华盖@year(branch, dayBranch) · 亡神@hour(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   table natal    : 天乙贵人@month(branch, dayStem) · 天德贵人@day(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 金舆@year(branch, dayStem) · 金舆@day(branch, dayStem) · 红鸾@hour(branch, yearBranch) · 华盖@day(branch, yearBranch) · 华盖@year(branch, dayBranch) · 亡神@hour(branch, yearBranch) · 魁罡@day(pillar, dayPillar)
+   natal diff     : none
+   page title     : "Eight guests sit in your chart."   (age 31; count 8; cards 8: help 6, test 2)
+     help card  天乙贵人 the Noble Helper · where "Month Gate · Rising Chapter · now" · readings month.now
+     help card  天德贵人 the Heavenly Guardian · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+     help card  月德贵人 the Moon Mender · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+     help card  金舆 the Golden Courtier · where "Year Gate · Day Gate" · readings year.lived, day.coming
+     help card  红鸾 the Red Matchmaker · where "Hour Gate · Late Chapter · from 2043" · readings hour.coming
+     help card  华盖 the Temple Poet · where "Day Gate · Year Gate" · readings day.coming, year.lived
+     test card  亡神 the Masked Actor · where "Hour Gate · Late Chapter · from 2043" · readings hour.coming
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter · from 2030" · readings day.coming
+   Empty Seat notes: none (as the table gives)
+   decade now    甲戌 2019–2028: engine 金舆(natal) 华盖(natal) | page shows — | table (not natal on the page) —
+   decade coming 癸酉 2029–2038: engine 羊刃 | page shows 羊刃 | table (not natal on the page) 羊刃
+   year 2026 丙午: page shows 将星 | table (not natal on the page) 将星
+   year 2027 丁未: page shows 寡宿 | table (not natal on the page) 寡宿
+   year 2028 戊申: page shows 禄 驿马 | table (not natal on the page) 禄 驿马
+   year 2029 己酉: page shows 羊刃 | table (not natal on the page) 羊刃
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 金舆@甲戌 华盖@甲戌 天乙@2027 天德@2030 月德@2030 金舆@2030 华盖@2030
+   W13 nuance     : a base branch carries its own star through the other base: 华盖@day, 华盖@year
+
+── C15 · 1976-07-15 03:00 female
+   pillars  year 丙辰 · month 乙未 · day 戊辰 · hour 甲寅   void of the day: 戌亥
+   engine starsOf : 天乙贵人@month(branch, dayStem) · 天德贵人@hour(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 金舆@month(branch, dayStem) · 华盖@day(branch, yearBranch) · 华盖@year(branch, dayBranch) · 驿马@hour(branch, yearBranch)
+   table natal    : 天乙贵人@month(branch, dayStem) · 天德贵人@hour(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 金舆@month(branch, dayStem) · 华盖@day(branch, yearBranch) · 华盖@year(branch, dayBranch) · 驿马@hour(branch, yearBranch)
+   natal diff     : none
+   page title     : "Six guests sit in your chart."   (age 50; count 6; cards 6: help 6, test 0)
+     help card  天乙贵人 the Noble Helper · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  天德贵人 the Heavenly Guardian · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  月德贵人 the Moon Mender · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  金舆 the Golden Courtier · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  华盖 the Temple Poet · where "Day Gate · Year Gate" · readings day.lived, year.lived
+     help card  驿马 the Post Rider · where "Hour Gate · Late Chapter · now" · readings hour.now
+   Empty Seat notes: none (as the table gives)
+   decade now    庚寅 2019–2028: engine 驿马(natal) | page shows — | table (not natal on the page) —
+   decade coming 己丑 2029–2038: engine 天乙贵人(natal) 寡宿 | page shows 寡宿 | table (not natal on the page) 寡宿
+   year 2026 丙午: page shows 羊刃 | table (not natal on the page) 羊刃
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 文昌 | table (not natal on the page) 文昌
+   year 2029 己酉: page shows 桃花 | table (not natal on the page) 桃花
+   year 2030 庚戌: page shows 空亡 | table (not natal on the page) 空亡
+   natal filter   : met again by a decade or a year but not listed (already a card): 驿马@庚寅 天乙@己丑 天乙@2027 金舆@2027
+   W13 nuance     : a base branch carries its own star through the other base: 华盖@day, 华盖@year
+
+── C16 · 1988-11-08 14:00 male
+   pillars  year 戊辰 · month 癸亥 · day 丁卯 · hour 丁未   void of the day: 戌亥
+   engine starsOf : 天乙贵人@month(branch, dayStem) · 红鸾@month(branch, yearBranch) · 华盖@hour(branch, dayBranch) · 亡神@month(branch, yearBranch) · 空亡@month(branch, dayPillar)
+   table natal    : 天乙贵人@month(branch, dayStem) · 红鸾@month(branch, yearBranch) · 华盖@hour(branch, dayBranch) · 亡神@month(branch, yearBranch) · 空亡@month(branch, dayPillar)
+   natal diff     : none
+   page title     : "Five guests sit in your chart, and a helper is on the way."   (age 38; count 5; cards 5: help 3, test 2)
+     help card  天乙贵人 the Noble Helper · where "Month Gate · Rising Chapter" · readings month.lived +EMPTY-SEAT-NOTE
+     help card  红鸾 the Red Matchmaker · where "Month Gate · Rising Chapter" · readings month.lived +EMPTY-SEAT-NOTE
+     help card  华盖 the Temple Poet · where "Hour Gate · Late Chapter · from 2036" · readings hour.coming
+     test card  亡神 the Masked Actor · where "Month Gate · Rising Chapter" · readings month.lived +EMPTY-SEAT-NOTE
+     test card  空亡 the Empty Seat · where "Month Gate · Rising Chapter" · readings month.lived
+   Empty Seat notes: hongluan@month, tianyi@month, wangshen@month (as the table gives)
+   decade now    丙寅 2018–2027: engine 驿马 亡神(natal) | page shows 驿马 | table (not natal on the page) 驿马
+   decade coming 丁卯 2028–2037: engine 将星 | page shows 将星 | table (not natal on the page) 将星
+   year 2026 丙午: page shows 禄 | table (not natal on the page) 禄
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 金舆 劫煞 | table (not natal on the page) 金舆 劫煞
+   year 2029 己酉: page shows 文昌 桃花 | table (not natal on the page) 文昌 桃花
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 亡神@丙寅 华盖@2027 天乙@2029 空亡@2030
+   table extra    : year-pillar 空亡 (戌亥) falls on month; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 将星@day, 华盖@year
+
+── C17 · 2003-03-21 07:00 female · HOUR UNKNOWN · hour unknown
+   pillars  year 癸未 · month 乙卯 · day 癸巳 · hour 丙辰 (not read)   void of the day: 午未
+   engine starsOf : 天乙贵人@month(branch, dayStem) · 天乙贵人@day(branch, dayStem) · 文昌@month(branch, dayStem) · 将星@month(branch, yearBranch) · 驿马@day(branch, yearBranch) · 空亡@year(branch, dayPillar)
+   table natal    : 天乙贵人@month(branch, dayStem) · 天乙贵人@day(branch, dayStem) · 文昌贵人@month(branch, dayStem) · 将星@month(branch, yearBranch) · 驿马@day(branch, yearBranch) · 空亡@year(branch, dayPillar)
+   natal diff     : none
+   page title     : "Five guests sit in your chart, and a helper is on the way."   (age 23; count 5; cards 5: help 4, test 1)
+     help card  天乙贵人 the Noble Helper · where "Month Gate · Day Gate" · readings month.now, day.coming
+     help card  文昌 the Bright Scholar · where "Month Gate · Rising Chapter · now" · readings month.now
+     help card  将星 the Banner Captain · where "Month Gate · Rising Chapter · now" · readings month.now
+     help card  驿马 the Post Rider · where "Day Gate · Home Chapter · from 2038" · readings day.coming
+     test card  空亡 the Empty Seat · where "Year Gate · Early Chapter" · readings year.lived
+   Empty Seat notes: none (as the table gives)
+   hour unknown   : stars that sit only on the unread hour pillar (not shown as cards): 寡宿
+   decade now    丁巳 2018–2027: engine 天乙贵人(natal) 驿马(natal) | page shows — | table (not natal on the page) —
+   decade coming 戊午 2028–2037: engine 空亡(natal) 桃花 | page shows 桃花 | table (not natal on the page) 桃花
+   year 2026 丙午: page shows 桃花 | table (not natal on the page) 桃花
+   year 2027 丁未: page shows 华盖 | table (not natal on the page) 华盖
+   year 2028 戊申: page shows 天德 红鸾 劫煞 亡神 孤辰 | table (not natal on the page) 天德 红鸾 劫煞 亡神 孤辰
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 天乙@丁巳 驿马@丁巳 空亡@戊午 空亡@2026 空亡@2027 将星@2029
+   W13 (ruled)    : not lit on its own base: 华盖@year
+   title          : "a helper is on the way" rests only on 桃花 (table valence mixed or inauspicious)
+
+── C18 · 1961-06-10 22:00 male
+   pillars  year 辛丑 · month 甲午 · day 甲戌 · hour 乙亥   void of the day: 申酉
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 天德贵人@hour(branch, monthBranch) · 将星@month(branch, dayBranch) · 驿马@hour(branch, yearBranch) · 桃花@month(branch, yearBranch) · 劫煞@hour(branch, dayBranch) · 寡宿@day(branch, yearBranch)
+   table natal    : 天乙贵人@year(branch, dayStem) · 天德贵人@hour(branch, monthBranch) · 将星@month(branch, dayBranch) · 驿马@hour(branch, yearBranch) · 桃花@month(branch, yearBranch) · 劫煞@hour(branch, dayBranch) · 寡宿@day(branch, yearBranch)
+   natal diff     : none
+   page title     : "Seven guests sit in your chart, and a helper is on the way."   (age 65; count 7; cards 7: help 5, test 2)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Early Chapter" · readings year.lived
+     help card  天德贵人 the Heavenly Guardian · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  将星 the Banner Captain · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  驿马 the Post Rider · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  桃花 the Blossom Charmer · where "Month Gate · Rising Chapter" · readings month.lived
+     test card  劫煞 the Swift Hunter · where "Hour Gate · Late Chapter · now" · readings hour.now
+     test card  寡宿 the Quiet Hermit · where "Day Gate · Home Chapter" · readings day.lived
+   Empty Seat notes: none (as the table gives)
+   decade now    丁亥 2023–2032: engine 天德贵人(natal) 驿马(natal) 劫煞(natal) | page shows — | table (not natal on the page) —
+   decade coming 丙戌 2033–2042: engine 月德贵人 华盖 寡宿(natal) | page shows 月德 华盖 | table (not natal on the page) 月德 华盖
+   year 2026 丙午: page shows 月德 | table (not natal on the page) 月德
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 空亡 天喜 亡神 | table (not natal on the page) 空亡 天喜 亡神
+   year 2029 己酉: page shows 空亡 | table (not natal on the page) 空亡
+   year 2030 庚戌: page shows 华盖 | table (not natal on the page) 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 天德@丁亥 驿马@丁亥 劫煞@丁亥 寡宿@丙戌 将星@2026 桃花@2026 天乙@2027 驿马@2028 将星@2029 寡宿@2030
+   W13 (ruled)    : not lit on its own base: 华盖@year, 华盖@day
+
+── C19 · 1979-12-25 16:00 female
+   pillars  year 己未 · month 丙子 · day 丙寅 · hour 丙申   void of the day: 戌亥
+   engine starsOf : 文昌@hour(branch, dayStem) · 金舆@year(branch, dayStem) · 红鸾@hour(branch, yearBranch) · 天喜@day(branch, yearBranch) · 驿马@hour(branch, dayBranch) · 桃花@month(branch, yearBranch) · 劫煞@hour(branch, yearBranch) · 亡神@day(branch, yearBranch) · 孤辰@hour(branch, yearBranch)
+   table natal    : 文昌贵人@hour(branch, dayStem) · 金舆@year(branch, dayStem) · 红鸾@hour(branch, yearBranch) · 天喜@day(branch, yearBranch) · 驿马@hour(branch, dayBranch) · 桃花@month(branch, yearBranch) · 劫煞@hour(branch, yearBranch) · 亡神@day(branch, yearBranch) · 孤辰@hour(branch, yearBranch)
+   natal diff     : none
+   page title     : "Nine guests sit in your chart, and a helper is on the way."   (age 46; count 9; cards 9: help 6, test 3)
+     help card  文昌 the Bright Scholar · where "Hour Gate · Late Chapter · from 2027" · readings hour.coming
+     help card  金舆 the Golden Courtier · where "Year Gate · Early Chapter" · readings year.lived
+     help card  红鸾 the Red Matchmaker · where "Hour Gate · Late Chapter · from 2027" · readings hour.coming
+     help card  天喜 the Joyful Herald · where "Day Gate · Home Chapter · now" · readings day.now
+     help card  驿马 the Post Rider · where "Hour Gate · Late Chapter · from 2027" · readings hour.coming
+     help card  桃花 the Blossom Charmer · where "Month Gate · Rising Chapter" · readings month.lived
+     test card  劫煞 the Swift Hunter · where "Hour Gate · Late Chapter · from 2027" · readings hour.coming
+     test card  亡神 the Masked Actor · where "Day Gate · Home Chapter · now" · readings day.now
+     test card  孤辰 the Lone Watcher · where "Hour Gate · Late Chapter · from 2027" · readings hour.coming
+   Empty Seat notes: none (as the table gives)
+   decade now    辛巳 2023–2032: engine 天德贵人 禄神 驿马(natal) 亡神(natal) | page shows 天德 禄 | table (not natal on the page) 天德 禄
+   decade coming 壬午 2033–2042: engine 月德贵人 将星 羊刃 | page shows 月德 将星 羊刃 | table (not natal on the page) 月德 将星 羊刃
+   year 2026 丙午: page shows 将星 羊刃 | table (not natal on the page) 将星 羊刃
+   year 2027 丁未: page shows 华盖 | table (not natal on the page) 华盖
+   year 2028 戊申: page shows — | table (not natal on the page) —
+   year 2029 己酉: page shows 天乙 | table (not natal on the page) 天乙
+   year 2030 庚戌: page shows 空亡 华盖 | table (not natal on the page) 空亡 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 驿马@辛巳 亡神@辛巳 金舆@2027 文昌@2028 红鸾@2028 驿马@2028 劫煞@2028 孤辰@2028
+   table extra    : year-pillar 空亡 (子丑) falls on month; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 华盖@year
+
+── C20 · 2008-10-02 11:00 male
+   pillars  year 戊子 · month 辛酉 · day 乙亥 · hour 壬午   void of the day: 申酉
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 文昌@hour(branch, dayStem) · 天喜@month(branch, yearBranch) · 桃花@month(branch, yearBranch) · 桃花@year(branch, dayBranch) · 亡神@day(branch, yearBranch) · 空亡@month(branch, dayPillar)
+   table natal    : 天乙贵人@year(branch, dayStem) · 文昌贵人@hour(branch, dayStem) · 天喜@month(branch, yearBranch) · 桃花@month(branch, yearBranch) · 桃花@year(branch, dayBranch) · 亡神@day(branch, yearBranch) · 空亡@month(branch, dayPillar)
+   natal diff     : none
+   page title     : "Six guests sit in your chart, and a helper is on the way."   (age 18; count 6; cards 6: help 4, test 2)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Early Chapter" · readings year.lived
+     help card  文昌 the Bright Scholar · where "Hour Gate · Late Chapter · from 2056" · readings hour.coming
+     help card  天喜 the Joyful Herald · where "Month Gate · Rising Chapter · now" · readings month.now +EMPTY-SEAT-NOTE
+     help card  桃花 the Blossom Charmer · where "Month Gate · Year Gate" · readings month.now +EMPTY-SEAT-NOTE, year.lived
+     test card  亡神 the Masked Actor · where "Day Gate · Home Chapter · from 2043" · readings day.coming
+     test card  空亡 the Empty Seat · where "Month Gate · Rising Chapter · now" · readings month.now
+   Empty Seat notes: taohua@month, tianxi@month (as the table gives)
+   decade now    癸亥 2020–2029: engine 亡神(natal) | page shows — | table (not natal on the page) —
+   decade coming 甲子 2030–2039: engine 天乙贵人(natal) 将星 桃花(natal) | page shows 将星 | table (not natal on the page) 将星
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows 华盖 | table (not natal on the page) 华盖
+   year 2028 戊申: page shows 劫煞 | table (not natal on the page) 劫煞
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 月德 寡宿 | table (not natal on the page) 月德 寡宿
+   natal filter   : met again by a decade or a year but not listed (already a card): 亡神@癸亥 天乙@甲子 桃花@甲子 文昌@2026 空亡@2028 天乙@2028 空亡@2029 天喜@2029 桃花@2029
+   table extra    : year-pillar 空亡 (午未) falls on hour; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 将星@year
+
+── C21 · 1954-05-05 06:00 female
+   pillars  year 甲午 · month 戊辰 · day 辛酉 · hour 辛卯   void of the day: 子丑
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 禄神@day(branch, dayStem) · 红鸾@day(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@hour(branch, yearBranch) · 桃花@year(branch, dayBranch) · 寡宿@month(branch, yearBranch)
+   table natal    : 天乙贵人@year(branch, dayStem) · 禄神@day(branch, dayStem) · 红鸾@day(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@hour(branch, yearBranch) · 桃花@year(branch, dayBranch) · 寡宿@month(branch, yearBranch)
+   natal diff     : none
+   page title     : "Six guests sit in your chart, and a helper is on the way."   (age 72; count 6; cards 6: help 5, test 1)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Early Chapter" · readings year.lived
+     help card  禄神 the Rice Planter · where "Day Gate · Home Chapter" · readings day.lived
+     help card  红鸾 the Red Matchmaker · where "Day Gate · Home Chapter" · readings day.lived
+     help card  天喜 the Joyful Herald · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  桃花 the Blossom Charmer · where "Hour Gate · Year Gate" · readings hour.now, year.lived
+     test card  寡宿 the Quiet Hermit · where "Month Gate · Rising Chapter" · readings month.lived
+   Empty Seat notes: none (as the table gives)
+   decade now    辛酉 2024–2033: engine 禄神(natal) 将星 红鸾(natal) | page shows 将星 | table (not natal on the page) 将星
+   decade coming 庚申 2034–2043: engine 驿马 亡神 孤辰 | page shows 驿马 亡神 孤辰 | table (not natal on the page) 驿马 亡神 孤辰
+   year 2026 丙午: page shows 将星 | table (not natal on the page) 将星
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 驿马 亡神 孤辰 | table (not natal on the page) 驿马 亡神 孤辰
+   year 2029 己酉: page shows 将星 | table (not natal on the page) 将星
+   year 2030 庚戌: page shows 华盖 | table (not natal on the page) 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 禄@辛酉 红鸾@辛酉 天乙@2026 桃花@2026 禄@2029 红鸾@2029
+   table extra    : year-pillar 空亡 (辰巳) falls on month; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 将星@year, 将星@day
+
+── C22 · 1999-06-30 01:00 male · HOUR UNKNOWN · hour unknown
+   pillars  year 己卯 · month 庚午 · day 癸丑 · hour 癸丑 (not read)   void of the day: 寅卯
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 文昌@year(branch, dayStem) · 天喜@month(branch, yearBranch) · 桃花@month(branch, dayBranch) · 寡宿@day(branch, yearBranch) · 空亡@year(branch, dayPillar)
+   table natal    : 天乙贵人@year(branch, dayStem) · 文昌贵人@year(branch, dayStem) · 天喜@month(branch, yearBranch) · 桃花@month(branch, dayBranch) · 寡宿@day(branch, yearBranch) · 空亡@year(branch, dayPillar)
+   natal diff     : none
+   page title     : "Six guests sit in your chart, and a helper is on the way."   (age 27; count 6; cards 6: help 4, test 2)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Early Chapter" · readings year.lived +EMPTY-SEAT-NOTE
+     help card  文昌 the Bright Scholar · where "Year Gate · Early Chapter" · readings year.lived +EMPTY-SEAT-NOTE
+     help card  天喜 the Joyful Herald · where "Month Gate · Rising Chapter · now" · readings month.now
+     help card  桃花 the Blossom Charmer · where "Month Gate · Rising Chapter · now" · readings month.now
+     test card  寡宿 the Quiet Hermit · where "Day Gate · Home Chapter · from 2034" · readings day.coming
+     test card  空亡 the Empty Seat · where "Year Gate · Early Chapter" · readings year.lived
+   Empty Seat notes: tianyi@year, wenchang@year (as the table gives)
+   hour unknown   : stars that sit only on the unread hour pillar (not shown as cards): 华盖
+   decade now    戊辰 2017–2026: engine — | page shows — | table (not natal on the page) —
+   decade coming 丁卯 2027–2036: engine 空亡(natal) 天乙贵人(natal) 文昌(natal) 将星 | page shows 将星 | table (not natal on the page) 将星
+   year 2026 丙午: page shows 月德 | table (not natal on the page) 月德
+   year 2027 丁未: page shows — | table (not natal on the page) 华盖
+   ARRIVING DIFF  : year 2027: table has, page lacks [华盖] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2028 戊申: page shows 劫煞 亡神 | table (not natal on the page) 劫煞 亡神
+   year 2029 己酉: page shows 将星 | table (not natal on the page) 将星
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 空亡@丁卯 天乙@丁卯 文昌@丁卯 天喜@2026 桃花@2026
+   W13 (ruled)    : not lit on its own base: 将星@year, 华盖@day
+
+── C23 · 1982-08-18 19:00 female
+   pillars  year 壬戌 · month 戊申 · day 癸酉 · hour 壬戌   void of the day: 戌亥
+   engine starsOf : 天德贵人@day(stem, monthBranch) · 月德贵人@year(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 华盖@hour(branch, yearBranch) · 驿马@month(branch, yearBranch) · 亡神@month(branch, dayBranch) · 空亡@year(branch, dayPillar) · 空亡@hour(branch, dayPillar)
+   table natal    : 天德贵人@day(stem, monthBranch) · 月德贵人@year(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 华盖@hour(branch, yearBranch) · 驿马@month(branch, yearBranch) · 亡神@month(branch, dayBranch) · 空亡@year(branch, dayPillar) · 空亡@hour(branch, dayPillar)
+   natal diff     : none
+   page title     : "Six guests sit in your chart, and a helper is on the way."   (age 44; count 6; cards 6: help 4, test 2)
+     help card  天德贵人 the Heavenly Guardian · where "Day Gate · Home Chapter · now" · readings day.now
+     help card  月德贵人 the Moon Mender · where "Year Gate · Hour Gate" · readings year.lived, hour.coming
+     help card  华盖 the Temple Poet · where "Hour Gate · Late Chapter · from 2030" · readings hour.coming +EMPTY-SEAT-NOTE
+     help card  驿马 the Post Rider · where "Month Gate · Rising Chapter" · readings month.lived
+     test card  亡神 the Masked Actor · where "Month Gate · Rising Chapter" · readings month.lived
+     test card  空亡 the Empty Seat · where "Year Gate · Hour Gate" · readings year.lived, hour.coming
+   Empty Seat notes: huagai@hour (as the table gives)
+   note: stem-matched star on a pillar whose branch is void, no note printed: yuede@year,yuede@hour
+   decade now    癸卯 2026–2035: engine 天乙贵人 文昌 天德贵人(natal) 桃花 | page shows 天乙 文昌 桃花 | table (not natal on the page) 天乙 文昌 桃花
+   decade coming 壬寅 2036–2045: engine 月德贵人(natal) 金舆 劫煞 | page shows 金舆 劫煞 | table (not natal on the page) 金舆 劫煞
+   year 2026 丙午: page shows 将星 桃花 | table (not natal on the page) 将星 桃花
+   year 2027 丁未: page shows 寡宿 | table (not natal on the page) 寡宿
+   year 2028 戊申: page shows — | table (not natal on the page) —
+   year 2029 己酉: page shows 将星 | table (not natal on the page) 将星
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 天德@癸卯 月德@壬寅 驿马@2028 亡神@2028 空亡@2030 华盖@2030
+   W13 (ruled)    : not lit on its own base: 将星@day, 华盖@year
+
+── C24 · 2012-04-12 09:00 male · reader under sixteen
+   pillars  year 壬辰 · month 甲辰 · day 癸卯 · hour 丁巳   void of the day: 辰巳
+   engine starsOf : 天乙贵人@day(branch, dayStem) · 天乙贵人@hour(branch, dayStem) · 文昌@day(branch, dayStem) · 天德贵人@year(stem, monthBranch) · 月德贵人@year(stem, monthBranch) · 天喜@hour(branch, yearBranch) · 华盖@month(branch, yearBranch) · 驿马@hour(branch, dayBranch) · 劫煞@hour(branch, yearBranch) · 孤辰@hour(branch, yearBranch) · 空亡@year(branch, dayPillar) · 空亡@month(branch, dayPillar) · 空亡@hour(branch, dayPillar)
+   table natal    : 天乙贵人@day(branch, dayStem) · 天乙贵人@hour(branch, dayStem) · 文昌贵人@day(branch, dayStem) · 天德贵人@year(stem, monthBranch) · 月德贵人@year(stem, monthBranch) · 天喜@hour(branch, yearBranch) · 华盖@month(branch, yearBranch) · 驿马@hour(branch, dayBranch) · 劫煞@hour(branch, yearBranch) · 孤辰@hour(branch, yearBranch) · 空亡@year(branch, dayPillar) · 空亡@month(branch, dayPillar) · 空亡@hour(branch, dayPillar)
+   natal diff     : none
+   page title     : "Ten guests sit in your chart."   (age 14; count 10; cards 10: help 7, test 3)
+     help card  天乙贵人 the Noble Helper · where "Day Gate · Hour Gate" · readings day.coming, hour.coming +EMPTY-SEAT-NOTE
+     help card  文昌 the Bright Scholar · where "Day Gate · Home Chapter · from 2047" · readings day.coming
+     help card  天德贵人 the Heavenly Guardian · where "Year Gate · Early Chapter · now" · readings year.now
+     help card  月德贵人 the Moon Mender · where "Year Gate · Early Chapter · now" · readings year.now
+     help card  天喜 the Joyful Herald · where "Hour Gate · Late Chapter · from 2060" · readings hour.coming +EMPTY-SEAT-NOTE
+     help card  华盖 the Temple Poet · where "Month Gate · Rising Chapter · from 2028" · readings month.coming +EMPTY-SEAT-NOTE
+     help card  驿马 the Post Rider · where "Hour Gate · Late Chapter · from 2060" · readings hour.coming +EMPTY-SEAT-NOTE
+     test card  劫煞 the Swift Hunter · where "Hour Gate · Late Chapter · from 2060" · readings hour.coming +EMPTY-SEAT-NOTE
+     test card  孤辰 the Lone Watcher · where "Hour Gate · Late Chapter · from 2060" · readings hour.coming +EMPTY-SEAT-NOTE
+     test card  空亡 the Empty Seat · where "Year Gate · Month Gate · Hour Gate" · readings year.now, month.coming, hour.coming
+   Empty Seat notes: guchen@hour, huagai@month, jiesha@hour, tianxi@hour, tianyi@hour, yima@hour (as the table gives)
+   note: stem-matched star on a pillar whose branch is void, no note printed: tiande@year,yuede@year
+   decade now    乙巳 2020–2029: engine 空亡(natal) 天乙贵人(natal) 天喜(natal) 驿马(natal) 劫煞(natal) 孤辰(natal) | page shows — | table (not natal on the page) —
+   decade coming 丙午 2030–2039: engine — | page shows — | table (not natal on the page) —
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows — | table (not natal on the page) —
+   year 2029 己酉: page shows 桃花 | table (not natal on the page) 桃花
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 空亡@乙巳 天乙@乙巳 天喜@乙巳 驿马@乙巳 劫煞@乙巳 孤辰@乙巳 华盖@2027 劫煞@2028
+   W13 (ruled)    : not lit on its own base: 将星@day, 华盖@year
+
+── C25 · 2019-09-09 13:00 female · reader under sixteen
+   pillars  year 己亥 · month 癸酉 · day 己酉 · hour 辛未   void of the day: 寅卯
+   engine starsOf : 文昌@month(branch, dayStem) · 文昌@day(branch, dayStem) · 将星@month(branch, dayBranch) · 华盖@hour(branch, yearBranch) · 驿马@year(branch, dayBranch)
+   table natal    : 文昌贵人@month(branch, dayStem) · 文昌贵人@day(branch, dayStem) · 将星@month(branch, dayBranch) · 华盖@hour(branch, yearBranch) · 驿马@year(branch, dayBranch)
+   natal diff     : none
+   page title     : "Four guests sit in your chart, and a helper is on the way."   (age 7; count 4; cards 4: help 4, test 0)
+     help card  文昌 the Bright Scholar · where "Month Gate · Day Gate" · readings month.coming, day.coming
+     help card  将星 the Banner Captain · where "Month Gate · Rising Chapter · from 2035" · readings month.coming
+     help card  华盖 the Temple Poet · where "Hour Gate · Late Chapter · from 2067" · readings hour.coming
+     help card  驿马 the Post Rider · where "Year Gate · Early Chapter · now" · readings year.now
+   Empty Seat notes: none (as the table gives)
+   decade coming 甲戌 2029–2038: engine 天喜 寡宿 | page shows 天喜 寡宿 | table (not natal on the page) 天喜 寡宿
+   year 2026 丙午: page shows 禄 桃花 | table (not natal on the page) 禄 桃花
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 天乙 金舆 劫煞 亡神 | table (not natal on the page) 天乙 金舆 劫煞 亡神
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 月德 天喜 寡宿 | table (not natal on the page) 月德 天喜 寡宿
+   natal filter   : met again by a decade or a year but not listed (already a card): 华盖@2027 文昌@2029 将星@2029
+   W13 (ruled)    : not lit on its own base: 将星@day
+
+── C26 · 1947-03-09 17:00 male
+   pillars  year 丁亥 · month 癸卯 · day 丁亥 · hour 己酉   void of the day: 午未
+   engine starsOf : 天乙贵人@year(branch, dayStem) · 天乙贵人@day(branch, dayStem) · 天乙贵人@hour(branch, dayStem) · 文昌@hour(branch, dayStem) · 将星@month(branch, yearBranch)
+   table natal    : 天乙贵人@year(branch, dayStem) · 天乙贵人@day(branch, dayStem) · 天乙贵人@hour(branch, dayStem) · 文昌贵人@hour(branch, dayStem) · 将星@month(branch, yearBranch)
+   natal diff     : none
+   page title     : "Three guests sit in your chart, and a helper is on the way."   (age 79; count 3; cards 3: help 3, test 0)
+     help card  天乙贵人 the Noble Helper · where "Year Gate · Day Gate · Hour Gate" · readings year.lived, day.lived, hour.now
+     help card  文昌 the Bright Scholar · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  将星 the Banner Captain · where "Month Gate · Rising Chapter" · readings month.lived
+   Empty Seat notes: none (as the table gives)
+   decade now    乙未 2018–2027: engine 空亡 华盖 | page shows 空亡 华盖 | table (not natal on the page) 空亡 华盖
+   decade coming 甲午 2028–2037: engine 空亡 月德贵人 禄神 | page shows 空亡 月德 禄 | table (not natal on the page) 空亡 月德 禄
+   year 2026 丙午: page shows 空亡 禄 | table (not natal on the page) 空亡 禄
+   year 2027 丁未: page shows 空亡 华盖 | table (not natal on the page) 空亡 华盖
+   year 2028 戊申: page shows 天德 金舆 劫煞 | table (not natal on the page) 天德 金舆 劫煞
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 天喜 寡宿 | table (not natal on the page) 天喜 寡宿
+   page: a guest is listed under both decades: 空亡
+   natal filter   : met again by a decade or a year but not listed (already a card): 天乙@2029 文昌@2029
+
+── C27 · 1993-12-12 23:00 female · late 子 hour
+   pillars  year 癸酉 · month 甲子 · day 戊辰 · hour 壬子   void of the day: 戌亥
+   engine starsOf : 月德贵人@hour(stem, monthBranch) · 将星@month(branch, dayBranch) · 将星@hour(branch, dayBranch) · 天喜@month(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@year(branch, dayBranch)
+   table natal    : 月德贵人@hour(stem, monthBranch) · 将星@month(branch, dayBranch) · 将星@hour(branch, dayBranch) · 天喜@month(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@year(branch, dayBranch)
+   natal diff     : none
+   page title     : "Four guests sit in your chart, and a helper is on the way."   (age 32; count 4; cards 4: help 4, test 0)
+     help card  月德贵人 the Moon Mender · where "Hour Gate · Late Chapter · from 2041" · readings hour.coming
+     help card  将星 the Banner Captain · where "Month Gate · Hour Gate" · readings month.now, hour.coming
+     help card  天喜 the Joyful Herald · where "Month Gate · Hour Gate" · readings month.now, hour.coming
+     help card  桃花 the Blossom Charmer · where "Year Gate · Early Chapter" · readings year.lived
+   Empty Seat notes: none (as the table gives)
+   decade now    丁卯 2021–2030: engine — | page shows — | table (not natal on the page) —
+   decade coming 戊辰 2031–2040: engine 华盖 | page shows 华盖 | table (not natal on the page) 华盖
+   year 2026 丙午: page shows 红鸾 羊刃 | table (not natal on the page) 红鸾 羊刃
+   year 2027 丁未: page shows 天乙 金舆 寡宿 | table (not natal on the page) 天乙 金舆 寡宿
+   year 2028 戊申: page shows 文昌 亡神 | table (not natal on the page) 文昌 亡神
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 空亡 | table (not natal on the page) 空亡
+   natal filter   : met again by a decade or a year but not listed (already a card): 桃花@2026 将星@2029 桃花@2029
+   W13 (ruled)    : not lit on its own base: 将星@year, 华盖@day
+   title          : "a helper is on the way" rests only on 华盖 (table valence mixed or inauspicious)
+
+── C28 · 2005-07-07 00:00 male
+   pillars  year 乙酉 · month 壬午 · day 壬辰 · hour 庚子   void of the day: 午未
+   engine starsOf : 将星@hour(branch, dayBranch) · 红鸾@month(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@month(branch, yearBranch) · 桃花@year(branch, dayBranch) · 羊刃@hour(branch, dayStem) · 魁罡@day(pillar, dayPillar) · 空亡@month(branch, dayPillar)
+   table natal    : 将星@hour(branch, dayBranch) · 红鸾@month(branch, yearBranch) · 天喜@hour(branch, yearBranch) · 桃花@month(branch, yearBranch) · 桃花@year(branch, dayBranch) · 羊刃@hour(branch, dayStem) · 魁罡@day(pillar, dayPillar) · 空亡@month(branch, dayPillar)
+   natal diff     : none
+   page title     : "Seven guests sit in your chart, and a helper is on the way."   (age 21; count 7; cards 7: help 4, test 3)
+     help card  将星 the Banner Captain · where "Hour Gate · Late Chapter · from 2053" · readings hour.coming
+     help card  红鸾 the Red Matchmaker · where "Month Gate · Rising Chapter · now" · readings month.now +EMPTY-SEAT-NOTE
+     help card  天喜 the Joyful Herald · where "Hour Gate · Late Chapter · from 2053" · readings hour.coming
+     help card  桃花 the Blossom Charmer · where "Month Gate · Year Gate" · readings month.now +EMPTY-SEAT-NOTE, year.lived
+     test card  羊刃 the Ram Warrior · where "Hour Gate · Late Chapter · from 2053" · readings hour.coming
+     test card  魁罡 the Thunder Champion · where "Day Gate · Home Chapter · from 2040" · readings day.coming
+     test card  空亡 the Empty Seat · where "Month Gate · Rising Chapter · now" · readings month.now
+   Empty Seat notes: hongluan@month, taohua@month (as the table gives)
+   decade now    庚辰 2025–2034: engine 华盖 | page shows 华盖 | table (not natal on the page) 华盖
+   decade coming 己卯 2035–2044: engine 天乙贵人 | page shows 天乙 | table (not natal on the page) 天乙
+   year 2026 丙午: page shows 月德 | table (not natal on the page) 月德
+   year 2027 丁未: page shows 寡宿 | table (not natal on the page) 寡宿
+   year 2028 戊申: page shows 亡神 | table (not natal on the page) 亡神
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   natal filter   : met again by a decade or a year but not listed (already a card): 空亡@2026 红鸾@2026 桃花@2026 空亡@2027 将星@2029 桃花@2029
+   table extra    : year-pillar 空亡 (午未) falls on month; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 将星@year, 华盖@day
+
+── C29 · 1986-03-03 21:00 female · HOUR UNKNOWN · hour unknown
+   pillars  year 丙寅 · month 庚寅 · day 丙午 · hour 己亥 (not read)   void of the day: 寅卯
+   engine starsOf : 月德贵人@year(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 将星@day(branch, yearBranch) · 羊刃@day(branch, dayStem) · 空亡@year(branch, dayPillar) · 空亡@month(branch, dayPillar)
+   table natal    : 月德贵人@year(stem, monthBranch) · 月德贵人@day(stem, monthBranch) · 将星@day(branch, yearBranch) · 羊刃@day(branch, dayStem) · 空亡@year(branch, dayPillar) · 空亡@month(branch, dayPillar)
+   natal diff     : none
+   page title     : "Four guests sit in your chart, and a helper is on the way."   (age 40; count 4; cards 4: help 2, test 2)
+     help card  月德贵人 the Moon Mender · where "Year Gate · Day Gate" · readings year.lived, day.now
+     help card  将星 the Banner Captain · where "Day Gate · Home Chapter · now" · readings day.now
+     test card  羊刃 the Ram Warrior · where "Day Gate · Home Chapter · now" · readings day.now
+     test card  空亡 the Empty Seat · where "Year Gate · Month Gate" · readings year.lived, month.lived
+   Empty Seat notes: none (as the table gives)
+   note: stem-matched star on a pillar whose branch is void, no note printed: yuede@year
+   hour unknown   : stars that sit only on the unread hour pillar (not shown as cards): 天乙贵人,劫煞
+   decade now    丙戌 2025–2034: engine 月德贵人(natal) 华盖 | page shows 华盖 | table (not natal on the page) 华盖
+   decade coming 乙酉 2035–2044: engine 天乙贵人(natal) | page shows — | table (not natal on the page) 天乙
+   ARRIVING DIFF  : decade 乙酉: table has, page lacks [天乙贵人] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2026 丙午: page shows — | table (not natal on the page) —
+   year 2027 丁未: page shows 天德 金舆 天喜 | table (not natal on the page) 天德 金舆 天喜
+   year 2028 戊申: page shows 文昌 驿马 | table (not natal on the page) 文昌 驿马
+   year 2029 己酉: page shows — | table (not natal on the page) 天乙
+   ARRIVING DIFF  : year 2029: table has, page lacks [天乙贵人] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2030 庚戌: page shows 华盖 | table (not natal on the page) 华盖
+   natal filter   : met again by a decade or a year but not listed (already a card): 月德@丙戌 月德@2026 将星@2026 羊刃@2026
+   W13 nuance     : a base branch carries its own star through the other base: 将星@day
+   title          : "a helper is on the way" rests only on 华盖 (table valence mixed or inauspicious)
+
+── C30 · 1972-10-30 04:00 male
+   pillars  year 壬子 · month 庚戌 · day 甲午 · hour 丙寅   void of the day: 辰巳
+   engine starsOf : 天德贵人@hour(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 禄神@hour(branch, dayStem) · 华盖@month(branch, dayBranch) · 驿马@hour(branch, yearBranch) · 孤辰@hour(branch, yearBranch) · 寡宿@month(branch, yearBranch)
+   table natal    : 天德贵人@hour(stem, monthBranch) · 月德贵人@hour(stem, monthBranch) · 禄神@hour(branch, dayStem) · 华盖@month(branch, dayBranch) · 驿马@hour(branch, yearBranch) · 孤辰@hour(branch, yearBranch) · 寡宿@month(branch, yearBranch)
+   natal diff     : none
+   page title     : "Seven guests sit in your chart, and a helper is on the way."   (age 54; count 7; cards 7: help 5, test 2)
+     help card  天德贵人 the Heavenly Guardian · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  月德贵人 the Moon Mender · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  禄神 the Rice Planter · where "Hour Gate · Late Chapter · now" · readings hour.now
+     help card  华盖 the Temple Poet · where "Month Gate · Rising Chapter" · readings month.lived
+     help card  驿马 the Post Rider · where "Hour Gate · Late Chapter · now" · readings hour.now
+     test card  孤辰 the Lone Watcher · where "Hour Gate · Late Chapter · now" · readings hour.now
+     test card  寡宿 the Quiet Hermit · where "Month Gate · Rising Chapter" · readings month.lived
+   Empty Seat notes: none (as the table gives)
+   decade now    丙辰 2025–2034: engine 空亡 天德贵人(natal) 月德贵人(natal) 金舆 华盖(natal) | page shows 空亡 金舆 | table (not natal on the page) 空亡 金舆
+   decade coming 丁巳 2035–2044: engine 空亡 文昌 劫煞 亡神 | page shows 空亡 文昌 劫煞 亡神 | table (not natal on the page) 空亡 文昌 劫煞 亡神
+   year 2026 丙午: page shows 将星 | table (not natal on the page) 将星
+   year 2027 丁未: page shows 天乙 | table (not natal on the page) 天乙
+   year 2028 戊申: page shows — | table (not natal on the page) —
+   year 2029 己酉: page shows 天喜 桃花 | table (not natal on the page) 天喜 桃花
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   page: a guest is listed under both decades: 空亡
+   natal filter   : met again by a decade or a year but not listed (already a card): 天德@丙辰 月德@丙辰 华盖@丙辰 天德@2026 月德@2026 驿马@2028 华盖@2030 寡宿@2030
+   table extra    : year-pillar 空亡 (寅卯) falls on hour; the engine reads the day pillar only
+   W13 (ruled)    : not lit on its own base: 将星@year, 将星@day
+
+── C31 · 2006-01-20 14:00 female · born before 立春
+   pillars  year 乙酉 · month 己丑 · day 己酉 · hour 辛未   void of the day: 寅卯
+   year pillar check: before 立春 2006-02-04 ~7h → expect 乙酉: OK
+   engine starsOf : 文昌@year(branch, dayStem) · 文昌@day(branch, dayStem) · 将星@day(branch, yearBranch) · 将星@year(branch, dayBranch) · 华盖@month(branch, yearBranch) · 寡宿@hour(branch, yearBranch)
+   table natal    : 文昌贵人@year(branch, dayStem) · 文昌贵人@day(branch, dayStem) · 将星@day(branch, yearBranch) · 将星@year(branch, dayBranch) · 华盖@month(branch, yearBranch) · 寡宿@hour(branch, yearBranch)
+   natal diff     : none
+   page title     : "Four guests sit in your chart."   (age 20; count 4; cards 4: help 3, test 1)
+     help card  文昌 the Bright Scholar · where "Year Gate · Day Gate" · readings year.lived, day.coming
+     help card  将星 the Banner Captain · where "Day Gate · Year Gate" · readings day.coming, year.lived
+     help card  华盖 the Temple Poet · where "Month Gate · Rising Chapter · now" · readings month.now
+     test card  寡宿 the Quiet Hermit · where "Hour Gate · Late Chapter · from 2054" · readings hour.coming
+   Empty Seat notes: none (as the table gives)
+   decade now    辛卯 2021–2030: engine 空亡 | page shows 空亡 | table (not natal on the page) 空亡
+   decade coming 壬辰 2031–2040: engine — | page shows — | table (not natal on the page) —
+   year 2026 丙午: page shows 禄 红鸾 桃花 | table (not natal on the page) 禄 红鸾 桃花
+   year 2027 丁未: page shows — | table (not natal on the page) —
+   year 2028 戊申: page shows 天乙 金舆 亡神 | table (not natal on the page) 天乙 金舆 亡神
+   year 2029 己酉: page shows — | table (not natal on the page) —
+   year 2030 庚戌: page shows 天德 月德 | table (not natal on the page) 天德 月德
+   natal filter   : met again by a decade or a year but not listed (already a card): 寡宿@2027 文昌@2029 将星@2029
+   table extra    : year-pillar 空亡 (午未) falls on hour; the engine reads the day pillar only
+   W13 nuance     : a base branch carries its own star through the other base: 将星@day, 将星@year
+
+── C32 · 1964-11-22 08:00 male · HOUR UNKNOWN · hour unknown
+   pillars  year 甲辰 · month 乙亥 · day 乙亥 · hour 庚辰 (not read)   void of the day: 申酉
+   engine starsOf : 天德贵人@month(stem, monthBranch) · 天德贵人@day(stem, monthBranch) · 月德贵人@year(stem, monthBranch) · 红鸾@month(branch, yearBranch) · 红鸾@day(branch, yearBranch) · 亡神@month(branch, yearBranch) · 亡神@day(branch, yearBranch)
+   table natal    : 天德贵人@month(stem, monthBranch) · 天德贵人@day(stem, monthBranch) · 月德贵人@year(stem, monthBranch) · 红鸾@month(branch, yearBranch) · 红鸾@day(branch, yearBranch) · 亡神@month(branch, yearBranch) · 亡神@day(branch, yearBranch)
+   natal diff     : none
+   page title     : "Four guests sit in your chart, and a helper is on the way."   (age 62; count 4; cards 4: help 3, test 1)
+     help card  天德贵人 the Heavenly Guardian · where "Month Gate · Day Gate" · readings month.lived, day.lived
+     help card  月德贵人 the Moon Mender · where "Year Gate · Early Chapter" · readings year.lived
+     help card  红鸾 the Red Matchmaker · where "Month Gate · Day Gate" · readings month.lived, day.lived
+     test card  亡神 the Masked Actor · where "Month Gate · Day Gate" · readings month.lived, day.lived
+   Empty Seat notes: none (as the table gives)
+   hour unknown   : stars that sit only on the unread hour pillar (not shown as cards): 华盖
+   decade now    辛巳 2019–2028: engine 金舆 天喜 驿马 劫煞 孤辰 | page shows 金舆 天喜 驿马 劫煞 孤辰 | table (not natal on the page) 金舆 天喜 驿马 劫煞 孤辰
+   decade coming 壬午 2029–2038: engine 文昌 | page shows 文昌 | table (not natal on the page) 文昌
+   year 2026 丙午: page shows 文昌 | table (not natal on the page) 文昌
+   year 2027 丁未: page shows — | table (not natal on the page) 华盖
+   ARRIVING DIFF  : year 2027: table has, page lacks [华盖] · page has, table lacks []  ← natal only on the unread hour pillar
+   year 2028 戊申: page shows 空亡 天乙 劫煞 | table (not natal on the page) 空亡 天乙 劫煞
+   year 2029 己酉: page shows 空亡 桃花 | table (not natal on the page) 空亡 桃花
+   year 2030 庚戌: page shows — | table (not natal on the page) —
+   W13 (ruled)    : not lit on its own base: 华盖@year
+
+=== D · coverage and tallies ===
+  day stems 10/10 (all) · year branches 12/12 (all) · month branches 12/12 (all) · 魁罡 days 戊戌 庚辰 庚戌 壬辰 · hour unknown 6 · born 1 Jan to 立春 8
+  charts with a natal diff 0 · with an arriving diff 5 · with an Empty Seat note diff 0
+  year pillar wrong for a birth near 立春: 0
+  page: two cards for one guest 0 · title count ≠ cards 0 · natal guest also arriving 0
+  Empty Seat note more than once on a card: —
+  a guest under both decades: C05 C06 C26 C30
+  hour unknown, a star natal only on the unread hour pillar is dropped from the arriving lists: C03 C11 C22 C29 C32
+  a natal guest met again by a decade or year and not listed: C01 C02 C03 C04 C05 C06 C07 C08 C09 C10 C11 C12 C13 C14 C15 C16 C17 C18 C19 C20 C21 C22 C23 C24 C25 C26 C27 C28 C29 C30 C31
+  year-pillar 空亡 the engine does not read: C01 C04 C07 C08 C09 C16 C19 C20 C21 C28 C30 C31 (互换空亡 in 1)
+  W13 own-seat cases (ruled): C02 C03 C04 C05 C07 C09 C10 C12 C13 C16 C17 C18 C19 C20 C21 C22 C23 C24 C25 C27 C28 C30 C32
+  桃花 shown as a helper: C02 C05 C08 C10 C18 C19 C20 C21 C22 C27 C28
+  W13 nuance, a base branch lit as its own star through the other base: C06 C11 C14 C15 C29 C31
+  title "a helper is on the way" resting only on 桃花 / 华盖 / 驿马: C03 C07 C17 C27 C29
+  华盖 / 驿马 shown as helpers: C05 C06 C07 C08 C11 C12 C13 C14 C15 C16 C17 C18 C19 C23 C24 C25 C30 C31
+  羊刃 / 魁罡 / 空亡 shown as test: C01 C02 C03 C04 C05 C06 C07 C08 C09 C10 C11 C12 C14 C16 C17 C20 C22 C23 C24 C28 C29
+  a Virtue matched on the stem of a pillar whose branch is void (no note): C02 C23 C24 C29
+  stars reached natally: 天乙 16 · 文昌 10 · 天德 11 · 月德 13 · 禄 6 · 金舆 5 · 将星 12 · 红鸾 12 · 天喜 10 · 华盖 12 · 驿马 12 · 桃花 11 · 羊刃 7 · 劫煞 7 · 亡神 12 · 孤辰 4 · 寡宿 8 · 魁罡 8 · 空亡 14
+
+=== E · hand derivation (hand-check.json) vs the engine ===
+  25 of 25 hand-derived charts agree with the engine
+
+=== F · sweep of 3000 pseudo-random births 1930–2024 (802 with the hour unknown) ===
+  natal: engine ≠ table in 0 charts · Empty Seat notes ≠ table in 0
+  page: two cards for one guest 0 · title count ≠ cards 0 · a natal guest also listed as arriving 0
+  the Empty Seat note printed more than once on one card: 107 cards e.g. 1939-7-13 6h · 己卯 辛未 辛亥 辛卯 · 将星 note ×2 (hour,year) void 寅卯 | 1939-3-11 12h · 己卯 丁卯 丁未 丙午 · 将星 note ×2 (month,year) void 寅卯 | 2016-8-21 9h hour unknown · 丙申 丙申 乙亥 辛巳 · 天乙贵人 note ×2 (year,month) void 申酉
+  hour unknown: 466 of 802 charts lose at least one arriving star because it is natal only on the unread hour pillar (1045 star listings) e.g. 1990-2-8 2h hour unknown · 庚午 戊寅 甲辰 乙丑
+  arriving lists differ from the table for any other reason: none
+  a natal guest is met again by a shown decade or year and not listed: 2858 charts · a guest under both decades: 136 charts
+  year-pillar 空亡 falls on another pillar (not read by the engine): 1166 charts · 互换空亡: 93
+  W13 nuance, a base branch lit as its own star through the other base: 650 charts
+  桃花 on a card under "Guests who help": 1088 charts · title says "a helper is on the way": 2487 charts, of which resting only on 桃花 / 华盖 / 驿马: 380
+  a non-void guest arrives with a decade whose branch is a void branch (no note on arriving cards): 563 charts

@@ -998,19 +998,6 @@
   ]
  },
  {
-  "key": "STEM 甲 · inscription",
-  "head": "WHO · inscription",
-  "pages": [
-   "D003",
-   "D004",
-   "D013"
-  ],
-  "text": "You grow toward a light you can't prove yet, and never stop to rest under it.",
-  "hits": [
-   "\"you can\": \"you can\""
-  ]
- },
- {
   "key": "TEMPLATED tpl_ladder · condition.Balanced.heading",
   "head": "HOW YOU RUN · heading",
   "pages": [

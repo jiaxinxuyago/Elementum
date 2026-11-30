@@ -52,7 +52,7 @@ fs.writeFileSync(HERE + 'groups/raw-energy-lines.md', `# The pair cells' energy-
 console.log('catalogue', Object.keys(cat).length, 'units', (fs.statSync(HERE + 'groups/catalogue.md').size / 1024).toFixed(0) + ' KB');
 
 // the mechanical law scan (the lead's own check, not an audit): every distinct unit against the punctuation and word laws and its field's budget
-const LAWS = [['em or en dash', /[—–]/], ['semicolon', /;/], ['colon', /:/], ['hedge', /\b(may|might|perhaps|probably|likely|tends? to|sometimes|often)\b/i], ['"you can"', /\byou can\b/i],
+const LAWS = [['em or en dash', /[—–]/], ['semicolon', /;/], ['colon', /:/], ['hedge', /\b(may|might|perhaps|probably|likely|tends? to|sometimes|often)\b/i], ['"you can"', /\byou can\b(?!['’]t)/i],
   ['fate or courtroom word', /\b(fate|fated|destiny|destined|lucky|luck|fortune|verdict)\b/i], ['"tames"', /\btam(e|es|ed|ing)\b/i], ['banned word', /\b(delve|tapestry|testament|pivotal|crucial|intricate|robust|seamless|foster|underscore|showcase|leverage|vibrant|nestled|profound|realm|unlock|elevate|resonate|navigate|landscape|journey|trauma|trigger|boundaries|karma|cosmic|universe)\b/i],
   ['system word in a sentence', /\b(catalyst|friction|day master|pillar|ten gods|bazi)\b/i], ['italic or markup', /(^|\s)[*_][^*_\s][^*_]*[*_](\s|$)|<\/?(i|em)>/], ['digit', /\d/], ['"room"', /\broom\b/i]];
 const BUDGET = [[/^STEM \S+ · ladder\./, 0, 28], [/^TEMPLATED tpl_ladder · condition\.\w+\.body/, 0, 40], [/^TEMPLATED tpl_ladder · bridge/, 0, 56], [/^TEMPLATED tpl_ladder · /, 0, 28], [/^STEM_BAND/, 50, 75], [/^STEM \S+ · yourNature_desc/, 30, 55], [/^STEM \S+ · dm_overview/, 55, 85],
