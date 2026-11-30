@@ -20,18 +20,18 @@
       "Family"
     ],
     "defline": "The Magistrate lives inside your Day Gate, the seat of your partner. You love seriously, with promises meant to last.",
-    "reading": "You want love that is committed and clear, with a partner whose word holds as firmly as yours. Because keeping promises is how you show care, you judge a partner from the start by what they do on ordinary days. Over time that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. The home you build with a partner becomes the steadiest place in your family, and you keep it that way on purpose.",
+    "reading": "You want a partner whose word holds as firmly as yours, and you offer the same in return. You show care by keeping promises, so you judge someone from the start by what they do on ordinary days. Through your Home Chapter that seriousness turns part of your love into routine, and the warmth goes quiet before you notice.",
     "teaser": "You are made for committed love, with a principled partner and promises kept. You steady once a bond is clear and settled, and you want romance with weight that stays.",
     "domain_readings": {
       "Love": "With a partner you look for character first and chemistry a close second. You mark anniversaries, remember the small dates and keep up the little ceremonies that most couples let slide. Your love lives on the forms you keep, and when a partner treats them as optional you feel it at once.",
-      "Family": "You run your household on kept promises, with clear standards and shared duties, and other families point to your home as an example. When you keep things in order, you are showing real affection in its work clothes. Add tenderness that is not on the schedule, because what you truly hand down is a correct home that is also warm."
+      "Family": "You run your household on clear standards and shared duties, and other families point to your home as an example. Keeping things in order is how you show affection, even when nobody calls it that. Tenderness that is not on any schedule comes to you less easily, and it is what the people at home want most."
     },
     "life_chapter": null,
     "relations": "You want a household where you and a partner each rely on the other. A partner’s family respects you early, because they see how seriously you take your word. You keep courting inside a commitment, since for you the promise puts up the walls and romance keeps the house warm.",
     "turn_catalyst": "When you hold back in love, you feel ready to commit and leave the promise unsaid. Make one thing official this year, since you love by building.",
     "turn_friction": "When duty takes over your love life, you run it like an office and file everything correctly. Leave one evening a week unplanned and see what happens.",
     "shadow_line": "When you let a promise outweigh the person you made it to, you see to every duty at home and take that person for granted.",
-    "health_line": "At home you stay well on regular meals, shared routines and early nights. Keep to the household schedule, because it does half the work of keeping you well.",
+    "health_line": "You stay well when home runs to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first.",
     "domain_climb": {
       "Love": {
         "headline": "You love with promises, and you keep them.",
@@ -43,9 +43,9 @@
       "Family": {
         "headline": "Your home runs on kept promises.",
         "recognition": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
-        "lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it.",
-        "ahead": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
-        "lived_past": "From your mid-thirties to your late forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it."
+        "lived": "So far you have built a life at home on set routines and arrangements that hold. When others have forgotten, you have kept the household's promises, and relatives have come to rely on you for it.",
+        "ahead": "From your mid-thirties you answer for your household as the one who decides and keeps the family's word. You hold its order so firmly in these years that the warmth goes quiet before you notice, until you learn to bring it back on purpose.",
+        "lived_past": "Between your mid-thirties and your late forties you built a life at home on set routines and arrangements that held. When others forgot, you kept the household's promises, and relatives came to rely on you for it."
       }
     },
     "__ore": {
@@ -99,7 +99,13 @@
         "turn_catalyst": "If you hold back at home, you feel ready to commit and leave the vow unspoken. Make something official this year, because building is how you show love.",
         "turn_friction": "When duty takes over your marriage, you run your love like an office and file it correctly. Leave one evening a week unplanned and see what happens.",
         "shadow_line": "When you let your promise outweigh the person you made it to, you see to every duty at home and take your partner for granted.",
-        "domain_readings.Love": "You are happiest in committed love, with a principled partner, promises kept on ordinary days and a romance that lands with weight and stays put. You feel settled once the ring is on. Choose character first and chemistry a close second, and keep up the small ceremonies, because your love lives on the forms you keep."
+        "domain_readings.Love": "You are happiest in committed love, with a principled partner, promises kept on ordinary days and a romance that lands with weight and stays put. You feel settled once the ring is on. Choose character first and chemistry a close second, and keep up the small ceremonies, because your love lives on the forms you keep.",
+        "domain_climb.Family.lived": "Your family life has been built on order, with set routines, shared duties and arrangements that hold. When others have forgotten, you have been the one who keeps the household's promises, and relatives on both sides have come to trust it.",
+        "domain_climb.Family.ahead": "From your mid-thirties you speak for your household, the one who signs, decides and keeps the family's word. You add more warmth to its order in these years, and you find your own house easier to live in than it used to be.",
+        "domain_climb.Family.lived_past": "From your mid-thirties to your late forties your family life ran on order, with set routines, shared duties and arrangements that held. When others forgot, you were the one who kept the household's promises, and relatives on both sides came to trust it.",
+        "reading": "You want love that is committed and clear, with a partner whose word holds as firmly as yours. Because keeping promises is how you show care, you judge a partner from the start by what they do on ordinary days. Over time that seriousness turns part of your love into routine, and the warmth goes quiet before you notice. The home you build with a partner becomes the steadiest place in your family, and you keep it that way on purpose.",
+        "health_line": "At home you stay well on regular meals, shared routines and early nights. Keep to the household schedule, because it does half the work of keeping you well.",
+        "domain_readings.Family": "You run your household on kept promises, with clear standards and shared duties, and other families point to your home as an example. When you keep things in order, you are showing real affection in its work clothes. Add tenderness that is not on the schedule, because what you truly hand down is a correct home that is also warm."
       }
     }
   },
@@ -363,6 +369,42 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

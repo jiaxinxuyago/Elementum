@@ -24,22 +24,22 @@
 | `slot_kind` | branch |
 | `domains` | Family · Wealth |
 | `defline` | The Steward lives inside your Year Gate. Underneath your first years lay a careful home where nothing was wasted. |
-| `reading` | You took in your family's habits with money before you could name them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, you save quietly and early, and your money grows in ways other people mistake for a windfall. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years. |
-| `teaser` | Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices. |
+| `reading` | You picked up your family’s habits with money long before you had words for them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, a purchase without a reason feels wrong to you even now. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years. |
+| `teaser` | Your thrift goes back to your first home, and you grow your savings quietly, earlier than anyone notices. |
 | `domain_readings.Family` | You grew up in a home that kept its word about money, and you learned there that care shows up as help that arrives on time. You still show your love for relatives that way, with a lift, a repair or a meal rather than a speech. |
-| `domain_readings.Wealth` | You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge. |
+| `domain_readings.Wealth` | You build wealth layer by layer from habits you formed young, and you turn it into solid ground to stand on. You pass over the flashy moves that would interrupt it, because steady and unexciting is your edge. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them. |
+| `relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. The enjoyment they kept putting off is the part of the lesson left for you to finish. |
 | `turn_catalyst` | If you play down the steadiness you grew up with, you hold it without trusting it. Open one small savings account this month and see how fast the habit returns. |
 | `turn_friction` | When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight. |
 | `shadow_line` | When thrift turns into the worry you absorbed at home, you save out of fear instead of for a plan, and the money stops feeling like safety. |
-| `health_line` | You come from steady stock, keeping well on routine and wearing down only through neglect that slips past you. Check on your sleep and energy at set times. |
+| `health_line` | You come from steady stock and keep well on routine, and you wear down only through neglect that slips past you. |
 | `domain_climb.Family.headline` | Your family pays back what it is given, and so do you. |
 | `domain_climb.Family.recognition` | You rely on your family more than on friends, because help between you has come back each time it was needed. Since your first home kept careful accounts, you keep track of what is owed between relatives without saying so. You give help readily, and a debt left open sits on your mind until it is settled. |
 | `domain_climb.Family.lived` | As a child you knew that money at home was handled carefully and that nothing was spent without a reason. Early on you counted your own money and saved it the way the household did. |
 | `domain_climb.Wealth.headline` | Your money grows quietly from early habits. |
 | `domain_climb.Wealth.recognition` | You save without thinking about it, a little from everything, and spending without a reason feels wrong to you. Because careful habits were normal in your first home, you build wealth slowly and steadily, and few people notice until it is large. You enjoy keeping money more than spending it, and a big purchase stays on your mind for weeks. |
-| `domain_climb.Wealth.lived` | You kept coins and small earnings longer than your friends did as a child, and nobody had to tell you to. You learned early that money kept quietly was money that stayed, a habit you have never lost. |
+| `domain_climb.Wealth.lived` | As a child you kept your coins and small earnings tucked away, and nobody had to tell you to. By your teens you knew that money kept quietly was money that stayed. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -71,3 +71,9 @@
 | `retired_2026-11-29_au.turn_catalyst` | If you play down the steadiness you grew up with, you inherit stability without quite trusting it. Start the smallest steady account this month and watch the temperament wake. |
 | `retired_2026-11-29_au.shadow_line` | When thrift turns into the anxiety you inherited, you save the way a person flinches, out of fear, and pass that fear down intact. |
 | `retired_2026-11-29_au.domain_readings.Family` | Your first home kept its word about money, counting and saving without any drama. Staying solvent is part of the temperament you inherited. Your relatives stay your soundest network, with help flowing reliably both ways. Keep the family ledgers kind, and that habit goes on funding the generations after you. |
+| `retired_2026-11-29_au.domain_climb.Wealth.lived` | You kept coins and small earnings longer than your friends did as a child, and nobody had to tell you to. You learned early that money kept quietly was money that stayed, a habit you have never lost. |
+| `retired_2026-11-29_au.teaser` | Your thrift goes back to a home that counted carefully and wasted little. You grow your savings the same way, quietly and earlier than anyone notices. |
+| `retired_2026-11-29_au.reading` | You took in your family's habits with money before you could name them, and they still shape how you feel about spending. Because thrift felt like safety when you were small, you save quietly and early, and your money grows in ways other people mistake for a windfall. Your relatives remain the people you turn to first, and they turn to you. Under the calm sits a small worry about running short, and you carry it even in good years. |
+| `retired_2026-11-29_au.relations` | In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them. |
+| `retired_2026-11-29_au.health_line` | You come from steady stock, keeping well on routine and wearing down only through neglect that slips past you. Check on your sleep and energy at set times. |
+| `retired_2026-11-29_au.domain_readings.Wealth` | You build wealth slowly, from habits you formed early and accounts you keep quietly. Layer by layer you turn it into solid ground to stand on. Skip the flashy moves that would interrupt it, because steady and unexciting is your edge. |

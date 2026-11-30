@@ -7,25 +7,25 @@
         "id": "bijian_year_stem",
         "key": "比肩在年干",
         "canonical_name": "The Twin at the Year Gate",
-        "value": "On your father’s side you had a self-made elder whose example said more than their words, and the friends you grew up with competed you into shape. Go back to the level friendships from that time, because those are the ones that last and they still hold."
+        "value": "On your father’s side you had a self-made elder whose example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold."
       },
       {
         "id": "bijian_year_branch",
         "key": "比肩在年支",
         "canonical_name": "The Twin inside the Year Gate",
-        "value": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. Reach back to them now and then, because the support runs both ways."
+        "value": "You grew up level with the other children of your first home, and you were loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways."
       },
       {
         "id": "bijian_month_stem",
         "key": "比肩在月干",
         "canonical_name": "The Twin at the Month Gate",
-        "value": "You find your equals in your brothers and sisters, in peers who act like siblings and in colleagues who become chosen family. They mirror you and sharpen you, and when money is shared they send you the bill. Keep things level between you and put loans in writing, and they stay your allies for life."
+        "value": "You find your equals among brothers and sisters, peers who act like siblings and colleagues who become chosen family. They mirror you and sharpen you, and they expect from you the effort you expect from them. While things stay level between you, they stay your allies."
       },
       {
         "id": "bijian_month_branch",
         "key": "比肩在月支",
         "canonical_name": "The Twin inside the Month Gate",
-        "value": "Some of your colleagues became your equals, and those working partnerships lasted because neither of you was junior. If your parents take your independence as distance during these years, explain it to them now and then, since your drive was not a rejection of them."
+        "value": "Your best working partnerships are with colleagues and classmates who stand level with you, and they last because neither of you is junior. If your parents read your independence as distance, they misread it, because your drive is not a rejection of them."
       },
       {
         "id": "bijian_day_branch",
@@ -49,19 +49,19 @@
         "id": "jiecai_year_stem",
         "key": "劫财在年干",
         "canonical_name": "The Rival at the Year Gate",
-        "value": "An uncle or aunt set the weather at home with their daring, and your brothers and sisters were close enough to share with you and make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."
+        "value": "In your family an uncle or aunt set the pace with their daring, and your brothers and sisters were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."
       },
       {
         "id": "jiecai_year_branch",
         "key": "劫财在年支",
         "canonical_name": "The Rival inside the Year Gate",
-        "value": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing."
+        "value": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you."
       },
       {
         "id": "jiecai_month_stem",
         "key": "劫财在月干",
         "canonical_name": "The Rival at the Month Gate",
-        "value": "Through your Rising Chapter you measure yourself against your peers and share bets with your partners, while your parents watch with held breath. You keep these relationships strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness."
+        "value": "Through your Rising Chapter you measure yourself against your peers and team up with friends on shared goals, while your parents watch nervously. You keep these ties strong by stating the terms out loud. You lose reliably to one opponent only, which is vagueness."
       },
       {
         "id": "jiecai_month_branch",
@@ -91,7 +91,7 @@
         "id": "shishen_year_stem",
         "key": "食神在年干",
         "canonical_name": "The Artisan at the Year Gate",
-        "value": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When the family table passes to you, host it gladly, because that is how it should go."
+        "value": "The warm older people of your childhood set your idea of care, whoever praised you, fed you and enjoyed you early on. You repay them by becoming like them. When the family gatherings pass to you, you host them gladly and in their style."
       },
       {
         "id": "shishen_year_branch",
@@ -103,13 +103,13 @@
         "id": "shishen_month_stem",
         "key": "食神在月干",
         "canonical_name": "The Artisan at the Month Gate",
-        "value": "Your colleagues and creative peers gather around you, collaborators drawn by your ease and students drawn by your generosity. If your parents read your easy flow as a lack of ambition in these years, show them the finished work now and then and let it answer for you."
+        "value": "Colleagues and creative peers gather around you, collaborators drawn by your ease and classmates drawn by your generosity. If your parents read your easy pace as a lack of ambition, you answer them with finished work rather than argument."
       },
       {
         "id": "shishen_month_branch",
         "key": "食神在月支",
         "canonical_name": "The Artisan inside the Month Gate",
-        "value": "You work best among fellow makers and colleagues who respect craft. Mentors taught you by hand, and in time apprentices watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along."
+        "value": "You work best among fellow makers and colleagues who respect craft. Mentors teach you by hand, and in time younger people come to watch yours. Your family learns to look for you wherever the work is, and part of what you make has been for them all along."
       },
       {
         "id": "shishen_day_branch",
@@ -133,25 +133,25 @@
         "id": "shangguan_year_stem",
         "key": "伤官在年干",
         "canonical_name": "The Virtuoso at the Year Gate",
-        "value": "Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not follow a script. Forgive the ones who tried to write one for you, because giving direction was how they showed love, even when it missed."
+        "value": "Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not be told what to think. Those who tried to give you direction were showing love in their own way, even when it missed."
       },
       {
         "id": "shangguan_year_branch",
         "key": "伤官在年支",
         "canonical_name": "The Virtuoso inside the Year Gate",
-        "value": "You outgrew the family you grew up with, and you love them fiercely and argue with them honestly, at times in the same sentence. What keeps you close is truth with warmth, so give them both at once. Truth alone was your childhood, and warmth alone would be a surrender."
+        "value": "You love the family you grew up in fiercely, and you argue with them honestly in the same breath. What keeps you close to them is truth and warmth given together. You spent your childhood telling the truth, and now you add the warmth."
       },
       {
         "id": "shangguan_month_stem",
         "key": "伤官在月干",
         "canonical_name": "The Virtuoso at the Month Gate",
-        "value": "You remember champions and rivals among your bosses, the ones who bet on you and the ones who tried to leash you, and they are all stories now. You are fiercely loyal at work, as long as you are respected. State that condition up front, and you save both sides a wasted season."
+        "value": "Among your bosses and teachers you remember the ones who bet on you and the ones who tried to leash you. You are fiercely loyal at work as long as you are respected, and a boss who learns that early saves you both a wasted season."
       },
       {
         "id": "shangguan_month_branch",
         "key": "伤官在月支",
         "canonical_name": "The Virtuoso inside the Month Gate",
-        "value": "You see every colleague as improvable, and that is your lesson. Colleagues who welcome your notes become allies for life, while the rest need your silence more than your insight. Learn to tell them apart before your Home Chapter, because that is your whole social curriculum."
+        "value": "You see every colleague and classmate as improvable. The ones who welcome your notes become allies for life, while the rest need your silence more than your insight. Learning to tell them apart through your working years is your whole social curriculum."
       },
       {
         "id": "shangguan_day_branch",
@@ -175,25 +175,25 @@
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately."
+        "value": "You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan, and you provide the way they meant to, on purpose."
       },
       {
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "Your relatives live scattered across cities or seas, and your ties to them survive the distance because distance is what made them. You are the one who links the far ends of the family. Make the calls the others leave unmade, because the family web holds while you hold it."
+        "value": "Your father, or whoever played that part, showed you how far a family’s ties can stretch. Yours stretch further than most, and you are the one who links the far ends of the family. You make the calls the others leave unmade, and the family holds together while you do."
       },
       {
         "id": "piancai_month_stem",
         "key": "偏财在月干",
         "canonical_name": "The Horizon at the Month Gate",
-        "value": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. Keep the warm friendships and the useful ones in separate columns, because both are real and mixing them up costs you both."
+        "value": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both."
       },
       {
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "You do best with partners of the opposite temper, at work and at home, people patient enough to hold what you catch. Choose them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth."
+        "value": "You do best beside colleagues of the opposite temper, people patient enough to hold what you catch. You pick them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth."
       },
       {
         "id": "piancai_day_branch",
@@ -217,25 +217,25 @@
         "id": "zhengcai_year_stem",
         "key": "正财在年干",
         "canonical_name": "The Steward at the Year Gate",
-        "value": "Among your elders is a provident parent or grandparent whose carefulness made you feel safe. They bring honour into your life, and you send duty back to them. Your relatives trust you with family arrangements, so keep that trust a role you hold rather than a debt you owe."
+        "value": "Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. They looked after you in practical ways, and you return that care. Your relatives trust you with family arrangements, and you carry that trust best as a role you hold rather than a debt you owe."
       },
       {
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. Add the enjoyment they kept putting off, and finish the lesson for them."
+        "value": "In your family a careful parent or grandparent saved without saying so, and their thrift was a love letter you only read as an adult. You honour them by keeping the habit warm. The enjoyment they kept putting off is the part of the lesson left for you to finish."
       },
       {
         "id": "zhengcai_month_stem",
         "key": "正财在月干",
         "canonical_name": "The Steward at the Month Gate",
-        "value": "At work your people are the bosses who hand you the books and the colleagues whose messes you quietly sort out. Being trusted is your standing with them. Ask to be paid for it in raises, titles and first pick. Trust you leave unpriced turns into furniture people stop noticing."
+        "value": "At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with them. Any trust you leave unpriced turns into furniture people stop noticing."
       },
       {
         "id": "zhengcai_month_branch",
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
-        "value": "The colleagues you keep for the long haul are your people at work, with ties that last decades and references that speak warmly of you. You keep your work promises the way other people keep photographs. Your network does not dazzle or fail, so check in with each of them once a year."
+        "value": "Your people are the colleagues and classmates you keep for the long haul, the ones who speak warmly of you when it counts. You hold on to work friendships the way other people hold on to photographs. Your network does not dazzle or fail, because you keep in touch year after year."
       },
       {
         "id": "zhengcai_day_branch",
@@ -259,25 +259,25 @@
         "id": "qisha_year_stem",
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
-        "value": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory, so return to it kindly. They forged the strength you now lead with, however rough their forge was."
+        "value": "You carry the demanding elders of your childhood with you, whoever pressed you first and hardest and shaped you most in their own way. Your relationship with them softens once you outgrow the memory of those years. The strength you now lead with came from them, however rough their forge was."
       },
       {
         "id": "qisha_year_branch",
         "key": "七杀在年支",
         "canonical_name": "The General inside the Year Gate",
-        "value": "Your first household pressed on you, and you are tied to your family by what you survived together or what you survived alone under their roof. Your ties to them are complicated and load-bearing. Honour what held you, forgive what pressed you and keep your strength either way."
+        "value": "Your first household pressed on you, and you are tied to your family by the hard stretches you came through, together or on your own. Your ties to them are complicated and load-bearing. What held you and what pressed you both live in that tie, and your strength stays yours either way."
       },
       {
         "id": "qisha_month_stem",
         "key": "七杀在月干",
         "canonical_name": "The General at the Month Gate",
-        "value": "You trust the colleagues who shared hard projects with you, and they stay loyal precisely because that loyalty was earned under fire. If your parents worry about your workload in these years, show them your rank now and then, because it reads better to them than your schedule."
+        "value": "You trust the colleagues and classmates who shared hard projects with you, and they stay loyal because that loyalty was earned under fire. If your parents worry about your workload in these years, your results reassure them more than your schedule does."
       },
       {
         "id": "qisha_month_branch",
         "key": "七杀在月支",
         "canonical_name": "The General inside the Month Gate",
-        "value": "Among colleagues you keep a few deep, lasting friendships with the ones who held the line beside you through hard stretches that people in calmer jobs do not understand. Meet up with them regularly, because with them you speak a shorthand that outsiders miss."
+        "value": "At work and in study you make a few deep friendships with the people who hold the line beside you when the pressure is at its worst. With them you speak a shorthand that people in calmer jobs miss."
       },
       {
         "id": "qisha_day_branch",
@@ -295,7 +295,7 @@
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "Your family and the people who depend on you live safely inside arrangements they rarely see. You build your care into their lives like an architect. Show them the plans now and then so their thanks finds its way to you, and put your guarded love into words too."
+        "value": "Your family and the people who depend on you live inside your protection, and they seldom see how much of it is your work. You guard them the way you guard yourself, with plans for the worst and early warnings."
       },
       {
         "id": "zhengguan_year_stem",
@@ -307,19 +307,19 @@
         "id": "zhengguan_year_branch",
         "key": "正官在年支",
         "canonical_name": "The Magistrate inside the Year Gate",
-        "value": "Your parents set the standards that shaped you at home, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Keep their values and retire the guilt, because order you hold out of love ages into dignity."
+        "value": "Your parents set the standards you grew up with, and their approval still checks your work quietly. What stays with you is a conscience that speaks in their accent. Even now you hear it first when you are about to cut a corner."
       },
       {
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "Your bosses trusted you early, your mentors wrote the letters and your seniors said your name in the right meetings. Repay them by becoming that person for someone coming up behind you. The ladder you climbed stays standing only while you hold it for the next one up."
+        "value": "Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for the next one up."
       },
       {
         "id": "zhengguan_month_branch",
         "key": "正官在月支",
         "canonical_name": "The Magistrate inside the Month Gate",
-        "value": "At work you stand inside a scaffolding of people, with reports who trust you and seniors who rely on you. These colleagues shape your friendships through these decades. Take two of them beyond the office, because colleagues you invite in age into brothers and sisters."
+        "value": "At work you stand inside a scaffolding of people, with juniors who trust you and seniors who rely on you. Many of your friendships start among these colleagues. The ones you invite beyond the office grow over the years into something like brothers and sisters."
       },
       {
         "id": "zhengguan_day_branch",
@@ -337,31 +337,31 @@
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "In your Late Chapter your family organises itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home."
+        "value": "In your Late Chapter the people after you, in the family or among those you train, organise themselves around your word. They lean on your reliability far more than you lean on theirs. While trust runs only one way you are doing a duty, and once it runs both ways you have a home."
       },
       {
         "id": "pianyin_year_stem",
         "key": "偏印在年干",
         "canonical_name": "The Alchemist at the Year Gate",
-        "value": "Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them. Be the one who sees clearly for another strange child, and you repay the debt that way."
+        "value": "Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them, along with what being seen did for you."
       },
       {
         "id": "pianyin_year_branch",
         "key": "偏印在年支",
         "canonical_name": "The Alchemist inside the Year Gate",
-        "value": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honour it by giving care in your own strange way too."
+        "value": "In your Early Chapter someone unusual fed your mind when the usual channels missed you, a grandparent with odd wisdom or a shelf of books nobody else read. The care you got was real and strangely shaped. You pass it on in the same shape, with a book or a question at the right moment."
       },
       {
         "id": "pianyin_month_stem",
         "key": "偏印在月干",
         "canonical_name": "The Alchemist at the Month Gate",
-        "value": "Your closest colleagues are the ones who consult you, bringing you the unsolvable and remembering you for it. You make your work friendships over hard problems, not small talk. Keep in touch with them between crises, because gratitude at work has a short memory."
+        "value": "Your closest colleagues and classmates are the ones who come to you with a hard problem and stay to talk it through. You make your work friendships over puzzles rather than small talk, and those friendships fade between crises, because gratitude at work has a short memory."
       },
       {
         "id": "pianyin_month_branch",
         "key": "偏印在月支",
         "canonical_name": "The Alchemist inside the Month Gate",
-        "value": "Your working years were shaped by an unusual teacher or guardian whose care came as instruction, or by a mentor you met off the official track. The guides who matter most to you are odd ones, so trust the strange teachers. You seek them out, and in time you become one yourself."
+        "value": "The people who shape your study and working years are unusual ones, a teacher or a guardian whose care comes as instruction more than comfort. You seek out that kind of guide, and in time you become one yourself for someone younger."
       },
       {
         "id": "pianyin_day_branch",
@@ -385,7 +385,7 @@
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "Growing up you were sheltered by someone principled, your mother, a mentor or an elder whose steadiness was the first floor you stood on. Their protection shaped your bearing. Shelter someone the same way, without being asked and without expecting anything back, because that finishes what they started."
+        "value": "A teacher, an elder or a parent kept you steady as a child, and that steadiness was the first solid ground under your feet. You feel the pull to give someone else the same protection, without being asked and without expecting anything back."
       },
       {
         "id": "zhengyin_year_branch",
@@ -397,7 +397,7 @@
         "id": "zhengyin_month_stem",
         "key": "正印在月干",
         "canonical_name": "The Sage at the Month Gate",
-        "value": "At work you were helped along by elders who opened doors, mentors who sponsored you and seniors who vouched for you. You are the next link in that line, so sponsor someone before you feel senior enough."
+        "value": "At work you are helped along by mentors who sponsor you and seniors who vouch for you. You become the next link in that line, and you start backing others before you feel senior enough."
       },
       {
         "id": "zhengyin_month_branch",

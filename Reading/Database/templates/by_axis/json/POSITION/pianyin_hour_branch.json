@@ -24,33 +24,33 @@
     "reading": "In your Late Chapter you gather your days around a few deep interests and let the rest fall away. Because you trust what you have worked out alone, you stop chasing the views of others and follow your own questions further each year. You pass your thinking to the younger people around you slowly, in long talks more than lessons. You are hardest to reach on the very days someone needs you, and you know it.",
     "teaser": "You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows.",
     "domain_readings": {
-      "Family": "Your family in later life includes the minds you shaped, so apprentices become kin and kin become your students. You keep a home where a shut door is respected, and these ties stay quiet and lasting. Come out for meals, because your family knows you by your returns, and those returns are what they keep.",
-      "Mind": "Your later years centre on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive.",
-      "Growth": "Your growth in later years works like a still, boiling down what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that reduction, because what stays at the bottom of the still is what you leave to others."
+      "Family": "In your later years you keep a home where a shut door is respected, and your ties there stay quiet and lasting. You come out of your study for meals and conversation, and the people at home know you by those returns.",
+      "Mind": "Your mind works best on one hard question at a time, turned over in private for months. You keep one habit that takes your thinking outward, such as writing letters, and it keeps your ideas from going stale.",
+      "Growth": "Your growth in later years works like a still, drawing off what you have learned until only what mattered is left. You refine more than you collect now, and what comes out clear is what you share with the people who ask."
     },
     "life_chapter": null,
     "relations": "In later life you let one or two younger people into your thinking, the ones who understand your silences and could be trusted with your notebooks. You need no more than that, and the small number suits you. What you know reaches others only through that kind of close apprenticeship.",
-    "turn_catalyst": "If you keep your depth sealed like a covered well, you discourage anyone from drawing on it. Invite one person into your thinking this season.",
-    "turn_friction": "If this side of you grows too strong, you lock your inner library and hoard what you know past lending hours. Leave your notebooks out where others see them.",
-    "shadow_line": "When you go too deep into your own quiet, you become a well with no bucket, out of reach exactly when someone needs you.",
-    "health_line": "As you age, your health follows your practice of stillness, and a calm routine keeps you steady. Keep your quiet hours and your gentle walks, because they are your regimen.",
+    "turn_catalyst": "When your depth runs low, you fill your days with errands and stop thinking anything through. Give one question a whole quiet morning this week.",
+    "turn_friction": "When this side of you takes over, you hoard what you know and keep your notebooks shut. Leave one out this month where others can read it.",
+    "shadow_line": "When you go too deep into your own quiet, you become a well with no bucket, and in time people stop coming to draw from it.",
+    "health_line": "As you age, your energy follows your stillness. You keep steady on long quiet hours and a daily walk, and a crowded calendar wears you thin.",
     "domain_climb": {
       "Family": {
         "headline": "Your family narrows to a few who understand your silences.",
         "recognition": "You keep family life quiet and close, with a small number of people who know when to leave you be. Because your private life comes before a full house, you see your relatives less than they would like and love them no less. You sense trouble in one of them long before anyone mentions it, by an intuition they find odd.",
-        "lived": "In your Late Chapter your private work has filled more of your afternoons, and you have welcomed only the quietest visits. You have built a family life with more silence in it than most, and the few who share it know you best.",
+        "lived": "In your Late Chapter you have given more of your afternoons to an unusual subject of your own, and welcomed only the quietest visits. You have built a home life with more silence in it than most, and the few who share it understand you best.",
         "ahead": "Through your Late Chapter you offer the people after you what you understand more than your company, and you let the curious ones find you. You draw one or two of them close with your unusual method, and they carry it further than you could."
       },
       "Mind": {
         "headline": "Your later mind follows questions nobody else asks.",
         "recognition": "You spend your best hours alone with one odd subject at a time, turning it over until it comes clear. Because understanding is the thing you value most, you guard those hours closely and resent the phone call that breaks them. You surprise people with how sharp you are, and with how little of it you show.",
-        "lived": "The questions you think about have narrowed in your Late Chapter to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, and you have shared less of what you found than people would like.",
+        "lived": "By your Late Chapter you have narrowed your questions to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, though you have shared less of what you found than people would like.",
         "ahead": "Through your Late Chapter you fill your days with private study of your own choosing, taking each question as far as it goes. You give the answers to one or two of the people after you and keep the rest for yourself."
       },
       "Growth": {
         "headline": "You grow in later life by keeping only what matters.",
         "recognition": "Interests and habits that no longer tell you anything new fall away, and you hold on hard to the few that do. Because you grow by going deeper more than wider, you look as if you are doing less while you understand more. You care less each year about keeping up, and more about getting one obscure thing exactly right.",
-        "lived": "In your Late Chapter the commitments you took on from habit have gone, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new.",
+        "lived": "By your Late Chapter you have dropped the commitments you took on from habit, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new.",
         "ahead": "Through your Late Chapter you grow by distilling what you already know, until years of odd learning come down to a few clear ideas. You put those ideas into plain words for the people after you, and they go on using them long after you have worked them out."
       }
     },
@@ -111,7 +111,17 @@
       "retired_2026-11-29_au": {
         "defline": "The Alchemist lives inside your Hour Gate: your later years turn inward, toward study and a quiet you choose.",
         "reading": "In your Late Chapter you gather your days around a few deep interests and a household that respects a closed door. Because you trust what you have worked out alone, your understanding gets clearer with each decade, and you grow by narrowing your attention. Younger people, children or younger relatives or someone you train, reach you one at a time and get your thinking slowly. You are hardest to reach on the very days someone needs you, and you know it.",
-        "relations": "Your quiet heirs are one of your children or a student who understands your silences, someone you would trust with your notebooks. You need one or two of them, no more, and that number suits you. Pick them early and teach them all you know, because your depth passes on only through apprenticeship."
+        "relations": "Your quiet heirs are one of your children or a student who understands your silences, someone you would trust with your notebooks. You need one or two of them, no more, and that number suits you. Pick them early and teach them all you know, because your depth passes on only through apprenticeship.",
+        "domain_climb.Family.lived": "In your Late Chapter your private work has filled more of your afternoons, and you have welcomed only the quietest visits. You have built a family life with more silence in it than most, and the few who share it know you best.",
+        "domain_climb.Mind.lived": "The questions you think about have narrowed in your Late Chapter to the few that matter to you, and your answers have grown more exact. You have settled things that puzzled you for decades, and you have shared less of what you found than people would like.",
+        "domain_climb.Growth.lived": "In your Late Chapter the commitments you took on from habit have gone, the groups and roles that once filled your weeks. You have returned every day to the private practices that remain, and they have given you more than anything new.",
+        "turn_catalyst": "If you keep your depth sealed like a covered well, you discourage anyone from drawing on it. Invite one person into your thinking this season.",
+        "turn_friction": "If this side of you grows too strong, you lock your inner library and hoard what you know past lending hours. Leave your notebooks out where others see them.",
+        "shadow_line": "When you go too deep into your own quiet, you become a well with no bucket, out of reach exactly when someone needs you.",
+        "health_line": "As you age, your health follows your practice of stillness, and a calm routine keeps you steady. Keep your quiet hours and your gentle walks, because they are your regimen.",
+        "domain_readings.Family": "Your family in later life includes the minds you shaped, so apprentices become kin and kin become your students. You keep a home where a shut door is respected, and these ties stay quiet and lasting. Come out for meals, because your family knows you by your returns, and those returns are what they keep.",
+        "domain_readings.Mind": "Your later years centre on the library inside you, full of study, intuition and the quiet you choose, and depth is the one asset of yours that keeps accruing. Age suits your mind unusually well. Keep a habit that sends it outward, through notes, letters or one late apprentice, so your thinking stays alive.",
+        "domain_readings.Growth": "Your growth in later years works like a still, boiling down what you have learned until only what mattered is left. You refine more than you collect at this stage. Trust that reduction, because what stays at the bottom of the still is what you leave to others."
       }
     }
   },
@@ -370,6 +380,66 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Mind.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

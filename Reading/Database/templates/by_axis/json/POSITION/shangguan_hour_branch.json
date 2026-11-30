@@ -23,7 +23,7 @@
     "reading": "In later life you keep saying what you think, and you look for younger people who will take you on. Because being heard has always kept you well, the ones who stand up to you become your favourites. The people after you get your sharpest wit and your newest plans, and you stay closest to the ones who also get your warmth.",
     "teaser": "In your later years you keep making, correcting and dazzling, and your voice does not retire. Staying in the conversation is what keeps you sharp.",
     "domain_readings": {
-      "Family": "You keep your family loud with ideas in your Late Chapter. You trained these minds around the table, where debate is the house language and affection comes as banter. The young people in your family come back for the conversation, so keep hosting it. A family that thinks together stays entertained together, and you have built one.",
+      "Family": "In your Late Chapter you keep your family loud with ideas. You make debate the house language around your table, and your affection arrives as banter. The younger ones come back for the conversation, and you keep it going, since a family that thinks together stays entertained together.",
       "Mind": "Your mind stays quick in later life because you keep finding something to question, including ideas you held for years. You think best out loud and in company. You stay sharp while you have projects and arguments worth having, and without work your mind makes trouble instead of resting."
     },
     "life_chapter": null,
@@ -31,19 +31,19 @@
     "turn_catalyst": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age.",
     "turn_friction": "When correcting gets ahead of connecting, you edit your family more than you embrace them. Give the hug first and save your revisions for later.",
     "shadow_line": "If your wit runs unchecked, you keep people at a distance with it and end up delivering brilliant commentary to empty chairs.",
-    "health_line": "You run warm into your Late Chapter on the fire of an engaged mind. Protect the sleep that fire forgets to want, and it burns steadily.",
+    "health_line": "You run warm into your Late Chapter on the fire of an engaged mind, a fire that forgets to want sleep. You burn steadily in the weeks you sleep enough.",
     "domain_climb": {
       "Family": {
         "headline": "Your family stays sharp with talk and argument.",
         "recognition": "You love your family through talk, about ideas and plans and whatever they are getting wrong. Because saying the true thing is how you stay close, you are sharper with the people you love than with anyone else, and the gentler ones keep their distance. You want a family with plenty to say, and a quiet week with them is the one you like least.",
-        "lived": "In your Late Chapter the talk in your family has got sharper and funnier, and the people after you have learned to answer you back. You have been proudest when one of them beat you in an argument, though you have rarely said so.",
+        "lived": "In your Late Chapter you have taught the young around you to answer you back, and your gatherings have grown funnier and quicker for it. You have been proudest when one of them beat you in an argument, though you have rarely said so.",
         "ahead": "Through your Late Chapter you give the people after you talk they cannot get anywhere else. You become the one in your family who says what others will not, with more warmth than you once had."
       },
       "Mind": {
         "headline": "Your mind stays quick and restless with every decade.",
         "recognition": "You keep your mind busy with projects and opinions, and an empty week wears you down faster than a hard one. Since an idea feels finished to you only once it has been argued, you go looking for a debate when none comes to you. Your thinking stays quick while it has something to take apart, and it dulls within days when it has none.",
-        "lived": "In your Late Chapter your mind has kept finding new work, a project or a cause picked up whenever an old one ran out. You have argued more with every year, and the arguing has kept your mind younger than your age.",
-        "ahead": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud."
+        "lived": "In your Late Chapter you have taken up a new cause each time an old one ran out. You have argued your way through every one of them, and the habit has left you quicker than most people your age.",
+        "ahead": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You stay with an idea that grips you until you have argued it out with someone."
       }
     },
     "__ore": {
@@ -96,7 +96,12 @@
         "teaser": "Your self-expression does not retire in your later years. You keep making, correcting and dazzling right to the end, and that is how you stay young.",
         "reading": "In later life you keep making things and saying what you think, and you look for younger people who will take you on. Because being heard has always kept you well, the ones who stand up to you become your favourites, whether they are children or younger relatives or someone you train. Your family gets your sharpest wit and your newest plans, and you stay closest to the ones who also get your warmth.",
         "relations": "You trained your children and students to argue like you, and they turn it on you, which was the point. Let yourself enjoy losing to them now and then. Each loss is the diploma you were handing out all along.",
-        "domain_readings.Mind": "You refuse the rocking chair and keep speaking up, putting things right and dazzling people to the end. That keeps you young more reliably than any routine. Give your mind projects and arguments worth having. If you starve a mind like yours of work, it makes trouble instead of resting."
+        "domain_readings.Mind": "You refuse the rocking chair and keep speaking up, putting things right and dazzling people to the end. That keeps you young more reliably than any routine. Give your mind projects and arguments worth having. If you starve a mind like yours of work, it makes trouble instead of resting.",
+        "domain_climb.Family.lived": "In your Late Chapter the talk in your family has got sharper and funnier, and the people after you have learned to answer you back. You have been proudest when one of them beat you in an argument, though you have rarely said so.",
+        "domain_climb.Mind.lived": "In your Late Chapter your mind has kept finding new work, a project or a cause picked up whenever an old one ran out. You have argued more with every year, and the arguing has kept your mind younger than your age.",
+        "domain_climb.Mind.ahead": "Through your Late Chapter you let your thinking turn bolder and question the ideas you once took on trust. You lose sleep over an idea that grips you until you have said it out loud.",
+        "health_line": "You run warm into your Late Chapter on the fire of an engaged mind. Protect the sleep that fire forgets to want, and it burns steadily.",
+        "domain_readings.Family": "You keep your family loud with ideas in your Late Chapter. You trained these minds around the table, where debate is the house language and affection comes as banter. The young people in your family come back for the conversation, so keep hosting it. A family that thinks together stays entertained together, and you have built one."
       }
     }
   },
@@ -305,6 +310,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Mind.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Mind.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

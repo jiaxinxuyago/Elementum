@@ -20,18 +20,18 @@
       "Family"
     ],
     "defline": "The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances.",
-    "reading": "You grew up in a family that spent on guests, gifts and new plans, and everyone who visited could see it. Because money moved freely in the house you grew up in, you learned to spot a chance quickly and to hold cash loosely. That ease with risk has served you well, and you still give faster than you keep.",
-    "teaser": "As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still.",
+    "reading": "Because money moved freely in the house you grew up in, you learned early to spot a chance quickly and to hold your cash loosely. As a child you met a steady stream of guests and relatives, and you saw how one contact led to the next. That ease with risk has served you well, and you still give faster than you keep.",
+    "teaser": "You find your money on the move and through strangers, and rarely by sitting still.",
     "domain_readings": {
-      "Wealth": "You learned early that money moves, in a household that spent on people and chances and found its money through open doors rather than vaults. You picked up their eye for openings and their loose grip on cash. Keep one account fixed and out of charm’s reach, and leave the rest in play where it belongs.",
-      "Family": "You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honour that generosity by adding the one thing they skipped, a floor of savings beneath it."
+      "Wealth": "Your money comes through open doors rather than vaults, much as your family’s money did when you were young. You do best with one account kept fixed and out of charm’s reach, and the rest left in play where it belongs.",
+      "Family": "You grew up in a household that gave without counting, and its free giving taught you what range is worth and what it costs. You still say yes to family before you check what you have to spare."
     },
     "life_chapter": null,
-    "relations": "You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately.",
+    "relations": "You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan, and you provide the way they meant to, on purpose.",
     "turn_catalyst": "When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move.",
     "turn_friction": "When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you.",
     "shadow_line": "When your generosity turns into a show, being seen to give becomes the reason you give.",
-    "health_line": "You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order.",
+    "health_line": "You feel lively in motion, and your energy pools when you sit still for long. You stay in good running order with daily walks and a trip each season.",
     "domain_climb": {
       "Wealth": {
         "headline": "For you, money is for moving toward the next opening.",
@@ -41,7 +41,7 @@
       "Family": {
         "headline": "Generosity runs in your family, price and all.",
         "recognition": "You give freely in your family, the treat paid for and the loan made without terms. Because giving is how you feel close to people, you find it hard to refuse anyone near you. You widen the circle you give to past what you can afford, resenting it only later.",
-        "lived": "An older relative in your first home kept an open door and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household."
+        "lived": "An older relative kept an open door at home and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household."
       }
     },
     "__ore": {
@@ -90,7 +90,14 @@
         "domain_readings.Family": "You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honor that generosity by adding the one thing they skipped, a floor of savings beneath it."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Horizon stands at your Year Gate, in plain view: your first home spent openly on people and on chances."
+        "defline": "The Horizon stands at your Year Gate, in plain view: your first home spent openly on people and on chances.",
+        "domain_climb.Family.lived": "An older relative in your first home kept an open door and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household.",
+        "teaser": "As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still.",
+        "reading": "You grew up in a family that spent on guests, gifts and new plans, and everyone who visited could see it. Because money moved freely in the house you grew up in, you learned to spot a chance quickly and to hold cash loosely. That ease with risk has served you well, and you still give faster than you keep.",
+        "relations": "You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately.",
+        "health_line": "You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order.",
+        "domain_readings.Wealth": "You learned early that money moves, in a household that spent on people and chances and found its money through open doors rather than vaults. You picked up their eye for openings and their loose grip on cash. Keep one account fixed and out of charm’s reach, and leave the rest in play where it belongs.",
+        "domain_readings.Family": "You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honour that generosity by adding the one thing they skipped, a floor of savings beneath it."
       }
     }
   },
@@ -282,6 +289,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-cleanup.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

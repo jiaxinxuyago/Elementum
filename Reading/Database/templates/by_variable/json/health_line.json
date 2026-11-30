@@ -7,25 +7,25 @@
         "id": "bijian_year_stem",
         "key": "比肩在年干",
         "canonical_name": "The Twin at the Year Gate",
-        "value": "You carry your loads without mentioning them, and your strong frame hides a quiet strain. Check what you are carrying before it catches up with you."
+        "value": "You carry your loads without mentioning them, and your strong frame hides how much you are holding. You feel lighter in the weeks you set one of them down."
       },
       {
         "id": "bijian_year_branch",
         "key": "比肩在年支",
         "canonical_name": "The Twin inside the Year Gate",
-        "value": "You are quietly durable and carry more strain than you should before your body signals. Build a habit of early rest, because your body will not insist on it."
+        "value": "You are quietly durable, and you carry a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best."
       },
       {
         "id": "bijian_month_stem",
         "key": "比肩在月干",
         "canonical_name": "The Twin at the Month Gate",
-        "value": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the check-ups it will not ask for."
+        "value": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining."
       },
       {
         "id": "bijian_month_branch",
         "key": "比肩在月支",
         "canonical_name": "The Twin inside the Month Gate",
-        "value": "You run hot and quiet at work, and you push on until your body forces a pause. Schedule rest as a task, because your body will not ask for it."
+        "value": "You run hot and quiet at work, and you push on until your body forces a pause. You recover best when rest is a task on your own list."
       },
       {
         "id": "bijian_day_branch",
@@ -37,163 +37,163 @@
         "id": "bijian_hour_stem",
         "key": "比肩在时干",
         "canonical_name": "The Twin at the Hour Gate",
-        "value": "You keep your strength in later life by training, and you stiffen up when pride takes over. Keep lifting lightly and ask for help now and then."
+        "value": "You stay strong in later life through steady training, and you stiffen up when pride keeps you from asking for a hand."
       },
       {
         "id": "bijian_hour_branch",
         "key": "比肩在时支",
         "canonical_name": "The Twin inside the Hour Gate",
-        "value": "You stay well in later life through company, and caring for your friendships is caring for your body. Walk with a friend, and you look after both."
+        "value": "You stay well in later life through company, and caring for your friendships is caring for your body. You look after both on a walk with a friend."
       },
       {
         "id": "jiecai_year_stem",
         "key": "劫财在年干",
         "canonical_name": "The Rival at the Year Gate",
-        "value": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by flat weeks. Eat and sleep at an even pace, and your nerve stays sharp."
+        "value": "You burn energy in bursts and borrow from tomorrow, so brilliant days come before flat weeks. You feel sharpest when meals and sleep keep an even pace."
       },
       {
         "id": "jiecai_year_branch",
         "key": "劫财在年支",
         "canonical_name": "The Rival inside the Year Gate",
-        "value": "You spend your reserves on people, and family seasons drain you further than you notice. Plan some time alone to recover after each gathering."
+        "value": "You spend your reserves on people, and busy family seasons drain you further than you notice. You recover fastest with a quiet day alone after each gathering."
       },
       {
         "id": "jiecai_month_stem",
         "key": "劫财在月干",
         "canonical_name": "The Rival at the Month Gate",
-        "value": "You run on adrenaline at work and pay for it after, because you feel each contest in your body. Cool down as deliberately as you compete."
+        "value": "You feel each contest in your body, keyed up before it and flat for a day after. You sleep best after hard exercise burns the tension off."
       },
       {
         "id": "jiecai_month_branch",
         "key": "劫财在月支",
         "canonical_name": "The Rival inside the Month Gate",
-        "value": "You thrive on stakes and pay for them in tension, carrying each open bet into the night. Close your positions before bed, in money and otherwise."
+        "value": "You thrive on stakes and pay for them in tension, carrying each open bet into the night. You sleep deepest on the days you settle what is still open."
       },
       {
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "Your energy follows the weather at home, rising in lively spells and wearing down in tense ones. Make peace through walks, meals and sleep, and it comes back."
+        "value": "Your energy follows the mood at home, rising in lively spells and wearing down in tense ones. You get it back through walks, unhurried meals and early nights."
       },
       {
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "You stay lively in your Late Chapter by choosing the arena over the armchair, because idle days wear you down. Keep a physical practice with stakes, however small."
+        "value": "You stay lively in later life by choosing the arena over the armchair, since idle days wear you down. You feel keenest playing any sport or game with a winner."
       },
       {
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "You keep real strength in later life, and real tension too, standing guard long after the watch has ended. Let your guard down each evening before sleep."
+        "value": "You keep real strength in later life, and real tension too, standing guard long after the watch has ended. You sleep best once you let that guard drop."
       },
       {
         "id": "shishen_year_stem",
         "key": "食神在年干",
         "canonical_name": "The Artisan at the Year Gate",
-        "value": "Your body forgives you generously but remembers, so your indulgences add up quietly. Keep your pleasures rhythmic and it stays your friend."
+        "value": "Your body forgives you generously but remembers, so your indulgences add up quietly. You stay well when late nights are the exception rather than the habit."
       },
       {
         "id": "shishen_year_branch",
         "key": "食神在年支",
         "canonical_name": "The Artisan inside the Year Gate",
-        "value": "You stay well on comfort honestly taken, with regular meals, real rest and pleasure without guilt. Eat on schedule, and your body lets most other slips go."
+        "value": "You stay well on comfort honestly taken and real rest. A full night’s sleep puts you right faster than anything else does."
       },
       {
         "id": "shishen_month_stem",
         "key": "食神在月干",
         "canonical_name": "The Artisan at the Month Gate",
-        "value": "You work at the pace of your appetite, so output and hunger rise and fall together. Protect your meals and breaks, because your work runs on them."
+        "value": "You work at the pace of your appetite, so your output and your hunger rise and fall together. When you skip meals and breaks, your work dips the same day."
       },
       {
         "id": "shishen_month_branch",
         "key": "食神在月支",
         "canonical_name": "The Artisan inside the Month Gate",
-        "value": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practise."
+        "value": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. You notice tiredness first as a dip in quality."
       },
       {
         "id": "shishen_day_branch",
         "key": "食神在日支",
         "canonical_name": "The Artisan inside the Day Gate",
-        "value": "You take in the mood at home along with the food, and tension there hits your appetite first. Keep mealtimes peaceful and your portions honest."
+        "value": "You take in the mood at home along with the food, and tension there hits your appetite first. You stay steady when the people you eat with are at ease."
       },
       {
         "id": "shishen_hour_stem",
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
-        "value": "As you age, you stay well when you eat kindly, and appetite is your gauge. When it dims, rest before you worry, since your body wants sleep first."
+        "value": "As you age, you stay well when you eat kindly, and your appetite tells you how you are. Your body wants rhythm first, regular meals and early nights."
       },
       {
         "id": "shishen_hour_branch",
         "key": "食神在时支",
         "canonical_name": "The Artisan inside the Hour Gate",
-        "value": "You run on warmth and routine in later life, with regular meals, gentle movement and people nearby. Guard against loneliness above all, because it wears you down fastest."
+        "value": "You run on warmth in later life, with gentle movement and people close by. You wear down fastest when you spend long stretches alone."
       },
       {
         "id": "shangguan_year_stem",
         "key": "伤官在年干",
         "canonical_name": "The Virtuoso at the Year Gate",
-        "value": "Your nerves run close to the surface, and stimulation feeds you until it starts to drain you. Learn your dose and take silence like a daily vitamin."
+        "value": "Your nerves run close to the surface, and stimulation lifts you until it starts to drain you. You stay level when some silence is part of every day."
       },
       {
         "id": "shangguan_year_branch",
         "key": "伤官在年支",
         "canonical_name": "The Virtuoso inside the Year Gate",
-        "value": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over."
+        "value": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. You loosen up on the days you stop at set times to breathe slowly."
       },
       {
         "id": "shangguan_month_stem",
         "key": "伤官在月干",
         "canonical_name": "The Virtuoso at the Month Gate",
-        "value": "You run on attention like sugar, with highs, crashes and cravings. Balance it with quiet work that goes unwatched, and your nerves settle."
+        "value": "You run on attention like sugar, with highs, dips and cravings. Quiet work that nobody watches settles your nerves, and you feel steadier on the days you do some."
       },
       {
         "id": "shangguan_month_branch",
         "key": "伤官在月支",
         "canonical_name": "The Virtuoso inside the Month Gate",
-        "value": "You carry the unfinished list in your body, so sleep waits until your problems are solved. Write tomorrow’s fixes down tonight and let your mind clock out."
+        "value": "You carry the unfinished list in your body, so sleep waits until your problems are solved. On nights you write tomorrow’s fixes down, your mind clocks out sooner."
       },
       {
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "How well you sleep depends on the last conversation of your day. Close your evenings with warmth instead of an open debate, and you sleep like you won."
+        "value": "How well you sleep depends on the last conversation of your day. You sleep like you won after a warm evening and badly after one that ends in debate."
       },
       {
         "id": "shangguan_hour_stem",
         "key": "伤官在时干",
         "canonical_name": "The Virtuoso at the Hour Gate",
-        "value": "You rally for big occasions and crash afterward, and your energy keeps that rhythm through your Late Chapter. Build rest into every encore."
+        "value": "You rally for big occasions and run flat afterwards, a rhythm your energy keeps through your Late Chapter. You stay well when you plan the rest that follows each one."
       },
       {
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "You run warm into your Late Chapter on the fire of an engaged mind. Protect the sleep that fire forgets to want, and it burns steadily."
+        "value": "You run warm into your Late Chapter on the fire of an engaged mind, a fire that forgets to want sleep. You burn steadily in the weeks you sleep enough."
       },
       {
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order."
+        "value": "You feel lively in motion, and your energy pools when you sit still for long. You stay in good running order with daily walks and a trip each season."
       },
       {
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. Change your scenery before the sameness starts to wear on you."
+        "value": "You need new air on a regular schedule, because stale surroundings drain you faster than hard work does. A change of scenery restores you before sameness wears you down."
       },
       {
         "id": "piancai_month_stem",
         "key": "偏财在月干",
         "canonical_name": "The Horizon at the Month Gate",
-        "value": "You run on the chase, bright while you pursue something and flat between hunts. Build steady habits of meals, sleep and walks to carry you through the lulls."
+        "value": "You run on the chase, bright while you pursue something and flat between hunts. You get through the lulls best on steady meals, sleep and walks."
       },
       {
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "Your energy runs in cycles like your income, with brilliant sprints and flat spells of recovery. Treat the fallow weeks as part of the harvest and rest through them."
+        "value": "Your energy runs in bright sprints and flat spells. You come back strongest when you treat the fallow weeks as part of the harvest and rest through them."
       },
       {
         "id": "piancai_day_branch",
@@ -211,217 +211,217 @@
         "id": "piancai_hour_branch",
         "key": "偏财在时支",
         "canonical_name": "The Horizon inside the Hour Gate",
-        "value": "You stay supple into later life while you keep moving, and you stiffen when you park yourself at home. Walk far, fly now and then, and sit less."
+        "value": "You feel loose and easy while you keep moving, and you stiffen when you park yourself at home. Long walks and the odd flight keep your energy up."
       },
       {
         "id": "zhengcai_year_stem",
         "key": "正财在年干",
         "canonical_name": "The Steward at the Year Gate",
-        "value": "You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Keep your routines honest and your energy stays even."
+        "value": "You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Honest routines keep your energy even."
       },
       {
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "You come from steady stock, keeping well on routine and wearing down only through neglect that slips past you. Check on your sleep and energy at set times."
+        "value": "You come from steady stock and keep well on routine, and you wear down only through neglect that slips past you."
       },
       {
         "id": "zhengcai_month_stem",
         "key": "正财在月干",
         "canonical_name": "The Steward at the Month Gate",
-        "value": "You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Keep your sleep regular and your energy stays solvent."
+        "value": "You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Regular sleep keeps your energy solvent."
       },
       {
         "id": "zhengcai_month_branch",
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
-        "value": "Your body runs on routine the way machinery runs on oil. Keep up the small daily habits so little strains do not grow into big ones."
+        "value": "Your body runs on routine the way machinery runs on oil. You stay well through small daily habits that keep little strains from growing into big ones."
       },
       {
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "Your energy settles when your household settles, and a peaceful home is what keeps you well day to day. Protect the shared meals and the early nights."
+        "value": "Your energy settles when your household settles. You rest best in a well-stocked, unhurried home, with meals at the usual time."
       },
       {
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "Your energy in later years follows your upkeep, from steady walks and kept appointments to moderation without misery. Choose upkeep over repair, with the patience you give your accounts."
+        "value": "In later years your energy follows small daily habits. You look after your body early instead of fixing it late, with the patience you give your accounts."
       },
       {
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "Your body holds on to what you maintain, the steady walks, kept appointments and honest portions, into later life. You age like a well-serviced engine, gradually and without drama."
+        "value": "You keep your strength into later life through steady walks, early nights and honest portions. A little upkeep every week suits you better than any big effort."
       },
       {
         "id": "qisha_year_stem",
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
-        "value": "You were trained by pressure early, and your body still wears that tension loyally, like an old uniform. Take it off with real exercise, then real rest."
+        "value": "You were trained by pressure early, and your body still wears that tension loyally, like an old uniform. You shed it best with real exercise and then real rest."
       },
       {
         "id": "qisha_year_branch",
         "key": "七杀在年支",
         "canonical_name": "The General inside the Year Gate",
-        "value": "You have deep reserves and spend them in private, so exhaustion reaches you before any signal does. Set up your own warning signs and then heed them."
+        "value": "You have deep reserves and spend them in private, so tiredness reaches you before any signal does. Your body stays well when you watch for your own early signs."
       },
       {
         "id": "qisha_month_stem",
         "key": "七杀在月干",
         "canonical_name": "The General at the Month Gate",
-        "value": "You run on adrenaline at work, and it taxes you as it fuels you. Wind down as professionally as you perform, and your body repays the discipline you show it."
+        "value": "You run on adrenaline at work, and it taxes you as it fuels you. When you wind down as professionally as you perform, your body repays the discipline."
       },
       {
         "id": "qisha_month_branch",
         "key": "七杀在月支",
         "canonical_name": "The General inside the Month Gate",
-        "value": "You run at the red line without a word, pushing through strain and noticing the cost late. Book regular checks on your energy, the ones your pride would cancel."
+        "value": "You run at the red line without a word, pushing through strain and noticing the cost late. Your pride is what cancels the breaks your energy asks for."
       },
       {
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "Your energy rises and falls with whether your home is at war or at peace, and peace restores you twice as fast. Tend it as you would your sleep."
+        "value": "Your energy rises and falls with whether your home is at war or at peace. A calm week at home restores you as surely as a full night’s sleep."
       },
       {
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "Your strength in later life is real, and you hoard tension in your body as well. Take your armour off every night, with a small ritual if that helps."
+        "value": "Your strength in later life is real, and you hoard tension in your body as well. You loosen up best with a small evening ritual that takes the armour off."
       },
       {
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "In later life you stay strongest on a fixed routine, and shapeless days wear you down. Protect your morning habit, whatever it is."
+        "value": "You stay strongest in later life on a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together."
       },
       {
         "id": "zhengguan_year_stem",
         "key": "正官在年干",
         "canonical_name": "The Magistrate at the Year Gate",
-        "value": "You hold yourself correctly and pay for it in stiffness, with perfect posture and shoulders that carry the family name. Let yourself slouch somewhere safe, and do it regularly."
+        "value": "You hold yourself correctly and pay for it in stiffness, with shoulders that carry the family name. You loosen up only where it feels safe to slouch."
       },
       {
         "id": "zhengguan_year_branch",
         "key": "正官在年支",
         "canonical_name": "The Magistrate inside the Year Gate",
-        "value": "You settle into routine gladly and quietly rebel against chaos, and irregular days drain you faster than hard work does. Keep the schedule and it keeps you."
+        "value": "You settle into routine gladly and quietly rebel against chaos, and irregular days drain you faster than hard work does. You keep the schedule, and it keeps you."
       },
       {
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional."
+        "value": "You carry on with your duties and file your body’s tiredness under later. A full day off each season clears that file faster than you expect."
       },
       {
         "id": "zhengguan_month_branch",
         "key": "正官在月支",
         "canonical_name": "The Magistrate inside the Month Gate",
-        "value": "You stay well on a working rhythm, and regular hours suit your body. Guard your weekends from the working week, and you feel better in both."
+        "value": "You stay well on a working rhythm, and regular hours suit your body. When your weekends stay free of the working week, you feel better in both."
       },
       {
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "At home you stay well on regular meals, shared routines and early nights. Keep to the household schedule, because it does half the work of keeping you well."
+        "value": "You stay well when home runs to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first."
       },
       {
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "You stay dutiful all through later life, keeping your appointments and your posture. Add some pleasures that serve no duty, because those keep you well too."
+        "value": "You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, and you ration them."
       },
       {
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "You sleep better in your Late Chapter as each duty gets settled, because you rest once things are done. Settle your affairs and your body settles with them."
+        "value": "In your Late Chapter you sleep better each time a duty comes off your list, because your body rests once things are done."
       },
       {
         "id": "pianyin_year_stem",
         "key": "偏印在年干",
         "canonical_name": "The Alchemist at the Year Gate",
-        "value": "You run sensitive and private, picking up what others miss and tiring from what others enjoy. Leave gatherings early without guilt, because that is how you look after yourself."
+        "value": "You run sensitive and private, picking up what others miss and tiring from what others enjoy. You come back to yourself with an early night after a busy day."
       },
       {
         "id": "pianyin_year_branch",
         "key": "偏印在年支",
         "canonical_name": "The Alchemist inside the Year Gate",
-        "value": "You are quietly particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. Trust your own sense of enough."
+        "value": "You are particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. You go by your own sense of enough."
       },
       {
         "id": "pianyin_month_stem",
         "key": "偏印在月干",
         "canonical_name": "The Alchemist at the Month Gate",
-        "value": "At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Set up quiet for yourself and your stamina follows."
+        "value": "At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Your stamina returns once you have quiet around you."
       },
       {
         "id": "pianyin_month_branch",
         "key": "偏印在月支",
         "canonical_name": "The Alchemist inside the Month Gate",
-        "value": "When you are deep in a stretch of thinking, your appetite and sleep thin as your mind runs long. Hold both steady with routine, and step outside between projects."
+        "value": "When you are deep in a stretch of thinking, your appetite and sleep thin as your mind runs long. You get both back once you step outside between projects."
       },
       {
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "You recharge alone and run down in crowds, even crowds you love. Put your time alone on the shared calendar, because it keeps your time together warm."
+        "value": "You recharge alone and run down in crowds, even crowds you love. A quiet evening on your own restores you faster than any night out."
       },
       {
         "id": "pianyin_hour_stem",
         "key": "偏印在时干",
         "canonical_name": "The Alchemist at the Hour Gate",
-        "value": "Your energy in later years burns like a candle, steady and quiet, and it needs shelter from strain. Keep your routines gentle and your sleep deep."
+        "value": "Your energy in later years burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep."
       },
       {
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "As you age, your health follows your practice of stillness, and a calm routine keeps you steady. Keep your quiet hours and your gentle walks, because they are your regimen."
+        "value": "As you age, your energy follows your stillness. You keep steady on long quiet hours and a daily walk, and a crowded calendar wears you thin."
       },
       {
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "You respond to care the way a garden responds to rain, and you flourish visibly when someone tends you. Accept it, since going it alone is not your job here."
+        "value": "You respond to care the way a garden responds to rain, and you flourish when someone tends you. Going it alone drains you faster than it drains most people."
       },
       {
         "id": "zhengyin_year_branch",
         "key": "正印在年支",
         "canonical_name": "The Sage inside the Year Gate",
-        "value": "You recover on trust and rest, and you get your strength back faster near people who love you. Rest up in company instead of alone whenever life allows."
+        "value": "You recover on trust and rest, and you only rest properly when someone close insists on it."
       },
       {
         "id": "zhengyin_month_stem",
         "key": "正印在月干",
         "canonical_name": "The Sage at the Month Gate",
-        "value": "You spend real energy holding the calm for others, and it draws down your reserves. Refill them with time alone and quiet study, your oldest ways to recharge."
+        "value": "You spend real energy holding the calm for others. You get it back fastest on evenings when someone else cooks and you have nothing to solve."
       },
       {
         "id": "zhengyin_month_branch",
         "key": "正印在月支",
         "canonical_name": "The Sage inside the Month Gate",
-        "value": "You thrive on a scholar’s rhythm of reading, walking and steady sleep, and chaos costs you double. Keep your days shaped, and your mind keeps your body well."
+        "value": "You thrive on a scholar’s rhythm of reading, walking and sleep, and chaos costs you double. When your days hold their shape, your mind settles and your body follows."
       },
       {
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "Your body is a homebody and thrives on home cooking, a shared bed and a peaceful house. Guard that calm, and you will need little else to stay well."
+        "value": "Your body runs on home cooking and familiar routines. You get your energy back fastest under your own roof, with someone close making the tea."
       },
       {
         "id": "zhengyin_hour_stem",
         "key": "正印在时干",
         "canonical_name": "The Sage at the Hour Gate",
-        "value": "In later life your energy comes from being useful and from rest in equal parts. Teach or help in the mornings and nap in the afternoons."
+        "value": "Your energy in later life comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap."
       },
       {
         "id": "zhengyin_hour_branch",
         "key": "正印在时支",
         "canonical_name": "The Sage inside the Hour Gate",
-        "value": "As you age you run best on gentleness and rhythm, with soft exercise, regular company and unhurried meals. Keep that rhythm and your energy stays with you."
+        "value": "In later life your body runs on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush."
       }
     ]
   }

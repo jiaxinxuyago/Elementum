@@ -95,20 +95,19 @@ On reading, the lines it still flags pass. The net does not count an imperative 
 
 **Reader-visible changes since the Gate 1 note**, for the design director's recapture: the three teasers (item 9); the 248 audit fixes (seat readings, domain beats, Blueprint state notes, season readings, rescue and bond lines, the no-hour label "gates", the Social note "your social life"); the depth station's apostrophes. No layout changed.
 
-## The sixteen AU rulings (owner AU-1 to AU-16 A, 2026-11-29): where they stand
+## The sixteen AU rulings (owner AU-1 to AU-16 A, 2026-11-29): all landed
 
-The owner's two answers on timing differ (all sixteen now in this session; AU-PLAN A in the coordinator session: AU-1, AU-3, AU-4, AU-10 now, the other twelve for Beta 1). Until the owner settles it, the coordinator's interim rule holds: land what both answers agree on.
+The owner settled the timing on 2026-11-30 in this session: "All sixteen now, keep the naming". All sixteen are live; none waits for Beta 1. The ten Day seat deflines keep "the seat of your partner".
 
-| Ruling | State | Where |
-|---|---|---|
-| AU-1 band | **Live** (0f66bfd) | `pairings.js` ruleStrength |
-| AU-3, AU-4 | **Live on every surface** (8e1355a): 198 units, 150 seat fields, 34 Domains units, 14 new bond versions; enforced in npm run check (`qa-domains-gate.mjs --au=3,4`, `qa-seat-gate.mjs --au34`) | station `__ore.retired_2026-11-29_au` |
-| AU-10 gap row | **Live** (1344914) | `depthResolve.js` |
-| AU-5, AU-8, AU-11, AU-14, AU-16, AU-7 engine | **Live** before the timing question arose (1344914, 419682b, 304c90a); the coordinator was told, and any the owner names can be reverted | |
-| AU-2, AU-6, AU-7 notes, AU-9, AU-12, AU-13 versions, the rest of AU-5 | **Drafted and gated, not landed.** One command lands them: `python3 ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/land.py`, then add `--au` to the Domains gate and drop `--au34` from the seat gate in npm run check | drafts `out-*.json`, worklists `w-*.json`, brief `BRIEF.md`, open questions `FOLLOWUPS.md`, all in that folder |
-| AU-15 | Kept as is (the ruling) | |
+| Ruling | Landed in |
+|---|---|
+| AU-1 band | 0f66bfd |
+| AU-3, AU-4 (198 units on every surface) | 8e1355a |
+| AU-5, AU-8, AU-10, AU-11, AU-14, AU-16, AU-7 engine | 1344914, 419682b, 304c90a |
+| AU-2, AU-6, AU-7 path notes, AU-9, AU-12, AU-13 versions, the rest of AU-5, the MINOR findings (746 units, 82 new keys) | the full landing after the owner's 2026-11-30 word |
+| AU-15 | kept as is (the ruling) |
 
-With every draft laid over the station, the Domains gate (all AU rules) shows 2 problems, both AU-9 (one "first home" too many across Year Family beats; one "than you went in" in a TG_PATTERN line), and the seat gate passes all 650 units. `FOLLOWUPS.md` lists what the writers found outside their lists, the engine-only findings and the lines worth a second look.
+npm run check runs the Domains gate with every AU rule (`qa-domains-gate.mjs --au`) and the full seat gate (`qa-seat-gate.mjs`); both pass on the station. The bond lived lines read in the present perfect, as R3's did (the batch brief had said simple past). What is left is engine work no ruling covers yet, listed in `ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/FOLLOWUPS.md` ("Code or engine, not text"): DB-003 (two beats of one gate telling two pasts), the three-gate punish trios (BC-012, BA-014), BB-28's label, BB-23's no-hour bond line, DC-018 (an Hour lived version for 48 and 49), four strained notes whose findings ask for engine changes, and the seal and branch routes that serve two paths.
 
 ## After Beta 1
 

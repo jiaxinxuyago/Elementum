@@ -40,7 +40,7 @@
 | `domain_climb.Wealth.ahead` | Once your Late Chapter opens, you look for chances to earn far outside your usual circle, through new projects and through the people after you. You say yes to more of them than anyone your age, happiest when the offer comes from furthest away. |
 | `domain_climb.Growth.headline` | Every fresh start widens your world. |
 | `domain_climb.Growth.recognition` | You widen your range whenever life allows, a new field or a new place or a crowd you know nothing about. Because being a beginner keeps you awake and curious, a life that only repeats itself bores you within months. You surprise the people around you with how many times you begin again. |
-| `domain_climb.Growth.lived` | In your Late Chapter you have kept moving, into new work, new places and friendships with people much younger. You have come out of each move more curious than people your age, and less settled than anyone expected. |
+| `domain_climb.Growth.lived` | In your Late Chapter you have moved into fresh work and unfamiliar towns, and made friends much younger than you. You have gathered a skill from almost every move, and stayed less settled than anyone expected. |
 | `domain_climb.Growth.ahead` | Once your Late Chapter opens, you widen your world through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -82,3 +82,4 @@
 | `retired_2026-11-29_au.shadow_line` | When you chase the next opening too hard, you keep moving to the end and set no date for landing anywhere. |
 | `retired_2026-11-29_au.domain_readings.Wealth` | Your money stays lively to the end of your life, with late ventures, late windfalls and a door to new chances that stays ajar. Put your estate in writing early, because your giving runs years ahead of your paperwork. Do it while it is easy, then keep playing, since a wide finish suits you. |
 | `retired_2026-11-29_au.domain_readings.Growth` | You keep growing in later life by moving into new fields, starting ventures when people your age are meant to settle and keeping younger friends who hold your range honest. Take up one unfamiliar field in each stage of your Late Chapter, since curiosity is the muscle that keeps you young, and yours stays strong with use. |
+| `retired_2026-11-29_au.domain_climb.Growth.lived` | In your Late Chapter you have kept moving, into new work, new places and friendships with people much younger. You have come out of each move more curious than people your age, and less settled than anyone expected. |

@@ -21,19 +21,19 @@
       "Social"
     ],
     "defline": "The Magistrate holds your strongest seat, inside your Month Gate. Your working years are built on duty done properly.",
-    "reading": "You feel most yourself with a clear role and a job done properly, and you look for that in every place you join. Because steady reliability earns trust, your responsibilities grow year by year, and each new rank teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you are relied on more than thanked.",
-    "teaser": "In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you.",
+    "reading": "You feel most yourself with a clear role and a job done right, and you look for that in every place you join. Steady reliability earns trust, so your responsibilities grow year by year and each new role teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you find it hard to simply turn up and let someone else hold the details.",
+    "teaser": "You take on responsibility early, at work and in your studies, and you carry it well. You keep each title you earn by doing the next task properly.",
     "domain_readings": {
-      "Career": "You build your working life on duty done well, and you grow inside institutions the way interest compounds in a bank. In your Home Chapter you earn titles and keep them. The price is your flexibility, so renegotiate your role on purpose every few years and review the frame you work in.",
-      "Growth": "You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
-      "Social": "When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands."
+      "Career": "You build your working life inside institutions, and you grow there the way interest compounds in a bank. The price is your flexibility, which comes back only when you renegotiate your role and look again at the frame you work in.",
+      "Growth": "You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. When a promotion or a new course takes you beyond one, you are still showing it loyalty, and you owe it no guilt for the climb.",
+      "Social": "When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence looks like plain reliability, and few people see how much it is worth. As the one who keeps things standing, you quietly decide what stands."
     },
     "life_chapter": null,
-    "relations": "At work you stand inside a scaffolding of people, with reports who trust you and seniors who rely on you. These colleagues shape your friendships through these decades. Take two of them beyond the office, because colleagues you invite in age into brothers and sisters.",
+    "relations": "At work you stand inside a scaffolding of people, with juniors who trust you and seniors who rely on you. Many of your friendships start among these colleagues. The ones you invite beyond the office grow over the years into something like brothers and sisters.",
     "turn_catalyst": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
     "turn_friction": "When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title.",
     "shadow_line": "If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement.",
-    "health_line": "You stay well on a working rhythm, and regular hours suit your body. Guard your weekends from the working week, and you feel better in both.",
+    "health_line": "You stay well on a working rhythm, and regular hours suit your body. When your weekends stay free of the working week, you feel better in both.",
     "domain_climb": {
       "Career": {
         "headline": "Your career grows steadily inside an organisation.",
@@ -44,14 +44,14 @@
       "Growth": {
         "headline": "You grow by moving from one framework to the next.",
         "recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
-        "lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
-        "lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
+        "lived": "Since your late teens you have put one formal step after another behind you, each qualification finished and each rank reached. You have done best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+        "lived_past": "From sixteen to your mid-thirties you put one formal step after another behind you, each qualification finished and each rank reached. You did best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
       },
       "Social": {
         "headline": "People rely on you to keep things steady.",
         "recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
         "lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
-        "lived_past": "Your friendships in your Rising Chapter grew out of work and shared duties, the colleagues you trusted and the seniors who trusted you. You kept the friends bound to you by a duty for years after the job ended, while the ones with no shared task drifted away."
+        "lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away."
       }
     },
     "__ore": {
@@ -98,7 +98,17 @@
         "domain_readings.Social": "When you join a team or a committee, it settles down and starts to work, because people organize themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Magistrate holds your strongest seat, inside your Month Gate: your working years are built on duty done properly."
+        "defline": "The Magistrate holds your strongest seat, inside your Month Gate: your working years are built on duty done properly.",
+        "domain_climb.Growth.lived": "Since your late teens your growth has come through formal steps, a qualification finished or a rank reached or a role handed to you. You have grown most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+        "domain_climb.Growth.lived_past": "From sixteen to your mid-thirties your growth came through formal steps, a qualification finished or a rank reached or a role handed to you. You grew most in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+        "domain_climb.Social.lived_past": "Your friendships in your Rising Chapter grew out of work and shared duties, the colleagues you trusted and the seniors who trusted you. You kept the friends bound to you by a duty for years after the job ended, while the ones with no shared task drifted away.",
+        "teaser": "In your prime you carry responsibility well, and you shape your working life around duty done properly. The titles you earn by your Home Chapter stay with you.",
+        "reading": "You feel most yourself with a clear role and a job done properly, and you look for that in every place you join. Because steady reliability earns trust, your responsibilities grow year by year, and each new rank teaches you what the last one could not. Among friends you end up making the plans and keeping the dates, and you are relied on more than thanked.",
+        "relations": "At work you stand inside a scaffolding of people, with reports who trust you and seniors who rely on you. These colleagues shape your friendships through these decades. Take two of them beyond the office, because colleagues you invite in age into brothers and sisters.",
+        "health_line": "You stay well on a working rhythm, and regular hours suit your body. Guard your weekends from the working week, and you feel better in both.",
+        "domain_readings.Career": "You build your working life on duty done well, and you grow inside institutions the way interest compounds in a bank. In your Home Chapter you earn titles and keep them. The price is your flexibility, so renegotiate your role on purpose every few years and review the frame you work in.",
+        "domain_readings.Growth": "You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
+        "domain_readings.Social": "When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands."
       }
     }
   },
@@ -342,6 +352,66 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Growth.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

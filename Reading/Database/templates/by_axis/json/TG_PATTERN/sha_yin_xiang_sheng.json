@@ -30,7 +30,7 @@
     "reading": "Hardship keeps turning into wisdom and rank for you, and that pull is strong. You have come out of each heavy chapter promoted, qualified, or deeper as a person, and usually all three. It strengthens with age. Treat a heavy load as a ladder you are climbing. Rest between climbs, because turning strain into growth uses you up.",
     "fused_line": "You learn from pressure and rarely meet a strain without taking something from it.",
     "domain_lines": {
-      "Career": "Underneath, you come out of every hard stretch at work more senior than you went in, and the pattern grows stronger with age.",
+      "Career": "Underneath, you rise at work through the hard stretches and each one adds to your standing, a pattern that grows stronger with age.",
       "Growth": "Underneath, you answer the years that weigh on you with study and the people who steady you, ending every heavy stretch more sure of who you are.",
       "Mind": "Underneath, you turn pressure into understanding, and the hardest years of your life are the ones that taught you how to think."
     },
@@ -45,6 +45,9 @@
       "retired_2026-11-14_rulings_round": {
         "domain_lines.Growth": "Underneath, you grow most through the years that weigh on you, and you have left every heavy stretch more skilled than you entered it.",
         "fused_line": "In you this works fast, and you learn from pressure in the same week it arrives."
+      },
+      "retired_2026-11-29_au": {
+        "domain_lines.Career": "Underneath, you come out of every hard stretch at work more senior than you went in, and the pattern grows stronger with age."
       }
     }
   },
@@ -94,6 +97,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "3 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "domain_lines.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-cleanup.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ],
   "__ore": {

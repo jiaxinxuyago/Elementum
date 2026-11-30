@@ -20,24 +20,24 @@
       "Social"
     ],
     "defline": "The Magistrate stands at your Month Gate, in plain view. At work people see someone reliable and ready for promotion.",
-    "reading": "Your record speaks for you, and the answer it gets is responsibility and rank. Because you are seen as correct and dependable, titles come to you in steady order, and they stay. In your circle you are the one made responsible, the person others call when something must be done properly. Your name matters more than your pay in these years, and over time it raises your pay as well.",
-    "teaser": "You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary.",
+    "reading": "Your record speaks for you, and the answer it gets is responsibility. Through your Rising Chapter people see you as correct and dependable, so they hand you more to carry each year, and you carry it without complaint. The cost is that you guard that record closely, and a small slip on it bothers you far longer than it bothers anyone else.",
+    "teaser": "You climb by rank and record at work and in your studies, and you keep that record clean. Your reputation is worth more than your salary.",
     "domain_readings": {
-      "Career": "At work people see the officer in you, reliable and correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
-      "Social": "Your circle makes you the responsible one, the emergency contact for whole departments, the keeper of the calendars, the colleague the grown-ups trust. That is how they show you respect. Accept the role and put a price on it, and keep one hobby with no rules, because even a judge needs a garden."
+      "Career": "At work you are the person a manager thinks of first when a post opens, because your work arrives finished and correct. You earn titles in steady order and keep them, since you treat each one as a duty rather than a prize.",
+      "Social": "Your circle makes you the responsible one, the emergency contact for whole departments and the colleague senior people trust. That is how they show you respect. You accept the role and put a price on it, and you keep one hobby with no rules at all."
     },
     "life_chapter": null,
-    "relations": "Your bosses trusted you early, your mentors wrote the letters and your seniors said your name in the right meetings. Repay them by becoming that person for someone coming up behind you. The ladder you climbed stays standing only while you hold it for the next one up.",
+    "relations": "Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for the next one up.",
     "turn_catalyst": "You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think.",
-    "turn_friction": "When your rank follows you home, you wear it at the dinner table as if you were still at the office. Leave your title at the door with your shoes.",
+    "turn_friction": "When your rank follows you home, you wear it at the dinner table as if you were still at the office. Take the title off with your shoes.",
     "shadow_line": "When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it.",
-    "health_line": "You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional.",
+    "health_line": "You carry on with your duties and file your body’s tiredness under later. A full day off each season clears that file faster than you expect.",
     "domain_climb": {
       "Career": {
         "headline": "Your record earns you rank.",
         "recognition": "You climb at work through trust and the job done the proper way, whoever is watching. Because order matters to you, you hold to the rules others bend, and senior people notice. You rise steadily and step back from any risk that could put a mark against your name.",
-        "lived": "Your record has spoken for you at work since your late teens, each role done by the rules and each title kept clean. You have been promoted on schedule and have rarely had to ask for a step up.",
-        "lived_past": "Through your Rising Chapter your record spoke for you at work, each role done by the rules and each title kept clean. You were promoted on schedule and rarely had to ask for a step up."
+        "lived": "Since your late teens your record has spoken for you, each role carried out to the letter and each title kept clean. You have been promoted on schedule and have rarely had to ask for it.",
+        "lived_past": "Through your Rising Chapter your record spoke for you, each role carried out to the letter and each title kept clean. You were promoted on schedule and rarely had to ask for it."
       },
       "Social": {
         "headline": "Everyone trusts you with the responsible job.",
@@ -80,7 +80,16 @@
         "health_line": "You carry on with your duties and file your body’s aches and strains under later. Open that file once a season with a professional."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Magistrate stands at your Month Gate, in plain view: at work people see someone reliable and ready for promotion."
+        "defline": "The Magistrate stands at your Month Gate, in plain view: at work people see someone reliable and ready for promotion.",
+        "domain_climb.Career.lived": "Your record has spoken for you at work since your late teens, each role done by the rules and each title kept clean. You have been promoted on schedule and have rarely had to ask for a step up.",
+        "domain_climb.Career.lived_past": "Through your Rising Chapter your record spoke for you at work, each role done by the rules and each title kept clean. You were promoted on schedule and rarely had to ask for a step up.",
+        "teaser": "You come across at work as reliable, correct and promotable, and you climb by rank and record. Your reputation is worth more than your salary.",
+        "reading": "Your record speaks for you, and the answer it gets is responsibility and rank. Because you are seen as correct and dependable, titles come to you in steady order, and they stay. In your circle you are the one made responsible, the person others call when something must be done properly. Your name matters more than your pay in these years, and over time it raises your pay as well.",
+        "relations": "Your bosses trusted you early, your mentors wrote the letters and your seniors said your name in the right meetings. Repay them by becoming that person for someone coming up behind you. The ladder you climbed stays standing only while you hold it for the next one up.",
+        "turn_friction": "When your rank follows you home, you wear it at the dinner table as if you were still at the office. Leave your title at the door with your shoes.",
+        "health_line": "You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional.",
+        "domain_readings.Career": "At work people see the officer in you, reliable and correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself.",
+        "domain_readings.Social": "Your circle makes you the responsible one, the emergency contact for whole departments, the keeper of the calendars, the colleague the grown-ups trust. That is how they show you respect. Accept the role and put a price on it, and keep one hobby with no rules, because even a judge needs a garden."
       }
     }
   },
@@ -254,6 +263,60 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

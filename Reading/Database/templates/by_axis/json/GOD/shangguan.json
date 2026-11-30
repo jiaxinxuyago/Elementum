@@ -150,6 +150,15 @@
       },
       "retired_2026-11-29_reaudit": {
         "decade_lines.Social.heavy.ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
+      },
+      "retired_2026-11-29_au": {
+        "decade_lines.Career.helping.lived": "Talent made your name, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that.",
+        "decade_lines.Career.helping.ahead": "Original work brings you recognition, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms.",
+        "decade_lines.Career.heavy.lived": "Clashes with the people in charge ran through your work, because you said aloud what others kept quiet. You lost favour with every blunt word and found the next post on the strength of your skill.",
+        "decade_lines.Career.heavy.ahead": "Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice carries you through.",
+        "decade_lines.Social.heavy.lived": "Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence.",
+        "decade_lines.Social.heavy.ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point.",
+        "decade_lines.Mind.heavy.lived": "Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go."
       }
     },
     "ruling_domains": [
@@ -164,8 +173,8 @@
           "lived": "In company you were the lively one, quick with a joke and a sharp opinion. You were sought out for your wit and loved being heard."
         },
         "heavy": {
-          "lived": "Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence.",
-          "ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
+          "lived": "You lost friends over things you said aloud, and groups closed ranks after you spoke your mind. You found your people among the ones who wanted the sharp voice, who laughed where others took offence.",
+          "ahead": "You speak bluntly and strain friendships, because some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point."
         }
       },
       "Mind": {
@@ -174,18 +183,18 @@
           "lived": "Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument."
         },
         "heavy": {
-          "lived": "Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go.",
+          "lived": "You turned a restless mind on everything and argued with most ideas that came from above. You rarely felt settled until one project gave all that argument somewhere to go.",
           "ahead": "You argue with more of what you are told, and every rule you meet reads like a dare. You are calmest on the days you finish something sharp enough to show."
         }
       },
       "Career": {
         "helping": {
-          "lived": "Talent made your name, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that.",
-          "ahead": "Original work brings you recognition, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms."
+          "lived": "You made your name on talent, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that.",
+          "ahead": "You earn recognition for original work, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms."
         },
         "heavy": {
-          "lived": "Clashes with the people in charge ran through your work, because you said aloud what others kept quiet. You lost favour with every blunt word and found the next post on the strength of your skill.",
-          "ahead": "Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice carries you through."
+          "lived": "You clashed with the people in charge at work, and every blunt word cost you favour. You found each next post on the strength of your skill rather than on anyone's goodwill.",
+          "ahead": "You run up against authority, and a frank remark costs you more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand."
         }
       }
     }
@@ -324,6 +333,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DE-015 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The same slip as DE-014, on a heavy decade the reader is already living."
+    },
+    {
+      "field": "decade_lines.Career.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Social.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Social.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Mind.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

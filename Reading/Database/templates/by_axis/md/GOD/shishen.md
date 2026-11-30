@@ -33,17 +33,17 @@
 | `family_element.notAlone` | not talent alone, but everything you shape and send outward |
 | `ruling_domains` | Health · Family · Career |
 | `decade_lines.Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt. |
-| `decade_lines.Health.helping.lived` | Your appetite and sleep were good, and ordinary pleasures kept you well. Eating well and moving without strain, you felt at home in your own body. |
-| `decade_lines.Health.heavy.lived` | Rich food, late nights and easy evenings piled up, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks. |
-| `decade_lines.Health.heavy.ahead` | Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep. |
-| `decade_lines.Family.helping.lived` | Home was warm, full of meals and unhurried evenings with the people you lived with. You were the comfort everyone at home gathered around. |
-| `decade_lines.Family.helping.ahead` | Your household softens around shared meals and slow weekends. You make the home a place of comfort where relatives drop by because it feels good to be there. |
+| `decade_lines.Health.helping.lived` | You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body. |
+| `decade_lines.Health.heavy.lived` | You gave in to rich food, late nights and easy evenings, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks. |
+| `decade_lines.Health.heavy.ahead` | You lose energy to good food and long evenings, and you take the easy option on more days than you mean to. You get back on track with a simple routine you actually enjoy, the only kind you ever keep. |
+| `decade_lines.Family.helping.lived` | You filled a warm home with meals and unhurried evenings among the people you lived with. You were the comfort everyone in the house gathered around. |
+| `decade_lines.Family.helping.ahead` | At home you settle into shared meals and slow weekends. You make the house a comfortable place, and relatives drop by because it feels good to be there. |
 | `decade_lines.Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. You got your own ease back once others began to cook for you in turn. |
-| `decade_lines.Family.heavy.ahead` | Indulgence runs the household, with treats, late meals and little order. You get through on the warmth itself, tiring less once the family learns to fend for itself. |
-| `decade_lines.Career.helping.lived` | Work came easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made. |
-| `decade_lines.Career.helping.ahead` | A craft you enjoy is what pays, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making. |
-| `decade_lines.Career.heavy.lived` | Comfort dulled your drive, and easy work held you longer than it served you. Well liked and under-stretched, you kept going on a skill you practised for pleasure. |
-| `decade_lines.Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy. |
+| `decade_lines.Family.heavy.ahead` | You run an indulgent household, with treats, late meals and little order. You draw on the warmth itself and tire less once the family learns to fend for itself. |
+| `decade_lines.Career.helping.lived` | You took to work easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made. |
+| `decade_lines.Career.helping.ahead` | You get paid for a craft you enjoy, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making. |
+| `decade_lines.Career.heavy.lived` | You lost your drive to comfort, and easy work held you longer than it served you. Well liked and under-stretched, you kept your hand in with a skill you practised for pleasure. |
+| `decade_lines.Career.heavy.ahead` | You grow less ambitious, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -112,3 +112,13 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Health.heavy.ahead` | Good food and long evenings cost you energy in these years, and the easy option wins more days than you mean it to. You hold steady through a simple routine you enjoy, and you keep to it because it gives you pleasure. |
 | `retired_2026-11-29_reaudit.decade_lines.Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. Your own ease came back once others began to cook for you in turn. |
 | `retired_2026-11-29_reaudit.decade_lines.Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep moving on the worth of what you make and finish the pieces people are waiting to enjoy. |
+| `retired_2026-11-29_au.decade_lines.Family.helping.lived` | Home was warm, full of meals and unhurried evenings with the people you lived with. You were the comfort everyone at home gathered around. |
+| `retired_2026-11-29_au.decade_lines.Family.helping.ahead` | Your household softens around shared meals and slow weekends. You make the home a place of comfort where relatives drop by because it feels good to be there. |
+| `retired_2026-11-29_au.decade_lines.Family.heavy.ahead` | Indulgence runs the household, with treats, late meals and little order. You get through on the warmth itself, tiring less once the family learns to fend for itself. |
+| `retired_2026-11-29_au.decade_lines.Career.helping.lived` | Work came easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made. |
+| `retired_2026-11-29_au.decade_lines.Career.helping.ahead` | A craft you enjoy is what pays, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making. |
+| `retired_2026-11-29_au.decade_lines.Career.heavy.lived` | Comfort dulled your drive, and easy work held you longer than it served you. Well liked and under-stretched, you kept going on a skill you practised for pleasure. |
+| `retired_2026-11-29_au.decade_lines.Career.heavy.ahead` | Ambition softens, and the easy option keeps getting its way in your work. You keep your footing through the worth of what you make and finish the pieces people are waiting to enjoy. |
+| `retired_2026-11-29_au.decade_lines.Health.helping.lived` | Your appetite and sleep were good, and ordinary pleasures kept you well. Eating well and moving without strain, you felt at home in your own body. |
+| `retired_2026-11-29_au.decade_lines.Health.heavy.lived` | Rich food, late nights and easy evenings piled up, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks. |
+| `retired_2026-11-29_au.decade_lines.Health.heavy.ahead` | Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep. |

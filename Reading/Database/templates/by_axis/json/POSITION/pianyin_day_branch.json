@@ -20,22 +20,22 @@
       "Mind"
     ],
     "defline": "The Alchemist lives inside your Day Gate, the seat of your partner. Your closest life keeps a quiet corner of its own.",
-    "reading": "You want someone near and a door you can shut, and you work out what you feel on your own before you say it. Because your thinking runs in private, you bring a partner conclusions more than first reactions, and anyone who reads your quiet as coldness wears you down. You have learned to explain early that the silence is about the problem in front of you. From your mid-thirties you share your home with someone who values how you think.",
+    "reading": "You want someone close and hours that belong to you alone, and at home you need both. Because your thinking runs in private, you go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. From your mid-thirties you settle into a rhythm of company and solitude at home, and you feel most at ease beside someone who leaves your silences alone.",
     "teaser": "You do best with a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door.",
     "domain_readings": {
-      "Love": "You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times.",
+      "Love": "You fall for a mind before a face, and love grows for you through long talks on subjects most people skip. A partner who follows your thinking wins you more surely than one who flatters you.",
       "Mind": "Even with someone you love, you think things through alone and speak once you have reached a conclusion. You bring a partner the finished thought rather than the first reaction, so a question asked over dinner gets its full answer from you a week later."
     },
     "life_chapter": null,
     "relations": "The partner who suits you treats your solitude as something you share, and guards it. A partner like that explains you to puzzled relatives week after week, and you count that translating as an act of devotion.",
-    "turn_catalyst": "When your private side runs low, you put off closeness and let the shared door stick. This week, leave your study at a set hour with something to show.",
+    "turn_catalyst": "When your private side runs low, you give every hour at home to others and lose the quiet you think in. Keep one hour a day for yourself.",
     "turn_friction": "Once privacy takes over, you shut yourself away and the people at home live beside you, not with you. Come out first this week with one thing to share.",
     "shadow_line": "When you let your moods take over, you set the weather for the whole house and everyone else has to live under it.",
-    "health_line": "You recharge alone and run down in crowds, even crowds you love. Put your time alone on the shared calendar, because it keeps your time together warm.",
+    "health_line": "You recharge alone and run down in crowds, even crowds you love. A quiet evening on your own restores you faster than any night out.",
     "domain_climb": {
       "Love": {
         "headline": "You love best with time alone built in.",
-        "recognition": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
+        "recognition": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. You keep loving someone who waits for you to come back.",
         "lived": "So far in love you have kept time alone with your thoughts, and you have felt closest to anyone who let it be. You have learned to say that your silence is thinking and not distance.",
         "ahead": "From your mid-thirties you build a love that counts your private hours as part of it, not a gap in it. You grow closer in these years by bringing back what you worked out alone, the odd idea or the half-solved puzzle, and letting a partner in on it.",
         "lived_past": "From your mid-thirties to your late forties you kept time alone with your thoughts, and you felt closest to anyone who let it be. From those years you learned to say that your silence was thinking and not distance."
@@ -93,7 +93,12 @@
         "relations": "Your partner guards your solitude as something the two of you share, because it is. They explain you to bewildered relatives week after week, and that translating is an act of devotion. Thank your partner for it in specific words.",
         "turn_friction": "Once privacy wins out, you and your partner stay shut in separate studies, living side by side but apart. Open your own door first, because they are waiting.",
         "shadow_line": "When you let your moods take over, you set the weather for the whole marriage and your partner has to live under it.",
-        "domain_readings.Mind": "Even with the person you love, you think things through alone and speak only once you have reached a conclusion. Your partner needs to learn that your silences mean you are working, not pulling away, so explain the difference early. For you, closeness is a practice with its own rhythm, and you both learn that rhythm over time."
+        "domain_readings.Mind": "Even with the person you love, you think things through alone and speak only once you have reached a conclusion. Your partner needs to learn that your silences mean you are working, not pulling away, so explain the difference early. For you, closeness is a practice with its own rhythm, and you both learn that rhythm over time.",
+        "domain_climb.Love.recognition": "You want someone close, and you also want hours each week that belong only to you. Because you work your feelings out in private, you go quiet before a serious talk, and a partner who presses gets less of you. Your love lasts with someone who waits for you to come back.",
+        "reading": "You want someone near and a door you can shut, and you work out what you feel on your own before you say it. Because your thinking runs in private, you bring a partner conclusions more than first reactions, and anyone who reads your quiet as coldness wears you down. You have learned to explain early that the silence is about the problem in front of you. From your mid-thirties you share your home with someone who values how you think.",
+        "turn_catalyst": "When your private side runs low, you put off closeness and let the shared door stick. This week, leave your study at a set hour with something to show.",
+        "health_line": "You recharge alone and run down in crowds, even crowds you love. Put your time alone on the shared calendar, because it keeps your time together warm.",
+        "domain_readings.Love": "You need a partner who gives you closeness with breathing space built in, like two studies with a shared door. Someone who treats your time alone as a problem will wear you out, and someone who protects it will keep you. Choose the one who protects it, and open your door to them at set times."
       }
     }
   },
@@ -315,6 +320,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Love.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

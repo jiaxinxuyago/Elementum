@@ -24,14 +24,14 @@
     "teaser": "You put your later years in order, seeing to your duties and keeping your name in good repair. You earn the trust of the people after you.",
     "domain_readings": {
       "Family": "As you age you give your family order, and every duty you take on gets done. Reliability is what the younger ones learn from you without being told. The order you keep protects them, and the stories you tell are what make them feel like family, which is the part that comes to you less easily.",
-      "Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a carpenter finishes wood, patiently, until it glows."
+      "Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. You work on your character the way a carpenter finishes wood, patiently and coat by coat, until it glows."
     },
     "life_chapter": null,
-    "relations": "In your Late Chapter your family organises itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
+    "relations": "In your Late Chapter the people after you, in the family or among those you train, organise themselves around your word. They lean on your reliability far more than you lean on theirs. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
     "turn_catalyst": "You mean to put your affairs in order and keep putting it off, with papers still unfiled. File them this season, since order is how you show love.",
-    "turn_friction": "When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside.",
+    "turn_friction": "When the need to finish takes over, you keep polishing affairs that are already in order. Call the ledger closed and go outside.",
     "shadow_line": "If good repair becomes your whole later life, you keep it maintained and correct and leave it unlived.",
-    "health_line": "You sleep better in your Late Chapter as each duty gets settled, because you rest once things are done. Settle your affairs and your body settles with them.",
+    "health_line": "In your Late Chapter you sleep better each time a duty comes off your list, because your body rests once things are done.",
     "domain_climb": {
       "Family": {
         "headline": "Your family trusts your word completely.",
@@ -42,7 +42,7 @@
       "Growth": {
         "headline": "You grow later by refining what you value.",
         "recognition": "You grow by doing familiar things better, holding the same values to a higher standard. Because consistency matters to you, you would rather do a thing properly than try something new, and the change in you shows up as patience. You redo a job nobody else noticed was wrong, for no reason but the standard you hold yourself to.",
-        "lived": "In your Late Chapter your growth has come through commitments you kept, a practice deepened or a standard raised year by year. Your standing has grown with it, and people have started bringing you the work that has to be done right.",
+        "lived": "In your Late Chapter you have grown through commitments you kept, a practice deepened or a standard raised year by year. You have gained standing with it, to the point where people bring you the work that has to be done right.",
         "ahead": "Through your Late Chapter you keep improving at what you know well, adding polish more than novelty with each year. You grow wiser through repetition and order, and the people after you hold you up as the example of doing things properly."
       }
     },
@@ -97,7 +97,12 @@
         "teaser": "You put your later years in order, settling affairs and duties and keeping your name in good repair. You want a legacy of trust, which is rarer than being missed.",
         "reading": "You want your affairs settled and your debts paid, and an unanswered letter stays on your mind until it is done. Because keeping your word is how you feel at peace, you finish what you owe before you allow yourself to rest. The ones who come after you, children or younger relatives or someone you train, trust that your arrangements will hold. Your growth in later life comes from the few things you value, done a little better each year.",
         "turn_catalyst": "You mean to settle your affairs and keep putting it off, with the papers still unfiled. Do the estate work this season, because that is how you show love.",
-        "domain_readings.Family": "You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family."
+        "domain_readings.Family": "You give your family order in later life, with affairs settled and duties done, and your household trusts your word because you kept it every time. You are leaving reliability itself as your legacy. Add stories to the estate, because the paperwork protects your family and the telling is what makes them family.",
+        "domain_climb.Growth.lived": "In your Late Chapter your growth has come through commitments you kept, a practice deepened or a standard raised year by year. Your standing has grown with it, and people have started bringing you the work that has to be done right.",
+        "relations": "In your Late Chapter your family organises itself around your word and feels secure in arrangements that hold steady. They lean on your reliability, so lean on theirs now and then. While trust runs only one way you are doing a duty, and once it runs both ways you have a home.",
+        "turn_friction": "When the need to finish takes over, you keep polishing your affairs as if perfection were your final deadline. Call the ledger closed and go outside.",
+        "health_line": "You sleep better in your Late Chapter as each duty gets settled, because you rest once things are done. Settle your affairs and your body settles with them.",
+        "domain_readings.Growth": "You grow in later life by refining rather than reinventing, holding the same values to a higher polish and using your wisdom as a check on quality. You perfect what you already have. Finish your character the way a carpenter finishes wood, patiently, until it glows."
       }
     }
   },
@@ -313,6 +318,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

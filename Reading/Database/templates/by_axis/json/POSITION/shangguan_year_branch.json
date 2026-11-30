@@ -23,15 +23,15 @@
     "reading": "You asked why before most children do, and the habit of doubting first has stayed with you. Because you learned early to trust your own judgement over what you were told, you have grown fastest in places that let you test things for yourself. Some in your family took your honesty for defiance, and you are closest now to the relatives who heard you out.",
     "teaser": "You carry an early refusal, because as a child you knew a house rule did not fit you. Your edge becomes brilliance once you stop needing an audience.",
     "domain_readings": {
-      "Family": "You knew young that some rule at home did not fit you, and that old refusal under your story is an honest one. As an adult you get on best with family wherever honesty is allowed. Keep telling the truth kindly, and the relatives who can hear it become your real family.",
-      "Growth": "You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material such as systems, drafts and broken things, and it turns from rebellion into engineering."
+      "Family": "As an adult you get on best with family wherever honesty is allowed, and a home that asks you to keep quiet feels cold to you. At family gatherings you are the one who says what others leave unsaid, and you would rather be thought difficult than pretend.",
+      "Growth": "You grow by upgrading what you are handed, which makes you allergic to received wisdom and brilliant at revision. When your doubt has real material such as systems, drafts and broken things, it turns from rebellion into engineering."
     },
     "life_chapter": null,
-    "relations": "You outgrew the family you grew up with, and you love them fiercely and argue with them honestly, at times in the same sentence. What keeps you close is truth with warmth, so give them both at once. Truth alone was your childhood, and warmth alone would be a surrender.",
+    "relations": "You love the family you grew up in fiercely, and you argue with them honestly in the same breath. What keeps you close to them is truth and warmth given together. You spent your childhood telling the truth, and now you add the warmth.",
     "turn_catalyst": "When you swallow your objections, they rust into a dissatisfaction you do not act on. Fix one thing you complain about this month, because your drive wants work.",
     "turn_friction": "When every exchange feels like the old house rule, you treat bosses as parents and hear feedback as control. Sort the past from the present before you reply.",
     "shadow_line": "If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse.",
-    "health_line": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over.",
+    "health_line": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. You loosen up on the days you stop at set times to breathe slowly.",
     "domain_climb": {
       "Family": {
         "headline": "Your family gets your honesty along with your love.",
@@ -76,7 +76,11 @@
         "health_line": "You stay on guard from old friction, tensing your jaw and shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Virtuoso lives inside your Year Gate: underneath your childhood ran a quiet disagreement with the way things were done at home."
+        "defline": "The Virtuoso lives inside your Year Gate: underneath your childhood ran a quiet disagreement with the way things were done at home.",
+        "relations": "You outgrew the family you grew up with, and you love them fiercely and argue with them honestly, at times in the same sentence. What keeps you close is truth with warmth, so give them both at once. Truth alone was your childhood, and warmth alone would be a surrender.",
+        "health_line": "You stay on guard from old friction, holding tension in your shoulders and breathing shallow. Unclench at set times each day and tell your body the war is over.",
+        "domain_readings.Family": "You knew young that some rule at home did not fit you, and that old refusal under your story is an honest one. As an adult you get on best with family wherever honesty is allowed. Keep telling the truth kindly, and the relatives who can hear it become your real family.",
+        "domain_readings.Growth": "You grow by improving what you are handed, doubting it first, testing it second and upgrading it third. That makes you allergic to received wisdom and brilliant at revision. Give your doubt real material such as systems, drafts and broken things, and it turns from rebellion into engineering."
       }
     }
   },
@@ -231,6 +235,30 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

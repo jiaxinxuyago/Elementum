@@ -20,18 +20,18 @@
       "Growth"
     ],
     "defline": "The Twin lives inside your Year Gate. Underneath your early years you learned to rely on yourself.",
-    "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Because you were trusted young, you came to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes it hard for you to let people in, at home or anywhere, and you accept help only after you have tried it alone.",
-    "teaser": "Some part of you grew up fast and private, learning to need very little. That toughness holds, though letting people in will always take deliberate effort.",
+    "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Because you were trusted young, you came to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes you slow to accept help, at home or anywhere, and you take it only after you have tried alone.",
+    "teaser": "Some part of you grew up fast and private, learning to need very little. That toughness still holds, and you let people in only when you decide to.",
     "domain_readings": {
-      "Family": "You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, so let it show before an occasion forces it out.",
-      "Growth": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. Choose your teachers on purpose, because you grow fastest once you let someone work alongside you."
+      "Family": "You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, and it shows most when an occasion draws it out.",
+      "Growth": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. You grow fastest once you pick a teacher yourself and let them work alongside you."
     },
     "life_chapter": null,
-    "relations": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
+    "relations": "You grew up level with the other children of your first home, and you were loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. The support between you still runs both ways.",
     "turn_catalyst": "Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you.",
     "turn_friction": "You grow so sturdy that needing no one turns into knowing no one deeply. Start by letting the person you have known longest back in.",
     "shadow_line": "When self-reliance runs too deep, you refuse to be replanted and turn down growth because it would mean asking for help.",
-    "health_line": "You are quietly durable and carry more strain than you should before your body signals. Build a habit of early rest, because your body will not insist on it.",
+    "health_line": "You are quietly durable, and you carry a lot before your body asks you to stop. Early rest, taken on your own terms, keeps you at your best.",
     "domain_climb": {
       "Family": {
         "headline": "You meet your family as an equal.",
@@ -78,7 +78,13 @@
         "relations": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honoring it keeps you whole. Reach back to them now and then, because the support runs both ways."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Twin lives inside your Year Gate: underneath your early years you learned to rely on yourself."
+        "defline": "The Twin lives inside your Year Gate: underneath your early years you learned to rely on yourself.",
+        "teaser": "Some part of you grew up fast and private, learning to need very little. That toughness holds, though letting people in will always take deliberate effort.",
+        "reading": "Your first home expected you to manage, and you were trusted with your own problems before most children are. Because you were trusted young, you came to trust yourself before anyone else, and you worked out much of what you know without asking. The habit makes it hard for you to let people in, at home or anywhere, and you accept help only after you have tried it alone.",
+        "relations": "You grew up level with your brothers and sisters and the rest of your first household, loyal to each other without ceremony. Whoever stood beside you in your Early Chapter keeps a claim on you, and honouring it keeps you whole. Reach back to them now and then, because the support runs both ways.",
+        "health_line": "You are quietly durable and carry more strain than you should before your body signals. Build a habit of early rest, because your body will not insist on it.",
+        "domain_readings.Family": "You grew up in a house of quiet capability, where small children were treated as able people, and you rose to it. As an adult you hold your family the same way, present, level and unfussy. Your tenderness is real underneath, so let it show before an occasion forces it out.",
+        "domain_readings.Growth": "You grow outward from self-trust, and every skill you own began with deciding you could learn it. That makes you nearly impossible to teach by force and endlessly teachable by choice. Choose your teachers on purpose, because you grow fastest once you let someone work alongside you."
       }
     }
   },
@@ -233,6 +239,42 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

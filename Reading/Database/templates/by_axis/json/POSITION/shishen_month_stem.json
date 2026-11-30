@@ -20,30 +20,30 @@
       "Social"
     ],
     "defline": "The Artisan stands at your Month Gate, in plain view. At work and among friends you are known as the easy, gifted maker.",
-    "reading": "Much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Because enjoyment is what drives you, the jobs you like go well for you and the ones you only endure stall. Colleagues and friends find you easy company, and that ease has brought you more openings than ambition has. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
-    "teaser": "The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best.",
+    "reading": "In your Rising Chapter much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Because enjoyment is what drives you, a job you only endure stalls in your hands. Friends and colleagues find you easy company, and most of your openings come through them rather than through pushing. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
+    "teaser": "You follow your appetite more than your ambition, and you earn the most from the work you would gladly do for its own sake.",
     "domain_readings": {
-      "Career": "Your career grows on appetite, so the jobs you love visibly outshine the ones you push yourself through, and people can tell which is which. Build your living around what you would half-do for free. Enjoyment is how you get things done, and it does not carry over into joyless work.",
-      "Social": "Colleagues relax around you, and that ease is a real career asset. Tension leaves a meeting when you walk in, and deals close over meals you suggested. Use that gift on purpose, because as the one who hosts at work you quietly end up holding the address book."
+      "Career": "At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You do well where you make something whole, a design, a lesson or an event people enjoy.",
+      "Social": "Tension leaves a meeting when you walk in, and that ease is a real asset in your working life. Plans get made over the lunches you suggested. As the one who brings people together, you quietly end up with everyone’s number."
     },
     "life_chapter": null,
-    "relations": "Your colleagues and creative peers gather around you, collaborators drawn by your ease and students drawn by your generosity. If your parents read your easy flow as a lack of ambition in these years, show them the finished work now and then and let it answer for you.",
-    "turn_catalyst": "When you ration your enjoyment, your flow narrows and your output follows it down. Feed your appetite first and your career eats second, as it has from the start.",
-    "turn_friction": "When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea.",
+    "relations": "Colleagues and creative peers gather around you, collaborators drawn by your ease and classmates drawn by your generosity. If your parents read your easy pace as a lack of ambition, you answer them with finished work rather than argument.",
+    "turn_catalyst": "When you ration your enjoyment, your flow narrows and your output follows it down. Put one thing you love back into each week and your work recovers.",
+    "turn_friction": "When work comes too easily, you drift between pleasant projects and finish few. Pick one project this month and see it through to the end.",
     "shadow_line": "If pleasantness becomes your whole method, you stop making progress and end up loved in every meeting but absent from every decision.",
-    "health_line": "You work at the pace of your appetite, so output and hunger rise and fall together. Protect your meals and breaks, because your work runs on them.",
+    "health_line": "You work at the pace of your appetite, so your output and your hunger rise and fall together. When you skip meals and breaks, your work dips the same day.",
     "domain_climb": {
       "Career": {
         "headline": "You earn most from the work you enjoy.",
-        "recognition": "Your best work comes when you like it, and everyone around you can tell the difference within a week. Since pleasure is what keeps you going, a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between.",
-        "lived": "Since your late teens the older people around you, a parent or a first boss, have taken your ease for a lack of drive. You have answered with finished work each time, and a craft of your own has grown out of the jobs you enjoyed.",
-        "lived_past": "From sixteen to your mid-thirties the older people around you, a parent or a first boss, took your ease for a lack of drive. You answered with finished work each time, and a craft of your own grew out of the jobs you enjoyed."
+        "recognition": "Your best work comes when you like it, and everyone around you sees the difference within a week. Since pleasure is what keeps you going, a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between.",
+        "lived": "From your late teens on, a parent or a first boss has mistaken your ease for a lack of drive. You have answered each doubt with something finished, and a craft of your own has grown out of the jobs you enjoyed.",
+        "lived_past": "From sixteen to your mid-thirties a parent or a first boss mistook your ease for a lack of drive. You answered each doubt with something finished, and a craft of your own grew out of the jobs you enjoyed."
       },
       "Social": {
         "headline": "Your easy manner wins you friends at work.",
         "recognition": "You put people at ease without trying, and a tense meeting turns friendly once you join it. Because food and good company are how you connect, you are the one who suggests lunch and turns up with something good on a long day. You know more people than you realise and rarely ask any of them for a favour.",
-        "lived": "Your closest friends at work since your late teens have come out of shared breaks and long evenings, the colleagues you ate with. Your jobs have come through those friends, each one offered over a meal before you started looking.",
-        "lived_past": "Through your Rising Chapter your closest friends at work came out of shared breaks and long evenings, the colleagues you ate with. Your jobs came through those friends, each one offered over a meal before you had started looking."
+        "lived": "Since your late teens your closest friends at work have grown out of shared breaks and long evenings, the colleagues you ate with. You have kept many of them after the job ended and still see them over a meal more than anywhere else.",
+        "lived_past": "Through your Rising Chapter your closest friends at work came out of shared breaks and long evenings, the colleagues you ate with. You kept many of them after the job ended and saw them over a meal more than anywhere else."
       }
     },
     "__ore": {
@@ -73,7 +73,20 @@
         "life_chapter": "Your rising chapter flows rather than climbs: the prime decades reward your ease with steady output and pleasant company, and the only tax is drift. Pick one craft to deepen deliberately through your thirties. Ease plus chosen depth is the whole formula for your era."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Artisan stands at your Month Gate, in plain view: at work and among friends you are known as the easy, gifted maker."
+        "defline": "The Artisan stands at your Month Gate, in plain view: at work and among friends you are known as the easy, gifted maker.",
+        "domain_climb.Career.lived": "Since your late teens the older people around you, a parent or a first boss, have taken your ease for a lack of drive. You have answered with finished work each time, and a craft of your own has grown out of the jobs you enjoyed.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties the older people around you, a parent or a first boss, took your ease for a lack of drive. You answered with finished work each time, and a craft of your own grew out of the jobs you enjoyed.",
+        "domain_climb.Social.lived": "Your closest friends at work since your late teens have come out of shared breaks and long evenings, the colleagues you ate with. Your jobs have come through those friends, each one offered over a meal before you started looking.",
+        "domain_climb.Social.lived_past": "Through your Rising Chapter your closest friends at work came out of shared breaks and long evenings, the colleagues you ate with. Your jobs came through those friends, each one offered over a meal before you had started looking.",
+        "domain_climb.Career.recognition": "Your best work comes when you like it, and everyone around you can tell the difference within a week. Since pleasure is what keeps you going, a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between.",
+        "teaser": "The working world knows you for the ease of what you make. Your career grows by appetite rather than ambition, and the work you enjoy pays best.",
+        "reading": "Much of what you produce looks effortless to the people around you, and most of it is simply work you enjoy. Because enjoyment is what drives you, the jobs you like go well for you and the ones you only endure stall. Colleagues and friends find you easy company, and that ease has brought you more openings than ambition has. You coast through a smooth year without noticing, and you feel the cost only when it ends.",
+        "relations": "Your colleagues and creative peers gather around you, collaborators drawn by your ease and students drawn by your generosity. If your parents read your easy flow as a lack of ambition in these years, show them the finished work now and then and let it answer for you.",
+        "turn_catalyst": "When you ration your enjoyment, your flow narrows and your output follows it down. Feed your appetite first and your career eats second, as it has from the start.",
+        "turn_friction": "When work comes too easily, you drift between pleasant projects and finish few. Pick one current and ride it all the way to the sea.",
+        "health_line": "You work at the pace of your appetite, so output and hunger rise and fall together. Protect your meals and breaks, because your work runs on them.",
+        "domain_readings.Career": "Your career grows on appetite, so the jobs you love visibly outshine the ones you push yourself through, and people can tell which is which. Build your living around what you would half-do for free. Enjoyment is how you get things done, and it does not carry over into joyless work.",
+        "domain_readings.Social": "Colleagues relax around you, and that ease is a real career asset. Tension leaves a meeting when you walk in, and deals close over meals you suggested. Use that gift on purpose, because as the one who hosts at work you quietly end up holding the address book."
       }
     }
   },
@@ -223,6 +236,84 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-cleanup.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-cleanup.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

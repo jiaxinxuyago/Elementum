@@ -42,13 +42,15 @@ if not ok: sys.exit('not landed: a gate failed (run it without --only to see eve
 curl = lambda t: re.sub(r"(s)'(\s|[.,!?]|$)", r'\1’\2', re.sub(r"(\w)'(\w)", r'\1’\2', t))
 files = {}; js = open(JS, encoding='utf8').read(); n = jsn = new = same = 0
 def load(f): return files.setdefault(f, json.load(open(ST + f, encoding='utf8')))
-RULING = 'owner AU-1 to AU-16 A (2026-11-29, the re-audit\'s rulings; the MINOR findings ride with each family)'
+RULING = 'owner AU-1 to AU-16 A (2026-11-29, the re-audit\'s rulings; the MINOR findings ride with each family); owner 2026-11-30 "All sixteen now"'
 for key, text in OUT.items():
     w, l = WL[key]
-    m = re.match(r'^(POSITION|GOD) (\w+) · ([\w.]+)$', key)
-    if m: f = f'{m.group(1)}/{m.group(2)}.json'; path = m.group(3)
+    m = re.match(r'^(POSITION|GOD|TG_PATTERN) (\w+) · ([\w.]+)$', key)
+    if key in load('TEMPLATED/tpl_depth.json')['candidates']['units'] or key.startswith('STRUCTURE ') or key.startswith('TEMPLATED tpl_depth · '):
+        f = 'TEMPLATED/tpl_depth.json'; path = 'units.' + key  # the season needs, the structures and the bonds live here, keyed in full
+    elif m: f = f'{m.group(1)}/{m.group(2)}.json'; path = m.group(3)
     elif key.startswith('TEMPLATED tpl_domains · '): f = 'TEMPLATED/tpl_domains.json'; path = key.split(' · ', 1)[1]
-    else: f = 'TEMPLATED/tpl_depth.json'; path = 'units.' + key
+    else: sys.exit(f'{key}: no station file for this key')
     st = load(f); c = st['candidates']
     if path.startswith('units.'): holder, last = c['units'], path[6:]
     else:
@@ -56,12 +58,12 @@ for key, text in OUT.items():
         for k in ks[:-1]: holder = holder[k]
         last = ks[-1]
     old = holder.get(last)
+    seat_field = f.startswith('POSITION/') and not path.startswith('domain_climb')
+    if seat_field: text = curl(text)
+    if text == old: same += 1; continue  # already landed (the AU-3/AU-4 units, 8e1355a) or written back unchanged
     if l.get('new_key'):
         if old is not None and old != l.get('now'): sys.exit(f'{key}: a new key already holds text')
     elif old != l['now']: sys.exit(f'{key}: the station changed since the worklist was cut')
-    seat_field = f.startswith('POSITION/') and not path.startswith('domain_climb')
-    if seat_field: text = curl(text)
-    if text == old: same += 1; continue
     holder[last] = text
     if old is not None: c.setdefault('__ore', {}).setdefault(ORE, {})[path] = old
     else: new += 1

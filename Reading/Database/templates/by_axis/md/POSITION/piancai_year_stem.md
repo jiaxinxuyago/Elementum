@@ -24,22 +24,22 @@
 | `slot_kind` | stem |
 | `domains` | Wealth · Family |
 | `defline` | The Horizon stands at your Year Gate, in plain view. Your first home spent openly on people and on chances. |
-| `reading` | You grew up in a family that spent on guests, gifts and new plans, and everyone who visited could see it. Because money moved freely in the house you grew up in, you learned to spot a chance quickly and to hold cash loosely. That ease with risk has served you well, and you still give faster than you keep. |
-| `teaser` | As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still. |
-| `domain_readings.Wealth` | You learned early that money moves, in a household that spent on people and chances and found its money through open doors rather than vaults. You picked up their eye for openings and their loose grip on cash. Keep one account fixed and out of charm’s reach, and leave the rest in play where it belongs. |
-| `domain_readings.Family` | You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honour that generosity by adding the one thing they skipped, a floor of savings beneath it. |
+| `reading` | Because money moved freely in the house you grew up in, you learned early to spot a chance quickly and to hold your cash loosely. As a child you met a steady stream of guests and relatives, and you saw how one contact led to the next. That ease with risk has served you well, and you still give faster than you keep. |
+| `teaser` | You find your money on the move and through strangers, and rarely by sitting still. |
+| `domain_readings.Wealth` | Your money comes through open doors rather than vaults, much as your family’s money did when you were young. You do best with one account kept fixed and out of charm’s reach, and the rest left in play where it belongs. |
+| `domain_readings.Family` | You grew up in a household that gave without counting, and its free giving taught you what range is worth and what it costs. You still say yes to family before you check what you have to spare. |
 | `life_chapter` | *(unauthored)* |
-| `relations` | You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately. |
+| `relations` | You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan, and you provide the way they meant to, on purpose. |
 | `turn_catalyst` | When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move. |
 | `turn_friction` | When you keep money, favours and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
 | `shadow_line` | When your generosity turns into a show, being seen to give becomes the reason you give. |
-| `health_line` | You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order. |
+| `health_line` | You feel lively in motion, and your energy pools when you sit still for long. You stay in good running order with daily walks and a trip each season. |
 | `domain_climb.Wealth.headline` | For you, money is for moving toward the next opening. |
 | `domain_climb.Wealth.recognition` | You spend on people and plans easily, and a good opening excites you more than money sitting still. Because the best things in your childhood arrived unplanned, you take bets that frighten more careful people. You find it hardest to keep a nest egg apart from your generosity, and a windfall rarely stays long enough to start one. |
 | `domain_climb.Wealth.lived` | Growing up you saw money come into your first home through side doors and leave again on visitors and new plans. By your teens you had a quick eye for a chance, and saving was something you had to teach yourself. |
 | `domain_climb.Family.headline` | Generosity runs in your family, price and all. |
 | `domain_climb.Family.recognition` | You give freely in your family, the treat paid for and the loan made without terms. Because giving is how you feel close to people, you find it hard to refuse anyone near you. You widen the circle you give to past what you can afford, resenting it only later. |
-| `domain_climb.Family.lived` | An older relative in your first home kept an open door and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household. |
+| `domain_climb.Family.lived` | An older relative kept an open door at home and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -74,3 +74,10 @@
 | `retired_2026-11-29_reaudit.turn_friction` | When you keep money, favors and attention moving, you let none of it settle. Anchor one asset this year and let it bore you. |
 | `retired_2026-11-29_reaudit.domain_readings.Family` | You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honor that generosity by adding the one thing they skipped, a floor of savings beneath it. |
 | `retired_2026-11-29_au.defline` | The Horizon stands at your Year Gate, in plain view: your first home spent openly on people and on chances. |
+| `retired_2026-11-29_au.domain_climb.Family.lived` | An older relative in your first home kept an open door and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household. |
+| `retired_2026-11-29_au.teaser` | As a child you watched your family spend openly on friends and long shots. You find your money on the move and through strangers, and rarely by sitting still. |
+| `retired_2026-11-29_au.reading` | You grew up in a family that spent on guests, gifts and new plans, and everyone who visited could see it. Because money moved freely in the house you grew up in, you learned to spot a chance quickly and to hold cash loosely. That ease with risk has served you well, and you still give faster than you keep. |
+| `retired_2026-11-29_au.relations` | You learned what open hands do from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan. Provide the way they meant to, and do it deliberately. |
+| `retired_2026-11-29_au.health_line` | You feel lively in motion, and your energy pools when you sit still for long. Move every day and travel each season to keep yourself in good running order. |
+| `retired_2026-11-29_au.domain_readings.Wealth` | You learned early that money moves, in a household that spent on people and chances and found its money through open doors rather than vaults. You picked up their eye for openings and their loose grip on cash. Keep one account fixed and out of charm’s reach, and leave the rest in play where it belongs. |
+| `retired_2026-11-29_au.domain_readings.Family` | You grew up with a generous gambler in the family, a father figure or an older relative whose free giving taught you what range is worth and what it costs. Your family’s money kept moving, and yours does too. Honour that generosity by adding the one thing they skipped, a floor of savings beneath it. |

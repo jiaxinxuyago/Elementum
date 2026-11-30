@@ -19,7 +19,7 @@
         "id": "bijian_month_stem",
         "key": "比肩在月干",
         "canonical_name": "The Twin at the Month Gate",
-        "value": "If you measure yourself against your equals too hard, you turn each one into a rival and every meeting into a quiet arm-wrestle."
+        "value": "If equal footing becomes a rule you never bend, you refuse every lead but your own, even from people who know more."
       },
       {
         "id": "bijian_month_branch",
@@ -61,7 +61,7 @@
         "id": "jiecai_month_stem",
         "key": "劫财在月干",
         "canonical_name": "The Rival at the Month Gate",
-        "value": "Your drive to win turns a colleague into a mark once it takes over, and you count your wins in their losses."
+        "value": "Once your drive to win takes over, you treat every colleague as an opponent and count your wins in their losses."
       },
       {
         "id": "jiecai_month_branch",
@@ -79,13 +79,13 @@
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "You turn your support for others into a final contest when it runs too strong, giving to outgive others and to be remembered for the amounts."
+        "value": "When your generosity runs too strong, you turn it into a contest, giving to outgive everyone else and keeping count of the amounts."
       },
       {
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "Your generosity turns into one last contest when you overdo it, and you give as the final way to win."
+        "value": "When you overdo it, you give away the part you swore to keep, and you tell no one how much it cost you."
       },
       {
         "id": "shishen_year_stem",
@@ -97,7 +97,7 @@
         "id": "shishen_year_branch",
         "key": "食神在年支",
         "canonical_name": "The Artisan inside the Year Gate",
-        "value": "You drift when ease runs too strong, using sweetness to dull yourself while the couch quietly wins years from you."
+        "value": "You drift when ease runs too strong, using small comforts to dull yourself until whole seasons pass without a plan."
       },
       {
         "id": "shishen_month_stem",
@@ -127,7 +127,7 @@
         "id": "shishen_hour_branch",
         "key": "食神在时支",
         "canonical_name": "The Artisan inside the Hour Gate",
-        "value": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy and sweet stillness."
+        "value": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy stillness."
       },
       {
         "id": "shangguan_year_stem",
@@ -265,13 +265,13 @@
         "id": "qisha_year_branch",
         "key": "七杀在年支",
         "canonical_name": "The General inside the Year Gate",
-        "value": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis because crisis is what you know."
+        "value": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis, because crisis feels like home."
       },
       {
         "id": "qisha_month_stem",
         "key": "七杀在月干",
         "canonical_name": "The General at the Month Gate",
-        "value": "At your most driven you cannot go off duty, and resting feels to you like deserting your post."
+        "value": "At your most driven you cannot switch off, and resting feels to you like deserting your post."
       },
       {
         "id": "qisha_month_branch",
@@ -307,7 +307,7 @@
         "id": "zhengguan_year_branch",
         "key": "正官在年支",
         "canonical_name": "The Magistrate inside the Year Gate",
-        "value": "When your conscience gets too strict, you become your own warden and police your correctness from inside a cell of your own making."
+        "value": "When your conscience gets too strict, you guard yourself like a warden and punish each small mistake long after everyone else has forgotten it."
       },
       {
         "id": "zhengguan_month_stem",
@@ -379,7 +379,7 @@
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "When you go too deep into your own quiet, you become a well with no bucket, out of reach exactly when someone needs you."
+        "value": "When you go too deep into your own quiet, you become a well with no bucket, and in time people stop coming to draw from it."
       },
       {
         "id": "zhengyin_year_stem",
@@ -397,7 +397,7 @@
         "id": "zhengyin_month_stem",
         "key": "正印在月干",
         "canonical_name": "The Sage at the Month Gate",
-        "value": "When your credibility tips into caretaking, you end up trusted by all and looked after by none."
+        "value": "When your credibility tips into caretaking, everyone trusts you with their troubles and you trust nobody with yours."
       },
       {
         "id": "zhengyin_month_branch",
@@ -415,7 +415,7 @@
         "id": "zhengyin_hour_stem",
         "key": "正印在时干",
         "canonical_name": "The Sage at the Hour Gate",
-        "value": "If you let yourself become the family archive, people come to you for answers and rarely for a hug."
+        "value": "If you let yourself become the family archive, every visit turns into a lesson and the hugs get fewer."
       },
       {
         "id": "zhengyin_hour_branch",

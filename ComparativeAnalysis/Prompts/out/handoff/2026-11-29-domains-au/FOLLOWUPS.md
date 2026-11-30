@@ -1,5 +1,7 @@
 # AU batch · what the writers left for the session (2026-11-29)
 
+**State, 2026-11-30:** all sixteen rulings landed (owner: "All sixteen now, keep the naming"). Done from this list: the gate gaps (both gates), the missed findings, the off-list Domains lines (`w-cleanup.json`, 20 lines), the look-again lines, the bond tenses (present perfect, 30 lived lines). Still open: the section "Code or engine, not text", which no ruling covers yet.
+
 The writers worked only their own worklists. These are the things they found outside them. The session works them once every draft is in, before the full landing. Under the coordinator's interim rule, only the AU-3 and AU-4 units land now.
 
 ## Gate gaps (tools/qa-seat-gate.mjs), from the Twin's seat writer

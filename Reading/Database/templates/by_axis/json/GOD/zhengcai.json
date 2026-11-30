@@ -160,6 +160,13 @@
       "retired_2026-11-29_reaudit": {
         "decade_lines.Family.helping.lived": "You saw to chores, bills and repairs, and the household ran smoothly because of it. Your steadiness became something the family counted on.",
         "decade_lines.Wealth.heavy.lived": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security careful habit built, though your pleasure shrank as your savings grew."
+      },
+      "retired_2026-11-29_au": {
+        "decade_lines.Wealth.helping.ahead": "You turn steady work into something you own, a home or savings or a share in something lasting. You keep more of what you earn than in any decade before.",
+        "decade_lines.Wealth.heavy.ahead": "Caution about money tightens, and spending on yourself feels wrong even when you can afford it. Each time you check, you find more put by than you thought and relax a little.",
+        "decade_lines.Family.helping.ahead": "Family life settles around the order you keep, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it.",
+        "decade_lines.Career.helping.ahead": "Your work pays properly, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well.",
+        "decade_lines.Career.heavy.ahead": "Routine tightens around your work, and caution keeps you from moves that would pay more. You find a better fit once someone else sees what your reliability is worth."
       }
     },
     "ruling_domains": [
@@ -170,17 +177,17 @@
     "decade_lines": {
       "Wealth": {
         "helping": {
-          "ahead": "You turn steady work into something you own, a home or savings or a share in something lasting. You keep more of what you earn than in any decade before.",
+          "ahead": "You turn steady effort into something you own, a home or savings or a share in something lasting. You keep more of what comes in and watch it add up.",
           "lived": "Careful earning paid off, and you saved steadily from regular work. You built something solid without gambles or shortcuts, trusting your own counting more than any tip."
         },
         "heavy": {
           "lived": "Expenses felt heavy, and you counted money long after there was enough. You came through on the security your careful habits built, though your pleasure shrank as your savings grew.",
-          "ahead": "Caution about money tightens, and spending on yourself feels wrong even when you can afford it. Each time you check, you find more put by than you thought and relax a little."
+          "ahead": "You grow more cautious with money, and spending on yourself feels wrong even when you have enough. Each time you check, you find more put by than you thought and relax a little."
         }
       },
       "Family": {
         "helping": {
-          "ahead": "Family life settles around the order you keep, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it.",
+          "ahead": "You keep family life in good order, with a home that runs well and bills paid on time. You become the steady one relatives rely on and take quiet pride in it.",
           "lived": "You saw to chores, bills and repairs, and the household ran smoothly because of it. You became the steady one the family counted on."
         },
         "heavy": {
@@ -190,12 +197,12 @@
       },
       "Career": {
         "helping": {
-          "ahead": "Your work pays properly, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well.",
+          "ahead": "You earn a proper return on your work, steadily and in proportion to what you put in. You chase the next thing less and build on what you already do well.",
           "lived": "Steady work paid you fairly, and you kept most of what you earned. You became known as the person who delivers on time, and that steadiness carried you into later work."
         },
         "heavy": {
           "lived": "Safety kept you in one place too long, and your workload grew faster than your pay. You carried the extra load reliably and earned a trust that later work paid for.",
-          "ahead": "Routine tightens around your work, and caution keeps you from moves that would pay more. You find a better fit once someone else sees what your reliability is worth."
+          "ahead": "Routine tightens around your work, and caution keeps you from moves that would pay more. You find a better fit when you take your steadiness to a place that values it."
         }
       }
     }
@@ -381,6 +388,36 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DB.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DB-033 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): A missing determiner and number: \"careful habit built\" reads as a noun phrase."
+    },
+    {
+      "field": "decade_lines.Wealth.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Wealth.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Family.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ],
   "__ore": {

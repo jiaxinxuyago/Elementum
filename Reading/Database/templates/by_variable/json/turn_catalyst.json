@@ -31,19 +31,19 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "If you play down your equal footing at home, you keep love at arm’s length to feel safe. Close the distance first this season, on purpose."
+        "value": "When you play down your need to stand level, you let a partner decide for you and resent it later. Make one decision together this week as equals."
       },
       {
         "id": "bijian_hour_stem",
         "key": "比肩在时干",
         "canonical_name": "The Twin at the Hour Gate",
-        "value": "You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed now, because starting pays at any age."
+        "value": "You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed and give it one hour this week."
       },
       {
         "id": "bijian_hour_branch",
         "key": "比肩在时支",
         "canonical_name": "The Twin inside the Hour Gate",
-        "value": "You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late."
+        "value": "When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal."
       },
       {
         "id": "jiecai_year_stem",
@@ -55,7 +55,7 @@
         "id": "jiecai_year_branch",
         "key": "劫财在年支",
         "canonical_name": "The Rival inside the Year Gate",
-        "value": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favour this season, since they owe you plenty."
+        "value": "When your competitive side runs low, you let relatives take the bigger share and say nothing. Ask for your part out loud once this season."
       },
       {
         "id": "jiecai_month_stem",
@@ -79,13 +79,13 @@
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Back one small bold venture this year and stay a player in your Late Chapter."
+        "value": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Put a small stake behind one young person’s plan this year."
       },
       {
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "You go without bold young company in later life when this side of you stays quiet. Back one bold young venture each year, with a fixed sum on it."
+        "value": "When this side of you stays quiet, you go without bold young company. Back one bold plan by someone younger each year, with a set sum on it."
       },
       {
         "id": "shishen_year_stem",
@@ -103,7 +103,7 @@
         "id": "shishen_month_stem",
         "key": "食神在月干",
         "canonical_name": "The Artisan at the Month Gate",
-        "value": "When you ration your enjoyment, your flow narrows and your output follows it down. Feed your appetite first and your career eats second, as it has from the start."
+        "value": "When you ration your enjoyment, your flow narrows and your output follows it down. Put one thing you love back into each week and your work recovers."
       },
       {
         "id": "shishen_month_branch",
@@ -121,7 +121,7 @@
         "id": "shishen_hour_stem",
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
-        "value": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year, because someday is a place setting, not a date."
+        "value": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year and give it to someone you love."
       },
       {
         "id": "shishen_hour_branch",
@@ -217,7 +217,7 @@
         "id": "zhengcai_year_stem",
         "key": "正财在年干",
         "canonical_name": "The Steward at the Year Gate",
-        "value": "When order comes hard to you, you build it the way you build savings, one deposit at a time. Pick one small thing to budget each month as practice."
+        "value": "When careful keeping comes hard to you, you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice."
       },
       {
         "id": "zhengcai_year_branch",
@@ -241,13 +241,13 @@
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "When you show love only through chores and paid bills, the people at home stop hearing it. Say one warm thing out loud this week, without being asked."
+        "value": "When you hold back on looking after money and the house, home feels unsteady and you worry in silence. Sort out one household bill this week."
       },
       {
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "If you hold off on saving for later life, you leave your late-life ledger blank. Start it now with one standing transfer, however small, and build your ending early."
+        "value": "If you hold off on saving for later life, you leave that part of your ledger blank. Open one small savings pot and add to it each payday."
       },
       {
         "id": "zhengcai_hour_branch",
@@ -289,7 +289,7 @@
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer."
+        "value": "When you turn down the hard jobs your authority is ready for, you leave your post empty. Answer the next call for help, since steadying others is your best work."
       },
       {
         "id": "qisha_hour_branch",
@@ -367,19 +367,19 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "When your private side runs low, you put off closeness and let the shared door stick. This week, leave your study at a set hour with something to show."
+        "value": "When your private side runs low, you give every hour at home to others and lose the quiet you think in. Keep one hour a day for yourself."
       },
       {
         "id": "pianyin_hour_stem",
         "key": "偏印在时干",
         "canonical_name": "The Alchemist at the Hour Gate",
-        "value": "Once you shut your study door, you sit on a store of wisdom and lend none of it out. Take on one apprentice or one publication this year."
+        "value": "When this side of you runs low, you answer the easy questions and leave the odd ones to others. Take on one hard problem nobody else wants this year."
       },
       {
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "If you keep your depth sealed like a covered well, you discourage anyone from drawing on it. Invite one person into your thinking this season."
+        "value": "When your depth runs low, you fill your days with errands and stop thinking anything through. Give one question a whole quiet morning this week."
       },
       {
         "id": "zhengyin_year_stem",
@@ -421,7 +421,7 @@
         "id": "zhengyin_hour_branch",
         "key": "正印在时支",
         "canonical_name": "The Sage inside the Hour Gate",
-        "value": "When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money."
+        "value": "When you refuse help, you leave years of goodwill sitting unused. Accept the next three offers outright, because you earned them."
       }
     ]
   }

@@ -26,31 +26,31 @@
     "domain_readings": {
       "Family": "At home you become the one whose opinion settles a question, and the younger members of the family listen closely to how you say it. When you give praise before correction, their measuring turns into love. The standard you pass on is warmest when it includes being kind to themselves.",
       "Social": "In your circles you become the one people trust with the job nobody else will do properly. Your community keeps electing you to things, and you take each unpaid post as seriously as a paid one. Friends come to you for a fair view, and you give it even when it costs you their good mood.",
-      "Career": "Later in your career you move toward governing, sitting on boards and councils and looking after institutions you once only served. You handle endings well, so make your own exit one others learn from. You are building a name people trust, which is rarer than one they miss."
+      "Career": "Later in your working life you move toward governing, with a place on boards and councils and a hand in running institutions you once only served. You handle handovers well, and whoever takes over from you finds the work in order and the reasons written down."
     },
     "life_chapter": null,
     "relations": "The younger people in your life, a child in the family or a junior you bring along, work quietly for your approval. It is the currency they value most from you, and its worth to them only rises with the years.",
     "turn_catalyst": "You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you.",
     "turn_friction": "If your standards run too high, you check even the youngest in the family for correctness. Retire the inspector in you and keep the elder they like to visit.",
     "shadow_line": "When you put being an example first, you forget to embrace the people who look up to you, and they revere you from arm’s length.",
-    "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Add some pleasures that serve no duty, because those keep you well too.",
+    "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Pleasures with no duty attached keep you well too, and you ration them.",
     "domain_climb": {
       "Family": {
         "headline": "Your word holds your family together.",
         "recognition": "You take the formal roles in your family, as the one who gives the toast, signs as witness and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.",
-        "lived": "In your Late Chapter you have carried your family's formal duties, answering for its name and holding it to what it has agreed. You have watched the people after you learn to hold a promise the way you hold yours.",
+        "lived": "In your Late Chapter you have carried the family's public duties, answering for its name and seeing that its agreements are kept. You have watched the people after you learn to keep a promise the way you keep yours.",
         "ahead": "Once your Late Chapter opens, you take on the family's formal jobs one by one, and your word becomes the one that settles family questions. You carry those jobs as a duty more than an honour, giving the people after you a fixed point to measure their own choices by."
       },
       "Social": {
         "headline": "Your reputation keeps rising, decade by decade.",
         "recognition": "You are the person people ask to chair the meeting or hold the keys or settle the dispute. Because you take duty seriously, you say yes to roles others avoid, and your circle trusts you more each year. Even with friends you keep a little formality, finding it hard to let anyone see you off duty.",
-        "lived": "Your name has carried weight in your circle in your Late Chapter, and groups you once simply belonged to have put you in charge. You gained respect that outlasted any title and found yourself consulted on matters well outside your old work.",
+        "lived": "In your Late Chapter you have come to carry weight in your circle, and groups you once simply belonged to have put you in charge. You have earned a respect that goes beyond any title, with your view sought on matters well outside your old work.",
         "ahead": "Once your Late Chapter opens, you take the roles of trust your community offers, the committee to chair or the fund to oversee. You are honoured more in these years than in your busiest working ones, lending your name only to causes you would answer for."
       },
       "Career": {
         "headline": "You rise at work by being reliable.",
         "recognition": "You are drawn to work that keeps an organisation sound, the standards held and the roles clear. Because you respect order and clear rules, you would rather run something lasting well than start something new. You are trusted with decisions others will not make, and with the responsibility that follows them.",
-        "lived": "Your work has shifted toward oversight in your Late Chapter, a senior post or a place on a board or a role answering for the people below you. You were trusted with the running of things you once only served, a responsibility you have carried without a slip.",
+        "lived": "In your Late Chapter your work has shifted toward oversight, a senior post or a place on a board or a role answering for the people below you. You have been handed the running of things you once only served, a charge you have carried with care.",
         "ahead": "Once your Late Chapter opens, you move into roles that govern more than they produce, and your judgement becomes your main asset. You earn a respect in these years that lasts longer than any post you hold."
       }
     },
@@ -118,7 +118,12 @@
         "relations": "Your children and the juniors you bring along set their measure by your standards and keep checking against them. Your approval is the quiet currency they work for, so hand it out freely in later life, because its value to them only rises.",
         "turn_friction": "If your standards run too high, you check even your grandchildren for correctness from two generations away. Retire the inspector in you and keep the grandparent.",
         "domain_readings.Family": "Your children and the younger people you train size themselves up against your standards, quietly and for decades. If you give praise before correction, their measuring turns into love. In later life your family keeps you as its reference point, so be a warm one, and let the standard they inherit include kindness to themselves.",
-        "domain_readings.Social": "You gain standing as you age, with honours that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes."
+        "domain_readings.Social": "You gain standing as you age, with honours that come late, respect that stays after you leave the job and a name people still consult once the title has gone. Your community keeps electing you to things, so serve only what deserves it. The reputation you earn late is the purest kind, so spend it on worthy causes.",
+        "domain_climb.Family.lived": "In your Late Chapter you have carried your family's formal duties, answering for its name and holding it to what it has agreed. You have watched the people after you learn to hold a promise the way you hold yours.",
+        "domain_climb.Social.lived": "Your name has carried weight in your circle in your Late Chapter, and groups you once simply belonged to have put you in charge. You gained respect that outlasted any title and found yourself consulted on matters well outside your old work.",
+        "domain_climb.Career.lived": "Your work has shifted toward oversight in your Late Chapter, a senior post or a place on a board or a role answering for the people below you. You were trusted with the running of things you once only served, a responsibility you have carried without a slip.",
+        "health_line": "You stay dutiful all through later life, keeping your appointments and your posture. Add some pleasures that serve no duty, because those keep you well too.",
+        "domain_readings.Career": "Later in your career you move toward governing, sitting on boards and councils and looking after institutions you once only served. You handle endings well, so make your own exit one others learn from. You are building a name people trust, which is rarer than one they miss."
       }
     }
   },
@@ -425,6 +430,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

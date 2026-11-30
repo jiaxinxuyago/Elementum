@@ -20,15 +20,15 @@
       "Social"
     ],
     "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
-    "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you track who conceded the last argument, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
+    "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you notice at once when a partner starts deciding for you, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
     "teaser": "In love you need an equal, someone with a spine that matches yours. With a partner you work as one of two captains, and you take turns to steer.",
     "domain_readings": {
       "Love": "You want a partner whose will matches yours, because a love built on leaning does not hold you. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest.",
-      "Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You get on with other couples as allies of your household rather than an audience for it. Keep your circle small and let people see your standards. Some people rise to them and others drift away, and both suit you."
+      "Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. When you have a partner, you treat other couples as allies rather than an audience. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you."
     },
     "life_chapter": null,
     "relations": "The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. When you are with someone like that, your close friends come to see you as a pair. You are most at ease with people who expect nothing from you except a straight answer.",
-    "turn_catalyst": "If you play down your equal footing at home, you keep love at arm’s length to feel safe. Close the distance first this season, on purpose.",
+    "turn_catalyst": "When you play down your need to stand level, you let a partner decide for you and resent it later. Make one decision together this week as equals.",
     "turn_friction": "When equal footing turns into a contest, you and a partner argue over every choice. Give way on one of them this week, on purpose.",
     "shadow_line": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection.",
     "health_line": "Your body settles when home is calm and knots with stress when home becomes a contest. Keeping the peace at your table is how you look after your body.",
@@ -45,7 +45,7 @@
         "recognition": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
         "lived": "Your closest friendships so far have been between equals, people who never needed you to rescue them. You have kept every friendship level, with nothing owed in either direction.",
         "ahead": "From your mid-thirties you narrow your circle to a few equals, people who run lives of their own and respect the life you have built. By your forties you see fewer people than ever and trust each of them more.",
-        "lived_past": "From your mid-thirties to your late forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction."
+        "lived_past": "In your late thirties and forties you kept each friendship between equals, with nothing owed in either direction. You left those years with a handful of friends who stood on their own."
       }
     },
     "__ore": {
@@ -97,7 +97,11 @@
         "teaser": "In love you need an equal, someone with a spine that matches yours. Marriage will feel like a partnership of captains, and it works when neither keeps score.",
         "relations": "Your partner is your match, strong-willed, capable and unmoved by any show you put on. Your in-laws and close friends treat the two of you as one household. As an equal you keep a ledger by instinct, so watch for score-keeping at close range and let love make you lose count.",
         "turn_friction": "When your marriage turns into a contest, you and your partner become two captains at one wheel, voting daily on who steers. Hand over the wheel on alternating days.",
-        "domain_readings.Love": "You want a partner whose will matches yours, because romance built on leaning does not hold you and admiration draws you in. In marriage you do best as one of two captains sharing a single map. Let your partner carry you now and then. It is the hardest move you make, and the one that brings you closest."
+        "domain_readings.Love": "You want a partner whose will matches yours, because romance built on leaning does not hold you and admiration draws you in. In marriage you do best as one of two captains sharing a single map. Let your partner carry you now and then. It is the hardest move you make, and the one that brings you closest.",
+        "domain_climb.Social.lived_past": "From your mid-thirties to your late forties your closest friendships were between equals, people who never needed you to rescue them. You kept every friendship even, with nothing owed in either direction.",
+        "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you track who conceded the last argument, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
+        "turn_catalyst": "If you play down your equal footing at home, you keep love at arm’s length to feel safe. Close the distance first this season, on purpose.",
+        "domain_readings.Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You get on with other couples as allies of your household rather than an audience for it. Keep your circle small and let people see your standards. Some people rise to them and others drift away, and both suit you."
       }
     }
   },
@@ -350,6 +354,30 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Social.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

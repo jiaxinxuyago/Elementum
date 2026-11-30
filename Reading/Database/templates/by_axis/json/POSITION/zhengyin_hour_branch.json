@@ -25,32 +25,32 @@
     "teaser": "In later years you lean on quiet backing, drawing on goodwill you built when you were younger. You sleep easily, because you know who would come if you called.",
     "domain_readings": {
       "Family": "In your Late Chapter you want to pay back every favour your family does you, and you try to do it the same day. You treat their help as a debt, and they would rather you treated it as a gift. You repay them best with a plain thank you.",
-      "Health": "In later years you get back the kindness you gave early, as easy sleep and as care from people glad to give it. Your health then becomes something you share, in the best sense. Keep up your gentle routines and your gentle company, and treat both as what the doctor ordered.",
-      "Mind": "You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering."
+      "Health": "Through your later years you stay well with the help of people glad to look in on you. Your health turns into something you share, looked after by you and by them together. You get more energy from an afternoon visit than from a whole quiet day of rest.",
+      "Mind": "You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking in later years comes from that upkeep. You notice it in the weeks you skip it, when your thoughts go slow and repeat."
     },
     "life_chapter": null,
     "relations": "Later on you are looked after by the younger ones in your family, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories, and the staying matters more to you than the soup.",
-    "turn_catalyst": "When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money.",
+    "turn_catalyst": "When you refuse help, you leave years of goodwill sitting unused. Accept the next three offers outright, because you earned them.",
     "turn_friction": "Once the gentle care around you settles too deep, you drift into letting others do it all. Keep one responsibility that is genuinely yours.",
     "shadow_line": "When you let others shelter you too completely, you stop facing the weather and end up protected from life itself.",
-    "health_line": "As you age you run best on gentleness and rhythm, with soft exercise, regular company and unhurried meals. Keep that rhythm and your energy stays with you.",
+    "health_line": "In later life your body runs on a gentle rhythm of soft exercise and unhurried meals. Your energy holds on the days you keep it and fades when you rush.",
     "domain_climb": {
       "Family": {
         "headline": "Your family looks after you, and you let it.",
         "recognition": "Younger people look after you more than you expected, with visits and help and small kindnesses. Because being cared for is what lets you rest, you settle into their care and stop running everything yourself. What you want from your family now is company as much as help.",
-        "lived": "In your Late Chapter small acts of care have come to you unasked, a lift or a call or a visit from the people after you. You have let them in, and the family has grown closer around you than it was in your busiest years.",
-        "ahead": "Through your Late Chapter you make yourself a home base for the people after you, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours."
+        "lived": "In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years.",
+        "ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year."
       },
       "Health": {
         "headline": "Your health in later life rests on gentle rhythm.",
-        "recognition": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
-        "lived": "In your Late Chapter your sleep has come more easily, and the care of people close to you has set a gentler pace for your days. Leaning on that support through tired weeks, you have come back from each one sooner than you once did.",
+        "recognition": "You stay well when people check on you and take care of you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+        "lived": "In your Late Chapter you have settled into a gentler daily rhythm, one shaped by the relatives and friends who look in on you. With that support behind you, you have bounced back from each tired spell sooner than you once did.",
         "ahead": "Through your Late Chapter you keep your body well on gentle habits and the company of people who look after you. You hold your strength by learning something new each season, and a class or a guided walk does more for you than a hard workout."
       },
       "Mind": {
         "headline": "Your mind stays clear through daily habit.",
         "recognition": "You keep your thinking clear with reading, routine and conversation with people who are kind to you. Because your mind learns best in calm, you avoid arguments and noise, and a year with nothing new to study leaves you restless. You think best with one good question in front of you and a patient hour to answer it.",
-        "lived": "In your Late Chapter daily reading and talks with people you trust have kept your thinking calm. Guided by a few good teachers, you have grown steadier in your thinking each year.",
+        "lived": "In your Late Chapter you have grown surer in your judgement season by season, guided by a few wise teachers. You now take a hard problem slowly and trust the conclusion you reach.",
         "ahead": "Through your Late Chapter you fill more of your days with reading, and you remember more of it than you did in your busiest years. You take up study for its own sake, a course or a long book read slowly, with your judgement growing calmer and surer alongside it."
       }
     },
@@ -111,7 +111,16 @@
         "teaser": "You lean on quiet backing in later years, goodwill returned like a pension, children who shelter you and easy sleep. You draw on the kindness you bank early.",
         "reading": "Accepting help feels strange to you, because for most of your life you have done the looking after. In later life help reaches you anyway, as care from children or younger relatives or someone you trained, and you learn to take it slowly. Your days settle into steady routines of reading, rest and good company, and your mind stays clear on them. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.",
         "relations": "Later on you are looked after by your children, your old students and the neighbours you were kind to years ago. They turn up with soup and stay for your stories. Let them, because the people you once fed are now feeding you back, just as you set it up to work.",
-        "domain_readings.Family": "In your Late Chapter you draw on quiet backing from your family, with children who look out for you and decades of goodwill coming back as care. You taught them how by your own example. Accept their help when it arrives, because they learned it by watching you, and turning it down undoes the lesson."
+        "domain_readings.Family": "In your Late Chapter you draw on quiet backing from your family, with children who look out for you and decades of goodwill coming back as care. You taught them how by your own example. Accept their help when it arrives, because they learned it by watching you, and turning it down undoes the lesson.",
+        "domain_climb.Family.lived": "In your Late Chapter small acts of care have come to you unasked, a lift or a call or a visit from the people after you. You have let them in, and the family has grown closer around you than it was in your busiest years.",
+        "domain_climb.Family.ahead": "Through your Late Chapter you make yourself a home base for the people after you, the place they come back to for advice and support. You become the calm centre of a close family, taking their help as easily as they take yours.",
+        "domain_climb.Health.recognition": "You stay well on walks, early nights and people who check on you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge.",
+        "domain_climb.Health.lived": "In your Late Chapter your sleep has come more easily, and the care of people close to you has set a gentler pace for your days. Leaning on that support through tired weeks, you have come back from each one sooner than you once did.",
+        "domain_climb.Mind.lived": "In your Late Chapter daily reading and talks with people you trust have kept your thinking calm. Guided by a few good teachers, you have grown steadier in your thinking each year.",
+        "turn_catalyst": "When you refuse help, you leave the care you saved up for years sitting unspent. Accept the next three offers outright, because it is your money.",
+        "health_line": "As you age you run best on gentleness and rhythm, with soft exercise, regular company and unhurried meals. Keep that rhythm and your energy stays with you.",
+        "domain_readings.Health": "In later years you get back the kindness you gave early, as easy sleep and as care from people glad to give it. Your health then becomes something you share, in the best sense. Keep up your gentle routines and your gentle company, and treat both as what the doctor ordered.",
+        "domain_readings.Mind": "You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering."
       }
     }
   },
@@ -370,6 +379,60 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Health.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Mind.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

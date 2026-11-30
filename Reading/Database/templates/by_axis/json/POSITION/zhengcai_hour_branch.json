@@ -25,7 +25,7 @@
     "teaser": "You feel safer with age because you plan ahead for everyone, yourself last. You teach thrift to those who come after you by how you live.",
     "domain_readings": {
       "Family": "In your Late Chapter you hold your family up with what you provide, a household squared away and care paid for before anyone needs it. You are proudest of the problems they never had to know about.",
-      "Health": "As you grow older you stay well through maintenance rather than heroics, keeping checkups like appointments with yourself and eating in moderation without misery. The patience you bring to your accounts pays off in your body too. Tend your health the way you tend the books, regularly, and you keep the energy to enjoy your retirement.",
+      "Health": "As you grow older you bring the patience of your accounts to your body, keeping your rest like appointments with yourself and eating well without making a misery of it. That care adds up the way your savings do, and it leaves you the energy to enjoy the years you planned for.",
       "Wealth": "In your Late Chapter your money is steady, with savings that go where you direct them and a floor under your household that holds through hard times. You built it with years of patient saving, and you have earned the comfort it buys twice over."
     },
     "life_chapter": null,
@@ -33,7 +33,7 @@
     "turn_catalyst": "If you start your later-life saving late, you stand on a thinner floor than you planned. Set up a standing transfer today, since late savings still compound.",
     "turn_friction": "When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your savings can spare it.",
     "shadow_line": "When providing goes too far, you let the arrangements have the last word and say your love only through what you have set up.",
-    "health_line": "Your body holds on to what you maintain, the steady walks, kept appointments and honest portions, into later life. You age like a well-serviced engine, gradually and without drama.",
+    "health_line": "You keep your strength into later life through steady walks, early nights and honest portions. A little upkeep every week suits you better than any big effort.",
     "domain_climb": {
       "Family": {
         "headline": "Your family rests on what you quietly arrange.",
@@ -43,7 +43,7 @@
       },
       "Health": {
         "headline": "Your body does best on steady upkeep.",
-        "recognition": "Your body gets the same care as your accounts, with regular walks, plain food and early nights. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You catch the first sign of tiredness early and spend your energy as carefully as your money.",
+        "recognition": "You keep your strength the way you keep your savings, a little put by each day and none of it used up in one go. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You notice the first sign of tiredness and stop before your stores run down.",
         "lived": "In your Late Chapter your energy has held steady, because you kept your sleep and your habits in good order. You have more of it in reserve than people who spent theirs freely, and that reserve has been worth every early night.",
         "ahead": "Through your Late Chapter you keep giving your body the care that pays you back in steady energy and regular sleep. You hold your pace long after people who run themselves down have slowed, and every ordinary habit proves worth its cost."
       },
@@ -116,7 +116,10 @@
         "relations": "Later in life you provide for your children and grandchildren and for the household that rests on your quiet arrangements. They feel the warmth and miss the work behind it. Show them a little of the ledger, so they know what to thank you for.",
         "turn_friction": "When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your estate can spare it.",
         "domain_readings.Family": "In your Late Chapter you hold your family up with what you provide, a household squared away and care paid for before anyone needs it. Your heirs pick up thrift by seeing how you live. Talk them through your choices now and then, because the lesson outlasts the money and they cannot misspend it.",
-        "domain_readings.Wealth": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort on purpose, because you have earned it twice over."
+        "domain_readings.Wealth": "You end up with stable money in your Late Chapter, an estate that goes where you direct it and a floor under your household that holds through hard times. You built it with years of discipline. Once you get there, spend some of it on your own comfort on purpose, because you have earned it twice over.",
+        "domain_climb.Health.recognition": "Your body gets the same care as your accounts, with regular walks, plain food and early nights. Because routine is what keeps you feeling safe, small daily care suits you better than any sudden effort. You catch the first sign of tiredness early and spend your energy as carefully as your money.",
+        "health_line": "Your body holds on to what you maintain, the steady walks, kept appointments and honest portions, into later life. You age like a well-serviced engine, gradually and without drama.",
+        "domain_readings.Health": "As you grow older you stay well through maintenance rather than heroics, keeping checkups like appointments with yourself and eating in moderation without misery. The patience you bring to your accounts pays off in your body too. Tend your health the way you tend the books, regularly, and you keep the energy to enjoy your retirement."
       }
     }
   },
@@ -400,6 +403,24 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

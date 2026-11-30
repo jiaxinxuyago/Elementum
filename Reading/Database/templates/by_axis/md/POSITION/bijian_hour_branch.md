@@ -25,22 +25,22 @@
 | `domains` | Family · Growth |
 | `defline` | The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal. |
 | `reading` | In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Because dignity matters more to you than comfort, you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit. |
-| `teaser` | You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension. |
+| `teaser` | In later life you count on a few friends who turned into family. You treat that circle as a pension no market can touch, and you keep paying in. |
 | `domain_readings.Family` | You choose your later family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal. |
 | `domain_readings.Growth` | You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | You share your later years with the equals you chose. They are old friends with a key to your house, younger people who grew into your peers and newer companions who knock without ceremony. You keep them close and few, and your circle holds by depth rather than width. |
-| `turn_catalyst` | You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late. |
+| `turn_catalyst` | When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal. |
 | `turn_friction` | You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down. |
 | `shadow_line` | If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company. |
-| `health_line` | You stay well in later life through company, and caring for your friendships is caring for your body. Walk with a friend, and you look after both. |
+| `health_line` | You stay well in later life through company, and caring for your friendships is caring for your body. You look after both on a walk with a friend. |
 | `domain_climb.Family.headline` | Your family in later life is chosen as much as born. |
 | `domain_climb.Family.recognition` | You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own. |
-| `domain_climb.Family.lived` | In your Late Chapter your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you. |
+| `domain_climb.Family.lived` | In your Late Chapter you have made a family of your own choosing, old friends with a key and younger ones who meet you as a match. You have built that small circle yourself, and it has seen you through every bad patch without anyone taking charge of you. |
 | `domain_climb.Family.ahead` | Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own. |
 | `domain_climb.Growth.headline` | You keep growing through the few who match you. |
 | `domain_climb.Growth.recognition` | In later life you grow through two or three peers who expect as much of you as you expect of yourself. Because you learn only from someone who meets you on level ground, you let advice from anyone who talks down to you pass straight by. You notice within weeks whenever that small company drops away. |
-| `domain_climb.Growth.lived` | A few equals have taught you most in your Late Chapter, friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class. |
+| `domain_climb.Growth.lived` | In your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class. |
 | `domain_climb.Growth.ahead` | Through your Late Chapter you look for your peers among younger people as well as old friends, and you ask to be met as one of them. Kept level by that company, you stay sharp long past the point where others slow down. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -82,3 +82,8 @@
 | `retired_2026-11-29_au.relations` | You share your later years with the equals you chose. They are old friends with a key to your house, children who grew into your peers and late companions who knock without ceremony. Keep them close and keep them few, because your circle holds by depth rather than width. |
 | `retired_2026-11-29_au.domain_readings.Family` | You choose your later family as much as you are given it, from friends who became kin to children raised to stand level with you. At your table you put respect ahead of ceremony. You need peers, so become a peer to your own descendants. A household that debates you as an equal keeps you young. |
 | `retired_2026-11-29_au.domain_readings.Growth` | You keep growing in your Late Chapter through two or three equals who did not need you to be weak and who sharpen you to the end. Treat those friendships as your pension and pay into them now. On your own strength you age fine, and with company you age well. |
+| `retired_2026-11-29_au.domain_climb.Family.lived` | In your Late Chapter your family has come to include people you chose, old friends with a key and younger people who meet you as a match. You have relied on that small circle of equals through every bad patch, and none of them has ever tried to manage you. |
+| `retired_2026-11-29_au.domain_climb.Growth.lived` | A few equals have taught you most in your Late Chapter, friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class. |
+| `retired_2026-11-29_au.teaser` | You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension. |
+| `retired_2026-11-29_au.turn_catalyst` | You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late. |
+| `retired_2026-11-29_au.health_line` | You stay well in later life through company, and caring for your friendships is caring for your body. Walk with a friend, and you look after both. |

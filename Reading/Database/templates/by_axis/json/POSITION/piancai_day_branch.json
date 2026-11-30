@@ -21,7 +21,7 @@
       "Wealth"
     ],
     "defline": "The Horizon lives inside your Day Gate, the seat of your partner. Your private life always has an opening in it.",
-    "reading": "You want a home life with somewhere to go in it, and you are drawn to people whose world is wider than yours. Because your openings come through the people closest to you, love and opportunity arrive together for you more often than for most. Your home years open wider than any before them, and you share them with a person whose world is bigger than your own.",
+    "reading": "You want a home life with somewhere to go in it. Because your appetite for new chances does not switch off when you get home, the people closest to you end up in your plans. The cost is that love and business blur, and a quiet weekend with a partner turns into planning the next venture. You feel this most from your mid-thirties to your late forties.",
     "teaser": "You let new people and their plans into your private life, and they open doors you would not find alone. For you, love is also where opportunity walks in.",
     "domain_readings": {
       "Love": "In love you fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with trips and the next plan made over breakfast. You stay longest with someone who ranges widely and still knows where home is.",
@@ -31,13 +31,13 @@
     "life_chapter": null,
     "relations": "You meet this energy in a partner with reach and in your father’s side of the family, the relatives who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it.",
     "turn_catalyst": "If you keep your home closed to visitors, you let your private life go still. Accept the invitations that come for one season and let your house fill.",
-    "turn_friction": "When you keep open house, each visitor turns into a venture and each venture into a visitor, and you run dry. Close your doors one night a week.",
+    "turn_friction": "When you keep open house, every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans.",
     "shadow_line": "When your eye for openings comes home with you, your charm turns into a trade, and you price affection without either of you saying so.",
     "health_line": "You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling.",
     "domain_climb": {
       "Love": {
         "headline": "You fall for people who widen your life.",
-        "recognition": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
+        "recognition": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. You want someone who brings the world home and grow restless with anyone who shuts it out.",
         "lived": "So far you have been drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You have learned to tell the person from the life around them.",
         "ahead": "From your mid-thirties you let love and money move together. In these years you are drawn to a partner who brings an opening into your life and keeps heading somewhere new with you.",
         "lived_past": "From your mid-thirties to your late forties you were drawn to love that came with a life attached, a circle of friends, a plan to move or a family that took you in. You learned in those years to tell the person from the life around them."
@@ -46,15 +46,15 @@
         "headline": "Your friends come with plans.",
         "recognition": "You collect friends who are going somewhere, the ones with a trip planned and a contact for everything. Because range is what draws you, you lose touch with friends whose lives stay small, and you feel guilty about it only later. You know a great many people, and you let only a few of them close.",
         "lived": "Most of your friendships so far have begun as an invitation into someone else's circle, on a trip or after a move to a new place. You have kept some of those circles longer than you kept the people who brought you in.",
-        "ahead": "Your circle widens from your mid-thirties through a partner's world, through their friends and their family and their work. In your forties you know more people through a partner's side than through your own.",
-        "lived_past": "From your mid-thirties to your late forties most of your friendships began as an invitation into someone else's circle, on a trip or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in."
+        "ahead": "From your mid-thirties you widen your circle through the person closest to you, through their friends and their family and their work. In your forties you know more people through that bond than through your own friends.",
+        "lived_past": "In your late thirties and forties you made most of your new friends through an invitation into someone else's circle, on a holiday or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in."
       },
       "Wealth": {
         "headline": "Your money comes through the people close to you.",
-        "recognition": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
-        "lived": "Your best money moments so far came through someone else, a tip or a job offer or a deal brought to you by a friend. You lost money the same way, on ventures you joined on trust, yet the net of people who bring you chances has only widened.",
-        "ahead": "From your mid-thirties your income starts to rise through the life you share with a partner, through a joint venture, a move or an opening from their side. You will earn more in these years than in all the years before, and you see the part with no clear owner slip away.",
-        "lived_past": "From your mid-thirties to your late forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought chances only widened."
+        "recognition": "You find money through the people closest to you, in a tip from someone you love or a side venture at home. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
+        "lived": "So far you have earned the most from an opening someone close handed you, a job offer or a deal raised over dinner. You have lost some of it the same way, on ventures you joined blind, yet the circle that brings you chances has only widened.",
+        "ahead": "From your mid-thirties more of your income comes from the life you build with the people nearest you, through a joint venture, a move or an opening on their side. You keep the money that has a clear owner and watch the part with no owner slip away.",
+        "lived_past": "Between your mid-thirties and your late forties you earned the most from an opening someone close handed you, a job offer or a deal over dinner. You lost some of it the same way, on ventures you joined blind, yet the circle that brought you chances only widened."
       }
     },
     "__ore": {
@@ -112,7 +112,16 @@
         "health_line": "Novelty lifts your energy, and a stale stretch dulls your mood first and then your body. Keep moving and keep travelling, and you stay young in spirit.",
         "domain_readings.Love": "You fall for people with reach and plans, the kind who keep a suitcase half-packed. You want love to be headed somewhere, with shared ventures, trips and the next plan made over breakfast. Choose a partner who ranges widely and still knows where home is, so the two of you keep exploring together instead of drifting.",
         "domain_readings.Social": "You build your social life through your home. Your partner’s people become yours, the friends you have to dinner turn into collaborators, and your address book grows through marriage. Set the dates and host on purpose, because your home works for you as a quiet engine that runs on invitations.",
-        "domain_readings.Wealth": "Your money moves through your private life. Chances reach you through your partner, you share ventures with the person you live with, and windfalls arrive with two names on them. You do best with shared goals, separate accounts and written agreements, even in love. Let romance do the dreaming and the paperwork keep the dream funded."
+        "domain_readings.Wealth": "Your money moves through your private life. Chances reach you through your partner, you share ventures with the person you live with, and windfalls arrive with two names on them. You do best with shared goals, separate accounts and written agreements, even in love. Let romance do the dreaming and the paperwork keep the dream funded.",
+        "domain_climb.Love.recognition": "In love you fall for the one with plans and friends and somewhere to be. Because range is what draws you, you lose interest within months in a partner who only offers closeness. What you want is someone who brings the world home, and anyone who shuts it out leaves you restless.",
+        "domain_climb.Social.ahead": "Your circle widens from your mid-thirties through a partner's world, through their friends and their family and their work. In your forties you know more people through a partner's side than through your own.",
+        "domain_climb.Social.lived_past": "From your mid-thirties to your late forties most of your friendships began as an invitation into someone else's circle, on a trip or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in.",
+        "domain_climb.Wealth.recognition": "You find money through other people, in a tip from a friend or a side venture with someone close. Because your openings arrive through people you trust, you say yes before you read the terms, and you earn in bursts more than in a steady line. The money you make fastest is the money you hold on to least.",
+        "domain_climb.Wealth.lived": "Your best money moments so far came through someone else, a tip or a job offer or a deal brought to you by a friend. You lost money the same way, on ventures you joined on trust, yet the net of people who bring you chances has only widened.",
+        "domain_climb.Wealth.ahead": "From your mid-thirties your income starts to rise through the life you share with a partner, through a joint venture, a move or an opening from their side. You will earn more in these years than in all the years before, and you see the part with no clear owner slip away.",
+        "domain_climb.Wealth.lived_past": "From your mid-thirties to your late forties your best money came through someone else, a tip or a job offer or a deal a friend brought you. You lost money the same way, on ventures you joined on trust, yet the net of people who brought chances only widened.",
+        "reading": "You want a home life with somewhere to go in it, and you are drawn to people whose world is wider than yours. Because your openings come through the people closest to you, love and opportunity arrive together for you more often than for most. Your home years open wider than any before them, and you share them with a person whose world is bigger than your own.",
+        "turn_friction": "When you keep open house, each visitor turns into a venture and each venture into a visitor, and you run dry. Close your doors one night a week."
       }
     }
   },
@@ -410,6 +419,60 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Love.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

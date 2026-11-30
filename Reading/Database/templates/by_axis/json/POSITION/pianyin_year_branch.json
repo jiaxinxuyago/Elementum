@@ -21,24 +21,24 @@
       "Growth"
     ],
     "defline": "The Alchemist lives inside your Year Gate. Underneath your childhood was care that came in unusual forms.",
-    "reading": "As a child you were loved through books or silence or an adult who cared for you in ideas more than in hugs. Because you learned early to feed your own mind, you have depended on yourself for understanding ever since. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. Time alone still restores you in a way company never quite does, and you are used to being slightly apart.",
+    "reading": "You have depended on yourself for understanding since childhood, because the adults around you showed love in ideas more than in hugs. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. You are used to being slightly apart, and it still feels easier to puzzle something out alone than to ask.",
     "teaser": "You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small.",
     "domain_readings": {
-      "Family": "You were nurtured in roundabout ways, through books and silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
-      "Mind": "You have fed your own mind since you were small, teaching yourself in the corners and staying curious past every curriculum. Your early years gave you a self-reliant mind that most people do not develop. Trust it, because what you teach yourself stays taught, and the syllabus has been yours from the start.",
-      "Growth": "In each stage of your life you grow through the unusual door, whether an odd mentor, a sideways opportunity or a path few people recommended. Keep walking through those doors. The conventional ones were open to you all along, but empty for someone built like you."
+      "Family": "Your family never quite followed what you were reading, and they still find you a little puzzling, in a loving way. They paid for your library without reading it, and you knew even then that this was love too.",
+      "Mind": "You have fed your own mind since you were small, teaching yourself in the corners of the house and staying curious past every curriculum. What you teach yourself stays taught, and the syllabus has been yours from the start.",
+      "Growth": "In each stage of your life you grow through the unusual door, an odd mentor, a sideways opportunity or a path few people recommended. The conventional doors were open to you all along, but they never held much for someone built like you."
     },
     "life_chapter": null,
-    "relations": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honour it by giving care in your own strange way too.",
+    "relations": "In your Early Chapter someone unusual fed your mind when the usual channels missed you, a grandparent with odd wisdom or a shelf of books nobody else read. The care you got was real and strangely shaped. You pass it on in the same shape, with a book or a question at the right moment.",
     "turn_catalyst": "If you let this side of you starve, your self-taught mind ends up on rations. Give yourself an hour of strange study every day, as real nourishment.",
     "turn_friction": "If you lean on this side too hard, you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week.",
     "shadow_line": "At your most withdrawn, you hide in your own depths, feeding your mind alone and letting almost no one know you.",
-    "health_line": "You are quietly particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. Trust your own sense of enough.",
+    "health_line": "You are particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. You go by your own sense of enough.",
     "domain_climb": {
       "Family": {
-        "headline": "You love your family in an unusual way.",
+        "headline": "You love your family through ideas more than fuss.",
         "recognition": "You show love to your family through ideas and help with problems more than through surface warmth. Because the care you got early was quiet and odd, you trust a relative who understands you over one who fusses, and you feel lonely at noisy gatherings. You come home as the quiet one, a part your relatives have long stopped trying to change.",
-        "lived": "Instead of the usual fuss you got books, questions and long silences from an adult in your first home who lived in their own head. What you took from it was the habit of answering your own odd questions before you thought to ask anyone else."
+        "lived": "Instead of the usual fuss you got books, questions and hours of silence from an adult in the house who lived in their own head. What you took from it was the habit of working out your own puzzles before you thought to ask anyone else."
       },
       "Mind": {
         "headline": "Your mind runs on what you find out alone.",
@@ -48,7 +48,7 @@
       "Growth": {
         "headline": "Your growth takes the odd route, never the set one.",
         "recognition": "You grow fastest through unusual people and unplanned turns, the odd expert or the subject you stumble on. Because the standard routes never fitted how you learn, you find them dull and leave them early. You grow in your own order, and others notice only when it is done.",
-        "lived": "The people who taught you most as a child stood outside the usual line, the neighbour or relative with odd interests who took you seriously. You grew in directions your family could not follow, and stopped expecting them to before you were fifteen."
+        "lived": "The adults who taught you most as a child stood outside the usual line, a neighbour or relative with offbeat interests who took you seriously. By fifteen you had grown in directions your family could not follow, and had stopped waiting for anyone to catch up."
       }
     },
     "__ore": {
@@ -93,7 +93,16 @@
         "relations": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honor it by giving care in your own strange way too."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Alchemist lives inside your Year Gate: underneath your childhood was care that came in unusual forms."
+        "defline": "The Alchemist lives inside your Year Gate: underneath your childhood was care that came in unusual forms.",
+        "domain_climb.Family.headline": "You love your family in an unusual way.",
+        "domain_climb.Family.lived": "Instead of the usual fuss you got books, questions and long silences from an adult in your first home who lived in their own head. What you took from it was the habit of answering your own odd questions before you thought to ask anyone else.",
+        "domain_climb.Growth.lived": "The people who taught you most as a child stood outside the usual line, the neighbour or relative with odd interests who took you seriously. You grew in directions your family could not follow, and stopped expecting them to before you were fifteen.",
+        "reading": "As a child you were loved through books or silence or an adult who cared for you in ideas more than in hugs. Because you learned early to feed your own mind, you have depended on yourself for understanding ever since. You grew up through odd subjects and unlikely teachers, at a pace nobody at home could set for you. Time alone still restores you in a way company never quite does, and you are used to being slightly apart.",
+        "relations": "In your Early Chapter you had an unusual guardian who fed your mind when the usual channels missed you, such as a grandmother with odd wisdom or an absent parent’s bookshelf. The care you got was real and strangely shaped. Honour it by giving care in your own strange way too.",
+        "health_line": "You are quietly particular about what keeps you well, thriving on routines others find austere and wearing down on excess others call fun. Trust your own sense of enough.",
+        "domain_readings.Family": "You were nurtured in roundabout ways, through books and silence, an unusual guardian or a home where love spoke in ideas. Your family still finds you a little puzzling, in a loving way, so explain yourself to them now and then. They paid for your library without reading it, and that was love too.",
+        "domain_readings.Mind": "You have fed your own mind since you were small, teaching yourself in the corners and staying curious past every curriculum. Your early years gave you a self-reliant mind that most people do not develop. Trust it, because what you teach yourself stays taught, and the syllabus has been yours from the start.",
+        "domain_readings.Growth": "In each stage of your life you grow through the unusual door, whether an odd mentor, a sideways opportunity or a path few people recommended. Keep walking through those doors. The conventional ones were open to you all along, but empty for someone built like you."
       }
     }
   },
@@ -299,6 +308,60 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Family.headline",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

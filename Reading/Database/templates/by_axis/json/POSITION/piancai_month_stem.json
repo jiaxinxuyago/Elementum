@@ -21,19 +21,19 @@
       "Social"
     ],
     "defline": "The Horizon stands at your Month Gate, in plain view. At work you are known as the one who spots the opening first.",
-    "reading": "You find work and money through people, the tip and the contact and the good timing. Because chances reach you that way, you spend your working years meeting people, and your circle and your income grow together. Money comes in through friends and movement, and it leaves the same way, through gifts and plans that drift. You are richest in the years when some of each windfall stays put.",
-    "teaser": "At work you notice the opening before anyone else, and your career pays in windfalls and good timing. Keep a steady hand on what each harvest brings in.",
+    "reading": "You want to be where things are moving, at the meeting or the party where the next lead turns up. Because your chances arrive through conversation, you spend your working and studying years meeting people, and you say yes to most invitations. You let money go the same way it comes, through gifts and plans that drift.",
+    "teaser": "You find work and money through people, a tip from a friend or a contact met at the right moment. You grow your circle and your income together.",
     "domain_readings": {
-      "Career": "At work people know you for catching the tip, the timing and the door others walked past. You earn what your instinct is worth in deals, scouting or connecting people, any work where you chase a lead. A still, salaried job dulls you, so keep at least one pursuit going on the side.",
-      "Wealth": "Your money comes in through windfalls and good timing and goes out through generosity and drift. Both flows are real, but you hold the valve on only one of them, the money going out. Put each windfall into something boring before you celebrate. Your instinct finds the money, and your discipline keeps enough to go after the next one.",
-      "Social": "Your network is one of your real assets, with contacts in every corner, favours moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you."
+      "Career": "You earn what your instinct is worth in deals, scouting or sales, any kind of work where you chase a lead. A still, salaried job dulls you, so you keep at least one pursuit going on the side.",
+      "Wealth": "You control only one of your money flows, the money going out, because the windfalls arrive on their own timing. You do best when each windfall goes into something boring before you celebrate. Your instinct finds the money, and your discipline keeps enough to go after the next one.",
+      "Social": "You know someone in every corner, and introducing people is your signature move. Favours pass back and forth around you, and you keep track of who needs whom. You are the friend who connects people, so each gathering ends with you at its centre."
     },
     "life_chapter": null,
-    "relations": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. Keep the warm friendships and the useful ones in separate columns, because both are real and mixing them up costs you both.",
+    "relations": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. You keep the warm friendships and the useful ones in separate columns, since both are real and mixing them up costs you both.",
     "turn_catalyst": "If your nose for openings goes unused, you notice chances and act on none of them. Follow one lead to its end this month, because your instinct sharpens with use.",
     "turn_friction": "When you work every angle, you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain.",
     "shadow_line": "When the chase takes over, you keep hunting because no amount feels like enough, and the next opening sounds louder than what you hold.",
-    "health_line": "You run on the chase, bright while you pursue something and flat between hunts. Build steady habits of meals, sleep and walks to carry you through the lulls.",
+    "health_line": "You run on the chase, bright while you pursue something and flat between hunts. You get through the lulls best on steady meals, sleep and walks.",
     "domain_climb": {
       "Career": {
         "headline": "You are paid for spotting the chance others miss.",
@@ -43,9 +43,9 @@
       },
       "Wealth": {
         "headline": "Your money arrives in windfalls and goes to the next chance.",
-        "recognition": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into the next venture or the next move. Your money moves as fast as your eye for the next deal, and a quiet season finds you rich in plans.",
-        "lived": "Good years and thin ones have followed each other since your late teens, with money arriving in lumps. You have put each windfall into a move or a venture before setting any of it aside, and those ventures have widened your range more than your balance.",
-        "lived_past": "From your late teens to your mid-thirties good years and thin ones followed each other, with money arriving in lumps. You put each windfall into a move or a venture before setting any of it aside, and those ventures widened your range more than your balance."
+        "recognition": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into a new venture or a move. You spend as fast as you spot a bargain, and in a quiet season you are rich in plans.",
+        "lived": "Since your late teens flush years and thin ones have followed each other, with cash arriving in lumps. You have put each windfall into a change of city or a side project before setting any aside, and those choices have widened your range more than your balance.",
+        "lived_past": "From your late teens to your mid-thirties flush years and thin ones followed each other, with cash arriving in lumps. You put each windfall into a change of city or a side project before setting any aside, and those choices widened your range more than your balance."
       },
       "Social": {
         "headline": "You know someone for every need.",
@@ -92,7 +92,17 @@
         "domain_readings.Social": "Your network is one of your real assets, with contacts in every corner, favors moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Horizon stands at your Month Gate, in plain view: at work you are known as the one who spots the opening first."
+        "defline": "The Horizon stands at your Month Gate, in plain view: at work you are known as the one who spots the opening first.",
+        "domain_climb.Wealth.recognition": "You earn best from timing, a bonus or a sale or a deal that comes good all at once. Because you trust another opening to come, each gain goes straight into the next venture or the next move. Your money moves as fast as your eye for the next deal, and a quiet season finds you rich in plans.",
+        "domain_climb.Wealth.lived": "Good years and thin ones have followed each other since your late teens, with money arriving in lumps. You have put each windfall into a move or a venture before setting any of it aside, and those ventures have widened your range more than your balance.",
+        "domain_climb.Wealth.lived_past": "From your late teens to your mid-thirties good years and thin ones followed each other, with money arriving in lumps. You put each windfall into a move or a venture before setting any of it aside, and those ventures widened your range more than your balance.",
+        "teaser": "At work you notice the opening before anyone else, and your career pays in windfalls and good timing. Keep a steady hand on what each harvest brings in.",
+        "reading": "You find work and money through people, the tip and the contact and the good timing. Because chances reach you that way, you spend your working years meeting people, and your circle and your income grow together. Money comes in through friends and movement, and it leaves the same way, through gifts and plans that drift. You are richest in the years when some of each windfall stays put.",
+        "relations": "Your working circle feels like family to you, as contacts turn into friends and friends turn into deals. Underneath it you carry a lesson from your father’s side about providing. Keep the warm friendships and the useful ones in separate columns, because both are real and mixing them up costs you both.",
+        "health_line": "You run on the chase, bright while you pursue something and flat between hunts. Build steady habits of meals, sleep and walks to carry you through the lulls.",
+        "domain_readings.Career": "At work people know you for catching the tip, the timing and the door others walked past. You earn what your instinct is worth in deals, scouting or connecting people, any work where you chase a lead. A still, salaried job dulls you, so keep at least one pursuit going on the side.",
+        "domain_readings.Wealth": "Your money comes in through windfalls and good timing and goes out through generosity and drift. Both flows are real, but you hold the valve on only one of them, the money going out. Put each windfall into something boring before you celebrate. Your instinct finds the money, and your discipline keeps enough to go after the next one.",
+        "domain_readings.Social": "Your network is one of your real assets, with contacts in every corner, favours moving back and forth, and introductions as your signature. Treat it like a portfolio and tend it on purpose, generously and with records. When you are the one who connects people, the real wealth of each gathering ends up with you."
       }
     }
   },
@@ -298,6 +308,66 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

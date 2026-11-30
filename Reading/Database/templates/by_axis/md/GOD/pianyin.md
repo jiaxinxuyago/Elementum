@@ -32,18 +32,18 @@
 | `family_element.appetite` | insight, the oblique, and understanding that transmutes |
 | `family_element.notAlone` | not comfort alone, but everything that feeds and restores you |
 | `ruling_domains` | Mind · Growth · Career |
-| `decade_lines.Career.heavy.lived` | Study and odd side paths pulled you away from steady work. You learned a great deal that did not pay at the time and got through on the one skill people kept asking you for. |
-| `decade_lines.Career.heavy.ahead` | Your work wanders between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for. |
+| `decade_lines.Career.heavy.lived` | You were pulled away from steady work by study and odd side paths. You learned a great deal that did not pay at the time and earned your keep with the one skill people kept asking you for. |
+| `decade_lines.Career.heavy.ahead` | You wander between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for. |
 | `decade_lines.Career.helping.lived` | Unusual work suited you, the kind that needs odd knowledge and long hours alone. You became good at something few others understood, earning respect before it earned you anything else. |
-| `decade_lines.Career.helping.ahead` | Unusual knowledge brings you work, through research, consulting or technical skill. Your name grows inside a small field, where you are the one people ask about what others do not know. |
+| `decade_lines.Career.helping.ahead` | You find work through unusual knowledge, in research, consulting or technical skill. You become known inside a small field as the one people ask about what others do not know. |
 | `decade_lines.Mind.heavy.lived` | You turned inward, into subjects nobody near you could follow, and work you owed others waited. Out of step with the people close to you, you were carried by one private piece of work you still count among your best. |
-| `decade_lines.Mind.heavy.ahead` | Your mind turns inward, and long stretches of solitary thought leave work half done. You finish more once a single person understands your odd way of thinking and waits to see the result. |
-| `decade_lines.Mind.helping.lived` | Strange subjects drew you in, and you learned through instinct and odd sources more than set courses. Your thinking grew original, built on hunches that later proved right. |
-| `decade_lines.Mind.helping.ahead` | Your intuition grows keen, and unusual ideas start to find a use. You become the person people bring a puzzle to, for the angle nobody else saw. |
+| `decade_lines.Mind.heavy.ahead` | You spend long stretches alone with your thoughts and leave work half done. You finish more once a single person understands your odd way of thinking and waits to see the result. |
+| `decade_lines.Mind.helping.lived` | You were drawn to strange subjects, and you learned through instinct and odd sources more than set courses. You became an original thinker, trusting hunches that later proved right. |
+| `decade_lines.Mind.helping.ahead` | You sense things more keenly, and you start putting your unusual ideas to use. You become the person people bring a puzzle to, for the angle nobody else saw. |
 | `decade_lines.Growth.heavy.lived` | You grew by going your own way, away from what was expected of you. The progress stayed nearly invisible, but you kept faith in a private conviction while you felt behind. |
-| `decade_lines.Growth.heavy.ahead` | Solitary searching slows you, with many interests started and few carried through. Your progress stays hidden until one obscure project is finished, and on that day you will see how far you have come. |
-| `decade_lines.Growth.helping.lived` | Unconventional paths taught you most, a strange course, a self-taught skill or an expert nobody else had heard of. You developed in your own direction, and the difference became your strength. |
-| `decade_lines.Growth.helping.ahead` | Private study pays, and the things you taught yourself start to count. Your growth runs in directions nobody planned for you, toward work only you could do. |
+| `decade_lines.Growth.heavy.ahead` | You slow down in long solitary searches, with many interests started and few carried through. You see how far you have come only when you finish one obscure project. |
+| `decade_lines.Growth.helping.lived` | You learned most on unconventional paths, from a strange course, a self-taught skill or an expert nobody else had heard of. You developed in your own direction and turned the difference into your strength. |
+| `decade_lines.Growth.helping.ahead` | You see your private study pay off, as the things you taught yourself start to count. You grow in directions nobody planned for you, toward work only you could do. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -107,3 +107,12 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Growth.heavy.ahead` | Solitary searching slows you in these years, with many interests started and few carried through. One finished project gets you through, and you feel the decade's progress most on the day it is done. |
 | `retired_2026-11-14_rulings_round.decade_lines.Growth.helping.lived` | Unconventional paths taught you most in those years, a strange course, a self-taught skill or a mentor outside the usual. You developed in your own direction, and the difference became your strength. |
 | `retired_2026-11-14_rulings_round.decade_lines.Growth.helping.ahead` | Private study pays in these years, and the things you taught yourself count for more. You grow in directions nobody planned for you, and the progress shows in work only you could do. |
+| `retired_2026-11-29_au.decade_lines.Career.heavy.lived` | Study and odd side paths pulled you away from steady work. You learned a great deal that did not pay at the time and got through on the one skill people kept asking you for. |
+| `retired_2026-11-29_au.decade_lines.Career.heavy.ahead` | Your work wanders between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for. |
+| `retired_2026-11-29_au.decade_lines.Career.helping.ahead` | Unusual knowledge brings you work, through research, consulting or technical skill. Your name grows inside a small field, where you are the one people ask about what others do not know. |
+| `retired_2026-11-29_au.decade_lines.Mind.heavy.ahead` | Your mind turns inward, and long stretches of solitary thought leave work half done. You finish more once a single person understands your odd way of thinking and waits to see the result. |
+| `retired_2026-11-29_au.decade_lines.Mind.helping.lived` | Strange subjects drew you in, and you learned through instinct and odd sources more than set courses. Your thinking grew original, built on hunches that later proved right. |
+| `retired_2026-11-29_au.decade_lines.Mind.helping.ahead` | Your intuition grows keen, and unusual ideas start to find a use. You become the person people bring a puzzle to, for the angle nobody else saw. |
+| `retired_2026-11-29_au.decade_lines.Growth.heavy.ahead` | Solitary searching slows you, with many interests started and few carried through. Your progress stays hidden until one obscure project is finished, and on that day you will see how far you have come. |
+| `retired_2026-11-29_au.decade_lines.Growth.helping.lived` | Unconventional paths taught you most, a strange course, a self-taught skill or an expert nobody else had heard of. You developed in your own direction, and the difference became your strength. |
+| `retired_2026-11-29_au.decade_lines.Growth.helping.ahead` | Private study pays, and the things you taught yourself start to count. Your growth runs in directions nobody planned for you, toward work only you could do. |

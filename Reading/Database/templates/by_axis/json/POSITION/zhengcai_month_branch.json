@@ -21,17 +21,17 @@
     ],
     "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
     "reading": "You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
-    "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs.",
+    "teaser": "You stand on earned ground at work, with income you could account for line by line.",
     "domain_readings": {
-      "Career": "At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model.",
-      "Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one."
+      "Career": "At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. You grow in your career the way a farmer’s field grows, season by season and a little more each year. Your character is the business model, and you trust it over any shortcut.",
+      "Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess later on. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you."
     },
     "life_chapter": null,
-    "relations": "The colleagues you keep for the long haul are your people at work, with ties that last decades and references that speak warmly of you. You keep your work promises the way other people keep photographs. Your network does not dazzle or fail, so check in with each of them once a year.",
+    "relations": "Your people are the colleagues and classmates you keep for the long haul, the ones who speak warmly of you when it counts. You hold on to work friendships the way other people hold on to photographs. Your network does not dazzle or fail, because you keep in touch year after year.",
     "turn_catalyst": "When you delay the slow work, your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient.",
     "turn_friction": "When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar.",
     "shadow_line": "Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself.",
-    "health_line": "Your body runs on routine the way machinery runs on oil. Keep up the small daily habits so little strains do not grow into big ones.",
+    "health_line": "Your body runs on routine the way machinery runs on oil. You stay well through small daily habits that keep little strains from growing into big ones.",
     "domain_climb": {
       "Career": {
         "headline": "Every step you earn at work, you keep.",
@@ -41,7 +41,7 @@
       },
       "Wealth": {
         "headline": "Your savings grow quietly, year after year.",
-        "recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. Your caution keeps you safe, and a good year feels to you like relief more than joy.",
+        "recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. You stay safe through caution, and a good year feels to you like relief more than joy.",
         "lived": "Even in lean months you have put money aside since your late teens, and your savings have grown more than people expected. You have turned down exciting offers that asked too much risk, and none of those refusals has cost you a night of sleep.",
         "lived_past": "You put money aside even in the lean months from your late teens to your mid-thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
       }
@@ -82,7 +82,13 @@
         "domain_climb.Wealth.lived_past": "You put money aside even in the lean months of your twenties and early thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Steward lives inside your Month Gate: your working years rest on steady effort and money you have plainly earned."
+        "defline": "The Steward lives inside your Month Gate: your working years rest on steady effort and money you have plainly earned.",
+        "domain_climb.Wealth.recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. Your caution keeps you safe, and a good year feels to you like relief more than joy.",
+        "teaser": "You build your prime on earned ground, with income you could account for and assets you maintain. Growth comes slower than you like, so give it the years it needs.",
+        "relations": "The colleagues you keep for the long haul are your people at work, with ties that last decades and references that speak warmly of you. You keep your work promises the way other people keep photographs. Your network does not dazzle or fail, so check in with each of them once a year.",
+        "health_line": "Your body runs on routine the way machinery runs on oil. Keep up the small daily habits so little strains do not grow into big ones.",
+        "domain_readings.Career": "At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model.",
+        "domain_readings.Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one."
       }
     }
   },
@@ -261,6 +267,42 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

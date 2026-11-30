@@ -34,16 +34,16 @@
 | `ruling_domains` | Mind · Career · Social |
 | `decade_lines.Social.helping.ahead` | You become more outspoken, and the people who enjoy a sharp voice seek you out. You gather an audience of your own and lose patience with company that asks you to be quieter. |
 | `decade_lines.Social.helping.lived` | In company you were the lively one, quick with a joke and a sharp opinion. You were sought out for your wit and loved being heard. |
-| `decade_lines.Social.heavy.lived` | Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence. |
-| `decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
+| `decade_lines.Social.heavy.lived` | You lost friends over things you said aloud, and groups closed ranks after you spoke your mind. You found your people among the ones who wanted the sharp voice, who laughed where others took offence. |
+| `decade_lines.Social.heavy.ahead` | You speak bluntly and strain friendships, because some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
 | `decade_lines.Mind.helping.ahead` | You turn your thinking outward, and you say in public what you used to keep to yourself. You are quicker and bolder with ideas than at any time before. |
 | `decade_lines.Mind.helping.lived` | Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument. |
-| `decade_lines.Mind.heavy.lived` | Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go. |
+| `decade_lines.Mind.heavy.lived` | You turned a restless mind on everything and argued with most ideas that came from above. You rarely felt settled until one project gave all that argument somewhere to go. |
 | `decade_lines.Mind.heavy.ahead` | You argue with more of what you are told, and every rule you meet reads like a dare. You are calmest on the days you finish something sharp enough to show. |
-| `decade_lines.Career.helping.lived` | Talent made your name, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that. |
-| `decade_lines.Career.helping.ahead` | Original work brings you recognition, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms. |
-| `decade_lines.Career.heavy.lived` | Clashes with the people in charge ran through your work, because you said aloud what others kept quiet. You lost favour with every blunt word and found the next post on the strength of your skill. |
-| `decade_lines.Career.heavy.ahead` | Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice carries you through. |
+| `decade_lines.Career.helping.lived` | You made your name on talent, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that. |
+| `decade_lines.Career.helping.ahead` | You earn recognition for original work, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms. |
+| `decade_lines.Career.heavy.lived` | You clashed with the people in charge at work, and every blunt word cost you favour. You found each next post on the strength of your skill rather than on anyone's goodwill. |
+| `decade_lines.Career.heavy.ahead` | You run up against authority, and a frank remark costs you more than it used to. You do better outside a strict chain of command, where work in your own voice keeps you in demand. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -104,3 +104,10 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Mind.heavy.lived` | Restless thinking ran through those years, and you argued with most ideas that came from above. Your mind rarely settled, and what carried you was one project worth all that energy. |
 | `retired_2026-11-14_rulings_round.decade_lines.Mind.heavy.ahead` | You argue with more of what you are told in these years, and every rule you meet feels like a challenge. One piece of work big enough to take all that argument carries you through, and you are calmest on the days you finish something. |
 | `retired_2026-11-29_reaudit.decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You will steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
+| `retired_2026-11-29_au.decade_lines.Career.helping.lived` | Talent made your name, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that. |
+| `retired_2026-11-29_au.decade_lines.Career.helping.ahead` | Original work brings you recognition, and your voice carries further than before. You win people over by saying what others will not and build a name on your own terms. |
+| `retired_2026-11-29_au.decade_lines.Career.heavy.lived` | Clashes with the people in charge ran through your work, because you said aloud what others kept quiet. You lost favour with every blunt word and found the next post on the strength of your skill. |
+| `retired_2026-11-29_au.decade_lines.Career.heavy.ahead` | Authority pushes back on you, and a frank remark costs more than it used to. You do better outside a strict chain of command, where work in your own voice carries you through. |
+| `retired_2026-11-29_au.decade_lines.Social.heavy.lived` | Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence. |
+| `retired_2026-11-29_au.decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
+| `retired_2026-11-29_au.decade_lines.Mind.heavy.lived` | Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go. |

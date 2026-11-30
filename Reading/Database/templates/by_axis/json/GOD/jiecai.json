@@ -159,6 +159,15 @@
       },
       "retired_2026-11-29_reaudit": {
         "decade_lines.Social.heavy.ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You win friends back by giving a share freely, and a fair split comes to matter more to you than the prize."
+      },
+      "retired_2026-11-29_au": {
+        "decade_lines.Wealth.helping.ahead": "Shared money works for you, because the contest with others keeps you sharp. You do better with people at your side than alone and keep a fair cut of what you win together.",
+        "decade_lines.Wealth.heavy.lived": "Money went out on friends, lent to them or spent keeping up with them. You learned what generosity costs and got through on work you could do on your own.",
+        "decade_lines.Wealth.heavy.ahead": "Other people reach for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself.",
+        "decade_lines.Career.heavy.lived": "Others claimed credit for your work, and the reward kept going to people who pushed harder. You came out of the contest with a skill nobody could claim, built on your own effort.",
+        "decade_lines.Career.heavy.ahead": "Rivalry over shared work drains your energy, and a joint effort takes more from you than it pays. You get through on work that is plainly yours, done where the people who matter can see it.",
+        "decade_lines.Social.helping.lived": "Lively company filled your life, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square.",
+        "decade_lines.Social.helping.ahead": "Rivalry turns friendly, and the people who compete with you end up on your side. Your friendships stay busy and fair, with every win shared and every loss taken well."
       }
     },
     "ruling_domains": [
@@ -170,17 +179,17 @@
       "Wealth": {
         "helping": {
           "lived": "Contest sharpened the way you handled money, and you went after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth.",
-          "ahead": "Shared money works for you, because the contest with others keeps you sharp. You do better with people at your side than alone and keep a fair cut of what you win together."
+          "ahead": "You do well with shared money, because the contest with others keeps you sharp. You earn more with people at your side than alone and keep a fair cut of what you win together."
         },
         "heavy": {
-          "lived": "Money went out on friends, lent to them or spent keeping up with them. You learned what generosity costs and got through on work you could do on your own.",
-          "ahead": "Other people reach for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself."
+          "lived": "You spent money on friends, through loans to them or the cost of keeping up with them. You learned what generosity costs and stayed afloat on work you could do on your own.",
+          "ahead": "You have people reaching for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself."
         }
       },
       "Social": {
         "helping": {
-          "lived": "Lively company filled your life, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square.",
-          "ahead": "Rivalry turns friendly, and the people who compete with you end up on your side. Your friendships stay busy and fair, with every win shared and every loss taken well."
+          "lived": "You filled your life with lively company, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square.",
+          "ahead": "You turn rivalry into friendship, and the people who compete with you end up on your side. You keep your friendships busy and fair, sharing every win and taking every loss well."
         },
         "heavy": {
           "lived": "Friendship and contest mixed, and credit you had earned kept going to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival.",
@@ -193,8 +202,8 @@
           "ahead": "Joint efforts carry your work, and you do best inside a group with something to win. You compete hard, share credit fairly and keep the backing of the people beside you."
         },
         "heavy": {
-          "lived": "Others claimed credit for your work, and the reward kept going to people who pushed harder. You came out of the contest with a skill nobody could claim, built on your own effort.",
-          "ahead": "Rivalry over shared work drains your energy, and a joint effort takes more from you than it pays. You get through on work that is plainly yours, done where the people who matter can see it."
+          "lived": "You saw others claim credit for your work, and the reward kept going to people who pushed harder. What you kept from the contest was a skill nobody else could claim, built on your own effort.",
+          "ahead": "You lose energy to rivalry over shared work, and a joint effort takes more from you than it pays. You make your mark with work that is plainly yours, done where the people who matter see it."
         }
       }
     }
@@ -347,6 +356,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DE.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DE-022 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"more\" appears three times and \"win\" twice. On D143 \"you win\" also closes the lead."
+    },
+    {
+      "field": "decade_lines.Wealth.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Wealth.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Wealth.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Social.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Social.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

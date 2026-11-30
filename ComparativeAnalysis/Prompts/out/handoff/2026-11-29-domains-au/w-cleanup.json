@@ -1,5 +1,5 @@
 {
- "_note": "AU-3 and AU-4 lines no writer's worklist carried (DB-001 and DE-002 named them by a placeholder key the builder did not expand; the scan in FOLLOWUPS.md found the rest). Written by the session.",
+ "_note": "AU-3 and AU-4 lines no writer's worklist carried (DB-001 and DE-002 named them by a placeholder key the builder did not expand; the scan in FOLLOWUPS.md found the rest). Written by the session. Owner 2026-11-30 \"All sixteen now\": the two AU-9 lines the full gate still failed and the MINOR findings the writers found off their lists.",
  "lines": [
   {
    "key": "POSITION piancai_day_branch · domain_climb.Love.lived",
@@ -62,6 +62,83 @@
    "now": "What you struggle with at home reappears in the people after you, and breaking the habit in yourself first keeps them from inheriting it.",
    "gate_problems": [
     "AU-4: \"inheriting\"; the base line stays in the station behind its lived and coming versions"
+   ]
+  },
+  {
+   "key": "TG_PATTERN sha_yin_xiang_sheng · domain_lines.Career",
+   "now": "Underneath, you come out of every hard stretch at work more senior than you went in, and the pattern grows stronger with age.",
+   "gate_problems": [
+    "AU-9: the \"come out of … than you went in\" frame"
+   ]
+  },
+  {
+   "key": "POSITION piancai_year_stem · domain_climb.Family.lived",
+   "now": "An older relative in your first home kept an open door and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household.",
+   "gate_problems": [
+    "AU-9: \"first home\" in four Year Family lived beats (at most three)"
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_branch · domain_climb.Career.lived_past",
+   "now": "From your late teens to your mid-thirties you asked for the hard assignment, the failing project or the client nobody else could handle. You came out of each crisis more trusted, until the hardest work reached you first.",
+   "gate_problems": [
+    "DC-003 (MINOR, AU-9): the \"came out of each crisis more trusted\" frame"
+   ]
+  },
+  {
+   "key": "POSITION qisha_month_stem · domain_climb.Career.lived_past",
+   "now": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the deal rescued. You were promoted after the worst weeks, each time for the nerve you showed when the work was close to collapse.",
+   "gate_problems": [
+    "CR-006 (MINOR): \"nerve\" belongs to the Rival"
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_branch · domain_climb.Health.lived",
+   "now": "In your first years you were hardy, slow to complain and the last to quit a tough game. Your nerve carried you through hard weeks most children never faced, long before you were fifteen.",
+   "gate_problems": [
+    "CR-006 (MINOR): \"nerve\" belongs to the Rival"
+   ]
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Social.lived_past",
+   "now": "Through your Rising Chapter your closest friends at work came out of shared breaks and long evenings, the colleagues you ate with. Your jobs came through those friends, each one offered over a meal before you had started looking.",
+   "gate_problems": [
+    "DE-007 (MINOR): \"Your jobs came through those friends\" is a Career claim on the Social page"
+   ]
+  },
+  {
+   "key": "POSITION zhengcai_month_stem · domain_climb.Wealth.lived_past",
+   "now": "Through your Rising Chapter the money you counted on was the salary, raised a step at a time and planned for well in advance. You kept to your plan through lean months and good ones, building savings that grew every year.",
+   "gate_problems": [
+    "DB-003 (MINOR): \"savings that grew every year\" clashes with the other beat of the gate"
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Career.headline",
+   "now": "Authority keeps finding you, and the hard tests with it.",
+   "gate_problems": [
+    "DB-030 (MINOR): the headline reads as the Magistrate (a role given)"
+   ]
+  },
+  {
+   "key": "POSITION qisha_year_stem · domain_climb.Career.recognition",
+   "now": "You end up in charge in most places you work, before you have asked for it. Because hard tests feel familiar to you, you take on serious work that makes others nervous. You rise through the hardest jobs and find easy ones dull within months.",
+   "gate_problems": [
+    "DB-030 (MINOR): the first sentence reads as the Magistrate (rank)"
+   ]
+  },
+  {
+   "key": "POSITION shishen_month_stem · domain_climb.Career.recognition",
+   "now": "Your best work comes when you like it, and everyone around you can tell the difference within a week. Since pleasure is what keeps you going, a joyless job empties you out faster than a demanding one. You do your finest making in a good mood, at your own pace and with time to rest between.",
+   "gate_problems": [
+    "the brief bans \"you can\" (\"everyone around you can tell\")"
+   ]
+  },
+  {
+   "key": "POSITION zhengyin_day_branch · domain_climb.Family.recognition",
+   "now": "You make your household gentle, with voices kept low and nobody left out. Because care is what steadies you, you look after the calm at home before anything else, and some arguments get smoothed over without ever being settled. You end most days having looked after everyone in the house except yourself.",
+   "gate_problems": [
+    "DA-07 (MINOR): the cost is a carer's self-neglect, where the Sage's is being sheltered and staying safe"
    ]
   }
  ]

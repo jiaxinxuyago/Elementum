@@ -23,26 +23,26 @@
     "reading": "From your late forties you speak more freely each year, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you say it in public, and some who hold rank resent it. You pass your talent to the people after you, along with your dislike of being told what to do.",
     "teaser": "You do your boldest work in later life, and you say things plainly enough for the young to quote you.",
     "domain_readings": {
-      "Career": "Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember.",
-      "Growth": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to. You look for new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candour matures into wisdom on schedule."
+      "Career": "In your Late Chapter your filters thin out just as your craft peaks, and that mix makes your work dangerous and wonderful at once. You have no wish to retire into rest. You treat your later working years as a fresh start and put your sharpest ideas into them.",
+      "Growth": "You keep growing with an edge through your Late Chapter, as long as you keep changing what you work on and who you do it for. You look for new formats, new audiences and new fights worth having. Sameness dulls you, and each unfamiliar setting turns more of your candour into wisdom."
     },
     "life_chapter": null,
     "relations": "You are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too.",
     "turn_catalyst": "If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think.",
     "turn_friction": "When you deliver your truths at full wattage, people around you stop listening. Put some warmth in the light and your message lands further.",
     "shadow_line": "When having the last word becomes your only goal, you end up right, loud and alone.",
-    "health_line": "You rally for big occasions and crash afterward, and your energy keeps that rhythm through your Late Chapter. Build rest into every encore.",
+    "health_line": "You rally for big occasions and run flat afterwards, a rhythm your energy keeps through your Late Chapter. You stay well when you plan the rest that follows each one.",
     "domain_climb": {
       "Career": {
         "headline": "Your work says what others will not.",
         "recognition": "You do your best work where you can say what you think, and a job that asks for quiet manners tires you. Because your skill has grown faster than your patience for rules, you are better at the job than many who manage it. You judge yourself by the work alone, never by the rank of whoever praised it.",
-        "lived": "Your work has grown bolder in your Late Chapter, and you have said in public what you once kept back. You have outlasted the jobs that wanted a quieter voice, doing better work in each one that replaced them.",
+        "lived": "In your Late Chapter you have said in public what you once kept back, and your work has turned bolder each year. You have moved on from the posts that wanted a quieter voice, and each one that followed has had the finest work you have done.",
         "ahead": "Once your Late Chapter opens, you put your influence into what you say rather than into rank, and people begin to repeat it. You hear your own voice in the way the people after you argue with you, sharp lines and all."
       },
       "Growth": {
         "headline": "You grow by breaking the rule you were given.",
         "recognition": "You grow where someone has said a thing cannot be done, a rule to question or a method to beat. Because being told how bores you before it tires you, you leave a settled position sooner than others think wise. You speak more plainly after every break, whatever it costs you.",
-        "lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You have grown more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+        "lived": "In your Late Chapter you have said out loud what the people near you kept quiet about, and rebuilt your way of working around it. You have grown more from each fresh start than in the calmer years before, though every one looked risky to everyone watching.",
         "ahead": "Once your Late Chapter opens, you argue with more care, and the people who once called you difficult start calling you wise. You keep your edge in these years by finding one settled idea after another to question."
       }
     },
@@ -98,7 +98,12 @@
         "defline": "The Virtuoso stands at your Hour Gate, in plain view: your later years are when people hear you most clearly.",
         "teaser": "Your late work will be your boldest, and the young will quote you. Those after you inherit your talent and your allergy to instruction, so teach by example.",
         "reading": "In later life you do your boldest work, at a point when most people expect you to ease off. Because saying the true thing matters more to you than a title, you speak more freely each year, and some who hold rank resent it. You keep changing while there is something new to learn. You pass your talent to the people after you, children or younger relatives or someone you train, along with your dislike of being told what to do.",
-        "relations": "You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too."
+        "relations": "You hand your talent down to gifted, headstrong children and students, and its allergy to instruction comes with it. Teach them by showing, not from a syllabus. They take exactly what they need, which is how you learned too.",
+        "domain_climb.Career.lived": "Your work has grown bolder in your Late Chapter, and you have said in public what you once kept back. You have outlasted the jobs that wanted a quieter voice, doing better work in each one that replaced them.",
+        "domain_climb.Growth.lived": "In your Late Chapter you have said out loud what others kept quiet about, and changed your way of working because of it. You have grown more from each break than in the calmer years before, though each one looked risky to everyone watching.",
+        "health_line": "You rally for big occasions and crash afterward, and your energy keeps that rhythm through your Late Chapter. Build rest into every encore.",
+        "domain_readings.Career": "Your work turns boldest in your Late Chapter, when your filters thin out just as your craft peaks, a mix that is dangerous and wonderful at once. Retirement as rest is not for you. Plan a late act worth quoting, because the last stage you stand on is the one people remember.",
+        "domain_readings.Growth": "You keep growing with an edge right through your Late Chapter, as long as you keep changing the stage you play to. You look for new formats, new audiences and new fights worth having. Sameness ages you faster than the years do. Book an unfamiliar venue at every age, and your candour matures into wisdom on schedule."
       }
     }
   },
@@ -319,6 +324,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

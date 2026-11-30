@@ -20,30 +20,30 @@
       "Health"
     ],
     "defline": "The Artisan holds your strongest seat, inside your Month Gate. Your working years run on steady craft and a body kept well.",
-    "reading": "You do your work quietly and without fuss, and over the years you produce more than people who make more noise. Because your energy comes from sleep, food and routine, your work rises and falls with how well you are living. You do your best in making, feeding or teaching, and you keep improving at it long after others have peaked.",
-    "teaser": "You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them.",
+    "reading": "In your Rising Chapter you put your best energy into learning a craft properly, at work or in your studies. Because making things settles you, you practise for the enjoyment of it more than for anyone’s praise. You pay for it in time with friends and family, because practice takes the evenings they hoped to share with you.",
+    "teaser": "You carry craft in your bones, and you get ahead of louder people through quiet and steady practice at whatever you study or build.",
     "domain_readings": {
-      "Career": "You run on craft at work, producing steadily through the decades, without drama and better than louder people manage. You are suited to making, feeding, teaching or tending. You also do well in any field where your hands know things. Guard your routine like the machinery it is, because your career runs exactly as well as your habits do.",
-      "Health": "Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better towards its end."
+      "Career": "You are suited to making, teaching or caring work, and to any field where your hands come to know things. You learn fastest with the tools in your hands, and the theory makes sense to you once you have tried it. You earn trust at work through output people can hold, a finished piece rather than a promise.",
+      "Health": "You stay well on a steady routine of regular meals, movement you enjoy and enough sleep. You bounce back quickly with honest rest, and a slow Sunday restores you more than an extra hour of practice. You look after your body the way you look after your tools, because both decide how good the work is."
     },
     "life_chapter": null,
-    "relations": "You work best among fellow makers and colleagues who respect craft. Mentors taught you by hand, and in time apprentices watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along.",
+    "relations": "You work best among fellow makers and colleagues who respect craft. Mentors teach you by hand, and in time younger people come to watch yours. Your family learns to look for you wherever the work is, and part of what you make has been for them all along.",
     "turn_catalyst": "If your bench sits idle, you put off practice even though the skill is still in your hands. Return to a little making each day, since routine restarts you.",
     "turn_friction": "When craft takes over, you make the workshop your whole world and perfect the work while your life outside it goes untended. Close the bench at a fixed hour.",
     "shadow_line": "You start hiding in your making when it goes too far, turning out beautiful work while you yourself go unvisited.",
-    "health_line": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practise.",
+    "health_line": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. You notice tiredness first as a dip in quality.",
     "domain_climb": {
       "Career": {
         "headline": "Your career runs on craft and good habits.",
         "recognition": "Your best work comes from a skill you enjoy, in fields where the hands or the senses know things. Because the work itself is the pleasure, you stay with what you already do well, and you let harder chances pass. You are seldom the loudest on a team, though your work is the work that holds up.",
-        "lived": "You have built your skill quietly since your late teens, through practice more than ambition, in work that let you make or tend something. In time the people around you came to call your skill a gift, and you knew it had come one day at a time.",
-        "lived_past": "From sixteen to your mid-thirties you built your skill quietly, by practice more than ambition, in work that let you make or tend something. You knew it had come one day at a time, even when the people around you called it a gift."
+        "lived": "Since your late teens you have learned a craft quietly, through practice more than ambition, in jobs where you made or tended something. You have heard people call it a gift, although you built it one day at a time.",
+        "lived_past": "From sixteen to your mid-thirties you learned a craft quietly, through practice more than ambition, in jobs where you made or tended something. You heard people call it a gift, although you had built it one day at a time."
       },
       "Health": {
         "headline": "Your work is only as good as your sleep.",
         "recognition": "Your body and your work move together, and both run best on regular meals and real rest. Because you enjoy your work as much as your food and sleep, busy months push your meals late and your nights short, and your energy drops. You notice tiredness in your work before you feel it, and a few good nights set you right.",
-        "lived": "Your energy has followed your routine closely since your late teens, high in the months you slept and ate well and flat when either slipped. You have come back from every hard stretch through good meals and long sleep, never through willpower.",
-        "lived_past": "Your energy followed your routine closely across your Rising Chapter, high in the months you slept and ate well and flat when either slipped. You came back from every hard stretch through good meals and long sleep, never through willpower."
+        "lived": "From sixteen on you have built a daily routine and kept to it, with fixed hours for eating and an early bedtime before any big day. You have leaned on that routine through crowded weeks far more than on willpower.",
+        "lived_past": "From sixteen to your mid-thirties you built a daily routine and kept to it, with fixed hours for eating and an early bedtime before any big day. You leaned on that routine through crowded weeks far more than on willpower."
       }
     },
     "__ore": {
@@ -80,7 +80,17 @@
         "health_line": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practice."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Artisan holds your strongest seat, inside your Month Gate: your working years run on steady craft and a body kept well."
+        "defline": "The Artisan holds your strongest seat, inside your Month Gate: your working years run on steady craft and a body kept well.",
+        "domain_climb.Career.lived": "You have built your skill quietly since your late teens, through practice more than ambition, in work that let you make or tend something. In time the people around you came to call your skill a gift, and you knew it had come one day at a time.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you built your skill quietly, by practice more than ambition, in work that let you make or tend something. You knew it had come one day at a time, even when the people around you called it a gift.",
+        "domain_climb.Health.lived": "Your energy has followed your routine closely since your late teens, high in the months you slept and ate well and flat when either slipped. You have come back from every hard stretch through good meals and long sleep, never through willpower.",
+        "domain_climb.Health.lived_past": "Your energy followed your routine closely across your Rising Chapter, high in the months you slept and ate well and flat when either slipped. You came back from every hard stretch through good meals and long sleep, never through willpower.",
+        "teaser": "You carry craft in your bones, and in your prime you outdo louder people with steady, quiet work. Guard your health and routine, since your output runs on them.",
+        "reading": "You do your work quietly and without fuss, and over the years you produce more than people who make more noise. Because your energy comes from sleep, food and routine, your work rises and falls with how well you are living. You do your best in making, feeding or teaching, and you keep improving at it long after others have peaked.",
+        "relations": "You work best among fellow makers and colleagues who respect craft. Mentors taught you by hand, and in time apprentices watch your hands. Your family learns to look for you in the workshop. Invite them in now and then, because part of the craft was for them all along.",
+        "health_line": "Your body and craft share one engine, so strain shows in your work before it shows in the mirror. When quality dips, sleep before you practise.",
+        "domain_readings.Career": "You run on craft at work, producing steadily through the decades, without drama and better than louder people manage. You are suited to making, feeding, teaching or tending. You also do well in any field where your hands know things. Guard your routine like the machinery it is, because your career runs exactly as well as your habits do.",
+        "domain_readings.Health": "Your body is your production line, and your output rises with sleep, drops when you skip meals and comes back with honest rest. Treat your health as a work asset with a maintenance schedule. Keep to that schedule and you set yourself up for a rare working life, long and calm and better towards its end."
       }
     }
   },
@@ -247,6 +257,66 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Health.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Health.lived_past",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

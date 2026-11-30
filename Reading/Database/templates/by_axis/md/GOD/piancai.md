@@ -32,18 +32,18 @@
 | `family_element.appetite` | value, growth, and the things worth having |
 | `family_element.notAlone` | not money alone, but everything you treat as worth acquiring and tending |
 | `ruling_domains` | Wealth · Family · Social |
-| `decade_lines.Wealth.helping.ahead` | Money comes through openings, an offer or a sale or a well-timed move, more than through regular pay. You take more chances with it than you are used to, and most of them pay. |
-| `decade_lines.Wealth.helping.lived` | Openings came your way, through a timely move, a chance offer or someone who knew someone. You grew bolder with money that reached you by routes regular pay never took. |
-| `decade_lines.Wealth.heavy.lived` | Easy money came and went, and each windfall left as fast as it arrived. You chased too many openings at once and held on through the one steady source you kept. |
-| `decade_lines.Wealth.heavy.ahead` | Chances multiply and spread you thin, with more offers and requests than you can follow. You come through by letting most of them pass and backing the few that already pay. |
-| `decade_lines.Family.helping.ahead` | Your family widens through new relatives, friends who become kin and a door kept open to visitors. You spend more on the people around you than you used to and mind it less than you thought. |
-| `decade_lines.Family.helping.lived` | Your household opened outward through travel, new relatives and friends who became family. You kept the door wide and gave generously to everyone who came through it. |
-| `decade_lines.Family.heavy.lived` | Plans and people far from home pulled you away, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared. |
-| `decade_lines.Family.heavy.ahead` | Distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home. |
-| `decade_lines.Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other. |
-| `decade_lines.Social.helping.lived` | Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them. |
+| `decade_lines.Wealth.helping.ahead` | You make money through openings, an offer or a sale or a well-timed move, more than through regular pay. You take more chances with it than you are used to, and most of them pay. |
+| `decade_lines.Wealth.helping.lived` | You caught openings as they came, through a timely move, a chance offer or someone who knew someone. You grew bolder with money that reached you by routes regular pay never took. |
+| `decade_lines.Wealth.heavy.lived` | You saw easy money come and go, and each windfall left as fast as it arrived. You chased too many openings at once and held on through the one steady source you kept. |
+| `decade_lines.Wealth.heavy.ahead` | You meet more chances than you have time to follow, and the offers and requests spread you thin. You keep your balance by letting most of them pass and backing the few that already pay. |
+| `decade_lines.Family.helping.ahead` | You widen your family through new relatives, friends who become kin and a door kept open to visitors. You spend more on the people around you than you used to and mind it less than you thought. |
+| `decade_lines.Family.helping.lived` | You opened your household outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face. |
+| `decade_lines.Family.heavy.lived` | You followed plans and people far from home, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared. |
+| `decade_lines.Family.heavy.ahead` | You let distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home. |
+| `decade_lines.Social.helping.ahead` | You keep meeting people through new places and new groups, and each one leads to more. You make friends faster than you get round to introducing them to each other. |
+| `decade_lines.Social.helping.lived` | You widened your circle through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them. |
 | `decade_lines.Social.heavy.lived` | Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
-| `decade_lines.Social.heavy.ahead` | You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings. |
+| `decade_lines.Social.heavy.ahead` | You meet more people than you have time for, and old friends see less of you. You stay steady by giving your time to the few new contacts who open a real door and letting the busy evenings go. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -113,3 +113,14 @@
 | `retired_2026-11-14_rulings_round.decade_lines.Social.heavy.ahead` | You meet more people in these years than you can keep up with, and old friends see less of you. A small group who knew you before this busy decade stays close, and you return to them again and again. |
 | `retired_2026-11-29_reaudit.decade_lines.Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You will make friends faster than you can introduce them to each other. |
 | `retired_2026-11-29_reaudit.decade_lines.Social.heavy.lived` | Acquaintances crowded your life, and you knew people in many places without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
+| `retired_2026-11-29_au.decade_lines.Wealth.helping.ahead` | Money comes through openings, an offer or a sale or a well-timed move, more than through regular pay. You take more chances with it than you are used to, and most of them pay. |
+| `retired_2026-11-29_au.decade_lines.Wealth.helping.lived` | Openings came your way, through a timely move, a chance offer or someone who knew someone. You grew bolder with money that reached you by routes regular pay never took. |
+| `retired_2026-11-29_au.decade_lines.Wealth.heavy.lived` | Easy money came and went, and each windfall left as fast as it arrived. You chased too many openings at once and held on through the one steady source you kept. |
+| `retired_2026-11-29_au.decade_lines.Wealth.heavy.ahead` | Chances multiply and spread you thin, with more offers and requests than you can follow. You come through by letting most of them pass and backing the few that already pay. |
+| `retired_2026-11-29_au.decade_lines.Family.helping.ahead` | Your family widens through new relatives, friends who become kin and a door kept open to visitors. You spend more on the people around you than you used to and mind it less than you thought. |
+| `retired_2026-11-29_au.decade_lines.Family.helping.lived` | Your household opened outward through travel, new relatives and friends who became family. You kept the door wide and gave generously to everyone who came through it. |
+| `retired_2026-11-29_au.decade_lines.Family.heavy.lived` | Plans and people far from home pulled you away, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared. |
+| `retired_2026-11-29_au.decade_lines.Family.heavy.ahead` | Distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home. |
+| `retired_2026-11-29_au.decade_lines.Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other. |
+| `retired_2026-11-29_au.decade_lines.Social.helping.lived` | Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them. |
+| `retired_2026-11-29_au.decade_lines.Social.heavy.ahead` | You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings. |

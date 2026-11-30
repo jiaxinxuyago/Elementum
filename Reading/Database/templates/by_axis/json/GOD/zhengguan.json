@@ -161,6 +161,16 @@
       },
       "retired_2026-11-29_reaudit": {
         "decade_lines.Career.helping.ahead": "You take on a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it."
+      },
+      "retired_2026-11-29_au": {
+        "decade_lines.Family.helping.ahead": "A proper place in the family comes to you, as the reliable one with a role and a duty. You earn a standing among your relatives that holds for years to come.",
+        "decade_lines.Family.helping.lived": "Order and good manners shaped your home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them.",
+        "decade_lines.Family.heavy.lived": "Family duty weighed on you, with expectations that left you little say in your own life. You did what was asked of you well and came out of it with a respect you had earned.",
+        "decade_lines.Family.heavy.ahead": "Obligations at home pile up, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone.",
+        "decade_lines.Career.helping.lived": "Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well.",
+        "decade_lines.Career.heavy.lived": "Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you were carried to better posts later by your record.",
+        "decade_lines.Career.heavy.ahead": "Hierarchy presses on your work, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself.",
+        "decade_lines.Social.heavy.ahead": "Duty presses on your friendships, and social life feels more like obligation than pleasure. Your good name holds, and each promise kept steadies you a little more."
       }
     },
     "ruling_domains": [
@@ -171,22 +181,22 @@
     "decade_lines": {
       "Family": {
         "helping": {
-          "ahead": "A proper place in the family comes to you, as the reliable one with a role and a duty. You earn a standing among your relatives that holds for years to come.",
-          "lived": "Order and good manners shaped your home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them."
+          "ahead": "You take a proper place in the family, as the reliable one with a role and a duty. You earn a standing among your relatives that holds for years to come.",
+          "lived": "You lived by order and good manners at home, and everyone knew their place and their duties. You earned respect in your family by keeping its rules and felt secure inside them."
         },
         "heavy": {
-          "lived": "Family duty weighed on you, with expectations that left you little say in your own life. You did what was asked of you well and came out of it with a respect you had earned.",
-          "ahead": "Obligations at home pile up, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone."
+          "lived": "You felt family duty weigh on you, with expectations that left you little say in your own life. You did what was asked of you well and earned real respect for it.",
+          "ahead": "You shoulder more obligations at home, with duties to the people who rely on you and a family name to uphold. You meet them faithfully while guarding a part of your life that belongs to you alone."
         }
       },
       "Career": {
         "helping": {
           "ahead": "You step into a clear role with real responsibility. You are trusted with more than before, and the trust outlasts the work that earned it.",
-          "lived": "Recognition came the proper way, through good work noticed by the right people. You earned a place you could be proud of and carried its responsibility well."
+          "lived": "You gained recognition the proper way, through good work noticed by the right people. You earned a place you could be proud of and lived up to its responsibility."
         },
         "heavy": {
-          "lived": "Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you were carried to better posts later by your record.",
-          "ahead": "Hierarchy presses on your work, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself."
+          "lived": "Rules and rank pressed on your work, and you followed procedure long after it stopped helping. Reliable to a fault, you rose to better posts later because your record spoke for you.",
+          "ahead": "You answer to a tighter hierarchy, and each new duty adds to rules that are already strict. You keep your good name and hold on through the part of the work you shape yourself."
         }
       },
       "Social": {
@@ -196,7 +206,7 @@
         },
         "heavy": {
           "lived": "What was proper ruled your social life, and you kept company with people you were expected to know. You were respected and a little lonely, held up by a role that gave you standing among them.",
-          "ahead": "Duty presses on your friendships, and social life feels more like obligation than pleasure. Your good name holds, and each promise kept steadies you a little more."
+          "ahead": "You feel duty pressing on your friendships, and you go out more from obligation than for pleasure. You hold on to your good name, steadied a little more by each promise you honour."
         }
       }
     }
@@ -355,6 +365,54 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-031 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): It opens like the General decade beside it (\"You take on hard assignments\")."
+    },
+    {
+      "field": "decade_lines.Family.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Family.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Family.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Family.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Social.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

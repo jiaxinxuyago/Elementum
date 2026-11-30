@@ -20,28 +20,28 @@
       "Wealth"
     ],
     "defline": "The Rival lives inside your Year Gate. In your first home almost everything was shared, and almost everything was claimed.",
-    "reading": "As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Because nothing at home stayed yours for long, you learned to give quickly and to keep a quiet count. Your family reaches for your help and your money first, and you say yes before you have worked out what it costs.",
-    "teaser": "You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first.",
+    "reading": "As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Because nothing at home stayed yours for long, you learned to give quickly and to keep a quiet count. As an adult you say yes to family before you have worked out what it costs you.",
+    "teaser": "You grew up where mine and yours blurred, and you learned that loose money costs you relationships before it costs you cash.",
     "domain_readings": {
-      "Family": "As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive.",
-      "Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow your money best with the limits your first home lacked. Keep one private account and one giving budget, and your generosity becomes a joy again."
+      "Family": "You learned at home that a family runs on who asks first and who asks loudest. You stay close to your relatives when the terms between you are spoken out loud, and you pay for it when they are left loose.",
+      "Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow it best inside the limits your first home lacked. You give gladly when some of it is yours alone, and you resent giving when all of it is open to a claim."
     },
     "life_chapter": null,
-    "relations": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing.",
-    "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favour this season, since they owe you plenty.",
+    "relations": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you.",
+    "turn_catalyst": "When your competitive side runs low, you let relatives take the bigger share and say nothing. Ask for your part out loud once this season.",
     "turn_friction": "You let every relative act as a stakeholder in your wallet when sharing gets out of hand. Set your limits kindly and hold them plainly.",
     "shadow_line": "You grow resentful when you give too much, keeping receipts for each gift and reading them aloud.",
-    "health_line": "You spend your reserves on people, and family seasons drain you further than you notice. Plan some time alone to recover after each gathering.",
+    "health_line": "You spend your reserves on people, and busy family seasons drain you further than you notice. You recover fastest with a quiet day alone after each gathering.",
     "domain_climb": {
       "Family": {
         "headline": "What is yours is also your family's.",
         "recognition": "You treat family as people with a natural claim on your time, your space and your money. Because sharing was how your first home held together, refusing a relative feels like disloyalty to you. You give without fuss, though privately you keep score of who takes the most.",
-        "lived": "Your first home shared out its clothes, its space and its attention among several children, and you learned early to claim your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more."
+        "lived": "When you were small, clothes and attention were divided among several children, and you learned early to stand up for your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more."
       },
       "Wealth": {
         "headline": "You give money easily and keep track of it.",
-        "recognition": "You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. Your own money grows slowly while the family's claims stay open, leaving you generous and short at once.",
-        "lived": "Growing up you watched money shared from hand to hand around the family, and little of it was written down. By fifteen you had given away more than you could spare and learned which relatives paid back."
+        "recognition": "You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. You grow your own money slowly while the family's claims stay open, which leaves you generous and short at once.",
+        "lived": "Growing up you watched cash pass from hand to hand among your relatives, and little of it was ever written down. By fifteen you had given away more than you could spare and learned which of them repaid what they borrowed."
       }
     },
     "__ore": {
@@ -78,7 +78,17 @@
         "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favor this season, since they owe you plenty."
       },
       "retired_2026-11-29_au": {
-        "defline": "The Rival lives inside your Year Gate: in your first home almost everything was shared, and almost everything was claimed."
+        "defline": "The Rival lives inside your Year Gate: in your first home almost everything was shared, and almost everything was claimed.",
+        "domain_climb.Family.lived": "Your first home shared out its clothes, its space and its attention among several children, and you learned early to claim your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more.",
+        "domain_climb.Wealth.recognition": "You lend to family before you have finished saving for yourself, and you rarely ask for it back. Because money at home was always pooled, a private account feels slightly selfish to you. Your own money grows slowly while the family's claims stay open, leaving you generous and short at once.",
+        "domain_climb.Wealth.lived": "Growing up you watched money shared from hand to hand around the family, and little of it was written down. By fifteen you had given away more than you could spare and learned which relatives paid back.",
+        "teaser": "You grew up where mine and yours blurred, which left you generous and watchful at once. Share on purpose, because being loose with money costs you relationships first.",
+        "reading": "As a child you shared a bed or a bike or a birthday with a sibling or a cousin who wanted their turn. Because nothing at home stayed yours for long, you learned to give quickly and to keep a quiet count. Your family reaches for your help and your money first, and you say yes before you have worked out what it costs.",
+        "relations": "Your brothers, sisters and cousins shared your whole childhood with you, and they still reach for you first. When they ask you for help, that is love in its work clothes, the practical way they show they need you. Answer them on purpose, within amounts you set each year, and they stay a blessing.",
+        "turn_catalyst": "You keep giving to your family and get little back, because your habit of receiving has rusted shut. Ask them for one favour this season, since they owe you plenty.",
+        "health_line": "You spend your reserves on people, and family seasons drain you further than you notice. Plan some time alone to recover after each gathering.",
+        "domain_readings.Family": "As a child you lived in a family that pooled money, space, claims and love. That made you generous by reflex and watchful from experience, and you are right to trust both. As an adult, put in writing what your childhood left loose, because clear written terms keep this family warm instead of expensive.",
+        "domain_readings.Wealth": "Since childhood your money has had company, in shared accounts, borrowed sums and the relative whose need arrives before your surplus does. You grow your money best with the limits your first home lacked. Keep one private account and one giving budget, and your generosity becomes a joy again."
       }
     }
   },
@@ -234,6 +244,66 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/rulings.json",
       "date": "2026-11-29",
       "ruling": "owner AU-16 A (2026-11-29): the defline keeps its naming, the colon split into two whole sentences"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

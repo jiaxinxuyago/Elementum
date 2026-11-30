@@ -24,33 +24,33 @@
     "reading": "From your late forties you keep working under pressure, and you would rather carry a heavy load than set it down. Because demanding work is how you know you matter, stopping feels like losing your place, and you keep growing in how calmly you handle strain. You set the pace for the younger people in your family and for anyone you train, and they respect you more than they relax around you.",
     "teaser": "You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently.",
     "domain_readings": {
-      "Career": "You lead to the very end, on boards and councils, and you still get the midnight call because you still pick up. Your authority in later life deepens instead of fading. Keep one campaign running past any retirement age, because purpose is your pension and it pays you in rank.",
-      "Growth": "In your Late Chapter you grow by refining how you lead, with the same force aimed better, used more sparingly and steered more wisely. You learn to win without spending soldiers. Mentor the fierce young people around you, because teaching them restraint is your final promotion.",
+      "Career": "In your Late Chapter you still take the hard cases, the rescue job and the crisis others step back from, and you still answer the midnight call. Your authority deepens under pressure instead of fading. You stay sharpest with one demanding project running past any retirement age, because a hard test suits you.",
+      "Growth": "In later life you lead with the same force aimed better, used more sparingly and steered more wisely, and that refining is how you grow. You learn to win without spending soldiers. Teaching fierce young people the restraint you learned takes you furthest of all.",
       "Family": "In your family you are the one who holds steady, and the people close to you feel your protection more than your softness, though they lean on both. When a crisis comes they call you first, because you stay calm under fire and you know what to do next."
     },
     "life_chapter": null,
     "relations": "You shape the younger people you bring along by how much you ask of them, and your delivery leaves its mark. They carry your words into their own work and their own hard weeks. They remember your rare tender word long after your many instructions.",
-    "turn_catalyst": "When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer.",
-    "turn_friction": "Once the battles are over, you keep giving orders and run your home like a garrison. Drop one house rule every season.",
+    "turn_catalyst": "When you turn down the hard jobs your authority is ready for, you leave your post empty. Answer the next call for help, since steadying others is your best work.",
+    "turn_friction": "When your authority takes over at home, you keep giving orders and run the place like a garrison. Drop one house rule every season.",
     "shadow_line": "When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them.",
-    "health_line": "Your strength in later life is real, and you hoard tension in your body as well. Take your armour off every night, with a small ritual if that helps.",
+    "health_line": "Your strength in later life is real, and you hoard tension in your body as well. You loosen up best with a small evening ritual that takes the armour off.",
     "domain_climb": {
       "Career": {
         "headline": "You come alive when the work gets hard.",
         "recognition": "You are the one handed the crisis and the deadline nobody else will carry. Because pressure is where you feel useful, you take on the hard jobs other people step away from. What you find hardest is a calendar with nothing urgent in it, which you fill fast.",
-        "lived": "In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the project already failing. You came out of each one with more nerve than you took in, and with a name as the person to call.",
+        "lived": "In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the team already under strain. You have built a name on those rescues as the person to call.",
         "ahead": "Once your Late Chapter opens, you take the hardest work people have, the turnaround or the fight that others back away from. You stay in the thick of it longer than most, still called in when others your age have stopped being asked."
       },
       "Growth": {
         "headline": "You grow by using your strength with more care.",
         "recognition": "You change by getting better at pressure, using less force to get the same result. Because you have tested yourself so many times, you know your limits well, and you spend your energy where it counts. You lose your temper less than you did, winning more ground by waiting.",
-        "lived": "The hard tests have kept coming in your Late Chapter, and you have met them with better timing and a cooler head. You have picked the battles that mattered and let the rest pass, making fewer enemies than in your younger fights.",
+        "lived": "In your Late Chapter you have met each hard test with sharper timing and a cooler head than in your younger fights. You have picked the battles that mattered and let the rest pass, and made far fewer enemies than you once did.",
         "ahead": "Once your Late Chapter opens, you meet tests of nerve more than of strength, with a calm that surprises people who knew you younger. You trade force for precision with every year, saving your hardest push for the one moment that decides it."
       },
       "Family": {
         "headline": "Your family learns to rise to your pressure.",
         "recognition": "You protect your family by making them strong, the hard lesson given early and the risk faced together. Because you trust pressure to build people, you push the young ones harder than outsiders and stand closest to them in a crisis. You are at your best with them in a storm, and less sure of yourself on the calm days.",
-        "lived": "The people after you have brought you their hardest weeks in your Late Chapter, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next.",
+        "lived": "Through your Late Chapter you have been the one the people after you bring their hardest weeks to, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next.",
         "ahead": "Once your Late Chapter opens, you lend the people after you the nerve you showed them as they take on fights of their own. You soften with them as they toughen, the one they want beside them when the stakes are real."
       }
     },
@@ -115,7 +115,15 @@
         "teaser": "You keep command to the end, and younger people both fear you and follow you. Your later authority is real, so soften your orders and their loyalty doubles.",
         "reading": "You keep working under pressure in later life, and people go on bringing you the hard problems because you still take them. Because demanding work is how you know you matter, stopping feels like losing your place, and you keep growing in how calmly you carry the load. You set the standard for the people who come after you, children or younger relatives or someone you train, and they respect you more than they relax around you.",
         "relations": "You shape your children and the juniors you train with your standards, and your delivery leaves its mark on them. They carry your words to their own teams. Give them one tender word for every ten instructions, because that ratio is what they remember.",
-        "domain_readings.Family": "You pass your standards down to your children, and they wince at the way you deliver them. Your family feels your protection more than your softness, and leans on both. Give your orders more gently and you win twice the loyalty. Praise them before you correct them each time, because they have measured themselves against you for decades."
+        "domain_readings.Family": "You pass your standards down to your children, and they wince at the way you deliver them. Your family feels your protection more than your softness, and leans on both. Give your orders more gently and you win twice the loyalty. Praise them before you correct them each time, because they have measured themselves against you for decades.",
+        "domain_climb.Career.lived": "In your Late Chapter you have been the one asked to lead when things went wrong, the rescue job or the project already failing. You came out of each one with more nerve than you took in, and with a name as the person to call.",
+        "domain_climb.Growth.lived": "The hard tests have kept coming in your Late Chapter, and you have met them with better timing and a cooler head. You have picked the battles that mattered and let the rest pass, making fewer enemies than in your younger fights.",
+        "domain_climb.Family.lived": "The people after you have brought you their hardest weeks in your Late Chapter, and you have pushed them to face what scared them. You have watched them come through tougher than they expected, each test leaving them less afraid of the next.",
+        "turn_catalyst": "When you decline the service your authority is ready for, you leave your post empty. Answer the next call, since these years honour the people who still answer.",
+        "turn_friction": "Once the battles are over, you keep giving orders and run your home like a garrison. Drop one house rule every season.",
+        "health_line": "Your strength in later life is real, and you hoard tension in your body as well. Take your armour off every night, with a small ritual if that helps.",
+        "domain_readings.Career": "You lead to the very end, on boards and councils, and you still get the midnight call because you still pick up. Your authority in later life deepens instead of fading. Keep one campaign running past any retirement age, because purpose is your pension and it pays you in rank.",
+        "domain_readings.Growth": "In your Late Chapter you grow by refining how you lead, with the same force aimed better, used more sparingly and steered more wisely. You learn to win without spending soldiers. Mentor the fierce young people around you, because teaching them restraint is your final promotion."
       }
     }
   },
@@ -386,6 +394,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }

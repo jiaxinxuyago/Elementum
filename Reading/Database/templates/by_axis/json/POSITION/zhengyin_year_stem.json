@@ -20,23 +20,23 @@
       "Mind"
     ],
     "defline": "The Sage stands at your Year Gate, in plain view. As a child you were seen to be well looked after and well taught.",
-    "reading": "Someone with clear principles raised you, and it showed early in your manners and in the way you spoke to adults. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own.",
+    "reading": "As a child you did your best work with an adult close by, checking in and cheering you on. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own.",
     "teaser": "You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out.",
     "domain_readings": {
-      "Family": "You grew up under the shelter of a principled person, and people still see it in how you carry yourself. That early protection gave you a baseline of trust that most people have to build for themselves, and your family stays your first idea of safety. Pay the shelter forward to someone else, because it was meant to travel.",
+      "Family": "The protection you had at home gave you a baseline of trust that most people have to build for themselves. Your family stays your first idea of safety, and you measure every home you walk into against the one you grew up in.",
       "Mind": "You grew up around adults who answered your questions properly, and your mind still expects every question to have a good answer somewhere. You stay a student in some form in every decade, and that early start keeps working for you while you do."
     },
     "life_chapter": null,
-    "relations": "Growing up you were sheltered by someone principled, your mother, a mentor or an elder whose steadiness was the first floor you stood on. Their protection shaped your bearing. Shelter someone the same way, without being asked and without expecting anything back, because that finishes what they started.",
+    "relations": "A teacher, an elder or a parent kept you steady as a child, and that steadiness was the first solid ground under your feet. You feel the pull to give someone else the same protection, without being asked and without expecting anything back.",
     "turn_catalyst": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you were given works once you ask.",
     "turn_friction": "When you shelter under others too long, their protection turns into a ceiling and you stop growing. Step out from under it on purpose.",
     "shadow_line": "When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives.",
-    "health_line": "You respond to care the way a garden responds to rain, and you flourish visibly when someone tends you. Accept it, since going it alone is not your job here.",
+    "health_line": "You respond to care the way a garden responds to rain, and you flourish when someone tends you. Going it alone drains you faster than it drains most people.",
     "domain_climb": {
       "Family": {
         "headline": "You carry the shelter of your first home.",
         "recognition": "The steady, patient care you had early is the measure you hold family to, and you notice quickly when it is missing. Because your first home gave you shelter and someone to learn from, you go to a relative for support before you go to a friend. In return you look after your family the way it looked after you.",
-        "lived": "Your first home ran on gentle care and help with your schooling, given by an older relative who watched over you. By your teens you had their manners and their love of learning, and people outside the family noticed it in you."
+        "lived": "When you were small, a gentle adult watched over you and helped with your schoolwork. By your teens you had picked up their manners and their love of learning, and people outside the house saw it in you."
       },
       "Mind": {
         "headline": "You are a student for life.",
@@ -78,7 +78,12 @@
         "defline": "The Sage stands at your Year Gate, in plain view: as a child you were seen to be well looked after and well taught.",
         "teaser": "You were sheltered by a principled person, and it shows in how you hold yourself. You inherited learning, and teachers, credentials and protection keep reaching you on time.",
         "turn_catalyst": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you inherited starts working once you ask.",
-        "domain_readings.Mind": "You inherited learning, with credentials, teachers and timely knowledge arriving just before you needed it. You were raised expecting to be taught, and your mind has kept that posture. Stay a student in every decade, because that inheritance pays out only while you are enrolled."
+        "domain_readings.Mind": "You inherited learning, with credentials, teachers and timely knowledge arriving just before you needed it. You were raised expecting to be taught, and your mind has kept that posture. Stay a student in every decade, because that inheritance pays out only while you are enrolled.",
+        "domain_climb.Family.lived": "Your first home ran on gentle care and help with your schooling, given by an older relative who watched over you. By your teens you had their manners and their love of learning, and people outside the family noticed it in you.",
+        "reading": "Someone with clear principles raised you, and it showed early in your manners and in the way you spoke to adults. Because learning was valued at home, teachers took to you early, and help arrived each time you needed it. Older people still trust you on sight. You expect shelter to appear when things go wrong, and you are slower than most to build your own.",
+        "relations": "Growing up you were sheltered by someone principled, your mother, a mentor or an elder whose steadiness was the first floor you stood on. Their protection shaped your bearing. Shelter someone the same way, without being asked and without expecting anything back, because that finishes what they started.",
+        "health_line": "You respond to care the way a garden responds to rain, and you flourish visibly when someone tends you. Accept it, since going it alone is not your job here.",
+        "domain_readings.Family": "You grew up under the shelter of a principled person, and people still see it in how you carry yourself. That early protection gave you a baseline of trust that most people have to build for themselves, and your family stays your first idea of safety. Pay the shelter forward to someone else, because it was meant to travel."
       }
     }
   },
@@ -252,6 +257,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+    },
+    {
+      "field": "domain_climb.Family.lived",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-a.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
+      "date": "2026-11-29",
+      "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
     }
   ]
 }
