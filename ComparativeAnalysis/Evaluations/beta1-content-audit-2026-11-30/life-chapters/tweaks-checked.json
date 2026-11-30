@@ -1,0 +1,887 @@
+[
+ {
+  "id": "XR-025",
+  "source": "cross",
+  "key": "ENERGY order · decade.release.lived.b",
+  "pages": "L110",
+  "criterion": "A2, broken idiom",
+  "quote": "\"You talked things over with a friend who listened, and kept your own counsel.\"",
+  "problem": "To keep your own counsel is to tell no one, so the sentence contradicts itself.",
+  "old": "You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and kept your own counsel.",
+  "fix": "You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and kept your own pace.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "XR-026",
+  "source": "cross",
+  "key": "TEMPLATED tpl_chapters · ground.matches.grow.lived",
+  "pages": "L082",
+  "criterion": "A2, word clash",
+  "quote": "\"because the Metal below matched the Metal and doubled it\"",
+  "problem": "The element is named against itself, and \"the gift\" stands where the element should be named.",
+  "old": "You had all of the gift to use, because the {g} below matched the {e} and doubled it.",
+  "fix": "You had the whole of the {e} to use, because the {g} below was the same energy and doubled it.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "TEMPLATED tpl_chapters · ground.matches.grow and TEMPLATED tpl_chapters · ground.matches.grow.lived: shared run \"the whole of the metal\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "XR-027",
+  "source": "cross",
+  "key": "ENERGY expression · chapter_manual.release",
+  "pages": "L003",
+  "criterion": "the law (the reader is the subject of the last sentence)",
+  "quote": "\"Your standing holds when you use fewer words, since each one lands harder.\"",
+  "problem": "The subject of the last sentence is the reader's standing.",
+  "old": "You find your tongue and your appetite looser this chapter than your chart can use. Your standing holds when you use fewer words, since each one lands harder.",
+  "fix": "You find your tongue and your appetite looser this chapter than your chart can use. You keep your standing when you use fewer words, since each one lands harder.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "XR-028",
+  "source": "cross",
+  "key": "ENERGY order · chapter.day.grow.now",
+  "pages": "none of my ten (catalogue: L078)",
+  "criterion": "N3 A",
+  "quote": "\"which your chart had needed for years\"",
+  "problem": "A grow line claims a lack.",
+  "old": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart had needed for years. You hold a clear place there, with a partner who counts on you and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it.",
+  "fix": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart welcomes. You hold a clear place there, with a partner who counts on you and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "XR-029",
+  "source": "cross",
+  "key": "ENERGY mind · decade.grow.lived.a",
+  "pages": "L003, L110 (24 pages in the catalogue)",
+  "criterion": "N3 A",
+  "quote": "\"a training that finally fitted\"",
+  "problem": "\"Finally\" says the reader waited for it.",
+  "old": "{el} came to you in these years through study, a course or a training that finally fitted. You picked up a way of thinking that you still use.",
+  "fix": "{el} came to you in these years through study, a course or a training that fitted. You picked up a way of thinking that you still use.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G1-007",
+  "source": "group-G1",
+  "key": "ENERGY body · year.core_under",
+  "pages": "L001, L005, L017, L029, L061, L065, L073, L081, L085, L097, L105",
+  "criterion": "N3 A (banned \"short of\" in a grow line), M8",
+  "quote": "\"a strength your chart runs short of\"",
+  "problem": "A welcome line uses the ruled-out phrase, and on L005, L029, L081, L097 and L105 it makes Body read as a need on the same page as the true need year.",
+  "old": "Over a whole year you meet {el}, the energy of Body, a strength your chart runs short of. You stand your ground more easily as equals begin to treat you as one of them.",
+  "fix": "Over a whole year you meet {el}, the energy of Body, a strength your chart is glad of. You stand your ground more easily as equals begin to treat you as one of them.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY body · decade.grow.now and ENERGY body · year.core_under: shared run \"your chart is glad of\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-008",
+  "source": "group-G1",
+  "key": "ENERGY expression · chapter.year.grow.lived",
+  "pages": "L045",
+  "criterion": "A2",
+  "quote": "\"Before you turned sixteen Fire, the energy of Expression, gave your chart an outlet it was glad of.\"",
+  "problem": "With no comma the line reads \"sixteen Fire\", and adding one would make three commas.",
+  "old": "Before you turned sixteen {el}, the energy of Expression, gave your chart an outlet it was glad of. You drew, sang and told stories, and the grown-ups at home clapped for each one. You left childhood sure that your voice was worth hearing.",
+  "fix": "Before you turned sixteen you had {el}, the energy of Expression, as an outlet your chart was glad of. You drew, sang and told stories, and the grown-ups at home clapped for each one. You left childhood sure that your voice was worth hearing.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY expression · chapter.year.grow.lived and ENERGY expression · year.need: shared run \"energy of expression as an\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-009",
+  "source": "group-G1",
+  "key": "ENERGY expression · chapter.year.release.now",
+  "pages": "L085",
+  "criterion": "A2",
+  "quote": "\"Since your first years Metal, the energy of Expression, has put the sharp answer in your mouth before you think.\"",
+  "problem": "The same missing break makes \"your first years Metal\" read as one phrase.",
+  "old": "Since your first years {el}, the energy of Expression, has put the sharp answer in your mouth before you think. You want every treat at once, though your chart pulls the other way. You calm down on a long quiet walk with someone who listens while you talk it all out.",
+  "fix": "Since your first years you have lived with {el}, the energy of Expression, and it puts the sharp answer in your mouth before you think. You want every treat at once, though your chart pulls the other way. You calm down on a long quiet walk with someone who listens while you talk it all out.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY expression · chapter.year.grow.now and ENERGY expression · chapter.year.release.now: shared run \"since your first years you\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-010",
+  "source": "group-G1",
+  "key": "ENERGY body · chapter.hour.grow.now",
+  "pages": "L049, L073",
+  "criterion": "A2",
+  "quote": "\"You have the people after you behind you\"",
+  "problem": "\"after you behind you\" puts two opposite place words side by side and has to be read twice.",
+  "old": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the people after you behind you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide.",
+  "fix": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the backing of the people after you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G1-011",
+  "source": "group-G1",
+  "key": "TEMPLATED tpl_almanac · land.year.clash.year.late",
+  "pages": "L057, L065, L105, L109",
+  "criterion": "A2",
+  "quote": "\"the family you grew up in this year\"",
+  "problem": "The time phrase attaches to \"grew up in\", so the line says the reader grew up this year.",
+  "old": "You meet a shift in an old tie to the family you grew up in this year, a new plan or a new place, and give ground slowly.",
+  "fix": "This year you meet a shift in an old tie to the family you grew up in, a new plan or a new place, and give ground slowly.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "TEMPLATED tpl_almanac · land.year.clash.year.late [land]: a landing says \"this year\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-012",
+  "source": "group-G1",
+  "key": "ENERGY action · chapter_domain.Family.release",
+  "pages": "L065, L069, L081, L101, L105",
+  "criterion": "A2",
+  "quote": "\"than by putting money toward it\"",
+  "problem": "\"it\" has nothing to refer to.",
+  "old": "At home, you count for more this chapter by turning up and helping than by putting money toward it.",
+  "fix": "At home, you count for more this chapter by turning up and helping than by sending money.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G1-013",
+  "source": "group-G1",
+  "key": "ENERGY mind · chapter_domain.Family.grow",
+  "pages": "L001, L017, L061, L085, L089",
+  "criterion": "A2",
+  "quote": "\"in a quiet household rather than a busy one, where you find the ease of being looked after\"",
+  "problem": "\"where\" attaches to the busy household, the opposite of what is meant.",
+  "old": "At home, you settle best this chapter in a quiet household rather than a busy one, where you find the ease of being looked after.",
+  "fix": "At home, you settle best this chapter in a quiet household rather than a busy one, and you find ease in being looked after.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "budget [chapter_domain]: 1 of 1 units use \", and you\" (cap 0, M2): close more of them on a sentence that opens with \"You\" or another shape"
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-014",
+  "source": "group-G1",
+  "key": "ENERGY body · chapter.month.release.lived",
+  "pages": "L053",
+  "criterion": "A2",
+  "quote": "\"for a chart already brimming with it\"",
+  "problem": "\"lived with Metal for a chart\" is the wrong preposition.",
+  "old": "Between your late teens and your mid-thirties you lived with {el}, your own energy, for a chart already brimming with it. Your friends doubled as rivals while you competed for every piece of work. You grew tougher and choosier about your fights, with time alone at the end of each hard week.",
+  "fix": "Between your late teens and your mid-thirties you lived with {el}, your own energy, in a chart already brimming with it. Your friends doubled as rivals while you competed for every piece of work. You grew tougher and choosier about your fights, with time alone at the end of each hard week.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY body · chapter.hour.release.coming and ENERGY body · chapter.month.release.lived: shared run \"energy in a chart already\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-015",
+  "source": "group-G1",
+  "key": "ENERGY mind · chapter.day.release.now",
+  "pages": "L077",
+  "criterion": "C (word clash)",
+  "quote": "\"the energy of Mind, an energy that works against your chart\"",
+  "problem": "\"energy\" twice in four words.",
+  "old": "Since your mid-thirties you have lived at home with {el}, the energy of Mind, an energy that works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day alone and see it through with your hands, and your judgement comes back with use.",
+  "fix": "Since your mid-thirties you have lived at home with {el}, the energy of Mind, which works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day alone and see it through with your hands, and your judgement comes back with use.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G1-016",
+  "source": "group-G1",
+  "key": "TEMPLATED tpl_chapters · ground.presses.release.lived",
+  "pages": "L001, L053",
+  "criterion": "A2 (broken idiom)",
+  "quote": "\"since it paid in force to hold down the Wood beneath it\"",
+  "problem": "\"paid in force\" is not an English idiom, and the sister lines say \"spends some of its force\".",
+  "old": "You met less of the {e} in those years, since it paid in force to hold down the {g} beneath it.",
+  "fix": "You met less of the {e} in those years, since it spent some of its force holding down the {g} beneath it.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "TEMPLATED tpl_chapters · ground.presses.grow and TEMPLATED tpl_chapters · ground.presses.release.lived: shared run \"some of its force holding\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-017",
+  "source": "group-G1",
+  "key": "ENERGY mind · year.heavy.b",
+  "pages": "L013, L025, L053, L057, L077, L093",
+  "criterion": "A2",
+  "quote": "\"You carry Fire, the energy of Mind, on for a second year running with a comfort that works against your chart.\"",
+  "problem": "\"carry ... on for ... with a comfort\" splits the verb around the apposition and needs two reads.",
+  "old": "You carry {el}, the energy of Mind, on for a second year running with a comfort that works against your chart. You talk last year's lingering doubts through with someone close and work them off outdoors with your hands.",
+  "fix": "For a second year running you carry {el}, the energy of Mind, as a comfort that works against your chart. You talk last year's lingering doubts through with someone close and work them off outdoors with your hands.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY mind · year.grow.b and ENERGY mind · year.heavy.b: shared run \"a second year running you\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G1-018",
+  "source": "group-G1",
+  "key": "ENERGY expression · chapter_domain.Health.release",
+  "pages": "L029, L085, L097",
+  "criterion": "A2",
+  "quote": "\"with a steady appetite instead of feasts, on evenings when you talk less and stop sooner\"",
+  "problem": "The second half hangs off nothing, so the reader cannot tell what happens \"on evenings\".",
+  "old": "In Health, you keep your energy with a steady appetite instead of feasts, on evenings when you talk less and stop sooner.",
+  "fix": "In Health, you keep your energy with a steady appetite instead of feasts, and with evenings when you talk less and stop sooner.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G2-042",
+  "source": "group-G2",
+  "key": "ENERGY mind · chapter_domain.Family.release",
+  "pages": "L014, L094",
+  "criterion": "A2 grammar",
+  "quote": "\"you grow steadier this chapter by doing for others than by waiting to be done for\"",
+  "problem": "The comparison has \"than\" with no \"more\" or \"rather\" before it.",
+  "old": "At home, you grow steadier this chapter by doing for others than by waiting to be done for, with every job you take off someone's hands.",
+  "fix": "At home, you grow steadier this chapter by doing for others rather than waiting to be done for, with every job you take off someone's hands.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G2-043",
+  "source": "group-G2",
+  "key": "ENERGY mind · chapter_domain.Family.grow",
+  "pages": "L042, L074",
+  "criterion": "A2 grammar",
+  "quote": "\"in a quiet household rather than a busy one, where you find the ease of being looked after\"",
+  "problem": "\"Where\" attaches to the busy household, the opposite of what is meant.",
+  "old": "At home, you settle best this chapter in a quiet household rather than a busy one, where you find the ease of being looked after.",
+  "fix": "At home, you settle best this chapter in a quiet household rather than a busy one, and find the ease of being looked after there.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G2-044",
+  "source": "group-G2",
+  "key": "ENERGY order · chapter_domain.Wealth.grow",
+  "pages": "L022",
+  "criterion": "A2 grammar",
+  "quote": "\"you build this chapter from sums you count on, money that arrives on a fixed day rather than a gamble\"",
+  "problem": "\"This chapter\" reads as the object of \"build\", and \"on a fixed day rather than a gamble\" is not parallel.",
+  "old": "In Wealth, you build this chapter from sums you count on, money that arrives on a fixed day rather than a gamble.",
+  "fix": "In Wealth, you build on sums you count on this chapter, money that arrives on a fixed day rather than by a gamble.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G2-045",
+  "source": "group-G2",
+  "key": "ENERGY action · chapter_domain.Family.release",
+  "pages": "L006, L046, L058, L090, L102",
+  "criterion": "A2 grammar",
+  "quote": "\"than by putting money toward it\"",
+  "problem": "\"It\" refers to nothing in the sentence.",
+  "old": "At home, you count for more this chapter by turning up and helping than by putting money toward it.",
+  "fix": "At home, you count for more this chapter by turning up and helping than by paying for things.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G2-046",
+  "source": "group-G2",
+  "key": "ENERGY mind · decade.grow.lived.b",
+  "pages": "L006, L062, L070",
+  "criterion": "C word clash",
+  "quote": "\"asked little in return. You let yourself be helped and found that it cost you little.\"",
+  "problem": "\"Little\" ends both sentences and \"found\" is used twice.",
+  "old": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you little.",
+  "fix": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and learned that the cost was small.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G2-047",
+  "source": "group-G2",
+  "key": "ENERGY order · decade.grow.lived.b",
+  "pages": "L082",
+  "criterion": "C word clash",
+  "quote": "\"You worked under Fire in these years, through reviews, deadlines and people checking your work. You did your best work under that pressure\"",
+  "problem": "\"Work\" appears three times in two sentences.",
+  "old": "You worked under {el} in these years, through reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight.",
+  "fix": "You worked under {el} in these years, through reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G2-048",
+  "source": "group-G2",
+  "key": "ENERGY order · year.heavy",
+  "pages": "L002, L006, L042, L050, L062, L074, L086",
+  "criterion": "A2 broken idiom",
+  "quote": "\"from above and the side\"",
+  "problem": "The second \"from\" is missing, so \"the side\" reads as a second object of \"above\".",
+  "old": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close.",
+  "fix": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and from the side, then take back a quiet hour alone or talk with someone close.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY order · year.heavy [year_energy]: 43 words (20-42)"
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G2-049",
+  "source": "group-G2",
+  "key": "ENERGY body · chapter.month.release.now",
+  "pages": "L010, L030",
+  "criterion": "A2 grammar",
+  "quote": "\"you have worked with Fire, your own energy, pouring into a chart that already runs over with it\"",
+  "problem": "\"Pouring\" dangles and reads first as something the reader does.",
+  "old": "Since your late teens you have worked with {el}, your own energy, pouring into a chart that already runs over with it. Work asks you to prove yourself, and you push harder than any job needs. On the one slow day you keep to yourself each week, you learn where that strength is worth spending.",
+  "fix": "Since your late teens you have worked with {el}, your own energy, which pours into a chart that already runs over with it. Work asks you to prove yourself, and you push harder than any job needs. On the one slow day you keep to yourself each week, you learn where that strength is worth spending.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "budget [chapter_energy]: 1 of 1 units use \", and you\" (cap 0, M2): close more of them on a sentence that opens with \"You\" or another shape"
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G3-039",
+  "source": "group-G3",
+  "key": "ENERGY body · chapter.year.grow.lived",
+  "pages": "L023, L043, L047",
+  "criterion": "A2 (factual slip)",
+  "quote": "\"You left that first home steadier on your own feet than you began.\"",
+  "problem": "The Early Chapter ends at fifteen, and the line says the reader left home then.",
+  "old": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You left that first home steadier on your own feet than you began.",
+  "fix": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You came out of those years steadier on your own feet than you began.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G3-040",
+  "source": "group-G3",
+  "key": "ENERGY mind · chapter_domain.Family.grow",
+  "pages": "L007, L011, L051, L095",
+  "criterion": "A2 (grammar)",
+  "quote": "\"in a quiet household rather than a busy one, where you find the ease of being looked after\"",
+  "problem": "\"where\" attaches to \"a busy one\", the opposite of what is meant.",
+  "old": "At home, you settle best this chapter in a quiet household rather than a busy one, where you find the ease of being looked after.",
+  "fix": "At home, you settle best this chapter in a quiet household rather than a busy one, finding there the ease of being looked after.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G3-041",
+  "source": "group-G3",
+  "key": "ENERGY action · chapter_domain.Family.release",
+  "pages": "L007, L011, L031, L087, L091",
+  "criterion": "A2 (grammar)",
+  "quote": "\"than by putting money toward it\"",
+  "problem": "\"it\" refers to nothing in the sentence.",
+  "old": "At home, you count for more this chapter by turning up and helping than by putting money toward it.",
+  "fix": "At home, you count for more this chapter by turning up and helping than by paying your share.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G3-042",
+  "source": "group-G3",
+  "key": "ENERGY mind · chapter_domain.Family.release",
+  "pages": "L027, L035",
+  "criterion": "A2 (grammar)",
+  "quote": "\"you grow steadier this chapter by doing for others than by waiting to be done for\"",
+  "problem": "The comparative is broken: \"steadier by … than by\" has no \"more\" or \"rather\" to carry \"than\".",
+  "old": "At home, you grow steadier this chapter by doing for others than by waiting to be done for, with every job you take off someone's hands.",
+  "fix": "At home, you grow steadier this chapter by doing for others rather than waiting to be done for, with every job you take off someone's hands.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G3-043",
+  "source": "group-G3",
+  "key": "ENERGY order · chapter_domain.Health.release",
+  "pages": "L031, L043, L047, L059",
+  "criterion": "A2 (broken idiom)",
+  "quote": "\"testing how much strain you take\"",
+  "problem": "The idiom needs a modal; without one the clause does not parse.",
+  "old": "In Health, you recover faster this chapter by resting instead of testing how much strain you take.",
+  "fix": "In Health, you recover faster this chapter by resting instead of testing how much strain you will stand.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G3-044",
+  "source": "group-G3",
+  "key": "ENERGY body · chapter.hour.grow.now",
+  "pages": "L067, L075",
+  "criterion": "A2 (word clash)",
+  "quote": "\"You have the people after you behind you\"",
+  "problem": "\"after you behind you\" collides and has to be read twice.",
+  "old": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the people after you behind you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide.",
+  "fix": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. The people after you stand behind you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY body · chapter.hour.grow.coming and ENERGY body · chapter.hour.grow.now: shared run \"the people after you stand\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G3-045",
+  "source": "group-G3",
+  "key": "ENERGY mind · chapter.day.grow.lived",
+  "pages": "L051",
+  "criterion": "A2 (word clash)",
+  "quote": "\"you lived on Earth\"",
+  "problem": "With Earth in the slot the line says the reader lived on the planet.",
+  "old": "Between your mid-thirties and your late forties you lived on {el}, the energy of Mind, as fully as your chart allowed. A partner looked after you, and home was the quiet place where you read and got your strength back. You left those years able to say what you need without apology.",
+  "fix": "Between your mid-thirties and your late forties you lived with {el}, the energy of Mind, as fully as your chart allowed. A partner looked after you, and home was the quiet place where you read and got your strength back. You left those years able to say what you need without apology.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G3-046",
+  "source": "group-G3",
+  "key": "ENERGY mind · decade.grow.lived.b",
+  "pages": "L047, L059, L075",
+  "criterion": "C (repeated word)",
+  "quote": "\"asked little in return. You let yourself be helped and found that it cost you little.\"",
+  "problem": "\"little\" closes both sentences and \"found\" opens both.",
+  "old": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you little.",
+  "fix": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and saw how small the price was.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G3-047",
+  "source": "group-G3",
+  "key": "ENERGY order · decade.grow.lived.b",
+  "pages": "L055, L067, L079, L107",
+  "criterion": "A2 (word clash), C",
+  "quote": "\"You worked under Fire in these years, through reviews, deadlines and people checking your work. You did your best work\"",
+  "problem": "With Fire in the slot the reader \"worked under Fire\", and \"work\" comes three times.",
+  "old": "You worked under {el} in these years, through reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight.",
+  "fix": "You answered to {el} in these years, through reviews, deadlines and people checking what you did. You did your best work under that pressure, and your name began to carry weight.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-031",
+  "source": "group-G4",
+  "key": "ENERGY order · year.heavy",
+  "pages": "L004, L016, L020, L036, L048, L052, L060, L064, L072, L076, L088, L096, L100, L104",
+  "criterion": "A2, idiom",
+  "quote": "\"from above and the side\"",
+  "problem": "A broken idiom; the preposition is missing.",
+  "old": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close.",
+  "fix": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and from the side, then take back a quiet hour alone or talk with someone close.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY order · year.heavy [year_energy]: 43 words (20-42)"
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G4-032",
+  "source": "group-G4",
+  "key": "ENERGY mind · year.heavy.b",
+  "pages": "L012, L028, L032, L040, L056, L080, L084",
+  "criterion": "A2, grammar",
+  "quote": "\"You carry Fire, the energy of Mind, on for a second year running with a comfort that works against your chart.\"",
+  "problem": "\"Carry … on for … with a comfort\" has to be read twice.",
+  "old": "You carry {el}, the energy of Mind, on for a second year running with a comfort that works against your chart. You talk last year's lingering doubts through with someone close and work them off outdoors with your hands.",
+  "fix": "For a second year running you carry {el}, the energy of Mind, as a comfort that works against your chart. You talk last year's lingering doubts through with someone close and work them off outdoors with your hands.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY mind · year.grow.b and ENERGY mind · year.heavy.b: shared run \"a second year running you\""
+   ]
+  },
+  "ok": false
+ },
+ {
+  "id": "G4-033",
+  "source": "group-G4",
+  "key": "ENERGY order · chapter_domain.Health.release",
+  "pages": "L020, L052, L076",
+  "criterion": "A2, grammar",
+  "quote": "\"testing how much strain you take\"",
+  "problem": "The verb lacks its modal and reads as a slip.",
+  "old": "In Health, you recover faster this chapter by resting instead of testing how much strain you take.",
+  "fix": "In Health, you recover faster this chapter by resting instead of testing how much strain you will bear.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-034",
+  "source": "group-G4",
+  "key": "ENERGY mind · chapter_domain.Family.release",
+  "pages": "L056, L092",
+  "criterion": "A2, grammar",
+  "quote": "\"you grow steadier this chapter by doing for others than by waiting to be done for\"",
+  "problem": "\"Steadier by … than by\" is not a comparison English allows.",
+  "old": "At home, you grow steadier this chapter by doing for others than by waiting to be done for, with every job you take off someone's hands.",
+  "fix": "At home, you grow steadier this chapter by doing for others rather than waiting to be done for, with every job you take off someone's hands.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-035",
+  "source": "group-G4",
+  "key": "ENERGY mind · decade.grow.lived.a",
+  "pages": "L036, L052, L072, L076, L104",
+  "criterion": "A2, N3 A",
+  "quote": "\"a course or a training that finally fitted\"",
+  "problem": "\"A training\" is not countable, and \"finally\" claims the reader had waited (N3 A).",
+  "old": "{el} came to you in these years through study, a course or a training that finally fitted. You picked up a way of thinking that you still use.",
+  "fix": "{el} came to you in these years through study, a course or a training scheme that fitted you well. You picked up a way of thinking that you still use.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-036",
+  "source": "group-G4",
+  "key": "ENERGY mind · decade.grow.lived.b",
+  "pages": "L052, L104",
+  "criterion": "C, repeated word",
+  "quote": "\"asked little in return\"; \"it cost you little\"",
+  "problem": "\"Little\" closes both sentences.",
+  "old": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you little.",
+  "fix": "In these years you found {el} in a stretch of shelter with someone who backed you and asked for almost nothing in return. You let yourself be helped and found that it cost you little.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-037",
+  "source": "group-G4",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.year",
+  "pages": "L004, L024, L036, L040, L076",
+  "criterion": "A2, idiom",
+  "quote": "\"You meet closer watching from the older generation this year\"",
+  "problem": "\"Meet closer watching\" is not idiomatic English.",
+  "old": "You meet closer watching from the older generation this year, with family expectations grinding at you, and keep your patience through time apart.",
+  "fix": "You are watched more closely by the older generation this year, with family expectations grinding at you, and keep your patience through time apart.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-038",
+  "source": "group-G4",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.month.late",
+  "pages": "L064, L072",
+  "criterion": "Word clash",
+  "quote": "\"bringing their energy to what you have built\"",
+  "problem": "\"Energy\" is the page's system word and is used here in its everyday sense.",
+  "old": "You see friends and younger hands gather this year around work you care about, bringing their energy to what you have built.",
+  "fix": "You see friends and younger hands gather this year around work you care about, bringing their effort to what you have built.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-039",
+  "source": "group-G4",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.hour",
+  "pages": "L999",
+  "criterion": "Word clash",
+  "quote": "\"with their energy and yours pulling the same way\"",
+  "problem": "The same clash of \"energy\" with the system word.",
+  "old": "You bring the people after you into one shared effort this year, with their energy and yours pulling the same way.",
+  "fix": "You bring the people after you into one shared project this year, with their effort and yours pulling the same way.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-040",
+  "source": "group-G4",
+  "key": "ENERGY mind · chapter.hour.grow.coming",
+  "pages": "L004, L016, L088, L096",
+  "criterion": "N3 A",
+  "quote": "\"You have time at last to learn for pleasure\"",
+  "problem": "\"At last\" claims the reader went without, which N3 A removed from grow lines.",
+  "old": "From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You have time at last to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with.",
+  "fix": "From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You have time to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": "PASS"
+  },
+  "ok": true
+ },
+ {
+  "id": "G4-041",
+  "source": "group-G4",
+  "key": "ENERGY expression · chapter.month.grow.coming",
+  "pages": "L999",
+  "criterion": "A2, sense",
+  "quote": "\"Your chart is ready to be heard, and people want more of it.\"",
+  "problem": "A chart is not heard; the reader is, and \"it\" has no clear referent.",
+  "old": "From your late teens what you make and say runs on {el}, the energy of Expression. Your chart is ready to be heard, and people want more of it. You find your own way of saying things, and people start to quote it back to you.",
+  "fix": "From your late teens what you make and say runs on {el}, the energy of Expression. Your chart is ready for it, and people want more of what you make. You find your own way of saying things, and people start to quote it back to you.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "slotsKept": true,
+   "changed": true,
+   "gate": [
+    "ENERGY expression · chapter.hour.grow.coming and ENERGY expression · chapter.month.grow.coming: shared run \"your chart is ready for\""
+   ]
+  },
+  "ok": false
+ }
+]
