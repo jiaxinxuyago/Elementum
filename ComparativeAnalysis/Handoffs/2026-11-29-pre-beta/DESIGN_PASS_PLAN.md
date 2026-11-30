@@ -167,3 +167,5 @@ Eight of fifteen reach 80. Below the bar: onboarding, Stars, Blueprint, Almanac,
 1. Onboarding quotes: step 3 carries a dash ("Your day is your core — the essence…"). Step 6 names "Life Chapters (大运)" before the reader knows them. Steps 1 and 2 are poetic, not explanatory.
 2. Compatibility: the reading lines carry dashes ("Fire meets Metal — the most productive tension…", "Metal feeds Water — a generative, easy current."), and the share line "We're 78% compatible —".
 3. Almanac: a void day needs one plain line saying why no favours rows show.
+
+**Built on dev, 2026-11-30 (behind `DP2`, elementum.life unchanged).** The energy page cover carries the stem's scroll strip as a vertical box beside the name (`NameRung` `strip`, `.ej-name.dp-cover`), the recommended option of EN1, shown to the owner for the ruling. The Consultant's opening state carries `guide_consultant` as a band until the talk begins. Checked on the three charts at both heights. Gates: lint 0 errors, engine regression, build, `npm run check`, journey sweep 17/17, route sweep clean.

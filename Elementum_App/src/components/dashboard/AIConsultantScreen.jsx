@@ -20,6 +20,7 @@ import { buildConsultantPayload } from './consultantPayload.js';
 import siteConfig from '../../../site.config.json';
 import { Icon } from '../shared/icons';
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
+import { DP2, SectionArt } from '../journey/inkArt.jsx';
 import { ink, inkSoft, inkLight, bronzeDark, silk, cream, paperHair, quietBg } from '../../styles/tokens';
 
 const LLM_URL = siteConfig.llmWorkerUrl;
@@ -259,6 +260,7 @@ export default function AIConsultantScreen({ onBack }) {
       <div ref={bodyRef} style={{ flex: 1, overflowY: 'auto', padding: '12px 20px', display: 'flex', flexDirection: 'column', gap: 12 }}>
         {messages.map((m, i) => <Bubble key={i} role={m.role} text={m.text} />)}
         {streaming && <Bubble role="consultant" text={streaming} cursor />}
+        {DP2 && messages.length <= 1 ? <div className="dp-consult-art"><SectionArt kind="guide" name="consultant" shape="band tall" /></div> : null}
       </div>
 
       {/* First-use privacy consent (required before anything leaves the device

@@ -204,6 +204,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   // yin/yang when it exists, the library landscape until it does (inkArt.jsx)
   const dmStem = chart?.dayMaster?.stem;
   const heroPage = useArtSrc(DP1 && elOpen ? energyHero(elOpen, dmStem) : null, elOpen ? elementArt(elOpen, dmStem) : null);
+  const stripPage = useArtSrc(elOpen ? stripArt(dmStem, elOpen) : null, null);
   const heroSheet = useArtSrc(DP1 && sheetEl ? energyHero(sheetEl, dmStem) : null, sheetEl ? elementArt(sheetEl, dmStem) : null);
   // the energy sheet shows the stem's scroll strip for this energy (owner PB-A1 A, 2026-11-29: the strips take the pair paintings' slot)
   const stripSheet = useArtSrc(DP1 && sheetEl ? stripArt(dmStem, sheetEl) : null, null);
@@ -1021,7 +1022,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         pair head, the law's picture line, the presence bar. Then the
                         boxes and the cards (EnergyJourney.jsx). The previous cards sit
                         under the switch. */}
-                    <NameRung s={elScreen} r={m.byEl[elScreen.el]} towers={towers} art={heroPage.src} artTodo={heroPage.painted ? null : energyHero(elScreen.el, dmStem)} Use={Use} InkDot={InkDot} />
+                    <NameRung s={elScreen} r={m.byEl[elScreen.el]} towers={towers} strip={DP2 && stripPage.painted ? stripPage.src : null} art={heroPage.src} artTodo={heroPage.painted ? null : energyHero(elScreen.el, dmStem)} Use={Use} InkDot={InkDot} />
                     {/* the five rungs under the cover (owner CC4 A, 2026-11-29) */}
                     {merged ? <EnergyRungs stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
                     <EnergyLadder s={elScreen} m={m} condition={m.condition} dm={dm} art={heroPage.src} Use={Use} InkDot={InkDot} DOM={DOM} MetricBars={MetricBars}

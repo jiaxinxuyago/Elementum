@@ -13,7 +13,7 @@
 // ===================================================================
 import { useState } from 'react';
 import { FEEDS, TAMES, CYCLE_IMAGE_LINES } from '../../content/cycles.js';
-import { ArtTodo } from './inkArt.jsx';
+import { ArtTodo, SectionArt } from './inkArt.jsx';
 import './energy.css';
 
 const EL_NAME = { metal: 'Metal', wood: 'Wood', fire: 'Fire', earth: 'Earth', water: 'Water' };
@@ -42,11 +42,14 @@ function StatePill({ r, condition, Use, it = false }) {
 }
 
 // ── rung 1 · THE NAME: the cover continues (the sheet's sign and head) ──
-export function NameRung({ s, r, towers, art, artTodo = null, Use, InkDot }) {
+export function NameRung({ s, r, towers, art, artTodo = null, strip = null, Use, InkDot }) {
   const image = s.mech?.image || '';
+  // Beta 1 (owner 2026-11-30, the subject rule): the cover shows the reader's Day Master meeting this energy,
+  // the stem's scroll strip as a vertical box beside the name. Dev link only until released.
   return (
-    <div className="ej-name" style={art ? { backgroundImage: `url('${art}')` } : undefined}>
-      <ArtTodo path={artTodo} className="on-band" />
+    <div className={`ej-name${strip ? ' dp-cover' : ''}`} style={!strip && art ? { backgroundImage: `url('${art}')` } : undefined}>
+      {strip ? <SectionArt src={strip} shape="strip" className="ej-cstrip" /> : null}
+      {strip ? null : <ArtTodo path={artTodo} className="on-band" />}
       <div className="ej-nrow">
         <InkDot el={s.el} size={64} Use={Use} label={`${s.elName}, ${r.presence} percent`} />
         <div className="ej-ntitle">
