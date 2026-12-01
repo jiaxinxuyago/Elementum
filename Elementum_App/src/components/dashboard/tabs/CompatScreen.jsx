@@ -19,7 +19,7 @@ import { ElementMark, Icon } from '../../shared/icons';
 import { MoodboardArt } from '../VisualTile.jsx';
 import StemSeal, { stemSealSrc } from '../../shared/StemSeal.jsx';
 import { stemArt, elementArt } from '../../../styles/backgrounds.js';
-import { SectionArt, compatArt } from '../../journey/inkArt.jsx';
+import { DP2, SectionArt, compatArt } from '../../journey/inkArt.jsx';
 import {
   ink, inkSoft, inkLight, bronzeDark, gold, silk, cream,
   paperHair, cardstockBg, pigments, withAlpha,
@@ -107,11 +107,12 @@ export default function CompatScreen({ onStartCompare, onCompareAgain }) {
         {r.headline && <div style={{ fontFamily: "'Cormorant Garamond', Georgia, serif", fontSize: 16, color: inkSoft, marginTop: 6 }}>{r.headline}</div>}
       </div>
       {/* Pre-Beta design pass (owner DP-ART1 A): when one sign's energy feeds the other's, the painting of that step */}
-      <SectionArt src={compatArt(r.user.element, r.other.element)} shape="band" />
+      {DP2 ? null : <SectionArt src={compatArt(r.user.element, r.other.element)} shape="band" />}
 
       {isSeeker ? (
         <>
           <section style={{ background: cardstockBg, border: `1px solid ${paperHair}`, borderRadius: 16, padding: '16px 18px', marginBottom: 14 }}>
+            {DP2 ? <div className="dp-open-art"><SectionArt src={compatArt(r.user.element, r.other.element)} shape="band" /></div> : null}
             <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.65, color: inkSoft, margin: 0 }}>{r.reading}</p>
           </section>
           <div style={{ background: ink, borderRadius: 16, padding: '20px', textAlign: 'center', marginBottom: 14 }}>
@@ -129,6 +130,7 @@ export default function CompatScreen({ onStartCompare, onCompareAgain }) {
       ) : (
         <>
           <section style={{ background: cardstockBg, border: `1px solid ${paperHair}`, borderRadius: 16, padding: '16px 18px', marginBottom: 14 }}>
+            {DP2 ? <div className="dp-open-art"><SectionArt src={compatArt(r.user.element, r.other.element)} shape="band" /></div> : null}
             <p style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 14.5, lineHeight: 1.65, color: inkSoft, margin: 0 }}>{r.teaser}</p>
           </section>
           <button type="button" onClick={() => openUpgrade('the full relationship reading')} style={{

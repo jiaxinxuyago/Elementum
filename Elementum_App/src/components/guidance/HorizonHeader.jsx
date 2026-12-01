@@ -18,6 +18,8 @@
 // every tab page pads 18px → the default; pass sidePad only for an exception).
 // ===================================================================
 
+import { DP2 } from '../../designPass.js';
+
 const SILK = 'rgb(241,233,214)';
 const INK = 'rgb(43,39,34)';
 const RULE = 'rgb(160,64,48)';      // chop-mark red eyebrow rule
@@ -51,8 +53,10 @@ function TitleBlock({ ruleWidth, ruleGap, ruleColor, eyebrowLS, eyebrowMb, eyebr
 
 export default function HorizonHeader({
   variant = 'feature',
-  art,
-  bgPosition,
+  art: baseArt,
+  bgPosition: basePos,
+  dpArt = null,          // Beta 1, dev only: the practice's own painting in the header's place (one painting per page)
+  dpPosition = 'center bottom 96px',
   tint = '196,116,90',   // element pigment rgb triplet (feature multiply tint)
   ruleColor,             // per-screen eyebrow rule color (defaults to seal red)
   eyebrow,
@@ -61,6 +65,8 @@ export default function HorizonHeader({
   onBack,
   sidePad,
 }) {
+  const art = DP2 && dpArt ? dpArt : baseArt;
+  const bgPosition = DP2 && dpArt ? dpPosition : basePos;
   if (variant === 'hero') {
     const pad = sidePad ?? 18;   // every page pads 18px (visual pass 2026-10-22)
     return (

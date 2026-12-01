@@ -21,7 +21,6 @@ import {
   paperHair, cardstockBg, pigments, withAlpha,
 } from '../../styles/tokens';
 import { track } from '../../infra/analytics.js';
-import { DP2, SectionArt } from '../journey/inkArt.jsx';
 
 const KEY = 'elementum_selfreport_v1';
 const CHAPTERS = ['Transition', 'Building', 'Thriving', 'Challenging', 'Exploring'];
@@ -102,6 +101,7 @@ export default function SelfReportScreen({ onBack }) {
     <main style={{ minHeight: '100%', padding: '54px 18px 24px' }}>
       <HorizonHeader
         art="/art/fhdr-self.png"
+        dpArt="/concept-arts/sections/guide_selfreport.png"
         bgPosition="50% 20%"
         tint="90,127,168"
         ruleColor="rgb(74,108,150)"
@@ -347,7 +347,6 @@ function PurchaseGate({ tier, onBuy, onUpgrade }) {
           }}>Become a Seeker to unlock</button>
         </div>
       )}
-      {DP2 ? <div style={{ marginTop: 14 }}><SectionArt kind="guide" name="selfreport" shape="band" /></div> : null}
     </div>
   );
 }

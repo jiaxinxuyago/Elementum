@@ -53,3 +53,20 @@
 @media (max-height: 700px){ .jny .ej-name.dp-cover{ grid-template-columns:96px 1fr; min-height:170px; } .jny .ej-name.dp-cover > .ej-cstrip{ width:96px; min-height:146px; } }
 /* BETA 1 · the Consultant's opening state: the painting fills the empty middle until the talk begins */
 .dp-consult-art{ margin-top:auto; padding-top:8px; }
+/* BETA 1 · THE PLACEMENT RULE (owner 2026-12-01): a painting opens a card or is blended into the page
+   background. It never floats between cards or between a title and a section. One painting per reading page. */
+.dp-consult-art{ display:none; }
+.dp-open-art{ margin:-8px -10px 8px; }
+.dp-open-art:empty{ display:none; }
+.al-hero.dp-open{ display:block; padding:6px 6px 14px; }
+.al-hero.dp-open .sec-art.band{ height:124px; border-radius:11px; }
+.al-hero.dp-open .al-herorow{ display:flex; gap:12px; align-items:center; padding:2px 8px 0; }
+/* a catalogue of eight shows less per item: a sign, a name and one line, no painting (the painting opens each domain's own page) */
+.dp2 .jny .dp-domcard .sec-art.tile{ display:none; }
+.dp2 .jny .dp-domgrid{ grid-template-columns:1fr; gap:6px; }
+.dp2 .jny button.dp-domcard{ display:grid; grid-template-columns:44px 1fr; column-gap:12px; align-items:center; text-align:left; padding:10px 14px 10px 10px; }
+.dp2 .jny .dp-domcard .dp-dom{ display:contents; }
+.dp2 .jny .dp-domcard .dp-domring{ grid-column:1; grid-row:1 / span 2; width:40px; height:40px; justify-self:center; }
+.dp2 .jny .dp-domcard .dp-domname{ grid-column:2; grid-row:1; font-size:10.5px; display:inline-block; }
+.dp2 .jny .dp-domcard .dp-pips{ grid-column:2; grid-row:1; justify-self:end; align-self:center; }
+.dp2 .jny .dp-domcard .dp-domh{ grid-column:2; grid-row:2; text-align:left; font-size:14.5px; color:var(--ink); }

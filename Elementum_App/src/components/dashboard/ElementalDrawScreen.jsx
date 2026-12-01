@@ -16,7 +16,6 @@ import { useMemo, useState } from 'react';
 import { useChart } from '../../store/chartContext.jsx';
 
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
-import { DP2, SectionArt } from '../journey/inkArt.jsx';
 import {
   ink, inkSoft, inkLight, bronzeDark, silk,
   paperHair, cardstockBg, pigments, withAlpha,
@@ -56,6 +55,7 @@ export default function ElementalDrawScreen({ onBack }) {
     <main style={{ minHeight: '100%', padding: '54px 18px 24px' }}>
       <HorizonHeader
         art="/art/fhdr-draw.png"
+        dpArt="/concept-arts/sections/guide_draw.png"
         bgPosition="50% 30%"
         tint="196,116,90"
         ruleColor="rgb(160,64,48)"
@@ -106,8 +106,6 @@ export default function ElementalDrawScreen({ onBack }) {
           <>
             <FannedDeck pig={pig} glyph={ELEMENT_HANZI[deck]} />
             <button type="button" onClick={draw} style={ctaStyle}>Draw today's card</button>
-            {/* Pre-Beta design pass: the bare lower half of the start state takes the Draw painting */}
-            {DP2 ? <div style={{ alignSelf: 'stretch', marginTop: 18 }}><SectionArt kind="guide" name="draw" shape="band tall" /></div> : null}
           </>
         )}
 

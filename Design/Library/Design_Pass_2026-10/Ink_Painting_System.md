@@ -222,3 +222,13 @@ The owner's words, on a function page that showed a pavilion and a bridge for Or
 - The five generic function paintings (`fn_body`, `fn_mind`, `fn_expression`, `fn_action`, `fn_order`) are **not approved for use**. Their masters stay in `Design/Assets/DesignPass/`. They are no longer shown on either site.
 - Open for Beta 1: the energy page's cover band still uses the ten element heroes (`hero_{el}_{yang|yin}`), which are by element and polarity, not by stem. Under this rule it should carry the stem's strip; that needs a layout for a tall painting in a wide band.
 
+
+## The placement rule: a painting opens a card or blends into the background, one per reading page (owner 2026-12-01)
+
+The owner's words, relayed by the previous design director session: "Thumbnail illustrations work the best on reading sections as opener boxes or teasers. Floating thumbnails looks bad especially they float between 2 thumbnail sections or between titles and sections. If there are images that floats, blend them into backgrounds or section them into thubnails" and "there should be no 2 or more irrelevant images on one page". Catalogue pages and reading pages are designed differently: a catalogue with many items shows less per item.
+
+- A painting sits **inside a card as its opener** (above the eyebrow and title), or it is **blended into the page background**. It never sits on the page between two cards, or between a title and a section.
+- **One painting per reading page**, about that page's content.
+- **Catalogue pages** (the album, the Domains grid, the Guidance hub, the Almanac hub) guide the reader on. A catalogue of many items shows a sign, a name and one line per item, and no painting.
+- Marked good by the owner: the Stars guest cards (family painting inside the card), the locked Blueprint head card. Marked bad: the Almanac year painting between the header card and the lock card, the Daily Draw start screen (the header painting plus a second painting under the button).
+- Built on dev behind `DP2` (2026-12-01): the year painting opens the year's header card (`.al-hero.dp-open`); the compatibility painting opens the reading card (`.dp-open-art`); the four Guidance practices show their own painting in the header's place (`HorizonHeader` `dpArt`) and no second painting; the Domains grid is eight plain rows. The Guidance header swap replaces existing background art on dev only and waits on the owner's ruling IL1.

@@ -15,7 +15,6 @@ import { useState } from 'react';
 import { useChart } from '../../store/chartContext.jsx';
 import { STEM_CARD_DATA, TG_CARD_DATA } from '../../content/index.js';
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
-import { DP2, SectionArt } from '../journey/inkArt.jsx';
 import {
   ink, inkSoft, inkLight, bronzeDark, silk,
   paperHair, cardstockBg, pigments, withAlpha,
@@ -26,6 +25,7 @@ import {
 const MANUAL_HEADER = (onBack) => (
   <HorizonHeader
     art="/art/fhdr-manual.png"
+        dpArt="/concept-arts/sections/guide_manual.png"
     bgPosition="50% 26%"
     tint="122,158,110"
     ruleColor="rgb(96,130,86)"
@@ -119,7 +119,6 @@ export default function EnergyManualScreen({ onBack, onOpenConsultant }) {
             background: picked.length ? bronzeDark : '#D8D0C0', color: silk, cursor: picked.length ? 'pointer' : 'default',
             fontFamily: "'EB Garamond', Georgia, serif", fontSize: 15, fontWeight: 500, letterSpacing: 0.5,
           }}>Generate my Manual →</button>
-        {DP2 ? <div style={{ marginTop: 18 }}><SectionArt kind="guide" name="manual" shape="band tall" /></div> : null}
       </main>
     );
   }

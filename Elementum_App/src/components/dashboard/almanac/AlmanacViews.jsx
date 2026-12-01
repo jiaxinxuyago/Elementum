@@ -205,7 +205,11 @@ function LandingCard({ m, who }) {
     </div>
   );
 }
-function Hero({ el, sign, eyebrow, head }) {
+function Hero({ el, sign, eyebrow, head, art = null }) {
+  // Beta 1 (owner 2026-12-01): a painting opens its card, it never floats between cards
+  if (art) return (
+    <div className="al-hero dp-open">{art}<div className="al-herorow"><Dot el={el} size={64} sign={sign} /><div style={{ minWidth: 0 }}><div className="e">{eyebrow}</div><h1>{head.text}{head.draft ? <span className="al-draft">draft</span> : null}</h1></div></div></div>
+  );
   return (
     <div className="al-hero"><Dot el={el} size={64} sign={sign} /><div style={{ minWidth: 0 }}><div className="e">{eyebrow}</div><h1>{head.text}{head.draft ? <span className="al-draft">draft</span> : null}</h1></div></div>
   );
@@ -270,8 +274,8 @@ export function AlmanacYear({ onBack }) {
   return (
     <main className="al"><Sprite />
       <Back label="Almanac · Year" onBack={onBack} />
-      <Hero el={m.energy.el} sign={m.energy.sign} eyebrow={`${fmt(p.start)} ${p.start.slice(0, 4)} to ${fmt(p.end)} ${p.end.slice(0, 4)}`} head={m.head} />
-      <SectionArt kind="year" name={m.energy.el} shape={tier === 'advisor' || !DP2 ? 'band' : 'band tall'} />
+      <Hero el={m.energy.el} sign={m.energy.sign} eyebrow={`${fmt(p.start)} ${p.start.slice(0, 4)} to ${fmt(p.end)} ${p.end.slice(0, 4)}`} head={m.head} art={DP2 ? <SectionArt kind="year" name={m.energy.el} shape="band" /> : null} />
+      {DP2 ? null : <SectionArt kind="year" name={m.energy.el} shape="band" />}
       <Leaves id="almanac-year" title="This year">
       {tier === 'advisor' ? <>
         <EnergyCard m={m} who="the year" />
