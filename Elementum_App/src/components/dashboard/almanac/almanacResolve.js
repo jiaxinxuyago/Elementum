@@ -105,8 +105,17 @@ function domainBoard(r, hor, yearGod) {
       if (x.why.includes('energy')) row.line = depthUnit(`GOD ${GOD_ID[yearGod]} · year_domain.${d}`, `The year touches your ${lc(d)}.`);
       return row;
     }
-    if (x.why.includes('energy')) row.fav = pairUnit(`GOD ${GOD_ID[r.god]} · favours.${hor}.${d}.${pole}`, null);
-    else { const land = x.why.find((w) => w.startsWith('land.')); if (land) { const [, k, g] = land.split('.'); row.fav = pairUnit(`TEMPLATED tpl_almanac · favours_land.${k}.${g}`, null); } }
+    // the pair follows the state of its row (owner ALM-3 A, 2026-12-01). The god's pair shows only where the row still
+    // reads as the energy alone would mark it: open on a helping energy, tested on a heavy one. A row a landing has
+    // turned (tested or mixed under a helping energy, mixed or open under a heavy one) shows that landing's pair, and
+    // on an even energy the god's pairs are not shown at all.
+    const even = !r.energy.sign; const own = r.pole > 0 ? 'open' : 'tested';
+    if (x.why.includes('energy') && !even && x.dir === own) { row.fav = pairUnit(`GOD ${GOD_ID[r.god]} · favours.${hor}.${d}.${pole}`, null); return row; }
+    // the landing that turned the row leads: against the energy's pole first, then the heavier kind
+    const lands = x.why.filter((w) => w.startsWith('land.')).map((w) => { const [, k, g] = w.split('.'); return { k, g, w: KIND[k][1], against: KIND[k][2] !== r.pole }; })
+      .sort((a, c) => (c.against - a.against) || (c.w - a.w));
+    if (lands[0]) row.fav = pairUnit(`TEMPLATED tpl_almanac · favours_land.${lands[0].k}.${lands[0].g}`, null);
+    else if (x.why.includes('energy') && even) row.held = 'even';
     return row;
   });
 }

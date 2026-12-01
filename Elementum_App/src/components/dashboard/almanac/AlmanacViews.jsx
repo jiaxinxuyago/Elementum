@@ -123,7 +123,8 @@ const CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };
 function Domains({ rows, hor }) {
   // elementum.life never shows an unwritten line; the dev site shows it tagged
   const written = (r) => IS_DEV_TOOLS || (r.line ? !r.line.draft : !!(r.fav && !r.fav.draft));
-  const lit = rows.filter((r) => r.lvl >= 2 && written(r)).sort((a, b) => b.lvl - a.lvl);
+  // a row held back by rule (r.held: an even energy shows no god pair, ALM-3 A) is not a line waiting to be written
+  const lit = rows.filter((r) => r.lvl >= 2 && !r.held && written(r)).sort((a, b) => b.lvl - a.lvl);
   return (
     <>
       <div className="al-doms">{rows.map((r) => (

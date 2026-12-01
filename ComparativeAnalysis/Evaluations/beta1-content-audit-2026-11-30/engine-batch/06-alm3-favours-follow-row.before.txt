@@ -1,0 +1,64 @@
+
+an even energy (day) · born 1962-04-17 · day page 2026-12-01 · 己酉
+  energy: Earth Action, even (even)
+  use it: Use your Action at your usual pace.
+  Career  open   [land.bind.month]
+      Closer ties with the team over working apart   <TEMPLATED tpl_almanac · favours_land.bind.month>
+  Wealth  open   [energy]
+      Chasing an untried lead over sitting on savings   <GOD piancai · favours.day.Wealth.helping>
+  Family  open   [energy]
+      Practical help over good intentions   <GOD piancai · favours.day.Family.helping>
+  Social  open   [energy]
+      Fresh introductions over your regular circle   <GOD piancai · favours.day.Social.helping>
+
+an even energy (month) · born 1962-04-17 · month page 2026-12-01 · 己亥
+  energy: Earth Action, even (even)
+  use it: Use your Action at your usual pace.
+  Wealth  open   [energy]
+      Side projects with reach over one income stream   <GOD piancai · favours.month.Wealth.helping>
+  Family  open   [energy, land.bind.year]
+      Gifts to relatives over strict household budgets   <GOD piancai · favours.month.Family.helping>
+  Social  open   [energy]
+      Meeting friends of friends over the usual crowd   <GOD piancai · favours.month.Social.helping>
+
+rows the landing marks tested, on a helping energy · born 1962-04-17 · day page 2026-12-02 · 庚戌
+  energy: Metal Order, grow (grow)
+  use it: Use your Order to set one deadline and keep it.
+  Career  tested [energy, land.clash.month]
+      Keeping a promise over starting a new one   <GOD zhengguan · favours.day.Career.helping>
+  Love    tested [land.harm.day]
+      A small kind gesture over keeping score   <TEMPLATED tpl_almanac · favours_land.harm.day>
+  Family  tested [energy, land.punish.hour]
+      Your word at home over winning a point   <GOD zhengguan · favours.day.Family.helping>
+  Social  open   [energy]
+      A formal setting over a loose one   <GOD zhengguan · favours.day.Social.helping>
+
+a row the landing marks mixed, on a helping energy · born 1962-04-17 · day page 2026-12-04 · 壬子
+  energy: Water Mind, grow (grow)
+  use it: Use your Mind on one thing worth learning properly.
+  Family  mixed  [energy, land.harm.hour]
+      Advice from an elder over guessing your way   <GOD zhengyin · favours.day.Family.helping>
+  Health  open   [energy, star.tiande, star.yuede]
+      A proper lie-in over an early alarm   <GOD zhengyin · favours.day.Health.helping>
+  Mind    open   [energy]
+      A good teacher over a hasty search   <GOD zhengyin · favours.day.Mind.helping>
+
+a heavy energy and a bind: mixed · born 1988-02-10 · day page 2026-12-15 · 癸亥
+  energy: Water Mind, release (heavy)
+  use it: Use your Mind to decide once, then stop reviewing.
+  Career  mixed  [energy, land.bind.month]
+      A simple checklist over a flood of new ideas   <GOD pianyin · favours.day.Career.heavy>
+  Mind    tested [energy]
+      Company and daylight over brooding indoors   <GOD pianyin · favours.day.Mind.heavy>
+  Growth  tested [energy]
+      A known path over a strange detour   <GOD pianyin · favours.day.Growth.heavy>
+
+control: the golden chart, 20 Oct 2026 · born 1995-04-29 · day page 2026-10-20 · 丁卯
+  energy: Fire Order, grow (need)
+  use it: Use your Order to set one deadline and keep it.
+  Career  mixed  [energy, land.harm.month]
+      Keeping a promise over starting a new one   <GOD zhengguan · favours.day.Career.helping>
+  Family  mixed  [energy, land.clash.hour, land.frame.year]
+      Your word at home over winning a point   <GOD zhengguan · favours.day.Family.helping>
+  Social  open   [energy]
+      A formal setting over a loose one   <GOD zhengguan · favours.day.Social.helping>

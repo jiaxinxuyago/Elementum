@@ -50,5 +50,14 @@ const yearPage = (c, bd) => resolveAlmanac(c, { kind: 'year', date: '2026-12-01'
 eq('ALM-9 rows at 14', yearPage(born(2012, 4, 12, 9), '2012-04-12').ahead.map((a) => `${a.when} ${a.text}`).join(' | '), '2027-02-04 A Fire year begins | 2028 Your Month Gate opens, at 16 | 2035 A new decade, at 23');
 eq('ALM-9 rows sort', yearPage(born(1979, 6, 14, 10), '1979-06-14').ahead.map((a) => `${a.when} ${a.text}`).join(' | '), '2027-02-04 A Fire year begins | 2027 Your Hour Gate opens, at 48 | 2027 A new decade, at 48');
 
+// ALM-3 A: the favours pair follows its row. 1962-04-17 (乙, Earth even, Metal and Water grow); 1988-02-10 (Water heavy).
+{ const favs = (c, bd, kind, date) => resolveAlmanac(c, { kind, date, birthDate: bd }).domains.filter((d) => d.lvl >= 2).map((d) => `${d.domain}:${d.dir}:${d.fav ? d.fav.key.replace(/^(GOD|TEMPLATED tpl_almanac) /, '').replace(/· favours(_land)?\./, '') : d.held || '-'}`).join(' ');
+  const vine = born(1962, 4, 17, 14, 'male');
+  eq('ALM-3 even day', favs(vine, '1962-04-17', 'hub', '2026-12-01'), 'Career:open:bind.month Wealth:open:even Family:open:even Social:open:even'); // no god pair on an even energy
+  eq('ALM-3 even month', favs(vine, '1962-04-17', 'month', '2026-12-01'), 'Wealth:open:even Family:open:bind.year Social:open:even');
+  eq('ALM-3 tested rows', favs(vine, '1962-04-17', 'hub', '2026-12-02'), 'Career:tested:clash.month Love:tested:harm.day Family:tested:punish.hour Social:open:zhengguan day.Social.helping'); // the landing's pair, not the god's helping one
+  eq('ALM-3 heavy energy', favs(born(1988, 2, 10, 12), '1988-02-10', 'hub', '2026-12-15'), 'Career:mixed:bind.month Mind:tested:pianyin day.Mind.heavy Growth:tested:pianyin day.Growth.heavy'); // a heavy pair stays on a row the energy alone tests
+}
+
 console.log(fails ? `${fails} mismatch(es)` : 'almanac golden: all match');
 process.exit(fails ? 1 : 0);
