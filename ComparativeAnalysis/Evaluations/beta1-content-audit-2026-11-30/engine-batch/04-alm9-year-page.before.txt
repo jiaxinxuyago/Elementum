@@ -1,0 +1,30 @@
+
+E3 · the year repeats her year pillar · born 1966-06-15 · 丙午 甲午 乙巳 辛巳 · year page for 2026-12-01 (丙午, 2026-02-04 to 2027-02-03)
+  lead: punish.year (伏吟) · "Where it lands" rarity: once in 12 years
+  age 60 · the rows ahead:
+    2027-02-04 · A Fire year begins
+    2029 · A new decade, at 63
+
+E3 · the month repeats his month pillar · born 2021-12-20 · 辛丑 庚子 壬寅 乙巳 · month page for 2026-12-10 (庚子, 2026-12-07 to 2027-01-04)
+  lead: punish.month (伏吟) · "Where it lands" rarity: once a year
+
+E3 · control, a plain clash year · born 1995-04-29 · 乙亥 庚辰 庚寅 乙酉 · year page for 2026-12-01 (丙午, 2026-02-04 to 2027-02-03)
+  lead: frame.day (半合) · "Where it lands" rarity: once in 12 years
+  age 31 · the rows ahead:
+    2027-02-04 · A Fire year begins
+    2030 · Your Day Gate opens, at 35
+    2033 · A new decade, at 38
+
+E4 · a reader of 14 · born 2012-04-12 · 壬辰 甲辰 癸卯 丁巳 · year page for 2026-12-01 (丙午, 2026-02-04 to 2027-02-03)
+  lead: quiet.正财 · "Where it lands" rarity: (none)
+  age 14 · the rows ahead:
+    2027-02-04 · A Fire year begins
+    2035 · A new decade, at 23
+    2047 · Your Day Gate opens, at 35
+
+E5 · a decade that turns in 2027 · born 1979-06-14 · 己未 庚午 壬子 乙巳 · year page for 2026-12-01 (丙午, 2026-02-04 to 2027-02-03)
+  lead: clash.day (六冲) · "Where it lands" rarity: once in 12 years
+  age 47 · the rows ahead:
+    2027 · Your Hour Gate opens, at 48
+    2027 · A new decade, at 48
+    2027-02-04 · A Fire year begins

@@ -172,10 +172,13 @@ export function resolveAlmanac(chart, opts = {}) {
   const ahead = [];
   const nextYear = readPeriod(ctx, periodOf('year', (() => { const t = atNoon(p.end); t.setDate(t.getDate() + 1); return isoDay(t); })()));
   ahead.push({ when: nextYear.period.start, el: nextYear.energy.el, text: `${/^[AEIOU]/.test(nextYear.energy.el) ? 'An' : 'A'} ${nextYear.energy.el} year begins` });
-  for (const g of [['day', 35], ['hour', 48]]) if (ctx.birthYear && r.age < g[1]) ahead.push({ when: String(ctx.birthYear + g[1]), gate: g[0], text: `Your ${GATES[g[0]]} opens, at ${g[1]}` });
+  // every gate still ahead, the Month Gate at 16 included (owner ALM-9 A, 2026-12-01)
+  for (const g of [['month', 16], ['day', 35], ['hour', 48]]) if (ctx.birthYear && r.age < g[1]) ahead.push({ when: String(ctx.birthYear + g[1]), gate: g[0], text: `Your ${GATES[g[0]]} opens, at ${g[1]}` });
   const nextDec = ctx.luck.find((l) => l.startYear > p.baziYear); if (nextDec) ahead.push({ when: String(nextDec.startYear), el: STEM_ELEM[nextDec.stem], text: `A new decade, at ${nextDec.startAge}` });
+  // a gate or a decade turns on the birthday, so a year-only row sorts by it and not ahead of a dated row of its year (owner ALM-9 A, 2026-12-01)
+  const bday = ctx.birthDate ? ctx.birthDate.slice(4) : '-12-31'; const at = (x) => (x.when.length === 4 ? x.when + bday : x.when);
   return { ...common(ctx, r, 'year', presence), domains: domainBoard(r, 'year', r.god), season: seasonSlots(chart, r, opts.hourUnknown), months,
-    decade: cur ? { el: STEM_ELEM[cur.stem], yearOf: p.baziYear - cur.startYear + 1, startYear: cur.startYear } : null, ahead: ahead.sort((a, b) => (a.when < b.when ? -1 : 1)).slice(0, 3) };
+    decade: cur ? { el: STEM_ELEM[cur.stem], yearOf: p.baziYear - cur.startYear + 1, startYear: cur.startYear } : null, ahead: ahead.sort((a, b) => (at(a) < at(b) ? -1 : at(a) > at(b) ? 1 : 0)).slice(0, 3) };
 }
 
 /** The codes the phone posts with its subscription (P1 A). */

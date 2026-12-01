@@ -38,5 +38,17 @@ eq('leads', A.leadsFor(ctx, '2026-10-19', 26).map((r) => `${r.period.start.slice
 eq('push', A.pushSchedule(ctx, '2026-10-19', 35).map((x) => `${x.date.slice(5)}:${x.code}`).join(' '),
   '10-20:Fire.order.grow:clash.hour 10-25:Water.expression.grow:clash.day 10-27:Wood.action.grow:clash.month 11-01:Earth.mind.release:clash.hour 11-06:Wood.action.grow:turned 11-07:Wood.action.grow:mark.month 11-12:Metal.body.release:return 11-15:Water.expression.grow:clash.year 11-18:Fire.order.grow:clash.day 11-20:Earth.mind.release:clash.month');
 
+// ── the Beta 1 engine batch (owner rulings 2026-12-01) ──
+const { resolveAlmanac } = await import('../src/components/dashboard/almanac/almanacResolve.js');
+const born = (y, m, d, h, g = 'female') => calculateBaziChart({ year: y, month: m, day: d, hour: h, location: 'Beijing', gender: g });
+const yearPage = (c, bd) => resolveAlmanac(c, { kind: 'year', date: '2026-12-01', birthDate: bd });
+// ALM-9 E3: an exact pillar repeat (伏吟) is once in 60 years for a year and once in 5 years for a month; other leads keep the branch cycle
+{ const y = yearPage(born(1966, 6, 15, 10), '1966-06-15'); eq('ALM-9 伏吟 year', `${y.lead.key} ${y.lead.type} ${y.rarity}`, 'punish.year 伏吟 once in 60 years');
+  const m = resolveAlmanac(born(2021, 12, 20, 10, 'male'), { kind: 'month', date: '2026-12-10', birthDate: '2021-12-20' }); eq('ALM-9 伏吟 month', `${m.lead.key} ${m.lead.type} ${m.rarity}`, 'punish.month 伏吟 once in 5 years');
+  eq('ALM-9 plain year', yearPage(ch, '1995-04-29').rarity, 'once in 12 years'); }
+// ALM-9 E4: a reader of 14 is shown the Month Gate at 16. E5: a year-only row sorts by the birthday, after a dated row earlier in its year
+eq('ALM-9 rows at 14', yearPage(born(2012, 4, 12, 9), '2012-04-12').ahead.map((a) => `${a.when} ${a.text}`).join(' | '), '2027-02-04 A Fire year begins | 2028 Your Month Gate opens, at 16 | 2035 A new decade, at 23');
+eq('ALM-9 rows sort', yearPage(born(1979, 6, 14, 10), '1979-06-14').ahead.map((a) => `${a.when} ${a.text}`).join(' | '), '2027-02-04 A Fire year begins | 2027 Your Hour Gate opens, at 48 | 2027 A new decade, at 48');
+
 console.log(fails ? `${fails} mismatch(es)` : 'almanac golden: all match');
 process.exit(fails ? 1 : 0);

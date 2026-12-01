@@ -49,6 +49,9 @@ export const RARITY = {
   month: { clash: 'once a year', punish: 'once a year', harm: 'once a year', bind: 'once a year', frame: 'once a year', repeat: 'once a year', void: 'once a year', quiet: '' },
   year: { clash: 'once in 12 years', punish: 'once in 12 years', harm: 'once in 12 years', bind: 'once in 12 years', frame: 'once in 12 years', repeat: 'once in 12 years', void: 'once in 12 years', quiet: '' },
 };
+// an exact pillar repeat (伏吟, stem and branch) comes round with the sixty-pillar cycle, not the twelve branches
+// (owner ALM-9 A, 2026-12-01): sixty years for a year, sixty months for a month
+export const RARITY_EXACT = { month: 'once in 5 years', year: 'once in 60 years' };
 const STEM_CLASH = { 甲: '庚', 乙: '辛', 丙: '壬', 丁: '癸', 庚: '甲', 辛: '乙', 壬: '丙', 癸: '丁' };
 const BRANCH_CLASH = { 子: '午', 午: '子', 丑: '未', 未: '丑', 寅: '申', 申: '寅', 卯: '酉', 酉: '卯', 辰: '戌', 戌: '辰', 巳: '亥', 亥: '巳' };
 
@@ -213,7 +216,7 @@ export function readPeriod(ctx, period, opts = {}) {
   const top = sigs[0];
   const lead = top && top.score >= 30 ? top : { key: `quiet.${god}`, kind: 'quiet', score: 10 };
   const loud = lead.score >= 90 ? 5 : lead.score >= 70 ? 4 : lead.score >= 50 ? 3 : lead.score >= 35 ? 2 : 1;
-  const rarity = (RARITY[kind] || RARITY.day)[lead.kind] || '';
+  const rarity = (lead.type === '伏吟' && RARITY_EXACT[kind]) || (RARITY[kind] || RARITY.day)[lead.kind] || '';
   // the eight domains (G3 A): the energy's ruling domains ±2, the landings by kind, star days +1
   const pole = (ctx.sign[el] || 0) >= 0 ? 1 : -1; const doms = Object.fromEntries(DOMAINS.map((d) => [d, { v: 0, s: 0, why: [] }]));
   for (const d of RULING[god] || []) { doms[d].v += 2; doms[d].s += 2 * pole; doms[d].why.push('energy'); }
