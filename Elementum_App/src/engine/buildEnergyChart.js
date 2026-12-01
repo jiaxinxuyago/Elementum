@@ -50,13 +50,17 @@ export function buildEnergyChart(chart) {
   const band = resolveBand({ strength: chart.dayMaster.strength, dmEl, presence: presenceCap });
   const roleMap = classifyEnergyRoles({ dmEl, band, presence: presenceCap });
 
+  // An unknown hour is not read (owner DM-4 A, 2026-12-01): the calculator still returns the hour pillar for
+  // display, and the god pick must not take a face from a pillar the reader never gave.
+  const facePillars = chart.meta?.hourUnknown ? { ...chart.pillars, hour: null } : chart.pillars;
+
   const energies = EL_ORDER
     .map((lc) => {
       const El = CAP[lc];
       const rec = roleMap[El];
       // v2.1 — polarity-aware faces (the 1–2 Ten-God personas present for this
       // element, dominant-led) + a polarity-correct leadGod for the reading.
-      const faceInfo = resolveElementFaces(El, chart.dayMaster.stem, chart.pillars);
+      const faceInfo = resolveElementFaces(El, chart.dayMaster.stem, facePillars);
       return {
         el: lc,
         presence: presencePct[lc],

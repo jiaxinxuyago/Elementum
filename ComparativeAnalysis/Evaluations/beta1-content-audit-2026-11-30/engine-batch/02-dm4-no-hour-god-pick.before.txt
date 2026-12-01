@@ -1,0 +1,36 @@
+
+D022 1962-04-17 male · 壬寅 甲辰 乙酉 癸未 · hour unknown (not read)
+  earth  35% abundant lead 正财 (The Steward) · faces 正财 2.5, 偏财 0.9
+  fire    2% thin     lead 食神 (The Artisan) · faces 食神 0.45, 伤官 0.3
+  metal  24% abundant lead 七杀 (The General) · faces 七杀 2
+  water   9% thin     lead 偏印 (The Alchemist) · faces 偏印 2.4, 正印 1
+  wood   30% abundant lead 劫财 (The Rival) · faces 劫财 3.6, 比肩 1.35
+  allies test (engine): 2 of 2, pass
+  allies line (page):   Two of your three other signs back Wood.
+
+D022 with the hour given (14h) · 壬寅 甲辰 乙酉 癸未 · hour known
+  earth  34% abundant lead 正财 (The Steward) · faces 正财 2.5, 偏财 0.9
+  fire    3% thin     lead 食神 (The Artisan) · faces 食神 0.45, 伤官 0.3
+  metal  21% abundant lead 七杀 (The General) · faces 七杀 2
+  water  16% present  lead 偏印 (The Alchemist) · faces 偏印 2.4, 正印 1
+  wood   26% abundant lead 劫财 (The Rival) · faces 劫财 3.6, 比肩 1.35
+  allies test (engine): 3 of 3, pass
+  allies line (page):   Three of your three other signs back Wood.
+
+D013 1951-02-23 male · 辛卯 庚寅 甲午 乙丑 · hour unknown (not read)
+  earth   7% thin     lead 正财 (The Steward) · faces 正财 1.5, 偏财 0.4
+  fire   34% abundant lead 伤官 (The Virtuoso) · faces 伤官 1.4, 食神 1.2
+  metal  14% present  lead 七杀 (The General) · faces 七杀 3, 正官 1.15
+  water   0% absent   lead 正印 (The Sage) · faces 正印 0.45
+  wood   45% dominant lead 劫财 (The Rival) · faces 劫财 3, 比肩 2.4
+  allies test (engine): 0 of 2, fail
+  allies line (page):   None of your three other signs backs Wood. It takes two.
+
+D013 with the hour given (02h) · 辛卯 庚寅 甲午 乙丑 · hour known
+  earth   7% thin     lead 正财 (The Steward) · faces 正财 1.5, 偏财 0.4
+  fire   27% abundant lead 伤官 (The Virtuoso) · faces 伤官 1.4, 食神 1.2
+  metal  16% present  lead 七杀 (The General) · faces 七杀 3, 正官 1.15
+  water   1% thin     lead 正印 (The Sage) · faces 正印 0.45
+  wood   49% dominant lead 劫财 (The Rival) · faces 劫财 3, 比肩 2.4
+  allies test (engine): 1 of 3, fail
+  allies line (page):   One of your three other signs backs Wood. It takes two.

@@ -989,7 +989,9 @@ export function buildMergedModel(m, chart) {
       tests: [
         { key: 'Season', ok: t.season.ok, pts: t.season.ok ? '+4' : '+0', text: fillT(seasonT, { a, MonthEl: mEl, Core: coreName }) },
         { key: 'Root', ok: t.root.ok, pts: t.root.ok ? '+2' : '+0', text: fillT(t.root.ok ? CODEX_TESTS.root.pass : CODEX_TESTS.root.fail, { Core: coreName }) },
-        { key: 'Allies', ok: t.allies.ok, pts: t.allies.ok ? '+1' : '+0', text: fillT(t.allies.ok ? CODEX_TESTS.allies.pass : CODEX_TESTS.allies.fail, { N: NUM_CAP[t.allies.n] || String(t.allies.n), Core: coreName }) },
+        // {Of} is the engine's count of the other stems, two when the hour is unknown (owner DM-4 A, 2026-12-01). The slot is
+        // plumbing only: the two station lines still say "three" until their owner-approved wording lands.
+        { key: 'Allies', ok: t.allies.ok, pts: t.allies.ok ? '+1' : '+0', text: fillT(t.allies.ok ? CODEX_TESTS.allies.pass : CODEX_TESTS.allies.fail, { N: NUM_CAP[t.allies.n] || String(t.allies.n), Of: (NUM_CAP[t.allies.of] || String(t.allies.of)).toLowerCase(), Core: coreName }) },
       ],
     };
   }

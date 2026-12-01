@@ -7,6 +7,7 @@
 //   node tools/qa-depth-golden.mjs        # exit 1 on any mismatch
 // ===================================================================
 import { calculateBaziChart } from '../src/engine/calculator.js';
+import { buildEnergyChart } from '../src/engine/buildEnergyChart.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf } from '../src/engine/depth/index.js';
 
 const CHARTS = {
@@ -83,6 +84,16 @@ const V2 = [
 for (const [birth, want] of V2) {
   const ch = calculateBaziChart(birth); const st = structureOf(ch, { strength: ch.dayMaster.strength, rules: 'v2' });
   eq('v2 ' + birth.year + '-' + birth.month + '-' + birth.day, 'state', [st.zh, st.status, st.breakerId, st.rescue].filter(Boolean).join(' '), want);
+}
+// owner DM-4 A (2026-12-01): with the hour unknown the god pick reads three pillars. D022 (壬寅 甲辰 乙酉, hour 癸未 not read):
+// Water leads with the Sage (正印, the 壬 on the year), not the Alchemist the unread 癸 gave. D013 (辛卯 庚寅 甲午): Water has no face.
+for (const [birth, el, want] of [
+  [{ year: 1962, month: 4, day: 17, hour: 14, location: 'Beijing', gender: 'male', hourUnknown: true }, 'water', '正印 · 正印,偏印'],
+  [{ year: 1962, month: 4, day: 17, hour: 14, location: 'Beijing', gender: 'male' }, 'water', '偏印 · 偏印,正印'],
+  [{ year: 1951, month: 2, day: 23, hour: 2, location: 'Beijing', gender: 'male', hourUnknown: true }, 'water', '偏印 · '],
+]) {
+  const e = buildEnergyChart(calculateBaziChart(birth)).energies.find((x) => x.el === el);
+  eq(`god pick ${birth.year}-${birth.month}-${birth.day}${birth.hourUnknown ? ' no hour' : ''}`, el, `${e.leadGod} · ${e.faces.map((f) => f.god).join(',')}`, want);
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

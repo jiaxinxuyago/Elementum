@@ -34,7 +34,8 @@ export function buildConsultantPayload(chart, selfReport) {
   const leadByElement = {}; // raw god keys, internal — authoredVoice lookups only
   for (const el of ELEMENTS) {
     try {
-      const f = resolveElementFaces(el, dm.stem, chart.pillars);
+      // an unknown hour is not read (owner DM-4 A, 2026-12-01), as in buildEnergyChart
+      const f = resolveElementFaces(el, dm.stem, chart.meta?.hourUnknown ? { ...chart.pillars, hour: null } : chart.pillars);
       leadByElement[el] = f.leadGod;
       faces[el] = {
         presentFaces: (f.presentFaces || []).map((x) => ({ persona: personaName(x.god), weight: Math.round(x.weight * 100) / 100, polarity: x.polarity })),
