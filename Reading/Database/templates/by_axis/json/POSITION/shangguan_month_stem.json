@@ -20,7 +20,7 @@
       "Social"
     ],
     "defline": "The Virtuoso stands at your Month Gate, in plain view. At work and among friends you are seen as gifted and hard to manage.",
-    "reading": "At work and in class your patience with rules that exist only for show runs out quickly. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
+    "reading": "At work and in class you run out of patience quickly with rules that exist only for show. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
     "teaser": "You show your talent first and your discipline later, and both are real. You get in the door on the first and stay on the second.",
     "domain_readings": {
       "Career": "You do better on a stage than at a desk, and work with performance in it suits you. Pitching, teaching, creating and leading from the front all bring out your best. You wilt under close supervision and grow under a spotlight.",
@@ -90,6 +90,9 @@
         "health_line": "You run on attention like sugar, with highs, crashes and cravings. Balance it with quiet work that goes unwatched, and your nerves settle.",
         "domain_readings.Career": "People at work notice your talent first and hire you for it while hoping for your discipline, and you have both. You do better on a stage than at a desk, so choose work with performance in it. Pitching, teaching, creating and leading from the front all suit you. Close supervision drains you and a spotlight feeds you.",
         "domain_readings.Social": "You split your professional circle on contact into champions and detractors, with few people in between. Your champions carry you further than any consensus would. Collect them on purpose, thank them loudly and let the detractors keep each other company. Being polarising works as a strategy when you choose the sides."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "reading": "At work and in class your patience with rules that exist only for show runs out quickly. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter."
       }
     }
   },
@@ -294,6 +297,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK S-016"
     }
   ]
 }

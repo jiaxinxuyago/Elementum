@@ -166,6 +166,10 @@
         "decade_lines.Growth.heavy.ahead": "Setbacks arrive without warning, and you are pushed before you feel ready. You get through on the discipline you already have, coming out tougher in ways that show later.",
         "decade_lines.Health.helping.lived": "Your body answered strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them.",
         "decade_lines.Health.heavy.lived": "Strain gathered in your body, and you ran on less rest than you needed. You pushed through on nerve, and learned in the end that stopping takes courage too."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "decade_lines.Growth.helping.ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back.",
+        "decade_lines.Health.helping.ahead": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping."
       }
     },
     "ruling_domains": [
@@ -186,7 +190,7 @@
       },
       "Growth": {
         "helping": {
-          "ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back.",
+          "ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back.",
           "lived": "You grew through challenges, and each hard test you passed raised the bar for the next one. You met pressure head on and built a courage that stayed with you."
         },
         "heavy": {
@@ -196,7 +200,7 @@
       },
       "Health": {
         "helping": {
-          "ahead": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+          "ahead": "You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
           "lived": "You took strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them."
         },
         "heavy": {
@@ -415,6 +419,18 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Growth.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK X-027"
+    },
+    {
+      "field": "decade_lines.Health.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK X-028"
     }
   ]
 }

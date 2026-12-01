@@ -172,6 +172,9 @@
         "decade_lines.Health.helping.lived": "Your appetite and sleep were good, and ordinary pleasures kept you well. Eating well and moving without strain, you felt at home in your own body.",
         "decade_lines.Health.heavy.lived": "Rich food, late nights and easy evenings piled up, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks.",
         "decade_lines.Health.heavy.ahead": "Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "decade_lines.Health.helping.ahead": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt."
       }
     },
     "ruling_domains": [
@@ -182,7 +185,7 @@
     "decade_lines": {
       "Health": {
         "helping": {
-          "ahead": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt.",
+          "ahead": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt.",
           "lived": "You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body."
         },
         "heavy": {
@@ -433,6 +436,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Health.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK X-029"
     }
   ]
 }

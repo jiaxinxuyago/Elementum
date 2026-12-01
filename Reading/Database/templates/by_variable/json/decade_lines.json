@@ -84,7 +84,7 @@
         "value": {
           "Health": {
             "helping": {
-              "ahead": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt.",
+              "ahead": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt.",
               "lived": "You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body."
             },
             "heavy": {
@@ -242,7 +242,7 @@
           },
           "Growth": {
             "helping": {
-              "ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back.",
+              "ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back.",
               "lived": "You grew through challenges, and each hard test you passed raised the bar for the next one. You met pressure head on and built a courage that stayed with you."
             },
             "heavy": {
@@ -252,7 +252,7 @@
           },
           "Health": {
             "helping": {
-              "ahead": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+              "ahead": "You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
               "lived": "You took strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them."
             },
             "heavy": {

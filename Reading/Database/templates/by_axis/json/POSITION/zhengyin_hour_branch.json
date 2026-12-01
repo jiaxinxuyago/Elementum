@@ -39,7 +39,7 @@
         "headline": "Your family looks after you, and you let it.",
         "recognition": "Younger people look after you more than you expected, with visits and help and small kindnesses. Because being cared for is what lets you rest, you settle into their care and stop running everything yourself. What you want from your family now is company as much as help.",
         "lived": "In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years.",
-        "ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year."
+        "ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year."
       },
       "Health": {
         "headline": "Your health in later life rests on gentle rhythm.",
@@ -121,6 +121,9 @@
         "health_line": "As you age you run best on gentleness and rhythm, with soft exercise, regular company and unhurried meals. Keep that rhythm and your energy stays with you.",
         "domain_readings.Health": "In later years you get back the kindness you gave early, as easy sleep and as care from people glad to give it. Your health then becomes something you share, in the best sense. Keep up your gentle routines and your gentle company, and treat both as what the doctor ordered.",
         "domain_readings.Mind": "You keep your mind clear the way a gardener keeps a garden green, with routine, reading and gentle company as your default. Your clear thinking in later years comes from that upkeep, not from chance. Keep your daily reading and your weekly conversations, because they are the fence and the watering."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "domain_climb.Family.ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year."
       }
     }
   },
@@ -433,6 +436,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK D-022"
     }
   ]
 }

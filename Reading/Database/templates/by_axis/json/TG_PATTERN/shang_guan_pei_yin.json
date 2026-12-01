@@ -29,7 +29,7 @@
     "fused_line": "Your talent and your training sit so close together that you rarely have to choose between them.",
     "domain_lines": {
       "Career": "Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public.",
-      "Mind": "You also learn best when you can show what you learn, turning every course you finish into something you can say out loud."
+      "Mind": "You also learn best when you show what you learn, turning every course you finish into something you say out loud."
     },
     "__ore": {
       "domains_round1_retired_2026-10-21": {
@@ -45,6 +45,9 @@
       },
       "retired_2026-11-29_reaudit": {
         "domain_lines.Career": "Your boldest ideas and your patience for study also feed each other, with every qualification you earn making you braver in public."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "domain_lines.Mind": "You also learn best when you can show what you learn, turning every course you finish into something you can say out loud."
       }
     }
   },
@@ -113,6 +116,12 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/section-audit-2026-10-21/domains/reaudit-2026-11-29/audit/group-DC.md",
       "date": "2026-11-29",
       "ruling": "re-audit TWEAK DC-037 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The Sage stem beat beside it says \"You have collected qualifications\", so the word prints twice."
+    },
+    {
+      "field": "domain_lines.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK D-019"
     }
   ],
   "__ore": {

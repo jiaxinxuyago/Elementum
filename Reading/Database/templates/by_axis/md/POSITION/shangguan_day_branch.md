@@ -33,7 +33,7 @@
 | `turn_catalyst` | If you save your wit for strangers, the banter at your own table goes quiet. Bring your best material home this week, since love has first claim on it. |
 | `turn_friction` | Once your wit takes over at home, you cross-examine the one you love every night. Call off the questioning, because your affection needs no proof. |
 | `shadow_line` | When your critical eye takes over, you start reviewing the person you love and turn your home into a stage with one harsh critic. |
-| `health_line` | How well you sleep depends on the last conversation of your day. You sleep like you won after a warm evening and badly after one that ends in debate. |
+| `health_line` | How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate. |
 | `domain_climb.Love.headline` | You love the person who can answer you back. |
 | `domain_climb.Love.recognition` | You show love by talking and teasing, and a quiet partner leaves you lonely even in a happy home. Since you feel close only when your mind is met, you pick arguments for the thrill of the reply, and some evenings end colder than either of you meant. You want praise and honesty in the same person and rarely settle for half. |
 | `domain_climb.Love.lived` | So far you have fallen for quick wit, for someone who argues well and laughs at the right moments. You have learned which of your true words a partner can take, and that a cold spell starts when the truth comes before the warmth. |
@@ -89,3 +89,4 @@
 | `retired_2026-11-29_au.domain_climb.Mind.lived_past` | From your mid-thirties to your late forties your best thinking was done in argument, in late talks at home where every point you made was questioned. You changed your mind only for a partner who argued better, and those talks gave you the sharpest voice in any group. |
 | `retired_2026-11-29_au.reading` | You want a partner quick enough to argue with and warm enough to praise you, and you lose interest in anyone who only agrees. Because being understood is how you feel loved, you say exactly what you notice at home, and the sharpest of it lands on the person you care about most. Your best ideas get worked out in those arguments, and you think more clearly beside someone who pushes back than on your own. |
 | `retired_2026-11-29_au.health_line` | How well you sleep depends on the last conversation of your day. Close your evenings with warmth instead of an open debate, and you sleep like you won. |
+| `retired_2026-12-01_beta1_audit.health_line` | How well you sleep depends on the last conversation of your day. You sleep like you won after a warm evening and badly after one that ends in debate. |

@@ -33,7 +33,7 @@
 | **The Virtuoso inside the Year Gate** | 伤官在年支 | You stay on guard from old friction, holding tension in your shoulders and breathing shallow. You loosen up on the days you stop at set times to breathe slowly. |
 | **The Virtuoso at the Month Gate** | 伤官在月干 | You run on attention like sugar, with highs, dips and cravings. Quiet work that nobody watches settles your nerves, and you feel steadier on the days you do some. |
 | **The Virtuoso inside the Month Gate** | 伤官在月支 | You carry the unfinished list in your body, so sleep waits until your problems are solved. On nights you write tomorrow’s fixes down, your mind clocks out sooner. |
-| **The Virtuoso inside the Day Gate** | 伤官在日支 | How well you sleep depends on the last conversation of your day. You sleep like you won after a warm evening and badly after one that ends in debate. |
+| **The Virtuoso inside the Day Gate** | 伤官在日支 | How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate. |
 | **The Virtuoso at the Hour Gate** | 伤官在时干 | You rally for big occasions and run flat afterwards, a rhythm your energy keeps through your Late Chapter. You stay well when you plan the rest that follows each one. |
 | **The Virtuoso inside the Hour Gate** | 伤官在时支 | You run warm into your Late Chapter on the fire of an engaged mind, a fire that forgets to want sleep. You burn steadily in the weeks you sleep enough. |
 | **The Horizon at the Year Gate** | 偏财在年干 | You feel lively in motion, and your energy pools when you sit still for long. You stay in good running order with daily walks and a trip each season. |

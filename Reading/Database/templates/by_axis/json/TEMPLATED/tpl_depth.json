@@ -63,7 +63,7 @@
       "GOD shangguan · seen.inside": "You rewrite other people's work in your head and want your talent noticed without having to point to it.",
       "GOD shangguan · seen.plain": "You strike people as quick and outspoken, the one who says what the rest of the meeting was thinking.",
       "GOD shangguan · year_domain.Career": "Sure of your skill and short with the rules, you say out loud this year what colleagues only grumble about.",
-      "GOD shangguan · year_domain.Mind": "Your thinking sharpens against the ideas you are handed this year, finding flaws in what others accept faster than you can keep quiet about them.",
+      "GOD shangguan · year_domain.Mind": "You sharpen your thinking against the ideas you are handed this year, finding flaws in what others accept faster than you manage to keep quiet about them.",
       "GOD shangguan · year_domain.Social": "Your conversations with friends grow sharper and wittier this year, until you are the one your circle quotes the next day.",
       "GOD shishen · missing": "A free afternoon needs a reason before you let yourself have it. You plan your pleasures like tasks, a booked dinner or a day off on the calendar, and relax best when someone else sets the table.",
       "GOD shishen · season_need.hidden": "Far below the surface, you keep a narrow outlet, a small habit of making things that lets out some of what the season holds in.",
@@ -71,7 +71,7 @@
       "GOD shishen · season_need.shown": "With your making on show, you turn what builds up in you into things people enjoy, the outlet your season calls for.",
       "GOD shishen · seen.inside": "You want comfort more than you show, good food and an evening with nothing planned.",
       "GOD shishen · seen.plain": "You seem easygoing and warm, the friend who cooks for everyone and makes hard work look light.",
-      "GOD shishen · year_domain.Career": "You get paid more readily this year for what you enjoy making, because your work loosens and pleases people.",
+      "GOD shishen · year_domain.Career": "You get paid more readily this year for what you enjoy making, because your work grows easier and pleases people.",
       "GOD shishen · year_domain.Family": "This year you cook, host and make the place feel lived in, with the household gathering around food and easy company.",
       "GOD shishen · year_domain.Health": "Your body follows the pace you set this year, with meals, sleep and easy pleasures filling more of your days.",
       "GOD zhengcai · missing": "You do the books when you must and not a day sooner. You handle money in bursts and forget it for months, leaning on a partner or a spreadsheet to keep track.",
@@ -279,7 +279,7 @@
       "STRUCTURE seal · status.strained.starved": "The Alchemist leaves the Artisan little to eat, and you lose finished work and easy pleasures to second thoughts. You know far more than you have shown anyone.",
       "STRUCTURE self · status.formed.none": "Your own strength carries you, and you have real work to spend it on. You finish what you start without waiting for help, and you stand firm when others wobble.",
       "STRUCTURE self · status.strained.idle": "Your strength has nothing to work on, no task or prize or person to answer to. You spend it on restless plans and contests with friends, and you get back less than you put in.",
-      "STRUCTURE shangguan_ge · reading": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you can do, on a stage or under your own name. When nobody stands over you, you do your finest work.",
+      "STRUCTURE shangguan_ge · reading": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you do, on a stage or under your own name. When nobody stands over you, you do your finest work.",
       "STRUCTURE shangguan_ge · status.broken.magistrate": "Every rule above you turns into an argument nothing softens, and the people in charge hear your sharpest lines. You get through on talent people pay for outside any chain of command.",
       "STRUCTURE shangguan_ge · status.formed.cured": "Something in your chart pushes back against your voice, and something else in it already answers. You keep your edge without paying for every sharp remark.",
       "STRUCTURE shangguan_ge · status.formed.cured.jinshui": "The rules you push against bring the warmth your chart needs, and the person in charge steadies your talent instead of silencing it. You keep your edge and use it inside a frame that holds.",
@@ -300,10 +300,10 @@
       "STRUCTURE shishen_ge · status.formed.none.wealth": "What you make sells, and the work you enjoy most turns into steady income. You get paid for the things you would make anyway.",
       "STRUCTURE shishen_ge · status.strained.alchemist": "Overthinking nibbles at your ease, and finished pieces wait on one more round of doubt. You still make things, but the pleasure thins with each revision.",
       "STRUCTURE shishen_ge · status.strained.drained": "More goes out of you than your strength can feed, in hosting, making and giving. You cook for everyone and come to your own rest last.",
-      "STRUCTURE wealth · status.broken.peers": "Equals reach your money with nothing to stop them, and what you earn leaves through friends, partners and shared plans. You come through because you earn it back faster than it goes.",
+      "STRUCTURE wealth · status.broken.peers": "Equals reach your money with nothing to stop them, and what you earn leaves through friends, business partners and shared plans. You come through because you earn it back faster than it goes.",
       "STRUCTURE wealth · status.formed.none": "What you earn arrives on time and stays long enough to build on. You count on a steady return from your work, and you keep hold of it without a fight.",
       "STRUCTURE wealth · status.formed.peers": "Equals stand close to your money, and a rule or contract keeps each share in place. You lean on clear terms with friends and partners, and you come out with your part intact.",
-      "STRUCTURE wealth · status.strained.none": "Money and the duties that come with it arrive faster than you can hold them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward.",
+      "STRUCTURE wealth · status.strained.none": "Money and the duties that come with it arrive faster than you take hold of them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward.",
       "STRUCTURE wealth · status.strained.peers": "The {breakers} {stand} close to your {gods}, and you keep losing a share of what you earn to equals.",
       "STRUCTURE yuejie_ge · reading": "Your chart centres on the Rival, on equals who compete with you and share in whatever you have. You work hardest in a team where everyone can see the score. You win more in an open contest than in a quiet deal.",
       "STRUCTURE yuejie_ge · status.formed.none": "Your will to win has a fair field and a real prize, and the contest pays you instead of draining you. You compete hard by clear rules for something worth having.",
@@ -453,7 +453,7 @@
       "TEMPLATED tpl_depth · bond.selfpunish.day_hour.lived": "You have seen what you struggle with at home show up again in the people after you, and broken the habit in yourself before they took it on.",
       "TEMPLATED tpl_depth · bond.selfpunish.month_day": "You make the same mistake at work and at home, taking on too much and resenting it later, catching it sooner each time it returns.",
       "TEMPLATED tpl_depth · bond.selfpunish.month_day.coming": "In your Home Chapter, you take on too much at work and at home and resent it later, catching the habit sooner each time it returns.",
-      "TEMPLATED tpl_depth · bond.selfpunish.month_day.lived": "You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returns.",
+      "TEMPLATED tpl_depth · bond.selfpunish.month_day.lived": "You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returned.",
       "TEMPLATED tpl_depth · bond.selfpunish.month_hour": "You meet a habit that holds you back at work a second time in your later life, seeing it coming early and turning it down.",
       "TEMPLATED tpl_depth · bond.selfpunish.month_hour.coming": "In your Late Chapter, you meet an old working habit a second time, but this time you see it coming and turn it down.",
       "TEMPLATED tpl_depth · bond.selfpunish.month_hour.lived": "In your Late Chapter, you have met a habit from your working years a second time, and recognised it soon enough to turn it down.",
@@ -474,7 +474,7 @@
       "TEMPLATED tpl_depth · rescue.seal": "Support protects it, a teacher or a backer or a home base, and you find that support in {when}.",
       "TEMPLATED tpl_depth · rescue.seal.lived": "Support protects it, a teacher or a backer or a home base, and you found that support in years now behind you.",
       "TEMPLATED tpl_depth · rescue.seal.none": "Support protects it, a teacher or a backer or a home base, and you build that support yourself because no decade of yours brings it.",
-      "TEMPLATED tpl_depth · rescue.wealth": "Money protects it, a steady income or a shared venture, and that money reaches you in this decade.",
+      "TEMPLATED tpl_depth · rescue.wealth": "Money protects it, a steady income or a shared venture, and that money reaches you in {when}.",
       "TEMPLATED tpl_depth · rescue.wealth.lived": "Money protects it, a steady income or a shared venture, and that money reached you in years now behind you.",
       "TEMPLATED tpl_depth · rescue.wealth.none": "Money protects it, a steady income or a shared venture, and you earn it yourself because no decade of yours brings it.",
       "TEMPLATED tpl_depth · seat.heavy_decade": "A decade that weighs on this same side of you runs through those years, so you earn it slowly and pay for it first.",
@@ -979,6 +979,15 @@
         "units.TEMPLATED tpl_depth · bond.punish.year_day.lived": "You heard old house rules from your childhood in your own voice with a partner, and rewrote them one at a time as they came back.",
         "units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived": "You made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returned.",
         "units.TEMPLATED tpl_depth · bond.selfpunish.year_day.lived": "In your Home Chapter, you met the quarrel you grew up around again in your own home with a partner and ended it by changing your part in it."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "units.GOD shishen · year_domain.Career": "You get paid more readily this year for what you enjoy making, because your work loosens and pleases people.",
+        "units.GOD shangguan · year_domain.Mind": "Your thinking sharpens against the ideas you are handed this year, finding flaws in what others accept faster than you can keep quiet about them.",
+        "units.TEMPLATED tpl_depth · rescue.wealth": "Money protects it, a steady income or a shared venture, and that money reaches you in this decade.",
+        "units.STRUCTURE shangguan_ge · reading": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you can do, on a stage or under your own name. When nobody stands over you, you do your finest work.",
+        "units.STRUCTURE wealth · status.strained.none": "Money and the duties that come with it arrive faster than you can hold them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward.",
+        "units.STRUCTURE wealth · status.broken.peers": "Equals reach your money with nothing to stop them, and what you earn leaves through friends, partners and shared plans. You come through because you earn it back faster than it goes.",
+        "units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived": "You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returns."
       }
     }
   },
@@ -4307,6 +4316,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/FOLLOWUPS.md (the bonds writer: mixed tenses)",
       "date": "2026-11-30",
       "ruling": "AU-13 A with R3 A: a lived bond line reads in the present perfect, as R3's seven and the Domains lived beats do, true for a reader still in the chapter and one past it (the batch brief had said simple past)"
+    },
+    {
+      "field": "units.GOD shishen · year_domain.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK D-017"
+    },
+    {
+      "field": "units.GOD shangguan · year_domain.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK D-020"
+    },
+    {
+      "field": "units.TEMPLATED tpl_depth · rescue.wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK B-030"
+    },
+    {
+      "field": "units.STRUCTURE shangguan_ge · reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK B-031"
+    },
+    {
+      "field": "units.STRUCTURE wealth · status.strained.none",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK B-035"
+    },
+    {
+      "field": "units.STRUCTURE wealth · status.broken.peers",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK B-036"
+    },
+    {
+      "field": "units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK X-030"
     }
   ]
 }

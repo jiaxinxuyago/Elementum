@@ -51,7 +51,7 @@
         "headline": "People rely on you to keep things steady.",
         "recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
         "lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
-        "lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away."
+        "lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away."
       }
     },
     "__ore": {
@@ -109,6 +109,9 @@
         "domain_readings.Career": "You build your working life on duty done well, and you grow inside institutions the way interest compounds in a bank. In your Home Chapter you earn titles and keep them. The price is your flexibility, so renegotiate your role on purpose every few years and review the frame you work in.",
         "domain_readings.Growth": "You grow inside frameworks and outgrow them on schedule. Each one teaches you, then hems you in, then hands you on to the next. Trust that rhythm when it comes. When a promotion takes you beyond a framework, you are still showing it loyalty, so climb without guilt.",
         "domain_readings.Social": "When you join a team or a committee, it settles down and starts to work, because people organise themselves around your steadiness. Your influence wears the plain clothes of reliability, so know exactly what it is worth. As the one who keeps things standing, you quietly decide what stands."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "domain_climb.Social.lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away."
       }
     }
   },
@@ -412,6 +415,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK D-021"
     }
   ]
 }

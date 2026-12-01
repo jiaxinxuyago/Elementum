@@ -712,7 +712,7 @@
 | `Social.headline` | People rely on you to keep things steady. |
 | `Social.recognition` | You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for. |
 | `Social.lived` | Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended. |
-| `Social.lived_past` | You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away. |
+| `Social.lived_past` | You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away. |
 
 ### The Magistrate inside the Day Gate · 正官在日支
 
@@ -966,7 +966,7 @@
 | `Family.headline` | Your family looks after you, and you let it. |
 | `Family.recognition` | Younger people look after you more than you expected, with visits and help and small kindnesses. Because being cared for is what lets you rest, you settle into their care and stop running everything yourself. What you want from your family now is company as much as help. |
 | `Family.lived` | In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years. |
-| `Family.ahead` | Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year. |
+| `Family.ahead` | Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year. |
 | `Health.headline` | Your health in later life rests on gentle rhythm. |
 | `Health.recognition` | You stay well when people check on you and take care of you, and you sleep badly in a week without them. Because being looked after restores you, you let others slow you down for longer than it helps, until days with no effort leave you flat and low on energy. You feel best in a week that holds a small challenge. |
 | `Health.lived` | In your Late Chapter you have settled into a gentler daily rhythm, one shaped by the relatives and friends who look in on you. With that support behind you, you have bounced back from each tired spell sooner than you once did. |

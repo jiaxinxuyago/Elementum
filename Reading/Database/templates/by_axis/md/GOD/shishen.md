@@ -32,7 +32,7 @@
 | `family_element.appetite` | making, voice, and the urge to put something into the world |
 | `family_element.notAlone` | not talent alone, but everything you shape and send outward |
 | `ruling_domains` | Health · Family · Career |
-| `decade_lines.Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt. |
+| `decade_lines.Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt. |
 | `decade_lines.Health.helping.lived` | You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body. |
 | `decade_lines.Health.heavy.lived` | You gave in to rich food, late nights and easy evenings, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks. |
 | `decade_lines.Health.heavy.ahead` | You lose energy to good food and long evenings, and you take the easy option on more days than you mean to. You get back on track with a simple routine you actually enjoy, the only kind you ever keep. |
@@ -122,3 +122,4 @@
 | `retired_2026-11-29_au.decade_lines.Health.helping.lived` | Your appetite and sleep were good, and ordinary pleasures kept you well. Eating well and moving without strain, you felt at home in your own body. |
 | `retired_2026-11-29_au.decade_lines.Health.heavy.lived` | Rich food, late nights and easy evenings piled up, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks. |
 | `retired_2026-11-29_au.decade_lines.Health.heavy.ahead` | Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep. |
+| `retired_2026-12-01_beta1_audit.decade_lines.Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt. |

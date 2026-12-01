@@ -29,7 +29,7 @@
       "Growth": "You grow in sheltered steps, with a teacher or a senior close by each time you move. A deadline set by someone else moves you further than months of preparing alone. The steps you take this way hold, and you rarely have to take one back."
     },
     "life_chapter": null,
-    "relations": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. You carry something from each of them into every new role.",
+    "relations": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family notices the calm your studies give you more than the studies themselves. You carry something from each of them into every new role.",
     "turn_catalyst": "If you sit on what you know, you keep the knowledge banked and unused. Teach or apply one thing this quarter, since depth pays only once you use it.",
     "turn_friction": "When study turns into shelter, you use learning as a way to put off the leap. Book that leap with a date on it.",
     "shadow_line": "When preparation takes over, you make it your profession and stay forever nearly ready.",
@@ -108,6 +108,9 @@
         "domain_readings.Mind": "You build your working life on learning, and the deeper you study, the steadier you rise. Your name settles on what you know, and it ages the way a good reference outlasts a headline. Publish, apply and teach before you feel ready, because your readiness has trailed your ability by years.",
         "domain_readings.Career": "As your working years go on, you turn what you know into quiet authority, your students into allies and your reading into rank. You rise through depth, not noise. Trust that process, because what you studied out of sight is what gets you promoted in daylight, on its own steady schedule.",
         "domain_readings.Growth": "You face a gentle risk as you grow, because shelter turns into your reason to wait. Your easy competence holds back the leap you were built for. Set launch dates and keep them, since your growth needs deadlines the way a garden needs a fence."
+      },
+      "retired_2026-12-01_beta1_audit": {
+        "relations": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. You carry something from each of them into every new role."
       }
     }
   },
@@ -398,6 +401,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK S-043"
     }
   ]
 }

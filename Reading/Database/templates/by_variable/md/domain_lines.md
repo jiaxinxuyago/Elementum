@@ -18,7 +18,7 @@
 | Field | Value |
 |---|---|
 | `Career` | Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public. |
-| `Mind` | You also learn best when you can show what you learn, turning every course you finish into something you can say out loud. |
+| `Mind` | You also learn best when you show what you learn, turning every course you finish into something you say out loud. |
 
 ### The Alchemist starves the Artisan · 枭神夺食
 

@@ -1028,7 +1028,7 @@ export const DOMAINS_CONTENT = {
      "headline": "People rely on you to keep things steady.",
      "recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
      "lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
-     "lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away."
+     "lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away."
     }
    }
   },
@@ -1107,7 +1107,7 @@ export const DOMAINS_CONTENT = {
      "headline": "Your family looks after you, and you let it.",
      "recognition": "Younger people look after you more than you expected, with visits and help and small kindnesses. Because being cared for is what lets you rest, you settle into their care and stop running everything yourself. What you want from your family now is company as much as help.",
      "lived": "In your Late Chapter kindness has come to you unasked, a lift or a call or a visit from the ones who come after you. You have learned to let it in, and that has drawn your relatives closer than they were in your busiest years.",
-     "ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year."
+     "ahead": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year."
     },
     "Health": {
      "headline": "Your health in later life rests on gentle rhythm.",
@@ -1291,7 +1291,7 @@ export const DOMAINS_CONTENT = {
   "食神": {
    "Health": {
     "helping": {
-     "ahead": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt.",
+     "ahead": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt.",
      "lived": "You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body."
     },
     "heavy": {
@@ -1429,7 +1429,7 @@ export const DOMAINS_CONTENT = {
    },
    "Growth": {
     "helping": {
-     "ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back.",
+     "ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back.",
      "lived": "You grew through challenges, and each hard test you passed raised the bar for the next one. You met pressure head on and built a courage that stayed with you."
     },
     "heavy": {
@@ -1439,7 +1439,7 @@ export const DOMAINS_CONTENT = {
    },
    "Health": {
     "helping": {
-     "ahead": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+     "ahead": "You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
      "lived": "You took strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them."
     },
     "heavy": {
@@ -1583,7 +1583,7 @@ export const DOMAINS_CONTENT = {
   "shang_guan_pei_yin": {
    "readings": {
     "Career": "Your boldest ideas and your patience for study also feed each other, with every course you finish making you braver in public.",
-    "Mind": "You also learn best when you can show what you learn, turning every course you finish into something you can say out loud."
+    "Mind": "You also learn best when you show what you learn, turning every course you finish into something you say out loud."
    },
    "fused_line": "Your talent and your training sit so close together that you rarely have to choose between them."
   },

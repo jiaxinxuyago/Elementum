@@ -72,7 +72,7 @@
 | **The Alchemist at the Hour Gate** | 偏印在时干 | You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |
 | **The Sage at the Year Gate** | 正印在年干 | You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out. |
-| **The Sage inside the Year Gate** | 正印在年支 | You carry real nurture from your first years, a warmth at home that took. You trust people by default, and you settle quickly wherever someone is kind to you. |
+| **The Sage inside the Year Gate** | 正印在年支 | You carry real nurture from your first years, a warmth at home that lasted. You trust people by default, and you settle quickly wherever someone is kind to you. |
 | **The Sage at the Month Gate** | 正印在月干 | At work you come across as someone worth believing, because you know your subject properly. You move up on your name and your study. |
 | **The Sage inside the Month Gate** | 正印在月支 | Through your working years you rise on learning, and the deeper your study goes, the steadier your climb. You let your name rest on what you know, which ages well. |
 | **The Sage inside the Day Gate** | 正印在日支 | You thrive when someone cares for you up close and you trust it. You find shelter with a steady partner, and you rest more deeply for it. |

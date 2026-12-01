@@ -30,7 +30,7 @@
 | `domain_readings.Social` | You move in a level circle, among peers rather than patrons, and you treat friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in, and you keep the wider crowd small on purpose. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | You find your equals among brothers and sisters, peers who act like siblings and colleagues who become chosen family. They mirror you and sharpen you, and they expect from you the effort you expect from them. While things stay level between you, they stay your allies. |
-| `turn_catalyst` | When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot. |
+| `turn_catalyst` | When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot. |
 | `turn_friction` | At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose. |
 | `shadow_line` | If equal footing becomes a rule you never bend, you refuse every lead but your own, even from people who know more. |
 | `health_line` | Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. |
@@ -73,3 +73,4 @@
 | `retired_2026-11-29_au.health_line` | Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining. Book the check-ups it will not ask for. |
 | `retired_2026-11-29_au.domain_readings.Career` | You work like a soloist playing in public, rising when people see your skill, owning whole tasks and stalling where credit gets blurred. Choose roles where it is clear who did what. You get promoted when your workmanship is on view, so work where your work can be seen and signed. |
 | `retired_2026-11-29_au.domain_readings.Social` | You move in a level circle, among peers rather than patrons, treating friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. Let two or three of them all the way in. You keep your crowd small on purpose, and it holds when you choose well. |
+| `retired_2026-12-01_beta1_audit.turn_catalyst` | When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot. |

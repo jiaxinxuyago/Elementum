@@ -30,7 +30,7 @@
 | `domain_readings.Social` | Your circle makes you the responsible one, the emergency contact for whole departments and the colleague senior people trust. That is how they show you respect. You accept the role and put a price on it, and you keep one hobby with no rules at all. |
 | `life_chapter` | *(unauthored)* |
 | `relations` | Bosses trust you early, mentors write your letters and seniors say your name in the right meetings. You feel you owe them, and you pay it back by doing the same for someone coming up behind you. For you the ladder stays standing only while you hold it for the next one up. |
-| `turn_catalyst` | You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think. |
+| `turn_catalyst` | You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think. |
 | `turn_friction` | When your rank follows you home, you wear it at the dinner table as if you were still at the office. Take the title off with your shoes. |
 | `shadow_line` | When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it. |
 | `health_line` | You carry on with your duties and file your body’s tiredness under later. A full day off each season clears that file faster than you expect. |
@@ -77,3 +77,4 @@
 | `retired_2026-11-29_au.health_line` | You carry on with your duties and file your body’s strains under later. Open that file once a season with a professional. |
 | `retired_2026-11-29_au.domain_readings.Career` | At work people see the officer in you, reliable and correct and ready to be promoted, and they answer with rank. You earn titles and keep them. Your good name counts for more than your salary and in time decides it, so keep your record clean and the climb takes care of itself. |
 | `retired_2026-11-29_au.domain_readings.Social` | Your circle makes you the responsible one, the emergency contact for whole departments, the keeper of the calendars, the colleague the grown-ups trust. That is how they show you respect. Accept the role and put a price on it, and keep one hobby with no rules, because even a judge needs a garden. |
+| `retired_2026-12-01_beta1_audit.turn_catalyst` | You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think. |

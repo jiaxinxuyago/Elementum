@@ -10,7 +10,7 @@
 |---|---|---|
 | **The Twin at the Year Gate** | 比肩在年干 | You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show. |
 | **The Twin inside the Year Gate** | 比肩在年支 | Your early footing holds, but you doubt yourself at exactly the wrong moments. Keep one small promise to yourself each week so the habit steadies you. |
-| **The Twin at the Month Gate** | 比肩在月干 | When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot. |
+| **The Twin at the Month Gate** | 比肩在月干 | When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot. |
 | **The Twin inside the Month Gate** | 比肩在月支 | You idle below your full power and spend capable years waiting for permission no one needs to give. Start the thing you have been waiting on this month. |
 | **The Twin inside the Day Gate** | 比肩在日支 | When you play down your need to stand level, you let a partner decide for you and resent it later. Make one decision together this week as equals. |
 | **The Twin at the Hour Gate** | 比肩在时干 | You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed and give it one hour this week. |
@@ -59,7 +59,7 @@
 | **The General inside the Hour Gate** | 七杀在时支 | If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine. |
 | **The Magistrate at the Year Gate** | 正官在年干 | You have a good name and leave it unused, with doors you have not knocked on. Use it once this season, because a good name is there to be used. |
 | **The Magistrate inside the Year Gate** | 正官在年支 | You have discipline to spare and no chosen framework, so it sits idle. Enrol in one worthy programme this year, because your discipline wants a ladder. |
-| **The Magistrate at the Month Gate** | 正官在月干 | You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think. |
+| **The Magistrate at the Month Gate** | 正官在月干 | You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | When you hold back in love, you feel ready to commit and leave the promise unsaid. Make one thing official this year, since you love by building. |
 | **The Magistrate at the Hour Gate** | 正官在时干 | You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you. |

@@ -44,7 +44,7 @@
 
 | Field | Value |
 |---|---|
-| `Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt. |
+| `Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt. |
 | `Health.helping.lived` | You had a good appetite and slept soundly, and ordinary pleasures kept you healthy. Eating well and moving without strain, you felt at home in your own body. |
 | `Health.heavy.lived` | You gave in to rich food, late nights and easy evenings, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks. |
 | `Health.heavy.ahead` | You lose energy to good food and long evenings, and you take the easy option on more days than you mean to. You get back on track with a simple routine you actually enjoy, the only kind you ever keep. |
@@ -116,11 +116,11 @@
 | `Career.helping.lived` | Hard tasks found you, and you met pressure that would have stopped most people. You rose by handling it and learned your strength in the worst weeks. |
 | `Career.heavy.lived` | You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference. |
 | `Career.heavy.ahead` | You have demands piling up at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go. |
-| `Growth.helping.ahead` | You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back. |
+| `Growth.helping.ahead` | You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back. |
 | `Growth.helping.lived` | You grew through challenges, and each hard test you passed raised the bar for the next one. You met pressure head on and built a courage that stayed with you. |
 | `Growth.heavy.lived` | You met the tests before you had the lessons, one hard stretch after another. Out of sheer refusal to stop, you kept going and came out tougher and more tired than you expected. |
 | `Growth.heavy.ahead` | You meet setbacks without warning, and you are pushed before you feel ready. You fall back on the discipline you already have and grow tougher in ways that show later. |
-| `Health.helping.ahead` | You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
+| `Health.helping.ahead` | You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping. |
 | `Health.helping.lived` | You took strain well, and hard training or hard work made you stronger. With energy for demanding days, you recovered fast between them. |
 | `Health.heavy.lived` | You felt strain gather in your body, and you ran on less rest than you needed. You pushed through on grit, and learned in the end that stopping takes courage too. |
 | `Health.heavy.ahead` | Pressure costs you sleep and energy, and short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts. |
