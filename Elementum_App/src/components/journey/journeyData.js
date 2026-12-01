@@ -275,8 +275,8 @@ export function buildGlossary(model) {
   return {
     core: { label: 'Core', tint: 't-core', pill: 'core', icon: null, body: W_CORE },
     cond: { label: model.condition, tint: 't-cond', pill: 'cond', icon: 'cond', body: condGlossaryBody(model.condition) },
-    cat: { label: 'Catalyst', tint: 't-cat', pill: 'cat', icon: 'ar-up', body: W_CAT },
-    fric: { label: 'Friction', tint: 't-fric', pill: 'fric', icon: 'ar-down', body: W_FRIC },
+    cat: { label: 'Grow', tint: 't-cat', pill: 'cat', icon: 'ar-up', body: W_CAT },
+    fric: { label: 'Release', tint: 't-fric', pill: 'fric', icon: 'ar-down', body: W_FRIC },
   };
 }
 
@@ -505,9 +505,9 @@ export function buildJourneyModel({ chart, ec, identity, card }) {
     }
     r.chips = [];
     if (r.isCore) r.chips.push({ k: 'core', label: 'Core' });
-    if (r.role === 'friction' || r.coreExcess) r.chips.push({ k: 'fric', label: 'Friction' });
-    if ((r.role === 'catalyst' || r.role === 'ally' || r.coreCatalyst) && !r.isCore) r.chips.push({ k: 'cat', label: 'Catalyst', major: r.major });
-    if (r.isCore && r.coreCatalyst) r.chips.push({ k: 'cat', label: 'Catalyst', major: false });
+    if (r.role === 'friction' || r.coreExcess) r.chips.push({ k: 'fric', label: 'Release' });
+    if ((r.role === 'catalyst' || r.role === 'ally' || r.coreCatalyst) && !r.isCore) r.chips.push({ k: 'cat', label: 'Grow', major: r.major });
+    if (r.isCore && r.coreCatalyst) r.chips.push({ k: 'cat', label: 'Grow', major: false });
   });
 
   // SEEK / SKIP panels (§5c LOCKED headers; Balanced collapses both)

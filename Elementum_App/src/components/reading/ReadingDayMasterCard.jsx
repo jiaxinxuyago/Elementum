@@ -24,8 +24,8 @@ const Use = ({ id, className }) => (
 const DOM = { Wealth: 'dom-wealth', Career: 'dom-career', Health: 'dom-health', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const COND_ICON = { Overfueled: 'ic-charged', Underfueled: 'ic-receptive', Balanced: 'ic-balanced' };
 const GROUP = {
-  friction: { pill: 'fric', icon: 'ar-down', label: 'Friction', title: 'Release these' },
-  catalyst: { pill: 'cat', icon: 'ar-up', label: 'Catalyst', title: 'Grow these' },
+  friction: { pill: 'fric', icon: 'ar-down', label: 'Release', title: 'Release these' },
+  catalyst: { pill: 'cat', icon: 'ar-up', label: 'Grow', title: 'Grow these' },
   balanced: { pill: 'cond', icon: 'ic-balanced', label: 'Balanced', title: 'Keep the mix' },
 };
 

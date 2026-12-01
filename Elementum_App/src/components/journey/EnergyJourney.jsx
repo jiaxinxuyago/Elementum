@@ -31,7 +31,7 @@ export function ArtSlot({ src, className = '', alt = '', fallback = null }) {
 }
 
 const poleOf = (r) => (r.isCore ? 'cond' : (r.role === 'friction' || r.coreExcess) ? 'fric' : (r.role === 'catalyst' || r.role === 'ally' || r.coreCatalyst) ? 'cat' : 'cond');
-const stateWord = (r, condition) => (r.isCore ? condition : condition === 'Balanced' ? 'Balanced' : (r.role === 'friction' || r.coreExcess) ? 'Friction' : 'Catalyst');
+const stateWord = (r, condition) => (r.isCore ? condition : condition === 'Balanced' ? 'Keep' : (r.role === 'friction' || r.coreExcess) ? 'Release' : 'Grow');
 const firstSentence = (t) => ((t || '').match(/[^.!?]+[.!?]+/) || [t || ''])[0].trim();
 
 function StatePill({ r, condition, Use, it = false }) {

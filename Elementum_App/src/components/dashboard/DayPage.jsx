@@ -114,7 +114,7 @@ function DayPageLegacy({ onBack, onOpen }) {
               fontFamily: "'EB Garamond', Georgia, serif",
               fontSize: 10, letterSpacing: 2, textTransform: 'uppercase',
               color: bronzeDark, fontWeight: 500, marginBottom: 2,
-            }}>Your Catalyst</div>
+            }}>Your energy to grow</div>
             <p style={{
               fontFamily: "'EB Garamond', Georgia, serif",
               fontSize: 13.5, lineHeight: 1.5, color: inkSoft, margin: 0,

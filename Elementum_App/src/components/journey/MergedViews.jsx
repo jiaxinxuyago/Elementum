@@ -512,7 +512,7 @@ export function FirstReading({ m, g, sealSrc, Use, InkDot, onShare, onEnter, sta
   // the stem's scroll strip for this energy (painted per stem; nothing until it is)
   const strip = useArtSrc(t && row ? stripArt(m.stem, row.el) : null, null);
   const side = !!(t && row && strip.painted);
-  const stateOf = (r) => (r.isCore ? g.condition : r.pole === 'friction' ? 'Friction' : r.pole === 'catalyst' ? 'Catalyst' : 'Balanced');
+  const stateOf = (r) => (r.isCore ? g.condition : r.pole === 'friction' ? 'Release' : r.pole === 'catalyst' ? 'Grow' : 'Keep');
   const groups = g.balanced
     ? [{ k: 'keep', label: 'Keep', els: g.order }]
     : [{ k: 'rel', label: 'Release', els: g.ease }, { k: 'gro', label: 'Grow', els: g.seek }];

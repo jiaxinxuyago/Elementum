@@ -524,8 +524,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       <span className="el-mveqs" aria-hidden="true">=</span>
       {m.condition === 'Balanced'
         ? <span className="role-pill cond"><Use id="ic-balanced" />Balanced</span>
-        : s.roleKind === 'down' ? <span className="role-pill fric"><Use id="ar-down" />Friction</span>
-        : s.roleKind === 'up' ? <span className="role-pill cat"><Use id="ar-up" />Catalyst</span>
+        : s.roleKind === 'down' ? <span className="role-pill fric"><Use id="ar-down" />Release</span>
+        : s.roleKind === 'up' ? <span className="role-pill cat"><Use id="ar-up" />Grow</span>
         : <span className="role-pill cond"><Use id={m.condition === 'Overfueled' ? 'ic-charged' : 'ic-receptive'} />{m.condition}</span>}
     </>
   );
@@ -967,8 +967,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   <div className="wn-chips">
                     <button className="role-pill core" onClick={() => setFnOpen('core')}>Core</button>
                     <button className="role-pill cond" onClick={() => setFnOpen('cond')}><Use id={condIcon} />{m.condition}</button>
-                    <button className="role-pill cat" onClick={() => setFnOpen('cat')}><Use id="ar-up" />Catalyst</button>
-                    <button className="role-pill fric" onClick={() => setFnOpen('fric')}><Use id="ar-down" />Friction</button>
+                    <button className="role-pill cat" onClick={() => setFnOpen('cat')}><Use id="ar-up" />Grow</button>
+                    <button className="role-pill fric" onClick={() => setFnOpen('fric')}><Use id="ar-down" />Release</button>
                     {depth && ['seat', 'gate', 'decade', 'star'].map((k) => <button key={k} className="role-pill core dp-newword" onClick={() => setFnOpen(k)}>{DEPTH_WORDS[k].label}</button>)}
                   </div>
                 </div>
@@ -1824,7 +1824,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   </div>
                   <div className="tl-cols">
                     <div className="tl-col">
-                      <div className="tl-h seek"><span>Seek</span><span className="sc-pill cat"><Use id="ar-up" />Catalyst</span></div>
+                      <div className="tl-h seek"><span>Seek</span><span className="sc-pill cat"><Use id="ar-up" />Grow</span></div>
                       <div className="vrow">
                         {m.seek.map((r) => (
                           <div className="vcol" key={r.el}>
@@ -1838,7 +1838,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                       </div>
                     </div>
                     <div className="tl-col">
-                      <div className="tl-h skip"><span>Skip</span><span className="sc-pill fric"><Use id="ar-down" />Friction</span></div>
+                      <div className="tl-h skip"><span>Skip</span><span className="sc-pill fric"><Use id="ar-down" />Release</span></div>
                       <div className="vrow">
                         {m.skip.map((r) => (
                           <div className="vcol" key={r.el}>

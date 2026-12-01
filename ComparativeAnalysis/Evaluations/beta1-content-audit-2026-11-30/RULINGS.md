@@ -21,3 +21,6 @@ age half; P-4 = LC-B7 + STAR-A4).
 2. **Writing rows:** the owner's standing method is test first, then batch. One sample page shows a few rewritten lines
    per ruling; the batch for a ruling runs after the owner has seen its sample. Station first, old text to `__ore`.
 3. **Re-score:** each section is re-audited on rebuilt pages after its batch lands. Pass is mean B 3.5 with no MAJOR open.
+
+## WM8 (owner, 2026-12-01, given to the design director and relayed)
+"we do not say Catalysts/Friction to the user but Grow/Release, catalysts and frictions are nouns that we use to communicate". The reader sees the verbs Grow and Release (Keep when Balanced), never the nouns Catalyst or Friction (REA_02 §5c). Applied to the labels, pills and chips in the screens the same day. Still to come with the DM-1 batch: the "in your chart" line on the energy pages, which is built in `journeyData.js` and still says "catalyst" and "friction" in its sentences.
