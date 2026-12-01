@@ -26,7 +26,8 @@ const EXPECT = {
     years: '2026:七杀:半合@day 2028:偏印:六冲@day 2030:比肩:六冲@month',
   },
   B: { structure: '七杀格 strained 官杀混杂 output', bonds: '自刑 酉酉 month-day | 六冲 酉卯 month-hour | 六冲 酉卯 day-hour', absent: '劫财 伤官 正财 偏印 正印', season: '癸:absent 壬:absent' }, // R4 A: born before 秋分, 丙 waits (八月乙木 秋分后用丙) and 上半月无癸 brings 壬
-  C: { structure: '正官格 formed', bonds: '六合 申巳 year-month | 刑 申巳 year-month', absent: '正财 七杀', stars: '天德贵人@day 天喜@day 劫煞@month 亡神@year 空亡@month' /* owner STAR-S5 A (2026-11-14): 天德 on the day stem 辛 */, season: '壬:shown 癸:hidden' }, // R4 A: 甲 is the cure only when 戊 shows (四月辛金)
+  // owner E-1 A (2026-12-01): hour unknown, so 天乙贵人 and 桃花 (only on the unread hour pillar 甲午) are not natal: 丙午 2026 brings both, the 壬寅 decade brings 天乙贵人
+  C: { structure: '正官格 formed', bonds: '六合 申巳 year-month | 刑 申巳 year-month', absent: '正财 七杀', decadeStars: '2029:华盖', guests2026: '天乙贵人,桃花', guestsCurDecade: '2019:天乙贵人,驿马', stars: '天德贵人@day 天喜@day 劫煞@month 亡神@year 空亡@month' /* owner STAR-S5 A (2026-11-14): 天德 on the day stem 辛 */, season: '壬:shown 癸:hidden' }, // R4 A: 甲 is the cure only when 戊 shows (四月辛金)
   yuejie: { structure: '月劫格 formed' }, // 乙 in 寅: the month's main stem 甲 is the Rival
   passed: { structure: '正官格 strained 七杀 output' }, // 己 in 寅: the 戊 on show is the Rival, so the main stem 甲 decides
   store: { structure: '建禄格 formed' }, // 己 in 丑: only the Twin 己 shows, so the main stem reads as 建禄
@@ -43,7 +44,9 @@ for (const [k, [birth, hu]] of Object.entries(CHARTS)) {
   eq(k, 'absent', godProfile(ch, { hourUnknown: hu }).filter((g) => g.state === 'absent').map((g) => g.god).join(' '), e.absent);
   eq(k, 'stars', starsOf(ch, { hourUnknown: hu }).map((x) => `${x.zh}@${x.gate}`).join(' '), e.stars);
   eq(k, 'void', voidOf(ch.pillars.day).join(''), e.void);
-  eq(k, 'decadeStars', ch.luckPillars.filter((l) => l.startYear >= 2023 && l.startYear <= 2033).map((l) => `${l.startYear}:${arrivingStars(ch, l).filter((x) => !x.natal).map((x) => x.zh).join(',')}`).join(' '), e.decadeStars);
+  eq(k, 'decadeStars', ch.luckPillars.filter((l) => l.startYear >= 2023 && l.startYear <= 2033).map((l) => `${l.startYear}:${arrivingStars(ch, l, { hourUnknown: hu }).filter((x) => !x.natal).map((x) => x.zh).join(',')}`).join(' '), e.decadeStars);
+  eq(k, 'guests2026', arrivingStars(ch, { stem: '丙', branch: '午' }, { hourUnknown: hu }).filter((x) => !x.natal).map((x) => x.zh).join(','), e.guests2026);
+  eq(k, 'guestsCurDecade', ch.luckPillars.filter((l) => l.startYear <= 2026 && 2026 <= (l.endYear ?? l.startYear + 9)).map((l) => `${l.startYear}:${arrivingStars(ch, l, { hourUnknown: hu }).filter((x) => !x.natal).map((x) => x.zh).join(',')}`).join(' '), e.guestsCurDecade);
   const se = seasonOf(ch, { hourUnknown: hu }); eq(k, 'season', se.asks.map((a) => `${a.stem}:${a.state}`).join(' '), e.season);
   if (e.years) {
     const ys = flowYears(ch, 2026, 2032, { hourUnknown: hu }).filter((y) => [2026, 2028, 2030].includes(y.year)).map((y) => {

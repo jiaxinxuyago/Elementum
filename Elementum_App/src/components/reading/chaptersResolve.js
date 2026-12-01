@@ -164,7 +164,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
       ...unit(ykey, `{el} brings ${e.fn} for a whole year, and you feel it ${e.dir === 'grow' ? 'lift you' : 'weigh on you'}.`, { el: e.el }),
       land: b ? { kind, gate: b.g, label: `${LAND_VERB[kind]} your ${GATE_NAME[b.g]}`, ...unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`) } : null,
-      stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }).filter((s) => !s.natal && s.en).map((s) => ({ id: s.id, en: s.en })),
+      stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en).map((s) => ({ id: s.id, en: s.en })),
     };
   });
   const lived = cur ? Array.from({ length: Math.max(0, yearNow - cur.startYear) }, (_, i) => { const yr = cur.startYear + i; const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥'; const st = HS[(((yr - 4) % 10) + 10) % 10]; return { year: yr, el: STEM_ELEM[st], step: liftOf(ctx, energyMix(st, EB[(((yr - 4) % 12) + 12) % 12])).step }; }) : [];

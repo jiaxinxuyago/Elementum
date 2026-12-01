@@ -196,7 +196,7 @@ export function readPeriod(ctx, period, opts = {}) {
   let monthHard = new Set();
   if (kind === 'day') { const mp = periodOf('month', day); monthHard = new Set(branchBonds(ctx.chart, { hourUnknown: ctx.hourUnknown, extra: { label: 'now', branch: mp.branch } }).filter((b) => KIND[BOND_KIND[b.type]][2] < 0).flatMap((b) => b.gates)); }
   const sigs = bonds.map((b) => { const echo = kind === 'day' && KIND[b.kind][2] < 0 && monthHard.has(b.gate); return { key: `${b.kind}.${b.gate}`, ...b, echo, score: KIND[b.kind][0] * gw(b.gate) + (echo ? 15 : 0) }; });
-  const stars = kind === 'year' ? [] : arrivingStars(ctx.chart, { stem, branch }).map((s) => s.id);
+  const stars = kind === 'year' ? [] : arrivingStars(ctx.chart, { stem, branch }, { hourUnknown: ctx.hourUnknown }).map((s) => s.id);
   if (kind === 'day') for (const id of stars) if (STAR_DAY[id]) sigs.push(id === 'kongwang' ? { key: 'void', kind: 'void', score: STAR_DAY[id][1] } : { key: `star.${id}`, kind: 'star', star: id, domain: STAR_DAY[id][0], score: STAR_DAY[id][1] });
   if (kind === 'day') {
     const nd = ctx.chart.pillars.day;

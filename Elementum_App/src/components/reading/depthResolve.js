@@ -137,7 +137,7 @@ export function resolveStars(chart, opts = {}) {
   const arriving = [];
   for (const l of [cur, next].filter(Boolean)) {
     const t = l === cur ? 'now' : 'coming';
-    for (const s of arrivingStars(chart, l).filter((x) => !x.natal)) {
+    for (const s of arrivingStars(chart, l, { hourUnknown: c.hourUnknown }).filter((x) => !x.natal)) {
       const m = starMeta(s.id, s);
       arriving.push({ id: s.id, ...m, decade: { ...l, persona: persona(l.god) }, where: `With your ${persona(l.god)} decade, ${l.startYear} to ${l.endYear}`, line: unit(`STAR ${s.id} · line.arriving`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits with this decade.`),
         reading: unit(`STAR ${s.id} · arriving.decade.${t}`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits with this decade. ${STAR_GLOSS[s.id]}`) });
@@ -147,7 +147,7 @@ export function resolveStars(chart, opts = {}) {
   if (nowYear != null) for (let y = nowYear; y <= nowYear + 4; y++) {
     const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥';
     const p = { stem: HS[(((y - 4) % 10) + 10) % 10], branch: EB[(((y - 4) % 12) + 12) % 12] };
-    for (const s of arrivingStars(chart, p).filter((x) => !x.natal)) {
+    for (const s of arrivingStars(chart, p, { hourUnknown: c.hourUnknown }).filter((x) => !x.natal)) {
       const m = starMeta(s.id, s);
       yearStars.push({ id: s.id, year: y, ...m, reading: unit(`STAR ${s.id} · arriving.year`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits ${y === nowYear ? 'this year' : 'that year'}. ${STAR_GLOSS[s.id]}`) });
     }

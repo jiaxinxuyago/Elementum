@@ -105,9 +105,13 @@ export function starsOf(chart, { hourUnknown = false, alt = false, yearStem = fa
   return out;
 }
 
-/** The stars a passing pillar brings ({ stem, branch } of a decade or a year), not already natal in the chart. */
-export function arrivingStars(chart, pillar, { alt = false, yearStem = false } = {}) {
-  const p = chart.pillars; const out = []; const natal = new Set(starsOf(chart, { alt, yearStem }).map((s) => s.id));
+/**
+ * The stars a passing pillar brings ({ stem, branch } of a decade or a year), not already natal in the chart.
+ * An unknown hour is not counted (owner E-1 A, 2026-12-01): the natal set is the one starsOf shows, so a guest
+ * that sits only on the unread hour pillar still arrives. The chart's own flag is the default, so no caller can miss it.
+ */
+export function arrivingStars(chart, pillar, { hourUnknown = !!chart?.meta?.hourUnknown, alt = false, yearStem = false } = {}) {
+  const p = chart.pillars; const out = []; const natal = new Set(starsOf(chart, { hourUnknown, alt, yearStem }).map((s) => s.id));
   if (voidOf(p.day).includes(pillar.branch)) out.push({ id: 'kongwang', zh: '空亡', en: 'the Empty Seat', kind: 'test', base: 'dayPillar', natal: natal.has('kongwang') });
   for (const star of STARS) {
     const hit = [...star.base, ...(yearStem && star.yearBase ? ['yearStem'] : [])].find((base) => { const t = targetsOf(star, baseValue(p, base), { alt }); return (star.on !== 'stem' && t.includes(pillar.branch)) || (star.on !== 'branch' && t.includes(pillar.stem)); });
