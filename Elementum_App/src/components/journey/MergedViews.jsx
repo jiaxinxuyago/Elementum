@@ -372,7 +372,11 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
         {focus && strip ? (
           <div className="wm-card">
             <div className="mg-ill mg-strip wm-thumb" style={{ backgroundImage: `url('${strip}')` }} role="img" aria-label={`${row.name}, painted`} />
-            <div className="wm-cardtx">{relation ? <div className="wm-eq">{relation}</div> : null}{row.story ? <p className="mg-story">{row.story}</p> : null}</div>
+            {/* owner 2026-12-01: no teaser line here, only the relation, catalyst or friction, and the function */}
+            <div className="wm-cardtx">
+              {relation ? <div className="wm-eq">{relation}</div> : null}
+              <span className="wm-fn"><Use id={`fn-${row.fnKey}`} /><b>{row.fn}</b><small>{row.isCore ? 'your own energy' : 'its function for you'}</small></span>
+            </div>
           </div>
         ) : strip
           ? <div className="mg-ill mg-strip" style={{ backgroundImage: `url('${strip}')` }} role="img" aria-label={`${row.name}, painted`} />
@@ -384,7 +388,7 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
             the head, the function, the state, the plate and the story, with the
             law's picture line as its caption; the now line and the domain chips
             return on the page as the state rung and the domains rung. */}
-        {cover ? (row.cycle ? <span className="mg-cyc">{row.cycle}</span> : null) : (<>
+        {focus && strip ? null : cover ? (row.cycle ? <span className="mg-cyc">{row.cycle}</span> : null) : (<>
           {row.now || first ? <p className="mg-now">{first ? <span className="mg-start">START HERE</span> : null} {row.now || ''}</p> : null}
           <div className="mg-doms">
             {row.domains.map((d) => (onDomain
@@ -392,7 +396,7 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
               : <span key={d} className="mg-domchip"><Use id={DOM[d] || 'dom-career'} />{d}</span>))}
           </div>
         </>)}
-        <button className="mg-next" onClick={onRead}>Read {row.name}, your {row.fn} <Use id="ico-arrow-r" /></button>
+        <button className="mg-next" onClick={onRead}>{focus ? `Read your ${row.fn} energy` : `Read ${row.name}, your ${row.fn}`} <Use id="ico-arrow-r" /></button>
       </div>
     </div>
   );

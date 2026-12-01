@@ -49,3 +49,9 @@
 /* the words under a dot keep a patch of paper behind them, so they read where they cross the sign's brushed ring */
 .jny .wheel.wm .node .fnlab,.jny .wheel.wm .node .mg-rv{ background:rgba(246,240,226,.82); border-radius:6px; padding:1px 4px; box-shadow:0 0 5px 3px rgba(246,240,226,.7); }
 .jny .wheel.wm .node .fnlab{ color:#6b5f4d; }
+/* the card names the function under the relation; no teaser line (owner 2026-12-01) */
+.jny .wm-card .mg-ill.mg-strip.wm-thumb{ min-height:124px; }
+.jny .wm-fn{ display:inline-flex; align-items:baseline; gap:7px; font-family:'Cormorant Garamond',Georgia,serif; color:var(--ink,#2b2722); }
+.jny .wm-fn svg{ width:17px; height:17px; align-self:center; fill:none; stroke:currentColor; color:var(--bronzeDark,#6b5339); }
+.jny .wm-fn b{ font-size:21px; font-weight:600; }
+.jny .wm-fn small{ font-family:'EB Garamond',Georgia,serif; font-size:13px; color:var(--inkSoft,#5a5048); }
