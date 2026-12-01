@@ -65,7 +65,7 @@
    "Water": {
     "Metal": "Metal is stone and ore: the rock a spring rises from.",
     "Wood": "Wood is a tree: what grows wherever water goes.",
-    "Fire": "Fire is heat and light: what water cools and turns to steam.",
+    "Fire": "Fire is heat and light: what water cools and puts out.",
     "Earth": "Earth is the ground: the banks that give a river its course."
    }
   },
@@ -74,7 +74,7 @@
     "absent": "You have none of it in your chart. You lean on others to steady you, and your own wants come last.",
     "thin": "You have very little. You doubt your own footing and give way before you mean to.",
     "present": "You have a fair amount. You know what you want and hold to it, without forcing it.",
-    "abundant": "You have more than enough. You rely on yourself, sometimes past the point it helps.",
+    "abundant": "You have more than enough. You rely on yourself past the point it helps.",
     "dominant": "You have a great deal. You trust yourself first, and other people's help feels like the slower way."
    },
    "Mind": {
@@ -208,16 +208,48 @@
    },
    "Expression": {
     "low_release": "keep one opinion to yourself this week and watch what happens.",
-    "high_grow": "put one finished piece in front of people this week."
+    "high_grow": "show one finished piece to people this week."
    },
    "Action": {
-    "low_release": "leave one new opportunity alone this month.",
+    "low_release": "let one new opportunity go by this month.",
     "high_grow": "give your biggest goal your best hours this week."
    },
    "Order": {
     "low_release": "turn down one new obligation this week.",
     "high_grow": "say yes to one responsibility that stretches you."
    }
+  },
+  "__ore": {
+   "retired": [
+    {
+     "key": "TEMPLATED tpl_ladder · in_you.Body.abundant",
+     "text": "You have more than enough. You rely on yourself, sometimes past the point it helps.",
+     "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK DM-T09",
+     "why": "Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7)",
+     "date": "2026-12-01"
+    },
+    {
+     "key": "TEMPLATED tpl_ladder · try_bridged.Expression.high_grow",
+     "text": "put one finished piece in front of people this week.",
+     "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK DM-T19",
+     "why": "Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7)",
+     "date": "2026-12-01"
+    },
+    {
+     "key": "TEMPLATED tpl_ladder · try_bridged.Action.low_release",
+     "text": "leave one new opportunity alone this month.",
+     "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK DM-T20",
+     "why": "Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7)",
+     "date": "2026-12-01"
+    },
+    {
+     "key": "TEMPLATED tpl_ladder · nature_pair.Water.Fire",
+     "text": "Fire is heat and light: what water cools and turns to steam.",
+     "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK DM-T21",
+     "why": "Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7)",
+     "date": "2026-12-01"
+    }
+   ]
   }
  },
  "field_status": {
@@ -238,5 +270,31 @@
   "need_pattern": "RULED 2026-11-13",
   "bridge": "RULED 2026-11-14 (BR1 A)",
   "try_bridged": "RULED 2026-11-14 (BR1 A)"
- }
+ },
+ "$provenance": [
+  {
+   "field": "in_you.Body.abundant",
+   "date": "2026-12-01",
+   "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T09",
+   "replaced": "1 line(s), see candidates.__ore.retired"
+  },
+  {
+   "field": "try_bridged.Expression.high_grow",
+   "date": "2026-12-01",
+   "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T19",
+   "replaced": "1 line(s), see candidates.__ore.retired"
+  },
+  {
+   "field": "try_bridged.Action.low_release",
+   "date": "2026-12-01",
+   "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T20",
+   "replaced": "1 line(s), see candidates.__ore.retired"
+  },
+  {
+   "field": "nature_pair.Water.Fire",
+   "date": "2026-12-01",
+   "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T21",
+   "replaced": "1 line(s), see candidates.__ore.retired"
+  }
+ ]
 }

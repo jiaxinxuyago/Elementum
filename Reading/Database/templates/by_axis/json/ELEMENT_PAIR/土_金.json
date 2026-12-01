@@ -70,7 +70,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "Metal is born of earth: it gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it.",
+      "base": "Metal is born of earth. It gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it.",
       "friction_turn": "When Metal runs heavy in you, you keep mining without a pause and strip your own topsoil for output. Leave some ore in the ground. Your silence is part of the deposit."
     },
     "head": "Metal grows inside {the archetype}",
@@ -98,6 +98,9 @@
       "carry.excess.clause": "More ore than the ground can grow, and the soil that made it turns into something else.",
       "carry_yin.friction.clause": "The mining never stops: everything minted, the topsoil stripped for output.",
       "mechanism_yin.friction_turn": "Run heavy, the mining never stops: everything minted, the topsoil stripped for output. Leave some ore in the ground. Your silence is part of the deposit."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism_yin.base": "Metal is born of earth: it gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it."
     }
   },
   "$provenance": [
@@ -402,6 +405,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "10 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T32",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

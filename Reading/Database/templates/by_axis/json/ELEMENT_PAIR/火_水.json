@@ -15,7 +15,7 @@
   "candidates": {
     "mechanism": {
       "classic": "眾勝寡，故水勝火",
-      "base": "Water ends fire, the old texts say: the many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.",
+      "base": "Water ends fire, the old texts say. The many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.",
       "catalyst_turn": "With too little Water, you meet no limit that stops you. Every plan of yours catches, and your energy runs wherever it likes. Take on one deadline someone else sets.",
       "friction_turn": "With too much Water, you are a small flame under steady rain. Every rule weighs more than it should, and you shrink to stay lit. Keep one evening a week free of deadlines."
     },
@@ -82,6 +82,9 @@
       "carry.spared.clause": "No rain falls on this low flame, and better so: nothing is pressing the light out.",
       "carry.spared.remedy": "Nothing to ease here. Build the fire up first.",
       "carry.excess.clause": "Water this deep puts a low fire out: so many rules answered that the light itself goes dark."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "Water ends fire, the old texts say: the many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size."
     }
   },
   "$provenance": [
@@ -370,6 +373,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "9 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T44",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

@@ -73,7 +73,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "Water gives life to wood, the old texts say, because it moistens: rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.",
+      "base": "Water gives life to wood, the old texts say, because it moistens. Rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.",
       "catalyst_turn": "Starved of Water, you outpace the rain, and your ambition keeps reaching while the soil dries. Your chart asks you to top up your reserves. Rest, read, go quiet and refill.",
       "friction_turn": "When Water runs too strong, the ground under you floods. You soak up more than you use and put off growing for one more season of preparation. Drain a little. Vines also need sun."
     },
@@ -103,6 +103,9 @@
       "carry_yin.catalyst.clause": "The vine outpaces the rain: ambition still reaching while the soil dries.",
       "mechanism_yin.catalyst_turn": "Run thin, the vine outpaces the rain: ambition still reaching while the soil dries. Your chart asks you to feed the water table. Rest, read, go quiet and refill.",
       "mechanism_yin.friction_turn": "Run heavy, the ground floods: roots soaked past drinking, growth postponed for one more season of preparation. Drain a little. Vines also need sun."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism_yin.base": "Water gives life to wood, the old texts say, because it moistens: rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts."
     }
   },
   "$provenance": [
@@ -391,6 +394,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "12 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T30",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

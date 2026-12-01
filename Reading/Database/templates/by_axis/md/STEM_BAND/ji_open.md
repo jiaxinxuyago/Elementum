@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You are a smaller field, tended right down to the root. There is less Earth in you than the days ask, so you take on fewer people and fewer favours than you used to. As a result, the one friend or project you say yes to gets your whole attention for as long as it takes. What you look after does well, and the worry that you are giving too little is the price. |
+| `yourNature_desc` | You are a smaller field, tended right down to the root. There is less Earth in you than the days ask, so you take on fewer people and fewer favours than most. As a result, the one friend or project you say yes to gets your whole attention for as long as it takes. What you look after does well, and the worry that you are giving too little is the price. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -28,3 +28,4 @@
 | `retired_2026-10-17_band_card.self_card.face` | Soil saving its season |
 | `retired_2026-10-17_band_card.self_card.presence` | The giving is smaller now and better aimed. What you still tend, you tend to the root. Nothing about a resting field is empty. |
 | `yourNature_desc_retired_2026-11-29_cc3` | You tend a smaller field now and tend it to the root. The giving that once went everywhere is better aimed, and what you still take on actually gets your whole season. A resting field is not an empty one. Everything you've ever grown is still out there, walking around, proving the ground was good. |
+| `yourNature_desc_retired_2026-12-01_beta1_audit` | You are a smaller field, tended right down to the root. There is less Earth in you than the days ask, so you take on fewer people and fewer favours than you used to. As a result, the one friend or project you say yes to gets your whole attention for as long as it takes. What you look after does well, and the worry that you are giving too little is the price. |

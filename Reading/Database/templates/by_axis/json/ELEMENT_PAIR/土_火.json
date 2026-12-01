@@ -29,7 +29,7 @@
       "advise_friction": "Seek Water, the Action energy. Water runs down, cools what it touches and carries it away. Let it spend what Fire burns. You have taken in more than you will ever use, and it sits in you unspent. Fix one small thing with what you already know. Pass on one thing you learned to someone who needs it.",
       "advise_balanced": "Your Mind stays warm while what you take in and what you make of it keep pace. Choose one person to ask the simple questions, and ask them. Show one friend something that lit you up this month and hear their view."
     },
-    "cta_verdict": "You take a thing in once you see why it matters to you, so you tend to ask what it is for more than how it works.",
+    "cta_verdict": "You take a thing in once you see why it matters to you, so you ask what it is for more than how it works.",
     "carry": {
       "catalyst": {
         "clause": "The ground goes cold under the seed.",
@@ -66,7 +66,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "Ash is earth, the old texts say: everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest.",
+      "base": "Ash is earth, the old texts say, and everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest.",
       "catalyst_turn": "When Fire runs thin, your field goes gray, with duties kept up and no warmth coming in. Your chart asks you to feed the fire that feeds you. Accept warmth when it is offered."
     },
     "head": "Fire builds {the archetype}",
@@ -88,6 +88,10 @@
       "carry.missing.clause": "Without fire there is no ash, and this ground has nothing new to grow from.",
       "carry_yin.catalyst.clause": "The field goes gray: duties held on cold ground, nothing warm coming in.",
       "mechanism_yin.catalyst_turn": "Run thin, the field goes gray: duties held on cold ground, nothing warm coming in. Your chart asks you to feed the fire that feeds you. Accept warmth. Attend the feast."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "cta_verdict": "You take a thing in once you see why it matters to you, so you tend to ask what it is for more than how it works.",
+      "mechanism_yin.base": "Ash is earth, the old texts say: everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest."
     }
   },
   "$provenance": [
@@ -368,6 +372,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "5 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "cta_verdict",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T08",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T33",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

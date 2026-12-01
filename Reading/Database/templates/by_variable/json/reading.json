@@ -461,7 +461,7 @@
             ]
           ],
           "verb": "Channel",
-          "helps": "Give your extra force a place to go — aim it, don’t store it.",
+          "helps": "Give your extra force a place to go. Aim it, and do not store it.",
           "grow": "Expression, Action and Order",
           "release": "Body and Mind"
         }
@@ -480,7 +480,7 @@
           "gifts": [
             "You fit many settings without losing yourself.",
             "You recover quickly after a hard stretch.",
-            "You can push hard or hold back, as the moment asks."
+            "You push hard or hold back, as the moment asks."
           ],
           "costs": [
             "Nothing pushes you to your limit, and you need your own reasons to go further.",
@@ -490,7 +490,7 @@
           "scenes": [
             [
               "At work",
-              "You can lead a project or support one, and both feel natural."
+              "You lead a project or support one, and both feel natural."
             ],
             [
               "At rest",
@@ -502,7 +502,7 @@
             ]
           ],
           "verb": "Keep",
-          "helps": "Intake and burn hold each other; protect the equilibrium.",
+          "helps": "Intake and burn hold each other. Protect the equilibrium.",
           "grow": null,
           "release": null
         }
@@ -543,7 +543,7 @@
             ]
           ],
           "verb": "Refill",
-          "helps": "Take in what feeds you — intake isn’t a crutch, it’s your engine.",
+          "helps": "Take in what feeds you. Intake is your engine, not a crutch.",
           "grow": "Body and Mind",
           "release": "Expression, Action and Order"
         }

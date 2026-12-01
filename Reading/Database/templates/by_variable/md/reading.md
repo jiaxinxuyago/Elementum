@@ -96,7 +96,7 @@
 | `scenes[2].0` | With people |
 | `scenes[2].1` | A friend asks for advice, and you hand over the whole plan. You find it hard when they take only half of it. |
 | `verb` | Channel |
-| `helps` | Give your extra force a place to go — aim it, don’t store it. |
+| `helps` | Give your extra force a place to go. Aim it, and do not store it. |
 | `grow` | Expression, Action and Order |
 | `release` | Body and Mind |
 
@@ -106,16 +106,16 @@
 |---|---|
 | `status` | ruled |
 | `mech` | Body and Mind add to you. Expression, Action and Order spend you. · In your chart neither side has the stronger claim on your season and your roots. Your core takes in about what it spends. · The classics treat this as the condition the other two work toward. None of your energies needs to grow or be released. |
-| `gifts` | You fit many settings without losing yourself. · You recover quickly after a hard stretch. · You can push hard or hold back, as the moment asks. |
+| `gifts` | You fit many settings without losing yourself. · You recover quickly after a hard stretch. · You push hard or hold back, as the moment asks. |
 | `costs` | Nothing pushes you to your limit, and you need your own reasons to go further. · A hard year tips you more than it tips others. · You weigh both sides for a long time before you choose. |
 | `scenes[0].0` | At work |
-| `scenes[0].1` | You can lead a project or support one, and both feel natural. |
+| `scenes[0].1` | You lead a project or support one, and both feel natural. |
 | `scenes[1].0` | At rest |
 | `scenes[1].1` | A busy week and a quiet week both suit you, as long as neither runs too long. |
 | `scenes[2].0` | With people |
 | `scenes[2].1` | Friends bring you their problems, because you take neither side too fast. |
 | `verb` | Keep |
-| `helps` | Intake and burn hold each other; protect the equilibrium. |
+| `helps` | Intake and burn hold each other. Protect the equilibrium. |
 | `grow` | *(unauthored)* |
 | `release` | *(unauthored)* |
 
@@ -134,7 +134,7 @@
 | `scenes[2].0` | With people |
 | `scenes[2].1` | The right mentor or friend changes everything for you. With their backing you finish what you start. |
 | `verb` | Refill |
-| `helps` | Take in what feeds you — intake isn’t a crutch, it’s your engine. |
+| `helps` | Take in what feeds you. Intake is your engine, not a crutch. |
 | `grow` | Body and Mind |
 | `release` | Expression, Action and Order |
 

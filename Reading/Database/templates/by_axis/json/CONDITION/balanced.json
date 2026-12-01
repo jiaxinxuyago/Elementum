@@ -24,7 +24,7 @@
       "gifts": [
         "You fit many settings without losing yourself.",
         "You recover quickly after a hard stretch.",
-        "You can push hard or hold back, as the moment asks."
+        "You push hard or hold back, as the moment asks."
       ],
       "costs": [
         "Nothing pushes you to your limit, and you need your own reasons to go further.",
@@ -34,7 +34,7 @@
       "scenes": [
         [
           "At work",
-          "You can lead a project or support one, and both feel natural."
+          "You lead a project or support one, and both feel natural."
         ],
         [
           "At rest",
@@ -46,7 +46,7 @@
         ]
       ],
       "verb": "Keep",
-      "helps": "Intake and burn hold each other; protect the equilibrium.",
+      "helps": "Intake and burn hold each other. Protect the equilibrium.",
       "grow": null,
       "release": null
     },
@@ -65,6 +65,11 @@
   "__ore": {
     "retired_2026-11-29_humanized": {
       "defline": "Intake and burn hold each other — the condition the other two work toward."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "reading.helps": "Intake and burn hold each other; protect the equilibrium.",
+      "reading.gifts[2]": "You can push hard or hold back, as the moment asks.",
+      "reading.scenes[0][1]": "You can lead a project or support one, and both feel natural."
     }
   },
   "$provenance": [
@@ -73,6 +78,24 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "1 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "reading.helps",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T03",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "reading.gifts[2]",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T04",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "reading.scenes[0][1]",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T05",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ]
 }

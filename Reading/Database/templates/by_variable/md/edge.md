@@ -122,7 +122,7 @@
 
 | Field | Value |
 |---|---|
-| `lead` | Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift for everyone at home, and the luck you hand round before it has cooled. |
+| `lead` | Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift for everyone at home, and the windfall you hand round before it has cooled. |
 | `domains` | Wealth · Family · Social |
 | `metric` | ambition |
 

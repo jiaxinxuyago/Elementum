@@ -29,7 +29,7 @@
       "advise_friction": "Seek Wood, the Order energy. Wood pushes up through packed soil and reaches for a height it has to earn. Let it shape what Earth stores. You hold your ground even where giving way would cost you nothing. Put one plan up for review before you start it. For a month, keep to one rule that someone else set.",
       "advise_balanced": "Your ground stays firm while the load you carry matches the strength you keep for it. Keep one routine that survives a bad month. Tend one pot of herbs from spring to autumn."
     },
-    "cta_verdict": "You would rather go the distance than win a sprint, and you tend to do your best in the second half of anything long.",
+    "cta_verdict": "You would rather go the distance than win a sprint, and you do your best in the second half of anything long.",
     "carry": {
       "catalyst": {
         "clause": "the ground under you is shallow, and every load goes straight through to your knees",
@@ -84,6 +84,9 @@
       "carry.thin.clause": "Earth kept small, a floor under you and never a wall around you.",
       "carry.thin.remedy": "Keep it that size. Rest on it, nothing more.",
       "mechanism_yin.friction_turn": "Run heavy, the ground packs hard: so much steadiness nothing new can root, stillness sealed into immobility. Till the field. Even good soil is improved by weather."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "cta_verdict": "You would rather go the distance than win a sprint, and you tend to do your best in the second half of anything long."
     }
   },
   "$provenance": [
@@ -356,6 +359,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "8 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "cta_verdict",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T07",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

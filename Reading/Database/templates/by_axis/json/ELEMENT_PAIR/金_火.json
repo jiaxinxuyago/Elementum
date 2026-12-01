@@ -18,7 +18,7 @@
   "candidates": {
     "mechanism": {
       "classic": "精勝堅，故火勝金",
-      "base": "Fire tames metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
+      "base": "Fire overcomes metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
       "catalyst_turn": "With too little Fire, you are steel that has not been through the forge. Your strength answers to no one, so it stays unshaped. Take on one deadline you did not set.",
       "friction_turn": "With too much Fire, you face more heat than you are built for, and you soften with every demand until you stop holding your line. Sleep on the next demand before you answer it."
     },
@@ -76,7 +76,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "The refined prevails over the stubborn: fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.",
+      "base": "The refined prevails over the stubborn, and fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.",
       "catalyst_turn": "Without enough Fire, no one tests you, so you keep your first cut and call it character. Your chart asks for heat. Take the demanding role, the audit or the public test.",
       "friction_turn": "With Fire running heavy, you stay on the wheel under constant pressure with no time on the bench, and the polishing wears you thin. Step off the wheel long enough to keep a facet."
     },
@@ -109,6 +109,10 @@
       "carry_yin.friction.clause": "The wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves.",
       "mechanism_yin.catalyst_turn": "Run thin, nothing tests you: a stone that keeps its first cut and calls it character. Your chart asks for heat. Take the demanding role, the audit, the arena.",
       "mechanism_yin.friction_turn": "Run heavy, the wheel never stops: constant pressure, no bench time, a stone thinned by a polish it never leaves. Step off the wheel long enough to keep a facet."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "Fire tames metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
+      "mechanism_yin.base": "The refined prevails over the stubborn: fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in."
     }
   },
   "$provenance": [
@@ -613,6 +617,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "15 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T10",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T39",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

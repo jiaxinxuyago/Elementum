@@ -16,7 +16,7 @@
   "candidates": {
     "mechanism": {
       "classic": "同聲相應，同氣相求",
-      "base": "Metal answers metal, the old texts say: strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
+      "base": "Metal answers metal, the old texts say. Strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
       "catalyst_turn": "With too little Metal, you have no weight behind your edge, and every cut costs you more than it gains. Your resolve thins out halfway through. Sleep before you decide anything.",
       "friction_turn": "With too much Metal, you grind on yourself for lack of real work, and you turn every argument into a test of who holds the harder line. Hand the edge one real job this week."
     },
@@ -62,7 +62,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "Like answers like, the classics say: the same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.",
+      "base": "Like answers like, the classics say. The same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.",
       "catalyst_turn": "When your Metal is low, you waver, borrow your opinions and bend your standards for whoever held you last. Your chart asks you to feed the self. Practice your craft alone until it shines.",
       "friction_turn": "When Metal runs too strong in you, you shut yourself in with so much certainty that no other view gets past it. Honor the standard, and let one trusted voice through."
     },
@@ -91,6 +91,10 @@
       "carry_yin.friction.clause": "The setting seals itself in: so much certainty that nothing else gets past it.",
       "mechanism_yin.catalyst_turn": "Run thin, the facet wavers: opinions borrowed, standards negotiable, a stone that answers to whoever held it last. Your chart asks you to feed the self. Practice your craft alone until it shines.",
       "mechanism_yin.friction_turn": "Run heavy, the setting seals itself in: so much certainty that nothing else gets past it. Honor the standard, and let one trusted voice through."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "Metal answers metal, the old texts say: strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
+      "mechanism_yin.base": "Like answers like, the classics say: the same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull."
     }
   },
   "$provenance": [
@@ -483,6 +487,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "10 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T36",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T38",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

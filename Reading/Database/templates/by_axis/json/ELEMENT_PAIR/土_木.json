@@ -61,7 +61,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "The concentrated prevails over the scattered, and so wood grips earth: roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind."
+      "base": "The concentrated prevails over the scattered, and so wood grips earth. Roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind."
     },
     "head": "Wood grips {the archetype}",
     "head_yin": "Wood loosens {the archetype}",
@@ -89,6 +89,9 @@
       "carry.missing.clause": "Open hillside, not a tree on it, and the soil shifts under every plan you set down.",
       "carry.thin.clause": "A few roots in the ground, enough to grip and not enough to split it.",
       "carry.thin.remedy": "Keep it small. One rule you chose, no more."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism_yin.base": "The concentrated prevails over the scattered, and so wood grips earth: roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind."
     }
   },
   "$provenance": [
@@ -385,6 +388,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "7 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T31",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

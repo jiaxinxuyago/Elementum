@@ -69,7 +69,7 @@ export const LADDER = {
     "Water": {
       "Metal": "Metal is stone and ore: the rock a spring rises from.",
       "Wood": "Wood is a tree: what grows wherever water goes.",
-      "Fire": "Fire is heat and light: what water cools and turns to steam.",
+      "Fire": "Fire is heat and light: what water cools and puts out.",
       "Earth": "Earth is the ground: the banks that give a river its course."
     }
   },
@@ -78,7 +78,7 @@ export const LADDER = {
       "absent": "You have none of it in your chart. You lean on others to steady you, and your own wants come last.",
       "thin": "You have very little. You doubt your own footing and give way before you mean to.",
       "present": "You have a fair amount. You know what you want and hold to it, without forcing it.",
-      "abundant": "You have more than enough. You rely on yourself, sometimes past the point it helps.",
+      "abundant": "You have more than enough. You rely on yourself past the point it helps.",
       "dominant": "You have a great deal. You trust yourself first, and other people's help feels like the slower way."
     },
     "Mind": {
@@ -210,10 +210,10 @@ export const LADDER = {
     },
     "Expression": {
       "low_release": "keep one opinion to yourself this week and watch what happens.",
-      "high_grow": "put one finished piece in front of people this week."
+      "high_grow": "show one finished piece to people this week."
     },
     "Action": {
-      "low_release": "leave one new opportunity alone this month.",
+      "low_release": "let one new opportunity go by this month.",
       "high_grow": "give your biggest goal your best hours this week."
     },
     "Order": {

@@ -16,7 +16,7 @@
   "candidates": {
     "mechanism": {
       "classic": "剛勝柔，故金勝木",
-      "base": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it: timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
+      "base": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it. Timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
       "catalyst_turn": "With too little Wood, you are a sharp blade with no timber to work on, and you turn your force on whatever is nearest. Start one thing to finish with your own hands.",
       "friction_turn": "With too much Wood, you go blunt before the timber is through. You begin every log and split none of them. Sleep before you start the next one."
     },
@@ -74,7 +74,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "The hard prevails over the soft, the classics say, and so metal governs wood. The engraver's point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin: rough stock becomes inlay, bramble becomes orchard, under a point that knows what to spare.",
+      "base": "The hard prevails over the soft, the classics say, and so metal governs wood. The engraver's point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin. Rough stock becomes inlay and bramble becomes orchard, under a point that knows what to spare.",
       "catalyst_turn": "With Wood running thin, your skill sits idle because you have no piece worth working on. Your chart asks you to claim material. Pick one living ambition and start cutting.",
       "friction_turn": "When Wood runs heavy for you, you keep cutting without a break and fill trays with half-set pieces. A fine tool dulls on quantity. Cut fewer pieces, and finish them."
     },
@@ -108,6 +108,10 @@
       "carry_yin.friction.clause": "The cutting never stops: trays of half-set stones, a facet worn on material that never ends.",
       "mechanism_yin.catalyst_turn": "Run thin, the point has nothing to work: skill idling without a piece worth it. Your chart asks you to claim material. Pick one living ambition and start cutting.",
       "mechanism_yin.friction_turn": "Run heavy, the cutting never stops: trays of half-set pieces, a point worn on material that never ends. The fine tool dulls on quantity. Cut fewer pieces, and finish them."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it: timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
+      "mechanism_yin.base": "The hard prevails over the soft, the classics say, and so metal governs wood. The engraver's point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin: rough stock becomes inlay, bramble becomes orchard, under a point that knows what to spare."
     }
   },
   "$provenance": [
@@ -596,6 +600,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "15 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T34",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T37",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

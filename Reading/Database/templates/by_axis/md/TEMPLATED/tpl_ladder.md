@@ -53,12 +53,12 @@
 | `nature_pair.Metal.Fire` | Fire is heat and light: the forge that shapes metal. |
 | `nature_pair.Water.Metal` | Metal is stone and ore: the rock a spring rises from. |
 | `nature_pair.Water.Wood` | Wood is a tree: what grows wherever water goes. |
-| `nature_pair.Water.Fire` | Fire is heat and light: what water cools and turns to steam. |
+| `nature_pair.Water.Fire` | Fire is heat and light: what water cools and puts out. |
 | `nature_pair.Water.Earth` | Earth is the ground: the banks that give a river its course. |
 | `in_you.Body.absent` | You have none of it in your chart. You lean on others to steady you, and your own wants come last. |
 | `in_you.Body.thin` | You have very little. You doubt your own footing and give way before you mean to. |
 | `in_you.Body.present` | You have a fair amount. You know what you want and hold to it, without forcing it. |
-| `in_you.Body.abundant` | You have more than enough. You rely on yourself, sometimes past the point it helps. |
+| `in_you.Body.abundant` | You have more than enough. You rely on yourself past the point it helps. |
 | `in_you.Body.dominant` | You have a great deal. You trust yourself first, and other people's help feels like the slower way. |
 | `in_you.Mind.absent` | You have none of it in your chart. You learn by doing, and rest feels like lost time. |
 | `in_you.Mind.thin` | You have very little. You run on what you already know, and you rarely stop to refill. |
@@ -138,8 +138,33 @@
 | `try_bridged.Mind.low_release` | decide one small thing today on what you already know. |
 | `try_bridged.Mind.high_grow` | turn one thing you have studied into a plan this week. |
 | `try_bridged.Expression.low_release` | keep one opinion to yourself this week and watch what happens. |
-| `try_bridged.Expression.high_grow` | put one finished piece in front of people this week. |
-| `try_bridged.Action.low_release` | leave one new opportunity alone this month. |
+| `try_bridged.Expression.high_grow` | show one finished piece to people this week. |
+| `try_bridged.Action.low_release` | let one new opportunity go by this month. |
 | `try_bridged.Action.high_grow` | give your biggest goal your best hours this week. |
 | `try_bridged.Order.low_release` | turn down one new obligation this week. |
 | `try_bridged.Order.high_grow` | say yes to one responsibility that stretches you. |
+
+## Ore (legacy corpus — mining material, fate pending rulings)
+
+| Field | Value |
+|---|---|
+| `retired[0].key` | TEMPLATED tpl_ladder · in_you.Body.abundant |
+| `retired[0].text` | You have more than enough. You rely on yourself, sometimes past the point it helps. |
+| `retired[0].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK DM-T09 |
+| `retired[0].why` | Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7) |
+| `retired[0].date` | 2026-12-01 |
+| `retired[1].key` | TEMPLATED tpl_ladder · try_bridged.Expression.high_grow |
+| `retired[1].text` | put one finished piece in front of people this week. |
+| `retired[1].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK DM-T19 |
+| `retired[1].why` | Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7) |
+| `retired[1].date` | 2026-12-01 |
+| `retired[2].key` | TEMPLATED tpl_ladder · try_bridged.Action.low_release |
+| `retired[2].text` | leave one new opportunity alone this month. |
+| `retired[2].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK DM-T20 |
+| `retired[2].why` | Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7) |
+| `retired[2].date` | 2026-12-01 |
+| `retired[3].key` | TEMPLATED tpl_ladder · nature_pair.Water.Fire |
+| `retired[3].text` | Fire is heat and light: what water cools and turns to steam. |
+| `retired[3].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK DM-T21 |
+| `retired[3].why` | Beta 1 content audit 2026-11-30: exact TWEAK replacement (day-master/REPORT.md §7) |
+| `retired[3].date` | 2026-12-01 |

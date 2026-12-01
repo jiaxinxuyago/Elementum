@@ -14,7 +14,7 @@
   "candidates": {
     "mechanism": {
       "classic": "精勝堅，故火勝金",
-      "base": "Fire works metal, the old texts say: the forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore, it loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.",
+      "base": "Fire works metal, the old texts say. The forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore. It loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.",
       "catalyst_turn": "With too little Metal, your Fire has no solid material to work on. You put out a lot of energy and have little to point to. Pick one solid thing and finish it this month.",
       "friction_turn": "With too much Metal, you have more work on hand than your Fire is able to soften, and you go dim under the load. Set most of it aside and feed the fire first."
     },
@@ -81,6 +81,9 @@
       "carry.missing.remedy": "Borrow iron: one order to fill, one thing handed over finished.",
       "carry.thin.clause": "Only a little Metal, one small piece of iron that the fire softens without going out.",
       "carry.excess.clause": "Too much metal puts the fire out: more to shape than the heat can ever soften."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "Fire works metal, the old texts say: the forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore, it loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move."
     }
   },
   "$provenance": [
@@ -392,6 +395,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "8 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T43",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

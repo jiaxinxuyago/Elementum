@@ -303,7 +303,7 @@
 | `definition_friction` | Your Body is the strength the whole of you stands on. Water makes it deep, and much stays unseen. Running over, the depth floods inward. Your force and your wants build up inside, and you carry more than anyone near you ever sees. |
 | `definition_balanced` | Your Body is the strength the whole of you stands on. Water makes it flow, and your stamina comes and goes in long stretches. In balance, the tide goes out and comes back in. You spend and refill in turn, and you never run dry. |
 | `advise_catalyst` | Every push you make draws on a reserve that was small to begin with. Rest a full day after any big push. Ask a friend for the whole answer rather than guessing it. Hand half of one shared task to a peer. |
-| `advise_friction` | Seek Earth, the Order energy. Earth is the bank: it gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task. |
+| `advise_friction` | Seek Earth, the Order energy. Earth is the bank that gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task. |
 | `advise_balanced` | Your stamina holds while every long push is met by an equally long refill. Rest a full day after any big push. Ask a friend for the whole answer rather than guessing it. |
 
 ## FUNCTION_METRICS (×5)

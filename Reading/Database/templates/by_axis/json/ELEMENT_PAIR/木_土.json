@@ -16,7 +16,7 @@
   "candidates": {
     "mechanism": {
       "classic": "專勝散，故木勝土",
-      "base": "Wood tames earth, the old texts say, because the gathered thing wins over the scattered one: a single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
+      "base": "Wood overcomes earth, the old texts say, because the gathered thing wins over the scattered one. A single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
       "catalyst_turn": "With too little Earth, your roots have no ground to grip. You keep growing and reaching, and little of it stays yours. Pick one thing worth owning and get it.",
       "friction_turn": "With too much Earth, you hold more than one person is built to carry, and you bend close to breaking while still saying yes. Rest before you take on more ground."
     },
@@ -67,7 +67,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "The concentrated prevails over the scattered, and so wood governs earth: the root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden, land worth naming.",
+      "base": "The concentrated prevails over the scattered, and so wood shapes earth. The root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden and land worth naming.",
       "friction_turn": "When you run heavy on Earth, you claim every wall and every trellis, and your roots spread past what the vine feeds. Hold less wall, and hold it deeper."
     },
     "head": "Earth is bound by {the archetype}",
@@ -99,6 +99,10 @@
       "carry_yin.friction.clause": "The holding never stops: every wall claimed, every trellis taken, roots spread past what the vine can feed.",
       "carry_yin.friction.remedy": "Hold less wall, hold it deeper.",
       "mechanism_yin.friction_turn": "Run heavy, the holding never stops: every wall claimed, every trellis taken, roots spread past what the vine can feed. Hold less wall, hold it deeper."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "Wood tames earth, the old texts say, because the gathered thing wins over the scattered one: a single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
+      "mechanism_yin.base": "The concentrated prevails over the scattered, and so wood governs earth: the root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden, land worth naming."
     }
   },
   "$provenance": [
@@ -427,6 +431,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "14 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T12",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T28",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

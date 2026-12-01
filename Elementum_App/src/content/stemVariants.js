@@ -115,7 +115,7 @@ export const STEM_VARIANTS = {
   },
   '己_open': {
     yourNature: {
-      desc: `You are a smaller field, tended right down to the root. There is less Earth in you than the days ask, so you take on fewer people and fewer favours than you used to. As a result, the one friend or project you say yes to gets your whole attention for as long as it takes. What you look after does well, and the worry that you are giving too little is the price.`,
+      desc: `You are a smaller field, tended right down to the root. There is less Earth in you than the days ask, so you take on fewer people and fewer favours than most. As a result, the one friend or project you say yes to gets your whole attention for as long as it takes. What you look after does well, and the worry that you are giving too little is the price.`,
     },
   },
 
@@ -144,7 +144,7 @@ export const STEM_VARIANTS = {
   },
   '辛_balanced': {
     yourNature: {
-      desc: `You have the jeweler's eye without having to live under it. Your Metal sits about level with a day's needs, so your best care goes to the work that matters and the rest is allowed to be fine. Thanks to that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and you live with the small flaw you saw and chose to leave.`,
+      desc: `You have the jeweller's eye without having to live under it. Your Metal sits about level with a day's needs, so your best care goes to the work that matters and the rest is allowed to be fine. Thanks to that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and you live with the small flaw you saw and chose to leave.`,
     },
   },
   '辛_open': {
@@ -156,7 +156,7 @@ export const STEM_VARIANTS = {
   // ── 壬 ──
   '壬_concentrated': {
     yourNature: {
-      desc: `You are the water past the harbor mouth, the part that keeps its own maps. You hold more Water than a day gets through, and the rest turns into thinking that runs far ahead of the talk. Because it keeps moving, you have worked out where a conversation is going and lost interest before the others arrive. Your mind covers huge distances, at the price of how little of you reaches the people on shore.`,
+      desc: `You are the water past the harbour mouth, the part that keeps its own maps. You hold more Water than a day gets through, and the rest turns into thinking that runs far ahead of the talk. Because it keeps moving, you have worked out where a conversation is going and lost interest before the others arrive. Your mind covers huge distances, at the price of how little of you reaches the people on shore.`,
     },
   },
   '壬_balanced': {

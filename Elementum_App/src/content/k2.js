@@ -398,7 +398,7 @@ export const K2_CELLS = {
       Father: 'Your father, or whoever stood in his place, sits at the base of how you acquire things. He was tied to property and providing, or his absence weighed on you. What he built or failed to build shaped the way you go after things. Build yours on what you have checked for yourself.',
     },
     // THE EDGE (owner 2026-10-16, v9): two sentences, the energy and its ruling domains, a clause per domain; the bar it draws on.
-    edge: { lead: 'Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift for everyone at home, and the luck you hand round before it has cooled.', domains: ['Wealth', 'Family', 'Social'], metric: 'ambition' },
+    edge: { lead: 'Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift for everyone at home, and the windfall you hand round before it has cooled.', domains: ['Wealth', 'Family', 'Social'], metric: 'ambition' },
   },
   '土_正财': {
     overview: 'Your Earth moves as the Steward: ground that keeps. This is stewardship in its home element, doubled: holdings maintained, households provisioned, value settled into soil. What enters your care appreciates. The risk is weight for its own sake. Keep the estate serving the family, not the family serving the estate.',

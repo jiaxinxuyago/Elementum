@@ -16,7 +16,7 @@
   "candidates": {
     "mechanism": {
       "classic": "少陰之氣，銷金為水",
-      "base": "Metal feeds water, as the old texts have it: dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.",
+      "base": "Metal feeds water, as the old texts have it. Dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.",
       "catalyst_turn": "With too little Water, you judge a great deal and say very little of it. Your sharpest work stays in your own hands. Say one unfinished thing out loud this week.",
       "friction_turn": "With too much Water, you speak each thought the moment it forms, and it washes your edge away until no firm view is left. Listen to the whole answer before you add yours."
     },
@@ -104,6 +104,9 @@
       "carry_yin.catalyst.clause": "This channel shows as pressure without release: much polished, little said.",
       "mechanism_yin.catalyst_turn": "Run thin, this channel shows as pressure without release: much polished, little said. That is why your chart asks you to feed it. Writing, speaking, sharing work early lets the stone breathe.",
       "mechanism_yin.friction_turn": "Run heavy, the flow turns to flood: output for its own sake, saying instead of shaping. The flood drinks the stone that feeds it. Cut the noise and the water clears."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "Metal feeds water, as the old texts have it: dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground."
     }
   },
   "$provenance": [
@@ -616,6 +619,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "14 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T35",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

@@ -59,7 +59,7 @@ export const PAIR_STORY = {
   "木_木": "The Oak grows in a stand of other trees, and their trunks break the wind before it reaches the crown.",
   "木_金": "The Oak meets the pruning saw in winter, and each dead limb it loses sends next year's growth straight up.",
   "木_土": "The Oak drives its roots down through the slope, and the loose soil knits together around them and stays put.",
-  "木_火": "The Oak drops its dry branches each autumn, and they become the logs that keep a hearth burning all winter.",
+  "木_火": "The Oak drops its dry branches each autumn, and they become the firewood that keeps a hearth burning all winter.",
   "火_木": "The Sun comes up over a forest, and a million leaves open to catch its light and carry it down.",
   "火_火": "The Sun burns through the last of the morning haze, and the whole sky fills with one clear, steady blaze.",
   "火_水": "The Sun shines through a passing shower, and the falling drops break its white glare into a full rainbow.",

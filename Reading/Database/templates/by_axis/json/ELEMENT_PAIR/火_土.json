@@ -27,7 +27,7 @@
       "advise_friction": "Seek Wood, the Mind energy. Wood is slow growth, roots holding ground and leaves fed by rain, something in you before anything comes out. Let it take in what Earth keeps handing out. Whatever you feel or think leaves you before it has had time to grow. Plant one seed in a pot. Hold each new idea for a week.",
       "advise_balanced": "Your Expression stays steady while what you finish keeps pace with what you feel. Look after one plant or patch of soil through the whole month. Keep a box for the things you have made and open it at the end of the year."
     },
-    "cta_verdict": "You show what you feel by making something solid rather than saying it, and what you build tends to outlast the moment.",
+    "cta_verdict": "You show what you feel by making something solid rather than saying it, and what you build outlasts the moment.",
     "carry": {
       "catalyst": {
         "clause": "The light has no ground to land on.",
@@ -38,7 +38,7 @@
         "remedy": "Stop making for a week and take something in."
       },
       "wide": {
-        "clause": "You have plenty of Earth, the ground your fire was meant to warm.",
+        "clause": "You have plenty of Earth, the ground your fire warms best.",
         "remedy": "Build on it. Finish something that outlasts the week."
       },
       "missing": {
@@ -86,6 +86,10 @@
       "carry.thin.clause": "Only a little Earth on the fire, enough to make something without dimming the light.",
       "carry.thin.remedy": "Keep it small. One made thing at a time.",
       "carry.excess.clause": "So much Earth that the fire can hardly be seen, a light buried under what it made."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "cta_verdict": "You show what you feel by making something solid rather than saying it, and what you build tends to outlast the moment.",
+      "carry.wide.clause": "You have plenty of Earth, the ground your fire was meant to warm."
     }
   },
   "$provenance": [
@@ -382,6 +386,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "13 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "cta_verdict",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T06",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "carry.wide.clause",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T18",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

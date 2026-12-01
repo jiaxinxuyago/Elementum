@@ -14,7 +14,7 @@
   "candidates": {
     "mechanism": {
       "classic": "眾勝寡，故水勝火",
-      "base": "Water puts out fire, the old texts say, the way the many overcome the few: rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.",
+      "base": "Water puts out fire, the old texts say, the way the many overcome the few. Rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.",
       "catalyst_turn": "With too little Fire, you are deep water with no flame under it to make it move, and you leave the chance unclaimed. Pick one opening this month and see it through.",
       "friction_turn": "There is more Fire than your water can put out. You go up in steam, and each venture you start spends some of your depth. Keep half of what every chase brings home."
     },
@@ -90,6 +90,9 @@
       "carry.spared.clause": "Nothing here to boil the water off, and the deep keeps what it has.",
       "carry.thin.clause": "A small flame only, not enough to heat the water through.",
       "carry.excess.clause": "So much fire that the water itself runs hot, steaming away into every bright thing it meets."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "Water puts out fire, the old texts say, the way the many overcome the few: rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning."
     }
   },
   "$provenance": [
@@ -434,6 +437,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "8 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T42",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

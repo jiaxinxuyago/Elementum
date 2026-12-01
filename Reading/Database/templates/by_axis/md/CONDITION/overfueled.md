@@ -32,7 +32,7 @@
 | `reading.scenes[2].0` | With people |
 | `reading.scenes[2].1` | A friend asks for advice, and you hand over the whole plan. You find it hard when they take only half of it. |
 | `reading.verb` | Channel |
-| `reading.helps` | Give your extra force a place to go — aim it, don’t store it. |
+| `reading.helps` | Give your extra force a place to go. Aim it, and do not store it. |
 | `reading.grow` | Expression, Action and Order |
 | `reading.release` | Body and Mind |
 | `remedy` | Channel |

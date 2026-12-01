@@ -139,7 +139,7 @@
 | `catalyst.remedy` | Finish one small thing and give it away. |
 | `friction.clause` | The ground piles up and dims the fire. |
 | `friction.remedy` | Stop making for a week and take something in. |
-| `wide.clause` | You have plenty of Earth, the ground your fire was meant to warm. |
+| `wide.clause` | You have plenty of Earth, the ground your fire warms best. |
 | `wide.remedy` | Build on it. Finish something that outlasts the week. |
 | `missing.clause` | Your fire finds no material to warm into shape, so what you feel stays feeling. |
 | `missing.remedy` | Take Earth on loan. Make one plain thing and hand it over. |

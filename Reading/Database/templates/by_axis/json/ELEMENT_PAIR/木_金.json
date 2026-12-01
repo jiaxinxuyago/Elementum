@@ -16,7 +16,7 @@
   "candidates": {
     "mechanism": {
       "classic": "剛勝柔，故金勝木",
-      "base": "The hard overcomes the soft, the old texts say, and so metal has its way with wood. Left alone a tree grows every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and all the tree becomes passes through it.",
+      "base": "The hard overcomes the soft, the old texts say, and so metal wins over wood. Left alone a tree grows in every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and everything the tree becomes passes through it.",
       "catalyst_turn": "With too little Metal, you grow every way at once and no one prunes you into shape. You gain height without finishing. Take on one rule you did not write and keep it.",
       "friction_turn": "With too much Metal, you get cut back as fast as you grow, so little of yours stands long enough to bear fruit. Let one thing grow a season before anyone judges it."
     },
@@ -61,7 +61,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "The hard prevails over the soft, and so metal comes for wood: the shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.",
+      "base": "The hard prevails over the soft, and so metal shapes wood. The shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.",
       "friction_turn": "Under too much Metal, cut follows cut until growing itself feels like a fault to you. A vine pruned this hard has little left. Step back from people who find fault just to find fault."
     },
     "head": "Metal prunes {the archetype}",
@@ -87,6 +87,10 @@
       "carry.thin.clause": "A small knife at a big tree, enough to shape it and never enough to cut it back.",
       "carry.excess.clause": "Too much knife at a young tree, and the trunk is cut through before it can stand.",
       "mechanism_yin.friction_turn": "Run heavy, the cutting never stops: cut after cut until growing feels like a fault. Too much knife leaves no vine. Step back from blades that prune for pruning's sake."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism.base": "The hard overcomes the soft, the old texts say, and so metal has its way with wood. Left alone a tree grows every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and all the tree becomes passes through it.",
+      "mechanism_yin.base": "The hard prevails over the soft, and so metal comes for wood: the shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest."
     }
   },
   "$provenance": [
@@ -367,6 +371,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "9 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T25",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T26",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

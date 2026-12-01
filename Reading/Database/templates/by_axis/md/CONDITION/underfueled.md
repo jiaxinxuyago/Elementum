@@ -32,7 +32,7 @@
 | `reading.scenes[2].0` | With people |
 | `reading.scenes[2].1` | The right mentor or friend changes everything for you. With their backing you finish what you start. |
 | `reading.verb` | Refill |
-| `reading.helps` | Take in what feeds you — intake isn’t a crutch, it’s your engine. |
+| `reading.helps` | Take in what feeds you. Intake is your engine, not a crutch. |
 | `reading.grow` | Body and Mind |
 | `reading.release` | Expression, Action and Order |
 | `remedy` | Refill |

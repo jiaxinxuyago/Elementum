@@ -26,7 +26,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Wood, you grow thicker than you have any use for, and because no one shaped that growth, you bend for no one. Give one thing a hard deadline and finish it.',
     },
     mechanism_yin: {
-      base: 'Things gather by kind, the Book of Changes says, and so wood stands with wood: one hedge sharing one root system, every vine raising the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather\'s toy. A wall of them makes its own shade.',
+      base: 'Things gather by kind, the Book of Changes says, and so wood stands with wood. One hedge shares one root system, and every vine raises the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather\'s toy. A wall of them makes its own shade.',
       catalyst_turn: 'When your Wood is thin, you doubt yourself. You borrow your direction and wait for permission to grow. Your chart asks you to feed the self. Start something and let it grow visibly yours.',
       friction_turn: 'With Wood this strong, you cover the wall like a vine so dense that no other light gets in. You grow only to keep growing. Thin the tendrils and let the wall breathe.',
     },
@@ -60,7 +60,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Fire, you burn green wood, spending sap you need for growing. What you say costs you something unbuilt. Take one quiet evening in for every loud thing out.',
     },
     mechanism_yin: {
-      base: 'Wood is warm by nature, the classics say, and fire sleeps inside it: strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.',
+      base: 'Wood is warm by nature, the classics say, and fire sleeps inside it. Strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.',
       friction_turn: 'When Fire runs heavy, you burn faster than you grow, lighting each new shoot the moment it appears. You end up using yourself as fuel. Bank the fire and let some growth stand.',
     },
     function: {
@@ -89,12 +89,12 @@ export const PAIR_CELLS = {
   '木_土': {
     mechanism: {
       classic: '專勝散，故木勝土',
-      base: 'Wood tames earth, the old texts say, because the gathered thing wins over the scattered one: a single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.',
+      base: 'Wood overcomes earth, the old texts say, because the gathered thing wins over the scattered one. A single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.',
       catalyst_turn: 'With too little Earth, your roots have no ground to grip. You keep growing and reaching, and little of it stays yours. Pick one thing worth owning and get it.',
       friction_turn: 'With too much Earth, you hold more than one person is built to carry, and you bend close to breaking while still saying yes. Rest before you take on more ground.',
     },
     mechanism_yin: {
-      base: 'The concentrated prevails over the scattered, and so wood governs earth: the root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden, land worth naming.',
+      base: 'The concentrated prevails over the scattered, and so wood shapes earth. The root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden and land worth naming.',
       friction_turn: 'When you run heavy on Earth, you claim every wall and every trellis, and your roots spread past what the vine feeds. Hold less wall, and hold it deeper.',
     },
     function: {
@@ -123,12 +123,12 @@ export const PAIR_CELLS = {
   '木_金': {
     mechanism: {
       classic: '剛勝柔，故金勝木',
-      base: 'The hard overcomes the soft, the old texts say, and so metal has its way with wood. Left alone a tree grows every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and all the tree becomes passes through it.',
+      base: 'The hard overcomes the soft, the old texts say, and so metal wins over wood. Left alone a tree grows in every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and everything the tree becomes passes through it.',
       catalyst_turn: 'With too little Metal, you grow every way at once and no one prunes you into shape. You gain height without finishing. Take on one rule you did not write and keep it.',
       friction_turn: 'With too much Metal, you get cut back as fast as you grow, so little of yours stands long enough to bear fruit. Let one thing grow a season before anyone judges it.',
     },
     mechanism_yin: {
-      base: 'The hard prevails over the soft, and so metal comes for wood: the shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.',
+      base: 'The hard prevails over the soft, and so metal shapes wood. The shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.',
       friction_turn: 'Under too much Metal, cut follows cut until growing itself feels like a fault to you. A vine pruned this hard has little left. Step back from people who find fault just to find fault.',
     },
     function: {
@@ -159,7 +159,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Water, your ground goes soft and you keep taking in long after it stops helping you grow. Set one plan on firm ground and build it.',
     },
     mechanism_yin: {
-      base: 'Water gives life to wood, the old texts say, because it moistens: rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.',
+      base: 'Water gives life to wood, the old texts say, because it moistens. Rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.',
       catalyst_turn: 'Starved of Water, you outpace the rain, and your ambition keeps reaching while the soil dries. Your chart asks you to top up your reserves. Rest, read, go quiet and refill.',
       friction_turn: 'When Water runs too strong, the ground under you floods. You soak up more than you use and put off growing for one more season of preparation. Drain a little. Vines also need sun.',
     },
@@ -191,12 +191,12 @@ export const PAIR_CELLS = {
   '火_木': {
     mechanism: {
       classic: '木性溫暖，火伏其中',
-      base: 'Wood is what a fire is made of before it is a fire. The warmth sits in the grain of a dry branch for years, waiting on one spark, and once the branch takes the flame has its shape and its hours. Fed on green wood a fire smokes and sulks, and fed on seasoned wood it burns steady into the night and leaves embers hot enough to start the morning.',
+      base: 'Wood is what a fire is made of before it is a fire. The warmth sits in the grain of a dry branch for years, waiting on one spark, and once the branch takes, the flame has its shape and its hours. Fed on green wood a fire smokes and sulks, and fed on seasoned wood it burns steady into the night and leaves embers hot enough to start the morning.',
       catalyst_turn: 'With too little Wood, you have no slow fuel to feed on, so you start bright and drop to embers before the work is done. Keep one slow book going beside the fast ones.',
       friction_turn: 'With too much Wood, you stack the logs higher than your flame climbs, and with so much to take in you light none of it. Finish one small thing before you read another word.',
     },
     mechanism_yin: {
-      base: 'Wood is warm by nature and fire sleeps inside it, the classics say, so every flame is fed by what was gathered before it: dry branches, stacked seasons, years of quiet growth surrendered to one bright hour. A flame is only ever as tall as its fuel. The small light borrows everything from what was gathered.',
+      base: 'Wood is warm by nature and fire sleeps inside it, the classics say, so every flame is fed by what was gathered before it, the dry branches, the stacked seasons and the years of quiet growth surrendered to one bright hour. A flame is only ever as tall as its fuel. The small light borrows everything from what was gathered.',
     },
     function: {
       primary: 'mind',
@@ -226,7 +226,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Fire, you outgrow your hearth and treat every bright person nearby as a rival for the same air. Your warmth turns to glare. Finish one thing before lighting the next.',
     },
     mechanism_yin: {
-      catalyst_turn: 'Short on Fire, you apologize for shining, dial your warmth down and wait to be invited. Your chart asks you to feed the self. Take the place at the table you keep declining.',
+      catalyst_turn: 'Short on Fire, you apologise for shining, dial your warmth down and wait to be invited. Your chart asks you to feed the self. Take the place at the table you keep declining.',
       friction_turn: 'When your Fire burns too strongly, you take the whole table. You shine so brightly up close that you outshine the people you warm. Dim yourself on purpose sometimes. Leave the far corners dark.',
     },
     function: {
@@ -266,11 +266,11 @@ export const PAIR_CELLS = {
       advise_friction: 'Seek Wood, the Mind energy. Wood is slow growth, roots holding ground and leaves fed by rain, something in you before anything comes out. Let it take in what Earth keeps handing out. Whatever you feel or think leaves you before it has had time to grow. Plant one seed in a pot. Hold each new idea for a week.',
       advise_balanced: 'Your Expression stays steady while what you finish keeps pace with what you feel. Look after one plant or patch of soil through the whole month. Keep a box for the things you have made and open it at the end of the year.',
     },
-    cta_verdict: 'You show what you feel by making something solid rather than saying it, and what you build tends to outlast the moment.',
+    cta_verdict: 'You show what you feel by making something solid rather than saying it, and what you build outlasts the moment.',
     carry: {
       catalyst: { clause: `The light has no ground to land on.`, remedy: `Finish one small thing and give it away.` },
       friction: { clause: `The ground piles up and dims the fire.`, remedy: `Stop making for a week and take something in.` },
-      wide: { clause: `You have plenty of Earth, the ground your fire was meant to warm.`, remedy: `Build on it. Finish something that outlasts the week.` },
+      wide: { clause: `You have plenty of Earth, the ground your fire warms best.`, remedy: `Build on it. Finish something that outlasts the week.` },
       missing: { clause: `Your fire finds no material to warm into shape, so what you feel stays feeling.`, remedy: `Take Earth on loan. Make one plain thing and hand it over.` },
       spared: { clause: `No Earth draws on the fire, so the light keeps its warmth for itself.`, remedy: `Leave it. Spend your warmth where it feeds you.` },
       thin: { clause: `Only a little Earth sits on the fire, enough to make something without dimming the light.`, remedy: `Keep it small, one made thing at a time.` },
@@ -280,7 +280,7 @@ export const PAIR_CELLS = {
   '火_金': {
     mechanism: {
       classic: '精勝堅，故火勝金',
-      base: 'Fire works metal, the old texts say: the forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore, it loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.',
+      base: 'Fire works metal, the old texts say. The forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore. It loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.',
       catalyst_turn: 'With too little Metal, your Fire has no solid material to work on. You put out a lot of energy and have little to point to. Pick one solid thing and finish it this month.',
       friction_turn: 'With too much Metal, you have more work on hand than your Fire is able to soften, and you go dim under the load. Set most of it aside and feed the fire first.',
     },
@@ -307,7 +307,7 @@ export const PAIR_CELLS = {
   '火_水': {
     mechanism: {
       classic: '眾勝寡，故水勝火',
-      base: 'Water ends fire, the old texts say: the many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.',
+      base: 'Water ends fire, the old texts say. The many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.',
       catalyst_turn: 'With too little Water, you meet no limit that stops you. Every plan of yours catches, and your energy runs wherever it likes. Take on one deadline someone else sets.',
       friction_turn: 'With too much Water, you are a small flame under steady rain. Every rule weighs more than it should, and you shrink to stay lit. Keep one evening a week free of deadlines.',
     },
@@ -339,7 +339,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Wood, the demands on you take more than you have to give, and you start to give way under them. Turn down the next demand and rest a week.',
     },
     mechanism_yin: {
-      base: 'The concentrated prevails over the scattered, and so wood grips earth: roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind.',
+      base: 'The concentrated prevails over the scattered, and so wood grips earth. Roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind.',
     },
     function: {
       primary: 'order',
@@ -369,7 +369,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Fire, you take in so much that it bakes into a crust, and little you plant comes up. Make one thing from all you took in and hand it over.',
     },
     mechanism_yin: {
-      base: 'Ash is earth, the old texts say: everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest.',
+      base: 'Ash is earth, the old texts say, and everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest.',
       catalyst_turn: 'When Fire runs thin, your field goes gray, with duties kept up and no warmth coming in. Your chart asks you to feed the fire that feeds you. Accept warmth when it is offered.',
     },
     function: {
@@ -381,7 +381,7 @@ export const PAIR_CELLS = {
       advise_friction: 'Seek Water, the Action energy. Water runs down, cools what it touches and carries it away. Let it spend what Fire burns. You have taken in more than you will ever use, and it sits in you unspent. Fix one small thing with what you already know. Pass on one thing you learned to someone who needs it.',
       advise_balanced: 'Your Mind stays warm while what you take in and what you make of it keep pace. Choose one person to ask the simple questions, and ask them. Show one friend something that lit you up this month and hear their view.',
     },
-    cta_verdict: 'You take a thing in once you see why it matters to you, so you tend to ask what it is for more than how it works.',
+    cta_verdict: 'You take a thing in once you see why it matters to you, so you ask what it is for more than how it works.',
     carry: {
       catalyst: { clause: `The ground goes cold under the seed.`, remedy: `Take in one warm thing a week, a teacher or a book.` },
       friction: { clause: `The soil bakes to a hard dry crust over the seed.`, remedy: `Make one thing from all you took in and hand it over.` },
@@ -415,7 +415,7 @@ export const PAIR_CELLS = {
       advise_friction: 'Seek Wood, the Order energy. Wood pushes up through packed soil and reaches for a height it has to earn. Let it shape what Earth stores. You hold your ground even where giving way would cost you nothing. Put one plan up for review before you start it. For a month, keep to one rule that someone else set.',
       advise_balanced: 'Your ground stays firm while the load you carry matches the strength you keep for it. Keep one routine that survives a bad month. Tend one pot of herbs from spring to autumn.',
     },
-    cta_verdict: 'You would rather go the distance than win a sprint, and you tend to do your best in the second half of anything long.',
+    cta_verdict: 'You would rather go the distance than win a sprint, and you do your best in the second half of anything long.',
     carry: {
       catalyst: { clause: `the ground under you is shallow, and every load goes straight through to your knees`, remedy: `Sleep and eat before you decide anything.` },
       friction: { clause: `you settle so firmly that you stop moving and stop taking in anything new`, remedy: `Say yes to one deadline you did not set.` },
@@ -435,7 +435,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Metal, you turn every thought into a finished, pointed statement, and you hollow yourself out doing it. Keep one opinion back and sleep on it.',
     },
     mechanism_yin: {
-      base: 'Metal is born of earth: it gathers under the field\'s stones, condensed out of long pressure and deep moisture, the ground\'s patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field\'s patience inside it.',
+      base: 'Metal is born of earth. It gathers under the field\'s stones, condensed out of long pressure and deep moisture, the ground\'s patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field\'s patience inside it.',
       friction_turn: 'When Metal runs heavy in you, you keep mining without a pause and strip your own topsoil for output. Leave some ore in the ground. Your silence is part of the deposit.',
     },
     function: {
@@ -465,7 +465,7 @@ export const PAIR_CELLS = {
   '土_水': {
     mechanism: {
       classic: '實勝虛，故土勝水',
-      base: 'Earth tames water, the old texts say. The solid wins over the empty, and the bank decides where the river goes. Water on its own spreads thin and finds every low place. Held by ground, it gathers into a channel deep enough to carry boats and turn a mill. The river keeps all its force against the bank and comes away with a direction, while the ground gains a field that drinks.',
+      base: 'Earth overcomes water, the old texts say. The solid wins over the empty, and the bank decides where the river goes. Water on its own spreads thin and finds every low place. Held by ground, it gathers into a channel deep enough to carry boats and turn a mill. The river keeps all its force against the bank and comes away with a direction, while the ground gains a field that drinks.',
       catalyst_turn: 'You carry little Water. You are set up like banks with no river between them, so your plans stay on paper and go unused. Start one thing this month and let it run.',
       friction_turn: 'More Water moves in you than your ground holds. Like a river wider than its banks, you chase too much and your footing wears away. Keep one weekend free of anything new.',
     },
@@ -492,12 +492,12 @@ export const PAIR_CELLS = {
   '金_木': {
     mechanism: {
       classic: '剛勝柔，故金勝木',
-      base: 'The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it: timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.',
+      base: 'The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it. Timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.',
       catalyst_turn: 'With too little Wood, you are a sharp blade with no timber to work on, and you turn your force on whatever is nearest. Start one thing to finish with your own hands.',
       friction_turn: 'With too much Wood, you go blunt before the timber is through. You begin every log and split none of them. Sleep before you start the next one.',
     },
     mechanism_yin: {
-      base: 'The hard prevails over the soft, the classics say, and so metal governs wood. The engraver\'s point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin: rough stock becomes inlay, bramble becomes orchard, under a point that knows what to spare.',
+      base: 'The hard prevails over the soft, the classics say, and so metal governs wood. The engraver\'s point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin. Rough stock becomes inlay and bramble becomes orchard, under a point that knows what to spare.',
       catalyst_turn: 'With Wood running thin, your skill sits idle because you have no piece worth working on. Your chart asks you to claim material. Pick one living ambition and start cutting.',
       friction_turn: 'When Wood runs heavy for you, you keep cutting without a break and fill trays with half-set pieces. A fine tool dulls on quantity. Cut fewer pieces, and finish them.',
     },
@@ -529,12 +529,12 @@ export const PAIR_CELLS = {
   '金_火': {
     mechanism: {
       classic: '精勝堅，故火勝金',
-      base: 'Fire tames metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.',
+      base: 'Fire overcomes metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.',
       catalyst_turn: 'With too little Fire, you are steel that has not been through the forge. Your strength answers to no one, so it stays unshaped. Take on one deadline you did not set.',
       friction_turn: 'With too much Fire, you face more heat than you are built for, and you soften with every demand until you stop holding your line. Sleep on the next demand before you answer it.',
     },
     mechanism_yin: {
-      base: 'The refined prevails over the stubborn: fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.',
+      base: 'The refined prevails over the stubborn, and fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.',
       catalyst_turn: 'Without enough Fire, no one tests you, so you keep your first cut and call it character. Your chart asks for heat. Take the demanding role, the audit or the public test.',
       friction_turn: 'With Fire running heavy, you stay on the wheel under constant pressure with no time on the bench, and the polishing wears you thin. Step off the wheel long enough to keep a facet.',
     },
@@ -571,7 +571,7 @@ export const PAIR_CELLS = {
       friction_turn: 'With too much Earth, you sit on your ideas long after they are ready, like ore left in the ground. Make one thing and let it leave the house.',
     },
     mechanism_yin: {
-      base: 'Metal is born of earth, the old texts say: it lies in the mountain, gathered in stone, grown by slow pressure and the moisture of deep ground. Nothing hurries it. The mountain holds the ore for ages before any stone is cut from it, and every jewel remembers the patience of the rock that made it.',
+      base: 'Metal is born of earth, the old texts say. It lies in the mountain, gathered in stone, grown by slow pressure and the moisture of deep ground. Nothing hurries it. The mountain holds the ore for ages before any stone is cut from it, and every jewel remembers the patience of the rock that made it.',
       catalyst_turn: 'When Earth is thin, your mine goes unfed, and you spend your brilliance faster than it forms. Your chart asks you to feed the ground. Rest and study are the polishing, not stalling.',
       friction_turn: 'With Earth this heavy, you prepare so much that the jewel stays in its box. Your comfort starts to bury what it helped you form. Take it out and wear it somewhere real.',
     },
@@ -603,12 +603,12 @@ export const PAIR_CELLS = {
   '金_金': {
     mechanism: {
       classic: '同聲相應，同氣相求',
-      base: 'Metal answers metal, the old texts say: strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.',
+      base: 'Metal answers metal, the old texts say. Strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.',
       catalyst_turn: 'With too little Metal, you have no weight behind your edge, and every cut costs you more than it gains. Your resolve thins out halfway through. Sleep before you decide anything.',
       friction_turn: 'With too much Metal, you grind on yourself for lack of real work, and you turn every argument into a test of who holds the harder line. Hand the edge one real job this week.',
     },
     mechanism_yin: {
-      base: 'Like answers like, the classics say: the same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.',
+      base: 'Like answers like, the classics say. The same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.',
       catalyst_turn: 'When your Metal is low, you waver, borrow your opinions and bend your standards for whoever held you last. Your chart asks you to feed the self. Practice your craft alone until it shines.',
       friction_turn: 'When Metal runs too strong in you, you shut yourself in with so much certainty that no other view gets past it. Honor the standard, and let one trusted voice through.',
     },
@@ -637,7 +637,7 @@ export const PAIR_CELLS = {
   '金_水': {
     mechanism: {
       classic: '少陰之氣，銷金為水',
-      base: 'Metal feeds water, as the old texts have it: dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.',
+      base: 'Metal feeds water, as the old texts have it. Dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.',
       catalyst_turn: 'With too little Water, you judge a great deal and say very little of it. Your sharpest work stays in your own hands. Say one unfinished thing out loud this week.',
       friction_turn: 'With too much Water, you speak each thought the moment it forms, and it washes your edge away until no firm view is left. Listen to the whole answer before you add yours.',
     },
@@ -700,7 +700,7 @@ export const PAIR_CELLS = {
   '水_火': {
     mechanism: {
       classic: '眾勝寡，故水勝火',
-      base: 'Water puts out fire, the old texts say, the way the many overcome the few: rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.',
+      base: 'Water puts out fire, the old texts say, the way the many overcome the few. Rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.',
       catalyst_turn: 'With too little Fire, you are deep water with no flame under it to make it move, and you leave the chance unclaimed. Pick one opening this month and see it through.',
       friction_turn: 'There is more Fire than your water can put out. You go up in steam, and each venture you start spends some of your depth. Keep half of what every chase brings home.',
     },
@@ -801,7 +801,7 @@ export const PAIR_CELLS = {
   '水_水': {
     mechanism: {
       classic: '潤萬物者莫潤乎水',
-      base: 'Water meets water and nothing new is added, only more of the same. Nothing moistens all things like it, the old texts say. Two currents that join learn no new direction: they just run deeper. Depth is the gift and the danger of this pair, since a spring and a flood share one nature and differ in how much there is. The same element alone is its own supply and its own limit.',
+      base: 'Water meets water and nothing new is added, only more of the same. Nothing moistens all things like it, the old texts say. Two currents that join learn no new direction. They just run deeper. Depth is the gift and the danger of this pair, since a spring and a flood share one nature and differ in how much there is. The same element alone is its own supply and its own limit.',
       catalyst_turn: 'When your own Water runs low, you are like a spring that has thinned out. Each effort takes from a supply that isn\'t being refilled. Rest first, then decide.',
       friction_turn: 'With too much Water, you rise like a tide with no shore to meet. Your depth turns heavy and the same thoughts go round without landing. Pick one task and pour it all there.',
     },
@@ -816,7 +816,7 @@ export const PAIR_CELLS = {
       definition_friction: 'Your Body is the strength the whole of you stands on. Water makes it deep, and much stays unseen. Running over, the depth floods inward. Your force and your wants build up inside, and you carry more than anyone near you ever sees.',
       definition_balanced: 'Your Body is the strength the whole of you stands on. Water makes it flow, and your stamina comes and goes in long stretches. In balance, the tide goes out and comes back in. You spend and refill in turn, and you never run dry.',
       advise_catalyst: 'Every push you make draws on a reserve that was small to begin with. Rest a full day after any big push. Ask a friend for the whole answer rather than guessing it. Hand half of one shared task to a peer.',
-      advise_friction: 'Seek Earth, the Order energy. Earth is the bank: it gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task.',
+      advise_friction: 'Seek Earth, the Order energy. Earth is the bank that gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task.',
       advise_balanced: 'Your stamina holds while every long push is met by an equally long refill. Rest a full day after any big push. Ask a friend for the whole answer rather than guessing it.',
     },
     cta_verdict: 'Your stamina rises and falls in long swings, and you spend the low stretches on your own more often than in company.',

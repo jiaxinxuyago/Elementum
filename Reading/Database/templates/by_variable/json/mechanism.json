@@ -31,7 +31,7 @@
         "canonical_name": "Wood core × Earth — the Drive",
         "value": {
           "classic": "專勝散，故木勝土",
-          "base": "Wood tames earth, the old texts say, because the gathered thing wins over the scattered one: a single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
+          "base": "Wood overcomes earth, the old texts say, because the gathered thing wins over the scattered one. A single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
           "catalyst_turn": "With too little Earth, your roots have no ground to grip. You keep growing and reaching, and little of it stays yours. Pick one thing worth owning and get it.",
           "friction_turn": "With too much Earth, you hold more than one person is built to carry, and you bend close to breaking while still saying yes. Rest before you take on more ground."
         }
@@ -42,7 +42,7 @@
         "canonical_name": "Wood core × Metal — the Duty",
         "value": {
           "classic": "剛勝柔，故金勝木",
-          "base": "The hard overcomes the soft, the old texts say, and so metal has its way with wood. Left alone a tree grows every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and all the tree becomes passes through it.",
+          "base": "The hard overcomes the soft, the old texts say, and so metal wins over wood. Left alone a tree grows in every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and everything the tree becomes passes through it.",
           "catalyst_turn": "With too little Metal, you grow every way at once and no one prunes you into shape. You gain height without finishing. Take on one rule you did not write and keep it.",
           "friction_turn": "With too much Metal, you get cut back as fast as you grow, so little of yours stands long enough to bear fruit. Let one thing grow a season before anyone judges it."
         }
@@ -64,7 +64,7 @@
         "canonical_name": "Fire core × Wood — the Root",
         "value": {
           "classic": "木性溫暖，火伏其中",
-          "base": "Wood is what a fire is made of before it is a fire. The warmth sits in the grain of a dry branch for years, waiting on one spark, and once the branch takes the flame has its shape and its hours. Fed on green wood a fire smokes and sulks, and fed on seasoned wood it burns steady into the night and leaves embers hot enough to start the morning.",
+          "base": "Wood is what a fire is made of before it is a fire. The warmth sits in the grain of a dry branch for years, waiting on one spark, and once the branch takes, the flame has its shape and its hours. Fed on green wood a fire smokes and sulks, and fed on seasoned wood it burns steady into the night and leaves embers hot enough to start the morning.",
           "catalyst_turn": "With too little Wood, you have no slow fuel to feed on, so you start bright and drop to embers before the work is done. Keep one slow book going beside the fast ones.",
           "friction_turn": "With too much Wood, you stack the logs higher than your flame climbs, and with so much to take in you light none of it. Finish one small thing before you read another word."
         }
@@ -97,7 +97,7 @@
         "canonical_name": "Fire core × Metal — the Drive",
         "value": {
           "classic": "精勝堅，故火勝金",
-          "base": "Fire works metal, the old texts say: the forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore, it loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.",
+          "base": "Fire works metal, the old texts say. The forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore. It loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.",
           "catalyst_turn": "With too little Metal, your Fire has no solid material to work on. You put out a lot of energy and have little to point to. Pick one solid thing and finish it this month.",
           "friction_turn": "With too much Metal, you have more work on hand than your Fire is able to soften, and you go dim under the load. Set most of it aside and feed the fire first."
         }
@@ -108,7 +108,7 @@
         "canonical_name": "Fire core × Water — the Duty",
         "value": {
           "classic": "眾勝寡，故水勝火",
-          "base": "Water ends fire, the old texts say: the many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.",
+          "base": "Water ends fire, the old texts say. The many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.",
           "catalyst_turn": "With too little Water, you meet no limit that stops you. Every plan of yours catches, and your energy runs wherever it likes. Take on one deadline someone else sets.",
           "friction_turn": "With too much Water, you are a small flame under steady rain. Every rule weighs more than it should, and you shrink to stay lit. Keep one evening a week free of deadlines."
         }
@@ -163,7 +163,7 @@
         "canonical_name": "Earth core × Water — the Drive",
         "value": {
           "classic": "實勝虛，故土勝水",
-          "base": "Earth tames water, the old texts say. The solid wins over the empty, and the bank decides where the river goes. Water on its own spreads thin and finds every low place. Held by ground, it gathers into a channel deep enough to carry boats and turn a mill. The river keeps all its force against the bank and comes away with a direction, while the ground gains a field that drinks.",
+          "base": "Earth overcomes water, the old texts say. The solid wins over the empty, and the bank decides where the river goes. Water on its own spreads thin and finds every low place. Held by ground, it gathers into a channel deep enough to carry boats and turn a mill. The river keeps all its force against the bank and comes away with a direction, while the ground gains a field that drinks.",
           "catalyst_turn": "You carry little Water. You are set up like banks with no river between them, so your plans stay on paper and go unused. Start one thing this month and let it run.",
           "friction_turn": "More Water moves in you than your ground holds. Like a river wider than its banks, you chase too much and your footing wears away. Keep one weekend free of anything new."
         }
@@ -174,7 +174,7 @@
         "canonical_name": "Metal core × Wood — the Drive",
         "value": {
           "classic": "剛勝柔，故金勝木",
-          "base": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it: timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
+          "base": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it. Timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
           "catalyst_turn": "With too little Wood, you are a sharp blade with no timber to work on, and you turn your force on whatever is nearest. Start one thing to finish with your own hands.",
           "friction_turn": "With too much Wood, you go blunt before the timber is through. You begin every log and split none of them. Sleep before you start the next one."
         }
@@ -185,7 +185,7 @@
         "canonical_name": "Metal core × Fire — the Duty",
         "value": {
           "classic": "精勝堅，故火勝金",
-          "base": "Fire tames metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
+          "base": "Fire overcomes metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
           "catalyst_turn": "With too little Fire, you are steel that has not been through the forge. Your strength answers to no one, so it stays unshaped. Take on one deadline you did not set.",
           "friction_turn": "With too much Fire, you face more heat than you are built for, and you soften with every demand until you stop holding your line. Sleep on the next demand before you answer it."
         }
@@ -207,7 +207,7 @@
         "canonical_name": "Metal core × Metal — the Core",
         "value": {
           "classic": "同聲相應，同氣相求",
-          "base": "Metal answers metal, the old texts say: strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
+          "base": "Metal answers metal, the old texts say. Strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
           "catalyst_turn": "With too little Metal, you have no weight behind your edge, and every cut costs you more than it gains. Your resolve thins out halfway through. Sleep before you decide anything.",
           "friction_turn": "With too much Metal, you grind on yourself for lack of real work, and you turn every argument into a test of who holds the harder line. Hand the edge one real job this week."
         }
@@ -218,7 +218,7 @@
         "canonical_name": "Metal core × Water — the Voice",
         "value": {
           "classic": "少陰之氣，銷金為水",
-          "base": "Metal feeds water, as the old texts have it: dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.",
+          "base": "Metal feeds water, as the old texts have it. Dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.",
           "catalyst_turn": "With too little Water, you judge a great deal and say very little of it. Your sharpest work stays in your own hands. Say one unfinished thing out loud this week.",
           "friction_turn": "With too much Water, you speak each thought the moment it forms, and it washes your edge away until no firm view is left. Listen to the whole answer before you add yours."
         }
@@ -240,7 +240,7 @@
         "canonical_name": "Water core × Fire — the Drive",
         "value": {
           "classic": "眾勝寡，故水勝火",
-          "base": "Water puts out fire, the old texts say, the way the many overcome the few: rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.",
+          "base": "Water puts out fire, the old texts say, the way the many overcome the few. Rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.",
           "catalyst_turn": "With too little Fire, you are deep water with no flame under it to make it move, and you leave the chance unclaimed. Pick one opening this month and see it through.",
           "friction_turn": "There is more Fire than your water can put out. You go up in steam, and each venture you start spends some of your depth. Keep half of what every chase brings home."
         }
@@ -273,7 +273,7 @@
         "canonical_name": "Water core × Water — the Core",
         "value": {
           "classic": "潤萬物者莫潤乎水",
-          "base": "Water meets water and nothing new is added, only more of the same. Nothing moistens all things like it, the old texts say. Two currents that join learn no new direction: they just run deeper. Depth is the gift and the danger of this pair, since a spring and a flood share one nature and differ in how much there is. The same element alone is its own supply and its own limit.",
+          "base": "Water meets water and nothing new is added, only more of the same. Nothing moistens all things like it, the old texts say. Two currents that join learn no new direction. They just run deeper. Depth is the gift and the danger of this pair, since a spring and a flood share one nature and differ in how much there is. The same element alone is its own supply and its own limit.",
           "catalyst_turn": "When your own Water runs low, you are like a spring that has thinned out. Each effort takes from a supply that isn't being refilled. Rest first, then decide.",
           "friction_turn": "With too much Water, you rise like a tide with no shore to meet. Your depth turns heavy and the same thoughts go round without landing. Pick one task and pour it all there."
         }

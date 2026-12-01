@@ -66,12 +66,12 @@
       }
     },
     "mechanism_yin": {
-      "base": "Wood is warm by nature, the classics say, and fire sleeps inside it: strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.",
+      "base": "Wood is warm by nature, the classics say, and fire sleeps inside it. Strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.",
       "friction_turn": "When Fire runs heavy, you burn faster than you grow, lighting each new shoot the moment it appears. You end up using yourself as fuel. Bank the fire and let some growth stand."
     },
     "head": "Fire is fed by {the archetype}",
     "head_yin": "Fire catches from {the archetype}",
-    "story": "The Oak drops its dry branches each autumn, and they become the logs that keep a hearth burning all winter.",
+    "story": "The Oak drops its dry branches each autumn, and they become the firewood that keeps a hearth burning all winter.",
     "story_yin": "The Vine dries on the trellis in late autumn, and its brittle stems are the kindling that starts the evening stove.",
     "__ore": {
       "retired_2026-09-21_overlaps": {
@@ -102,6 +102,10 @@
       "carry.thin.remedy": "Keep it small. One thing out for every two in.",
       "carry_yin.friction.clause": "The burning outruns the growing: everything lit the moment it grows, no tendril left on the wall.",
       "mechanism_yin.friction_turn": "Run heavy, the burning outruns the growing: everything lit the moment it grows, no tendril left on the wall. The flame eats its own hedge. Bank the fire and let some growth stand."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "story": "The Oak drops its dry branches each autumn, and they become the logs that keep a hearth burning all winter.",
+      "mechanism_yin.base": "Wood is warm by nature, the classics say, and fire sleeps inside it: strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along."
     }
   },
   "$provenance": [
@@ -414,6 +418,18 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "12 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "story",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T24",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T29",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

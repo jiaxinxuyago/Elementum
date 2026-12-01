@@ -9,7 +9,7 @@
 | Archetype | Key | Value |
 |---|---|---|
 | **Wood core × Wood — the Core** | 木_木 | The Oak grows in a stand of other trees, and their trunks break the wind before it reaches the crown. |
-| **Wood core × Fire — the Voice** | 木_火 | The Oak drops its dry branches each autumn, and they become the logs that keep a hearth burning all winter. |
+| **Wood core × Fire — the Voice** | 木_火 | The Oak drops its dry branches each autumn, and they become the firewood that keeps a hearth burning all winter. |
 | **Wood core × Earth — the Drive** | 木_土 | The Oak drives its roots down through the slope, and the loose soil knits together around them and stays put. |
 | **Wood core × Metal — the Duty** | 木_金 | The Oak meets the pruning saw in winter, and each dead limb it loses sends next year's growth straight up. |
 | **Wood core × Water — the Root** | 木_水 | The Oak stands beside a slow river, and its deep roots draw the water up into every new leaf. |

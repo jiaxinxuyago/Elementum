@@ -16,7 +16,7 @@
 
 | Variable | Value |
 |---|---|
-| `yourNature_desc` | You have the jeweler's eye without having to live under it. Your Metal sits about level with a day's needs, so your best care goes to the work that matters and the rest is allowed to be fine. Thanks to that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and you live with the small flaw you saw and chose to leave. |
+| `yourNature_desc` | You have the jeweller's eye without having to live under it. Your Metal sits about level with a day's needs, so your best care goes to the work that matters and the rest is allowed to be fine. Thanks to that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and you live with the small flaw you saw and chose to leave. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 
@@ -28,3 +28,4 @@
 | `retired_2026-10-17_band_card.self_card.face` | Polish with a finish line |
 | `retired_2026-10-17_band_card.self_card.presence` | The standard shows up for what deserves it and lets the rest be ordinary. Done exists again, and the shine survives it. |
 | `yourNature_desc_retired_2026-11-29_cc3` | You hold the jeweler's eye without living under it. Quality gets your full attention where quality matters, and the merely fine gets to stay fine. Done exists again in your workshop, and what leaves it on time still shines years past anyone's expecting. That balance took you longer to cut than any stone. It shows. |
+| `yourNature_desc_retired_2026-12-01_beta1_audit` | You have the jeweler's eye without having to live under it. Your Metal sits about level with a day's needs, so your best care goes to the work that matters and the rest is allowed to be fine. Thanks to that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and you live with the small flaw you saw and chose to leave. |

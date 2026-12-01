@@ -49,7 +49,7 @@
         "id": "火_土",
         "key": "火_土",
         "canonical_name": "Fire core × Earth — the Voice",
-        "value": "You show what you feel by making something solid rather than saying it, and what you build tends to outlast the moment."
+        "value": "You show what you feel by making something solid rather than saying it, and what you build outlasts the moment."
       },
       {
         "id": "火_金",
@@ -73,13 +73,13 @@
         "id": "土_火",
         "key": "土_火",
         "canonical_name": "Earth core × Fire — the Root",
-        "value": "You take a thing in once you see why it matters to you, so you tend to ask what it is for more than how it works."
+        "value": "You take a thing in once you see why it matters to you, so you ask what it is for more than how it works."
       },
       {
         "id": "土_土",
         "key": "土_土",
         "canonical_name": "Earth core × Earth — the Core",
-        "value": "You would rather go the distance than win a sprint, and you tend to do your best in the second half of anything long."
+        "value": "You would rather go the distance than win a sprint, and you do your best in the second half of anything long."
       },
       {
         "id": "土_金",

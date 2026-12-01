@@ -62,7 +62,7 @@
       }
     },
     "mechanism_yin": {
-      "base": "Things gather by kind, the Book of Changes says, and so wood stands with wood: one hedge sharing one root system, every vine raising the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade.",
+      "base": "Things gather by kind, the Book of Changes says, and so wood stands with wood. One hedge shares one root system, and every vine raises the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade.",
       "catalyst_turn": "When your Wood is thin, you doubt yourself. You borrow your direction and wait for permission to grow. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
       "friction_turn": "With Wood this strong, you cover the wall like a vine so dense that no other light gets in. You grow only to keep growing. Thin the tendrils and let the wall breathe."
     },
@@ -89,6 +89,9 @@
       "carry_yin.friction.clause": "The vine covers the wall: growth so dense no other light gets in, growth for growth’s own sake.",
       "mechanism_yin.catalyst_turn": "Run thin, the vine doubts itself: direction borrowed, growth waiting for permission. Your chart asks you to feed the self. Start something and let it grow visibly yours.",
       "mechanism_yin.friction_turn": "Run heavy, the vine covers the wall: growth so dense no other light gets in, growth for growth's own sake. Thin the tendrils and let the wall breathe."
+    },
+    "retired_2026-12-01_beta1_audit": {
+      "mechanism_yin.base": "Things gather by kind, the Book of Changes says, and so wood stands with wood: one hedge sharing one root system, every vine raising the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade."
     }
   },
   "$provenance": [
@@ -361,6 +364,12 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: HS1 A (the humanized-language pass; H1 A, H2 A)",
       "replaced": "8 line(s), see __ore.retired_2026-11-29_humanized"
+    },
+    {
+      "field": "mechanism_yin.base",
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK DM-T27",
+      "replaced": "1 line(s), see __ore.retired_2026-12-01_beta1_audit"
     }
   ],
   "field_status": {

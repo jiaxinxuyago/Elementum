@@ -15,12 +15,12 @@
 | **Wood core × Water — the Root** | 木_水 | You understand things by soaking in them rather than studying them, and your best decisions come after a night's sleep instead of a second search. |
 | **Fire core × Wood — the Root** | 火_木 | You learn by growing an idea rather than collecting it, so you understand late and keep it for good. |
 | **Fire core × Fire — the Core** | 火_火 | You are your own engine and your own company, so you do your best work beside an equal rather than under anyone's wing. |
-| **Fire core × Earth — the Voice** | 火_土 | You show what you feel by making something solid rather than saying it, and what you build tends to outlast the moment. |
+| **Fire core × Earth — the Voice** | 火_土 | You show what you feel by making something solid rather than saying it, and what you build outlasts the moment. |
 | **Fire core × Metal — the Drive** | 火_金 | Your drive goes wherever there is something hard to shape, and you finish more by picking one thing to provide for than by chasing every opening you spot. |
 | **Fire core × Water — the Duty** | 火_水 | You take a rule in quietly and keep it for years, and you would rather answer to a standard you chose than to a voice raised at you. |
 | **Earth core × Wood — the Duty** | 土_木 | You make the rules you live by part of yourself, so over the years you value your standing as much as your work. |
-| **Earth core × Fire — the Root** | 土_火 | You take a thing in once you see why it matters to you, so you tend to ask what it is for more than how it works. |
-| **Earth core × Earth — the Core** | 土_土 | You would rather go the distance than win a sprint, and you tend to do your best in the second half of anything long. |
+| **Earth core × Fire — the Root** | 土_火 | You take a thing in once you see why it matters to you, so you ask what it is for more than how it works. |
+| **Earth core × Earth — the Core** | 土_土 | You would rather go the distance than win a sprint, and you do your best in the second half of anything long. |
 | **Earth core × Metal — the Voice** | 土_金 | You put a thing out finished rather than early, and what you say gets kept longer than you expect. |
 | **Earth core × Water — the Drive** | 土_水 | You get what you want by going around rather than through, and most of what you keep came to you while you were moving. |
 | **Metal core × Wood — the Drive** | 金_木 | You want something to build more than something to be given, so you stay with what you made long after a gift would have bored you. |
