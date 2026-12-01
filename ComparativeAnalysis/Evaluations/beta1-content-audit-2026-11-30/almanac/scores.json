@@ -6,8 +6,23 @@
   "date": "2026-11-14",
   "mean_B": 3.38,
   "pages": 119,
+  "mean_B_by_surface": {
+   "Day": 3.36,
+   "Month": 3.6,
+   "Year": 3.0
+  },
+  "mean_all_criteria_118_scored_pages": {
+   "A1": 4.56,
+   "A2": 4.64,
+   "A3": 4.01,
+   "A4": 4.5,
+   "A5": 3.66,
+   "B": 3.39,
+   "C": 3.77,
+   "D": 3.84
+  },
   "source": "section-audit-2026-10-21/almanac/reaudit/scores.json",
-  "note": "The page sample differs: 156 pages now (the action line, the screen text, four added readers) against 119 then."
+  "note": "Not like for like: 156 pages now (the action line, the hub tiles and screen text, four added readers) against 119 then, and this brief adds the third content pillar as an accuracy check."
  },
  "pages_scored": 155,
  "section_mean": {

@@ -27,7 +27,7 @@ for r in rows_all:
     if 'no birth hour' in t: by['no birth hour'].append(r)
 sec = mean_of(rows_all)
 json.dump({'section': 'Your Almanac', 'audited': '2026-11-30', 'status': 'scored by the sealed auditors' if rows_all else 'NOT SCORED: the sealed auditors have not run (the lead session had no tool to spawn them; see DISPATCH.md). No score below is an audit score.',
-           'last_score': {'date': '2026-11-14', 'mean_B': 3.38, 'pages': 119, 'source': 'section-audit-2026-10-21/almanac/reaudit/scores.json', 'note': 'The page sample differs: 156 pages now (the action line, the screen text, four added readers) against 119 then.'},
+           'last_score': {'date': '2026-11-14', 'mean_B': 3.38, 'pages': 119, 'mean_B_by_surface': {'Day': 3.36, 'Month': 3.6, 'Year': 3.0}, 'mean_all_criteria_118_scored_pages': {'A1': 4.56, 'A2': 4.64, 'A3': 4.01, 'A4': 4.5, 'A5': 3.66, 'B': 3.39, 'C': 3.77, 'D': 3.84}, 'source': 'section-audit-2026-10-21/almanac/reaudit/scores.json', 'note': 'Not like for like: 156 pages now (the action line, the hub tiles and screen text, four added readers) against 119 then, and this brief adds the third content pillar as an accuracy check.'},
            'pages_scored': len(rows_all), 'section_mean': sec, 'section_mean_B': sec.get('B'), 'pages_below_4_on_B': sorted(r['page'] for r in rows_all if r['B'] < 4),
            'groups': {g: {'pages': v['pages'], 'mean': mean_of(v['rows']), 'findings': v['findings']} for g, v in out.items()},
            'by': {k: {'pages': len(v), 'mean': mean_of(v)} for k, v in sorted(by.items())}, 'per_page': sorted(rows_all, key=lambda r: r['page'])},
