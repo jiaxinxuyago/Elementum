@@ -1446,7 +1446,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                                           {p.shadowLine && (
                                             <p className="elpos-domread"><b className="el-funclab">The shadow.</b> {p.shadowLine}</p>
                                           )}
-                                          {p.healthLine && (
+                                          {/* a seat that rules Health already reads its Health paragraph above (owner DOM-4 A, 2026-12-01) */}
+                                          {p.healthLine && !p.domainReadings?.Health && (
                                             <p className="elpos-domread"><b className="el-funclab">The body.</b> {p.healthLine}</p>
                                           )}
                                         </>

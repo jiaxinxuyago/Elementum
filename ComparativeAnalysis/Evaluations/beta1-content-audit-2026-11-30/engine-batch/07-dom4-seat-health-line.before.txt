@@ -1,0 +1,19 @@
+seat card condition in JourneyStage.jsx: p.healthLine
+seats in the corpus: 70 · with a health line: 70 · ruling Health (a Health paragraph on the card): 13 · domains list and paragraph agree: true
+
+golden chart 1995-04-29 18h · 乙亥 庚辰 庚寅 乙酉
+  The Steward at the Year Gate (zhengcai_year_stem) · rules Wealth, Family
+      The body. You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Honest routines keep your energy even.
+  The Artisan inside the Year Gate (shishen_year_branch) · rules Family, Health
+      Health. You have a friendly constitution, and you digest food and life well. Your risks come from indulgence more than from fragility, a habit of saying yes to one more treat or one more late night. You stay at your best when your pleasures keep a rhythm, a full weekend followed by a few lighter days.
+      The body. You stay well on comfort honestly taken and real rest. A full night’s sleep puts you right faster than anything else does.
+  The Twin at the Month Gate (bijian_month_stem) · rules Career, Social
+      The body. Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining.
+  The Alchemist inside the Month Gate (pianyin_month_branch) · rules Mind, Growth, Career
+      The body. When you are deep in a stretch of thinking, your appetite and sleep thin as your mind runs long. You get both back once you step outside between projects.
+  The Horizon inside the Day Gate (piancai_day_branch) · rules Love, Social, Wealth
+      The body. You come alive on novelty, and a stale stretch dulls your mood first and then your body. You feel lightest in the weeks you keep moving and travelling.
+  The Steward at the Hour Gate (zhengcai_hour_stem) · rules Wealth, Family
+      The body. In later years your energy follows small daily habits. You look after your body early instead of fixing it late, with the patience you give your accounts.
+  The Rival inside the Hour Gate (jiecai_hour_branch) · rules Family, Wealth
+      The body. You keep real strength in later life, and real tension too, standing guard long after the watch has ended. You sleep best once you let that guard drop.

@@ -8,6 +8,7 @@
 // ===================================================================
 import { calculateBaziChart } from '../src/engine/calculator.js';
 import { buildEnergyChart } from '../src/engine/buildEnergyChart.js';
+import fs from 'node:fs';
 import { buildJourneyModel, buildMergedModel } from '../src/components/journey/journeyData.js';
 import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
@@ -115,6 +116,13 @@ const reader = (birth, hu = false) => {
   const { chart, m } = reader({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }); const g = buildMergedModel(m, chart);
   eq('DM-9 golden', 'cover heads', ['Wood', 'Fire', 'Earth', 'Metal', 'Water'].map((El) => String(g.rows[El.toLowerCase()].head || '').startsWith(`${El} `)).join(' '), 'true true true true true');
   eq('DM-9 golden', 'journey row has no head', String(m.byEl.fire.head), 'undefined'); // if this ever fails, the cover can read the journey row again
+}
+{ // DOM-4 A: the seat card hides "The body." line on a seat that rules Health (13 of the 70 seats). The rule is one condition in
+  // the card, so this reads the source: wherever a card prints "The body.", the Health-paragraph guard stands just before it.
+  const dir = new URL('../src/components/journey/', import.meta.url); let cards = 0; let guarded = 0;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.jsx'))) { const t = fs.readFileSync(new URL(f, dir), 'utf8');
+    for (let i = t.indexOf('The body.'); i >= 0; i = t.indexOf('The body.', i + 1)) { cards++; if (/healthLine && !p\.domainReadings\?\.Health/.test(t.slice(Math.max(0, i - 400), i))) guarded++; } }
+  eq('DOM-4', 'seat cards with the health line guarded', `${guarded} of ${cards}`, '1 of 1');
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');
