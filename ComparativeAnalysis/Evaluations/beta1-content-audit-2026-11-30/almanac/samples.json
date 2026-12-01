@@ -1,0 +1,268 @@
+[
+ {
+  "code": "P-2",
+  "rule": "No Almanac line says what will happen to the reader on a named day or in a named month or year, and no third person acts in it. A line names the pull the reader meets, says what the reader does with it and what that costs, and stops before the event.",
+  "size": 108,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.clash.day",
+    "where": "Day page, Where it lands, on a day that shakes the home gate",
+    "old": "A plan at home changes at short notice, with a partner or whoever you live with. You give up the evening you had set aside.",
+    "new": "Today pulls against what you had settled at home, a routine or a plan for the evening. You rework it as you go, at the cost of some ease you had counted on."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.bind.month",
+    "where": "Month page, Where it lands, in a month that ties in at the work gate",
+    "old": "You tie your work closer to a colleague or a client this month through an agreement. Its terms take your care week by week.",
+    "new": "This month draws you into closer terms in your work, on a task or a plan you share. You give your word more readily, and keeping it takes attention week by week."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · head.land.bind.month",
+    "where": "Hub tile and page headline, the second half after \", and\", for the same month",
+    "old": "a work alliance takes shape",
+    "new": "work ties you into shared plans"
+   },
+   {
+    "key": "PUSH · clash.day",
+    "where": "Lock-screen reminder in the morning, body text",
+    "old": "Plans at home change suddenly today. Read your day.",
+    "new": "Today pulls against your plans at home. Read your day."
+   },
+   {
+    "key": "ENERGY mind · day.need.b",
+    "where": "Day page, Today carries, a Mind day the chart wants",
+    "old": "{el} brings Mind, the energy that nourishes you and one your chart wants. Today you find someone who backs you unprompted, and your thinking stands on firmer ground.",
+    "new": "{el} brings Mind, a backing your chart wants. You listen more readily today, and let a sound idea settle before you act on it."
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. Size is the Almanac-owned count (24 day landings, 20 month landings, 24 landing halves, 9 bond reminders, 4 star lines and 2 star halves, the turned-day line, 24 energy lines); the ruling page counts about 148 with the Life Chapters and Domains lines on the Year page, which their sections sample. land.month.bind.month is one of the 19 lines the owner approved word for word on 2026-11-29; P-2 rebuilds every month landing, so it is shown here on purpose. Conservative reading taken: a landing may still name the area of life the pull falls on (home, work) and a thing the reader holds there (a plan, a routine), but never a change that happens to it or a person who does something."
+ },
+ {
+  "code": "ALM-1",
+  "rule": "Each landing half of the headline has a day form, a month form and a year form, scaled the way the landings are, so the three hub tiles never show the same words.",
+  "size": 48,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · head.land.harm.day",
+    "where": "Hub tile \"Today\" and the Day page headline, second half, when the day wears on the home gate",
+    "old": "a small word at home stings",
+    "new": "a small thing at home grates"
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · head.land.month.harm.day (new, key proposed)",
+    "where": "Hub tile \"This month\" and the Month page headline, second half, same bond and gate (new unit, month form)",
+    "old": "a small word at home stings",
+    "new": "little frictions at home add up"
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · head.land.year.harm.day (new, key proposed)",
+    "where": "Hub tile \"This year\" and the Year page headline, second half, same bond and gate (new unit, year form)",
+    "old": "a small word at home stings",
+    "new": "patience at home wears thin"
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. Size is the 48 new month and year forms; the 24 day forms are rebuilt under P-2 in the same pass, so the day form here is also new. For the month and year forms \"old\" is the day half those tiles show today. The halves are written as a pull with a noun subject and do not open on \"you\", because the headline joins its halves with \", and\" and the section bans the \", and you\" joint (AM4). The two new keys are a proposal; the resolver change in ALM-1 decides the real ones."
+ },
+ {
+  "code": "ALM-4",
+  "rule": "An Hour Gate line leads on the reader's plans for later and names a younger person only as a second option in a landing, never in a headline half, echo, pair or reminder. A Year Gate line says \"your family\" in the present, with no visit, no call, no \"older\" and no \"back\".",
+  "size": 40,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.clash.hour",
+    "where": "Month page, Where it lands, in a month that shakes the Hour Gate",
+    "old": "Long projects come apart and take new shapes this month, while the young people around you change course. Some hopes you counted on fall away, while you keep track of the rest with close attention.",
+    "new": "This month pulls hard against a plan you made for later, or a promise to someone younger. You keep what still stands and redraw the rest, at the cost of close attention."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · head.land.harm.hour",
+    "where": "Hub tile and page headline, second half, when the period wears on the Hour Gate",
+    "old": "someone younger pulls away",
+    "new": "a long plan wears thin"
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.bind.year",
+    "where": "Day page, Where it lands, on a day that draws the reader toward the Year Gate",
+    "old": "You hear from someone in the home you grew up in, by message, a visit or an old family joke. An hour of your day goes to the reply, along with a little of your guard.",
+    "new": "You turn toward your family more easily today, over a shared habit or a matter that concerns you all. You give it an hour you had kept for yourself, along with a little of your guard."
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. About 40 units (14 Hour Gate, 26 Year Gate), 30 of them inside the P-2 rebuild, so these samples also follow P-2. Conservative reading taken on the Year Gate: \"your family\" alone, which holds for a reader of 14 who lives there and a reader of 76; \"the family you come from\" is the fallback where \"your family\" would be confused with the home gate on the same page."
+ },
+ {
+  "code": "ALM-5",
+  "rule": "A Day-page line at the work gate speaks of work the reader carries (a task, a plan, a standing complaint), with no colleague, no meeting, no \"at work today\" and no time of day, so it is true on a day off.",
+  "size": 8,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.bind.month",
+    "where": "Day page, Where it lands, a day that ties in at the work gate (shown on a Sunday in the audit)",
+    "old": "You team up with a colleague on a task today, as work pulls together. By afternoon a stalled job moves again, at a pace you have to match.",
+    "new": "You tie yourself more closely today to a task you carry from your work, even on a day off. You give it more thought than you planned, and some of the hours you had kept free."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.clash.month",
+    "where": "Day page, Where it lands, a day that shakes the work gate (shown on a Saturday in the audit)",
+    "old": "A plan you settled at work comes loose, and someone asks you to defend it. You spend time and patience on the case that you had meant for other tasks.",
+    "new": "A plan you had settled in your work comes under strain today, wherever you are. You go over your case for it again, with time and patience you had meant for other things."
+   },
+   {
+    "key": "PUSH · clash.month",
+    "where": "Lock-screen reminder in the morning, body text",
+    "old": "A settled plan at work comes loose today. Read your day.",
+    "new": "A plan you settled in your work is under strain. Read your day."
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. 6 day landings and 2 reminders, all inside the P-2 rebuild. land.day.clash.month is an owner-approved sample line of 2026-11-29; the rewrite also fixes its misplaced clause (\"the case that you had meant for other tasks\")."
+ },
+ {
+  "code": "ALM-6",
+  "rule": "A line keyed by Action is true of both of Action's characters, the Steward and the Horizon. The gain is what the reader's effort is worth, not a new chance that turns up.",
+  "size": 8,
+  "samples": [
+   {
+    "key": "ENERGY action · day.need.a",
+    "where": "Day page, Today carries, an Action day the chart runs short of",
+    "old": "{el} brings Action, an energy your chart runs short of. You notice a chance to earn or to go further today, and chasing it takes your own push.",
+    "new": "{el} brings Action, an energy your chart runs short of. You see what your effort is worth today and go after it, though the push has to be your own."
+   },
+   {
+    "key": "ENERGY action · month.need",
+    "where": "Month page, The month carries, an Action month the chart runs short of",
+    "old": "{el} brings Action for a whole month, an energy your chart runs short of. At work and in trade you find new openings, and each one needs your own push.",
+    "new": "{el} brings Action for a whole month, an energy your chart runs short of. You weigh what your effort earns each week, and put more of it where the return is real."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · head.energy.action.release",
+    "where": "Hub tile and page headline, first half, when Action weighs on the reader",
+    "old": "{el} piles tasks on you",
+    "new": "{el} spreads your effort thin"
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. 6 Action helping lines and 2 Action headline halves. ENERGY action · day.need.a is an owner-approved sample line of 2026-11-29. The lines also drop \"earn\", \"pay\" as a fact and \"in trade\", so they hold for a reader with no paid work; that is the conservative reading of the open note ALM-m107, which no ruling covers yet."
+ },
+ {
+  "code": "ALM-7",
+  "rule": "A By-year domain line stays one line per character and domain, and names the force and what it costs the reader without saying whether the year is welcome.",
+  "size": 30,
+  "samples": [
+   {
+    "key": "GOD zhengguan · year_domain.Career",
+    "where": "Year page and the Career page's By year tab, a Magistrate year",
+    "old": "Your work gains a title, a rule book or a formal promise this year, leaving you with more trust at the end of it than at the start.",
+    "new": "You hold your work to written terms this year, a role or a rule book or a formal promise, and answer for keeping each one."
+   },
+   {
+    "key": "GOD piancai · year_domain.Wealth",
+    "where": "Year page and the Wealth page's By year tab, a Horizon year",
+    "old": "Through a second job or an unexpected offer, you take in money by side doors this year and spread it across more ventures than usual.",
+    "new": "You look for money by side doors this year, beyond the steady sources, and each venture you try takes attention from the rest."
+   },
+   {
+    "key": "GOD qisha · year_domain.Health",
+    "where": "Year page and the Health page's By year tab, a General year",
+    "old": "Pressure settles into your body this year as tension you carry without noticing, and you feel it first in your sleep.",
+    "new": "You carry this year's pressure in your body as well as your plans, and pay for it first in rest you skip."
+   }
+  ],
+  "note": "These 30 lines are Domains-owned; they are sampled here because the ruling came from the Almanac's Year page. Gate run: Elementum_App/tools/qa-domains-gate.mjs --au --with (kind year_domain), all pass; they also keep the Almanac page laws (no \", and you\", no \"you feel\"). 20 of the 30 are rebuilt under P-2 anyway, so each sample also names no event (no title gained, no job offered) and promises no result. A third By-year sample written to P-1 as well (GOD zhengcai · year_domain.Family) is in the Domains file."
+ },
+ {
+  "code": "ALM-8",
+  "rule": "An even energy line names what the energy is for and the choice it leaves the reader, the one even \"Use it\" rule becomes five with one concrete use per energy, and the quiet landing says the energy stands alone.",
+  "size": 31,
+  "samples": [
+   {
+    "key": "ENERGY body · month.core_even.b",
+    "where": "Month page, The month carries, a Body month on a balanced chart",
+    "old": "{el} brings more Body for a whole month, an amount your chart meets on equal terms. Strength and will stay at their normal setting while you carry your usual loads.",
+    "new": "{el} brings more Body for a whole month, in a measure your chart meets evenly. You have the strength your loads need and no surplus, and decide each week where it goes."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.body.even (new)",
+    "where": "Use it, an even Body period (new unit)",
+    "old": "Use your {fn} at your usual pace.",
+    "new": "Use your Body to do your own part well, and stop there."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.mind.even (new)",
+    "where": "Use it, an even Mind period (new unit)",
+    "old": "Use your {fn} at your usual pace.",
+    "new": "Use your Mind to check one thing you take for granted."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.expression.even (new)",
+    "where": "Use it, an even Expression period (new unit)",
+    "old": "Use your {fn} at your usual pace.",
+    "new": "Use your Expression to give one person a straight answer."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.action.even (new)",
+    "where": "Use it, an even Action period (new unit)",
+    "old": "Use your {fn} at your usual pace.",
+    "new": "Use your Action to take one thing you started a step further."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · rule.order.even (new)",
+    "where": "Use it, an even Order period (new unit)",
+    "old": "Use your {fn} at your usual pace.",
+    "new": "Use your Order to keep one promise just as you made it."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.quiet",
+    "where": "Day, Month and Year page, Where it lands, when no bond leads",
+    "old": "No strong pull lands on your chart this time. You meet the period at the pace its energy sets.",
+    "new": "No other part of your chart pulls hard just now. You have the energy above to yourself, and where it goes is your choice."
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. About 25 even energy lines, 5 action rules in place of 1 and land.quiet. The five rules are owner-adopted text (ALM-AR1), so the owner approves each of the five; for them \"old\" is the single rule.even with {fn} unfilled. land.quiet is an owner-approved sample line and one unit serves the Day, Month and Year pages, so the rewrite names no horizon (\"just now\"); splitting it by horizon so the Day page can say \"today\" is a decision the owner has not made. The energy sample changes the clause after the opener as well (\"an amount your chart meets on equal terms\" to \"in a measure your chart meets evenly\") to stay inside 32 words."
+ },
+ {
+  "code": "OWN-1",
+  "rule": "The month marker says only that a new month starts, because half the month turns keep the same element.",
+  "size": 1,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · mark.month",
+    "where": "Day page, Where it lands, on the first day of a new month in the chart",
+    "old": "A new month in your chart starts today, under a different energy. In the first days you notice which of your habits still fit.",
+    "new": "A new month in your chart starts today. In the first days you notice which of your habits still fit."
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. One unit, so one sample. The fix is the one shown on the rulings page, unchanged."
+ },
+ {
+  "code": "OWN-2",
+  "rule": "The Body action rule loses the banned string \"you can\" and keeps its meaning.",
+  "size": 1,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · rule.body.grow",
+    "where": "Use it, a Body period the chart wants",
+    "old": "Use your Body on the load only you can carry.",
+    "new": "Use your Body on the load that is yours alone to carry."
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. One unit, so one sample. The fix is the one shown on the rulings page, unchanged."
+ },
+ {
+  "code": "OWN-3",
+  "rule": "Two wording slips in owner-approved lines are fixed with the smallest change: \"more\" said once, not three times, and \"again\" moved next to its verb.",
+  "size": 2,
+  "samples": [
+   {
+    "key": "ENERGY expression · month.grow",
+    "where": "Month page, The month carries, an Expression month that helps",
+    "old": "{el} brings Expression this month, more of an outlet that serves your chart. You share more of what you make, and each reply wants more of your time.",
+    "new": "{el} brings Expression this month, an outlet that serves your chart. You show more of what you make, and each reply wants some of your time."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · echo.month",
+    "where": "Day page, Echo, when the day lands on the gate the month is pressing",
+    "old": "Today you meet the pressure the month has put on your work again, now at its sharpest.",
+    "new": "Today you meet again the pressure the month has put on your work, now at its sharpest."
+   }
+  ],
+  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. Two units, so two samples. Both are the fixes filed in almanac/REPORT.md section 6, unchanged. The acting-reader test passes on both: \"you meet\" in the echo and \"You show\" in the energy line."
+ }
+]

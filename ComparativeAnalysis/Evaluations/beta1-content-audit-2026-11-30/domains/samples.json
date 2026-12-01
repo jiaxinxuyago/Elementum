@@ -1,0 +1,210 @@
+[
+ {
+  "code": "P-1",
+  "rule": "A line a reader under 35 sees states no partner and no household as a present or past fact. It speaks of where the reader lives, the people close to them and their family.",
+  "size": 26,
+  "samples": [
+   {
+    "key": "POSITION zhengguan_day_branch · domain_climb.Family.recognition",
+    "where": "Family page, How you are, the Magistrate inside the Day Gate (shown at 23 in the audit)",
+    "old": "You run your household on clear duties and fair rules, and the people in it know what to expect. Because order is how you protect the people you love, you notice a broken promise at home faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict.",
+    "new": "You bring clear duties and fair rules to wherever you live, and the people around you know what to expect from you. Order is how you protect the people you love, which is why a broken promise at home reaches you faster than a kind word. You know your family feels secure with you, and that some of them wish you were less strict."
+   },
+   {
+    "key": "POSITION jiecai_day_branch · domain_climb.Wealth.lived",
+    "where": "Wealth page, the Day Gate seat block \"the pattern so far\", the Rival inside the Day Gate",
+    "old": "Up to now you have treated money at home as a quiet contest over who earns more and who spends faster. You have won most of those contests by giving more than you take, which is why your spending has swung between generous seasons and tight ones.",
+    "new": "Up to now you have treated money with the people closest to you as a quiet contest over who earns more and who gives more. You have tried to win it by giving, which is why your spending has swung between generous seasons and tight ones."
+   },
+   {
+    "key": "GOD zhengcai · year_domain.Family",
+    "where": "Family page By year tab and the Almanac Year page, a Steward year (shown at 25 in the audit)",
+    "old": "You keep the household accounts this year and see to family property, holding the home in careful order.",
+    "new": "You watch the money in your family this year, keeping track of what is owed and what is put by, and take the worry of it on yourself."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/qa-domains-gate.mjs --au --with (recognition, lived and year_domain kinds), all pass. The recognition is also moved off the \"Because\" hinge, as P-4 asks. The By-year line also follows ALM-7 (force and cost, no direction) and P-2 (no event)."
+ },
+ {
+  "code": "P-4",
+  "rule": "No two neighbouring parts of a page share a skeleton. Each \"How you are\" states its cause in a hinge of its own, the seat reading does not repeat that sentence, and at most one of the shadow and the two turn lines on a card opens on When, If or Once.",
+  "size": 291,
+  "samples": [
+   {
+    "key": "POSITION piancai_month_branch · domain_climb.Wealth.recognition",
+    "where": "Wealth page, How you are, the Horizon inside the Month Gate",
+    "old": "You earn in bursts, a run of good months and a quiet stretch after. Because each good season makes you sure of the next, you spend the winnings on a new chance before you have kept any. You are richer in the middle of each good stretch than after it.",
+    "new": "You earn in bursts, a run of good months and a quiet stretch after. You come out of each good season sure enough of the next to spend the winnings on a new chance before you have kept any. You are richer in the middle of a good stretch than at the end of it."
+   },
+   {
+    "key": "POSITION shangguan_month_stem · domain_climb.Social.recognition",
+    "where": "Social page, How you are, the Virtuoso at the Month Gate",
+    "old": "You say the sharp thing in company, the joke that lands too close or the question nobody wanted asked. Because being remembered matters more to you than being liked, you accept that a few people cool on you after a dinner. You are closest to the people who came for that edge and defend it when you are absent.",
+    "new": "You say the sharp thing in company, the joke that lands too close or the question nobody wanted asked. You would rather be remembered than liked, and you accept the price, a few people who cool on you after a dinner. You are closest to the people who came for that edge and defend it when you are absent."
+   },
+   {
+    "key": "POSITION qisha_year_stem · domain_climb.Career.recognition",
+    "where": "Career page, How you are, the General at the Year Gate",
+    "old": "You are handed the difficult cases in most places you work, before you have asked for them. Because hard tests feel familiar to you, you take on serious work that makes others nervous. You rise through the toughest jobs and find easy ones dull within months.",
+    "new": "You are handed the difficult cases in most places you work, before you have asked for them. You grew up on hard tests, and you walk toward serious work that makes others nervous as if it were familiar ground. You rise through the toughest jobs and find easy ones dull within months."
+   },
+   {
+    "key": "POSITION pianyin_day_branch · reading",
+    "where": "Seat card, the reading, the Alchemist inside the Day Gate (the Love page prints \"Because you work your feelings out in private\" just above it)",
+    "old": "You want someone close and hours that belong to you alone, and at home you need both. Because your thinking runs in private, you go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. From your mid-thirties you settle into a rhythm of company and solitude at home, and you feel most at ease beside someone who leaves your silences alone.",
+    "new": "You want someone close and hours that belong to you alone, and at home you need both. You go quiet for long stretches without meaning anything by it, and anyone who reads that quiet as coldness wears you down. In those stretches you are thinking, and you do that in private. From your mid-thirties you settle into a rhythm of company and solitude at home, and you feel most at ease beside someone who leaves your silences alone."
+   },
+   {
+    "key": "POSITION pianyin_day_branch · shadow_line",
+    "where": "Seat card, the shadow, same seat (both turn lines open on When and Once)",
+    "old": "When you let your moods take over, you set the weather for the whole house and everyone else has to live under it.",
+    "new": "You let a mood set the weather at home, and the people around you have to live under it."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/qa-domains-gate.mjs --au --with for the three recognitions and Elementum_App/tools/qa-seat-gate.mjs --with for the reading and the shadow, all pass. Size is 160 recognitions, about 35 seat readings and about 96 shadow and turn lines; the true count comes from the per-page check. Each recognition keeps its claim, its cause and its close; only the hinge changes, and the three hinges differ from each other. Conservative reading taken: the cause stays in the unit, said by the reader's own act, and no claim is added or dropped."
+ },
+ {
+  "code": "DOM-1",
+  "rule": "Every field on an Hour seat card either opens on the era with the reader as its subject or is true at any age, and its \"try this\" is something a reader of 22 can do this month.",
+  "size": 18,
+  "samples": [
+   {
+    "key": "POSITION zhengguan_hour_stem · turn_catalyst",
+    "where": "Seat card, When it runs low, the Magistrate at the Hour Gate (the one thing to try for a reader of 22)",
+    "old": "You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you.",
+    "new": "You keep your good judgement to yourself and let chances to serve go by. Take on one small duty this month, the rota or the minutes, and do it properly."
+   },
+   {
+    "key": "POSITION jiecai_hour_stem · reading",
+    "where": "Seat card, the reading, the Rival at the Hour Gate",
+    "old": "You keep taking risks long after people your age have stopped, and you like to do it in public. Because being in the contest keeps you feeling alive, you say yes to the young people you back more than you planned, and their plans keep you learning. You lose part of what you give, because you agree before you know what the money is for.",
+    "new": "Through your Late Chapter you keep taking risks after most people your age have stopped, and you like to do it in public. Being in the contest is what keeps you feeling alive, and you say yes to the young people you back more than you planned. Their plans keep you learning. You lose part of what you give, because you agree before you know what the money is for."
+   },
+   {
+    "key": "POSITION zhengcai_hour_stem · domain_readings.Wealth",
+    "where": "Seat card, the Wealth paragraph, the Steward at the Hour Gate",
+    "old": "You handle money better in later life than in your middle years. Once you get there you sort out your finances while people around you are still catching up. Your patient saving pays you back because you stayed with it. By then you ease off and lean on the savings behind you.",
+    "new": "In your Late Chapter you handle money better than you did in your middle years. You know where your money stands while people around you are still catching up, because you stayed with patient saving when it looked slow. You keep paying in, and you let yourself enjoy part of what you built."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/qa-seat-gate.mjs --with, all pass. About 18 units (9 found on the 6 Hour cards the auditors read in full; the other Hour cards were not read). The Steward paragraph also follows DOM-2: it ends on enjoying now, where the old one eased off \"by then\"."
+ },
+ {
+  "code": "DOM-2",
+  "rule": "At the Hour Gate nobody puts affairs in order or settles things for a time after. The Steward spends, keeps and enjoys now, and the Magistrate keeps promises and holds roles now.",
+  "size": 13,
+  "samples": [
+   {
+    "key": "POSITION zhengguan_hour_branch · turn_catalyst",
+    "where": "Seat card, When it runs low, the Magistrate inside the Hour Gate",
+    "old": "You mean to put your affairs in order and keep putting it off, with papers still unfiled. File them this season, since order is how you show love.",
+    "new": "You mean to keep a promise and let it slide while smaller jobs get done. Keep the oldest one this week, since a kept word is how you show love."
+   },
+   {
+    "key": "POSITION zhengcai_hour_stem · domain_readings.Family",
+    "where": "Seat card, the Family paragraph, the Steward at the Hour Gate",
+    "old": "The people after you see in you what provision looks like, and your planning becomes their safety. What they learn from your choices goes deeper than any sum of money, because a lesson is something they cannot spend.",
+    "new": "In your family you are the one who plans, and the people after you feel safer for it. You show them how you budget, save and wait, and you answer their questions about money plainly. You also spend on good days with them now, which teaches them what the saving is for."
+   },
+   {
+    "key": "POSITION zhengcai_hour_branch · domain_readings.Family",
+    "where": "Seat card, the Family paragraph, the Steward inside the Hour Gate",
+    "old": "In your Late Chapter you hold your family up with what you provide, a household squared away and care paid for before anyone needs it. You are proudest of the problems they never had to know about.",
+    "new": "In your Late Chapter you hold your family up with what you provide, the bills met and the table full this month. You spend on the people after you now, on days you share with them, and you count a good week together as money well used."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/qa-seat-gate.mjs --with, all pass. 13 units at three seats and one gap row, plus the gate words. The turn line also follows DOM-1 (a reader of 22 can keep a promise this week)."
+ },
+ {
+  "code": "DOM-3",
+  "rule": "A \"you do best when\" sentence is allowed once on a seat card, never as the close of a paragraph and never with the advice the card's own turn line gives. The close of a paragraph says what the reader does.",
+  "size": 85,
+  "samples": [
+   {
+    "key": "POSITION piancai_day_branch · domain_readings.Wealth",
+    "where": "Seat card, the Wealth paragraph, the Horizon inside the Day Gate (the ruling's example)",
+    "old": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You do best with separate accounts and plans written down, even in love, so the romance does the dreaming and the paperwork keeps the dream funded.",
+    "new": "Your money moves through your private life. Your windfalls come through side doors, a lead passed on by someone close or a plan hatched on holiday. You agree to a shared plan over dinner and write it down later, if at all, and your love and your money end up in one pot."
+   },
+   {
+    "key": "POSITION piancai_year_stem · domain_readings.Wealth",
+    "where": "Seat card, the Wealth paragraph, the Horizon at the Year Gate (its turn line says \"Anchor one asset this year\")",
+    "old": "Your money comes through open doors rather than vaults, much as your family’s money did when you were young. You do best with one account kept fixed and out of charm’s reach, and the rest left in play where it belongs.",
+    "new": "Your money comes through open doors rather than vaults, much as your family’s money did when you were young. You earn through people you have only just met, and you spend on the next chance before the last one has paid. You keep less than you make, and you count the contacts as part of the return."
+   },
+   {
+    "key": "POSITION jiecai_day_branch · domain_readings.Love",
+    "where": "Seat card, the Love paragraph, the Rival inside the Day Gate",
+    "old": "You get restless when the stakes go out of a relationship, and you know it. You last longest with someone who stays vivid and fully alive, and who still chooses you at the end of a loud evening.",
+    "new": "You get restless when the stakes go out of a relationship, and you know it. You stay for someone who is vivid and fully alive, and you want to be chosen again at the end of a loud evening."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/qa-seat-gate.mjs --with, all pass. About 85 units across the 70 cards (36 found on the 30 cards sampled). Conservative reading taken: where the old close gave a remedy, the new close states the habit the remedy answers (plans agreed and not written down), not that the reader follows the remedy, so no new claim about the reader is made. The first sample also drops the banned \", so\" joint."
+ },
+ {
+  "code": "DOM-5",
+  "rule": "A season-need line is keyed by what the support does in the reader's birth season (warms, cools, moistens, loosens, cuts, banks) and by how the chart holds it (shown, rooted, hidden), and says what the reader does with it. The character stays in the label.",
+  "size": 18,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_depth · season_job.warms.rooted (new, key proposed)",
+    "where": "Blueprint part 2, Season need, the sun asked for first and held inside a branch (a Rain born in late spring; today this slot prints the Steward's line)",
+    "old": "You keep a steady store out of sight, money earned and kept with care, and that quiet order gives your season firm ground.",
+    "new": "You keep a steady warmth in private and spend it where things have gone cold, on a stalled task or a person who has gone quiet."
+   },
+   {
+    "key": "TEMPLATED tpl_depth · season_job.cools.shown (new, key proposed)",
+    "where": "Blueprint part 2, Season need, cooling Water asked for first and on show (a Sun born in midsummer; today this slot prints the General's line)",
+    "old": "Up front and in plain sight, you take on demanding work, and its pressure shapes you into the firmness your season wants.",
+    "new": "In plain view you cool things down, taking the heat out of a rushed plan or a raised voice before it spreads."
+   },
+   {
+    "key": "TEMPLATED tpl_depth · season_job.loosens.hidden (new, key proposed)",
+    "where": "Blueprint part 2, Season need, Wood asked for to loosen heavy Earth and hidden deep (a Field born in late autumn; today this slot prints the Magistrate's line)",
+    "old": "Tucked into one deep corner, you keep a slight sense of measure, a quiet check that gives your season some shape.",
+    "new": "Somewhere deep you hold a knack for loosening what has set hard, and you use it when a heavy season packs your days too tight."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/domains-gate/gate.mjs with every AU rule on (kind season_need: 14 to 32 words, one sentence, AU-6), all pass; the qa-domains-gate wrapper does not know the new keys yet. 18 new units, about 30 retired, and a small engine table. \"old\" is the character-keyed line that prints in that slot today, taken from a sampled page with that season and state. The keys are a proposal. Conservative reading taken: a line names no character trait at all, since any of several characters can be the stem that warms or cools, and it names no element the season is short of."
+ },
+ {
+  "code": "DOM-6",
+  "rule": "A bond line has a past version in the simple past for a reader who has left the chapter the bond ends in, and the undated family and work lines have one from 35 on.",
+  "size": 21,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_depth · bond.bind.month_day.lived_past (new)",
+    "where": "Blueprint part 4, Pairings and clashes, a tie between the work gate and the home gate, read after 48 (read at 63 in the audit)",
+    "old": "In your Home Chapter, you have let your job and your home draw on one circle of people and kept only a thin line between the two.",
+    "new": "In your Home Chapter, you let your job and your home draw on one circle of people and kept only a thin line between the two."
+   },
+   {
+    "key": "TEMPLATED tpl_depth · bond.punish.month_day.lived_past (new)",
+    "where": "Blueprint part 4, a repeated friction between the work gate and the home gate, read after 48",
+    "old": "In your Home Chapter, you have brought your work standards home and held a partner to what you asked of colleagues until you drew a line where the job stopped.",
+    "new": "In your Home Chapter, you brought your work standards home and held the people closest to you to them, until you drew a line where the job stopped."
+   },
+   {
+    "key": "TEMPLATED tpl_depth · bond.harm.year_month.lived_past (new, key proposed)",
+    "where": "Blueprint part 4, a quiet irritation between the family gate and the work gate, read from 35 on (read at 64 in the audit, in the present tense)",
+    "old": "Your family never quite approves of the work you choose, a quiet doubt you answer with results more than with arguments.",
+    "new": "In your Rising Chapter, you answered your family's quiet doubt about the work you chose with results more than with arguments."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/domains-gate/gate.mjs with every AU rule on (kind bond: 12 to 30 words, one sentence), all pass; the wrapper's key pattern takes .lived and .coming only, so it needs .lived_past added when the batch lands. 15 new .lived_past units and up to 6 past versions of the Year and Month base lines. \"old\" is the version a reader past the chapter sees today. The punish sample also follows P-1: the live line holds \"a partner\" to the reader's standards as a past fact, and the past version says \"the people closest to you\"."
+ },
+ {
+  "code": "R4-16",
+  "rule": "For a Jewel born in midwinter the season reading asks for the sun first and running Water second, as the classical table and both commentaries read.",
+  "size": 1,
+  "samples": [
+   {
+    "key": "SEASON xin.zi · reading",
+    "where": "Blueprint part 2, Season, a Jewel (辛) born in the 子 month",
+    "old": "Freezing rain frosts you over in midwinter and hides the sun. The month's first need is Water in full flow to keep you clean and moving, and its second the sun's Fire, with Earth and Wood steadying both. You glitter in the cold once those two are close beside you.",
+    "new": "Freezing rain frosts you over in midwinter and hides the sun. The month's first need is the sun's Fire to thaw you, and its second is running Water to keep you clean and moving, with Earth and Wood steadying both. You glitter in the cold once those two are close beside you."
+   }
+  ],
+  "note": "Gate run: Elementum_App/tools/domains-gate/gate.mjs (kind season: 30 to 60 words, two to three sentences), passes; the wrapper does not walk the season readings. One reading and one season cell in the engine table, so one sample. The frame differs on purpose from the late-winter reading (xin.chou), which already says \"You need the sun's Fire first to thaw you\"."
+ }
+]
