@@ -9,6 +9,8 @@ import {
 } from './store/chartContext.jsx';
 import { AuthProvider, useAuth } from './store/authContext.jsx';
 import { calculateBaziChart, computeCompatibility } from './engine/index.js';
+import { DP2 } from './designPass.js';
+const GUIDE_SECTIONS = ['domains', 'chapters', 'stars', 'blueprint'];
 import WelcomeScreen from './components/onboarding/WelcomeScreen.jsx';
 import {
   Step1_Year,
@@ -419,6 +421,8 @@ export default function App() {
     // is part of Your reading now, so its routes land there.
     const name = MERGE_V1 && (asked === 'app-daymaster' || asked === 'read-daymaster') ? 'app-reading' : asked;
     if (name !== 'app-reading') { setEnergyTarget(null); setSectionTarget(null); }
+    // Beta 1 (GD1 A): a reading opened in Guidance does not follow the reader to the Your reading tab
+    else if (DP2) setSectionTarget((t) => (GUIDE_SECTIONS.includes(t) ? null : t));
     startTransition(() => setScreenState(name));
     track('screen_view', { screen: name });
     if (typeof window !== 'undefined') {
@@ -464,7 +468,8 @@ export default function App() {
   // THE DEPTH (B4, dev only): the Today tab's decade tile → Life Chapters,
   // the Day Master page → the Blueprint, the pillar chart → Life Chapters,
   // the Guidance tab's Energy Manual (retired, E8) → Domains.
-  const openSection = (name) => { setScreen('app-reading'); setSectionTarget(name); };
+  // Beta 1 (owner GD1 A): on the dev link the four readings open inside the Guidance tab
+  const openSection = (name) => { setScreen(DP2 && GUIDE_SECTIONS.includes(name) ? 'app-guidance' : 'app-reading'); setSectionTarget(name); };
   // V5: 'section:<name>' (Continue reading on Today) opens a section of Your reading
   const routeOpen = (route) => (V5_LIVE && typeof route === 'string' && route.startsWith('section:') ? openSection(route.slice(8)) : route === 'app-decade' ? openSection('chapters') : DEPTH_LIVE && route === 'app-manual' ? openSection('domains') : setScreen(route));
 
@@ -620,6 +625,7 @@ export default function App() {
       );
       break;
     case 'app-guidance':
+      if (DP2) { rendered = <JourneyStage key={`guide-${sectionTarget || 'hub'}`} hub="guidance" openSection={sectionTarget} onOpenRoute={setScreen} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={goto('app-codex')} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />; break; }
       rendered = (
         <DashboardShell active="guidance" onTabChange={routeTab}>
           <GuidanceScreen onOpen={routeOpen} />
@@ -666,7 +672,7 @@ export default function App() {
     case 'app-reading':
       // P6 journey catalogue (answer-first): hero → wheel + Folio → SEEK/SKIP
       // → towers + seal dock. Endpoints route into the existing reading pages.
-      rendered = <JourneyStage key={sectionTarget || 'reading'} openEl={energyTarget} openSection={sectionTarget} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={goto('app-codex')} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />;
+      rendered = <JourneyStage key={sectionTarget || 'reading'} onOpenGuidance={goto('app-guidance')} openEl={energyTarget} openSection={sectionTarget} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={goto('app-codex')} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />;
       break;
     case 'app-daymaster':
       // THE MERGE: a hash or old link to the Day Master page lands on Your

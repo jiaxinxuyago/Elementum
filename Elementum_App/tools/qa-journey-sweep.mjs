@@ -489,11 +489,14 @@ async function scenarioB(browser) {
     // Your Almanac (live 2026-10-21): the day card (.al-hero), the month and
     // year tiles, and the life-chapter tile, which opens Life Chapters on
     // Your reading (DEPTH_LIVE).
+    // Beta 1 (owner GD1 A, 2026-12-01): with the design pass on (the dev build, html.dp2) the four readings
+    // live in Guidance, so the tile opens Life Chapters there. Without it, on Your reading as before.
+    const chaptersHome = (await page.evaluate(() => document.documentElement.classList.contains('dp2'))) ? 'app-guidance' : 'app-reading';
     const drills = [
       { sel: '.al .al-hero', route: 'app-day' },
       { sel: '.al .al-tile:has-text("This month")', route: 'app-month' },
       { sel: '.al .al-tile:has-text("This year")', route: 'app-year' },
-      { sel: '.al .al-tile:has-text("Life chapter")', route: 'app-reading', screen: 'chapters' },
+      { sel: '.al .al-tile:has-text("Life chapter")', route: chaptersHome, screen: 'chapters' },
     ];
     const opened = [];
     for (const { sel, route, screen } of drills) {

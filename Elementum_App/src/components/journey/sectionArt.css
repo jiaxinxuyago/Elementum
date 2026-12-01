@@ -108,3 +108,127 @@
 /* BETA 1 · the birth steps (owner OB1 A, 2026-12-01): the step's painting lies on the page's own mist, at the foot, under the picker */
 .dp-stepart{ position:absolute; left:50%; bottom:74px; width:118%; transform:translateX(-50%); aspect-ratio:4 / 5; object-fit:cover; object-position:center bottom; mix-blend-mode:multiply; opacity:.9; pointer-events:none; z-index:0;
   -webkit-mask-image:linear-gradient(to bottom, transparent 30%, #000 62%, #000 86%, transparent 100%); mask-image:linear-gradient(to bottom, transparent 30%, #000 62%, #000 86%, transparent 100%); }
+/* BETA 1 · Guidance as the hub of the four readings (owner GD1 A and the hub note, 2026-12-01).
+   Each reading is a lens: a framed view (the garden window), its question, the reader's own data over the painting. */
+.jny .gh{ display:flex; flex-direction:column; gap:12px; }
+.jny .gh-head{ padding:4px 4px 0; }
+.jny .gh-ey{ font-family:Cinzel,Georgia,serif; font-size:9.5px; letter-spacing:2.4px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-head h1{ margin:4px 0 4px; font-family:'Cormorant Garamond',Georgia,serif; font-size:29px; font-weight:500; line-height:1.04; color:var(--ink); text-wrap:balance; }
+.jny .gh-head p{ margin:0; font-family:'EB Garamond',Georgia,serif; font-size:14.5px; line-height:1.4; color:var(--inkSoft); }
+.jny .gh-lab{ font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--inkLight); padding:6px 4px 0; }
+.jny .gh button{ appearance:none; font:inherit; cursor:pointer; text-align:left; color:var(--ink); background:none; border:0; padding:0; min-width:0; }
+/* the framed view: a double rule round the painting, like a window cut in a garden wall */
+/* owner 2026-12-01: no contour round a thumbnail. The painting lies on the paper with soft edges. */
+.jny .gh-frame{ position:relative; display:block; border-radius:12px; overflow:hidden; }
+.jny .gh-frame .sec-art{ border-radius:8px; -webkit-mask-image:none; mask-image:none; background-position:center 62% !important; }
+.jny .gh-q{ display:flex; align-items:center; gap:6px; font-family:Cinzel,Georgia,serif; font-size:9px; letter-spacing:2.6px; text-transform:uppercase; color:var(--seal,#a04030); }
+.jny .gh-q em{ font-style:normal; margin-left:auto; padding:1px 7px; border-radius:999px; border:1px solid var(--paperHair); color:var(--bronzeDark); letter-spacing:1.2px; font-size:8px; }
+.jny .gh-n{ font-family:'Cormorant Garamond',Georgia,serif; font-size:22px; font-weight:500; line-height:1.05; }
+.jny .gh-l{ font-family:'EB Garamond',Georgia,serif; font-size:13.5px; line-height:1.32; color:var(--inkSoft); }
+/* the reader's own data, laid over each painting */
+.jny .gh-doms{ position:absolute; left:10px; bottom:10px; display:flex; gap:5px; }
+.jny .gh-doms i{ width:30px; height:30px; border-radius:50%; background:rgba(248,241,225,.92); border:1px solid var(--bronzeDark); display:flex; align-items:center; justify-content:center; color:var(--ink); }
+.jny .gh-doms svg{ width:15px; height:15px; }
+.jny .gh-life{ position:absolute; left:10px; right:10px; bottom:10px; display:grid; grid-template-columns:repeat(4,1fr); gap:3px; align-items:end; }
+.jny .gh-life i{ font-style:normal; height:5px; border-radius:3px; background:rgba(248,241,225,.9); border:1px solid var(--bronzeDark); }
+.jny .gh-life i.on{ height:auto; padding:3px 0; text-align:center; font-family:Cinzel,Georgia,serif; font-size:7.5px; letter-spacing:1.4px; text-transform:uppercase; background:var(--ink); color:#f1e9d6; border-color:var(--ink); border-radius:999px; }
+.jny .gh-guests{ position:absolute; left:8px; right:8px; bottom:8px; display:flex; flex-wrap:wrap; gap:4px; }
+.jny .gh-guests i{ font-style:normal; font-family:Cinzel,Georgia,serif; font-size:7.5px; letter-spacing:1.2px; text-transform:uppercase; padding:3px 7px; border-radius:999px; background:rgba(248,241,225,.92); border:1px solid var(--bronzeDark); color:var(--ink); white-space:nowrap; }
+.jny .gh-guests i.more{ border-style:dashed; color:var(--bronzeDark); }
+.jny .gh-zh{ position:absolute; left:10px; top:10px; writing-mode:vertical-rl; font-family:'Noto Serif SC',serif; font-size:19px; letter-spacing:3px; color:var(--ink); background:rgba(248,241,225,.86); border:1px solid var(--bronzeDark); border-radius:6px; padding:6px 3px; }
+/* layout one, the hub: the reader's sign at the centre, a lens on each side */
+.jny .gh-wheel{ position:relative; display:grid; grid-template-columns:1fr 1fr; gap:22px 14px; padding:2px 0; }
+.jny .gh-wheel::before, .jny .gh-wheel::after{ content:""; position:absolute; left:50%; top:50%; background:rgba(107,83,57,.35); pointer-events:none; }
+.jny .gh-wheel::before{ width:1px; height:100%; transform:translate(-.5px,-50%); } .jny .gh-wheel::after{ height:1px; width:100%; transform:translate(-50%,-.5px); }
+.jny .gh-lens{ display:flex !important; flex-direction:column; gap:4px; position:relative; z-index:1; }
+.jny .gh-lens .sec-art.tile{ height:116px; }
+.jny .gh-lens .gh-q{ margin-top:5px; }
+.jny .gh-core{ position:absolute; left:50%; top:50%; z-index:2; width:62px; height:62px; transform:translate(-50%,-50%); border-radius:50%; background:var(--cardstock,#f8f1e1); border:1px solid var(--bronzeDark); box-shadow:0 0 0 5px rgba(241,233,214,.96), 0 6px 16px rgba(43,39,34,.18); display:flex; align-items:center; justify-content:center; }
+.jny .gh-core img{ width:84%; height:84%; object-fit:contain; }
+/* layout two, the path: a line descends from the sign through the four lenses */
+.jny .gh-trail{ position:relative; display:flex; flex-direction:column; gap:14px; padding-left:26px; }
+.jny .gh-trail::before{ content:""; position:absolute; left:10px; top:26px; bottom:60px; width:1px; background:linear-gradient(to bottom, var(--bronzeDark), rgba(107,83,57,.25)); }
+.jny .gh-origin{ display:flex; align-items:center; gap:10px; margin-left:-26px; }
+.jny .gh-origin img{ width:44px; height:44px; flex:none; border-radius:50%; background:var(--cardstock,#f8f1e1); border:1px solid var(--bronzeDark); padding:4px; position:relative; z-index:1; margin-left:-11px; transform:translateX(0); }
+.jny .gh-origin span{ display:flex; flex-direction:column; } .jny .gh-origin small{ font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-origin b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; font-weight:500; }
+.jny .gh-step{ position:relative; display:grid !important; grid-template-columns:118px 1fr; gap:12px; align-items:stretch; }
+.jny .gh-step.alt{ grid-template-columns:1fr 118px; } .jny .gh-step.alt .gh-frame{ order:2; }
+.jny .gh-node{ position:absolute; left:-21px; top:50%; width:11px; height:11px; border-radius:50%; background:var(--ink); box-shadow:0 0 0 4px rgba(241,233,214,.96); transform:translateY(-50%); }
+.jny .gh-step .gh-frame{ min-height:150px; display:flex; }
+.jny .gh-step .sec-art.strip{ width:100%; min-height:0; align-self:stretch; }
+.jny .gh-txt{ display:flex; flex-direction:column; gap:4px; justify-content:center; min-width:0; }
+.jny .gh-go{ display:inline-flex; align-items:center; gap:6px; margin-top:4px; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-go svg{ width:12px; height:12px; }
+.jny .gh-step .gh-guests i.more{ display:none; }
+/* the three tools */
+.jny .gh-tools{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.jny .gh-tool{ display:flex !important; flex-direction:column; gap:2px; padding:5px 5px 10px !important; border-radius:14px; border:1px solid var(--paperHair) !important; background:var(--cardstock,#f8f1e1) !important; }
+.jny .gh-tool .sec-art.tile{ height:58px; border-radius:9px; }
+.jny .gh-tool > span, .jny .gh-tool > b, .jny .gh-tool > small{ padding:0 5px; }
+.jny .gh-tv{ display:flex; align-items:center; gap:5px; margin-top:4px; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2.2px; text-transform:uppercase; color:var(--seal,#a04030); }
+.jny .gh-tv svg{ width:10px; height:10px; color:var(--bronzeDark); }
+.jny .gh-tool b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:16px; font-weight:500; line-height:1.1; }
+.jny .gh-tool small{ font-family:'EB Garamond',Georgia,serif; font-size:12px; line-height:1.25; color:var(--inkSoft); }
+@media (max-height: 700px){ .jny .gh-lens .sec-art.tile{ height:84px; } .jny .gh-head h1{ font-size:25px; } .jny .gh-step .gh-frame{ min-height:124px; } .jny .gh-n{ font-size:20px; } }
+.jny .gh-step .gh-guests i{ max-width:100%; overflow:hidden; text-overflow:ellipsis; font-size:6.8px; letter-spacing:.8px; }
+/* BETA 1 · the Guidance handscroll (owner 2026-12-01): a long scroll unrolled sideways between two rollers.
+   Silk mounting above and below, the paper between, each scene a painting that fades into the paper, a vermilion seal for its mark. */
+.jny .gh-head h1{ font-size:34px; }
+.jny .gh-reel{ margin:2px -18px 0; padding:10px 0 14px; overflow-x:auto; scrollbar-width:none; }
+.jny .gh-reel::-webkit-scrollbar{ display:none; }
+.jny .gh-paper{ position:relative; display:flex; align-items:stretch; width:max-content; margin:0 18px; padding:14px 0;
+  background:linear-gradient(to bottom, #c9b68f 0, #d9c9a4 9px, #f7f0df 10px, #f9f3e4 50%, #f7f0df calc(100% - 10px), #d9c9a4 calc(100% - 9px), #c9b68f 100%);
+  box-shadow:0 10px 22px rgba(43,39,34,.16), 0 1px 0 rgba(107,83,57,.35), 0 -1px 0 rgba(107,83,57,.35); }
+.jny .gh-rod{ flex:none; width:13px; margin:-22px 0; border-radius:6px; background:linear-gradient(to right, #3a2c20, #7a5e42 45%, #2f241b); box-shadow:2px 0 8px rgba(43,39,34,.28); position:relative; z-index:2; }
+.jny .gh-rod.end{ box-shadow:-2px 0 8px rgba(43,39,34,.28); }
+.jny .gh-open{ flex:none; width:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; text-align:center; padding:0 12px; }
+.jny .gh-open img{ width:74px; height:74px; object-fit:contain; margin-bottom:6px; }
+.jny .gh-open small{ font-family:Cinzel,Georgia,serif; font-size:8px; letter-spacing:1.8px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-open b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; font-weight:500; line-height:1.05; }
+.jny .gh-open span{ font-family:'EB Garamond',Georgia,serif; font-size:13.5px; color:var(--inkSoft); }
+.jny .gh-open em{ font-style:normal; display:inline-flex; align-items:center; gap:5px; margin-top:12px; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-open em svg{ width:12px; height:12px; }
+.jny .gh button.gh-scene{ flex:none; width:236px; display:flex; flex-direction:column; gap:6px; padding:0 10px 4px; scroll-snap-align:center; }
+.jny .gh-view{ position:relative; display:block; }
+.jny .gh-view .sec-art.scene{ width:100%; height:210px; background-size:cover; background-position:center 55%;
+  -webkit-mask-image:linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 16%, #000 70%, transparent 100%); -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 16%, #000 70%, transparent 100%); mask-composite:intersect; }
+.jny .gh-cap{ display:flex; align-items:center; gap:9px; padding:0 6px; margin-top:-6px; }
+.jny .gh-seal{ flex:none; width:30px; height:30px; display:flex; align-items:center; justify-content:center; border-radius:4px; background:#a8402e; color:#f6ecd8; font-family:'Noto Serif SC',serif; font-size:17px; line-height:1; transform:rotate(-3deg); box-shadow:inset 0 0 0 1.5px rgba(246,236,216,.55), 0 1px 3px rgba(43,39,34,.25); }
+.jny .gh-capt{ display:flex; flex-direction:column; gap:1px; min-width:0; flex:1; }
+.jny .gh-scene .gh-l{ padding:0 6px; min-height:3.9em; font-size:14px; }
+.jny .gh-scene .gh-go{ padding:0 6px; margin-top:0; }
+.jny .gh-scene .gh-doms{ left:22px; bottom:26px; } .jny .gh-scene .gh-life{ left:26px; right:26px; bottom:28px; } .jny .gh-scene .gh-guests{ left:22px; right:22px; bottom:26px; } .jny .gh-scene .gh-zh{ left:24px; top:12px; }
+.jny .gh-doms i, .jny .gh-guests i, .jny .gh-zh, .jny .gh-life i{ border-color:rgba(107,83,57,.45); }
+.jny .gh-idx{ display:flex; justify-content:center; gap:10px; }
+.jny .gh .gh-idx button{ width:26px; height:26px; border-radius:4px; border:1px solid rgba(168,64,46,.5); color:#a8402e; font-family:'Noto Serif SC',serif; font-size:14px; display:flex; align-items:center; justify-content:center; }
+.jny .gh .gh-idx button.on{ background:#a8402e; color:#f6ecd8; border-color:#a8402e; }
+.jny .gh-dev{ display:flex; justify-content:center; gap:6px; padding-top:6px; }
+.jny .gh .gh-dev button{ font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:1px; text-transform:uppercase; padding:4px 9px; border-radius:999px; border:1px dashed var(--bronzeDark); color:var(--bronzeDark); }
+.jny .gh .gh-dev button.on{ background:var(--ink); color:#f1e9d6; border-style:solid; border-color:var(--ink); }
+@media (max-height: 700px){ .jny .gh-view .sec-art.scene{ height:150px; } .jny .gh-open img{ width:60px; height:60px; } .jny .gh-head h1{ font-size:28px; } }
+/* BETA 1 · the three Guidance tools as album leaves (owner 2026-12-01): no card, the painting on the paper, a seal at its corner */
+.jny .gh .gh-tool{ border:0 !important; background:none !important; padding:0 !important; gap:3px; }
+.jny .gh-leaf{ position:relative; display:block; aspect-ratio:1 / 1; }
+.jny .gh-leaf .sec-art.scene{ position:absolute; inset:0; width:auto; height:auto; background-size:cover; background-position:center 60%;
+  mask-image:linear-gradient(to bottom, transparent 0, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); mask-composite:intersect;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); -webkit-mask-composite:source-in; }
+.jny .gh-leaf .gh-seal{ position:absolute; left:8px; bottom:6px; width:24px; height:24px; font-size:14px; }
+.jny .gh .gh-tool .gh-tv{ margin-top:0; }
+.jny .gh .gh-tool b{ font-size:17px; }
+/* owner 2026-12-01: the three tools are boxed so they read as things to tap, and every scene on the scroll carries the arrow button */
+.jny .gh-tools{ grid-template-columns:1fr; gap:8px; }
+.jny .gh .gh-tool{ display:grid !important; grid-template-columns:78px 1fr auto; align-items:center; column-gap:12px; padding:6px 12px 6px 6px !important; border-radius:16px; border:1px solid var(--paperHair) !important; background:var(--cardstock,#f8f1e1) !important; box-shadow:var(--shadow-card); }
+.jny .gh-tool .gh-leaf{ width:78px; }
+.jny .gh-tool .gh-leaf .gh-seal{ left:2px; bottom:2px; width:22px; height:22px; font-size:13px; }
+.jny .gh-ttxt{ display:flex; flex-direction:column; gap:2px; min-width:0; padding:0 !important; }
+.jny .gh-tool .gh-ttxt > *{ padding:0; }
+.jny .gh .gh-tool b{ font-size:21px; }
+.jny .gh-tool small{ font-size:13.5px; }
+.jny .gh-tv em{ font-style:normal; color:var(--bronzeDark); letter-spacing:1.4px; }
+.jny .gh-tool .readcirc{ padding:0; }
+.jny .gh-scene .gh-go{ justify-content:flex-start; align-items:center; gap:10px; padding:0 6px; color:var(--ink); }
+.jny .gh-scene .gh-go .readcirc{ padding:0; flex:none; }
+.jny .gh-scene .gh-go .readcirc svg{ width:14px; height:14px; }
+@media (max-height: 700px){ .jny .gh .gh-tool{ grid-template-columns:62px 1fr auto; } .jny .gh-tool .gh-leaf{ width:62px; } }
