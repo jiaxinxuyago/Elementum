@@ -1,0 +1,81 @@
+{
+ "failed_verification": [],
+ "not_landed": [
+  {
+   "auditors": "X-020 · DA-013 · DB-036",
+   "key": "TEMPLATED tpl_almanac · mark.month",
+   "old": "A new month in your chart starts today, under a different energy. In the first days you notice which of your habits still fit.",
+   "proposed": "A new month in your chart starts today. In the first days you notice which of your habits still fit.",
+   "reason": "OWNER-RULED WORD FOR WORD (one of the 19 sample lines the owner approved, ALM-H1 A). The slip is factual and verified: \"under a different energy\" is false at every second month turn, because month stems run in pairs of one element (D091: 庚子 to 辛丑, Metal to Metal). The replacement passes the laws and the budget (19 words). Listed for the owner, not landed."
+  },
+  {
+   "auditors": "MB-026",
+   "key": "ENERGY expression · month.grow",
+   "old": "{el} brings Expression this month, more of an outlet that serves your chart. You share more of what you make, and each reply wants more of your time.",
+   "proposed": "{el} brings Expression this month, an outlet that serves your chart. You show more of what you make, and each reply wants some of your time.",
+   "reason": "OWNER-RULED WORD FOR WORD (one of the 19 sample lines, ALM-H1 A). \"More\" stands three times in two sentences. Listed for the owner, not landed."
+  },
+  {
+   "auditors": "DA-006 · X-041",
+   "key": "TEMPLATED tpl_almanac · rule.body.grow",
+   "old": "Use your Body on the load only you can carry.",
+   "proposed": "Use your Body on the load that is yours alone to carry.",
+   "reason": "OWNER-RULED WORD FOR WORD (ALM-AR1 A, the eleven action rules adopted as drafted). The literal string \"you can\" is in the line. Listed for the owner, not landed."
+  },
+  {
+   "auditors": "DB-037",
+   "key": "TEMPLATED tpl_almanac · echo.month",
+   "old": "Today you meet the pressure the month has put on your work again, now at its sharpest.",
+   "proposed": "Today you meet again the pressure the month has put on your work, now at its sharpest.",
+   "reason": "OWNER-RULED WORD FOR WORD (one of the 19 sample lines the owner approved, ALM-H1 A). Listed for the owner, not landed. The cross-reader also files the line as a MINOR (X-023)."
+  },
+  {
+   "auditors": "DA-029",
+   "key": "PUSH · mark.birthday",
+   "old": "Your birthday opens a new year today. Read your year.",
+   "proposed": "Your birthday opens a new year of age today. Read your day.",
+   "reason": "DOWNGRADED to MINOR: it changes where the reminder sends the reader (the Day page, not the Year page), which is a product choice, not a slip."
+  },
+  {
+   "auditors": "MA-040 · MB-029",
+   "key": "TEMPLATED tpl_almanac · land.month.punish.day",
+   "old": "An old sore point at home keeps coming back this month, usually over who does what. You lose some patience each round, and the weeks give you little rest between them.",
+   "proposed": "An old sore point at home keeps coming back this month, over who does what. You lose some patience each round, and the weeks give you little rest between them.",
+   "reason": "DOWNGRADED to MINOR: \"usually\" is not on the hedge list, and the two auditors propose different replacements (\"over who does what\", \"such as who does what\")."
+  }
+ ],
+ "other_sections": [
+  {
+   "id": "YA-040",
+   "key": "ENERGY order · year.need",
+   "owner": "Life Chapters",
+   "old": "You meet {el} for a whole year, the energy of Order and a frame your chart runs short of. You give your strength a shape inside a clear role and fair rules, as people learn to count on your word.",
+   "new": "For a whole year you meet {el}, the energy of Order and a frame your chart runs short of. You give your strength a shape inside a clear role and fair rules, as people learn to count on your word.",
+   "verified": true
+  },
+  {
+   "id": "YA-041",
+   "key": "ENERGY order · year.heavy",
+   "owner": "Life Chapters",
+   "old": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close.",
+   "new": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and from the side, then take back a quiet hour alone or talk with someone close.",
+   "verified": true
+  },
+  {
+   "id": "YA-042",
+   "key": "GOD shangguan · year_domain.Mind",
+   "owner": "Domains",
+   "old": "Your thinking sharpens against the ideas you are handed this year, finding flaws in what others accept faster than you can keep quiet about them.",
+   "new": "Your thinking sharpens against the ideas you are handed this year, finding flaws in what others accept before you manage to keep quiet about them.",
+   "verified": true
+  },
+  {
+   "id": "YA-043",
+   "key": "TEMPLATED tpl_almanac · land.year.clash.day",
+   "owner": "Life Chapters",
+   "old": "You change something at home this year, an address or the way the household runs, and give the change patience while it settles.",
+   "new": "You change something at home this year, an address or the way the household runs, and give it patience while it settles.",
+   "verified": true
+  }
+ ]
+}

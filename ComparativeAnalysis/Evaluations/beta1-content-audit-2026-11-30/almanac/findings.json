@@ -1,0 +1,4208 @@
+[
+ {
+  "id": "ALM-M1",
+  "severity": "MAJOR",
+  "criterion": "A1.8 third pillar · AM1 · A1.9",
+  "pages": [
+   "D001",
+   "D004",
+   "D007",
+   "D010",
+   "D014",
+   "D015",
+   "D021",
+   "D024",
+   "D026",
+   "D029",
+   "D032",
+   "D036",
+   "D041",
+   "D042",
+   "D043",
+   "D046",
+   "D048",
+   "D051",
+   "D058",
+   "D063",
+   "D065",
+   "D067",
+   "D069",
+   "D079",
+   "D080",
+   "D082",
+   "D084",
+   "D087",
+   "D091",
+   "D096",
+   "D098",
+   "D101",
+   "D103",
+   "D104",
+   "D110",
+   "D112",
+   "D115",
+   "D132",
+   "D135",
+   "D141",
+   "D149",
+   "D153",
+   "M008",
+   "M013",
+   "M017",
+   "M023",
+   "M027",
+   "M028",
+   "M030",
+   "M033",
+   "M035",
+   "M053",
+   "M068",
+   "M075",
+   "M078",
+   "M083",
+   "M086",
+   "M102",
+   "M114",
+   "M118",
+   "M120",
+   "M121",
+   "M122",
+   "M133",
+   "M146"
+  ],
+  "key": "land.day.* (24) · land.month.* (20) · head.land.* (24) · PUSH · clash.*, punish.*, turned (9) · STAR tianyi, taohua, yima, yuede · day and head.star.* (4 lines, 2 halves) · pillar.turned",
+  "quote": "\"News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped.\" · \"A young person seeks you out today, for help or simply for company.\" · \"Plans at home change suddenly today. Read your day.\" · \"Some hopes you counted on fall away\" · \"You get help from someone with standing\"",
+  "problem": "Every landing, landing headline half and bond reminder states a dated event as fact, about twenty of them with another person's act or the ending; the chart knows a pressure on an area of life (三命通会 on 刑冲合害), not an appointment. All five group auditors and the cross-reader filed it independently.",
+  "fix": "Covered by P-2. Rule for this section: a landing names the area, the kind of pressure and the reader's own act and its cost; no invented particular, no other person's act as fact, no outcome, no time of day. Models already in the set: land.day.bind.day, land.month.harm.month, land.month.punish.month, land.day.punish.day. Rebuild 84 units with sealed writers; add the check to the gate.",
+  "auditors": [
+   "X-001",
+   "DA-001",
+   "DB-001",
+   "MA-001",
+   "MB-001"
+  ],
+  "ruling": "covered by P-2",
+  "units_almanac": 84
+ },
+ {
+  "id": "ALM-M2",
+  "severity": "MAJOR",
+  "criterion": "A1.8 third pillar · AP4",
+  "pages": [
+   "D001",
+   "D011",
+   "D043",
+   "D109",
+   "D113",
+   "D115",
+   "M008",
+   "M013",
+   "M053",
+   "M055",
+   "M094",
+   "M114",
+   "M121",
+   "M126"
+  ],
+  "key": "24 of the 76 shown ENERGY day and month lines, mostly Action and Mind helping lines",
+  "quote": "\"Today you find someone who backs you unprompted\" · \"You spot chances to earn in unfamiliar places\" · \"by the third week your effort is spread thin\" · \"By midday you find new strength\"",
+  "problem": "A third of the shown energy lines state that a chance or a helper arrives, and four put a time on it; Expression and Body lines, which say what the reader does, are the model.",
+  "fix": "Covered by P-2. Rule: an energy line says what the reader does with the energy, never what arrives or when. 24 units; nine rewrites are in the MINOR list (X-014 to X-019, X-024, X-025, X-051).",
+  "auditors": [
+   "X-002",
+   "DB-010",
+   "DB-011",
+   "MA-016",
+   "MB-022",
+   "DA-019"
+  ],
+  "ruling": "covered by P-2",
+  "units_almanac": 24
+ },
+ {
+  "id": "ALM-M3",
+  "severity": "MAJOR",
+  "criterion": "OTHER · A1.8 · advice only in USE IT",
+  "pages": [
+   "Y003",
+   "Y061",
+   "Y081",
+   "Y088",
+   "Y107",
+   "Y123",
+   "Y124",
+   "Y127",
+   "Y130",
+   "Y131",
+   "Y136",
+   "Y137",
+   "Y138",
+   "Y139",
+   "Y147",
+   "Y151",
+   "Y155"
+  ],
+  "key": "Life Chapters: TEMPLATED tpl_almanac · land.year.* (11) · ENERGY * · year.* (16), in depthChaptersEnergy.js",
+  "quote": "\"You leave a role or a team you have outgrown this year, by your choice or by theirs\" · \"Each effort you make comes back to you as an offer, a payment or a plan that moves.\" · \"then take back a quiet hour alone or talk with someone close\"",
+  "problem": "On the Year page all 11 year landings state a dated event (the Year auditor counts 9 of 11, the cross-reader 11 of 11), 9 of 16 year energy lines promise an outcome with no cost, and all 5 release lines carry a remedy that competes with the USE IT line under them.",
+  "fix": "Covered by P-2 (Life Chapters owns the lines). Added here for P-2: the remedy inside the five release-year lines, which no section but the action line may give on this page.",
+  "auditors": [
+   "X-007",
+   "YA-001",
+   "YA-003"
+  ],
+  "ruling": "covered by P-2",
+  "units_life_chapters": 20,
+  "units_life_chapters_note": "11 year landings + 9 year energy lines; 5 release-year lines also carry advice"
+ },
+ {
+  "id": "ALM-M4",
+  "severity": "MAJOR",
+  "criterion": "OTHER · A1.8 · A1.9 · A1.10 · D3",
+  "pages": [
+   "Y003",
+   "Y039",
+   "Y061",
+   "Y081",
+   "Y088",
+   "Y123",
+   "Y127",
+   "Y130",
+   "Y131",
+   "Y136",
+   "Y147",
+   "Y151"
+  ],
+  "key": "Domains: GOD * · year_domain.* (30), in depth.js",
+  "quote": "\"Through a second job or an unexpected offer, you take in money by side doors this year\" · \"leaving you with more trust at the end of it than at the start\" · Y151: \"Leans against you … more duty than your chart can use\" beside \"Your work gains a title\"",
+  "problem": "Twenty of 30 By-year lines state an event or an outcome, and the key has no direction, so one line shows under \"Lifts you\" and \"Weighs on you\" alike: 15 of 30 are shown on both poles in this sample, and on eight Year pages the line contradicts the meter, the energy line or the USE IT line.",
+  "fix": "The forecast half is covered by P-2 (20 Domains-owned lines). The direction half is new: ruling ALM-B7.",
+  "auditors": [
+   "X-008",
+   "YA-002",
+   "YA-003"
+  ],
+  "ruling": "covered by P-2 · ALM-B7",
+  "units_domains": 20
+ },
+ {
+  "id": "ALM-M5",
+  "severity": "MAJOR",
+  "criterion": "A1.10 hub · D2 horizon",
+  "pages": [
+   "D001",
+   "D004",
+   "D006",
+   "D007",
+   "D011",
+   "D012",
+   "D016",
+   "D019",
+   "D022",
+   "D024",
+   "D026",
+   "D031",
+   "D032",
+   "D034",
+   "D038",
+   "D040",
+   "D042",
+   "D044",
+   "D047",
+   "D048",
+   "D054",
+   "D060",
+   "D062",
+   "D065",
+   "D070",
+   "D073",
+   "D079",
+   "D080",
+   "D082",
+   "D087",
+   "D089",
+   "D090",
+   "D098",
+   "D101",
+   "D104",
+   "D105",
+   "D108",
+   "D112",
+   "D117",
+   "D125",
+   "D128",
+   "D132",
+   "D135",
+   "D140",
+   "D144",
+   "D148",
+   "D152",
+   "M050",
+   "M056",
+   "M072",
+   "M076",
+   "M119",
+   "Y151"
+  ],
+  "key": "head.energy.* (15) · head.land.* (24), as shown on THE HUB TILES",
+  "quote": "D132: \"Today: … someone younger pulls away / This month: … someone younger leans closer / This year: … someone younger pulls away\" · D038: \"Metal sharpens you\" on Today and This month · Y151: \"a small word at home stings\" as a year's headline",
+  "problem": "One headline half serves the day, the month and the year, so on the hub two of the three tiles share a half on 40 of 85 sampled rows (the cross-reader's count; DA finds 4 identical tiles, 2 opposite and 18 sharing a half in its 43, DB 26 of 42), and a Month or Year page carries a day-sized headline.",
+  "fix": "Ruling ALM-B1.",
+  "auditors": [
+   "X-004",
+   "DA-003",
+   "DB-003"
+  ],
+  "ruling": "ALM-B1"
+ },
+ {
+  "id": "ALM-M6",
+  "severity": "MAJOR",
+  "criterion": "A1.10 no contradiction on a page · SCREEN text",
+  "pages": [
+   "M017",
+   "M020",
+   "M028",
+   "M030",
+   "M033",
+   "M045",
+   "M057",
+   "M076",
+   "M077",
+   "M078",
+   "M085",
+   "M094",
+   "M095",
+   "M114",
+   "M119",
+   "M120",
+   "M121",
+   "M142",
+   "M150",
+   "M154"
+  ],
+  "key": "SCREEN text \"What your birth season asks for\" (AlmanacViews.jsx:251-253) with seasonSlots (almanacResolve.js:113-117)",
+  "quote": "M095: \"Fire. This month brings none.\" under \"Fire brings Action this month\" · M078: \"Fire and Wood. This month brings none.\" in a Wood-over-Fire month · M017: \"Fire and Metal. This month brings it.\"",
+  "problem": "The card names the need by element but the engine matches one stem (the 调候 stem of 穷通宝鉴: 丙 not 丁, 甲 not 乙, 壬 not 癸), so it denies an element the headline or ground line has just named, and \"it\" stands for two elements when one arrives: 20 of 50 sampled Month pages (13 of 25, 7 of 25).",
+  "fix": "Ruling ALM-B2.",
+  "auditors": [
+   "MA-002",
+   "MB-002"
+  ],
+  "ruling": "ALM-B2",
+  "lead_confirmed": "yes, in code"
+ },
+ {
+  "id": "ALM-M7",
+  "severity": "MAJOR",
+  "criterion": "A1.10 · A1.2 · D1 · ENGINE",
+  "pages": [
+   "D060",
+   "D063",
+   "D064",
+   "D067",
+   "D069",
+   "D070",
+   "D073",
+   "D082",
+   "M008",
+   "M020",
+   "M027",
+   "M030",
+   "M066",
+   "M072",
+   "M074",
+   "M075",
+   "M076",
+   "M077",
+   "M078",
+   "M083",
+   "M094",
+   "M100",
+   "M120",
+   "M133",
+   "M150",
+   "M154"
+  ],
+  "key": "ENGINE favours row: engine/almanac/index.js:218 (pole) · almanacResolve.js:99-110 (domainBoard) · GOD * · favours.*.helping",
+  "quote": "D069: \"Use your Action at your usual pace.\" then \"Chasing an untried lead over sitting on savings\" · M008, Family \"tested\": \"Gifts to relatives over strict household budgets\"",
+  "problem": "The favours pair ignores the row's state: an even page (no direction) always shows the god's helping pair, which pushes while the energy and action lines say hold steady (15 of 15 even pages), and a row the landing marks \"tested\" or \"mixed\" still shows the god's helping pair, not the landing's.",
+  "fix": "Ruling ALM-B3.",
+  "auditors": [
+   "X-009",
+   "MB-003",
+   "MA-029"
+  ],
+  "ruling": "ALM-B3",
+  "lead_confirmed": "yes, in code"
+ },
+ {
+  "id": "ALM-M8",
+  "severity": "MAJOR",
+  "criterion": "A1.7 landing fits the reader",
+  "pages": [
+   "D005",
+   "D011",
+   "D014",
+   "D015",
+   "D022",
+   "D024",
+   "D029",
+   "D034",
+   "D038",
+   "D046",
+   "D048",
+   "D054",
+   "D080",
+   "D082",
+   "D084",
+   "D113",
+   "D132",
+   "D134",
+   "D140",
+   "D141",
+   "D144",
+   "D145",
+   "M142",
+   "Y147"
+  ],
+  "key": "The 26 Year Gate units (head.land.*.year, land.day.*.year, land.month.*.year, echo.year, favours_land.*.year, PUSH · clash.year, punish.year) · the 14 Hour Gate units that name a younger person",
+  "quote": "\"your first home calls you back\" (to a reader of 14 who lives there) · \"an older relative's remark hurts\" (to a reader of 76) · \"the young test your patience\" · \"someone younger pulls away\" · \"A different tack with youngsters over a well-worn argument\"",
+  "problem": "Year Gate text assumes a family that is older than the reader, alive and lived apart from; Hour Gate text assumes a young person in the reader's life, with no second option in the headline halves, the echo, the pairs or the reminder; eight of ten sampled Hour Gate pages belong to readers of 31 or 36.",
+  "fix": "Ruling ALM-B4. The under-16 half is covered by P-3.",
+  "auditors": [
+   "X-005",
+   "DA-004",
+   "DB-002"
+  ],
+  "ruling": "ALM-B4 · covered by P-3 for readers under 16"
+ },
+ {
+  "id": "ALM-M9",
+  "severity": "MAJOR",
+  "criterion": "A1.7 · A1.9",
+  "pages": [
+   "D010",
+   "D021",
+   "D063",
+   "D110",
+   "D112",
+   "D135"
+  ],
+  "key": "land.day.clash.month, punish.month, frame.month, bind.month, harm.month · PUSH · clash.month, punish.month",
+  "quote": "\"A plan you settled at work comes loose, and someone asks you to defend it.\" · \"You team up with a colleague on a task today\" (D063, a Sunday; D110 and D112, Saturdays)",
+  "problem": "The Month Gate's day lines describe a staffed working day, and four of the six sampled pages that show one fall on a weekend; a shared line cannot know the weekday, the job or that colleagues are present.",
+  "fix": "Ruling ALM-B5.",
+  "auditors": [
+   "DA-002",
+   "DB-017",
+   "DB-018",
+   "DA-020",
+   "DA-036"
+  ],
+  "ruling": "ALM-B5"
+ },
+ {
+  "id": "ALM-M10",
+  "severity": "MAJOR",
+  "criterion": "A1.2 · A1.10 (子平真诠 论财)",
+  "pages": [
+   "D001",
+   "D015",
+   "D032",
+   "D043",
+   "D051",
+   "D059",
+   "D090",
+   "D153",
+   "M008",
+   "M013",
+   "M035",
+   "M053",
+   "M133",
+   "M154"
+  ],
+  "key": "ENERGY action · day.need.a, day.need.b, month.need, month.need.b, month.grow, month.grow.b · head.energy.action.*",
+  "quote": "D001: \"You notice a chance to earn or to go further today, and chasing it takes your own push.\" then \"Steady saving over chasing a windfall\" · M154: \"new openings\" then \"Reliable daily work over a flashy distraction\"",
+  "problem": "The Action helping lines are written as 偏财 (chances, openings, deals), so on a 正财 page the energy line says chase and the pairs under it say do not: 12 sampled pages. The Action release and even headline halves (\"piles tasks on you\") read as Order.",
+  "fix": "Ruling ALM-B6.",
+  "auditors": [
+   "X-003",
+   "MA-012",
+   "MB-019",
+   "MB-020",
+   "DB-027",
+   "X-014",
+   "X-015"
+  ],
+  "ruling": "ALM-B6"
+ },
+ {
+  "id": "ALM-M11",
+  "severity": "MAJOR",
+  "criterion": "C · the law \"no word twice on one page\" · D4",
+  "pages": [],
+  "key": "The bundle of one function: head.energy.<fn>.* + ENERGY <fn> + rule.<fn>.* + the gods' pairs",
+  "quote": "D105: \"Metal piles tasks on you\" then \"finish one task before you take another\" · M122: \"you take on bigger loads\" then \"the load only you can carry\" then \"Carrying your own load over waiting for a hand\"",
+  "problem": "Each unit passed its own gate, but the headline half, energy line, action line and pairs of one function share their key nouns: 85 of 155 pages are not clean on the pages' own compound check. Frames a reader feels: the landing's \"X or Y, then what it costs in time\" (30 of 44 landings), \"your chart\" in 65 of 76 shown energy lines, one first-sentence frame across four functions' month lines.",
+  "fix": "Covered by P-4. For this section: gate the bundle, not the unit. The action lines are owner-adopted, so the other three move.",
+  "auditors": [
+   "X-010",
+   "MB-036"
+  ],
+  "ruling": "covered by P-4"
+ },
+ {
+  "id": "ALM-M12",
+  "severity": "MAJOR",
+  "criterion": "A3 · B · D1",
+  "pages": [
+   "M074",
+   "M076",
+   "M078",
+   "Y081",
+   "Y139",
+   "Y143"
+  ],
+  "key": "ENERGY * · day.even.*, month.even*, core_even* · TEMPLATED tpl_almanac · rule.even · land.quiet",
+  "quote": "\"Strength and will stay at their normal setting while you carry your usual loads.\" · \"Use your Body at your usual pace.\" · \"No strong pull lands on your chart this time. You meet the period at the pace its energy sets.\"",
+  "problem": "An even page tells the reader that nothing changes, in the energy line and again in the action line, and a quiet page adds a landing in engine words; a Balanced reader gets this on most pages (mean B 2.94 for Balanced charts, the lowest of the three conditions).",
+  "fix": "Ruling ALM-B8.",
+  "auditors": [
+   "MA-003",
+   "YA-012",
+   "DA-008",
+   "MA-018",
+   "YA-009",
+   "DB-008",
+   "DB-009"
+  ],
+  "ruling": "ALM-B8"
+ },
+ {
+  "id": "ALM-T01",
+  "severity": "TWEAK",
+  "criterion": "A1 factual (the gates open at 16, 35 and 48: stages of fifteen, nineteen and thirteen years); A1.9 (factual)",
+  "pages": [
+   "D125"
+  ],
+  "key": "TEMPLATED tpl_almanac · mark.gate",
+  "quote": "One ten-year stretch in your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward.",
+  "problem": "factual: the marker fires at 16, 35 and 48 (engine/almanac/index.js:162), not at a ten-year turn",
+  "fix": "One stretch of your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward.",
+  "auditors": [
+   "X-021",
+   "DA-010"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T02",
+  "severity": "TWEAK",
+  "criterion": "A1 factual, with X-021; A1.9 (factual)",
+  "pages": [
+   "D125"
+  ],
+  "key": "PUSH · mark.gate",
+  "quote": "The next ten years of your life take shape this year. Read your year.",
+  "problem": "the two reminder bodies are swapped: this is the text now at PUSH · mark.decade",
+  "fix": "A different season of your life begins this year. Read your year.",
+  "auditors": [
+   "X-048",
+   "DA-010"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T03",
+  "severity": "TWEAK",
+  "criterion": "A1.9 (factual)",
+  "pages": [
+   "D125"
+  ],
+  "key": "PUSH · mark.decade",
+  "quote": "A different season of your life begins this year. Read your year.",
+  "problem": "the two reminder bodies are swapped: this is the text now at PUSH · mark.gate",
+  "fix": "The next ten years of your life take shape this year. Read your year.",
+  "auditors": [
+   "DA-010"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T04",
+  "severity": "TWEAK",
+  "criterion": "hedge law (\"often\")",
+  "pages": [
+   "M023",
+   "M118",
+   "M142"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.frame.year",
+  "quote": "You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes often, while answering it fills your weekends.",
+  "problem": "hedge \"often\"",
+  "fix": "You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes again and again, while answering it fills your weekends.",
+  "auditors": [
+   "X-040"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T05",
+  "severity": "TWEAK",
+  "criterion": "D1, A3; no word twice on a page",
+  "pages": [
+   "D073"
+  ],
+  "key": "ENERGY expression · day.even.a",
+  "quote": "{el} brings Expression, a gentle measure that suits you. You talk and make things at your usual pace today, while nothing pushes you to say more.",
+  "problem": "repeats the action line \"at your usual pace\" word for word",
+  "fix": "{el} brings Expression, a gentle measure that suits you. You talk and make things in your ordinary way today, while nothing pushes you to say more.",
+  "auditors": [
+   "X-042",
+   "DB-008"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T06",
+  "severity": "TWEAK",
+  "criterion": "D1, C, section rule (trailing participle); no word twice on a page",
+  "pages": [
+   "M075",
+   "M083"
+  ],
+  "key": "ENERGY expression · month.even",
+  "quote": "{el} brings Expression this month, sitting evenly in your chart. You talk and make things in your usual way, at a pace that suits you.",
+  "problem": "\"usual\" and \"pace\" both return in the action line",
+  "fix": "{el} brings Expression this month, sitting evenly in your chart. You talk and make things as you normally do, at a rhythm that suits you.",
+  "auditors": [
+   "X-043",
+   "MB-024"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T07",
+  "severity": "TWEAK",
+  "criterion": "no word twice on a page",
+  "pages": [
+   "D070",
+   "D082"
+  ],
+  "key": "ENERGY body · day.core_even.a",
+  "quote": "{el} brings more Body, your own energy, to a chart that stands in balance. It adds a firm push without tipping you over, while your pace stays your own.",
+  "problem": "\"pace\" returns in the action line",
+  "fix": "{el} brings more Body, your own energy, to a chart that stands in balance. It adds a firm push without tipping you over, while your rhythm stays your own.",
+  "auditors": [
+   "X-044"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T08",
+  "severity": "TWEAK",
+  "criterion": "A2 ambiguity; A2, A3, C; A3 · C",
+  "pages": [
+   "D019",
+   "D058",
+   "D089",
+   "D096",
+   "D097",
+   "D098"
+  ],
+  "key": "TEMPLATED tpl_almanac · echo.day",
+  "quote": "At home you carry the month's pressure and the day's at once, along with a partner or the people you live with.",
+  "problem": "reads as if the reader carries the partner",
+  "fix": "At home, with a partner or the people you live with, you carry the month's pressure and the day's at once.",
+  "auditors": [
+   "X-047",
+   "DB-016",
+   "DA-031"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T09",
+  "severity": "TWEAK",
+  "criterion": "C",
+  "pages": [
+   "D043",
+   "D046"
+  ],
+  "key": "ENERGY action · day.grow.b",
+  "quote": "{el} brings Action, more of an energy that serves your chart. You find useful work today and choose where your effort goes.",
+  "problem": "\"You find\" opens two sentences on the page with ground.resists",
+  "fix": "{el} brings Action, more of an energy that serves your chart. You spot useful work today and choose where your effort goes.",
+  "auditors": [
+   "DA-034"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T10",
+  "severity": "TWEAK",
+  "criterion": "C · A2",
+  "pages": [
+   "D060"
+  ],
+  "key": "ENERGY body · day.core_even.b",
+  "quote": "{el} brings more Body, a measure of strength that fits you well. You stay on centre today and match your effort to each task you meet.",
+  "problem": "\"stay on centre\" is not an idiom; \"meet\" three times on the page",
+  "fix": "{el} brings more Body, a measure of strength that fits you well. You stay steady today and match your effort to each task in front of you.",
+  "auditors": [
+   "DA-035"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T11",
+  "severity": "TWEAK",
+  "criterion": "C (repeated word)",
+  "pages": [
+   "D004"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.clash.year",
+  "quote": "a family plan comes loose",
+  "problem": "\"loosens\" and \"loose\" in one headline",
+  "fix": "a family plan comes undone",
+  "auditors": [
+   "DB-038"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T12",
+  "severity": "TWEAK",
+  "criterion": "A1.7 · A2; A2 · A1.8 · A1.7; C (repeated word)",
+  "pages": [
+   "D004",
+   "D036",
+   "D040",
+   "D101",
+   "D109",
+   "D141"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.clash.year",
+  "quote": "News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you a slice of your plans.",
+  "problem": "\"a slice of your plans\" is not an idiom; \"plan\" three times on the page",
+  "fix": "News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you a slice of your time.",
+  "auditors": [
+   "DB-039",
+   "X-046",
+   "DA-023"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T13",
+  "severity": "TWEAK",
+  "criterion": "C (repeated word)",
+  "pages": [
+   "D103"
+  ],
+  "key": "ENERGY order · day.need.b",
+  "quote": "{el} brings Order, an energy your chart wants. You work inside a frame of rules and deadlines today and see each task through.",
+  "problem": "\"deadline\" repeats in the action line",
+  "fix": "{el} brings Order, an energy your chart wants. You work inside a frame of rules and set times today and see each task through.",
+  "auditors": [
+   "DB-040"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T14",
+  "severity": "TWEAK",
+  "criterion": "A2",
+  "pages": [
+   "M002"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.harm.year",
+  "quote": "You run into a coolness in the family you grew up in this month, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them.",
+  "problem": "the time phrase attaches to \"grew up in\"",
+  "fix": "This month you run into a coolness in the family you grew up in, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them.",
+  "auditors": [
+   "MA-035"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T15",
+  "severity": "TWEAK",
+  "criterion": "C",
+  "pages": [
+   "M020"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.punish.year",
+  "quote": "A family grievance from years back stays alive through this month, raised at each visit or call. You carry its weight between visits, as each mention reopens it.",
+  "problem": "\"visit\" and \"each\" twice",
+  "fix": "A family grievance from years back stays alive through this month, raised at each visit or call. You carry its weight in between, as every mention reopens it.",
+  "auditors": [
+   "MA-036"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T16",
+  "severity": "TWEAK",
+  "criterion": "C",
+  "pages": [
+   "M045"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.frame.day",
+  "quote": "You back a shared plan this month with a partner or the people you live with, and it gains strength. Over the weeks, your share of the work behind it grows.",
+  "problem": "\"share\" twice",
+  "fix": "You back a shared plan this month with a partner or the people you live with, and it gains strength. Over the weeks, your part of the work behind it grows.",
+  "auditors": [
+   "MA-037"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T17",
+  "severity": "TWEAK",
+  "criterion": "C",
+  "pages": [
+   "M055"
+  ],
+  "key": "ENERGY action · month.grow.b",
+  "quote": "{el} brings Action for a whole month, a drive your chart takes gladly. You trade and take paid work at a quicker pace, while each fresh deal wants its own hours.",
+  "problem": "\"take\" twice",
+  "fix": "{el} brings Action for a whole month, a drive your chart takes gladly. You trade and pick up paid work at a quicker pace, while each fresh deal wants its own hours.",
+  "auditors": [
+   "MA-038"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T18",
+  "severity": "TWEAK",
+  "criterion": "C",
+  "pages": [
+   "M057"
+  ],
+  "key": "ENERGY order · month.grow.b",
+  "quote": "{el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines give your weeks clear edges, while you give up some freedom to keep to them.",
+  "problem": "\"give\" twice",
+  "fix": "{el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines put clear edges on your weeks, while you give up some freedom to keep to them.",
+  "auditors": [
+   "MA-039"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T19",
+  "severity": "TWEAK",
+  "criterion": "A2, C; C, A2",
+  "pages": [
+   "M056",
+   "M119"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.harm.day",
+  "quote": "You and a partner or the people you live with misread each other in small ways this month. Each one is small, though together they wear down your evenings.",
+  "problem": "\"Each one\" has no noun; \"small\" twice",
+  "fix": "You and a partner or the people you live with misread each other in small ways this month. Each slip is slight, though together they wear down your evenings.",
+  "auditors": [
+   "MB-028",
+   "MA-041"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T20",
+  "severity": "TWEAK",
+  "criterion": "C",
+  "pages": [
+   "M085"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.bind.day",
+  "quote": "You tie yourself more firmly to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care.",
+  "problem": "\"firm\" twice on the page with the Order headline",
+  "fix": "You tie yourself more closely to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care.",
+  "auditors": [
+   "MA-042"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-T21",
+  "severity": "TWEAK",
+  "criterion": "C (a word twice in one unit)",
+  "pages": [
+   "M095"
+  ],
+  "key": "ENERGY action · month.need.b",
+  "quote": "{el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each wants a quick decision.",
+  "problem": "\"wants\" twice with two subjects",
+  "fix": "{el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each needs a quick decision.",
+  "auditors": [
+   "MB-027"
+  ],
+  "verified": true
+ },
+ {
+  "id": "ALM-m001",
+  "severity": "MINOR",
+  "criterion": "C, D4 (repetition across pages)",
+  "pages": [
+   "M008",
+   "M030",
+   "M035",
+   "M050",
+   "M053",
+   "M056",
+   "M066",
+   "M093",
+   "M120",
+   "M122",
+   "M133",
+   "M146",
+   "M154"
+  ],
+  "key": "ENERGY * · month.grow · ENERGY * · month.need",
+  "quote": "\"more of an outlet that serves your chart\" · \"more of an energy that serves your chart\" · \"more of a discipline that serves your chart\" · \"more of a support that serves your chart\" · \"an energy / an outlet / a shelter / a strength your chart runs short of\"",
+  "problem": "One sentence frame is stamped across four functions, so a reader meets the same sentence with one noun changed every second month (M050, M053 and M056 are one reader).",
+  "fix": "Vary the frame per function as the `.b` lines do (\"a guiding hand your chart welcomes\", \"a drive your chart wants\"). For Mind grow: \"{el} brings Mind this month, a support your chart puts to good use. You take in advice and new ideas, while study and rest want clear hours in your week.\"",
+  "auditors": [
+   "MB-036"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m002",
+  "severity": "MINOR",
+  "criterion": "A1.7",
+  "pages": [
+   "D140"
+  ],
+  "key": "ENERGY action · day.even.a",
+  "quote": "\"a share of work that suits your chart … what you earn keeps pace with it\"",
+  "problem": "The reader on this page is 14, and the line assumes she works and earns.",
+  "fix": "\"{el} brings Action, a workload that suits your chart. You put in a normal day's effort, then get back about what you gave.\"",
+  "auditors": [
+   "DB-014"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m003",
+  "severity": "MINOR",
+  "criterion": "A1.9",
+  "pages": [
+   "D051",
+   "D059"
+  ],
+  "key": "ENERGY action · day.grow.a",
+  "quote": "\"your effort carries further than it did yesterday\"",
+  "problem": "Stems pair by element, so on every second such day yesterday carried the same energy; \"task\" also repeats with the action line.",
+  "fix": "\"{el} brings Action, a push your chart welcomes. Whatever you pick up today wants a little more drive, while your effort carries further than usual.\"",
+  "auditors": [
+   "X-024",
+   "DA-018",
+   "DB-013"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-018",
+    "problem": "The line cannot know yesterday, which for this reader was also a growing day.",
+    "fix": "{el} brings Action, a push your chart welcomes. Each task you pick up today wants a little more drive, while your effort carries further than usual."
+   },
+   {
+    "id": "DB-013",
+    "problem": "A shared line cannot know what yesterday was, and yesterday may have been a stronger Action day.",
+    "fix": "\"{el} brings Action, a push your chart welcomes. Each task you pick up today wants a little more drive, then repays the effort you give it.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m004",
+  "severity": "MINOR",
+  "criterion": "A1.2 distinct functions (子平真诠: 财 is 我克, 官杀 is 克我)",
+  "pages": [
+   "D105",
+   "D128"
+  ],
+  "key": "ENERGY action · day.heavy.a",
+  "quote": "\"You take on offers and demands past your strength\"",
+  "problem": "\"Demands\" from outside is Order's word, used in three Order heavy lines.",
+  "fix": "\"{el} brings Action, an energy your chart does better without. You reach for more offers than your strength covers, as each one drains what you need elsewhere.\"",
+  "auditors": [
+   "X-014"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m005",
+  "severity": "MINOR",
+  "criterion": "A1.9 (an outcome and a sum)",
+  "pages": [
+   "M077"
+  ],
+  "key": "ENERGY action · month.even",
+  "quote": "\"while pay keeps step with them\"",
+  "problem": "The chart cannot know that pay keeps up with effort, and the line assumes paid work.",
+  "fix": "\"{el} brings Action this month, in a measure your chart takes without strain. You give each week your normal hours of effort, and no part of it asks for extra.\"",
+  "auditors": [
+   "MB-021"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m006",
+  "severity": "MINOR",
+  "criterion": "A1.9 a sum · A1.7",
+  "pages": [
+   "M078"
+  ],
+  "key": "ENERGY action · month.even.b",
+  "quote": "\"Money comes in at its regular rate\"",
+  "problem": "The chart cannot know the reader's income, and money is the subject.",
+  "fix": "\"{el} brings Action for a whole month, a level your chart meets evenly. You put in the effort your days normally carry, while what comes back keeps to its regular rate.\"",
+  "auditors": [
+   "X-025",
+   "MA-017"
+  ],
+  "rulings": [
+   "ALM-B8",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-017",
+    "problem": "It states the reader's income as a fact.",
+    "fix": "\"{el} brings Action for a whole month, a load your chart carries evenly. You work and earn at your own rhythm, since the month adds no push you have to match.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m007",
+  "severity": "MINOR",
+  "criterion": "A1.3 · A1.7",
+  "pages": [
+   "M053"
+  ],
+  "key": "ENERGY action · month.grow",
+  "quote": "\"Week by week you pick up new jobs, and each one claims a share of your hours.\"",
+  "problem": "A helping line with no gain in it, and it assumes a job.",
+  "fix": "\"{el} brings Action this month, more of an energy that serves your chart. Week by week you put your effort where it earns, and each gain claims a share of your hours.\"",
+  "auditors": [
+   "X-016",
+   "MB-020"
+  ],
+  "rulings": [
+   "ALM-B6",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-020",
+    "problem": "\"New jobs\" reads as new employment every week, on a 正财 page whose Career pair favours \"Reliable daily work\".",
+    "fix": "\"{el} brings Action this month, more of an energy that serves your chart. Week by week you take on new pieces of work, and each one claims a share of your hours.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m008",
+  "severity": "MINOR",
+  "criterion": "A1.2 · A1.8",
+  "pages": [
+   "M114"
+  ],
+  "key": "ENERGY action · month.heavy",
+  "quote": "\"On too many fronts you meet demands, and by the third week your effort is spread thin.\"",
+  "problem": "It reads as Order heavy and puts a date on the cost.",
+  "fix": "\"{el} brings Action for a whole month, a pull your chart would rather set down. You chase gains on too many fronts, until your effort is spread thin.\"",
+  "auditors": [
+   "X-015",
+   "MB-022"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-022",
+    "problem": "\"By the third week\" dates the cost, which no month pillar can do.",
+    "fix": "\"{el} brings Action for a whole month, a pull your chart would rather set down. On too many fronts you meet demands, until your effort is spread thin.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m009",
+  "severity": "MINOR",
+  "criterion": "A1.2 (子平真诠 论财: 正财 is steady, earned income, 偏财 is the opening and the windfall), A1.10, A2",
+  "pages": [
+   "M008",
+   "M035",
+   "M133",
+   "M154"
+  ],
+  "key": "ENERGY action · month.need",
+  "quote": "\"At work and in trade you find new openings, and each one needs your own push.\"",
+  "problem": "\"In trade\" is not a word this reader uses, the openings are stated as found, and on the two 正财 months (M133, M154) the line reads as 偏财 above pairs that favour \"Reliable daily work over a flashy distraction\" and \"A set monthly deposit over a gamble on a tip\".",
+  "fix": "\"{el} brings Action for a whole month, an energy your chart runs short of. You see more worth going after in your work, and each gain needs your own push.\"",
+  "auditors": [
+   "MB-019"
+  ],
+  "rulings": [
+   "ALM-B6",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m010",
+  "severity": "MINOR",
+  "criterion": "A1 (10), C",
+  "pages": [
+   "M013"
+  ],
+  "key": "ENERGY action · month.need.b",
+  "quote": "\"You spot chances to earn in unfamiliar places, though each wants a quick decision.\"",
+  "problem": "The line reads as windfall chances while the 正财 pairs under it favour \"Reliable daily work over a flashy distraction\" and \"A set monthly deposit over a gamble on a tip\", and \"wants\" appears twice.",
+  "fix": "\"{el} brings Action this month, a drive your chart wants. You see more ways to earn from your effort, though each one takes a decision only you can make.\"",
+  "auditors": [
+   "MA-012"
+  ],
+  "rulings": [
+   "ALM-B6",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m011",
+  "severity": "MINOR",
+  "criterion": "A1.2 · D2",
+  "pages": [
+   "D009",
+   "D012",
+   "D026"
+  ],
+  "key": "ENERGY body · day.core_over.a",
+  "quote": "\"You push harder than the hours call for, at a cost to your stamina.\"",
+  "problem": "Excess Body is too much force, not a shortage of it, so a cost to stamina reads as Underfueled; the headline above it says \"makes you dig in\".",
+  "fix": "\"{el} brings more Body, your own energy, when your chart does better without it. You push harder than the hours call for, while small points turn into contests you keep going.\"",
+  "auditors": [
+   "X-012"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m012",
+  "severity": "MINOR",
+  "criterion": "A1.10 · D3 (子平真诠 论比劫)",
+  "pages": [
+   "D018",
+   "D021",
+   "D042",
+   "D044",
+   "D135"
+  ],
+  "key": "ENERGY body · day.core_over.b",
+  "quote": "\"You take on more than your share, while the people near you carry the extra load.\"",
+  "problem": "The sentence contradicts itself on first read, differs from `.a` and from the month lines on what excess Body is, and the action line under it says \"hand one load to someone else\".",
+  "fix": "\"{el} brings more Body, the energy you are made of, when it weighs on you. You hold your ground on small points today, while the people near you work around you.\"",
+  "auditors": [
+   "X-011",
+   "DA-005",
+   "DB-006"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-005",
+    "problem": "The sentence says the reader takes the extra and then that others carry it, and the action line under it (\"hand one load to someone else\") then asks for what the line says has happened.",
+    "fix": "{el} brings more Body, the energy you are made of, when it weighs on you. You take on more than your share today and keep hold of work that others would carry."
+   },
+   {
+    "id": "DB-006",
+    "problem": "The sentence contradicts itself: if the reader takes on more than their share, the people near them do not carry the extra.",
+    "fix": "\"{el} brings more Body, the energy you are made of, when it weighs on you. You take on more than your share today, then find it hard to let anyone help.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m013",
+  "severity": "MINOR",
+  "criterion": "A1.9 (ruling D2 A, Best Hours retired)",
+  "pages": [
+   "D108"
+  ],
+  "key": "ENERGY body · day.core_under.b",
+  "quote": "\"By midday you find new strength in a tired will\"",
+  "problem": "The chart gives no hour of the day, and Best Hours were retired.",
+  "fix": "{el} brings more Body, an energy your chart runs low on. You find new strength in a tired will today, while every meeting tests how firmly you stand.",
+  "auditors": [
+   "DA-019"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m014",
+  "severity": "MINOR",
+  "criterion": "A2, A1.8, A1.10",
+  "pages": [
+   "M072"
+  ],
+  "key": "ENERGY body · month.core_even",
+  "quote": "\"You run at an even stamina from the first week to the last.\"",
+  "problem": "\"Run at an even stamina\" is a broken idiom, and the promise of an even month from start to finish sits above a landing that says \"the weeks give you little rest\".",
+  "fix": "\"{el} brings more Body this month, a measure your balanced chart takes in calmly. You bring the same strength to each week as you do in any other month.\"",
+  "auditors": [
+   "MB-023"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m015",
+  "severity": "MINOR",
+  "criterion": "A1.2 distinct functions",
+  "pages": [
+   "M106"
+  ],
+  "key": "ENERGY body · month.core_under.b",
+  "quote": "\"a support your chart welcomes\"",
+  "problem": "\"Support\" is Mind's noun in seven shown Mind lines.",
+  "fix": "\"{el} brings more Body for a whole month, a strength your chart welcomes. You get your stamina back in legs and lungs, while the extra force wants an outlet in your days.\"",
+  "auditors": [
+   "X-050",
+   "MA-015"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-015",
+    "problem": "It is a claim about the reader's physical health, which a chart cannot know and which is false for a reader who is ill.",
+    "fix": "\"{el} brings more Body for a whole month, a support your chart welcomes. You find more staying power for your own work, while the extra force wants an outlet in your days.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m016",
+  "severity": "MINOR",
+  "criterion": "D1, A3",
+  "pages": [
+   "D073"
+  ],
+  "key": "ENERGY expression · day.even.a · TEMPLATED tpl_almanac · rule.even",
+  "quote": "\"You talk and make things at your usual pace today\" then \"Use your Expression at your usual pace.\"",
+  "problem": "The energy line and the action line under it are the same phrase, so the action line adds nothing.",
+  "fix": "\"{el} brings Expression, a gentle measure that suits you. You talk and make things as you do on any ordinary day, while nothing pushes you to say more.\"",
+  "auditors": [
+   "DB-008"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac",
+  "note": "owner-adopted action rule (ALM-AR1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m017",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": [
+   "D064"
+  ],
+  "key": "ENERGY expression · day.even.b",
+  "quote": "\"You talk easily today, and your words come out without effort.\"",
+  "problem": "The second sentence says one thing twice.",
+  "fix": "\"{el} brings Expression, at a level that neither lifts nor tires you. You talk easily today, then stop when you have said enough.\"",
+  "auditors": [
+   "DB-009"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m018",
+  "severity": "MINOR",
+  "criterion": "A1.2",
+  "pages": [
+   "D098",
+   "D101"
+  ],
+  "key": "ENERGY expression · day.heavy.b",
+  "quote": "\"chatter and small chores\"",
+  "problem": "Chores are not Expression.",
+  "fix": "\"{el} brings Expression, more output than your chart can use. Bit by bit you spend your energy on chatter and small performances today.\"",
+  "auditors": [
+   "X-027"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m019",
+  "severity": "MINOR",
+  "criterion": "D1, C, section rule (trailing participle)",
+  "pages": [
+   "M075",
+   "M083"
+  ],
+  "key": "ENERGY expression · month.even",
+  "quote": "\"sitting evenly in your chart. You talk and make things in your usual way, at a pace that suits you.\"",
+  "problem": "The first sentence trails off on a participle, and \"usual\" and \"pace\" return in the action line (\"Use your Expression at your usual pace.\"), so the two parts say one thing.",
+  "fix": "\"{el} brings Expression this month, which your chart holds evenly. You talk and make things the way you do in any other week.\"",
+  "auditors": [
+   "MB-024"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m020",
+  "severity": "MINOR",
+  "criterion": "C (a word three times in one unit)",
+  "pages": [
+   "M030",
+   "M050"
+  ],
+  "key": "ENERGY expression · month.grow",
+  "quote": "\"more of an outlet … You share more of what you make, and each reply wants more of your time.\"",
+  "problem": "\"More\" comes three times in two sentences.",
+  "fix": "\"{el} brings Expression this month, an outlet that serves your chart. You show more of what you make, and each reply wants some of your time.\"",
+  "auditors": [
+   "MB-026"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call; filed as a TWEAK by an auditor, not landed (see tweaks-dropped.json)"
+ },
+ {
+  "id": "ALM-m021",
+  "severity": "MINOR",
+  "criterion": "A1 (8, 10), AM1",
+  "pages": [
+   "M100"
+  ],
+  "key": "ENERGY expression · month.heavy",
+  "quote": "\"as your strength runs low by the last week\"",
+  "problem": "It dates how the month ends, and its picture of overwork argues with the 食神 heavy pairs (\"drifting at ease\", \"comfort snacks\").",
+  "fix": "\"{el} brings Expression for a whole month, more than your chart can use. You start many things and show them early, while each one takes strength you are short of.\"",
+  "auditors": [
+   "MA-014"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m022",
+  "severity": "MINOR",
+  "criterion": "D4 (no charge), A1.8",
+  "pages": [
+   "M102"
+  ],
+  "key": "ENERGY expression · month.heavy.b",
+  "quote": "\"You pour your days into chatter and display\"",
+  "problem": "It charges the reader with chatter and showing off as a fact of the month, which is unkind and uncheckable.",
+  "fix": "\"{el} brings Expression this month, an outlet your chart does better without. You say and show more than the days need, until you keep little energy for yourself.\"",
+  "auditors": [
+   "MB-025"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m023",
+  "severity": "MINOR",
+  "criterion": "A1.8 · A1.9",
+  "pages": [
+   "M094"
+  ],
+  "key": "ENERGY expression · month.need.b",
+  "quote": "\"while listeners turn up who want to hear you\"",
+  "problem": "It forecasts how other people behave, and differs from its twin `month.need`.",
+  "fix": "\"{el} brings Expression this month, a voice your chart wants. You put unspoken thoughts into words, while saying them aloud takes some nerve.\"",
+  "auditors": [
+   "X-019",
+   "MA-013"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-013",
+    "problem": "It says how other people behave, names no cost and repeats \"want\".",
+    "fix": "\"{el} brings Expression this month, a voice your chart wants. You put unspoken thoughts into words, though saying them aloud leaves you more exposed than silence did.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m024",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D062"
+  ],
+  "key": "ENERGY mind · day.grow.b",
+  "quote": "\"You read and study with ease today, though what you take in needs your full attention.\"",
+  "problem": "\"With ease\" and \"needs your full attention\" pull against each other in one sentence.",
+  "fix": "\"{el} brings Mind, backing that builds you up. You read and study with ease today, then keep what you give your full attention to.\"",
+  "auditors": [
+   "DB-015"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m025",
+  "severity": "MINOR",
+  "criterion": "A1.8, A4",
+  "pages": [
+   "D109"
+  ],
+  "key": "ENERGY mind · day.need.a",
+  "quote": "\"You meet a clear thought or a kind word today\"",
+  "problem": "The line hands the reader an event from outside, where 印 as a needed energy is the reader's readiness to take support in.",
+  "fix": "\"{el} brings Mind, a support your chart runs short of. You take in advice and kind words more easily today, when you stop to listen.\"",
+  "auditors": [
+   "DB-011"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m026",
+  "severity": "MINOR",
+  "criterion": "A1.8 · A1.9 · A2",
+  "pages": [
+   "D113"
+  ],
+  "key": "ENERGY mind · day.need.b",
+  "quote": "\"the energy that nourishes you and one your chart wants. Today you find someone who backs you unprompted\"",
+  "problem": "The opener has to be parsed twice, and the line forecasts another person's act. On D113 it sits over the 偏印 pair \"A desk to yourself over an open office\".",
+  "fix": "\"{el} brings Mind, a backing your chart wants. You take help when it is offered today, while your thinking stands on firmer ground.\"",
+  "auditors": [
+   "X-017",
+   "DB-010"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-010",
+    "problem": "An energy line forecasts another person's act and its result as fact.",
+    "fix": "\"{el} brings Mind, the energy that nourishes you and one your chart wants. When someone offers you backing today, you take it, then think from firmer ground.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m027",
+  "severity": "MINOR",
+  "criterion": "A1 (points 8, 9) · A2",
+  "pages": [],
+  "key": "ENERGY mind · month.even.b",
+  "quote": "\"Help and learning arrive on schedule, while you spend no extra effort on them.\"",
+  "problem": "Help arriving \"on schedule\" is a promise about other people, and the phrase is odd for help.",
+  "fix": "\"{el} brings Mind for a whole month, an even supply of support for your chart. You study and lean on others in your normal measure, and spend no extra effort on either.\"",
+  "auditors": [
+   "YA-016"
+  ],
+  "rulings": [
+   "ALM-B8",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m028",
+  "severity": "MINOR",
+  "criterion": "A1.8",
+  "pages": [
+   "M121"
+  ],
+  "key": "ENERGY mind · month.need.b",
+  "quote": "\"You accept help from an unexpected side\"",
+  "problem": "It forecasts where help comes from.",
+  "fix": "\"{el} brings Mind this month, a support your chart wants. You let yourself be helped and taught, though taking it in costs you a slower week.\"",
+  "auditors": [
+   "X-018",
+   "MA-016"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-016",
+    "problem": "\"from an unexpected side\" is not idiomatic, it forecasts help arriving, and \"week\" sits oddly in a month line.",
+    "fix": "\"{el} brings Mind this month, a support your chart wants. You let other people help and teach you, though taking it in slows your pace.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m029",
+  "severity": "MINOR",
+  "criterion": "A1 (points 8, 9)",
+  "pages": [],
+  "key": "ENERGY order · day.even.a",
+  "quote": "\"Requests come in at a sensible rate today\"",
+  "problem": "It states how other people will behave today, and the reader is not the subject of the clause that carries the claim.",
+  "fix": "\"{el} brings Order, a mild dose of duty your chart takes calmly. You handle what is expected of you today at your normal rate, and work through the hours without strain.\"",
+  "auditors": [
+   "YA-015"
+  ],
+  "rulings": [
+   "ALM-B8",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m030",
+  "severity": "MINOR",
+  "criterion": "A2, A1.8",
+  "pages": [
+   "D049",
+   "D080"
+  ],
+  "key": "ENERGY order · day.grow.b",
+  "quote": "\"You hold your work to a standard that gets checked today, and the care behind it has to show.\"",
+  "problem": "\"Gets checked today\" forecasts an inspection, \"has to show\" is clumsy, and with the clash landing it puts \"work\" on the page four times.",
+  "fix": "\"{el} brings Order, a discipline your chart benefits from. You hold what you do to a clear standard today, then let the care behind it show.\"",
+  "auditors": [
+   "DB-012"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m031",
+  "severity": "MINOR",
+  "criterion": "A1.7 · A1.9",
+  "pages": [
+   "M020",
+   "M126"
+  ],
+  "key": "ENERGY order · month.need.b",
+  "quote": "\"lines set by someone above you\"",
+  "problem": "It assumes a boss and states another person's act.",
+  "fix": "\"{el} brings Order this month, a discipline your chart runs short of. You work to clear lines you did not draw yourself, while your weeks get a firmer frame.\"",
+  "auditors": [
+   "X-051",
+   "MA-011"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-011",
+    "problem": "It assumes a boss, which no gate on the page names.",
+    "fix": "\"{el} brings Order this month, a discipline your chart runs short of. You work to clearer lines than you set yourself, so your weeks get a firmer frame.\""
+   }
+  ],
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m032",
+  "severity": "MINOR",
+  "criterion": "A1.2, D3",
+  "pages": [
+   "D064",
+   "D073",
+   "D084",
+   "D105",
+   "D128",
+   "D140"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.energy.action.release · TEMPLATED tpl_almanac · head.energy.action.even",
+  "quote": "\"Metal piles tasks on you\" · \"Earth gives you a fair load\"",
+  "problem": "Action is 财, what the reader goes after, and both halves read as duty laid on from outside, which is Order (\"Water presses on you\"); the grow half (\"widens your reach\") names a different force.",
+  "fix": "Release: \"{el} stretches you too thin\". Even: \"{el} keeps your reach steady\".",
+  "auditors": [
+   "DB-027"
+  ],
+  "rulings": [
+   "ALM-B6",
+   "ALM-B8"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m033",
+  "severity": "MINOR",
+  "criterion": "A1.3 helping must not read as a burden · B test 2",
+  "pages": [
+   "D004",
+   "D007",
+   "D016",
+   "D047",
+   "D054",
+   "D058",
+   "D089",
+   "D091",
+   "M002",
+   "M030",
+   "M033",
+   "M050",
+   "M052",
+   "M094",
+   "Y003"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.energy.expression.grow",
+  "quote": "\"{el} loosens your tongue\"",
+  "problem": "The idiom means saying more than is wise, which is the heavy state, and it heads every helping Expression page.",
+  "fix": "\"{el} gives you a voice\"",
+  "auditors": [
+   "X-013",
+   "MA-034"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-034",
+    "problem": "The idiom means talking too freely, so a helping month reads as a slip, and on M002 it seems to cause the relative's hurt beside it.",
+    "fix": "\"{el} frees your voice\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m034",
+  "severity": "MINOR",
+  "criterion": "A1 (point 2)",
+  "pages": [],
+  "key": "TEMPLATED tpl_almanac · head.energy.mind.even",
+  "quote": "\"{el} sits quietly with you\"",
+  "problem": "It could head any function; nothing in it says Mind, where the grow and release halves say \"thinking\" and \"in your head\".",
+  "fix": "\"{el} keeps your thinking steady\"",
+  "auditors": [
+   "YA-014"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m035",
+  "severity": "MINOR",
+  "criterion": "A1 (point 8)",
+  "pages": [
+   "Y136"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.bind.month",
+  "quote": "\"a work alliance takes shape\"",
+  "problem": "It announces an alliance as formed.",
+  "fix": "\"work pulls you into its plans\"",
+  "auditors": [
+   "YA-007"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m036",
+  "severity": "MINOR",
+  "criterion": "A2, A1 (6)",
+  "pages": [
+   "M033",
+   "M055",
+   "M106"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.clash.hour",
+  "quote": "\"a plan for later moves\"",
+  "problem": "\"later moves\" reads as a noun phrase on first pass, and \"moves\" is too light for a clash.",
+  "fix": "\"a long plan is shaken\"",
+  "auditors": [
+   "MA-009"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m037",
+  "severity": "MINOR",
+  "criterion": "A1 (6, 10)",
+  "pages": [
+   "M074",
+   "M150"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.clash.month",
+  "quote": "\"work pushes back\"",
+  "problem": "It reads as resistance, the opposite of the landing's \"gives way\", and as too mild for a clash.",
+  "fix": "\"a work routine gives way\"",
+  "auditors": [
+   "MA-008"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m038",
+  "severity": "MINOR",
+  "criterion": "A1 (10), C",
+  "pages": [
+   "M057",
+   "M078",
+   "M094",
+   "M100",
+   "Y130",
+   "Y155"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.clash.year",
+  "quote": "\"a family plan comes loose\"",
+  "problem": "The landing is about a role and the reader's place, not a plan, and on M094 the half sits beside \"loosens your tongue\".",
+  "fix": "\"your place in the family shifts\"",
+  "auditors": [
+   "MA-005",
+   "YA-006"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "YA-006",
+    "problem": "It states an event in the family as fact.",
+    "fix": "\"old family arrangements get shaken\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m039",
+  "severity": "MINOR",
+  "criterion": "humanized test 2",
+  "pages": [
+   "M077"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.frame.day",
+  "quote": "\"a home matter gathers force\"",
+  "problem": "\"A home matter\" is a phrase nobody says, and it hides what the landing states plainly, a shared plan.",
+  "fix": "\"a shared plan at home builds\"",
+  "auditors": [
+   "MB-018"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m040",
+  "severity": "MINOR",
+  "criterion": "A1.9",
+  "pages": [
+   "M023",
+   "M118"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.frame.year",
+  "quote": "\"your family gathers round\"",
+  "problem": "It states other people's act as fact, and it reads as comfort while the landing reads as a call on the reader's strength.",
+  "fix": "\"your first family draws on your strength\"",
+  "auditors": [
+   "MB-010"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m041",
+  "severity": "MINOR",
+  "criterion": "A1.10",
+  "pages": [
+   "D019",
+   "D089",
+   "Y151"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.harm.day",
+  "quote": "\"a small word at home stings\" against \"takes a look or a tone of yours the wrong way\"",
+  "problem": "The headline says a word stings, and reads as the reader being stung; the landing says a look or tone of the reader's is misread.",
+  "fix": "\"a small moment at home is misread\"",
+  "auditors": [
+   "DB-030",
+   "YA-008"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "YA-008",
+    "problem": "The headline names a spoken word and the landing names a resentment that stays \"unspoken\"; a single small word is also a day-sized image on a year.",
+    "fix": "\"small things at home wear thin\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m042",
+  "severity": "MINOR",
+  "criterion": "A1.7 · A1.9",
+  "pages": [
+   "D005",
+   "D038",
+   "D082",
+   "D132",
+   "M133",
+   "Y131",
+   "Y139"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.harm.hour · TEMPLATED tpl_almanac · head.land.bind.hour · TEMPLATED tpl_almanac · head.land.punish.hour",
+  "quote": "\"someone younger pulls away\" · \"the young test your patience\" · \"someone younger leans closer\"",
+  "problem": "The headline states that a younger person exists and what they do, with none of the landing's \"or\".",
+  "fix": "harm: \"and a later plan loses its shine\" · punish: \"and an old delay comes back\" · bind: \"and a later plan draws you in\"",
+  "auditors": [
+   "DA-025",
+   "MB-014",
+   "YA-005"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-014",
+    "problem": "It states another person's act, and \"younger\" does not match the landing's \"someone you teach or look after\", who for a reader of 49 is as likely to be older.",
+    "fix": "\"a gap opens with someone you guide\""
+   },
+   {
+    "id": "YA-005",
+    "problem": "It forecasts one person's act and assumes a younger person in the reader's life; the gate also covers plans for later.",
+    "fix": "\"your tie to those after you thins\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m043",
+  "severity": "MINOR",
+  "criterion": "A1 (7, 9)",
+  "pages": [
+   "M002",
+   "M102"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.harm.year",
+  "quote": "\"an older relative's remark hurts\"",
+  "problem": "It names a person and a hurt, and the landing says a word was \"taken badly\", which could be the reader's own.",
+  "fix": "\"a family tie cools\"",
+  "auditors": [
+   "MA-006",
+   "MB-013"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-013",
+    "problem": "The headline names who speaks and that it hurts, while the landing below says a word was \"taken badly\" or a call was left unreturned, with no older relative in it.",
+    "fix": "\"your first family turns cooler\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m044",
+  "severity": "MINOR",
+  "criterion": "A1 (7, 9)",
+  "pages": [
+   "M008",
+   "M086",
+   "M126"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.punish.hour",
+  "quote": "\"the young test your patience\"",
+  "problem": "The headline keeps only the half that assumes young people in a 34-year-old's life and says how they behave.",
+  "fix": "\"a long plan hits the same snag\"",
+  "auditors": [
+   "MA-010",
+   "MB-005"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-005",
+    "problem": "\"The young\" is a class of people behaving in a stated way, which no chart knows, and it reads as a grumble on a page for a 31-year-old.",
+    "fix": "\"you defend the same rule again\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m045",
+  "severity": "MINOR",
+  "criterion": "A1 (10)",
+  "pages": [
+   "M025",
+   "M066",
+   "M116",
+   "M154",
+   "Y127"
+  ],
+  "key": "TEMPLATED tpl_almanac · head.land.punish.month",
+  "quote": "\"a work dispute grinds on\"",
+  "problem": "A dispute is between people, while the landing names a process that jams or an unpopular rule.",
+  "fix": "\"an old work snag grinds on\"",
+  "auditors": [
+   "MA-007",
+   "MB-017",
+   "YA-004"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-017",
+    "problem": "The headline promises a dispute between people, while the landing names \"a process that jams or a rule few people like\".",
+    "fix": "\"the same snag at work returns\""
+   },
+   {
+    "id": "YA-004",
+    "problem": "The headline states a dispute as fact and the landing under it speaks of scrutiny, not a dispute.",
+    "fix": "\"an old strain at work returns\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m046",
+  "severity": "MINOR",
+  "criterion": "A3 · B (tests 4, 6) · D2",
+  "pages": [],
+  "key": "TEMPLATED tpl_almanac · mark.decade (with head.mark.decade · PUSH · mark.decade)",
+  "quote": "\"You see each year inside it against this new backdrop.\"",
+  "problem": "The second sentence is an unexplained image with nothing the reader could check, and the same turn is called a \"cycle\" here, a \"chapter\" in the headline, a \"season\" in the reminder and a \"decade\" in the engine rows.",
+  "fix": "\"Around this part of the year you step into the next decade of your life. You meet the same work, home and people with a different energy behind you.\" Then use one word, decade, in all three units.",
+  "auditors": [
+   "YA-013"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-O047",
+  "severity": "MINOR",
+  "criterion": "OTHER · C",
+  "pages": [
+   "Y061",
+   "Y124"
+  ],
+  "key": "GOD qisha · year_domain.Growth (against rule.order.grow and qisha Career)",
+  "quote": "\"a deadline or a tough brief or a role with real stakes\"",
+  "problem": "\"Deadline\" stands in the USE IT line and in two domain lines on one page.",
+  "fix": "\"You grow fastest this year where something forces you to, a tough brief or a role with real stakes.\"",
+  "auditors": [
+   "YA-038"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-m048",
+  "severity": "MINOR",
+  "criterion": "A1 (point 10) · C",
+  "pages": [
+   "Y081",
+   "Y139",
+   "Y143"
+  ],
+  "key": "TEMPLATED tpl_almanac · ground.matches",
+  "quote": "\"Under it runs more Fire. You take it at full strength.\"",
+  "problem": "On an Even page it follows \"at an even level\" (Y081) or \"your chart can take it or leave it\" (Y139, Y143) with \"full strength\", and \"take\" then recurs across the page.",
+  "fix": "\"Under it runs more {el}. You meet the same energy twice over.\"",
+  "auditors": [
+   "YA-010"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m049",
+  "severity": "MINOR",
+  "criterion": "A1.3, B (test 6)",
+  "pages": [
+   "D026",
+   "D031",
+   "D044",
+   "D049",
+   "D054",
+   "D059",
+   "D073",
+   "D089",
+   "D097",
+   "D113",
+   "M002",
+   "M013",
+   "M027",
+   "M045",
+   "M056",
+   "M068",
+   "M077",
+   "M093",
+   "M106",
+   "M120",
+   "M126"
+  ],
+  "key": "TEMPLATED tpl_almanac · ground.presses",
+  "quote": "\"You take the two as one steady pressure.\"",
+  "problem": "\"Pressure\" reads as a burden on pages whose meter says \"Lifts you\" or \"Leans with you\" (D049, D054, D073, D089), the sentence gives the reader nothing to notice, and \"You take\" collides with \"You take on more than your share\" on D044.",
+  "fix": "\"Under it runs {ground}, which the {el} shapes. You get the energy in firm control, with some force spent.\"",
+  "auditors": [
+   "DB-005",
+   "MA-019",
+   "MB-031"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-019",
+    "problem": "On a helping month it calls a welcome energy a pressure (M068: \"a comfort your chart is pleased to have\", then \"steady pressure\"), and it leaves out what a stem shaping its branch does, which is spend part of its strength.",
+    "fix": "\"Under it runs {ground}, which the {el} shapes. Part of its strength goes on that, so less of it comes to you.\""
+   },
+   {
+    "id": "MB-031",
+    "problem": "On a month the chart needs (M093 \"Lifts you\", M120 \"Leans with you\") the ground line calls the energy a pressure, when a stem that shapes its branch (干克支) only means the energy arrives firm and in command of its ground.",
+    "fix": "\"Under it runs {ground}, which the {el} shapes. You get the energy firm, with its ground held in check.\" (slots as the unit holds them)"
+   }
+  ],
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m050",
+  "severity": "MINOR",
+  "criterion": "A1.4, A1.10, C",
+  "pages": [
+   "D006",
+   "D009",
+   "D022",
+   "D037",
+   "D042",
+   "D080",
+   "D084",
+   "D091",
+   "D111"
+  ],
+  "key": "TEMPLATED tpl_almanac · ground.resists",
+  "quote": "\"You find yourself pulled in two directions at once.\"",
+  "problem": "The relation is right, the consequence is not: a branch that shapes the stem cuts the stem's force (截脚, 三命通会 on stem and branch), it does not split the reader, and on D006 it sits two lines under \"you put your strength in one clear direction\".",
+  "fix": "\"Under it runs {ground}, which shapes the {el}. You get the energy held in check, at less than full strength.\"",
+  "auditors": [
+   "DB-004"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m051",
+  "severity": "MINOR",
+  "criterion": "hedge law (\"you can\", literal)",
+  "pages": [
+   "D108",
+   "D112",
+   "D149",
+   "M106",
+   "M122",
+   "M150",
+   "Y107"
+  ],
+  "key": "TEMPLATED tpl_almanac · rule.body.grow",
+  "quote": "\"the load only you can carry\"",
+  "problem": "The banned string is there, though not as a capacity claim; the rule is owner-adopted (ALM-AR1 A), so this is the owner's call.",
+  "fix": "\"Use your Body on the load that is yours alone.\"",
+  "auditors": [
+   "X-041",
+   "DA-006"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-006",
+    "problem": "The banned \"you can\" is in the line.",
+    "fix": "Use your Body on the load that is yours alone to carry."
+   }
+  ],
+  "note": "owner-adopted action rule (ALM-AR1 A): the owner's call; filed as a TWEAK by an auditor, not landed (see tweaks-dropped.json)"
+ },
+ {
+  "id": "ALM-m052",
+  "severity": "MINOR",
+  "criterion": "A2 · humanized test 2",
+  "pages": [
+   "D009",
+   "D012",
+   "D018",
+   "D021",
+   "D026",
+   "D042",
+   "D044",
+   "D135",
+   "M028",
+   "M045",
+   "Y155"
+  ],
+  "key": "TEMPLATED tpl_almanac · rule.body.release",
+  "quote": "\"Use your Body to hand one load to someone else.\"",
+  "problem": "Read aloud it means the physical body lifting a load across, which is the opposite of the rule (do less yourself).",
+  "fix": "Use your Body sparingly, and hand one load to someone else.",
+  "auditors": [
+   "DA-007",
+   "DB-007",
+   "MA-020",
+   "YA-011"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-007",
+    "problem": "Read plainly it tells the reader to use their body to pass something over, and no friend would say it.",
+    "fix": "\"Use your Body on the one load that is yours, and hand another on.\""
+   },
+   {
+    "id": "MA-020",
+    "problem": "Handing a load away is not a use of one's own force, and \"Use your Body to hand\" reads physically.",
+    "fix": "\"Use your Body on your own load, and pass one on.\""
+   },
+   {
+    "id": "YA-011",
+    "problem": "Read aloud it sounds like lifting and carrying, it tells the reader to use a force in order to stop using it, and it assumes someone ready to take the load.",
+    "fix": "\"Use your Body to give way on one point that is not yours to win.\""
+   }
+  ],
+  "note": "owner-adopted action rule (ALM-AR1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m053",
+  "severity": "MINOR",
+  "criterion": "B (test 2) · D1",
+  "pages": [
+   "Y081",
+   "Y139",
+   "Y143"
+  ],
+  "key": "TEMPLATED tpl_almanac · rule.even",
+  "quote": "\"Use your Body at your usual pace.\"",
+  "problem": "With {fn} filled as Body it reads as exercise advice, and with any function it tells the reader nothing to do.",
+  "fix": "\"Use your {fn} as you normally would, and spend the spare effort elsewhere.\"",
+  "auditors": [
+   "YA-012"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac",
+  "note": "owner-adopted action rule (ALM-AR1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m054",
+  "severity": "MINOR",
+  "criterion": "A1.6 (三命通会 论合) · A1.8",
+  "pages": [
+   "D026",
+   "D037",
+   "D135"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.bind.month",
+  "quote": "\"as work pulls together. By afternoon a stalled job moves again, at a pace you have to match.\"",
+  "problem": "The bind ends as momentum, which is frame, with a timed outcome.",
+  "fix": "\"You team up with a colleague on a task today, and the work ties you to each other. You match your pace to theirs, which costs you some of your own way of doing it.\"",
+  "auditors": [
+   "X-030",
+   "DA-020",
+   "DB-018"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-020",
+    "problem": "It names a colleague, an hour and an outcome (the job moves again), on a Sunday.",
+    "fix": "Your work draws you towards someone else's effort, as separate tasks pull together. You gain a second pair of hands, at a pace you have to match."
+   },
+   {
+    "id": "DB-018",
+    "problem": "A time of day and an outcome are stated as fact, and \"a colleague\" is assumed.",
+    "fix": "\"You team up with someone on a task today, as work pulls together. You match a pace that is not your own, which takes some give.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m055",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D042",
+   "D051",
+   "D069",
+   "D140",
+   "D148"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.bind.year · TEMPLATED tpl_almanac · head.land.bind.year",
+  "quote": "\"You hear from someone in the home you grew up in, by message, a visit or an old family joke.\"",
+  "problem": "Nobody hears from someone \"by an old family joke\"; the list does not fit its verb.",
+  "fix": "Someone from the home you grew up in reaches you, with a message, a visit or an old family joke. An hour of your day goes to the reply, along with a little of your guard.",
+  "auditors": [
+   "DA-015",
+   "DB-028"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-028",
+    "problem": "A reader under 15 still lives in that home (D140, Year Gate live), so nothing \"calls her back\", and \"hear from someone by an old family joke\" does not parse.",
+    "fix": "Line: \"You are drawn towards your family today, through a message, a visit or an old shared joke. You give them time you had kept for yourself, along with a little of your guard.\" Headline half: \"your family draws you in\"."
+   }
+  ]
+ },
+ {
+  "id": "ALM-m056",
+  "severity": "MINOR",
+  "criterion": "A1.6 (三命通会 论冲) · A1.9",
+  "pages": [
+   "D015",
+   "D024",
+   "D048",
+   "D054"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.clash.hour",
+  "quote": "\"gets pushed back … The delay costs you a piece of their trust and your own timetable.\"",
+  "problem": "A clash reads as a postponement, and the line claims another person's trust is lost.",
+  "fix": "\"Something you promised for later is knocked off course, a visit with someone younger or a step in a long project. You redraw your timetable, and that costs you hours you had counted on.\"",
+  "auditors": [
+   "X-029",
+   "DA-014",
+   "DB-019"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-014",
+    "problem": "\"their\" has no owner when the delayed thing is \"a step in a long project\", and the line states what another person now thinks of the reader.",
+    "fix": "Something you promised for later gets pushed back, a visit with someone younger or a step in a long project. The delay costs you part of your timetable and some of the trust you had built."
+   },
+   {
+    "id": "DB-019",
+    "problem": "It states that another person trusts the reader less, which the chart cannot know and which reads as a charge.",
+    "fix": "\"Something you promised for later gets pushed back, a visit or a step in a long project. You redraw your timetable around the delay, which costs you part of today.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m057",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D063"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.clash.month",
+  "quote": "\"You spend time and patience on the case that you had meant for other tasks.\"",
+  "problem": "The clause attaches to \"the case\", so it reads as if the reader had meant the case for other tasks.",
+  "fix": "A plan you settled at work comes loose, and someone asks you to defend it. The case takes time and patience that you had meant for other tasks. (Then see DA-002.)",
+  "auditors": [
+   "DA-017"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m058",
+  "severity": "MINOR",
+  "criterion": "A2 · A1.8 · A1.7",
+  "pages": [
+   "D004",
+   "D036",
+   "D040",
+   "D101",
+   "D109",
+   "D141"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.clash.year",
+  "quote": "\"that costs you a slice of your plans\" · \"a visit moved or a date dropped\"",
+  "problem": "\"A slice of your plans\" is not an idiom, and the particulars are invented.",
+  "fix": "\"An arrangement with your family changes without warning today. You rework your day around it, and that costs you time you had given to other things.\"",
+  "auditors": [
+   "X-046",
+   "DA-023"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-023",
+    "problem": "The past tense is wrong for a reader of 14 who lives in that family, and \"a slice of your plans\" is not an English idiom.",
+    "fix": "News from your first home changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you part of what you had planned."
+   }
+  ]
+ },
+ {
+  "id": "ALM-m059",
+  "severity": "MINOR",
+  "criterion": "B tests 1 and 2",
+  "pages": [
+   "D044",
+   "D064"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.frame.day",
+  "quote": "\"Home gathers strength\"",
+  "problem": "Nobody says it, and the reader is not in the first sentence.",
+  "fix": "\"You and a partner or the people you live with pull the same way today. Shared chores call for every pair of hands, your own included.\"",
+  "auditors": [
+   "X-031",
+   "DB-035"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-035",
+    "problem": "Neither sentence has the reader as its subject, \"Home gathers strength\" is the system talking, and it says how other people behave.",
+    "fix": "\"You and the people at home pull the same way today, a partner or whoever you live with. You put your own hands to the shared chores, which takes your free hour.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m060",
+  "severity": "MINOR",
+  "criterion": "A1.8 · A1.9",
+  "pages": [
+   "D046"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.frame.hour",
+  "quote": "\"Younger people take up your ideas, and an aim for the years to come picks up speed.\"",
+  "problem": "It states what younger people do and how the plan goes.",
+  "fix": "A plan for the years to come gathers weight today, with younger people or a long project drawing on you. You steer something you set going earlier, and it claims more of your hours than you expected.",
+  "auditors": [
+   "DA-033"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m061",
+  "severity": "MINOR",
+  "criterion": "A1.9",
+  "pages": [
+   "D112"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.frame.month",
+  "quote": "\"Momentum builds at work, and people line up behind a task you care about.\"",
+  "problem": "It states what colleagues do, on a Saturday.",
+  "fix": "Your work gathers momentum, and a task you care about draws more of you in. Out in front, you give it more hours than you meant to.",
+  "auditors": [
+   "DA-036"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m062",
+  "severity": "MINOR",
+  "criterion": "AM1 never how it ends",
+  "pages": [
+   "D080"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.harm.month",
+  "quote": "\"You clear it with a plain conversation you would rather skip\"",
+  "problem": "The line says how the day ends.",
+  "fix": "\"A colleague hears a word of yours as a slight, and the air at work cools a little. You weigh a plain conversation you would rather skip, and it costs you some nerve.\"",
+  "auditors": [
+   "X-028",
+   "DB-017"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-017",
+    "problem": "The landing says how the trouble ends, which AM1 rules out, and it assumes a colleague.",
+    "fix": "\"A word of yours lands as a slight with someone at work, and the air cools a little. You weigh a plain conversation you would rather skip, which costs you some nerve.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m063",
+  "severity": "MINOR",
+  "criterion": "A1.9 (渊海子平 论六害)",
+  "pages": [
+   "D001",
+   "D036",
+   "D101"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.harm.year · TEMPLATED tpl_almanac · head.land.harm.year",
+  "quote": "\"though it was not meant unkindly\"",
+  "problem": "The line vouches for someone else's intent, which softens the kind and which the chart cannot know.",
+  "fix": "\"A remark from your family lands wrong today. You carry the hurt longer than the words deserve, and the day gives you no quick way to put it down.\"",
+  "auditors": [
+   "X-026",
+   "DA-032"
+  ],
+  "rulings": [
+   "ALM-B1",
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-032",
+    "problem": "The line states another person's intent, and the headline states that the speaker is an older relative.",
+    "fix": "Landing: \"A family remark lands wrong, whatever was meant by it. You carry the hurt longer than the words deserve, and the day gives you no quick way to put it down.\" Headline half: \"and a family remark sits badly\"."
+   }
+  ],
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m064",
+  "severity": "MINOR",
+  "criterion": "C · A2",
+  "pages": [
+   "D010",
+   "D021",
+   "D110"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.punish.month",
+  "quote": "\"the same complaint from the same quarter as before\"",
+  "problem": "\"From the same quarter\" is above B2, and with the reminder the page says \"same\" three times and \"work\" up to four.",
+  "fix": "Friction at work comes back, the old complaint from the people who raised it before. You put hours you had set aside for something fresh into the usual answer. (Then see DA-002.)",
+  "auditors": [
+   "DA-030"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m065",
+  "severity": "MINOR",
+  "criterion": "A1.6 (三命通会 论三刑: 辰午酉亥 are 自刑, trouble of one's own making) · D2 · A2",
+  "pages": [
+   "D079",
+   "D096",
+   "D128",
+   "D134"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.repeat.day",
+  "quote": "\"The same talk over dinner turns up again, or a small habit at home that never changes. You spend an evening on the rerun\"",
+  "problem": "The kind reads as a neutral rerun that overlaps punish at home, the reader's own hand in it is missing, and the second half of the first sentence has no verb.",
+  "fix": "\"You fall into the same talk at home again, or into a small habit you keep meaning to change. You spend an evening on the rerun, and the choice of what to keep falls to you.\" Rule for the other seven: the reader is the one who repeats.",
+  "auditors": [
+   "X-032",
+   "DA-016"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-016",
+    "problem": "The second half has no verb of its own, and a habit that never changes cannot \"turn up again\".",
+    "fix": "The same talk over dinner turns up again, or a small habit at home shows no sign of changing. You spend an evening on the repeat, and the choice of what to keep falls to you."
+   }
+  ]
+ },
+ {
+  "id": "ALM-m066",
+  "severity": "MINOR",
+  "criterion": "A2, A1.9",
+  "pages": [
+   "D134"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.day.repeat.hour",
+  "quote": "\"returns in nearly its first form … You answer a second time, more clearly than the first\"",
+  "problem": "\"In nearly its first form\" is not English a friend would say, and \"more clearly than the first\" is an outcome.",
+  "fix": "\"Something meant for later comes back much as it first was, or a young person puts the same question twice. You answer a second time, which costs you patience.\"",
+  "auditors": [
+   "DB-029"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m067",
+  "severity": "MINOR",
+  "criterion": "A1.7, A2, humanized test 5",
+  "pages": [
+   "M083"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.bind.hour",
+  "quote": "\"the people after you, a child, a younger relative or someone you train. Small gestures of care pass between you, and they take your time in return.\"",
+  "problem": "\"The people after you\" is the gate's label used as if it were plain English, and \"in return\" makes the gestures a trade that the sentence does not explain.",
+  "fix": "\"You grow nearer this month to the people who come after you, a child, a younger relative or someone you train. You give them small acts of care, and the hours those take.\"",
+  "auditors": [
+   "MB-016"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m068",
+  "severity": "MINOR",
+  "criterion": "A1 (8), A2",
+  "pages": [
+   "M092"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.bind.month",
+  "quote": "\"through an agreement. Its terms take your care week by week.\"",
+  "problem": "It forecasts an agreement with a colleague or client, and \"take your care\" is not natural English.",
+  "fix": "\"You work more closely with one person this month, on terms you both keep to. Your side of it takes your attention week by week.\"",
+  "auditors": [
+   "MA-021"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m069",
+  "severity": "MINOR",
+  "criterion": "A1.8, A1.7",
+  "pages": [
+   "M053",
+   "M075"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.bind.year",
+  "quote": "\"You spend more of this month with the family you grew up in, over visits, old recipes or a shared decision.\"",
+  "problem": "It states a dated event that is false for any reader whose first family is gone, far away or estranged, where the headline (\"your first home calls you back\") rightly names a pull.",
+  "fix": "\"The family you grew up in pulls on you this month, through a visit, an old recipe or a shared decision. You give them more of your time as the closeness grows.\"",
+  "auditors": [
+   "MB-011"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m070",
+  "severity": "MINOR",
+  "criterion": "A1.8, A2, C",
+  "pages": [
+   "M017",
+   "M146"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.clash.day",
+  "quote": "\"Your home life is shaken up this month, in the furniture, the plans or the shape of a shared week. You watch old habits at home stop working\"",
+  "problem": "\"Shaken up in the furniture\" is not English a friend would say, the upheaval is a stated event, the reader only watches, \"home\" comes twice (three times with the headline) and \"a shared week\" assumes a shared household for a man of 76.",
+  "fix": "\"Your routines at home come under strain this month, in the plans you made or the shape of your week. You put effort into new habits as the old ones stop working.\"",
+  "auditors": [
+   "MB-006"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m071",
+  "severity": "MINOR",
+  "criterion": "C · AM1 · A1.9",
+  "pages": [
+   "M033",
+   "M055",
+   "M106"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.clash.hour",
+  "quote": "\"while the young people around you change course. Some hopes you counted on fall away, while you keep track of the rest\"",
+  "problem": "Two \", while\" in two sentences, a sweeping claim about other people, and an outcome.",
+  "fix": "\"Long projects are shaken out of shape this month, and so are your plans with the young people around you. You hold on to what still stands, at the cost of close attention.\"",
+  "auditors": [
+   "X-033",
+   "MA-004"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-004",
+    "problem": "It asserts what young people around the reader do, states an outcome, uses \"while\" twice and makes the reader the subject only at the end.",
+    "fix": "\"A plan you made for later is shaken this month, so you rework it sooner than you meant to. The change costs you some of the certainty you had built on it.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m072",
+  "severity": "MINOR",
+  "criterion": "A1.8 (AM1: never how it ends)",
+  "pages": [
+   "M030",
+   "M120"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.clash.month",
+  "quote": "\"A role or a routine at work gives way this month. You rebuild it in a new shape\"",
+  "problem": "It states the break and then the ending, a rebuild, as facts.",
+  "fix": "\"A role or a routine at work comes under strain this month. You spend weeks without steady footing while its shape is open.\"",
+  "auditors": [
+   "MB-007"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m073",
+  "severity": "MINOR",
+  "criterion": "A1.7, A1.8",
+  "pages": [
+   "M027",
+   "M114"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.clash.year",
+  "quote": "\"a role among siblings or who looks after whom. You lose your old place in it, while the new one is not yet clear.\"",
+  "problem": "It assumes siblings (the batch edit of 2026-10-21 removed \"a sibling\" elsewhere) and states a loss as an outcome.",
+  "fix": "\"Something settled in the family you grew up in comes under strain this month, such as who looks after whom. You hold your old place in it less surely while the question stays open.\"",
+  "auditors": [
+   "MB-008"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m074",
+  "severity": "MINOR",
+  "criterion": "A1 (7, 9), C",
+  "pages": [
+   "M052"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.frame.hour",
+  "quote": "\"as young people around you bring fresh energy to them\"",
+  "problem": "It assumes young people and says what they do, uses \"as\" twice and uses \"energy\" in a second sense.",
+  "fix": "\"You find fresh backing this month for something you mean to build over years. The support has a price, since you give the project more of your time.\"",
+  "auditors": [
+   "MA-022"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m075",
+  "severity": "MINOR",
+  "criterion": "A1.8, C",
+  "pages": [
+   "M035",
+   "M122"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.frame.month",
+  "quote": "\"You work with new people this month as tasks fall into place and work builds speed. The momentum adds to your load, beyond what you had planned for the month.\"",
+  "problem": "It promises new colleagues, repeats \"work\" and \"month\" inside one unit, and its \"load\" is the fourth on M122.",
+  "fix": "\"Tasks at work fall into place this month and gather speed, with other people pulling the same way. You give the momentum more hours than you had planned.\"",
+  "auditors": [
+   "MB-012"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m076",
+  "severity": "MINOR",
+  "criterion": "A2, A1 (8)",
+  "pages": [
+   "M023",
+   "M118",
+   "M142"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.frame.year",
+  "quote": "\"as it pulls together this month around an event or a shared need. Their call on your strength\"",
+  "problem": "\"it\" becomes \"Their\" between sentences, and \"an event\" forecasts one.",
+  "fix": "\"You are drawn into your wider family this month as it pulls together around a shared need. Your help is called on more, so you give your weekends to it.\"",
+  "auditors": [
+   "MA-023",
+   "MB-009"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-009",
+    "problem": "It forecasts how relatives behave and fills the reader's weekends on two loudness-1 months, and \"wider family\" is not the Year Gate's \"family you grew up in\".",
+    "fix": "\"The family you grew up in pulls on your strength this month, around an event or a shared need. You give them weekends you had kept for yourself.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m077",
+  "severity": "MINOR",
+  "criterion": "A2, AM1",
+  "pages": [
+   "M133"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.harm.hour",
+  "quote": "\"Words do little to close it, and it costs you time instead.\"",
+  "problem": "\"Instead\" has nothing to stand against, and \"words do little\" tells the reader how an attempt ends, against the section's own pair \"A ready ear over a talking-to\".",
+  "fix": "\"You notice a quiet gap opening this month between you and someone you teach or look after. You spend patient time on closing it, where a quick word does little.\"",
+  "auditors": [
+   "MB-015"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m078",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "M095"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.harm.month",
+  "quote": "\"You keep your own record straight through each one\"",
+  "problem": "The idiom is \"set the record straight\", and a reader cannot tell whether she is keeping a tally or behaving well.",
+  "fix": "\"Small slights pile up at work this month, a credit not given or a message left unread. You let each one pass without an answer, and it costs you some calm.\"",
+  "auditors": [
+   "MB-030"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m079",
+  "severity": "MINOR",
+  "criterion": "Laws (hedge)",
+  "pages": [
+   "M050",
+   "M072",
+   "M076"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.punish.day",
+  "quote": "\"usually over who does what\"",
+  "problem": "\"usually\" is a frequency hedge of the banned kind.",
+  "fix": "\"An old sore point at home keeps coming back this month, over who does what. You lose some patience each round, and the weeks give you little rest between them.\"",
+  "auditors": [
+   "MA-040",
+   "MB-029"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-029",
+    "problem": "\"Usually\" is a frequency hedge of the banned kind (\"often\", \"sometimes\") and it claims to know the topic of the row.",
+    "fix": "\"An old sore point at home keeps coming back this month, such as who does what. You lose some patience each round, and the weeks give you little rest between them.\""
+   }
+  ],
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call; filed as a TWEAK by an auditor, not landed (see tweaks-dropped.json)"
+ },
+ {
+  "id": "ALM-m080",
+  "severity": "MINOR",
+  "criterion": "A1.7, A1.9, A4",
+  "pages": [
+   "M008",
+   "M086"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.month.punish.hour",
+  "quote": "\"A long plan keeps catching on the same problem this month, while someone younger pushes against your rules.\"",
+  "problem": "It gives two readers of 31 a younger person and a set of rules as fact, and the other person is the one who acts.",
+  "fix": "\"The same snag returns this month, in a long plan or in a rule you set for the people who come after you. You lose some calm each time you hold your line.\"",
+  "auditors": [
+   "MB-004"
+  ],
+  "rulings": [
+   "ALM-B4",
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m081",
+  "severity": "MINOR",
+  "criterion": "A1.10",
+  "pages": [
+   "D090"
+  ],
+  "key": "PUSH · mark.birthday",
+  "quote": "\"Your birthday opens a new year today. Read your year.\"",
+  "problem": "The Year page runs 立春 to 立春 and is ten months old on this birthday, so \"Read your year\" sends the reader to a page that is not about the year the reminder names.",
+  "fix": "Your birthday opens a new year of age today. Read your day.",
+  "auditors": [
+   "DA-029"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "note": "filed as a TWEAK by an auditor, not landed (see tweaks-dropped.json)"
+ },
+ {
+  "id": "ALM-m082",
+  "severity": "MINOR",
+  "criterion": "A1.9",
+  "pages": [
+   "D070"
+  ],
+  "key": "STAR taohua · day · TEMPLATED tpl_almanac · head.star.taohua",
+  "quote": "\"People notice you more than usual today, with glances and easy talk.\" · \"eyes turn your way\"",
+  "problem": "It states how other people will behave.",
+  "fix": "Line: \"You are easier to notice than usual today, in how you look and talk. You draw some attention you did not seek, then choose which of it to answer.\" Headline half: \"you are easy to notice\".",
+  "auditors": [
+   "DB-021"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m083",
+  "severity": "MINOR",
+  "criterion": "A4, law (advice only in USE IT)",
+  "pages": [
+   "D059"
+  ],
+  "key": "STAR tiande · day",
+  "quote": "\"Tense moments today arrive with less weight, and harsh words land more gently. That lasts only while you keep your own tone mild.\"",
+  "problem": "The reader is not the subject of the first sentence, and the second is advice in the form of a condition.",
+  "fix": "\"You take tense moments more lightly today, and harsh words sting you less. You keep that ease for as long as your own tone stays mild.\"",
+  "auditors": [
+   "DB-023"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m084",
+  "severity": "MINOR",
+  "criterion": "A1.8, A1.9",
+  "pages": [
+   "D047",
+   "D117"
+  ],
+  "key": "STAR tianyi · day · TEMPLATED tpl_almanac · head.star.tianyi",
+  "quote": "\"You get help from someone with standing, an elder or a near stranger who owes you no favour.\" · \"someone with standing helps\"",
+  "problem": "天乙贵人 is read as a promise that a named kind of person helps today, where the classics give it as help within reach (三命通会 on 天乙).",
+  "fix": "Line: \"Help is close today from someone with standing, an elder or a near stranger. You get it when you ask, which costs you a little pride.\" Headline half: \"help stands within reach\".",
+  "auditors": [
+   "DB-020"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call"
+ },
+ {
+  "id": "ALM-m085",
+  "severity": "MINOR",
+  "criterion": "A1.8",
+  "pages": [
+   "D099"
+  ],
+  "key": "STAR yima · day · TEMPLATED tpl_almanac · head.star.yima",
+  "quote": "\"You spend the day on the move, with a trip, an errand across town or a change of place.\"",
+  "problem": "A journey is stated as fact on a loudness 1 day, where 驿马 is restlessness and the wish to move.",
+  "fix": "Line: \"You are restless today, readier for a trip, an errand across town or a change of place. You stretch your plans to fit the distance you choose.\" The headline half \"the road calls\" already says a pull and stays.",
+  "auditors": [
+   "DB-022"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m086",
+  "severity": "MINOR",
+  "criterion": "A1.8 (三命通会 论天月德: the virtue stars turn trouble aside)",
+  "pages": [
+   "D104"
+  ],
+  "key": "STAR yuede · day · TEMPLATED tpl_almanac · head.star.yuede",
+  "quote": "\"You hit a setback today that carries something useful inside it.\"",
+  "problem": "A protective star is made to forecast a setback, where its twin `tiande` only softens what comes.",
+  "fix": "\"Hard moments today carry something useful inside them. The gain in them comes out only through your own work.\"",
+  "auditors": [
+   "X-022",
+   "DA-011"
+  ],
+  "rulings": [
+   "P-2"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-011",
+    "problem": "月德 is a protecting virtue (三命通会, 论天月德: it turns harm aside), and it falls on every tenth day; the line schedules a setback for each of them.",
+    "fix": "Landing: \"Trouble that reaches you today does less harm than it first seems. You get something useful from it only through your own work.\" Headline half: \"and trouble loses some bite\"."
+   }
+  ]
+ },
+ {
+  "id": "ALM-m087",
+  "severity": "MINOR",
+  "criterion": "A3 · C",
+  "pages": [
+   "D019",
+   "D058",
+   "D089",
+   "D096",
+   "D097",
+   "D098"
+  ],
+  "key": "TEMPLATED tpl_almanac · echo.day",
+  "quote": "\"along with a partner or the people you live with\"",
+  "problem": "The tail repeats the landing's people (\"whoever you live with\") and its joint (\"along with\" twice on D058) and adds nothing about the echo.",
+  "fix": "At home you carry the month's pressure and the day's at once, so small things weigh more than usual.",
+  "auditors": [
+   "DA-031",
+   "DB-016"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-016",
+    "problem": "The last clause reads two ways (the reader carries a partner, or carries pressure beside one), and it repeats the landing above it, which has just said \"a partner or whoever you live with\" and, on D019 and D089, \"you carry\".",
+    "fix": "\"At home you meet the month's pressure and the day's at once, so your patience runs short sooner.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m088",
+  "severity": "MINOR",
+  "criterion": "A1.9 · A1.3",
+  "pages": [
+   "D031",
+   "D063",
+   "D080",
+   "D128"
+  ],
+  "key": "TEMPLATED tpl_almanac · echo.month",
+  "quote": "\"the pressure the month has put on your work again, now at its sharpest\"",
+  "problem": "The same gate is hit two or three times in a month, so \"its sharpest\" cannot be known, and \"pressure\" misnames a bind or a frame.",
+  "fix": "\"Today you meet again what the month has brought to your work, on top of the day's own pull.\" Apply the same neutral noun to `echo.day` (\"pressure\") and `echo.year` (\"strain\").",
+  "auditors": [
+   "X-023",
+   "DB-037"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-037",
+    "problem": "\"Again\" sits where it reads as the month pressing again, not the reader meeting it again.",
+    "fix": "\"Today you meet again the pressure the month has put on your work, now at its sharpest.\""
+   }
+  ],
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call; filed as a TWEAK by an auditor, not landed (see tweaks-dropped.json)"
+ },
+ {
+  "id": "ALM-m089",
+  "severity": "MINOR",
+  "criterion": "A1.7",
+  "pages": [
+   "D001",
+   "D032",
+   "D036",
+   "D079",
+   "D101"
+  ],
+  "key": "TEMPLATED tpl_almanac · echo.year",
+  "quote": "\"With the family you grew up in\"",
+  "problem": "Same tense problem as DA-023 for a reader under 16.",
+  "fix": "In your first home, you take the month's strain and the day's together as one load.",
+  "auditors": [
+   "DA-024"
+  ],
+  "rulings": [
+   "ALM-B4"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m090",
+  "severity": "MINOR",
+  "criterion": "A1.9 (factual)",
+  "pages": [
+   "D125"
+  ],
+  "key": "TEMPLATED tpl_almanac · mark.gate · PUSH · mark.gate",
+  "quote": "\"One ten-year stretch in your life gives way to the next in this season.\" · \"The next ten years of your life take shape this year. Read your year.\"",
+  "problem": "The engine fires this marker on the birthday at 16, 35 and 48, when a gate opens; the stages run 19 years, 13 years and open-ended, so \"ten-year\" is false, \"in this season\" hides that it is today, and the reminder reads like the decade marker's (the two reminder bodies look swapped: `PUSH · mark.decade` says \"A different season of your life begins\").",
+  "fix": "Landing: \"A new stage of your life opens on this birthday. You bring the years behind you into it, and a fresh side of yourself comes forward.\" Reminder: \"A new stage of your life opens today. Read your day.\"",
+  "auditors": [
+   "DA-010"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m091",
+  "severity": "MINOR",
+  "criterion": "A1 factual (the month stem moves on by one each 节, so two months in a row share an element at 惊蛰, 立夏, 小暑, 白露, 立冬 and 小寒)",
+  "pages": [
+   "D038",
+   "D091"
+  ],
+  "key": "TEMPLATED tpl_almanac · mark.month",
+  "quote": "\"under a different energy\"",
+  "problem": "Six of the twelve month openings each year keep the same element, so the line is false half the time.",
+  "fix": "\"A new month in your chart starts today, with an energy of its own. In the first days you notice which of your habits still fit.\"",
+  "auditors": [
+   "X-020",
+   "DA-013",
+   "DB-036"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-013",
+    "problem": "The month stems run in pairs (甲乙, 丙丁, …), so on every second month turn the energy is the same element as the month before (for example 庚戌 to 辛亥, Metal to Metal, at 立冬 2027); the claim is false half the time.",
+    "fix": "A new month in your chart starts today. In the first days you notice which of your habits still fit."
+   },
+   {
+    "id": "DB-036",
+    "problem": "False at every second month: month stems run in pairs of one element (五虎遁), and here 庚子 gives way to 辛丑 at 小寒, Metal to Metal, which the hub tile confirms (\"Metal keeps you in your head\").",
+    "fix": "\"A new month in your chart starts today. In its first days you notice which of your habits still fit.\""
+   }
+  ],
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call; filed as a TWEAK by an auditor, not landed (see tweaks-dropped.json)"
+ },
+ {
+  "id": "ALM-m092",
+  "severity": "MINOR",
+  "criterion": "A1.9",
+  "pages": [
+   "D018",
+   "D067"
+  ],
+  "key": "TEMPLATED tpl_almanac · pillar.return · PUSH · return · TEMPLATED tpl_almanac · head.return",
+  "quote": "\"You take a second look at what you began two months back.\"",
+  "problem": "It assumes the reader began something sixty days ago.",
+  "fix": "\"Today repeats the day you were born on in a sixty-day cycle, which happens six times a year. You take a second look at where you stood two months back.\"",
+  "auditors": [
+   "X-049",
+   "DA-012",
+   "DB-024"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DA-012",
+    "problem": "\"born on in a\" has to be read twice, and the headline and reminder read as \"it is your birthday\" twelve days after the reader's birthday.",
+    "fix": "Landing: \"Today matches the day of your birth in a cycle of sixty days, which comes round six times a year. You take a second look at what you began two months back.\" Reminder: \"Today matches your birth day in a sixty-day round. Read your day.\""
+   },
+   {
+    "id": "DB-024",
+    "problem": "\"The day you were born on repeats\" reads as a birthday, and the second sentence assumes the reader began something sixty days ago.",
+    "fix": "Line: \"Today carries the same pair of energies as the day you were born, which comes round six times a year. You see your own habits more plainly, the useful ones with the costly.\" Reminder: \"Today carries the same energies as your birth day. Read your day.\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-E093",
+  "severity": "MINOR",
+  "criterion": "A1 (10)",
+  "pages": [
+   "M020",
+   "M074",
+   "M078",
+   "M094",
+   "M100",
+   "M150"
+  ],
+  "key": "ENGINE (favours row selection)",
+  "quote": "Family \"tested · weight 3\" showing \"A homemade feast over ordering in\" (M094), \"Keeping family traditions over skipping the gathering\" (M020)",
+  "problem": "When the lead bond's domain is also one of the god's domains, the row is marked tested but shows the god's helping pair, so M020 leads with a family punish and never shows the punish pair that M033 shows for a secondary bond.",
+  "fix": "On a domain the lead landing tests, show the landing's `favours_land` pair.",
+  "auditors": [
+   "MA-029"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-m094",
+  "severity": "MINOR",
+  "criterion": "A1.2 · Q4",
+  "pages": [
+   "D060",
+   "D070",
+   "D082",
+   "D108",
+   "D149"
+  ],
+  "key": "GOD jiecai · favours.day.Career.helping",
+  "quote": "\"Stepping forward over holding back\"",
+  "problem": "It could belong to any god; nothing in it is 劫财.",
+  "fix": "\"Going for the opening | holding back\"",
+  "auditors": [
+   "X-039"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m095",
+  "severity": "MINOR",
+  "criterion": "A1.2 · A1.10",
+  "pages": [
+   "D060",
+   "D070",
+   "D082",
+   "D108",
+   "D149"
+  ],
+  "key": "GOD jiecai · favours.day.Wealth.helping",
+  "quote": "\"A bold offer over a safe wait\"",
+  "problem": "劫财 is the god that takes from wealth (子平真诠 on 比劫 and 财), and when it helps it helps by sharing the weight; a bold money move is the wrong counsel, and on a level day it fights \"at your usual pace\".",
+  "fix": "A shared venture over a solo bet (it then mirrors the heavy pair, \"A separate purse over a shared pot\"). ENGINE note: an `even` day reads the helping pairs; consider showing no pole-keyed pair on a level day.",
+  "auditors": [
+   "DA-021",
+   "DB-025"
+  ],
+  "rulings": [
+   "ALM-B6"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-025",
+    "problem": "劫财 takes from wealth (比劫夺财, 子平真诠 on 财), so a pair that favours a bold money move on a 劫财 day runs against the god, and the heavy pair of the same god (\"A separate purse over a shared pot\") says the opposite.",
+    "fix": "\"Paying your own way over owing a favour\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m096",
+  "severity": "MINOR",
+  "criterion": "A1.7",
+  "pages": [
+   "D087",
+   "D145"
+  ],
+  "key": "GOD pianyin · favours.day.Career.helping",
+  "quote": "\"A desk to yourself over an open office\"",
+  "problem": "It assumes an office job; the reader on D145 is 76.",
+  "fix": "Working alone over a crowded room",
+  "auditors": [
+   "DA-026"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m097",
+  "severity": "MINOR",
+  "criterion": "Q4 actable · D1",
+  "pages": [
+   "M023",
+   "M092"
+  ],
+  "key": "GOD pianyin · favours.month.Career.heavy · favours.month.Growth.heavy · favours.month.Mind.heavy",
+  "quote": "\"Finishing over starting\" · \"One subject over many\" · \"A decision made on time over endless review\"",
+  "problem": "Two pairs are too thin to act on (\"many\" is not a noun phrase), and the third repeats the action line \"decide once, then stop reviewing\" on the same page.",
+  "fix": "Career: \"Finishing what is open | starting something clever\". Growth: \"One subject taken further | many sampled\". Mind: \"Saying it aloud to someone | circling it alone\".",
+  "auditors": [
+   "X-037"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m098",
+  "severity": "MINOR",
+  "criterion": "D1, C",
+  "pages": [
+   "M023",
+   "M092"
+  ],
+  "key": "GOD pianyin · favours.month.Mind.heavy",
+  "quote": "\"A decision made on time over endless review\"",
+  "problem": "It repeats the USE IT line above it (\"decide once, then stop reviewing\").",
+  "fix": "\"A plain answer over a clever theory\"",
+  "auditors": [
+   "MA-027",
+   "MB-035"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MB-035",
+    "problem": "The pair repeats the action line in the same words.",
+    "fix": "\"One trusted opinion over thinking alone\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m099",
+  "severity": "MINOR",
+  "criterion": "D3 · A1.7",
+  "pages": [
+   "D111",
+   "D115"
+  ],
+  "key": "GOD qisha · favours.day.Career.heavy",
+  "quote": "\"Calm under orders over open defiance\"",
+  "problem": "The day pair says yield where the month pair says set limits (\"Firm limits on hours over silent overtime\"), and \"orders\" assumes a boss.",
+  "fix": "\"One demand declined | taking them all\"",
+  "auditors": [
+   "X-038"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m100",
+  "severity": "MINOR",
+  "criterion": "A1.7 · A5",
+  "pages": [
+   "D006",
+   "D029",
+   "D034",
+   "D038",
+   "D080",
+   "M017",
+   "M057",
+   "M086",
+   "M126"
+  ],
+  "key": "GOD qisha · favours.day.Health.helping · favours.month.Health.helping",
+  "quote": "\"A hard workout over a gentle stroll\" · \"Strength training over light stretching\"",
+  "problem": "Exercise prescriptions that a reader of 76, or anyone unwell, cannot safely take as written.",
+  "fix": "Day: \"A brisk hour outdoors | the sofa\". Month: \"A regular training habit | exercise on a whim\".",
+  "auditors": [
+   "X-035"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m101",
+  "severity": "MINOR",
+  "criterion": "A1.7 · A5 · A3",
+  "pages": [
+   "D016",
+   "D054",
+   "D064",
+   "D073",
+   "D096",
+   "D101",
+   "D152",
+   "M030",
+   "M052",
+   "M075",
+   "M094",
+   "M100"
+  ],
+  "key": "GOD shishen · favours.day.Health.helping · favours.day.Health.heavy · favours.month.Health.heavy · favours.month.Health.helping",
+  "quote": "\"A good meal over a skipped lunch\" beside \"Cooking together over eating apart\" · \"A light supper over a second helping\" · \"Plain food at set times over comfort snacks\"",
+  "problem": "The Family and Health pairs of one page both say eat well, and the heavy pairs give diet advice to a young readership.",
+  "fix": "Health helping, day: \"An hour of real ease | pushing straight through\". Month: \"Slow mornings | rushed starts\". Health heavy, day: \"A walk after dinner | one more episode\". Month: \"A set bedtime | drifting past midnight\".",
+  "auditors": [
+   "X-034"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m102",
+  "severity": "MINOR",
+  "criterion": "D1, A3",
+  "pages": [
+   "M052",
+   "M094"
+  ],
+  "key": "GOD shishen · favours.month.Family.helping",
+  "quote": "\"A homemade feast over ordering in\" (beside \"Unhurried meals at the table over eating on the run\")",
+  "problem": "Two of the three pairs on the page are about eating.",
+  "fix": "\"Making things at home over buying them in\"",
+  "auditors": [
+   "MA-026"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m103",
+  "severity": "MINOR",
+  "criterion": "D1 (two rows say one thing)",
+  "pages": [
+   "M030",
+   "M075"
+  ],
+  "key": "GOD shishen · favours.month.Health.helping · favours.month.Family.helping",
+  "quote": "\"A homemade feast over ordering in\" · \"Unhurried meals at the table over eating on the run\"",
+  "problem": "Two of the page's three pairs are about meals.",
+  "fix": "Health: \"Sleep until rested over an early alarm\"",
+  "auditors": [
+   "MB-034"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m104",
+  "severity": "MINOR",
+  "criterion": "A1.7",
+  "pages": [
+   "M020",
+   "M056",
+   "M085",
+   "M142"
+  ],
+  "key": "GOD zhengguan · favours.month.Career.helping",
+  "quote": "\"A formal promotion bid over quiet waiting\"",
+  "problem": "It assumes a job with promotions, and a 14-year-old gets it.",
+  "fix": "\"Putting your name forward | quiet waiting\"",
+  "auditors": [
+   "X-036",
+   "MA-024"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-024",
+    "problem": "A 14-year-old is shown a promotion bid, and it assumes an employer for every reader.",
+    "fix": "\"Asking for the bigger role over quiet waiting\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m105",
+  "severity": "MINOR",
+  "criterion": "A1.7 · C",
+  "pages": [
+   "D015",
+   "D024",
+   "D049",
+   "D063",
+   "D082",
+   "D090",
+   "D135",
+   "M033",
+   "M074",
+   "M085",
+   "M093",
+   "M106",
+   "M150"
+  ],
+  "key": "TEMPLATED tpl_almanac · favours_land.bind.day",
+  "quote": "\"Settling in together over keeping options open\"",
+  "problem": "For one day it advises moving in with a partner the reader may not have, and on D015, D063 and D090 it sits one row above \"Settling the household list\".",
+  "fix": "A shared evening over keeping options open",
+  "auditors": [
+   "DA-022",
+   "DB-026",
+   "MA-025",
+   "MB-033"
+  ],
+  "rulings": [],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "DB-026",
+    "problem": "A bond that returns every 12 days is given a pair that reads as a decision about the whole relationship, and it assumes a partner at that stage.",
+    "fix": "\"An evening together over separate plans\""
+   },
+   {
+    "id": "MA-025",
+    "problem": "It assumes a couple at the point of moving in, which fits neither a single reader nor one long settled.",
+    "fix": "\"Saying yes to closeness over holding back\""
+   },
+   {
+    "id": "MB-033",
+    "problem": "A one-month 六合 at the Day Gate favours moving in together, a life decision out of scale with a month and odd for a reader with no partner.",
+    "fix": "\"An evening kept together over separate plans\""
+   }
+  ]
+ },
+ {
+  "id": "ALM-m106",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "M106"
+  ],
+  "key": "TEMPLATED tpl_almanac · favours_land.clash.hour",
+  "quote": "\"Patience with the young over a fixed date\"",
+  "problem": "\"a fixed date\" has no referent on the page.",
+  "fix": "\"Letting the young change course over holding the plan\"",
+  "auditors": [
+   "MA-028"
+  ],
+  "rulings": [
+   "ALM-B4"
+  ],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-m107",
+  "severity": "MINOR",
+  "criterion": "A1.7 · Q9",
+  "pages": [
+   "D140",
+   "D145",
+   "M142"
+  ],
+  "key": "10 Action and 6 Order energy lines (Q9)",
+  "quote": "\"what you earn keeps pace with it\" · \"Money comes in at its regular rate\" · \"duties that land on your desk\"",
+  "problem": "Sixteen function-keyed energy lines assume paid work and a workplace, which a reader of 14 or 76 does not have.",
+  "fix": "Write Action as effort and what it returns, and Order as rules and what is expected, with no pay, desk or boss. X-016, X-025 and X-051 are three of the rewrites; the Month Gate units keep \"work\".",
+  "auditors": [
+   "X-006"
+  ],
+  "rulings": [],
+  "kind": "almanac"
+ },
+ {
+  "id": "ALM-O108",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 8) · C",
+  "pages": [
+   "Y123"
+  ],
+  "key": "ENERGY action · year.grow",
+  "quote": "\"your effort pays back promptly\"",
+  "problem": "It promises prompt payment, and \"pays back\" then repeats in the USE IT line.",
+  "fix": "\"You spend a whole year reaching with {el}, the energy of Action, and your chart welcomes it. You push practical plans at the speed you set, and keep your effort on the ones that earn.\"",
+  "auditors": [
+   "YA-026"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O109",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 8)",
+  "pages": [
+   "Y088",
+   "Y131"
+  ],
+  "key": "ENERGY action · year.need",
+  "quote": "\"Each effort you make comes back to you as an offer, a payment or a plan that moves.\"",
+  "problem": "It promises a return on every effort.",
+  "fix": "\"This whole year you take in {el}, the energy of Action, a reach your chart runs short of. You go after an offer, a payment or a plan more readily, and stay with it until it moves.\"",
+  "auditors": [
+   "YA-025"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O110",
+  "severity": "MINOR",
+  "criterion": "OTHER · A2 · A1 (point 9)",
+  "pages": [
+   "Y107"
+  ],
+  "key": "ENERGY body · year.core_under",
+  "quote": "\"as equals begin to treat you as one of them\"",
+  "problem": "Equals are one of them by definition, and the clause states how other people will act.",
+  "fix": "\"Over a whole year you meet {el}, the energy of Body, a strength your chart runs short of. You stand your ground more easily among equals, and hold it without raising your voice.\"",
+  "auditors": [
+   "YA-039"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O111",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 8)",
+  "pages": [
+   "Y003"
+  ],
+  "key": "ENERGY expression · year.grow",
+  "quote": "\"Your words and your work land where you aim them\"",
+  "problem": "It promises that the reader's work succeeds.",
+  "fix": "\"{el} gives you a whole year of Expression, a voice your chart welcomes. You say and make things more freely, and the making pleases you as much as the result.\"",
+  "auditors": [
+   "YA-023"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O112",
+  "severity": "MINOR",
+  "criterion": "OTHER · A2",
+  "pages": [
+   "Y138"
+  ],
+  "key": "ENERGY mind · year.grow",
+  "quote": "\"you rest under Fire, the energy of Mind, a shelter\"",
+  "problem": "\"Under fire\" means under attack in plain English, so a line about shelter opens on its opposite; the element slot makes it worse with Fire and odd with Water.",
+  "fix": "\"For a whole year you lean on {el}, the energy of Mind, a support your chart welcomes. Your thinking slows to a useful pace, and you take help without having to earn it first.\"",
+  "auditors": [
+   "YA-027"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O113",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (points 8, 9)",
+  "pages": [
+   "Y061"
+  ],
+  "key": "ENERGY order · year.grow",
+  "quote": "\"You take on a role with clear edges, where others know what to bring you.\"",
+  "problem": "It states a new role as fact and says what other people will know.",
+  "fix": "\"You spend a whole year with {el}, the energy of Order, a firm frame your chart welcomes. You work best inside clear edges, where you know what is yours to answer for.\"",
+  "auditors": [
+   "YA-024"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O114",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (points 7, 8)",
+  "pages": [
+   "Y107"
+  ],
+  "key": "GOD bijian · year_domain.Family",
+  "quote": "\"With siblings and cousins weighing in, you settle family matters this year\"",
+  "problem": "It assumes siblings and cousins and states that matters are settled.",
+  "fix": "\"You deal with family this year as one equal among others, and give your own view the same weight as anyone's.\"",
+  "auditors": [
+   "YA-032"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O115",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (points 8, 9)",
+  "pages": [
+   "Y081",
+   "Y155"
+  ],
+  "key": "GOD jiecai · year_domain.Career",
+  "quote": "\"as a colleague or partner reaches for the same credit\"",
+  "problem": "It states a named kind of person's act as fact; on the Even page Y081 it also contradicts \"neither pushing for ground nor giving it up\".",
+  "fix": "\"You name your share of the work early this year, in a field where others want the same credit.\"",
+  "auditors": [
+   "YA-035"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O116",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (points 7, 8, 9)",
+  "pages": [
+   "Y123",
+   "Y127",
+   "Y147"
+  ],
+  "key": "GOD piancai · year_domain.Wealth",
+  "quote": "\"Through a second job or an unexpected offer, you take in money by side doors\"",
+  "problem": "It forecasts a job, an offer and income, and it is shown to a reader of 76.",
+  "fix": "\"You look for money beyond your main income this year, and spread your effort across more ventures than usual.\"",
+  "auditors": [
+   "YA-029"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O117",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 10) · A3",
+  "pages": [
+   "Y137"
+  ],
+  "key": "GOD pianyin · year_domain.Career · Growth (against ENERGY mind · year.need) · Mind",
+  "quote": "\"You take your questions to people who know the answers\" against \"You study alone this year\" · \"out of sight\" · \"Out of public view … solitary study\"",
+  "problem": "The energy line sends the reader to other people and all three domain lines say the reader studies alone, three times in near-identical words.",
+  "fix": "Keep the Mind line. Career: \"Your work turns toward craft this year, and you put more hours into skill than into being seen.\" Growth: \"You grow this year by following interests nobody assigned you, further than is useful to anyone else.\"",
+  "auditors": [
+   "YA-028"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O118",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 8)",
+  "pages": [
+   "Y061",
+   "Y124",
+   "Y130"
+  ],
+  "key": "GOD qisha · year_domain.Career",
+  "quote": "\"You hold up better than anyone expects this year\"",
+  "problem": "It gives the result of the test and what others expect.",
+  "fix": "\"You carry demanding tasks and hard deadlines this year, and learn how much weight your work holds.\"",
+  "auditors": [
+   "YA-037"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O119",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 9) · laws",
+  "pages": [
+   "Y061",
+   "Y124",
+   "Y130"
+  ],
+  "key": "GOD qisha · year_domain.Health",
+  "quote": "\"and you feel it first in your sleep\"",
+  "problem": "It makes a claim about the reader's body and sleep, and it uses \", and you\" and \"you feel\", both ruled out on this page (AM4).",
+  "fix": "\"Pressure settles into your body this year as tension you carry without noticing, so rest is the first thing it costs.\"",
+  "auditors": [
+   "YA-033"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O120",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 7)",
+  "pages": [
+   "Y129",
+   "Y136",
+   "Y143"
+  ],
+  "key": "GOD shangguan · year_domain.Career",
+  "quote": "\"what colleagues only grumble about\"",
+  "problem": "A reader of 14 has no colleagues.",
+  "fix": "\"Sure of your skill and short with the rules, you say out loud this year what the people around you only grumble about.\"",
+  "auditors": [
+   "YA-031"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O121",
+  "severity": "MINOR",
+  "criterion": "OTHER · A2 · A1 (point 8)",
+  "pages": [
+   "Y003",
+   "Y139"
+  ],
+  "key": "GOD shishen · year_domain.Career",
+  "quote": "\"because your work loosens and pleases people\"",
+  "problem": "\"Your work loosens\" is a broken idiom, and the line promises pay and pleased people.",
+  "fix": "\"You put what you enjoy making at the centre of your work this year, and the pleasure shows in it.\"",
+  "auditors": [
+   "YA-036"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O122",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 8)",
+  "pages": [
+   "Y151"
+  ],
+  "key": "GOD zhengguan · year_domain.Career",
+  "quote": "\"Your work gains a title, a rule book or a formal promise this year, leaving you with more trust at the end of it than at the start.\"",
+  "problem": "It forecasts a title and states how the year ends.",
+  "fix": "\"Your work leans toward titles, rule books and formal promises this year, and more people count on you to keep to them.\"",
+  "auditors": [
+   "YA-030"
+  ],
+  "rulings": [
+   "P-2 (other section)"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O123",
+  "severity": "MINOR",
+  "criterion": "OTHER · A2 · A3",
+  "pages": [
+   "Y039",
+   "Y138"
+  ],
+  "key": "GOD zhengyin · year_domain.Family · Health",
+  "quote": "\"Your home draws a relative's closer interest\" · \"more looked after than you asked to be\" · \"more looking after than you normally allow\"",
+  "problem": "The first phrase is not English a friend would say, and the Family and Health lines make the same point in the same words.",
+  "fix": "Family: \"People at home take a closer interest in you this year, with help and opinions you did not ask for.\" Health stays.",
+  "auditors": [
+   "YA-034"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-m124",
+  "severity": "MINOR",
+  "criterion": "A1.10 · humanized tests 2 and 5",
+  "pages": [
+   "D005",
+   "D060",
+   "D108",
+   "D145",
+   "M013",
+   "M028",
+   "M068",
+   "M121",
+   "Y039",
+   "Y129",
+   "Y143"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.quiet · TEMPLATED tpl_almanac · rule.even",
+  "quote": "\"You meet the period at the pace its energy sets.\" · D060: \"Use your Body at your usual pace.\"",
+  "problem": "\"The period\" and \"this time\" are engine words no friend would say about a day, and on a level day the line contradicts the action line directly above it (your usual pace against the pace the energy sets).",
+  "fix": "No strong pull lands on your chart this time. You meet the energy above by itself, with nothing else pressing on you. (Better still, split the unit by horizon so the Day page can say \"today\".)",
+  "auditors": [
+   "DA-008",
+   "MA-018",
+   "YA-009"
+  ],
+  "rulings": [
+   "ALM-B8"
+  ],
+  "kind": "almanac",
+  "other_views": [
+   {
+    "id": "MA-018",
+    "problem": "\"the period\" and \"its energy\" are words no friend says, and with `ground.drains` the page closes twice on \"You meet\" and uses \"energy\" three times (M028, M121).",
+    "fix": "\"Nothing in your chart is pulled hard this time. Where the force above goes is yours to decide.\""
+   },
+   {
+    "id": "YA-009",
+    "problem": "\"This time\" and \"the period\" are filler words no friend would say, and on a Year page the reader is never told the line means the year.",
+    "fix": "Give the line the horizon: a `{period}` slot or three variants. Year: \"No strong pull lands on your chart this year. You meet the months ahead at the pace the energy above sets.\""
+   }
+  ],
+  "note": "owner-approved sample line (ALM-H1 A): the owner's call; owner-adopted action rule (ALM-AR1 A): the owner's call"
+ },
+ {
+  "id": "ALM-O125",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (point 7)",
+  "pages": [
+   "Y130",
+   "Y147",
+   "Y155"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.year.frame.year, land.year.clash.year",
+  "quote": "\"as your older relatives gather around one family plan\" · \"among your older relatives\"",
+  "problem": "The Year Gate is the family the reader grew up in, and \"older relatives\" fails for a reader of 76 and for any reader whose elders have died.",
+  "fix": "frame.year: \"The family you grew up in pulls together this year, and you give more of your time to its plans.\" clash.year: \"Old arrangements in the family you grew up in are shaken this year, and you rework them one conversation at a time.\"",
+  "auditors": [
+   "YA-021"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-O126",
+  "severity": "MINOR",
+  "criterion": "OTHER · A1 (points 6, 9) · D1",
+  "pages": [
+   "Y127"
+  ],
+  "key": "TEMPLATED tpl_almanac · land.year.punish.month",
+  "quote": "\"every slip noticed and a rule applied more strictly to you, and take it one task at a time\"",
+  "problem": "午午 is a self-punishment (自刑, 三命通会: the harm starts with oneself) and an old friction returning, yet the line blames watchers; its close repeats the energy line's \"short list\" and the USE IT line's \"one task\".",
+  "fix": "\"An old friction at work comes round again this year, and you catch yourself repeating the move that fed it last time.\"",
+  "auditors": [
+   "YA-022"
+  ],
+  "rulings": [
+   "other section"
+  ],
+  "kind": "other section"
+ },
+ {
+  "id": "ALM-E127",
+  "severity": "MINOR",
+  "criterion": "A1 (6)",
+  "pages": [
+   "M045",
+   "M068"
+  ],
+  "key": "ENGINE (bond list)",
+  "quote": "M068 \"quiet\", Family \"open\", with month 亥 on year 亥",
+  "problem": "亥亥 is a self-punish (三刑, 自刑) at the Year Gate, yet the page reads quiet and the family row is open.",
+  "fix": "Confirm whether a branch repeat of 辰午酉亥 counts as a punish below the lead threshold; if it does, mark the row tested.",
+  "auditors": [
+   "MA-033"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E128",
+  "severity": "MINOR",
+  "criterion": "A1 (3)",
+  "pages": [
+   "M100"
+  ],
+  "key": "ENGINE (condition and direction)",
+  "quote": "\"Overfueled\" with \"Expression · release\"",
+  "problem": "The chart shows five Metal (庚 庚 申 辛 酉) draining one rooted 戊, which 子平真诠 reads as a weak Day Master leaked by 食伤, so the release of Expression is right and the Overfueled label is the doubtful part.",
+  "fix": "Check the band for this chart; the page text is consistent with the direction as given.",
+  "auditors": [
+   "MA-031"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E129",
+  "severity": "MINOR",
+  "criterion": "A1 (6)",
+  "pages": [
+   "M076",
+   "M100"
+  ],
+  "key": "ENGINE (lead selection)",
+  "quote": "M076: month 卯 with natal 亥 (year) and 未 (month). M100: month 子 with natal 辰 (month) and 申 (day), led by \"clash · year\"",
+  "problem": "The month completes a full 三合局 (亥卯未 Wood, 申子辰 Water) with two natal gates and the page is silent on it; on M100 the lead is the 子午 clash although 三命通会 and 渊海子平 hold that a completed combination eases a clash.",
+  "fix": "Score a completed three-branch frame above a half frame, and let it lead or at least show its favours pair; needs an owner ruling.",
+  "auditors": [
+   "MA-030"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E130",
+  "severity": "MINOR",
+  "criterion": "A1.6 (ruling ALM-YR2 A)",
+  "pages": [
+   "D125"
+  ],
+  "key": "ENGINE (selection)",
+  "quote": "\"This month: Metal makes you dig in, and a family plan comes loose\"",
+  "problem": "The month 辛丑 repeats the reader's natal month pillar 辛丑 exactly (伏吟), which by YR2 leads as a punish at the Month Gate, live for this reader until the day before; the tile shows the clash at the Year Gate.",
+  "fix": "Check whether an exact repeat is meant to outrank a clash at a gate that is no longer live; if the ruling means \"always leads\", the month tile here is wrong.",
+  "auditors": [
+   "DA-028"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E131",
+  "severity": "MINOR",
+  "criterion": "A1.6 · A1.9",
+  "pages": [
+   "D060",
+   "D145"
+  ],
+  "key": "ENGINE (selection) with land.quiet",
+  "quote": "\"No strong pull lands on your chart this time.\"",
+  "problem": "On D145 the day 庚戌 completes 寅午戌 with the reader's year, month and day branches (三合, 三命通会) and repeats the natal hour pillar 庚戌 exactly at the live Hour Gate, so the sentence is untrue of the chart; the freshness rule seems to have demoted a real bond to \"quiet\".",
+  "fix": "Engine rule: the quiet line shows only when no clash, punish, full frame or exact pillar repeat exists; a bond demoted for freshness keeps its landing at low loudness.",
+  "auditors": [
+   "DA-027"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E132",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D006",
+   "D009",
+   "D016",
+   "D080",
+   "M055",
+   "M057",
+   "M078",
+   "M094",
+   "Y127",
+   "Y130",
+   "Y147"
+  ],
+  "key": "ENGINE clause",
+  "quote": "\"Metal sharpens you\" then \"The day's Fire strikes the Water in your Month Gate\"",
+  "problem": "The page has just said the day carries Metal, and the clause calls the ground's element \"the day's\", so the reader meets two elements for the day with no link.",
+  "fix": "Clause form: \"The {ground} under the day strikes the {gate element} in your Month Gate, which stands for your work.\"",
+  "auditors": [
+   "DB-032",
+   "MA-032",
+   "YA-017",
+   "YA-020"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen",
+  "other_views": [
+   {
+    "id": "MA-032",
+    "problem": "A 冲 is mutual, and where the month's element is the one that is shaped (Wood by Metal, Fire by Water) \"strikes\" reverses the 克 direction a few inches under a ground line that states it correctly.",
+    "fix": "Use a mutual verb in the clash clause: \"The month's Wood meets the Metal in your Hour Gate head-on, …\"."
+   },
+   {
+    "id": "YA-017",
+    "problem": "The punish leads because 丙午 repeats the month pillar exactly (伏吟, ALM-YR2), and an exact pillar repeat comes once in sixty years, not twelve.",
+    "fix": "Set the rarity of a 伏吟 lead to the sixty-year cycle; keep twelve for a plain branch self-punish."
+   },
+   {
+    "id": "YA-020",
+    "problem": "A reader of 76 has the Hour Gate live and 午戌 frames there too, yet the page leads at the Year Gate and speaks of his \"older relatives\"; on Y130 午 clashes 子 at both the Year and Month Gate and the lead is the first home, not work.",
+    "fix": "Check the tie-break: where one bond kind lands on several gates, lead with the live gate, then the Day Gate."
+   }
+  ]
+ },
+ {
+  "id": "ALM-E133",
+  "severity": "MINOR",
+  "criterion": "A1.3, A1.9 · engine note",
+  "pages": [
+   "M008",
+   "M035",
+   "M122"
+  ],
+  "key": "ENGINE state need and core_under → \"runs short of\"",
+  "quote": "M008: \"Earth brings Action for a whole month, an energy your chart runs short of.\" · M122: \"a strength your chart runs short of\"",
+  "problem": "The chart in the title of M008 and M035 holds Earth in two of its four branches (戌 and 丑, with 己 inside 午), so \"short of\" Earth defies what the reader can see, and M122's chart shows 丙, 丙 and 午 under \"short of\" Fire.",
+  "fix": "Engine: give `need` only when the element is under a floor of the chart, and otherwise use `grow`. For `core_under`, the text should say the reader's strength is outweighed, since the element itself is present.",
+  "auditors": [
+   "MB-032"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E134",
+  "severity": "MINOR",
+  "criterion": "A1.10",
+  "pages": [
+   "D022",
+   "D031",
+   "D044",
+   "D059",
+   "D091",
+   "D109",
+   "D113",
+   "D144"
+  ],
+  "key": "ENGINE · lift meter beside the energy line",
+  "quote": "\"a support that weighs on your chart today\" with \"Even\" · \"a strain your chart would sooner be spared\" with \"Even\"",
+  "problem": "The meter weighs stem and ground together and the energy line speaks for the stem alone, so on 8 of 42 pages the word on the meter and the sentence under it disagree.",
+  "fix": "Engine and text: when the ground's function pulls the other way, let the ground line say so by naming it (\"Under it runs Earth, your Action, …\"), or show the meter word only when stem and ground agree.",
+  "auditors": [
+   "DB-033"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E135",
+  "severity": "MINOR",
+  "criterion": "A1 (star on a Void day)",
+  "pages": [
+   "D047"
+  ],
+  "key": "ENGINE · star lead on a Void day",
+  "quote": "\"A Void day: what starts today arrives late or light.\" then \"You get help from someone with standing\"",
+  "problem": "天乙 falling on 空亡 loses its force (贵人落空, 三命通会 on 空亡), yet the star leads the page at full strength and contradicts the note above it.",
+  "fix": "Engine rule: a helping star on a Void day does not lead; the bond or the quiet line leads.",
+  "auditors": [
+   "DB-034"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E136",
+  "severity": "MINOR",
+  "criterion": "Law: no colon · humanized tests 3 and 5 · A1.8 · D1",
+  "pages": [
+   "D012",
+   "D036",
+   "D071",
+   "D125"
+  ],
+  "key": "SCREEN text (Void note, AlmanacViews.jsx)",
+  "quote": "\"A Void day: what starts today arrives late or light.\"",
+  "problem": "The note has a colon, an unexplained system word and an outcome forecast; on D012 and D071 it repeats the void line beneath it, and on D036 and D125 it stands with no explanation at all, on D125 directly under \"a new stage of life opens\".",
+  "fix": "Screen text: \"Today sits in a gap in your chart, so new starts stand on thin ground.\" Show it only when the void line is not the landing, and not on a marker day that announces a start (or let the marker line carry one clause about it).",
+  "auditors": [
+   "DA-009"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E137",
+  "severity": "MINOR",
+  "criterion": "laws (colon, system word), A1.8, A1.10",
+  "pages": [
+   "D004",
+   "D047",
+   "D089",
+   "D097",
+   "D103",
+   "D109",
+   "D140",
+   "D144"
+  ],
+  "key": "SCREEN text · VOID NOTE (AlmanacViews.jsx)",
+  "quote": "\"A Void day: what starts today arrives late or light.\"",
+  "problem": "It has a colon and a fragment, uses \"Void\" with no explanation, states an outcome as fact, and sits beside \"A new year in your chart begins today\" on D103 and \"You get help from someone with standing\" on D047.",
+  "fix": "\"Today is a Void day, a day your chart leaves empty, so you check twice before you start anything new.\"",
+  "auditors": [
+   "DB-031"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E138",
+  "severity": "MINOR",
+  "criterion": "punctuation law · system word · A1.10",
+  "pages": [
+   "D103",
+   "D125"
+  ],
+  "key": "SCREEN text · the void note in AlmanacViews.jsx",
+  "quote": "\"A Void day: what starts today arrives late or light.\"",
+  "problem": "A colon and the word Void in reading text, a forecast, and on D103 it sits under \"A new year in your chart begins today\".",
+  "fix": "Code: \"Today falls in a gap in your chart, so what you start today takes longer to hold.\" Hide it on a marker day, or when `land.void` is the lead and says the same.",
+  "auditors": [
+   "X-045"
+  ],
+  "rulings": [
+   "engine or screen"
+  ],
+  "kind": "engine or screen"
+ },
+ {
+  "id": "ALM-E139",
+  "severity": "MINOR",
+  "criterion": "ENGINE · A1",
+  "pages": [
+   "Y107",
+   "Y127",
+   "Y129",
+   "Y143"
+  ],
+  "key": "engine rows · YOUR DECADE",
+  "quote": "\"2035 · A new decade, at 23 / 2047 · Your Day Gate opens, at 35\"",
+  "problem": "A 14-year-old's next gate is the Month Gate at 16 (2028), and the rows skip it and show the Day Gate 21 years away.",
+  "fix": "List the Month Gate opening among the gate rows, as the Day and Hour Gates are.",
+  "auditors": [
+   "YA-018",
+   "YA-019"
+  ],
+  "rulings": [],
+  "kind": "engine or screen",
+  "other_views": [
+   {
+    "id": "YA-019",
+    "problem": "An undated 2027 row sorts ahead of 4 February although the birthday falls later in the year (July, October, December), and \"A Fire year begins\" under a Fire year reads as if this year had not started.",
+    "fix": "Sort undated rows by the birthday; label the row \"Another Fire year begins\" when the element repeats."
+   }
+  ]
+ },
+ {
+  "id": "ALM-L01",
+  "severity": "MINOR",
+  "criterion": "laws (hedge, \"you can\") · lead's mechanical scan",
+  "pages": [],
+  "key": "ENERGY body · year.core_over · ENERGY order · year.heavy",
+  "quote": "\"Others give way to you often\" · \"Demands come from more sides than you can answer, and they test your patience often.\"",
+  "problem": "Two of the Almanac's 19 year energy lines that never show carry \"often\" and \"you can\"; they cost nothing while Life Chapters supplies the year lines.",
+  "fix": "Retire the 19 dead lines to __ore (open item 4), or clean these two before any fallback can reach them.",
+  "auditors": [
+   "lead",
+   "cross (noted, not filed)"
+  ],
+  "kind": "almanac",
+  "rulings": []
+ }
+]

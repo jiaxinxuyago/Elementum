@@ -1,0 +1,242 @@
+[
+ {
+  "id": "ALM-T01",
+  "key": "TEMPLATED tpl_almanac · mark.gate",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "One ten-year stretch in your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward.",
+  "new": "One stretch of your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward.",
+  "auditors": [
+   "X-021",
+   "DA-010"
+  ],
+  "why": "factual: the marker fires at 16, 35 and 48 (engine/almanac/index.js:162), not at a ten-year turn"
+ },
+ {
+  "id": "ALM-T02",
+  "key": "PUSH · mark.gate",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "The next ten years of your life take shape this year. Read your year.",
+  "new": "A different season of your life begins this year. Read your year.",
+  "auditors": [
+   "X-048",
+   "DA-010"
+  ],
+  "why": "the two reminder bodies are swapped: this is the text now at PUSH · mark.decade"
+ },
+ {
+  "id": "ALM-T03",
+  "key": "PUSH · mark.decade",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "A different season of your life begins this year. Read your year.",
+  "new": "The next ten years of your life take shape this year. Read your year.",
+  "auditors": [
+   "DA-010"
+  ],
+  "why": "the two reminder bodies are swapped: this is the text now at PUSH · mark.gate"
+ },
+ {
+  "id": "ALM-T04",
+  "key": "TEMPLATED tpl_almanac · land.month.frame.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes often, while answering it fills your weekends.",
+  "new": "You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes again and again, while answering it fills your weekends.",
+  "auditors": [
+   "X-040"
+  ],
+  "why": "hedge \"often\""
+ },
+ {
+  "id": "ALM-T05",
+  "key": "ENERGY expression · day.even.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings Expression, a gentle measure that suits you. You talk and make things at your usual pace today, while nothing pushes you to say more.",
+  "new": "{el} brings Expression, a gentle measure that suits you. You talk and make things in your ordinary way today, while nothing pushes you to say more.",
+  "auditors": [
+   "X-042",
+   "DB-008"
+  ],
+  "why": "repeats the action line \"at your usual pace\" word for word"
+ },
+ {
+  "id": "ALM-T06",
+  "key": "ENERGY expression · month.even",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings Expression this month, sitting evenly in your chart. You talk and make things in your usual way, at a pace that suits you.",
+  "new": "{el} brings Expression this month, sitting evenly in your chart. You talk and make things as you normally do, at a rhythm that suits you.",
+  "auditors": [
+   "X-043",
+   "MB-024"
+  ],
+  "why": "\"usual\" and \"pace\" both return in the action line"
+ },
+ {
+  "id": "ALM-T07",
+  "key": "ENERGY body · day.core_even.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings more Body, your own energy, to a chart that stands in balance. It adds a firm push without tipping you over, while your pace stays your own.",
+  "new": "{el} brings more Body, your own energy, to a chart that stands in balance. It adds a firm push without tipping you over, while your rhythm stays your own.",
+  "auditors": [
+   "X-044"
+  ],
+  "why": "\"pace\" returns in the action line"
+ },
+ {
+  "id": "ALM-T08",
+  "key": "TEMPLATED tpl_almanac · echo.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "At home you carry the month's pressure and the day's at once, along with a partner or the people you live with.",
+  "new": "At home, with a partner or the people you live with, you carry the month's pressure and the day's at once.",
+  "auditors": [
+   "X-047",
+   "DB-016",
+   "DA-031"
+  ],
+  "why": "reads as if the reader carries the partner"
+ },
+ {
+  "id": "ALM-T09",
+  "key": "ENERGY action · day.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings Action, more of an energy that serves your chart. You find useful work today and choose where your effort goes.",
+  "new": "{el} brings Action, more of an energy that serves your chart. You spot useful work today and choose where your effort goes.",
+  "auditors": [
+   "DA-034"
+  ],
+  "why": "\"You find\" opens two sentences on the page with ground.resists"
+ },
+ {
+  "id": "ALM-T10",
+  "key": "ENERGY body · day.core_even.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings more Body, a measure of strength that fits you well. You stay on centre today and match your effort to each task you meet.",
+  "new": "{el} brings more Body, a measure of strength that fits you well. You stay steady today and match your effort to each task in front of you.",
+  "auditors": [
+   "DA-035"
+  ],
+  "why": "\"stay on centre\" is not an idiom; \"meet\" three times on the page"
+ },
+ {
+  "id": "ALM-T11",
+  "key": "TEMPLATED tpl_almanac · head.land.clash.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "a family plan comes loose",
+  "new": "a family plan comes undone",
+  "auditors": [
+   "DB-038"
+  ],
+  "why": "\"loosens\" and \"loose\" in one headline"
+ },
+ {
+  "id": "ALM-T12",
+  "key": "TEMPLATED tpl_almanac · land.day.clash.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you a slice of your plans.",
+  "new": "News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you a slice of your time.",
+  "auditors": [
+   "DB-039",
+   "X-046",
+   "DA-023"
+  ],
+  "why": "\"a slice of your plans\" is not an idiom; \"plan\" three times on the page"
+ },
+ {
+  "id": "ALM-T13",
+  "key": "ENERGY order · day.need.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings Order, an energy your chart wants. You work inside a frame of rules and deadlines today and see each task through.",
+  "new": "{el} brings Order, an energy your chart wants. You work inside a frame of rules and set times today and see each task through.",
+  "auditors": [
+   "DB-040"
+  ],
+  "why": "\"deadline\" repeats in the action line"
+ },
+ {
+  "id": "ALM-T14",
+  "key": "TEMPLATED tpl_almanac · land.month.harm.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "You run into a coolness in the family you grew up in this month, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them.",
+  "new": "This month you run into a coolness in the family you grew up in, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them.",
+  "auditors": [
+   "MA-035"
+  ],
+  "why": "the time phrase attaches to \"grew up in\""
+ },
+ {
+  "id": "ALM-T15",
+  "key": "TEMPLATED tpl_almanac · land.month.punish.year",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "A family grievance from years back stays alive through this month, raised at each visit or call. You carry its weight between visits, as each mention reopens it.",
+  "new": "A family grievance from years back stays alive through this month, raised at each visit or call. You carry its weight in between, as every mention reopens it.",
+  "auditors": [
+   "MA-036"
+  ],
+  "why": "\"visit\" and \"each\" twice"
+ },
+ {
+  "id": "ALM-T16",
+  "key": "TEMPLATED tpl_almanac · land.month.frame.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "You back a shared plan this month with a partner or the people you live with, and it gains strength. Over the weeks, your share of the work behind it grows.",
+  "new": "You back a shared plan this month with a partner or the people you live with, and it gains strength. Over the weeks, your part of the work behind it grows.",
+  "auditors": [
+   "MA-037"
+  ],
+  "why": "\"share\" twice"
+ },
+ {
+  "id": "ALM-T17",
+  "key": "ENERGY action · month.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings Action for a whole month, a drive your chart takes gladly. You trade and take paid work at a quicker pace, while each fresh deal wants its own hours.",
+  "new": "{el} brings Action for a whole month, a drive your chart takes gladly. You trade and pick up paid work at a quicker pace, while each fresh deal wants its own hours.",
+  "auditors": [
+   "MA-038"
+  ],
+  "why": "\"take\" twice"
+ },
+ {
+  "id": "ALM-T18",
+  "key": "ENERGY order · month.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines give your weeks clear edges, while you give up some freedom to keep to them.",
+  "new": "{el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines put clear edges on your weeks, while you give up some freedom to keep to them.",
+  "auditors": [
+   "MA-039"
+  ],
+  "why": "\"give\" twice"
+ },
+ {
+  "id": "ALM-T19",
+  "key": "TEMPLATED tpl_almanac · land.month.harm.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "You and a partner or the people you live with misread each other in small ways this month. Each one is small, though together they wear down your evenings.",
+  "new": "You and a partner or the people you live with misread each other in small ways this month. Each slip is slight, though together they wear down your evenings.",
+  "auditors": [
+   "MB-028",
+   "MA-041"
+  ],
+  "why": "\"Each one\" has no noun; \"small\" twice"
+ },
+ {
+  "id": "ALM-T20",
+  "key": "TEMPLATED tpl_almanac · land.month.bind.day",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "You tie yourself more firmly to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care.",
+  "new": "You tie yourself more closely to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care.",
+  "auditors": [
+   "MA-042"
+  ],
+  "why": "\"firm\" twice on the page with the Order headline"
+ },
+ {
+  "id": "ALM-T21",
+  "key": "ENERGY action · month.need.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_almanac.json",
+  "old": "{el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each wants a quick decision.",
+  "new": "{el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each needs a quick decision.",
+  "auditors": [
+   "MB-027"
+  ],
+  "why": "\"wants\" twice with two subjects"
+ }
+]

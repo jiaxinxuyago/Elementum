@@ -1,0 +1,2497 @@
+[
+ {
+  "id": "D-001",
+  "severity": "MAJOR",
+  "criterion": "A1, D1 (AU-11)",
+  "pages": "D074, D235 (contradiction); D011, D018, D158 (mismatch)",
+  "key": "`[POSITION jiecai_month_branch · domain_climb.Wealth.recognition]` with `[POSITION zhengcai_month_stem · domain_climb.Wealth.lived]`; `[POSITION shishen_month_branch · domain_climb.Career.recognition]` with `[POSITION piancai_month_stem · domain_climb.Career.lived_past]`",
+  "quote": "D074: \"You save less than you mean to in good years and lean ones alike\" then \"keeping to the plan in lean months and good ones\". D235: \"you stay with what you already do well, and you let harder chances pass\" then \"Your working life turned with each better chance\"",
+  "problem": "When two seats share a gate, How you are reads the higher-ranked seat and the block reads the first seat's beat, so the page describes two opposite people in the same years.",
+  "fix": "Rule: when the lead seat sits in the joined gate, the joined block takes the lead seat's beat, so the page follows R10 (claim, how it works now, what those years built) for one seat. Evidence: 5 of the 5 sampled pages whose lead seat is in a joined gate read a different seat's beat, and 2 of them contradict outright. Add a page check that flags a joined block whose beat seat is not the recognition seat.",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "D-002",
+  "severity": "MAJOR",
+  "criterion": "A1 (ages), AU-3",
+  "pages": "D044, D091, D099, D144; D999",
+  "key": "`[POSITION zhengyin_day_branch · domain_climb.Family.recognition]`, `[POSITION pianyin_day_branch · domain_climb.Mind.recognition]`, `[POSITION shishen_day_branch · domain_climb.Health.recognition]`, `[GOD shishen · decade_lines.Family.heavy.ahead]`, `[GOD zhengcai · year_domain.Family]`, `[GOD zhengguan · year_domain.Family]`, `[POSITION zhengyin_day_branch · domain_climb.Love.lived]`, `[POSITION zhengyin_day_branch · domain_climb.Health.lived]`, `[POSITION jiecai_day_branch · domain_climb.Wealth.lived]`",
+  "quote": "\"You make your household gentle\" (age 34); \"You let a partner further into your thinking than anyone\" (age 32); \"a tense month with a partner\" (age 31); \"You run an indulgent household\" (current decade, ages 26 to 35); \"You keep the household accounts this year and see to family property\" (age 25); \"money at home as a quiet contest\"",
+  "problem": "Units that an under-35 reader reaches state a household, a home life or a partner as present fact, which the accuracy law for ages 18 to 34 forbids.",
+  "fix": "Rule: every Day-seat `recognition`, every Day-seat `.lived` (\"the pattern so far\") and every Family decade and year line must read true for a reader with no household and no partner, or carry an under-35 variant. Add the words household, at home, the house, a partner to the gate for those keys. Evidence: 4 of the 10 sampled pages for readers under 35 with a Day seat or a Family decade, 9 units in all (6 on pages, 3 in D999). Rewrites for the single units are in D-012, D-014, D-023, D-024 and D-025.",
+  "auditors": [
+   "D",
+   "cross"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "merged": [
+   {
+    "id": "X-001",
+    "severity": "MAJOR",
+    "pages": "D009, D122, D146, D225, D131, D101, D099, D044, D047, D065, D067, D110, D137, D106, D108, D052, D118, D999; S012, S019, S026, S033, S040, S047, S054, S068",
+    "key": "`[POSITION zhengguan_day_branch · domain_climb.Family.recognition]` and `· domain_readings.Family`; `[POSITION zhengcai_day_branch · domain_climb.Family.recognition]`, `· domain_readings.Family`, `· reading`; `[POSITION shishen_day_branch · domain_climb.Family.recognition]`, `· domain_climb.Health.recognition`, `· domain_readings.Family`, `· reading`; `[POSITION zhengyin_day_branch · domain_climb.Family.recognition]`, `· domain_climb.Health.lived`, `· domain_climb.Love.lived`, `· domain_readings.Family`; `[POSITION jiecai_day_branch · domain_climb.Wealth.lived]`, `· reading`; `[POSITION qisha_day_branch · reading]`, `· health_line`, `· domain_readings.Health`; `[POSITION piancai_day_branch · domain_readings.Social]`; `[POSITION shangguan_day_branch · reading]`",
+    "quote": "\"You run your household on clear duties and fair rules, and the people in it know what to expect\" (shown at age 23, D146) · \"You keep your household running, the cupboards full and the bills paid before they are due\" (age 28, D131) · \"Your home is where your family ends up, for meals and holidays\" (age 31, D101) · \"a tense month with a partner shows first in how little you enjoy your food\" · \"the person who checked on you and kept the house running\" · \"Up to now you have treated money at home as a quiet contest over who earns more\" · \"your home life runs hot, and a fight can run for days\" · \"other families point to your home as an example\"",
+    "problem": "Because the Day Gate counts as always reached, about twenty Day-seat units outside Love tell a reader of 18 to 34 that they run a household, keep a home with a partner or quarrel in it, as present fact, on eight of the ten Day seats.",
+    "fix": "Rule: every Day-seat unit a reader can meet before 35 (the recognition, the \"so far\" lived beat, and the seat card's reading, domain paragraphs, health line and shadow) speaks of what the reader wants and does with whoever they live with, and makes any shared home conditional. The model is already in the corpus: `[POSITION qisha_day_branch · relations]` \"Any home you share runs smoothly once the work in it is split clearly\" and `[POSITION bijian_day_branch · domain_readings.Social]` \"When you have a partner\". Either rewrite the twenty units to that pattern, or give the Day recognition an under-35 variant the way the lived beat already has `lived` and `lived_past`. Gate it with a check for \"your household\", \"your home is\", \"at home\" plus a present-tense fact verb, and \"with a partner\" in a present-fact clause."
+   }
+  ],
+  "note": "One finding with X-001 (the cross-reader counted about twenty Day-seat units; auditor D met nine on pages).",
+  "ruling": "P-1"
+ },
+ {
+  "id": "D-003",
+  "severity": "MAJOR",
+  "criterion": "A4 (AU-5)",
+  "pages": "D011, D015, D018, D023, D044, D119, D144, D147, D158, D190, D206, D235, D240",
+  "key": "`[GOD piancai · decade_lines.Social.heavy.lived]`, `[GOD zhengguan · decade_lines.Career.heavy.lived]`, `[GOD pianyin · decade_lines.Career.helping.lived]`, `[GOD zhengcai · decade_lines.Career.heavy.ahead]`, `[GOD zhengcai · decade_lines.Career.heavy.lived]`, `[GOD qisha · decade_lines.Health.heavy.ahead]`, `[GOD zhengcai · decade_lines.Family.heavy.ahead]`, `[GOD zhengyin · decade_lines.Family.heavy.lived]`, `[GOD zhengyin · decade_lines.Family.helping.ahead]`, `[GOD jiecai · decade_lines.Social.heavy.ahead]`, `[GOD jiecai · decade_lines.Career.helping.lived]`, `[GOD zhengcai · decade_lines.Wealth.helping.lived]`, `[GOD pianyin · decade_lines.Growth.heavy.lived]`",
+  "quote": "\"Acquaintances crowded your life\"; \"Rules and rank pressed on your work\"; \"Unusual work suited you\"; \"Routine tightens around your work\"; \"Safety kept you in one place too long\"; \"Pressure costs you sleep and energy\"; \"Keeping the household in order weighs on you\"; \"Your family sheltered you more than you needed\"; \"Family support reaches you as advice\"; \"Comparison creeps into your friendships\"; \"Work was a contest\"; \"Careful earning paid off\"; \"The progress stayed nearly invisible\"",
+  "problem": "AU-5 makes the reader the subject of every decade sentence, and 13 of the 62 decade units in the sample still open on the world, mostly heavy lines.",
+  "fix": "Rule: finish the AU-5 pass on the decade lines with a gate that fails a sentence whose subject is not \"you\" (allowing a fronted phrase). Do not use the \"You have X -ing\" workaround (\"You have demands piling up\", \"You have people reaching for your money\"), which keeps the world as the actor. Two model rewrites: `piancai · Social.heavy.lived`: \"You knew people everywhere and let few of them close, with more acquaintances than you had evenings. You kept your footing by moving on and starting fresh with each new circle.\" `pianyin · Career.helping.lived`: \"You were suited to unusual subjects and jobs, the kind that need odd knowledge and long hours alone. You became good at something few others understood, earning respect before it earned you anything else.\" (This second one also fits D018, where the decade ran from age 12 to 21.)",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "note": "No owner question: AU-5 A already rules it. The batch is the 13 units named, then a subject check added to the Domains gate and run over all 117 decade lines.",
+  "ruling": "AU-5 (ruled)"
+ },
+ {
+  "id": "B-001",
+  "severity": "MAJOR",
+  "criterion": "A3, D1 (R2)",
+  "pages": "B029, B065, B073, B088, B108",
+  "key": "`TG_PATTERN sha_yin_xiang_sheng · blueprint_line` and `TG_PATTERN guan_yin_xiang_sheng · blueprint_line`, beside `STRUCTURE qisha_ge · status.formed.cured.seal`, `STRUCTURE qisha_ge · status.formed.none.seal`, `STRUCTURE zhengguan_ge · status.formed.cured.seal`",
+  "quote": "State: \"You leave each demanding stretch with a new qualification.\" Pairing: \"leaving every demanding stretch with a skill or a qualification you did not have before.\"",
+  "problem": "R2 says a pairing the STATE already names is skipped, but when the state is formed by the seal path the seal pairings still print, so the page says one mechanism two or three times (B029, B065 and B073 print state plus both pairings).",
+  "fix": "Rule: when the structure is an officer structure (or a Sage structure cured by the officer) and its state path is `seal` or `officer`, skip 杀印相生 and 官印相生 in part 4. Evidence: 5 of the 8 pages that print 杀印相生 or 官印相生.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "B-002",
+  "severity": "MAJOR",
+  "criterion": "A1 (穷通宝鉴; AU-14)",
+  "pages": "B092, B104",
+  "key": "`TEMPLATED tpl_depth · bridge.season_structure`",
+  "quote": "B092: \"The month's first need is Water in full flow\" then \"Your chart is built on Water, and your birth season asks you not to take on more of it.\" B104: \"Wood second to feed it\" then \"Your chart is built on Wood, and your birth season asks you not to take on more of it.\"",
+  "problem": "The bridge fires on a stem the season avoids (癸 for 辛 born in 子, 乙 for 庚 born in 卯) but speaks of the whole element, which the same season asks for through its other stem (壬, 甲), so the page contradicts itself.",
+  "fix": "Rule: do not print the bridge when any stem the season asks for has the same element as the avoided stem; or add a second template for that case that names the kind (\"Your chart is built on still Water, and your birth season asks for the running kind. You lean on it as your backbone and look for movement in the years that bring more of it.\"). Evidence: 2 of the 7 bridge pages in the sample (the other five, B044, B047, B075, B099, B143, are right).",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "B-003",
+  "severity": "MAJOR",
+  "criterion": "A2, A1 (tense, ages; R13)",
+  "pages": "B016, B073, B157 (Rising); B046, B088, B095, B104, B112, B127, B149 (Home); B046, B127, B149 (undated Year and Month lines)",
+  "key": "`TEMPLATED tpl_depth · bond.frame.year_month.lived`, `bond.bind.month_day.lived`, `bond.punish.month_day.lived`, `bond.clash.year_day.lived`, `bond.clash.month_day.lived`, `bond.frame.month_day.lived`, `bond.harm.year_day.lived`, `bond.selfpunish.year_day.lived`; `bond.harm.year_month`, `bond.bind.year_month`",
+  "quote": "\"In your Home Chapter, you have let your job and your home draw on one circle of people\" (to readers of 49, 63 and 64). \"Your family never quite approves of the work you choose\" (to a reader of 64).",
+  "problem": "One `.lived` text serves the reader inside the chapter and the reader who left it years ago; for the second, \"In your Home Chapter, you have …\" pairs a finished period with the present perfect, and the undated Year and Month lines stay in the present tense at 55 to 68. The same split shows at the threshold: B113 (35) and B095 (49) are told a completed history of a chapter they have just entered (\"until you chose which rules to keep\").",
+  "fix": "Rule, as R13 did for the seat beats: a `.lived_past` version in the simple past for a Month or Day bond whose later gate the reader has left (\"In your Home Chapter, you let your job and your home draw on one circle of people and kept only a thin line between the two.\"), and a past version of the four undated Year and Month bond lines from 35 on. Evidence: 10 of the 14 pages that carry a `.lived` line.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B6",
+  "engine": true
+ },
+ {
+  "id": "B-004",
+  "severity": "MAJOR",
+  "criterion": "D1, A3, C (AU-6, AU-9, R6)",
+  "pages": "27 pages carry need lines; worst on B044, B073, B074, B075, B099, B113, B145",
+  "key": "`GOD <god> · season_need.shown / .rooted / .hidden` (all 30)",
+  "quote": "B095: need \"In plain sight, you keep to the rules and the role you hold\" beside plain view \"the person others trust to follow the rules\". B071: \"money earned and kept with care, and that quiet order gives your season firm ground\" under a season that asks for the sun. B073: \"a steady vent for the pressure your season builds up in you\" then \"a steady release for the force the season stores in you\".",
+  "problem": "The need lines are keyed by character and state, so each one (a) restates the SEEN line for the same character on the same page, with the public or private frame R6 removed now back in (\"in plain view\", \"behind the scenes\"), (b) cannot say what the support does in this season, and ends on an empty tail (\"the support your season looks for\", \"gives your season some shape\") that repeats down the page, and (c) reads as a non sequitur where the element's job is warmth or water and the line talks of money or rules.",
+  "fix": "Rule: either key the need line by what the stem does in the season (warms, cools, moistens, loosens, cuts, banks: six jobs by three states) so the line says what the reader does with warmth or with a check, or keep the god key but drop the trait clause that part 3 already owns and vary the tail so no two need lines on a page share a frame. Evidence: 27 of 30 pages; 7 pages print three or four need lines with the same tail.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B5"
+ },
+ {
+  "id": "B-005",
+  "severity": "MAJOR",
+  "criterion": "A1, D4 (子平真诠 论建禄月劫, 论阳刃)",
+  "pages": "B138, B157",
+  "key": "`TEMPLATED tpl_depth · rescue.officer`, `rescue.officer.lived`, under `STRUCTURE jianlu_ge · status.strained.idle` and `STRUCTURE yueren_ge · status.strained.idle`",
+  "quote": "B138: \"you meet that pressure in a later decade\" (label: General decade 2059 to 2068). B157: \"you met that pressure in years now behind you.\"",
+  "problem": "The idle state says the strength has \"no task or prize or person\", three things, yet the rescue names only the officer; on B138 the Virtuoso decade (2029) and the Horizon decade (2039) arrive first and are ignored, and on B157 the only cure offered ended in 2010, so a reader of 44 is told the structure is strained and its remedy is over.",
+  "fix": "Rule: for `idle`, the rescue takes the nearest decade of officer, wealth or output and names which it is (子平真诠: 禄劫 with no 财官 uses 食伤 to drain the excess); and a `.lived` rescue adds what the reader does now, as the `.none` form does (\"and you supply that pressure yourself now that those years are behind you\"). Evidence: both idle pages in the sample.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "B-006",
+  "severity": "MAJOR",
+  "criterion": "A1 (子平真诠 论建禄月劫: the officer in use must not meet 伤食)",
+  "pages": "B015, B145",
+  "key": "`STRUCTURE jianlu_ge · status.formed.none.officer`, `STRUCTURE yueren_ge · status.formed.none.officer`",
+  "quote": "B015: \"A clear role puts your strength to work, with rules you respect\" with the Virtuoso (乙) on the month stem beside the Magistrate (己) on the year stem.",
+  "problem": "For the three self structures the engine returns formed as soon as an officer is present (`shows('正官')`, `has(...OFF)`) and never tests 伤官见官, which it does test for a Magistrate structure (B071 is Broken for the same pair); B015 has 乙 beside 己 on show, and B145 has 丁 on show over a General that sits only in a branch.",
+  "fix": "Rule: on the officer path of 建禄, 月劫 and 月刃, apply the same breaker test as the officer structures (伤官 on a stem beside the officer strains it unless a seal or wealth sits between), with a note for the strained case. Evidence: both self-structure pages formed by the officer path (of seven self-structure pages).",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "S-001",
+  "severity": "MAJOR",
+  "criterion": "A1 (ages), A5",
+  "pages": "S013, S055, S070, S041, S063, S048",
+  "key": "`[POSITION jiecai_hour_stem · reading]`, `[POSITION jiecai_hour_stem · turn_catalyst]`, `[POSITION jiecai_hour_stem · turn_friction]`, `[POSITION zhengguan_hour_stem · turn_catalyst]`, `[POSITION zhengguan_hour_stem · turn_friction]`, `[POSITION zhengyin_hour_branch · reading]`, `[POSITION zhengcai_hour_stem · domain_readings.Wealth]`, `[POSITION pianyin_hour_branch · domain_readings.Growth]`, `[POSITION qisha_hour_stem · domain_readings.Family]`",
+  "quote": "\"You keep taking risks long after people your age have stopped\" · \"When you retire from backing people … Put a small stake behind one young person’s plan this year.\" · \"Tell people your yearly giving limit\" · \"Accept the next board invitation\" · \"Retire the inspector in you and keep the elder they like to visit.\" · \"for most of your life you have done the looking after\" · \"Once you get there … By then you ease off\" · \"You refine more than you collect now\"",
+  "problem": "The Hour seat card is shown to every age, but these nine units are written for one age only: seven read as present fact or this-month advice for someone already past 48 (false or absurd for a reader of 22), and one (S041 Wealth) reads as still ahead for the reader of 50 who is in it.",
+  "fix": "Rule: every Hour-seat field either opens on the era with the reader as subject (\"In your Late Chapter you …\", \"In later life you …\") or makes a claim that is true at any age, and an Hour-seat turn line names an action a reader of 22 can do this month (the pattern S041's low line already follows: \"Open one small savings pot and add to it each payday.\"). Rebuild the nine units; evidence is 6 of the 10 Hour pages in this sample. Unit rewrites for three of them are S-008, S-024 and S-038.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B1"
+ },
+ {
+  "id": "S-002",
+  "severity": "MAJOR",
+  "criterion": "D1, Q15 (advice only in the turn lines), C",
+  "pages": "24 of 30 pages; examples S029, S033, S046, S025, S016, S048",
+  "key": "`[POSITION piancai_year_stem · domain_readings.Wealth]`, `[POSITION piancai_day_branch · domain_readings.Wealth]`, `[POSITION qisha_month_branch · domain_readings.Health]`, `[POSITION shangguan_month_branch · domain_readings.Career]`, `[POSITION shishen_year_branch · domain_readings.Health]`, `[POSITION qisha_hour_stem · domain_readings.Career]` and 30 more",
+  "quote": "\"You do best with one account kept fixed and out of charm’s reach\" · \"You do best with separate accounts and plans written down, even in love\" · \"Your strength holds best when you treat winding down as a professional skill.\" · \"You do your best work when your critique lands on systems rather than people\" · \"You stay at your best when your pleasures keep a rhythm\" · \"You stay sharpest with one demanding project running\"",
+  "problem": "36 sentences outside the turn lines take the shape \"you do best / stay well / last longest / feel sharpest when X\", which is counsel in the dress of description; it closes most domain paragraphs and health lines, and on S029, S033 and S046 it gives the same remedy the turn line gives two fields later.",
+  "fix": "Rule proposal for the owner: a best-when sentence is allowed at most once per card, never as the close of a domain paragraph, and never with the remedy a turn line on the same card carries; the close of a domain paragraph says what the reader does (S030 Family: \"You come home for the occasions that matter, and you leave again without guilt.\"). Count: 36 units on 24 pages (teaser 3, reading 1, domain 20, The People 1, health line 11).",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B3"
+ },
+ {
+  "id": "S-003",
+  "severity": "MAJOR",
+  "criterion": "D1, A3",
+  "pages": "S015, S016, S021, S046, S065, S070",
+  "key": "`[POSITION shishen_year_stem · health_line]`, `[POSITION shishen_year_branch · health_line]`, `[POSITION shishen_hour_branch · health_line]`, `[POSITION qisha_month_branch · health_line]`, `[POSITION zhengyin_year_branch · health_line]`, `[POSITION zhengyin_hour_branch · health_line]`",
+  "quote": "S046: \"putting off the bills … catches up with you\" beside \"pushing through strain and noticing the cost late\" · S065: \"In the weeks you let someone look after you, you pick up fast\" beside \"you only rest properly when someone close insists on it\" · S016: \"a full weekend followed by a few lighter days\" beside \"comfort honestly taken and real rest\"",
+  "problem": "On every seat that rules Health the card shows DOMAIN · Health and the HEALTH line, and on all six sampled the line repeats the paragraph's claim, so the one-claim-per-field law fails by construction.",
+  "fix": "Rule: on a Health-ruling seat, either the card hides the health line, or the line is rewritten to carry a different body habit from the paragraph (for example the paragraph on energy and the line on sleep). Evidence: 6 of 6 Health-ruling pages in the sample; about 16 of the 70 seats rule Health.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B4"
+ },
+ {
+  "id": "X-002",
+  "severity": "MAJOR",
+  "criterion": "AU-4",
+  "pages": "S041, S042, S056; D031, D097, D074, D037, D044, D144, D148, D999",
+  "key": "`[POSITION zhengcai_hour_branch · reading]`, `· shadow_line`, `· domain_climb.Family.ahead`, `· domain_climb.Wealth.ahead`, `· domain_readings.Wealth`; `[POSITION zhengcai_hour_stem · domain_readings.Family]`, `· domain_climb.Family.ahead`, `· domain_climb.Family.recognition`; `[POSITION zhengguan_hour_branch · reading]`, `· teaser`, `· turn_catalyst`, `· turn_friction`; `[TEMPLATED tpl_domains · domain_gaps.Wealth.hour]`",
+  "quote": "\"You want your affairs settled and your debts paid\" · \"You mean to put your affairs in order and keep putting it off, with papers still unfiled\" · \"trust that your arrangements will hold\" · \"you let the arrangements have the last word and say your love only through what you have set up\" · \"you save and set aside what the people after you build their own lives on … they learn only later how much of their footing you paid for\" · \"your plans for it land where you intend\" · \"savings that go where you direct them\" · \"a lesson is something they cannot spend\" · \"you measure money by what it lets you give the people after you\"",
+  "problem": "No banned word appears, yet thirteen units at the Steward's and the Magistrate's Hour seats still frame the Late Chapter as putting affairs in order and providing for those left behind, which is estate framing by euphemism.",
+  "fix": "Rule: at the Hour Gate the Steward spends, keeps and enjoys in the present, and the Magistrate keeps promises and holds roles in the present; neither prepares, arranges, sets aside or settles for a time after. Ban in Hour-seat text: \"affairs\" (settled, in order), \"arrangements\" as what outlasts the reader, \"set aside for\", \"learn only later\", \"go where you direct\", \"papers\". Rewrite the thirteen units on what the reader does this year with the money or the promise. `[POSITION zhengcai_hour_branch · domain_climb.Wealth.ahead]` second sentence (\"spending it on yourself stops feeling like a loss\") and `[POSITION zhengguan_hour_stem · domain_climb.Social.ahead]` show the right direction.",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "ruling": "DOM-B2"
+ },
+ {
+  "id": "X-003",
+  "severity": "MAJOR",
+  "criterion": "C, D2 (template feel)",
+  "pages": "all D pages (HOW YOU ARE with the seat card), all S pages",
+  "key": "`[POSITION * · domain_climb.*.recognition]` (160 units); `[POSITION * · reading]` (70); `[POSITION * · shadow_line]`, `· turn_catalyst`, `· turn_friction` (210)",
+  "quote": "\"You stand level with your relatives … Because closeness in your first years came from standing side by side, you show tenderness late\" beside \"Your first home expected you to manage … Because you were trusted young, you came to trust yourself\" · \"When you guard your independence too hard, you turn closeness into a negotiation\" then \"When you play down your need to stand level, you let a partner decide for you\" then \"When equal footing turns into a contest, you and a partner argue over every choice\"",
+  "problem": "Three skeletons carry the seat text: all 160 recognitions are \"claim. Because or Since cause, you act. You close\" (150 Because, 10 Since, measured); 55 of 70 seat readings put the same Because sentence second and 15 add \"The cost is that\"; and on 48 of 70 seat cards the shadow and both turn lines all open on When, If or Once, three in a row. On a Domains page the HOW YOU ARE paragraph and the seat card's reading both carry the Because hinge.",
+  "fix": "Rule, not a rebuild: (a) on any seat, the reading and that seat's recognitions do not both hinge on \"Because\"; move the cause in the reading to another joint for half the seats (the cause as the first sentence, or carried by the verb: \"Managing alone won you approval early, and people still meet that capable face first\"). (b) Of the three conditional lines on a card, at most one opens on When, If or Once; the shadow states the excess as a plain habit (\"You guard your independence so hard that closeness becomes a negotiation\"). (c) Vary the hinge inside the recognition family per character, as the humanized checklist's \"shared frame\" trap already asks. Evidence counts above; the two examples are `bijian_year_branch` (recognition and reading) and `bijian_day_branch` (shadow, low, high).",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "ruling": "P-4"
+ },
+ {
+  "id": "D-004",
+  "severity": "MINOR",
+  "criterion": "A1 (label wrong), AU-11",
+  "pages": "D011, D018, D023, D044 (twice), D057, D074, D144, D158, D235",
+  "key": "the joined SEAT label on, for example, `[POSITION shishen_month_stem · domain_climb.Social.lived_past]` and `[POSITION bijian_month_stem · domain_climb.Career.lived]`",
+  "quote": "\"The Artisan and the Magistrate in your Month Gate · … · in plain view\"; \"The Twin and the Twin in your Month Gate\"",
+  "problem": "The joined label says \"in plain view\" for both seats when the second one is inside the gate, and it names the same character twice when both seats hold it.",
+  "fix": "Rule for the composer: a joined label says where each seat sits (\"The Artisan at your Month Gate and the Magistrate inside it\"), and two seats of one character read \"The Twin, twice in your Month Gate\". Evidence: all 10 joined labels in the sample, on 9 pages. Small change, low reader harm, but it is a rule and not a text edit.",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "filed_as": "MAJOR",
+  "note": "Downgraded from MAJOR: a label slip with low reader harm (the auditor says so). It is code, listed under engine matters.",
+  "engine": true
+ },
+ {
+  "id": "D-005",
+  "severity": "MINOR",
+  "criterion": "A1, A2, humanized tests 1 and 4 (AU-11)",
+  "pages": "D041, D099",
+  "key": "the shared closing sentence on `[POSITION zhengcai_hour_stem · domain_climb.Wealth.ahead]` and `[POSITION shishen_day_branch · domain_climb.Health.ahead]`",
+  "quote": "\"A decade that weighs on this same side of you runs through those years, so you earn it slowly and pay for it first.\"",
+  "problem": "\"It\" has nothing to point to, the decade is the subject, and the sentence does not join the beat to the decade under it: D041 says \"stop checking your money every week\" and then \"Each time you check\", and D099 builds health on food and long evenings and then loses energy to them.",
+  "fix": "Shared sentence: \"You get there slowly, because a heavy decade runs through the same years and you pay its cost first.\" Also drop \"and stop checking your money every week\" from the Steward beat so it no longer denies the decade: \"Once your Late Chapter opens, you let a plain budget pay you back and trust the totals you already know. You spend on the people you love without a second look, because you know the numbers hold.\"",
+  "auditors": [
+   "D",
+   "cross"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "merged": [
+   {
+    "id": "X-004",
+    "severity": "MINOR",
+    "pages": "D066, D146, D109, D114, D017, D090, D054, D120, D051, D069, D072, D116, D101, D099, D102, D036, D106, D131, D132, D037, D044, D144, D041, D045, D148, D137, D143",
+    "key": "the shared AU-11 close, for example `[POSITION shishen_day_branch · domain_climb.Health.ahead]` and `[POSITION bijian_hour_branch · domain_climb.Growth.ahead]` (19 forward beats)",
+    "quote": "\"A decade that weighs on this same side of you runs through those years, so you earn it slowly and pay for it first.\"",
+    "problem": "Judged once: \"it\" has nothing to point to after most beats (\"You stay well in the fullest of these years because you take the time to enjoy them … so you earn it slowly\"), \"this same side of you\" is unexplained, and the close reverses beats that end on ease (\"you stay sharp long past the point where others slow down\").",
+    "fix": "\"A heavy decade runs through those same years, so you build this slowly and put in the effort before you see the return.\""
+   }
+  ],
+  "note": "Same unit as X-004 (TEMPLATED tpl_depth · seat.heavy_decade), two rewrites. The lead keeps D-005's, which puts the reader first and gives \"it\" nothing to miss; X-004's was \"A heavy decade runs through those same years, so you build this slowly and put in the effort before you see the return.\""
+ },
+ {
+  "id": "D-006",
+  "severity": "MINOR",
+  "criterion": "AU-3, R12",
+  "pages": "D119",
+  "key": "`[POSITION piancai_day_branch · domain_climb.Social.ahead]`",
+  "quote": "\"through the person closest to you, through their friends and their family and their work. In your forties you know more people through that bond than through your own friends.\"",
+  "problem": "A forward beat tells a 29-year-old that a partner and their family will exist, and it forecasts an outcome.",
+  "fix": "\"From your mid-thirties you widen your circle through whoever you let closest, meeting their friends and the people they work with. You say yes to those introductions faster than you make your own, and you keep the ones worth keeping.\"",
+  "auditors": [
+   "D",
+   "cross"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "merged": [
+   {
+    "id": "X-025",
+    "severity": "MINOR",
+    "pages": "D050, D059, D086, D119",
+    "key": "`[POSITION piancai_day_branch · domain_climb.Social.ahead]`",
+    "quote": "\"you widen your circle through the person closest to you, through their friends and their family and their work. In your forties you know more people through that bond than through your own friends.\"",
+    "problem": "The forward beat tells the reader a partner exists and forecasts a result.",
+    "fix": "\"From your mid-thirties you widen your circle through whoever is closest to you, taking up the invitations their friends and their work bring. You say yes to those new circles more readily than to your old ones in these years.\""
+   }
+  ],
+  "note": "Same unit as X-025; either rewrite passes the laws. D-006's is kept."
+ },
+ {
+  "id": "D-007",
+  "severity": "MINOR",
+  "criterion": "A2, B, humanized test 6",
+  "pages": "D056",
+  "key": "`[POSITION piancai_day_branch · domain_climb.Love.ahead]`",
+  "quote": "\"you let love and money move together … a partner who brings an opening into your life\"",
+  "problem": "The first sentence is unexplained and \"an opening\" gives the reader nothing to check.",
+  "fix": "\"From your mid-thirties you choose love that comes with plans in it, a trip or a shared venture or a move somewhere new. In these years you are drawn to a partner who keeps widening your life, and you give most to the one who keeps heading somewhere new with you.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-008",
+  "severity": "MINOR",
+  "criterion": "A1 (a claim the chart cannot know), A2",
+  "pages": "D018, D057",
+  "key": "`[POSITION bijian_month_stem · domain_climb.Career.lived]` and `.lived_past`",
+  "quote": "\"the tasks nobody else would see through on their own … You moved to a new team each time someone else took the credit for what you did.\"",
+  "problem": "\"On their own\" is ambiguous, and the beat states an unvarying event (a job move every time credit was taken) that no chart can know and that reads as a grudge.",
+  "fix": "`.lived`: \"Since your late teens you have been handed the tasks that need one person to see them through, and you have built a record of carrying them over the line. You have learned to put your name on your work early, because shared credit sits badly with you.\" `.lived_past`: \"From sixteen to your mid-thirties you were handed the tasks that needed one person to see them through, and you built a record of carrying them over the line. You learned to put your name on your work early, because shared credit sat badly with you.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-009",
+  "severity": "MINOR",
+  "criterion": "A3, C (AU-9)",
+  "pages": "D035, D079",
+  "key": "`[TEMPLATED tpl_domains · domain_gaps.Growth.month]` with `[TEMPLATED tpl_domains · domain_waiting.Growth]`",
+  "quote": "\"changing when they ask it of you\" then \"changing as each one asks something new of you\"",
+  "problem": "The gap row closes on the same idea and frame as How you are, two lines above it.",
+  "fix": "\"Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "P-4"
+ },
+ {
+  "id": "D-010",
+  "severity": "MINOR",
+  "criterion": "C (AU-9)",
+  "pages": "D007",
+  "key": "`[TEMPLATED tpl_domains · domain_gaps.Mind.day]` with `domain_waiting_headline.Mind` and `domain_waiting.Mind`",
+  "quote": "\"follows each decade\"; \"each decade sets what you think about\"; \"each decade sets the subjects that hold you\"",
+  "problem": "One frame three times in the first four lines of the page.",
+  "fix": "\"From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "P-4"
+ },
+ {
+  "id": "D-011",
+  "severity": "MINOR",
+  "criterion": "D4 (no fate, open door), A4",
+  "pages": "D015",
+  "key": "`[TEMPLATED tpl_domains · domain_unruled.Health]`",
+  "quote": "\"Each decade moves your health more than any single habit of yours.\"",
+  "problem": "It tells the reader her own habits matter less than the calendar, which is a fate claim about the body with no door left open.",
+  "fix": "\"Your health has no single character of its own, so you feel each decade in your body sooner than most people do. You feel well for some stretches of years and worn for others, and you notice the change as one decade gives way to the next.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-012",
+  "severity": "MINOR",
+  "criterion": "A1 (ages), A2",
+  "pages": "D023, D044",
+  "key": "`[GOD shishen · decade_lines.Family.heavy.ahead]`",
+  "quote": "\"You run an indulgent household … You draw on the warmth itself and tire less once the family learns to fend for itself.\"",
+  "problem": "It gives the reader a household to run (shown as the current decade at 26 to 35 on D044), and \"draw on the warmth itself\" does not parse on first read.",
+  "fix": "\"You let the rules at home go slack, with treats, late meals and little order. You keep the warmth and tire less once the people around you learn to do their share.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "P-1"
+ },
+ {
+  "id": "D-013",
+  "severity": "MINOR",
+  "criterion": "A1 (ages), A4",
+  "pages": "D206",
+  "key": "`[GOD zhengyin · decade_lines.Family.helping.ahead]`",
+  "quote": "\"Family support reaches you as advice, practical help and a home base to come back to.\"",
+  "problem": "The line is written for a young adult and is shown as the current decade to a reader of 65, with \"family support\" as the subject.",
+  "fix": "\"You are given advice, practical help and a place where you are always expected. You receive more care than you looked for and return it in kind to the people who gave it.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-014",
+  "severity": "MINOR",
+  "criterion": "A1 (ages)",
+  "pages": "D144",
+  "key": "`[GOD zhengcai · year_domain.Family]`",
+  "quote": "\"You keep the household accounts this year and see to family property, holding the home in careful order.\"",
+  "problem": "A reader of 25 is told he keeps a household's accounts and handles family property.",
+  "fix": "\"You are the one who watches the family's money this year, keeping track of what is owed, shared and put by.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "P-1"
+ },
+ {
+  "id": "D-015",
+  "severity": "MINOR",
+  "criterion": "A2, A4",
+  "pages": "D044, D144",
+  "key": "`[GOD zhengyin · year_domain.Family]`",
+  "quote": "\"Your home draws a relative's closer interest this year\"",
+  "problem": "The home is the subject and \"draws a relative's closer interest\" is not something a friend would say.",
+  "fix": "\"You get more help and more opinions from a relative this year than you asked for, and you are looked after whether you planned it or not.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-016",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": "D041, D074, D123",
+  "key": "`[GOD jiecai · year_domain.Wealth]`",
+  "quote": "\"You decide how much of your own goes in this year\"",
+  "problem": "\"Goes in\" has no object, so the reader cannot tell what the money goes into.",
+  "fix": "\"You decide how much of your own money to put in this year, as shared purchases and a friend's request for help both ask for it.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-018",
+  "severity": "MINOR",
+  "criterion": "A2, A4",
+  "pages": "D158",
+  "key": "`[GOD zhengguan · year_domain.Career]`",
+  "quote": "\"Your work gains a title, a rule book or a formal promise this year, leaving you with more trust at the end of it than at the start.\"",
+  "problem": "\"Your work gains a rule book\" does not parse, and the reader is not the subject.",
+  "fix": "\"You are given a title, a set of rules or a formal promise at work this year, and you end it more trusted than you began.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-023",
+  "severity": "MINOR",
+  "criterion": "AU-3, D4",
+  "pages": "D999",
+  "key": "`[POSITION zhengyin_day_branch · domain_climb.Love.lived]`",
+  "quote": "\"you have leaned on someone who handles the practical side … and lost the knack of running those parts yourself\"",
+  "problem": "Shown to under-35s as \"the pattern so far\", it states a partner as fact and closes on a loss with no door.",
+  "fix": "\"So far in love you have been drawn to someone who handles the practical side without fuss. You have learned how easily you hand things over to that kind of support, and which parts of your life you want to keep running yourself.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-024",
+  "severity": "MINOR",
+  "criterion": "AU-3, A4",
+  "pages": "D999",
+  "key": "`[POSITION zhengyin_day_branch · domain_climb.Health.lived]`",
+  "quote": "\"the person who checked on you and kept the house running did more for your health than any plan you made\"",
+  "problem": "It tells the reader such a person exists, and that person is the subject.",
+  "fix": "\"Through the hard stretches so far, you have recovered fastest when someone checked on you and the house kept running. You have learned to accept that care without apology and to give it back in kind.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "P-1"
+ },
+ {
+  "id": "D-025",
+  "severity": "MINOR",
+  "criterion": "A1 (ages), A2",
+  "pages": "D999",
+  "key": "`[POSITION jiecai_day_branch · domain_climb.Wealth.lived]`",
+  "quote": "\"money at home as a quiet contest … You have won most of those contests by giving more than you take\"",
+  "problem": "It assumes a shared home for an under-35 reader, and \"won by giving more than you take\" has to be read twice.",
+  "fix": "\"Up to now you have treated money with the people closest to you as a quiet contest over who earns more and who gives more. You have tried to win it by giving, which is why your spending has swung between generous seasons and tight ones.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "P-1"
+ },
+ {
+  "id": "D-026",
+  "severity": "MINOR",
+  "criterion": "Voice (reader as subject), A4",
+  "pages": "D999",
+  "key": "`[POSITION zhengcai_month_branch · domain_climb.Career.lived]` and `.lived_past`",
+  "quote": "\"Your working life has moved forward … Your pay has risen with every one of those skills\"",
+  "problem": "Neither sentence has the reader as its subject.",
+  "fix": "`.lived`: \"Since your late teens you have moved forward at work one step at a time, keeping a skill from each job you held. You have raised your pay with every one of those skills, earned in full and owed to nobody.\" `.lived_past`: \"From sixteen to your mid-thirties you moved forward at work one step at a time, keeping a skill from each job you held. You raised your pay with every one of those skills, earned in full and owed to nobody.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-027",
+  "severity": "MINOR",
+  "criterion": "Voice (reader as subject), A4",
+  "pages": "D235",
+  "key": "`[POSITION piancai_month_stem · domain_climb.Career.lived_past]`",
+  "quote": "\"your best career moves came through timing … Your working life turned with each better chance, and it grew wider than any single ladder.\"",
+  "problem": "The reader is the subject of neither sentence.",
+  "fix": "\"From sixteen to your mid-thirties you made your best career moves through timing, a job heard about early or an offer made in a casual conversation. You changed course with each better chance, and you built a working life wider than any single ladder.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-028",
+  "severity": "MINOR",
+  "criterion": "Q9 (no single event), D1",
+  "pages": "D190",
+  "key": "`[POSITION piancai_day_branch · domain_climb.Wealth.lived_past]`",
+  "quote": "\"you earned the most from an opening someone close handed you … yet the circle that brought you chances only widened\"",
+  "problem": "\"An opening\" reads as one event, the close has the circle as its subject, and the Horizon decade line under it makes the same claim for the same years.",
+  "fix": "\"Between your mid-thirties and your late forties you earned the most from openings people close to you handed you, a job offer or a deal over dinner. You lost some of it the same way, on ventures you joined blind, yet you kept widening the circle that brought you chances.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-029",
+  "severity": "MINOR",
+  "criterion": "D1, A3",
+  "pages": "D240",
+  "key": "`[POSITION bijian_hour_branch · domain_climb.Growth.lived]` with `[POSITION bijian_month_branch · domain_climb.Growth.lived_past]`",
+  "quote": "\"carried past a plateau by a peer as stubborn as you\" then \"a few friends and colleagues who would not let you coast\"",
+  "problem": "The two lived beats make one claim twice, and both sit oddly under a recognition that says the reader keeps putting off working beside an equal.",
+  "fix": "\"In your Late Chapter you have kept learning on your own terms, choosing what to study and when to stop. You have let a few friends and colleagues match you step for step, and you have grown further in that company than in any class.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-030",
+  "severity": "MINOR",
+  "criterion": "D2 (character truth)",
+  "pages": "D144",
+  "key": "`[GOD zhengguan · decade_lines.Family.helping.ahead]` with `[GOD zhengcai · decade_lines.Family.helping.ahead]` and `[POSITION zhengcai_hour_stem · domain_climb.Family.ahead]`",
+  "quote": "\"the reliable one with a role and a duty\"; \"the steady one relatives rely on\"; \"the relative everyone trusts to organise things\"",
+  "problem": "The Magistrate and the Steward read as the same force in Family, three times on one page.",
+  "fix": "Magistrate line: \"You take a formal place in the family, the one who speaks for it and keeps its promises. You earn a standing among your relatives that holds for years to come.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-031",
+  "severity": "MINOR",
+  "criterion": "C (AU-9)",
+  "pages": "D119",
+  "key": "`[POSITION qisha_month_stem · domain_climb.Social.lived]` with `[POSITION jiecai_year_stem · domain_climb.Social.lived]`",
+  "quote": "\"the friends closest to you were the ones you had raced hardest\" then \"Your closest friends … the people you worked hardest beside\"",
+  "problem": "Two beats in a row use the closest-and-hardest frame, and the Day beat says \"closest\" a third time.",
+  "fix": "\"Since your late teens you have made your firmest friends in a tough job or a demanding team, among the people you worked beside. You have come out of each hard stretch with an ally who answers your call at any hour.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "P-4"
+ },
+ {
+  "id": "D-032",
+  "severity": "MINOR",
+  "criterion": "DOM-P2 (what the reader does, not an event), A4",
+  "pages": "D007",
+  "key": "`[POSITION zhengyin_hour_stem · domain_climb.Mind.ahead]`",
+  "quote": "\"You are quoted and asked for more than ever\"",
+  "problem": "A forecast of what other people will do, in the passive.",
+  "fix": "\"Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You give more of your time to explaining than ever before, and you feel most yourself when someone leaves understanding more than they came with.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-033",
+  "severity": "MINOR",
+  "criterion": "AU-4, Q11 (no lifespan or stamina forecast)",
+  "pages": "D999",
+  "key": "`[POSITION qisha_hour_branch · domain_climb.Growth.ahead]`",
+  "quote": "\"you keep your strength longer than most people do\"",
+  "problem": "A comparative promise about how long the body lasts.",
+  "fix": "\"Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. You count rest as part of the work at last, and you bring more to each challenge for it.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "ruling": "DOM-B2"
+ },
+ {
+  "id": "D-034",
+  "severity": "MINOR",
+  "criterion": "A1 (a claim the chart cannot know), Q11",
+  "pages": "D999",
+  "key": "`[POSITION shishen_hour_branch · domain_climb.Health.headline]`",
+  "quote": "\"Your body grows easier to live in each decade.\"",
+  "problem": "A promise about ageing that the reading cannot keep, with the body as the subject.",
+  "fix": "\"You stay well by enjoying your days.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-035",
+  "severity": "MINOR",
+  "criterion": "AU-3 (no wedding framing)",
+  "pages": "D999",
+  "key": "`[POSITION zhengguan_hour_stem · domain_climb.Family.recognition]`",
+  "quote": "\"the one who gives the toast, signs as witness and speaks for everyone when it counts\"",
+  "problem": "\"Signs as witness\" beside a toast reads as a wedding.",
+  "fix": "\"You take the formal roles in your family, as the one who gives the toast, keeps the dates and speaks for everyone when it counts. Because a role tells you where you stand, you keep the family's promises even when others have forgotten making them. You hold yourself to your word more strictly than you hold anyone else.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-036",
+  "severity": "MINOR",
+  "criterion": "A4, DOM-P2",
+  "pages": "D999",
+  "key": "`[POSITION shishen_hour_branch · domain_climb.Family.ahead]`",
+  "quote": "\"Your kitchen becomes the thing they miss most when they are away, because you make no fuss over any of it.\"",
+  "problem": "The kitchen is the subject of the closing sentence, and the \"because\" does not follow.",
+  "fix": "\"Through your Late Chapter you cook for the pleasure of it, and the people after you stay at your table longer each year. You make no fuss over any of it, and you keep a place ready for whoever turns up.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "D-037",
+  "severity": "MINOR",
+  "criterion": "D3 (pole coherence)",
+  "pages": "D240, D079",
+  "key": "`[GOD pianyin · decade_lines.Growth.heavy.lived]` against `[GOD pianyin · decade_lines.Growth.heavy.ahead]`",
+  "quote": "lived: \"The progress stayed nearly invisible, but you kept faith in a private conviction while you felt behind.\" ahead: \"many interests started and few carried through\"",
+  "problem": "The lived and ahead versions of one heavy decade name two different costs (unseen progress, unfinished interests), and the lived close does not have the reader as its subject.",
+  "fix": "Lived line: \"You grew by going your own way, through long private searches with more begun than finished. You felt behind while you did it, and you kept faith with the one study you carried through.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept"
+ },
+ {
+  "id": "B-007",
+  "severity": "MINOR",
+  "criterion": "B (humanized tests 1 and 5)",
+  "pages": "B999",
+  "key": "`STRUCTURE officer · status.broken.unchecked`, `officer · status.broken.virtuoso`, `officer · status.strained.general`, `officer · status.strained.mixed`, `officer · status.strained.unchecked`, `output · status.broken.alchemist`, `output · status.broken.magistrate`, `seal · status.strained.starved`, `qisha_ge · status.broken.unchecked`, `qisha_ge · status.strained.unchecked`, `qisha_ge · status.broken.money`, `wealth · status.strained.peers`, `zhengcai_ge · status.strained.peers`",
+  "quote": "\"The Virtuoso talks back to the Magistrate unchecked\", \"The Alchemist leaves the Artisan little to eat\", \"The {breakers} {stand} close to your {gods}\"",
+  "problem": "Thirteen state notes still open on a character's name as the subject with nothing to explain it, the form the humanized pass removed from their live twins (\"A sharp voice in your own chart argues with the rules above you\").",
+  "fix": "Rule: retire the family-keyed notes (`officer`, `output`, `seal`, `wealth`) if no chart reaches them, and rewrite the three `qisha_ge` notes and the two slotted `peers` notes on the pattern of the live ones, for example `qisha_ge · status.strained.unchecked`: \"Nothing in your chart softens the pressure on you, and every demand reaches you at full force. You bear it, paying in rest and goodwill for meeting each fight head on.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "filed_as": "MAJOR",
+  "note": "Downgraded from MAJOR: all thirteen notes are on B999. No chart of the 160 the assembler drew reaches one, so no reader is known to see them. It stays a batch (rewrite three, retire or rewrite ten)."
+ },
+ {
+  "id": "B-008",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradictions on a page; chart invariance)",
+  "pages": "B017, B019, B025, B047, B092, B112, B127, B143, B145",
+  "key": "`GOD zhengguan · missing`",
+  "quote": "\"You take your routine from a boss or a contract, and you work best once someone else has fixed the terms.\"",
+  "problem": "It contradicts the Virtuoso reading on B025 and B047 (\"When nobody stands over you, you do your finest work\"), the WHY on B145 (\"you answer first to what you decide\") and the Self-made reading on B017; an absent 正官 is no inner rulebook, not a wish for a boss.",
+  "fix": "\"No rulebook comes built into you. You find where the lines are by crossing one, and you take a rule seriously once someone shows you what it protects.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-009",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradictions; no claim the chart cannot know)",
+  "pages": "B011, B017, B019, B044, B046, B047, B071, B092, B104, B112, B138, B143, B157",
+  "key": "`GOD qisha · missing`",
+  "quote": "\"You keep your own pace, with no hard test set for you and no date you cannot move.\"",
+  "problem": "It states the reader's outer life (no deadlines) and so contradicts `status.strained.heavy` on B046 (\"each new duty lands before the last is done\") and the state on B104 (\"More money and work reach you than your strength could carry\").",
+  "fix": "\"You do not go looking for a fight to prove yourself. You find out how strong you are only when someone pushes you hard, and the answer surprises you.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-010",
+  "severity": "MINOR",
+  "criterion": "A1 (子平真诠 论食神: 弃食就杀 and 食神制杀 are two different readings)",
+  "pages": "B074",
+  "key": "`TG_PATTERN shishen_zhi_sha · blueprint_line` beside `STRUCTURE shishen_ge · status.formed.cured`",
+  "quote": "State: \"You make less for pleasure and get through demanding work on what you know.\" Pairing: \"You meet pressure by making things\"",
+  "problem": "The state gives up the Artisan for the General and the seal; the pairing has the Artisan master the General; the page asserts both.",
+  "fix": "Skip 食神制杀 when the Artisan structure's state is `formed.cured` (the just-go-with-the-General case); the state note stands as written.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "B-011",
+  "severity": "MINOR",
+  "criterion": "A1 (子平真诠 论正官: 官杀混杂; wealth feeding a mixed officer is weight, not reward)",
+  "pages": "B095",
+  "key": "`TG_PATTERN cai_guan_xiang_sheng · blueprint_line` beside `STRUCTURE zhengguan_ge · status.strained.mixed`",
+  "quote": "State: \"the credit goes elsewhere.\" Pairing: \"promotion comes on your record more than on anything you ask for.\"",
+  "problem": "The two lines contradict each other on whether the reader's record is credited.",
+  "fix": "Skip 财官相生 when the state is `strained.mixed`, `strained.general` or `strained.heavy`.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "B-012",
+  "severity": "MINOR",
+  "criterion": "A1 (子平真诠 论食神: 枭神夺食 needs the 枭 to outweigh the 食)",
+  "pages": "B017",
+  "key": "`TG_PATTERN xiao_shen_duo_shi · blueprint_line` beside `STRUCTURE jianlu_ge · status.formed.none.branch` and `GOD shishen · seen.plain` (\"the Artisan, twice\")",
+  "quote": "\"Your thinking outweighs your making, and you study a thing so long that the moment to make it passes.\"",
+  "problem": "The Alchemist sits only inside two branches while the Artisan shows twice on stems with the Day Master's Fire bridging them, the state calls the output a \"steady use\" of strength, and the plain view says the reader \"makes hard work look light\"; the pairing says the opposite.",
+  "fix": "Print 枭神夺食 only when the Alchemist is on a stem or holds the month branch, and never when the state is formed on an output path.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "B-013",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradictions), D2",
+  "pages": "B011",
+  "key": "`TG_PATTERN guan_yin_xiang_sheng · blueprint_line`",
+  "quote": "\"with someone senior teaching you at every step\"",
+  "problem": "On B011 the seal is the Alchemist, the page says \"no Sage\" (\"You trust help more when you did not have to ask for it\") and the structure says the reader does best with nobody standing over them; the line also names a person the chart cannot know.",
+  "fix": "\"You rise slowly and cleanly inside the places that take you in, and each step up comes with something new to learn.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-014",
+  "severity": "MINOR",
+  "criterion": "A1 (子平真诠 论阳刃: an unchecked 刃 turns on wealth and kin; chart invariance)",
+  "pages": "B157",
+  "key": "`STRUCTURE yueren_ge · status.strained.idle`",
+  "quote": "\"Your edge has nothing to guard and no real opponent to face\"",
+  "problem": "The chart has the Horizon in plain view and the Steward inside, and the next pairing says equals reach the reader's money, so \"nothing to guard\" is false here; what is missing is the check.",
+  "fix": "\"No rule or opponent holds your edge in check, and it turns on the people closest to you. You win arguments with friends and come away with nothing you wanted.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-015",
+  "severity": "MINOR",
+  "criterion": "D6, C, A1 (R3)",
+  "pages": "B127, B149",
+  "key": "`TEMPLATED tpl_depth · bond.clash.year_day.lived` with `bond.punish.year_day.lived` (B127); six bond lines (B149)",
+  "quote": "B127: \"a household that breaks sharply from the home of your childhood\" and \"old house rules from your childhood in your own voice with a partner\"",
+  "problem": "On B127 the Year and Day pair is read twice (the clash, then the three-way punishment keyed to the same pair) with opposite claims, and \"a partner\" appears in four of five lines; B149 prints six bond lines, four opening \"In your\".",
+  "fix": "When a full 三刑 prints, drop the separate line for any pair of gates inside it; cap part 4 at four bond lines, hardest first.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "engine": true
+ },
+ {
+  "id": "B-016",
+  "severity": "MINOR",
+  "criterion": "A1 (穷通宝鉴 二月庚金: 暗强之势)",
+  "pages": "B104",
+  "key": "`SEASON geng.mao · reading`",
+  "quote": "\"as a blade, at your softest of the year\"",
+  "problem": "The source calls Metal in the second month secretly strong, which is why it can take the flame; \"softest\" says the reverse.",
+  "fix": "\"Your mid-spring birth sets you among green boughs as a blade, tougher than the mild season makes you look. You need the Fire of a steady flame first to forge you and Wood second to feed it, with Metal of your own kind splitting that Wood. You take shape under patient heat more than under force.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-017",
+  "severity": "MINOR",
+  "criterion": "A2, A1",
+  "pages": "B113",
+  "key": "`SEASON geng.yin · reading`",
+  "quote": "\"the Earth that feeds you sits too weak to help. You need … Wood to stop Earth from piling over you\"",
+  "problem": "Earth is too weak to help and heaped over the reader in consecutive sentences; the source's second clause is a condition (if Earth is thick), which the line drops.",
+  "fix": "\"Your birth falls in early spring, a month that belongs to Wood, and winter's chill still clings to you while the Earth that feeds you sits too weak to help. You need the sun's Fire first to warm you, then Wood to break up any Earth that does heap over you, and you take your edge from heat more than from shelter.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-018",
+  "severity": "MINOR",
+  "criterion": "A1 (穷通宝鉴 十一月辛金: 不能缺丙火温暖)",
+  "pages": "B092",
+  "key": "`SEASON xin.zi · reading`",
+  "quote": "\"The month's first need is Water in full flow … and its second the sun's Fire\"",
+  "problem": "As I read the source, midwinter Metal needs the sun first and running Water second (Water leads in the tenth month, not the eleventh); the page also opens by saying the sun is hidden. If this is one of the twelve R4 cases the owner kept as coded, drop this finding.",
+  "fix": "\"Freezing rain frosts you over in midwinter and hides the sun. The month's first need is the sun's Fire to thaw you, and its second is running Water to keep you clean and moving, with Earth and Wood steadying both. You glitter in the cold once those two are close beside you.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "note": "Checked against the R4 packet: 辛 born in 子 is not one of the fifteen cases, so no ruling covers it and it stays. The research file (qiongtong-tiaohou.md, row 辛子) records the choice: the summary table and both commentaries put 丙 first, the body text says 壬丙两透 without an order, and the code kept the text order. It needs the owner's word, as the R4 cases did (R4-16 below).",
+  "ruling": "R4-16"
+ },
+ {
+  "id": "B-020",
+  "severity": "MINOR",
+  "criterion": "A1 (穷通宝鉴 八月甲木: 丁火为先，次用丙火，庚金再次)",
+  "pages": "B073",
+  "key": "`SEASON jia.you · reading` with `GOD qisha · season_need.shown`",
+  "quote": "Season: \"Metal … holds your Wood in its grip … once fire stands between you and the cold.\" Need (庚): \"its pressure shapes you into the firmness your season wants.\"",
+  "problem": "The reading names only Fire, so the need line for Metal arrives unexplained and reads as the season wanting the thing it was just said to suffer from.",
+  "fix": "\"You belong to mid-autumn, when Metal stands strongest and holds your Wood in its grip, cut back and cooling. You need Fire twice over, first as a close flame that softens that Metal and then as full sun to warm you, and only then a blade to shape what the fire has eased. You hold your ground in this month once fire stands between you and the cold.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-021",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradictions; AU-14 covers only the reverse case)",
+  "pages": "B129, B074",
+  "key": "`GOD jiecai · season_need.shown` under `STRUCTURE piancai_ge · status.broken.peers`; `GOD pianyin · season_need.rooted` under `STRUCTURE shishen_ge · status.formed.cured`",
+  "quote": "B129 state: \"Equals crowd every deal you open with nothing to hold them back.\" Need: \"you compete hard and share what you win … a bold streak that steadies a season leaning against you.\"",
+  "problem": "The season asks for the very character that breaks or strains the structure, and nothing joins the two statements.",
+  "fix": "A second bridge template for this case: \"Your season leans on the same force that strains what your chart is built on. You use it for balance and watch what it takes from your work.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B5"
+ },
+ {
+  "id": "B-022",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradictions)",
+  "pages": "B016, B143 (also shown on B029, B047, B092, B104)",
+  "key": "`TEMPLATED tpl_depth · bond.none_hard`",
+  "quote": "\"because nothing your chart shows pulls hard against the rest\"",
+  "problem": "On a page whose STATE reads \"under strain\" the sentence claims the whole chart is free of tension, when it means only the branches.",
+  "fix": "\"You move from one chapter of your life to the next without a sharp break, because the four chapters of your chart sit easily beside each other.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept"
+ },
+ {
+  "id": "B-023",
+  "severity": "MINOR",
+  "criterion": "A1 (子平真诠 论财, 滴天髓: 财多身弱 is helped by 比劫 as well as 印)",
+  "pages": "B016",
+  "key": "`TEMPLATED tpl_depth · rescue.seal` under `STRUCTURE zhengcai_ge · status.strained.heavywealth`",
+  "quote": "\"you find that support in your next decade and later ones\" beside the label \"it comes with your decade now, 2025 to 2034\" on the missing Twin",
+  "problem": "The Twin decade running now is a classical remedy for wealth too heavy for the self, and the engine itself counts peers as a cure when they are seated; the rescue line sends the reader to 2035.",
+  "fix": "For `heavywealth`, let the rescue take peer decades as well as seal decades, with the label naming them.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B7",
+  "engine": true
+ },
+ {
+  "id": "B-024",
+  "severity": "MINOR",
+  "criterion": "B (humanized tests 4 and 6), D1",
+  "pages": "B025, B047, B143",
+  "key": "`SEASON ding.chen · reading`, `SEASON bing.wei · reading`, `SEASON bing.yin · reading` (no `season_need` line follows)",
+  "quote": "\"You find your light again once your fire has something dry to hold.\"",
+  "problem": "When every stem the season asks for is absent, no need line prints, so the season stays as one image after another with nothing the reader could check in their own week.",
+  "fix": "One closing template for this case, for example: \"Your chart holds none of what your season asks for, so you borrow it from the people around you and the years that bring it.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B5"
+ },
+ {
+  "id": "B-025",
+  "severity": "MINOR",
+  "criterion": "A1 (ages), AU-3",
+  "pages": "B019 (age 21), B025, B047, B092 (age 25), B127",
+  "key": "`GOD zhengcai · missing`",
+  "quote": "\"leaning on a partner or a spreadsheet to keep track\"",
+  "problem": "A line outside the Day Gate hands a partner to readers of 21 to 28 as one of two present-tense options.",
+  "fix": "\"You do the books when you must and not a day sooner. You handle money in bursts and forget it for months, leaning on a reminder or a spreadsheet to keep track.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "P-1"
+ },
+ {
+  "id": "B-026",
+  "severity": "MINOR",
+  "criterion": "D6, A3 (AU-8)",
+  "pages": "B019 (six), B104 (five), B016, B047, B108 (four each)",
+  "key": "`GOD <god> · missing` on charts with no birth hour",
+  "quote": "Six two-sentence lines under six labels that each open \"not in your three known gates · your Hour Gate could hold it\"",
+  "problem": "With the hour unknown the missing list is at its longest and least certain, and it becomes the bulk of part 2 (B019: twelve sentences of what the reader lacks, each one hedged by its label).",
+  "fix": "Cap the missing list at three on a no-hour chart (those the season asks for first), with one label for the rest.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "engine": true
+ },
+ {
+  "id": "B-027",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradictions on a page)",
+  "pages": "B095",
+  "key": "`TEMPLATED tpl_depth · strongest.one`",
+  "quote": "\"Earth alone carries two thirds of your chart, and you live mostly through what you think.\"",
+  "problem": "The chart is 丁巳 丁未 庚午 戊寅: two Fire stems, 巳午未 complete and 寅午 joined; the engine scores Fire at 0.30 and Earth at 0.67 from the month branch, so the page says \"what you think\" above a structure, a state and a plain view that are all about authority.",
+  "fix": "Engine: let a full 三会 or 三合 of one element weigh in the element shares; until then, where the structure's element is second and holds a full frame, print `strongest.two`.",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "engine": true
+ },
+ {
+  "id": "B-028",
+  "severity": "MINOR",
+  "criterion": "B (humanized test 6)",
+  "pages": "B999",
+  "key": "`STRUCTURE piancai_ge · status.formed.cured`, `pianyin_ge · status.formed.cured`, `qisha_ge · status.formed.cured`, `shangguan_ge · status.formed.cured`, `zhengcai_ge · status.formed.cured`, `zhengguan_ge · status.formed.cured`, `zhengyin_ge · status.formed.cured`",
+  "quote": "\"Something in your chart strains the deals you chase, and something else in it already steadies them.\"",
+  "problem": "Seven fallback notes share one frame and say nothing a reader could check; if a chart ever reaches one it will be the weakest line on its page.",
+  "fix": "Make sure every cured case has a path note and retire the seven; if one must stay, name the reader's act, for example `piancai_ge`: \"A strain rides on the deals you chase, and you already carry what steadies it. You keep your range wide and hold on to what you find.\"",
+  "auditors": [
+   "B",
+   "cross"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "merged": [
+   {
+    "id": "X-017",
+    "severity": "MINOR",
+    "pages": "B999",
+    "key": "`[STRUCTURE shangguan_ge · status.formed.cured]`, `piancai_ge`, `zhengcai_ge`, `qisha_ge`, `zhengguan_ge`, `pianyin_ge`, `zhengyin_ge` (the unkeyed fallbacks)",
+    "quote": "\"Something in your chart pushes back against your voice, and something else in it already answers.\"",
+    "problem": "Seven unkeyed formed notes share one sentence frame (\"Something in your chart …, and something else in it already …\") that names neither the strain nor the cure; AU-7 keys formed notes by path, and no sampled chart reaches these.",
+    "fix": "Retire the seven and let a chart with no keyed path read the structure's `status.formed.none` note; if a fallback must stay, it names the strain in the reader's life, as `[STRUCTURE shishen_ge · status.formed.cured]` does."
+   }
+  ],
+  "note": "One finding with X-017."
+ },
+ {
+  "id": "S-005",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": "S003",
+  "key": "`[POSITION bijian_month_stem · domain_readings.Career]`",
+  "quote": "\"you rise when people can see your skill … You move up fastest where your workmanship is on view\"",
+  "problem": "The first and third sentences make the same claim.",
+  "fix": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You go flat on shared projects where nobody can tell whose work is whose, and you start looking for the exit.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-007",
+  "severity": "MINOR",
+  "criterion": "A3 (no field repeats the teaser)",
+  "pages": "S005",
+  "key": "`[POSITION bijian_day_branch · domain_readings.Love]`",
+  "quote": "\"You want a partner whose will matches yours\"",
+  "problem": "It restates the teaser (\"someone with a spine that matches yours\") and the defline.",
+  "fix": "A love built on leaning does not hold you, so you step back from anyone who needs you to decide for two. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-008",
+  "severity": "MINOR",
+  "criterion": "A1 (ages)",
+  "pages": "S013",
+  "key": "`[POSITION jiecai_hour_stem · reading]`",
+  "quote": "\"You keep taking risks long after people your age have stopped\"",
+  "problem": "With no era in it, the reading tells a reader of 22 that people their age have stopped taking risks (part of S-001).",
+  "fix": "In your Late Chapter you keep taking risks after most people your age have stopped, and you like to do it in public. Because being in the contest keeps you feeling alive, you say yes to the young people you back more than you planned, and their plans keep you learning. You lose part of what you give, because you agree before you know what the money is for.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B1"
+ },
+ {
+  "id": "S-009",
+  "severity": "MINOR",
+  "criterion": "A1 (ages, AU-3)",
+  "pages": "S005",
+  "key": "`[POSITION bijian_day_branch · turn_catalyst]`, `[POSITION bijian_day_branch · turn_friction]`",
+  "quote": "\"Make one decision together this week as equals.\" · \"you and a partner argue over every choice. Give way on one of them this week\"",
+  "problem": "Both turn lines give this-week advice that only a reader with a partner can follow, so they state a partner as present fact to a reader of 22.",
+  "fix": "Low: When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal. High: When equal footing turns into a contest, you argue over every choice with the person closest to you. Give way on one of them this week, on purpose.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "P-1"
+ },
+ {
+  "id": "S-010",
+  "severity": "MINOR",
+  "criterion": "A1 (no claim the chart cannot know), Q9",
+  "pages": "S008",
+  "key": "`[POSITION jiecai_year_stem · relations]`",
+  "quote": "\"an uncle or aunt set the pace with their daring, and your brothers and sisters were close enough to share with you\"",
+  "problem": "It states one named relative and siblings as the reader's fact; an only child reads it as wrong (渊海子平 reads 劫财 as siblings and peers in kind, not as a count).",
+  "fix": "In your family someone near your parents’ age set the pace with their daring, and the children you grew up with were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-011",
+  "severity": "MINOR",
+  "criterion": "AU-3 (in-laws by another name), A3",
+  "pages": "S012",
+  "key": "`[POSITION jiecai_day_branch · relations]`",
+  "quote": "\"you also answer to each other’s families and friends, who have their own claims\"",
+  "problem": "\"Each other's families\" is the in-law claim that AU-3 removed, said in other words.",
+  "fix": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you each keep friends and plans of your own, and you argue about them openly. You keep the peace in a shared household by taking turns as the one who handles the money.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-013",
+  "severity": "MINOR",
+  "criterion": "A2, humanized tests 1, 2 and 4",
+  "pages": "S015",
+  "key": "`[POSITION shishen_year_stem · turn_friction]`",
+  "quote": "\"When sweetness overflows, you please all comers and fade into the furniture … and lukewarm is fine for the rest.\"",
+  "problem": "Three figures in one line, \"sweetness\" as the subject, and a close no friend would say aloud.",
+  "fix": "When your charm takes over, you please everyone in the room and nobody remembers what you think. Save your real warmth for the people who have earned it.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-014",
+  "severity": "MINOR",
+  "criterion": "A1 (no claim the chart cannot know), A2",
+  "pages": "S016",
+  "key": "`[POSITION shishen_year_branch · relations]`",
+  "quote": "\"your grandparents and the older cooks in your family … their recipes and their names … You pass it on\"",
+  "problem": "Grandparents, cooks, recipes and names are stated as the reader's fact, and \"it\" has nothing to point at.",
+  "fix": "You draw on the older people who kept your family fed, and their love reached you through the table. You carry their way of cooking and their sayings into every meal you make for others. You pass that care on, and it grows each time you host.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-015",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": "S021",
+  "key": "`[POSITION shishen_hour_branch · domain_readings.Family]`",
+  "quote": "\"whoever you feed becomes kin\"",
+  "problem": "It repeats the reading beside it (\"you keep feeding whoever turns up\").",
+  "fix": "As you grow older, chosen family counts as fully as blood for you. Your kitchen stays the family’s true address. You keep hosting past the point that seems sensible, and the people at your table are the ones who look after you in turn.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-017",
+  "severity": "MINOR",
+  "criterion": "humanized test 4, voice (courtroom words), C",
+  "pages": "S026",
+  "key": "`[POSITION shangguan_day_branch · domain_readings.Love]`",
+  "quote": "\"feels like a writers’ table … the same talk turns into a courtroom\"",
+  "problem": "Two images in a row, and the courtroom returns in the turn line two fields down (\"cross-examine\", \"needs no proof\").",
+  "fix": "You show love through banter, and your critique slips out by accident in the middle of it. When you praise before you polish, an evening at home feels like a writers’ table. When you lead with the notes, the person across from you stops joking and starts defending.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-018",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": "S026",
+  "key": "`[POSITION shangguan_day_branch · shadow_line]`",
+  "quote": "\"you start reviewing the person you love and turn your home into a stage with one harsh critic\"",
+  "problem": "It is the fifth field on the page to say that the reader's critique lands on the person they love (reading, Love, Mind, the high turn line, the shadow).",
+  "fix": "When your critical eye takes over, you stop enjoying the person you love and start marking their work.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-020",
+  "severity": "MINOR",
+  "criterion": "system word, A1 (no claim the chart cannot know)",
+  "pages": "S033",
+  "key": "`[POSITION piancai_day_branch · relations]`",
+  "quote": "\"You meet this energy in a partner with reach and in your father’s side of the family\"",
+  "problem": "\"This energy\" is a system word inside a sentence, and the father's side sending leads is a fact the chart cannot know.",
+  "fix": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-021",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradiction on a page)",
+  "pages": "S029",
+  "key": "`[POSITION piancai_year_stem · relations]`",
+  "quote": "\"You repay that lesson by giving with a clear plan\"",
+  "problem": "The reading says \"you still give faster than you keep\" and Family says the reader says yes before checking, so the planned giver contradicts both.",
+  "fix": "You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving the way they did, quickly and in person, and you are still learning to plan it.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-022",
+  "severity": "MINOR",
+  "criterion": "A3, A2",
+  "pages": "S029",
+  "key": "`[POSITION piancai_year_stem · domain_readings.Family]`",
+  "quote": "\"You grew up in a household that gave without counting, and its free giving taught you what range is worth\"",
+  "problem": "It is the third telling of the free-spending home after the defline and the reading, and \"what range is worth\" is the character's gloss, not English.",
+  "fix": "At home you were taught that relatives come before the budget, and the lesson stuck. You still say yes to family before you check what you have to spare. You are the relative people ring when they need a loan, a lift or a spare bed, and you like being that person.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-023",
+  "severity": "MINOR",
+  "criterion": "A2, D1",
+  "pages": "S029",
+  "key": "`[POSITION piancai_year_stem · domain_readings.Wealth]`",
+  "quote": "\"You do best with one account kept fixed and out of charm’s reach\"",
+  "problem": "\"Out of charm's reach\" does not say whose charm, and the sentence is the high turn line's advice (\"Anchor one asset this year\") given early.",
+  "fix": "Your money comes through open doors rather than vaults, much as your family’s money did when you were young. You earn through people you have only just met, and you spend on the next chance before the last one has paid. You keep less than you make, and you count the contacts as part of the return.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B3"
+ },
+ {
+  "id": "S-024",
+  "severity": "MINOR",
+  "criterion": "A1 (tense), A1 (contradiction)",
+  "pages": "S041",
+  "key": "`[POSITION zhengcai_hour_stem · domain_readings.Wealth]`",
+  "quote": "\"Once you get there … By then you ease off and lean on the savings behind you.\"",
+  "problem": "A reader of 50 is already there, and \"you ease off\" contradicts the teaser's \"you go on paying in\".",
+  "fix": "In your Late Chapter you handle money better than you did in your middle years. You have your finances in order while people around you are still catching up. Your patient saving pays you back because you stayed with it, and you let yourself lean on it a little.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B1"
+ },
+ {
+  "id": "S-025",
+  "severity": "MINOR",
+  "criterion": "teaser law, A1",
+  "pages": "S041",
+  "key": "`[POSITION zhengcai_hour_stem · teaser]`",
+  "quote": "\"you go on paying in even when the middle years scatter your plans\"",
+  "problem": "The teaser of a Late Chapter seat never mentions later life, and it forecasts scattered plans with \"the middle years\" as the subject.",
+  "fix": "You trust slow saving over quick wins, and in later life you live on what you built. You keep paying in through the years when your plans change.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B1"
+ },
+ {
+  "id": "S-026",
+  "severity": "MINOR",
+  "criterion": "A4, AU-4",
+  "pages": "S041",
+  "key": "`[POSITION zhengcai_hour_stem · domain_readings.Family]`",
+  "quote": "\"What they learn from your choices goes deeper than any sum of money, because a lesson is something they cannot spend.\"",
+  "problem": "The reader acts in no sentence, and weighing a lesson against a sum of money handed down is inheritance framing by another door.",
+  "fix": "In your family you are the one who plans ahead, and the people after you feel safer for it. You show them how you budget, save and wait, and you answer their questions about money plainly. You teach by what you do each month more than by anything you say.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B2"
+ },
+ {
+  "id": "S-027",
+  "severity": "MINOR",
+  "criterion": "A1 (no claim the chart cannot know), A5",
+  "pages": "S038",
+  "key": "`[POSITION zhengcai_month_stem · reading]`",
+  "quote": "\"you are handed the budget, the accounts and the jobs that need careful hands\"",
+  "problem": "The Steward (正财, careful keeping and earned value) is read as a literal bookkeeper, which a student or a nurse of 22 cannot recognise.",
+  "fix": "In every place you work or study you are handed the jobs that need careful hands, the rota, the shared money or the thing that must not go wrong. Because being relied on tells you that you matter, you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says, and you rarely ask for credit.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-028",
+  "severity": "MINOR",
+  "criterion": "A1, A5",
+  "pages": "S038",
+  "key": "`[POSITION zhengcai_month_stem · domain_readings.Career]`",
+  "quote": "\"At work you keep the books straight, because you check the figures nobody else bothers to check.\"",
+  "problem": "The same literal reading as S-027; with the defline, the reading and The People, the card says \"books\" or \"accounts\" in four fields.",
+  "fix": "At work you are the one who checks what nobody else bothers to check, so the things in your care stay straight. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-029",
+  "severity": "MINOR",
+  "criterion": "C, D2",
+  "pages": "S038, S039",
+  "key": "`[POSITION zhengcai_month_branch · domain_readings.Wealth]`",
+  "quote": "\"You grow your money along an unfashionably smooth line\" (beside S038 \"You build wealth along a smooth line\")",
+  "problem": "A chart with the Steward both at and inside the Month Gate shows the two cards together, and both Wealth paragraphs open on the same picture.",
+  "fix": "You grow your money slowly and on purpose, slower than you want at first and further than you would guess later on. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "P-4"
+ },
+ {
+  "id": "S-030",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": "S043",
+  "key": "`[POSITION qisha_year_stem · domain_readings.Social]`",
+  "quote": "\"and both suit you … You stay honest when two peers push back\"",
+  "problem": "The first sentence runs three clauses on \"and\", and \"two peers\" is a number with no meaning for the reader.",
+  "fix": "You sort the people in your life by respect, and they either match your intensity or orbit around it. You walked into each group as a force and learned diplomacy later, if you learned it at all. You stay honest with friends who push back, because without friction you forget how heavy your authority is.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-031",
+  "severity": "MINOR",
+  "criterion": "D2, C",
+  "pages": "S043, S048, S052",
+  "key": "`[POSITION qisha_year_stem · turn_friction]`",
+  "quote": "\"When your armour stays on at home … Leave it at the front door each night\" (beside S052 \"Take the title off with your shoes\" and S048 \"takes the armour off\")",
+  "problem": "The General's high turn line and the Magistrate's are the same remedy (take it off at the door), and \"armour\" is in three General fields across two cards a chart can hold together.",
+  "fix": "When you treat home like a posting, you turn every family dinner into a debriefing. Ask one question at the table tonight and take the answer without ranking it.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "P-4"
+ },
+ {
+  "id": "S-032",
+  "severity": "MINOR",
+  "criterion": "C, A4",
+  "pages": "S051",
+  "key": "`[POSITION zhengguan_year_branch · domain_readings.Growth]`",
+  "quote": "\"You climb a framework the way a vine climbs a trellis. Your effort deserves a framework that gives back\"",
+  "problem": "\"Framework\" three times in one paragraph (and again in the low turn line), and the close is a judgement on the reader's behalf, not something they do.",
+  "fix": "You grow within clear frameworks, finishing your courses and earning each step, and you keep raising the standards you took in young. You climb the way a vine climbs a trellis. You give a programme everything it asks for, and you stay longest in the ones that give as much back.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-033",
+  "severity": "MINOR",
+  "criterion": "teaser law (the reader is the subject)",
+  "pages": "S051",
+  "key": "`[POSITION zhengguan_year_branch · teaser]`",
+  "quote": "\"Discipline was the air of your early home\"",
+  "problem": "The teaser opens with an abstraction as its subject.",
+  "fix": "You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-034",
+  "severity": "MINOR",
+  "criterion": "A2, A3 (no field repeats the teaser)",
+  "pages": "S052",
+  "key": "`[POSITION zhengguan_month_stem · reading]`",
+  "quote": "\"Your record speaks for you, and the answer it gets is responsibility.\"",
+  "problem": "The opening needs two reads, and the reading spends two of its three sentences on the teaser's clean record.",
+  "fix": "You do what you said you would, on time, and people answer that by giving you more responsibility. Through your Rising Chapter you are seen as correct and dependable, so you are handed more to carry each year, and you carry it without complaint. The cost is that a small slip bothers you far longer than it bothers anyone else.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-035",
+  "severity": "MINOR",
+  "criterion": "A1 (domain, no claim the chart cannot know)",
+  "pages": "S052",
+  "key": "`[POSITION zhengguan_month_stem · domain_readings.Social]`",
+  "quote": "\"You accept the role and put a price on it, and you keep one hobby with no rules at all.\"",
+  "problem": "\"Put a price on it\" is unclear, and the hobby is advice turned into a fact about the reader that has nothing to do with their circle.",
+  "fix": "Your circle makes you the responsible one, the emergency contact for whole departments and the friend who books the table. That is how they show you respect. You accept the role, and you save your silliest side for the two or three people who knew you before it.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-037",
+  "severity": "MINOR",
+  "criterion": "A4, Q15",
+  "pages": "S055",
+  "key": "`[POSITION zhengguan_hour_stem · domain_readings.Family]`",
+  "quote": "\"their measuring turns into love. The standard you pass on is warmest when it includes being kind to themselves.\"",
+  "problem": "\"Their measuring\" is unclear, and the last two sentences are counsel with the standard as the subject.",
+  "fix": "At home you become the one whose opinion settles a question, and the younger members of the family listen closely to how you say it. You praise before you correct, and they stop bracing when you walk in. You hold them to a high standard, and you let them see you forgive your own mistakes.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B3"
+ },
+ {
+  "id": "S-039",
+  "severity": "MINOR",
+  "criterion": "Q11, the health law",
+  "pages": "S070",
+  "key": "`[POSITION zhengyin_hour_branch · domain_readings.Mind]`",
+  "quote": "\"when your thoughts go slow and repeat\"",
+  "problem": "In a line about later life, slow and repeating thoughts read as a hint of decline.",
+  "fix": "You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking in later years comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "S-040",
+  "severity": "MINOR",
+  "criterion": "A1 (no claim the chart cannot know)",
+  "pages": "S055",
+  "key": "`[POSITION zhengguan_hour_stem · domain_readings.Career]`",
+  "quote": "\"with a place on boards and councils and a hand in running institutions you once only served\"",
+  "problem": "A seat on a board is forecast as fact; 三命通会 reads 时上正官 as late standing, not as an appointment.",
+  "fix": "Later in your working life you move toward governing, and you are drawn to the committee, the review and the rulebook more than the front line. You handle handovers well, and whoever takes over from you finds the work in order and the reasons written down.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B1"
+ },
+ {
+  "id": "S-041",
+  "severity": "MINOR",
+  "criterion": "A2 (B1 to B2), A1 (tense)",
+  "pages": "S063",
+  "key": "`[POSITION pianyin_hour_branch · domain_readings.Growth]`",
+  "quote": "\"works like a still, drawing off what you have learned … You refine more than you collect now\"",
+  "problem": "\"A still\" is not a B1 word, and \"now\" is wrong for a reader who is not yet in later life.",
+  "fix": "In later years you grow by boiling down what you have learned until only what mattered is left. You refine more than you collect, and you share what comes out clear with the people who ask.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "ruling": "DOM-B1"
+ },
+ {
+  "id": "S-044",
+  "severity": "MINOR",
+  "criterion": "A2, humanized test 4",
+  "pages": "S030",
+  "key": "`[POSITION piancai_year_branch · turn_catalyst]`",
+  "quote": "\"When you leave your itch to travel unscratched, you hear the call and buy no tickets.\"",
+  "problem": "The sentence is circular (not travelling means not buying tickets) and stacks two figures.",
+  "fix": "When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept"
+ },
+ {
+  "id": "X-005",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradiction), D2",
+  "pages": "S070; D188, D191",
+  "key": "`[POSITION zhengyin_hour_branch · reading]` against `[POSITION zhengyin_hour_branch · domain_climb.Family.recognition]` and `· domain_climb.Health.recognition`",
+  "quote": "\"Accepting help feels strange to you, because for most of your life you have done the looking after.\" against \"Because being cared for is what lets you rest, you settle into their care\"",
+  "problem": "The seat card says the reader has always been the carer and takes help awkwardly, the Domains beat beside it says being cared for is what lets them rest, and the first contradicts the Sage on its Year, Day and Month-branch seats.",
+  "fix": "\"In later life you settle most easily where someone checks on you, and help reaches you from the people after you without your asking. Since care is how you recover, you let them take over small jobs you once did yourself. The cost is that you hand over more than you need to, and an idle week leaves you flat. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so.\" (Then bring `· domain_readings.Family` and `· turn_catalyst` on the same seat into line: they also read as someone who refuses help.)",
+  "auditors": [
+   "cross",
+   "S"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "merged": [
+   {
+    "id": "S-038",
+    "severity": "MINOR",
+    "pages": "S070",
+    "key": "`[POSITION zhengyin_hour_branch · reading]`",
+    "quote": "\"for most of your life you have done the looking after\"",
+    "problem": "False for a reader of 22, and it sits against the teaser's \"you lean on quiet backing\" (part of S-001).",
+    "fix": "You are more used to looking after people than to being looked after, so accepting help feels strange to you. In later life help reaches you anyway from the people after you, and you learn to take it a little at a time. You feel smallest in the weeks when nobody needs anything from you, and you rarely say so."
+   }
+  ],
+  "note": "Same unit as S-038. X-005's rewrite is kept, because S-038's still opens on the reader as the lifelong carer, which is what contradicts the Sage elsewhere. Its \"The cost is that\" joint is one of the frames X-003 counts, so vary it when it lands.",
+  "ruling": "DOM-B1"
+ },
+ {
+  "id": "X-006",
+  "severity": "MINOR",
+  "criterion": "AU-3",
+  "pages": "D124",
+  "key": "`[POSITION zhengguan_day_branch · domain_climb.Love.ahead]`",
+  "quote": "\"you want love that is formal and lasting, a commitment other people can see and a name everyone can use for it\"",
+  "problem": "This is a wedding described without the word, which AU-3 rules out on every surface.",
+  "fix": "\"From your mid-thirties you want love that is steady and plainly stated, with each of you sure where the other stands. You look for its warmth in the small rituals two people keep together, more than in the duty itself.\" (Same seat, same breach in the turn line `· turn_catalyst`: \"Make one thing official this year\".)",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-007",
+  "severity": "MINOR",
+  "criterion": "AU-3",
+  "pages": "S054",
+  "key": "`[POSITION zhengguan_day_branch · relations]`",
+  "quote": "\"A partner's family respects you early, because they see how seriously you take your word.\"",
+  "problem": "It names in-laws by description and states them as fact.",
+  "fix": "\"You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting once a bond is settled, since for you the promise is the frame and the romance is what keeps it warm.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-008",
+  "severity": "MINOR",
+  "criterion": "D2 (Twin against Rival)",
+  "pages": "S004",
+  "key": "`[POSITION bijian_month_branch · teaser]`",
+  "quote": "\"You settle who owns what in writing early, so the credit stays clean.\"",
+  "problem": "Settling the split in writing before the work starts is the Rival's own claim (ten Rival units say it), so the Twin's card headline reads as the Rival.",
+  "fix": "\"You run on your own engine, and what you build without rescue holds. You pick the work nobody else has a hand in, so the result is plainly yours.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-009",
+  "severity": "MINOR",
+  "criterion": "D2, A3, AU-12",
+  "pages": "S003, D999",
+  "key": "`[POSITION bijian_month_stem · teaser]` with `[POSITION bijian_month_stem · domain_climb.Career.headline]`",
+  "quote": "\"You do your best work as nobody's junior. You stay independent by agreeing clear terms before you share money with friends.\"",
+  "problem": "The first sentence is the Career headline word for word, and the second is the Rival's money claim on a Twin seat.",
+  "fix": "\"At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you.\"",
+  "auditors": [
+   "cross",
+   "S"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "merged": [
+   {
+    "id": "S-004",
+    "severity": "MINOR",
+    "pages": "S003",
+    "key": "`[POSITION bijian_month_stem · teaser]`",
+    "quote": "\"You stay independent by agreeing clear terms before you share money with friends.\"",
+    "problem": "The seat rules Career and Social, no other field mentions money, and the sentence is the Rival's remedy (S008, S012) stated as the Twin's headline.",
+    "fix": "You do your best work as nobody’s junior. You treat colleagues and friends as equals, and you ask the same of them."
+   }
+  ],
+  "note": "Same unit as S-004. X-009's rewrite is kept, because S-004's keeps the sentence that is the Career headline word for word."
+ },
+ {
+  "id": "X-010",
+  "severity": "MINOR",
+  "criterion": "D2 (Horizon against Rival)",
+  "pages": "S029, D999",
+  "key": "`[POSITION piancai_year_stem · domain_readings.Family]` (and `· domain_climb.Family.recognition`)",
+  "quote": "\"You still say yes to family before you check what you have to spare.\" beside the Rival's `[POSITION jiecai_year_branch · reading]` \"you say yes to family before you have worked out what it costs you\"",
+  "problem": "The Horizon's Year-stem Family text is the Rival's (give to relatives, count the cost later, resent it), in almost the same sentence.",
+  "fix": "\"You grew up in a household that spent on visitors and new plans, and it taught you what a wide door is worth and what it costs. You still treat relatives to the trip or the outing first, and you look at what is left afterwards.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-011",
+  "severity": "MINOR",
+  "criterion": "A1 (a beat fits its ages)",
+  "pages": "D028, D109, D121",
+  "key": "`[POSITION jiecai_year_branch · domain_climb.Wealth.lived]`",
+  "quote": "\"By fifteen you had given away more than you could spare and learned which of them repaid what they borrowed.\"",
+  "problem": "A child under fifteen lending money to relatives who repay it is not an Early Chapter fact.",
+  "fix": "\"Growing up you watched cash pass from hand to hand among your relatives, and little of it was ever written down. By your teens you shared your pocket money as soon as you had it and knew exactly which cousin still owed you a turn.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-012",
+  "severity": "MINOR",
+  "criterion": "D2 (Virtuoso against Artisan)",
+  "pages": "S028",
+  "key": "`[POSITION shangguan_hour_branch · turn_catalyst]`",
+  "quote": "\"If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age.\"",
+  "problem": "Making and the workshop are the Artisan's words; every other field on this seat is talk and argument.",
+  "fix": "\"If you go quiet too early, your opinions stay sharp and nobody hears them. Start the argument you have been saving, since speaking up suits you at every age.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-013",
+  "severity": "MINOR",
+  "criterion": "A3 (seat card repeats the beat)",
+  "pages": "S023; D097, D120",
+  "key": "`[POSITION shangguan_year_branch · domain_readings.Family]` with `· domain_climb.Family.recognition`",
+  "quote": "\"a home that asks you to keep quiet feels cold to you … you are the one who says what others leave unsaid\" (both units)",
+  "problem": "The seat card's Family paragraph repeats the Domains beat beside it, eleven words verbatim and the next claim in the same words.",
+  "fix": "\"As an adult you get on best with the relatives who let you disagree with them. At family gatherings you ask the question everyone else steps around, and you would rather be thought difficult than pretend.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-014",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": "S060; D053, D129",
+  "key": "`[POSITION pianyin_month_branch · domain_readings.Career]` with `· domain_climb.Career.recognition`",
+  "quote": "\"the one people call when the usual answers fail\" against \"the specialist people call when the usual answers fail\"",
+  "problem": "The seat card's Career paragraph opens on the Domains beat's own first sentence, and its opener \"From your first jobs and courses\" is also the opener of `[POSITION pianyin_month_stem · reading]`.",
+  "fix": "\"Early in your working life you take the task with no manual and stay with it after others drop it. Your name grows with each problem you solve that others called unsolvable, and more of the unusual work finds you each year.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-015",
+  "severity": "MINOR",
+  "criterion": "D2 (Horizon against Steward), C",
+  "pages": "B034, B037, B056, B084, B086, B105 and others; B004, B027, B028, B036, B041, B045 and others",
+  "key": "`[STRUCTURE piancai_ge · status.formed.cured.seal]`, `.peers`, `.guarded`, `.output`, `status.strained.general`, `.heavywealth` against the same six keys of `[STRUCTURE zhengcai_ge · …]`",
+  "quote": "\"backing and good advice carry part of the weight\" and \"backing and advice take part of the weight\" · \"friends and equals carry part of the load with you\" and \"friends and equals take part of the load\" · \"each windfall carries a test you never chose\" and \"the money comes with tests you did not ask for\"",
+  "problem": "Six pairs of state notes are one text with \"deals\" swapped for \"earnings\", so the two wealth structures read as one force at the state level.",
+  "fix": "Rewrite the Horizon's six in its own verbs (range, offers, the next opening, dropping some). For the seal path: \"Offers reach you from more directions than you have hours for, and a mentor or a backer tells you which ones to drop. You range widely because someone you trust is watching the map.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-016",
+  "severity": "MINOR",
+  "criterion": "C, D2",
+  "pages": "S005, S012, S019, S040, S047, S054, S068 (and `· domain_readings.Health` on S068, S047)",
+  "key": "`[POSITION bijian_day_branch · health_line]`, `jiecai_day_branch`, `shishen_day_branch`, `zhengcai_day_branch`, `qisha_day_branch`, `zhengguan_day_branch`, `zhengyin_day_branch`",
+  "quote": "\"Your body settles when home is calm\" · \"Your energy follows the mood at home\" · \"You take in the mood at home along with the food\" · \"Your energy settles when your household settles\" · \"Your energy rises and falls with whether your home is at war or at peace\" · \"Your health follows the mood of your home\"",
+  "problem": "Seven of ten Day seats give the same health line (the body follows the mood at home), so the gate speaks and the character does not; the Twin and the Sage even share the close (\"keeping the peace at your table / at home is how you look after\").",
+  "fix": "One line per character in its own force. For the Twin: \"You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. You recover fastest in the weeks you say it early.\" Keep the home-mood line for at most two seats where it is the character (the Sage, the Artisan).",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "ruling": "DOM-B4"
+ },
+ {
+  "id": "X-018",
+  "severity": "MINOR",
+  "criterion": "A1 (ages, Month seats)",
+  "pages": "D053 (and D068, D076 and the Month Career pages of the seats listed)",
+  "key": "`[POSITION zhengguan_month_stem · domain_climb.Career.lived]`; same pattern in `zhengguan_month_branch · domain_climb.Career.lived` and `.Growth.lived`, `qisha_month_stem · domain_climb.Career.lived`, `qisha_month_branch · domain_climb.Career.lived`, `jiecai_month_stem · domain_climb.Career.lived`, `zhengcai_month_branch · domain_climb.Career.lived`, `zhengcai_month_stem · domain_climb.Wealth.lived`",
+  "quote": "\"each role carried out to the letter and each title kept clean. You have been promoted on schedule\" · \"You have been promoted after the worst weeks\" · \"the client nobody else could handle\" · \"joint bids and shared clients\"",
+  "problem": "Nine of 46 Month lived beats give a reader \"since your late teens\" a run of jobs, titles, promotions or clients as fact, which a reader of 19 to 24 in study does not have.",
+  "fix": "Follow `[POSITION shangguan_month_branch · domain_climb.Career.lived]` (\"In class, in teams and in your first jobs\"). For this unit: \"Since your late teens your record has spoken for you, each task carried out to the letter in class and in your first jobs. You have been given the next responsibility on schedule and have rarely had to ask for it.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-019",
+  "severity": "MINOR",
+  "criterion": "D2 (Steward against Magistrate), A1",
+  "pages": "D068, D076",
+  "key": "`[POSITION zhengcai_month_stem · domain_climb.Career.lived]`",
+  "quote": "\"You have been given responsibility early in every job since your late teens … Your promotions have come steadily\"",
+  "problem": "Responsibility given early and steady promotion is the Magistrate's Month beat (\"trusted with more than your age suggested\", \"promoted on schedule\"); the Steward's is the money in its care and the pay it earns.",
+  "fix": "\"Since your late teens you have been handed the money to mind in each place you studied or worked, a club's budget or a shop till or a team's accounts. Your pay has gone up in small steps, each one a little later than your work deserved.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-020",
+  "severity": "MINOR",
+  "criterion": "AU-6",
+  "pages": "B004, B031, B034, B111, B155",
+  "key": "`[GOD jiecai · season_need.hidden]`",
+  "quote": "\"you hold a sliver of your element's other half, a quiet will to win\"",
+  "problem": "\"Your element's other half\" is a chart term the reader has to decode, and the line says what the reader holds, not what they do with it.",
+  "fix": "\"Deep down, you keep a quiet wish to win that wakes when the season pushes hardest against you, and you stand your ground with it.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "ruling": "DOM-B5"
+ },
+ {
+  "id": "X-021",
+  "severity": "MINOR",
+  "criterion": "AU-6",
+  "pages": "B080, B086, B090, B151",
+  "key": "`[GOD jiecai · season_need.rooted]`",
+  "quote": "\"you keep your element in its second form as a competitive reserve\"",
+  "problem": "\"Your element in its second form\" is a chart term inside the sentence.",
+  "fix": "\"Out of sight, you keep a competitive reserve and draw on it to stand your ground when the season pushes back.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "ruling": "DOM-B5"
+ },
+ {
+  "id": "X-022",
+  "severity": "MINOR",
+  "criterion": "D2 (Twin against Rival), D3",
+  "pages": "D049, D079, D085, D117, D240",
+  "key": "`[GOD bijian · decade_lines.Growth.heavy.ahead]`",
+  "quote": "\"You compare yourself with your peers all the time\"",
+  "problem": "Comparing with peers is the Rival's force (\"Comparison creeps into your friendships\"); the Twin's heavy side is refusing help and going it alone, as its own heavy lived line half says.",
+  "fix": "\"You insist on learning everything by yourself, and the standard you hold yourself to leaves you little slack. You keep growing once you let one equal work beside you and show you a shorter way.\" (Then open `· decade_lines.Growth.heavy.lived` on \"You would not ask anyone further along for help\" and drop \"You measured yourself against your peers\".)",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-023",
+  "severity": "MINOR",
+  "criterion": "AU-3, AU-13",
+  "pages": "B999",
+  "key": "`[TEMPLATED tpl_depth · bond.harm.year_hour]` and the 34 other un-suffixed bond lines that touch the Day or Hour Gate",
+  "quote": "\"how you treat the children you raise or train\" · \"Your home with a partner pulls the younger people in your life close\"",
+  "problem": "The base versions state children and a partner as fact; AU-13 gives every such bond a `.lived` and a `.coming` line, and no sampled chart reaches the base text.",
+  "fix": "Retire the 35 base Day and Hour bond lines, or point each base key at its `.coming` text, so no chart falls back to them. Only the `year_month` base lines and `none_hard` need to stay.",
+  "auditors": [
+   "cross",
+   "B"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "merged": [
+   {
+    "id": "B-029",
+    "severity": "MINOR",
+    "pages": "B999",
+    "key": "`TEMPLATED tpl_depth · bond.bind.month_day`, `bond.frame.year_day_hour`, and the other undated Day and Hour base lines",
+    "quote": "\"a partner met through work or your parents' friends\"; \"the place where three generations meet\"",
+    "problem": "The undated base lines for bonds that touch the Day or Hour Gate still state a partner, how the partner was met and descendants as fact; each now has `.lived` and `.coming`, so the base is only a fallback, but a fallback that breaks AU-3.",
+    "fix": "Retire the undated base of every bond that has dated versions, so a missing version fails the coverage check instead of printing the old line."
+   }
+  ],
+  "note": "One finding with B-029. Code and content: retire the 35 undated base lines, or point each base key at its .coming text (depthResolve.js line 293 falls back to the base key).",
+  "engine": true
+ },
+ {
+  "id": "X-024",
+  "severity": "MINOR",
+  "criterion": "A1 (no claim the chart cannot know), gender-neutral law",
+  "pages": "S001",
+  "key": "`[POSITION bijian_year_stem · relations]`",
+  "quote": "\"On your father's side you had a self-made elder\"",
+  "problem": "The Twin has no classical tie to the father's line, so this is a family fact the chart cannot know, in a gendered word. (The Horizon's four \"father\" lines have the classical basis and are left for the owner.)",
+  "fix": "\"Someone older in your family made their own way, and their example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "X-026",
+  "severity": "MINOR",
+  "criterion": "AU-3, DOM-P2",
+  "pages": "D040, D125",
+  "key": "`[POSITION shangguan_day_branch · domain_climb.Mind.ahead]`",
+  "quote": "\"You become known in these years for ideas first tried on a partner\"",
+  "problem": "The beat forecasts an outcome and states a partner as fact.",
+  "fix": "\"Your thinking grows bolder from your mid-thirties, and you take the arguments you enjoy at home out into work you show in public. You test each idea on someone close first in these years, and you say it more kindly than you once did.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept"
+ },
+ {
+  "id": "D-017",
+  "severity": "TWEAK",
+  "criterion": "A2 (broken idiom)",
+  "pages": "D018, D057, D158",
+  "key": "`[GOD shishen · year_domain.Career]`",
+  "quote": "\"because your work loosens and pleases people\"",
+  "problem": "Work does not \"loosen\"; the verb reads as a slip.",
+  "fix": "\"You get paid more readily this year for what you enjoy making, because your work grows easier and pleases people.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    19,
+    20
+   ]
+  }
+ },
+ {
+  "id": "D-019",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\")",
+  "pages": "D007",
+  "key": "`[TG_PATTERN shang_guan_pei_yin · domain_lines.Mind]`",
+  "quote": "\"when you can show what you learn … something you can say out loud\"",
+  "problem": "\"You can\" twice in one sentence.",
+  "fix": "\"You also learn best when you show what you learn, turning every course you finish into something you say out loud.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    23,
+    21
+   ]
+  }
+ },
+ {
+  "id": "D-020",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\"), A2",
+  "pages": "D007, D091, D205",
+  "key": "`[GOD shangguan · year_domain.Mind]`",
+  "quote": "\"Your thinking sharpens … finding flaws in what others accept faster than you can keep quiet about them.\"",
+  "problem": "\"You can\" is banned, and \"finding flaws\" hangs off \"your thinking\" where it should hang off \"you\".",
+  "fix": "\"You sharpen your thinking against the ideas you are handed this year, finding flaws in what others accept faster than you manage to keep quiet about them.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    25,
+    27
+   ]
+  }
+ },
+ {
+  "id": "D-021",
+  "severity": "TWEAK",
+  "criterion": "A2 (grammar)",
+  "pages": "D999",
+  "key": "`[POSITION zhengguan_month_branch · domain_climb.Social.lived_past]`",
+  "quote": "\"bound to you by a duty for years\"",
+  "problem": "A stray article; the `.lived` twin has \"by duty\".",
+  "fix": "\"You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    49,
+    48
+   ]
+  }
+ },
+ {
+  "id": "D-022",
+  "severity": "TWEAK",
+  "criterion": "A2 (grammar)",
+  "pages": "D999",
+  "key": "`[POSITION zhengyin_hour_branch · domain_climb.Family.ahead]`",
+  "quote": "\"take care of you, after years of being the one who gives it\"",
+  "problem": "\"It\" points at the verb phrase \"take care of\".",
+  "fix": "\"Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year.\"",
+  "auditors": [
+   "D"
+  ],
+  "surface": "Domains",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    43,
+    44
+   ]
+  }
+ },
+ {
+  "id": "B-030",
+  "severity": "TWEAK",
+  "criterion": "A1 (label against line; a lost slot)",
+  "pages": "B143",
+  "key": "`TEMPLATED tpl_depth · rescue.wealth`",
+  "quote": "\"and that money reaches you in this decade.\" (label: Steward decade 2045 to 2054 · Horizon decade 2055 to 2064)",
+  "problem": "The unit has \"this decade\" typed in where its three sister units carry {when}, so every chart gets \"this decade\" whatever the label says.",
+  "fix": "\"Money protects it, a steady income or a shared venture, and that money reaches you in {when}.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "note": "Verified with one exception to the slot check, on purpose: the replacement puts back the {when} slot that last run's TWEAK CR-043 typed over with \"this decade\". The three sister units and the engine (depthResolve.js line 198) use {when}.",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    18,
+    17
+   ]
+  }
+ },
+ {
+  "id": "B-031",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\")",
+  "pages": "B011, B025, B047",
+  "key": "`STRUCTURE shangguan_ge · reading`",
+  "quote": "\"judged on what you can do\"",
+  "problem": "\"you can\" is banned in reading text.",
+  "fix": "\"Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you do, on a stage or under your own name. When nobody stands over you, you do your finest work.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    44,
+    43
+   ]
+  }
+ },
+ {
+  "id": "B-032",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense; R13)",
+  "pages": "B016, B073, B157",
+  "key": "`TEMPLATED tpl_depth · bond.frame.year_month.lived`",
+  "quote": "\"In your Rising Chapter, you have started your working life at a run\"",
+  "problem": "Every reader who sees this line began work in the past, and all three sampled readers have left the chapter; the simple past is right for both.",
+  "fix": "\"In your Rising Chapter, you started your working life at a run, through openings your parents or siblings made for you.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "ruling": "DOM-B6",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    22,
+    21
+   ]
+  }
+ },
+ {
+  "id": "B-035",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\")",
+  "pages": "B999",
+  "key": "`STRUCTURE wealth · status.strained.none`",
+  "quote": "\"arrive faster than you can hold them\"",
+  "problem": "\"you can\" is banned in reading text.",
+  "fix": "\"Money and the duties that come with it arrive faster than you take hold of them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "note": "The Domains gate does not know a family-keyed STRUCTURE key and checks nothing on it. Checked by hand: 35 words, two sentences, laws hold.",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    34,
+    35
+   ]
+  }
+ },
+ {
+  "id": "B-036",
+  "severity": "TWEAK",
+  "criterion": "AU-3 (a count of partners)",
+  "pages": "B999",
+  "key": "`STRUCTURE wealth · status.broken.peers`",
+  "quote": "\"leaves through friends, partners and shared plans\"",
+  "problem": "The plural reads as partners counted; the sense is business.",
+  "fix": "\"Equals reach your money with nothing to stop them, and what you earn leaves through friends, business partners and shared plans. You come through because you earn it back faster than it goes.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "kept",
+  "note": "The Domains gate does not know a family-keyed STRUCTURE key and checks nothing on it. Checked by hand: 33 words, two sentences, laws hold.",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    32,
+    33
+   ]
+  }
+ },
+ {
+  "id": "S-006",
+  "severity": "TWEAK",
+  "criterion": "A2",
+  "pages": "S003",
+  "key": "`[POSITION bijian_month_stem · turn_catalyst]`",
+  "quote": "\"Take one task wholly yours this season\"",
+  "problem": "Broken idiom: a task is made yours, not taken yours.",
+  "fix": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "words": [
+    28,
+    28
+   ]
+  }
+ },
+ {
+  "id": "S-016",
+  "severity": "TWEAK",
+  "criterion": "A2",
+  "pages": "S024",
+  "key": "`[POSITION shangguan_month_stem · reading]`",
+  "quote": "\"your patience with rules that exist only for show runs out quickly\"",
+  "problem": "The subject is nine words from its verb, so the sentence needs two reads.",
+  "fix": "At work and in class you run out of patience quickly with rules that exist only for show. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "words": [
+    70,
+    71
+   ]
+  }
+ },
+ {
+  "id": "S-019",
+  "severity": "TWEAK",
+  "criterion": "A2",
+  "pages": "S026",
+  "key": "`[POSITION shangguan_day_branch · health_line]`",
+  "quote": "\"You sleep like you won after a warm evening\"",
+  "problem": "Broken idiom, and nobody wins a warm evening.",
+  "fix": "How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "words": [
+    29,
+    27
+   ]
+  }
+ },
+ {
+  "id": "S-036",
+  "severity": "TWEAK",
+  "criterion": "A2 (word clash)",
+  "pages": "S052",
+  "key": "`[POSITION zhengguan_month_stem · turn_catalyst]`",
+  "quote": "\"leave it unread by not applying. Apply for a higher post\"",
+  "problem": "\"By not applying. Apply\" clashes, and \"unread by not applying\" is not an idiom.",
+  "fix": "You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "words": [
+    28,
+    26
+   ]
+  }
+ },
+ {
+  "id": "S-042",
+  "severity": "TWEAK",
+  "criterion": "A2 (B1 to B2)",
+  "pages": "S065",
+  "key": "`[POSITION zhengyin_year_branch · teaser]`",
+  "quote": "\"a warmth at home that took\"",
+  "problem": "\"That took\" in the gardener's sense is opaque at B1 and reads as an unfinished sentence.",
+  "fix": "You carry real nurture from your first years, a warmth at home that lasted. You trust people by default, and you settle quickly wherever someone is kind to you.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "words": [
+    29,
+    29
+   ]
+  }
+ },
+ {
+  "id": "S-043",
+  "severity": "TWEAK",
+  "criterion": "A2",
+  "pages": "S067",
+  "key": "`[POSITION zhengyin_month_branch · relations]`",
+  "quote": "\"Your family follows the calm your studies give you more than the studies themselves.\"",
+  "problem": "\"Follows\" has no clear sense here; the line means the family notices the calm.",
+  "fix": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family notices the calm your studies give you more than the studies themselves. You carry something from each of them into every new role.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "words": [
+    51,
+    51
+   ]
+  }
+ },
+ {
+  "id": "X-027",
+  "severity": "TWEAK",
+  "criterion": "voice (tense), D3",
+  "pages": "D060, D066, D198, D231",
+  "key": "`[GOD qisha · decade_lines.Growth.helping.ahead]`",
+  "quote": "\"You will come out stronger\"",
+  "problem": "A forecast in \"will\", where the other decade lines stay in the present.",
+  "fix": "\"You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    29,
+    28
+   ]
+  }
+ },
+ {
+  "id": "X-028",
+  "severity": "TWEAK",
+  "criterion": "voice (tense), D3",
+  "pages": "D137, D191",
+  "key": "`[GOD qisha · decade_lines.Health.helping.ahead]`",
+  "quote": "\"You will be fitter and sharper\"",
+  "problem": "A forecast in \"will\".",
+  "fix": "\"You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    28,
+    27
+   ]
+  }
+ },
+ {
+  "id": "X-029",
+  "severity": "TWEAK",
+  "criterion": "voice (tense), D3",
+  "pages": "D055, D088",
+  "key": "`[GOD shishen · decade_lines.Health.helping.ahead]`",
+  "quote": "\"You will enjoy your health\"",
+  "problem": "A forecast in \"will\".",
+  "fix": "\"You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    33,
+    32
+   ]
+  }
+ },
+ {
+  "id": "X-030",
+  "severity": "TWEAK",
+  "criterion": "A2 (tense)",
+  "pages": "B067",
+  "key": "`[TEMPLATED tpl_depth · bond.selfpunish.month_day.lived]`",
+  "quote": "\"and caught it sooner each time it returns\"",
+  "problem": "A present-tense verb closes a lived line.",
+  "fix": "\"You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returned.\"",
+  "auditors": [
+   "cross"
+  ],
+  "surface": "across surfaces",
+  "status": "kept",
+  "tweak_check": {
+   "verified": true,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    27,
+    27
+   ]
+  }
+ },
+ {
+  "id": "B-019",
+  "severity": "MINOR",
+  "criterion": "A1 (穷通宝鉴 九月己土: 甲木疏之，次用丙癸)",
+  "pages": "B099",
+  "key": "`SEASON ji.xu · reading` and its need labels",
+  "quote": "\"then Water and Fire in turn\" (labels: second need 癸, third need 丙)",
+  "problem": "The source lists Fire before Water after the Wood; low confidence, and to be dropped if R4 kept it as coded.",
+  "fix": "\"Late autumn packs you hard, with Earth heaped high in its own month. Its first need is Wood to break up that weight, then Fire and Water in turn to warm and soften what is left, and you turn fertile again once the clods are loosened.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "dropped",
+  "note": "Dropped. 己 born in 戌 is R4-9, which the owner ruled A (2026-11-29): the cell stays as coded, with 癸 and 丙 as its regular supports in that order (徐乐吾: 癸丙为辅). The auditor asked for it to be dropped in that case."
+ },
+ {
+  "id": "B-033",
+  "severity": "TWEAK",
+  "criterion": "AU-3 (children)",
+  "pages": "B999",
+  "key": "`TEMPLATED tpl_depth · bond.harm.year_hour`",
+  "quote": "\"the children you raise or train\"",
+  "problem": "\"children\" is stated as the reader's fact.",
+  "fix": "\"You notice a tone or a rule from your childhood rubbing at how you treat the young people you raise or train, and smooth it over before it grows.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "dropped",
+  "note": "Dropped. The replacement fails the Domains gate (a five-word run shared with bond.bind.year_hour), and the unit is one of the 35 undated base bond lines X-023 retires.",
+  "tweak_check": {
+   "verified": false,
+   "quoteVerbatim": true,
+   "gate": "TEMPLATED tpl_depth · bond.bind.year_hour and TEMPLATED tpl_depth · bond.harm.year_hour: shared run \"the young people you raise\"\n\n1 problem(s) on your 1 units.",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    28,
+    29
+   ]
+  }
+ },
+ {
+  "id": "B-034",
+  "severity": "TWEAK",
+  "criterion": "Voice (no \"you can\")",
+  "pages": "B999",
+  "key": "`STRUCTURE officer · status.broken.unchecked`",
+  "quote": "\"more is asked of you than you can carry alone\"",
+  "problem": "\"you can\" is banned in reading text.",
+  "fix": "\"The General bears down with nothing to check it, and more is asked of you than one person carries alone. You get through on the allies beside you, and each hard stretch leaves you tougher.\"",
+  "auditors": [
+   "B"
+  ],
+  "surface": "Blueprint",
+  "status": "dropped",
+  "note": "Dropped. The unit is one of the thirteen unreached notes B-007 rewrites or retires, the gate does not know the key, and the replacement keeps \"The General\" as its subject.",
+  "tweak_check": {
+   "verified": false,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "words": [
+    35,
+    35
+   ]
+  }
+ },
+ {
+  "id": "S-012",
+  "severity": "TWEAK",
+  "criterion": "A2 (B1 to B2)",
+  "pages": "S015",
+  "key": "`[POSITION shishen_year_stem · turn_catalyst]`",
+  "quote": "\"When your warmth banks down\"",
+  "problem": "\"Banks down\" is a rare fire idiom that a B1 reader will not know.",
+  "fix": "When your warmth runs low, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them.",
+  "auditors": [
+   "S"
+  ],
+  "surface": "Seat readings",
+  "status": "held",
+  "note": "Held, not in tweaks.json. The station records this line under DOM-FW2 A (owner 2026-11-29, \"shipped as shown\"), so its wording was put before the owner.",
+  "tweak_check": {
+   "verified": false,
+   "quoteVerbatim": true,
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "words": [
+    28,
+    28
+   ]
+  }
+ }
+]

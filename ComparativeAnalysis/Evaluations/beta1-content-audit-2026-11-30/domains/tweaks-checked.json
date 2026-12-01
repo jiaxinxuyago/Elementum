@@ -1,0 +1,700 @@
+[
+ {
+  "id": "D-017",
+  "auditor": "D",
+  "key": "GOD shishen · year_domain.Career",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.GOD shishen · year_domain.Career",
+  "pages": "D018, D057, D158",
+  "criterion": "A2 (broken idiom)",
+  "quote": "\"because your work loosens and pleases people\"",
+  "problem": "Work does not \"loosen\"; the verb reads as a slip.",
+  "old": "You get paid more readily this year for what you enjoy making, because your work loosens and pleases people.",
+  "new": "You get paid more readily this year for what you enjoy making, because your work grows easier and pleases people.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    19,
+    20
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+  ],
+  "ok": true
+ },
+ {
+  "id": "D-019",
+  "auditor": "D",
+  "key": "TG_PATTERN shang_guan_pei_yin · domain_lines.Mind",
+  "file": "Reading/Database/templates/by_axis/json/TG_PATTERN/shang_guan_pei_yin.json",
+  "path": "domain_lines.Mind",
+  "pages": "D007",
+  "criterion": "Voice (no \"you can\")",
+  "quote": "\"when you can show what you learn … something you can say out loud\"",
+  "problem": "\"You can\" twice in one sentence.",
+  "old": "You also learn best when you can show what you learn, turning every course you finish into something you can say out loud.",
+  "new": "You also learn best when you show what you learn, turning every course you finish into something you say out loud.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    23,
+    21
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+  ],
+  "ok": true
+ },
+ {
+  "id": "D-020",
+  "auditor": "D",
+  "key": "GOD shangguan · year_domain.Mind",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.GOD shangguan · year_domain.Mind",
+  "pages": "D007, D091, D205",
+  "criterion": "Voice (no \"you can\"), A2",
+  "quote": "\"Your thinking sharpens … finding flaws in what others accept faster than you can keep quiet about them.\"",
+  "problem": "\"You can\" is banned, and \"finding flaws\" hangs off \"your thinking\" where it should hang off \"you\".",
+  "old": "Your thinking sharpens against the ideas you are handed this year, finding flaws in what others accept faster than you can keep quiet about them.",
+  "new": "You sharpen your thinking against the ideas you are handed this year, finding flaws in what others accept faster than you manage to keep quiet about them.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    25,
+    27
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-10-21: owner 2026-10-21, section audit R2 A: TWEAKs land, gated",
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+  ],
+  "ok": true
+ },
+ {
+  "id": "D-021",
+  "auditor": "D",
+  "key": "POSITION zhengguan_month_branch · domain_climb.Social.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_month_branch.json",
+  "path": "domain_climb.Social.lived_past",
+  "pages": "D999",
+  "criterion": "A2 (grammar)",
+  "quote": "\"bound to you by a duty for years\"",
+  "problem": "A stray article; the `.lived` twin has \"by duty\".",
+  "old": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away.",
+  "new": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    49,
+    48
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)",
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+  ],
+  "ok": true
+ },
+ {
+  "id": "D-022",
+  "auditor": "D",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Family.ahead",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "pages": "D999",
+  "criterion": "A2 (grammar)",
+  "quote": "\"take care of you, after years of being the one who gives it\"",
+  "problem": "\"It\" points at the verb phrase \"take care of\".",
+  "old": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year.",
+  "new": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    43,
+    44
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)",
+   "2026-11-29: owner DOM-P2 A (2026-11-29): open on the chapter and say what the reader does with it; P0 #2, pillar 3",
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+  ],
+  "ok": true
+ },
+ {
+  "id": "B-030",
+  "auditor": "B",
+  "key": "TEMPLATED tpl_depth · rescue.wealth",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · rescue.wealth",
+  "pages": "B143",
+  "criterion": "A1 (label against line; a lost slot)",
+  "quote": "\"and that money reaches you in this decade.\" (label: Steward decade 2045 to 2054 · Horizon decade 2055 to 2064)",
+  "problem": "The unit has \"this decade\" typed in where its three sister units carry {when}, so every chart gets \"this decade\" whatever the label says.",
+  "old": "Money protects it, a steady income or a shared venture, and that money reaches you in this decade.",
+  "new": "Money protects it, a steady income or a shared venture, and that money reaches you in {when}.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": false,
+   "words": [
+    18,
+    17
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-10-21: owner 2026-10-21, section audit R2 A: TWEAKs land, gated",
+   "2026-11-29: re-audit TWEAK CR-043 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): The rescue line agrees with its decade."
+  ],
+  "ok": false
+ },
+ {
+  "id": "B-031",
+  "auditor": "B",
+  "key": "STRUCTURE shangguan_ge · reading",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE shangguan_ge · reading",
+  "pages": "B011, B025, B047",
+  "criterion": "Voice (no \"you can\")",
+  "quote": "\"judged on what you can do\"",
+  "problem": "\"you can\" is banned in reading text.",
+  "old": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you can do, on a stage or under your own name. When nobody stands over you, you do your finest work.",
+  "new": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you do, on a stage or under your own name. When nobody stands over you, you do your finest work.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    44,
+    43
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+  ],
+  "ok": true
+ },
+ {
+  "id": "B-032",
+  "auditor": "B",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.frame.year_month.lived",
+  "pages": "B016, B073, B157",
+  "criterion": "A2 (tense; R13)",
+  "quote": "\"In your Rising Chapter, you have started your working life at a run\"",
+  "problem": "Every reader who sees this line began work in the past, and all three sampled readers have left the chapter; the simple past is right for both.",
+  "old": "In your Rising Chapter, you have started your working life at a run, through openings your parents or siblings made for you.",
+  "new": "In your Rising Chapter, you started your working life at a run, through openings your parents or siblings made for you.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    22,
+    21
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)",
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+  ],
+  "ok": true
+ },
+ {
+  "id": "B-033",
+  "auditor": "B",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_hour",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.harm.year_hour",
+  "pages": "B999",
+  "criterion": "AU-3 (children)",
+  "quote": "\"the children you raise or train\"",
+  "problem": "\"children\" is stated as the reader's fact.",
+  "old": "You notice a tone or a rule from your childhood rubbing at how you treat the children you raise or train, and smooth it over before it grows.",
+  "new": "You notice a tone or a rule from your childhood rubbing at how you treat the young people you raise or train, and smooth it over before it grows.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    28,
+    29
+   ],
+   "gate": "TEMPLATED tpl_depth · bond.bind.year_hour and TEMPLATED tpl_depth · bond.harm.year_hour: shared run \"the young people you raise\"\n\n1 problem(s) on your 1 units.",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+  ],
+  "ok": false
+ },
+ {
+  "id": "B-034",
+  "auditor": "B",
+  "key": "STRUCTURE officer · status.broken.unchecked",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE officer · status.broken.unchecked",
+  "pages": "B999",
+  "criterion": "Voice (no \"you can\")",
+  "quote": "\"more is asked of you than you can carry alone\"",
+  "problem": "\"you can\" is banned in reading text.",
+  "old": "The General bears down with nothing to check it, and more is asked of you than you can carry alone. You get through on the allies beside you, and each hard stretch leaves you tougher.",
+  "new": "The General bears down with nothing to check it, and more is asked of you than one person carries alone. You get through on the allies beside you, and each hard stretch leaves you tougher.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    35,
+    35
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [],
+  "ok": true
+ },
+ {
+  "id": "B-035",
+  "auditor": "B",
+  "key": "STRUCTURE wealth · status.strained.none",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE wealth · status.strained.none",
+  "pages": "B999",
+  "criterion": "Voice (no \"you can\")",
+  "quote": "\"arrive faster than you can hold them\"",
+  "problem": "\"you can\" is banned in reading text.",
+  "old": "Money and the duties that come with it arrive faster than you can hold them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward.",
+  "new": "Money and the duties that come with it arrive faster than you take hold of them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    34,
+    35
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [],
+  "ok": true
+ },
+ {
+  "id": "B-036",
+  "auditor": "B",
+  "key": "STRUCTURE wealth · status.broken.peers",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE wealth · status.broken.peers",
+  "pages": "B999",
+  "criterion": "AU-3 (a count of partners)",
+  "quote": "\"leaves through friends, partners and shared plans\"",
+  "problem": "The plural reads as partners counted; the sense is business.",
+  "old": "Equals reach your money with nothing to stop them, and what you earn leaves through friends, partners and shared plans. You come through because you earn it back faster than it goes.",
+  "new": "Equals reach your money with nothing to stop them, and what you earn leaves through friends, business partners and shared plans. You come through because you earn it back faster than it goes.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    32,
+    33
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [],
+  "ok": true
+ },
+ {
+  "id": "S-006",
+  "auditor": "S",
+  "key": "POSITION bijian_month_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_month_stem.json",
+  "path": "turn_catalyst",
+  "pages": "S003",
+  "criterion": "A2",
+  "quote": "\"Take one task wholly yours this season\"",
+  "problem": "Broken idiom: a task is made yours, not taken yours.",
+  "old": "When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot.",
+  "new": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    28,
+    28
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-29: owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+  ],
+  "ok": true
+ },
+ {
+  "id": "S-012",
+  "auditor": "S",
+  "key": "POSITION shishen_year_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_year_stem.json",
+  "path": "turn_catalyst",
+  "pages": "S015",
+  "criterion": "A2 (B1 to B2)",
+  "quote": "\"When your warmth banks down\"",
+  "problem": "\"Banks down\" is a rare fire idiom that a B1 reader will not know.",
+  "old": "When your warmth banks down, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them.",
+  "new": "When your warmth runs low, you keep your charm but decline invitations. Accept three this month, because openings reach you only when you go out to meet them.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    28,
+    28
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-29: owner DOM-FW2 A (2026-11-29): the luck lines under DM-FW2 A, shipped as shown",
+   "2026-11-29: owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+  ],
+  "ok": true
+ },
+ {
+  "id": "S-016",
+  "auditor": "S",
+  "key": "POSITION shangguan_month_stem · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_month_stem.json",
+  "path": "reading",
+  "pages": "S024",
+  "criterion": "A2",
+  "quote": "\"your patience with rules that exist only for show runs out quickly\"",
+  "problem": "The subject is nine words from its verb, so the sentence needs two reads.",
+  "old": "At work and in class your patience with rules that exist only for show runs out quickly. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
+  "new": "At work and in class you run out of patience quickly with rules that exist only for show. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    70,
+    71
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-10-17: owner 2026-10-17 (DOM-1 rulings Q1-Q15 A, T0-T10 A, P1 A)",
+   "2026-10-21: owner 2026-10-17 B4 A (land round 2, re-audit By position); R2 A 2026-10-21",
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+  ],
+  "ok": true
+ },
+ {
+  "id": "S-019",
+  "auditor": "S",
+  "key": "POSITION shangguan_day_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "path": "health_line",
+  "pages": "S026",
+  "criterion": "A2",
+  "quote": "\"You sleep like you won after a warm evening\"",
+  "problem": "Broken idiom, and nobody wins a warm evening.",
+  "old": "How well you sleep depends on the last conversation of your day. You sleep like you won after a warm evening and badly after one that ends in debate.",
+  "new": "How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    29,
+    27
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-29: owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged",
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+  ],
+  "ok": true
+ },
+ {
+  "id": "S-036",
+  "auditor": "S",
+  "key": "POSITION zhengguan_month_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_month_stem.json",
+  "path": "turn_catalyst",
+  "pages": "S052",
+  "criterion": "A2 (word clash)",
+  "quote": "\"leave it unread by not applying. Apply for a higher post\"",
+  "problem": "\"By not applying. Apply\" clashes, and \"unread by not applying\" is not an idiom.",
+  "old": "You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think.",
+  "new": "You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    28,
+    26
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-29: owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged"
+  ],
+  "ok": true
+ },
+ {
+  "id": "S-042",
+  "auditor": "S",
+  "key": "POSITION zhengyin_year_branch · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_year_branch.json",
+  "path": "teaser",
+  "pages": "S065",
+  "criterion": "A2 (B1 to B2)",
+  "quote": "\"a warmth at home that took\"",
+  "problem": "\"That took\" in the gardener's sense is opaque at B1 and reads as an unfinished sentence.",
+  "old": "You carry real nurture from your first years, a warmth at home that took. You trust people by default, and you settle quickly wherever someone is kind to you.",
+  "new": "You carry real nurture from your first years, a warmth at home that lasted. You trust people by default, and you settle quickly wherever someone is kind to you.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    29,
+    29
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-29: owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged",
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+  ],
+  "ok": true
+ },
+ {
+  "id": "S-043",
+  "auditor": "S",
+  "key": "POSITION zhengyin_month_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_month_branch.json",
+  "path": "relations",
+  "pages": "S067",
+  "criterion": "A2",
+  "quote": "\"Your family follows the calm your studies give you more than the studies themselves.\"",
+  "problem": "\"Follows\" has no clear sense here; the line means the family notices the calm.",
+  "old": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. You carry something from each of them into every new role.",
+  "new": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family notices the calm your studies give you more than the studies themselves. You carry something from each of them into every new role.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    51,
+    51
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-seat-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-29: owner H1 A, H2 A (2026-11-29) and the Domains sample DOM-H1–H5: whole sentences in which the reader acts, one picture kept, meaning unchanged",
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family)"
+  ],
+  "ok": true
+ },
+ {
+  "id": "X-027",
+  "auditor": "cross",
+  "key": "GOD qisha · decade_lines.Growth.helping.ahead",
+  "file": "Reading/Database/templates/by_axis/json/GOD/qisha.json",
+  "path": "decade_lines.Growth.helping.ahead",
+  "pages": "D060, D066, D198, D231",
+  "criterion": "voice (tense), D3",
+  "quote": "\"You will come out stronger\"",
+  "problem": "A forecast in \"will\", where the other decade lines stay in the present.",
+  "old": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back.",
+  "new": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    29,
+    28
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+  ],
+  "ok": true
+ },
+ {
+  "id": "X-028",
+  "auditor": "cross",
+  "key": "GOD qisha · decade_lines.Health.helping.ahead",
+  "file": "Reading/Database/templates/by_axis/json/GOD/qisha.json",
+  "path": "decade_lines.Health.helping.ahead",
+  "pages": "D137, D191",
+  "criterion": "voice (tense), D3",
+  "quote": "\"You will be fitter and sharper\"",
+  "problem": "A forecast in \"will\".",
+  "old": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+  "new": "You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    28,
+    27
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)",
+   "2026-11-29: re-audit TWEAK DC-030 (PM_04 D2; owner 2026-11-29 \"Do the ten remaining items now\"): \"For once\" leans on the reader's past. On D136 the General recognition says"
+  ],
+  "ok": true
+ },
+ {
+  "id": "X-029",
+  "auditor": "cross",
+  "key": "GOD shishen · decade_lines.Health.helping.ahead",
+  "file": "Reading/Database/templates/by_axis/json/GOD/shishen.json",
+  "path": "decade_lines.Health.helping.ahead",
+  "pages": "D055, D088",
+  "criterion": "voice (tense), D3",
+  "quote": "\"You will enjoy your health\"",
+  "problem": "A forecast in \"will\".",
+  "old": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt.",
+  "new": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    33,
+    32
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-10-21: owner 2026-10-21, section audit R2 A: TWEAKs land, gated",
+   "2026-11-14: owner 2026-11-14: R1–R17, G1, MN all A (Domains + Blueprint section audit)"
+  ],
+  "ok": true
+ },
+ {
+  "id": "X-030",
+  "auditor": "cross",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived",
+  "pages": "B067",
+  "criterion": "A2 (tense)",
+  "quote": "\"and caught it sooner each time it returns\"",
+  "problem": "A present-tense verb closes a lived line.",
+  "old": "You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returns.",
+  "new": "You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returned.",
+  "checks": {
+   "keyInStation": true,
+   "quoteVerbatim": true,
+   "changed": true,
+   "slotsKept": true,
+   "words": [
+    27,
+    27
+   ],
+   "gate": "PASS",
+   "gateTool": "qa-domains-gate.mjs",
+   "gateOnOld": "PASS"
+  },
+  "provenance": [
+   "2026-11-29: owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+  ],
+  "ok": true
+ }
+]

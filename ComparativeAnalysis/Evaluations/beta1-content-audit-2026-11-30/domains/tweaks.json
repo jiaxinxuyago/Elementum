@@ -1,0 +1,162 @@
+[
+ {
+  "id": "D-017",
+  "key": "GOD shishen · year_domain.Career",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.GOD shishen · year_domain.Career",
+  "old": "You get paid more readily this year for what you enjoy making, because your work loosens and pleases people.",
+  "new": "You get paid more readily this year for what you enjoy making, because your work grows easier and pleases people."
+ },
+ {
+  "id": "D-019",
+  "key": "TG_PATTERN shang_guan_pei_yin · domain_lines.Mind",
+  "file": "Reading/Database/templates/by_axis/json/TG_PATTERN/shang_guan_pei_yin.json",
+  "path": "domain_lines.Mind",
+  "old": "You also learn best when you can show what you learn, turning every course you finish into something you can say out loud.",
+  "new": "You also learn best when you show what you learn, turning every course you finish into something you say out loud."
+ },
+ {
+  "id": "D-020",
+  "key": "GOD shangguan · year_domain.Mind",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.GOD shangguan · year_domain.Mind",
+  "old": "Your thinking sharpens against the ideas you are handed this year, finding flaws in what others accept faster than you can keep quiet about them.",
+  "new": "You sharpen your thinking against the ideas you are handed this year, finding flaws in what others accept faster than you manage to keep quiet about them."
+ },
+ {
+  "id": "D-021",
+  "key": "POSITION zhengguan_month_branch · domain_climb.Social.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_month_branch.json",
+  "path": "domain_climb.Social.lived_past",
+  "old": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away.",
+  "new": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away."
+ },
+ {
+  "id": "D-022",
+  "key": "POSITION zhengyin_hour_branch · domain_climb.Family.ahead",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_hour_branch.json",
+  "path": "domain_climb.Family.ahead",
+  "old": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives it. You become the calm centre of a close family, taking their help a little more easily each year.",
+  "new": "Through your Late Chapter you learn to let the people after you take care of you, after years of being the one who gives the care. You become the calm centre of a close family, taking their help a little more easily each year."
+ },
+ {
+  "id": "B-030",
+  "key": "TEMPLATED tpl_depth · rescue.wealth",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · rescue.wealth",
+  "old": "Money protects it, a steady income or a shared venture, and that money reaches you in this decade.",
+  "new": "Money protects it, a steady income or a shared venture, and that money reaches you in {when}."
+ },
+ {
+  "id": "B-031",
+  "key": "STRUCTURE shangguan_ge · reading",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE shangguan_ge · reading",
+  "old": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you can do, on a stage or under your own name. When nobody stands over you, you do your finest work.",
+  "new": "Your chart turns on a sharp voice and a talent that refuses to sit quietly. You shine where you are judged on what you do, on a stage or under your own name. When nobody stands over you, you do your finest work."
+ },
+ {
+  "id": "B-032",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.frame.year_month.lived",
+  "old": "In your Rising Chapter, you have started your working life at a run, through openings your parents or siblings made for you.",
+  "new": "In your Rising Chapter, you started your working life at a run, through openings your parents or siblings made for you."
+ },
+ {
+  "id": "B-035",
+  "key": "STRUCTURE wealth · status.strained.none",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE wealth · status.strained.none",
+  "old": "Money and the duties that come with it arrive faster than you can hold them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward.",
+  "new": "Money and the duties that come with it arrive faster than you take hold of them. You work hard for gains that slip away, and you tire of the upkeep before you enjoy the reward."
+ },
+ {
+  "id": "B-036",
+  "key": "STRUCTURE wealth · status.broken.peers",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.STRUCTURE wealth · status.broken.peers",
+  "old": "Equals reach your money with nothing to stop them, and what you earn leaves through friends, partners and shared plans. You come through because you earn it back faster than it goes.",
+  "new": "Equals reach your money with nothing to stop them, and what you earn leaves through friends, business partners and shared plans. You come through because you earn it back faster than it goes."
+ },
+ {
+  "id": "S-006",
+  "key": "POSITION bijian_month_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/bijian_month_stem.json",
+  "path": "turn_catalyst",
+  "old": "When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot.",
+  "new": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot."
+ },
+ {
+  "id": "S-016",
+  "key": "POSITION shangguan_month_stem · reading",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_month_stem.json",
+  "path": "reading",
+  "old": "At work and in class your patience with rules that exist only for show runs out quickly. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter.",
+  "new": "At work and in class you run out of patience quickly with rules that exist only for show. Because you need your work to be judged fairly, you shine under bosses who reward results and stall under bosses who want obedience. Your friends are the people who enjoy your sharpest remarks, and you have lost a few who did not. You lose interest fast in any job that wants you quieter."
+ },
+ {
+  "id": "S-019",
+  "key": "POSITION shangguan_day_branch · health_line",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shangguan_day_branch.json",
+  "path": "health_line",
+  "old": "How well you sleep depends on the last conversation of your day. You sleep like you won after a warm evening and badly after one that ends in debate.",
+  "new": "How well you sleep depends on the last conversation of your day. You sleep soundly after a warm evening and badly after one that ends in debate."
+ },
+ {
+  "id": "S-036",
+  "key": "POSITION zhengguan_month_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_month_stem.json",
+  "path": "turn_catalyst",
+  "old": "You keep a correct record and leave it unread by not applying. Apply for a higher post this quarter, because your name carries more weight than you think.",
+  "new": "You keep a correct record and never put it forward. Apply for a higher post this quarter, because your name carries more weight than you think."
+ },
+ {
+  "id": "S-042",
+  "key": "POSITION zhengyin_year_branch · teaser",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_year_branch.json",
+  "path": "teaser",
+  "old": "You carry real nurture from your first years, a warmth at home that took. You trust people by default, and you settle quickly wherever someone is kind to you.",
+  "new": "You carry real nurture from your first years, a warmth at home that lasted. You trust people by default, and you settle quickly wherever someone is kind to you."
+ },
+ {
+  "id": "S-043",
+  "key": "POSITION zhengyin_month_branch · relations",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_month_branch.json",
+  "path": "relations",
+  "old": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family follows the calm your studies give you more than the studies themselves. You carry something from each of them into every new role.",
+  "new": "Your teachers and your students take turns in your working life, first the mentors who deepen you, then the learners who sharpen you with their questions. Your family notices the calm your studies give you more than the studies themselves. You carry something from each of them into every new role."
+ },
+ {
+  "id": "X-027",
+  "key": "GOD qisha · decade_lines.Growth.helping.ahead",
+  "file": "Reading/Database/templates/by_axis/json/GOD/qisha.json",
+  "path": "decade_lines.Growth.helping.ahead",
+  "old": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back.",
+  "new": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You come out stronger in the places that used to hold you back."
+ },
+ {
+  "id": "X-028",
+  "key": "GOD qisha · decade_lines.Health.helping.ahead",
+  "file": "Reading/Database/templates/by_axis/json/GOD/qisha.json",
+  "path": "decade_lines.Health.helping.ahead",
+  "old": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping.",
+  "new": "You carry more pressure, and it suits your body. You are fitter and sharper in demanding years than in easy ones, as long as you keep sleeping."
+ },
+ {
+  "id": "X-029",
+  "key": "GOD shishen · decade_lines.Health.helping.ahead",
+  "file": "Reading/Database/templates/by_axis/json/GOD/shishen.json",
+  "path": "decade_lines.Health.helping.ahead",
+  "old": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt.",
+  "new": "You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You enjoy your health the way you enjoy a good meal, slowly and without guilt."
+ },
+ {
+  "id": "X-030",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "path": "units.TEMPLATED tpl_depth · bond.selfpunish.month_day.lived",
+  "old": "You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returns.",
+  "new": "You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returned."
+ }
+]
