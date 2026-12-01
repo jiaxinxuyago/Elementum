@@ -221,7 +221,7 @@ function StarCard({ s, kind, seeker, art = false }) {
 export function StarsPage({ S, tier, onUpgrade, Use }) {
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const yearStars = S.yearStars.filter((s) => adv ? shown(s.reading) : true);
-  const years = [...new Set(yearStars.map((s) => s.year))];
+  const years = [...new Set(yearStars.flatMap((s) => s.years))].sort();
   // one painting per guest family, on the first card of that family down the page
   const lead = new Set(); const fam = new Set();
   [...S.help, ...S.test, ...S.arriving].forEach((x) => { const f = STAR_FAMILY[x.id]; if (f && !fam.has(f)) { fam.add(f); lead.add(x); } });
@@ -237,9 +237,10 @@ export function StarsPage({ S, tier, onUpgrade, Use }) {
       ))}
       {years.length > 0 && (adv ? (
         <div className="cardstock dp-seats">
-          {years.map((y) => (
-            <div key={y} className="dp-seat"><span className="dp-seatname">{y}</span>
-              {yearStars.filter((s) => s.year === y).map((s) => <div key={s.id}><span className="dp-seatmeta">{s.en} · {s.zh}</span><U u={s.reading} /></div>)}</div>
+          {/* one row per guest, every year it visits in the label (owner ST-6 A, 2026-12-01) */}
+          {yearStars.map((s) => (
+            <div key={s.id} className="dp-seat"><span className="dp-seatname">{s.when}</span>
+              <div><span className="dp-seatmeta">{s.en} · {s.zh}</span><U u={s.reading} /></div></div>
           ))}
         </div>
       ) : <div className="cardstock dp-seats"><Lock tier="Advisor" what={`The guests your years bring, from ${years[0]} to ${years[years.length - 1]}, open with Advisor.`} onUpgrade={onUpgrade} /></div>)}

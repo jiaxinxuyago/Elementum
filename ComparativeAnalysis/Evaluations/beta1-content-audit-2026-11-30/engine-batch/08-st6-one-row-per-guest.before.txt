@@ -1,0 +1,86 @@
+
+a guest in two of the five years, the Empty Seat in two decades running · 丁巳 乙巳 丙寅 癸巳 · age 49
+  Guests on their way, by decade (one card each; the hub tile shows the first two as chips):
+    [chip] the Empty Seat · 2026–2035
+      With your Horizon decade, 2026 to 2035
+      <STAR kongwang · arriving.decade.now> This decade an empty seat trails your efforts, and much of what you reach for comes slowly or small. You get tired waiting on it, and you stand firmest on work already finished.
+    [chip] the Moon Mender · 2026–2035
+      With your Horizon decade, 2026 to 2035
+      <STAR yuede · arriving.decade.now> This decade turns your setbacks into material, and kindness you gave out years ago comes back to you. You carry more of other people's mending than is fair in these years.
+    [chip] the Red Matchmaker · 2026–2035
+      With your Horizon decade, 2026 to 2035
+      <STAR hongluan · arriving.decade.now> This decade warms your heart and draws people toward you with a pull you feel plainly. What you feel mostly stays unspoken, and you hold more love inside than you show.
+    [chip] the Temple Poet · 2026–2035
+      With your Horizon decade, 2026 to 2035
+      <STAR huagai · arriving.decade.now> This decade you turn inward, toward art, belief or one long question that few around you follow. You carry the solitude more easily than you feared, and the depth you reach stays yours.
+    [chip] the Empty Seat · 2036–2045
+      With your Steward decade, 2036 to 2045
+      <STAR kongwang · arriving.decade.coming> In your next decade you reach for things that arrive late or thinner than you hoped. Hard stretches in those years land softer too, and you do best on what you already hold.
+    [chip] the Noble Helper · 2036–2045
+      With your Steward decade, 2036 to 2045
+      <STAR tianyi · arriving.decade.coming> Your next decade brings people of standing within reach, and a word from one of them carries further than your own record. You do best in it when you add your own work to every door they open.
+    [chip] the Heavenly Guardian · 2036–2045
+      With your Steward decade, 2036 to 2045
+      <STAR tiande · arriving.decade.coming> Your next decade carries a kind of quiet cover, and setbacks that reach you pass with less weight than they could. You come through its hard months with less damage than you braced for.
+    [chip] the Post Rider · 2036–2045
+      With your Steward decade, 2036 to 2045
+      <STAR yima · arriving.decade.coming> In your next decade you carry a restless, moving energy, and fresh towns and lines of work pull you onward. You settle less than you planned, but you come away richer in places and people.
+  By year:
+    2026 · the Banner Captain
+      <STAR jiangxing · arriving.year> That year you find yourself at the front of a group that wants someone to set the direction. People follow your call readily, and you feel responsible for every one of them.
+    2026 · the Blossom Charmer
+      <STAR taohua · arriving.year> That year people warm to you quickly and want your company. You draw some notice you did not want, and by the end you are clearer about whose attention matters to you.
+    2026 · the Ram Warrior
+      <STAR yangren · arriving.year> That year you turn hard and quick whenever something of yours is threatened. You stand firm sooner than usual, and the people near you feel the push of it.
+    2027 · the Golden Courtier
+      <STAR jinyu · arriving.year> That year you bring grace to how you dress, speak and greet people. Your manner gets you further than effort does, and you notice how little you have to push.
+    2028 · the Bright Scholar
+      <STAR wenchang · arriving.year> That year you handle exams, applications and anything written with ease. You do your clearest thinking with a pen in your hand.
+    2028 · the Post Rider
+      <STAR yima · arriving.year> That year you want to move, whether to a new address or a new line of work. You put off the roots you planned to put down, and you end that stretch knowing more places that suit you.
+    2028 · the Lone Watcher
+      <STAR guchen · arriving.year> That year you turn inward and watch the people around you more than you join them. People close to you take the silence as a step away, and what you want is time alone that leaves the closeness intact.
+    2029 · the Noble Helper
+      <STAR tianyi · arriving.year> That year someone senior takes your side right when you need it. You gain the most when you remember their name and return the favour later.
+    2029 · the Banner Captain
+      <STAR jiangxing · arriving.year> That year you find yourself at the front of a group that wants someone to set the direction. People follow your call readily, and you feel responsible for every one of them.
+    2030 · the Empty Seat
+      <STAR kongwang · arriving.year> That year you chase things that arrive later or lighter than you planned. The hard parts of the year thin out the same way, and you hold best to what is already done.
+    2030 · the Moon Mender
+      <STAR yuede · arriving.year> That year you turn a bad patch into something useful, and you put it to work. You find the kindness you showed others coming back around.
+    2030 · the Red Matchmaker
+      <STAR hongluan · arriving.year> That year you feel drawn to people more strongly than usual, and they feel drawn back to you. You find love easier to feel than to put into words, and you are careful about who comes close.
+    2030 · the Temple Poet
+      <STAR huagai · arriving.year> That year you are drawn toward art, belief or a long piece of thinking, and the crowd matters less than the work. Fewer people follow what you make, and you come out of it with something only you could have made.
+
+control: the golden chart · 乙亥 庚辰 庚寅 乙酉 · age 31
+  Guests on their way, by decade (one card each; the hub tile shows the first two as chips):
+    [chip] the Noble Helper · 2023–2032
+      With your Magistrate decade, 2023 to 2032
+      <STAR tianyi · arriving.decade.now> In this decade older hands notice you early, and their backing arrives before your results do. What you build on top of that backing is the part that stays yours.
+    [chip] the Blossom Charmer · 2033–2042
+      With your General decade, 2033 to 2042
+      <STAR taohua · arriving.decade.coming> In your next decade you draw people in, and more of them like you and seek you out than before. You get noticed faster than you sort through it, and you choose carefully who gets close.
+  By year:
+    2026 · the Empty Seat
+      <STAR kongwang · arriving.year> That year you chase things that arrive later or lighter than you planned. The hard parts of the year thin out the same way, and you hold best to what is already done.
+    2026 · the Banner Captain
+      <STAR jiangxing · arriving.year> That year you find yourself at the front of a group that wants someone to set the direction. People follow your call readily, and you feel responsible for every one of them.
+    2027 · the Empty Seat
+      <STAR kongwang · arriving.year> That year you chase things that arrive later or lighter than you planned. The hard parts of the year thin out the same way, and you hold best to what is already done.
+    2027 · the Noble Helper
+      <STAR tianyi · arriving.year> That year someone senior takes your side right when you need it. You gain the most when you remember their name and return the favour later.
+    2027 · the Temple Poet
+      <STAR huagai · arriving.year> That year you are drawn toward art, belief or a long piece of thinking, and the crowd matters less than the work. Fewer people follow what you make, and you come out of it with something only you could have made.
+    2028 · the Rice Planter
+      <STAR lu · arriving.year> That year you get paid for what you already know how to do, and the work carries the weight. You feel steadier for having earned it yourself.
+    2028 · the Post Rider
+      <STAR yima · arriving.year> That year you want to move, whether to a new address or a new line of work. You put off the roots you planned to put down, and you end that stretch knowing more places that suit you.
+    2030 · the Golden Courtier
+      <STAR jinyu · arriving.year> That year you bring grace to how you dress, speak and greet people. Your manner gets you further than effort does, and you notice how little you have to push.
+    2030 · the Joyful Herald
+      <STAR tianxi · arriving.year> That year good news reaches you quickly, and you set the tone at every party and get-together. The ordinary weeks between feel flatter than they really are, and you catch yourself counting down to the next one.
+    2030 · the Temple Poet
+      <STAR huagai · arriving.year> That year you are drawn toward art, belief or a long piece of thinking, and the crowd matters less than the work. Fewer people follow what you make, and you come out of it with something only you could have made.
+    2030 · the Quiet Hermit
+      <STAR guasu · arriving.year> That year you keep more to yourself than usual, and the calm suits you. Some invitations go unanswered and the evenings stay still, and you finish the year knowing which friends you want near.

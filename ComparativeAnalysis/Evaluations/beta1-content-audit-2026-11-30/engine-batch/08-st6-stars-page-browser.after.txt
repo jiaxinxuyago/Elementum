@@ -1,0 +1,24 @@
+birth {"year":1977,"month":5,"day":9,"hour":10,"gender":"female"} · screen stars
+decade cards: [
+ "the Empty Seat | With your Horizon and Steward decades, 2026 to 2045",
+ "the Moon Mender | With your Horizon decade, 2026 to 2035",
+ "the Red Matchmaker | With your Horizon decade, 2026 to 2035",
+ "the Temple Poet | With your Horizon decade, 2026 to 2035",
+ "the Noble Helper | With your Steward decade, 2036 to 2045",
+ "the Heavenly Guardian | With your Steward decade, 2036 to 2045",
+ "the Post Rider | With your Steward decade, 2036 to 2045"
+]
+by-year rows: [
+ "2026 and 2029 | the Banner Captain · 将星",
+ "2026 | the Blossom Charmer · 桃花",
+ "2026 | the Ram Warrior · 羊刃",
+ "2027 | the Golden Courtier · 金舆",
+ "2028 | the Bright Scholar · 文昌",
+ "2028 | the Post Rider · 驿马",
+ "2028 | the Lone Watcher · 孤辰",
+ "2029 | the Noble Helper · 天乙贵人",
+ "2030 | the Empty Seat · 空亡",
+ "2030 | the Moon Mender · 月德贵人",
+ "2030 | the Red Matchmaker · 红鸾",
+ "2030 | the Temple Poet · 华盖"
+]

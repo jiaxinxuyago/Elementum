@@ -472,7 +472,7 @@ async function starsSurface() {
       for (const r of s.readings) { add(`READING · ${s.en}`, r.label || s.where, r); if (r.emptyNote) add(`EMPTY SEAT NOTE · under ${s.en}`, '', r.emptyNote); }
     }
     for (const s of S.arriving) { add(`GUESTS ON THEIR WAY · decade · ${s.en} (a star · ${s.zh})`, `${s.where} · chip line`, s.line); add(`READING · ${s.en}`, s.where, s.reading); }
-    for (const s of S.yearStars) add(`GUESTS ON THEIR WAY · year ${s.year} · ${s.en} · ${s.zh}`, '', s.reading);
+    for (const s of S.yearStars) add(`GUESTS ON THEIR WAY · year ${s.when ?? s.year} · ${s.en} · ${s.zh}`, '', s.reading);
     return sec;
   };
   let sd = 20261130; const rnd = () => ((sd = (sd * 1103515245 + 12345) % 2147483648) / 2147483648);

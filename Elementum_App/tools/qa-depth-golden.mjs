@@ -13,6 +13,7 @@ import { buildJourneyModel, buildMergedModel } from '../src/components/journey/j
 import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
+import { resolveStars } from '../src/components/reading/depthResolve.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf } from '../src/engine/depth/index.js';
 
 const CHARTS = {
@@ -123,6 +124,13 @@ const reader = (birth, hu = false) => {
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.jsx'))) { const t = fs.readFileSync(new URL(f, dir), 'utf8');
     for (let i = t.indexOf('The body.'); i >= 0; i = t.indexOf('The body.', i + 1)) { cards++; if (/healthLine && !p\.domainReadings\?\.Health/.test(t.slice(Math.max(0, i - 400), i))) guarded++; } }
   eq('DOM-4', 'seat cards with the health line guarded', `${guarded} of ${cards}`, '1 of 1');
+}
+{ // ST-6 A: by year, one row per guest with every year in its label; one card and one chip for a guest in this decade and the next
+  const g = reader({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }); const S = resolveStars(g.chart, g.opts);
+  eq('ST-6 golden', 'by year', S.yearStars.map((x) => x.label).join(' | '), '2026 and 2027 · the Empty Seat | 2026 · the Banner Captain | 2027 · the Noble Helper | 2027 and 2030 · the Temple Poet | 2028 · the Rice Planter | 2028 · the Post Rider | 2030 · the Golden Courtier | 2030 · the Joyful Herald | 2030 · the Quiet Hermit');
+  const h = reader({ year: 1977, month: 5, day: 9, hour: 10, gender: 'female' }); const T = resolveStars(h.chart, h.opts);
+  eq('ST-6 1977-05-09', 'decade cards', T.arriving.map((x) => `${x.id}:${x.decade.startYear}-${x.decade.endYear}`).join(' '), 'kongwang:2026-2045 yuede:2026-2035 hongluan:2026-2035 huagai:2026-2035 tianyi:2036-2045 tiande:2036-2045 yima:2036-2045');
+  eq('ST-6 1977-05-09', 'Empty Seat card', `${T.arriving[0].where} · ${T.arriving[0].reading.key}`, 'With your Horizon and Steward decades, 2026 to 2045 · STAR kongwang · arriving.decade.now');
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

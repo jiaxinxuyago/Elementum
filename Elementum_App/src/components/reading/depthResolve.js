@@ -143,15 +143,29 @@ export function resolveStars(chart, opts = {}) {
         reading: unit(`STAR ${s.id} · arriving.decade.${t}`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits with this decade. ${STAR_GLOSS[s.id]}`) });
     }
   }
-  const yearStars = [];
+  // one card, and one chip, for a guest that visits this decade and the next (owner ST-6 A, 2026-12-01; in practice the
+  // Empty Seat): the current decade's card stays and its label and chip run to the end of the next decade
+  for (let i = arriving.length - 1; i > 0; i--) {
+    const first = arriving.findIndex((x) => x.id === arriving[i].id); if (first === i) continue;
+    const a = arriving[first]; const b = arriving[i];
+    a.decades = [...(a.decades || [a.decade]), b.decade];
+    a.where = `With your ${a.decades.map((d) => d.persona).filter((x, k, all) => all.indexOf(x) === k).join(' and ')} ${pl(a.decades.length, 'decade', 'decades')}, ${a.decade.startYear} to ${b.decade.endYear}`;
+    a.decade = { ...a.decade, endYear: b.decade.endYear };
+    arriving.splice(i, 1);
+  }
+  const yearRows = [];
   if (nowYear != null) for (let y = nowYear; y <= nowYear + 4; y++) {
     const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥';
     const p = { stem: HS[(((y - 4) % 10) + 10) % 10], branch: EB[(((y - 4) % 12) + 12) % 12] };
     for (const s of arrivingStars(chart, p, { hourUnknown: c.hourUnknown }).filter((x) => !x.natal)) {
       const m = starMeta(s.id, s);
-      yearStars.push({ id: s.id, year: y, ...m, reading: unit(`STAR ${s.id} · arriving.year`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits ${y === nowYear ? 'this year' : 'that year'}. ${STAR_GLOSS[s.id]}`) });
+      yearRows.push({ id: s.id, year: y, ...m, reading: unit(`STAR ${s.id} · arriving.year`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits ${y === nowYear ? 'this year' : 'that year'}. ${STAR_GLOSS[s.id]}`) });
     }
   }
+  // by year: one row per guest, with every year it visits in its label (owner ST-6 A, 2026-12-01), in order of first visit
+  const yearStars = [];
+  for (const r of yearRows) { const g = yearStars.find((x) => x.id === r.id); if (g) g.years.push(r.year); else yearStars.push({ ...r, years: [r.year] }); }
+  for (const g of yearStars) { const ys = g.years.map(String); g.when = ys.length < 2 ? ys[0] : `${ys.slice(0, -1).join(', ')} and ${ys[ys.length - 1]}`; g.label = `${g.when} · ${g.en}`; }
   const helper = arriving.some((s) => s.kind === 'help');
   const n = cards.length;
   const claim = `${NUMW[n] || n} ${pl(n, 'guest sits', 'guests sit')} in your chart${helper ? ', and a helper is on the way' : ''}.`;
