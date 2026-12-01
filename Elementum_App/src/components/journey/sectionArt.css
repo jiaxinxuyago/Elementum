@@ -108,3 +108,26 @@
 /* BETA 1 · the birth steps (owner OB1 A, 2026-12-01): the step's painting lies on the page's own mist, at the foot, under the picker */
 .dp-stepart{ position:absolute; left:50%; bottom:74px; width:118%; transform:translateX(-50%); aspect-ratio:4 / 5; object-fit:cover; object-position:center bottom; mix-blend-mode:multiply; opacity:.9; pointer-events:none; z-index:0;
   -webkit-mask-image:linear-gradient(to bottom, transparent 30%, #000 62%, #000 86%, transparent 100%); mask-image:linear-gradient(to bottom, transparent 30%, #000 62%, #000 86%, transparent 100%); }
+/* BETA 1 · Guidance as the home of the four readings (owner GD1 A, 2026-12-01) */
+.jny .gh{ display:flex; flex-direction:column; gap:10px; }
+.jny .gh-head{ padding:6px 4px 2px; }
+.jny .gh-ey{ font-family:Cinzel,Georgia,serif; font-size:9.5px; letter-spacing:2.4px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-head h1{ margin:4px 0 4px; font-family:'Cormorant Garamond',Georgia,serif; font-size:32px; font-weight:500; line-height:1.02; color:var(--ink); }
+.jny .gh-head p{ margin:0; font-family:'EB Garamond',Georgia,serif; font-size:14.5px; line-height:1.4; color:var(--inkSoft); }
+.jny .gh-lab{ font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--inkLight); padding:4px 4px 0; }
+.jny .gh-reads{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.jny button.gh-read, .jny button.gh-tool{ appearance:none; font:inherit; cursor:pointer; text-align:left; display:flex; flex-direction:column; gap:4px; padding:6px 6px 12px; position:relative; min-width:0; color:var(--ink); }
+.jny .gh-read .sec-art.tile{ height:112px; border-radius:11px; }
+.jny .gh-read > span, .jny .gh-read > b, .jny .gh-tool > span, .jny .gh-tool > b, .jny .gh-tool > small{ padding:0 8px; }
+.jny .gh-rey{ display:flex; align-items:center; gap:6px; margin-top:4px; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:1.8px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-rey svg{ width:10px; height:10px; }
+.jny .gh-rey em{ font-style:normal; margin-left:auto; padding:1px 7px; border-radius:999px; border:1px solid var(--paperHair); letter-spacing:1.2px; }
+.jny .gh-read b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:17.5px; font-weight:500; line-height:1.18; padding-right:8px; padding-bottom:46px; }
+.jny .gh-read .readcirc{ position:absolute; right:10px; bottom:10px; padding:0; }
+.jny .gh-tools{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.jny .gh-tool{ padding:5px 5px 10px; gap:2px; }
+.jny .gh-tool .sec-art.tile{ height:64px; border-radius:9px; }
+.jny .gh-tool > span, .jny .gh-tool > b, .jny .gh-tool > small{ padding:0 5px; }
+.jny .gh-tool b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:16px; font-weight:500; line-height:1.1; }
+.jny .gh-tool small{ font-family:'EB Garamond',Georgia,serif; font-size:12px; line-height:1.25; color:var(--inkSoft); }
+@media (max-height: 700px){ .jny .gh-read .sec-art.tile{ height:84px; } .jny .gh-head h1{ font-size:27px; } }

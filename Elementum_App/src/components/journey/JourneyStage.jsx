@@ -73,6 +73,7 @@ import { resolvePositions } from '../reading/positionsResolve.js';
 import { resolveDomains } from '../reading/domainsResolve.js';
 import { DOMAINS_CONTENT } from '../../content/domains.js';
 import { DomainsHub, DomainPage, DomainTiles } from './DomainsViews.jsx';
+import GuidanceHub from './GuidanceHub.jsx';
 import { DepthBeats, DomainsHubPage, DomainReadingPage, ChaptersPage, StarsPage, BlueprintPage } from './DepthViews.jsx';
 import { resolveChapters, resolveStars, resolveBlueprint, resolveDomainView } from '../reading/depthResolve.js';
 import { SLOT_RANK } from '../../content/positions.js';
@@ -173,7 +174,7 @@ const DEPTH_WORDS = {
   star: { label: 'Star', tint: 't-core', pill: 'core', icon: null, body: 'The symbolic stars are an older, lighter layer of the reading. Each one colours the gate it sits in, and some arrive with a decade or a year.' },
 };
 
-export default function JourneyStage({ reveal = false, openCore = false, openEl = null, openSection = null, onDone, onOpenDayMaster, onOpenCodex, onDiscoverHour, onBirthChart, onOpenToday, onOpenCompat }) {
+export default function JourneyStage({ reveal = false, openCore = false, openEl = null, openSection = null, hub = null, onOpenRoute, onOpenGuidance, onDone, onOpenDayMaster, onOpenCodex, onDiscoverHour, onBirthChart, onOpenToday, onOpenCompat }) {
   const { chart, ec, identity, hourUnknown } = useReading();
   const { tier } = useChart();   // K2 domain readings are Seeker-gated
   const { openUpgrade } = useUpgrade();   // THE EDGE's domain sheet leads to the price gate (owner 2026-10-15)
@@ -184,7 +185,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   // onto that energy's page, the same way.
   // `openSection` (THE DEPTH doors, B4): the Today tab's decade tile and the
   // Day Master and pillar pages open a section page directly.
-  const [screen, setScreen] = useState(() => (V5_LIVE && openSection === 'run' && ec ? 'run' : DEPTH_V1 && DEPTH_SCREENS.includes(openSection) && ec ? openSection : (openCore || openEl) && ec ? 'element' : 'catalogue'));
+  const [screen, setScreen] = useState(() => (V5_LIVE && openSection === 'run' && ec ? 'run' : DEPTH_V1 && DEPTH_SCREENS.includes(openSection) && ec ? openSection : hub ? 'gcat' : (openCore || openEl) && ec ? 'element' : 'catalogue'));
   const [elOpen, setElOpen] = useState(() => (ec ? (openEl || (openCore ? coreElOf(ec) : null)) : null));      // element screen target
   const [showShare, setShowShare] = useState(false);
   const [cardStatus, setCardStatus] = useState(null);
@@ -298,13 +299,15 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
     window.dispatchEvent(new CustomEvent('journey-screen', { detail: screen }));
     return () => { delete window.__journeyScreen; delete window.__journeyElOpen; };
   }, [screen, elOpen]);
-  const goScreen = useCallback((name) => {
+  // Beta 1 (owner GD1 A): inside the Guidance tab the home of every page is the Guidance catalogue
+  const goScreen = useCallback((asked) => {
+    const name = hub && asked === 'catalogue' ? 'gcat' : asked;
     setScreen(name);
     requestAnimationFrame(() => {
       const sw = stageRef.current?.querySelector(`.jscreen[data-screen="${name}"] .scrollwrap`);
       if (sw) sw.scrollTop = 0;
     });
-  }, []);
+  }, [hub]);
 
   // (insToggle/folio retired with the beat-1 folio — its teaching lines
   //  live on inside YOUR ENERGY MANUAL, owner 2026-09-10)
@@ -612,7 +615,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   // THE MERGE: "How am I running?" opens the Day Master reading card, the
   // stem × band paragraph (owner 2026-10-20)
   const runNature = MERGE_V1 && merged ? (resolveDayMasterReading(chart.dayMaster.stem, chart, m.band)?.nature || STEM_CARD_DATA[chart.dayMaster.stem]?.yourNature?.desc || '') : '';
-  const DEPTH_BACK = { domains: 'YOUR READING · DOMAINS', chapters: 'YOUR READING · LIFE CHAPTERS', stars: 'YOUR READING · STARS', blueprint: 'YOUR READING · ENERGY BLUEPRINT' };
+  const DEPTH_BACK = Object.fromEntries(Object.entries({ domains: 'DOMAINS', chapters: 'LIFE CHAPTERS', stars: 'STARS', blueprint: 'ENERGY BLUEPRINT' }).map(([k, v]) => [k, `${hub ? 'GUIDANCE' : 'YOUR READING'} · ${v}`]));
   const bySeatRank = (a, b) => (SLOT_RANK[a.slot] || 9) - (SLOT_RANK[b.slot] || 9);
   const firstSent = (s) => { const i = s.indexOf('.'); return i >= 0 ? s.slice(0, i + 1) : s; };
   // (the catalogue takeaway strip retired — owner 2026-09-04: the covers,
@@ -918,7 +921,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     sealSrc={sealSrc} condIcon={condIcon} Use={Use} DOM={DOM} typeOn={TYPE_V1}
                     onFirstReading={() => goScreen('daymaster')} onCircle={onOpenCompat || null}
                     onRun={() => goScreen('run')} onEnergy={(el) => setSheetEl(el)} onBirthChart={onBirthChart}
-                    onOpen={(name) => openDepth(name, null, 'catalogue')}
+                    onOpen={(name) => openDepth(name, null, 'catalogue')} onOpenGuidance={DP2 && onOpenGuidance ? onOpenGuidance : null}
                     wheelTile={(
                       <div className="cardstock mg-wtile">
                         <div className="mg-wthead">
@@ -1554,6 +1557,14 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               </div></div>
             </div>
           )}
+          {hub && depth ? (
+            <div className={`jscreen${screen === 'gcat' ? ' active' : ''}`} data-screen="gcat">
+              <div className="plateimg a-plate-rice" /><div className="eltint" />
+              <div className="scrollwrap"><div className="padv2 dp-pad">
+                <GuidanceHub depth={depth} lines={v5Next} stem={dmStem} tier={tier} Use={Use} onOpenSection={(name) => openDepth(name, null, 'catalogue')} onOpenRoute={onOpenRoute} onUpgrade={openUpgrade} />
+              </div></div>
+            </div>
+          ) : null}
           {depth && DEPTH_SCREENS.map((name) => (
             <div key={name} className={`jscreen${screen === name ? ' active' : ''}`} data-screen={name}>
               <div className="plateimg a-plate-rice" /><div className="eltint" />

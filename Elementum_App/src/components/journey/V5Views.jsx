@@ -51,7 +51,7 @@ function AskDot({ el, g, onEnergy, Use, need = false }) {
   );
 }
 
-export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIcon, wheelTile, onRun, onEnergy, onOpen, onBirthChart, Use, DOM, typeOn = false, onFirstReading, onCircle }) {
+export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIcon, wheelTile, onRun, onEnergy, onOpen, onBirthChart, Use, DOM, typeOn = false, onFirstReading, onCircle, onOpenGuidance = null }) {
   const read = useReadMap();
   const [mins, setMins] = useState({});
   useEffect(() => {
@@ -156,6 +156,15 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
             <span className="v5-ft">{g.type.circle.cta}<span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
           </button>
         ) : null}
+        {/* Beta 1 (owner GD1 A, 2026-12-01): the four readings live in Guidance. Your reading keeps one door to them */}
+        {onOpenGuidance && dm ? (
+          <button type="button" className="v5-bt wide art v5-door" onClick={onOpenGuidance}>
+            <span className="v5-art" style={{ backgroundImage: `url('${SECTION_ART.domains}')` }} />
+            <span className="v5-ey">Your life, read from your chart</span>
+            <b className="v5-cl">Domains, Life Chapters, Stars and your Blueprint</b>
+            <span className="v5-ft">In Guidance<span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
+          </button>
+        ) : (<>
         {dm ? (
           <button type="button" className="v5-bt wide tall art" onClick={() => onOpen('domains')}>
             <span className="v5-art" style={{ backgroundImage: `url('${SECTION_ART.domains}')` }} />{stamp('domains')}
@@ -190,6 +199,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
             <span className="v5-ft"><span className="role-pill core">Advisor</span><span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
           </button>
         ) : null}
+        </>)}
       </div>
     </div>
   );
