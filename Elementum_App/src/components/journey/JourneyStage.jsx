@@ -1561,7 +1561,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
             <div className={`jscreen${screen === 'gcat' ? ' active' : ''}`} data-screen="gcat">
               <div className="plateimg a-plate-rice" /><div className="eltint" />
               <div className="scrollwrap"><div className="padv2 dp-pad">
-                <GuidanceHub depth={depth} lines={v5Next} stem={dmStem} tier={tier} Use={Use} onOpenSection={(name) => openDepth(name, null, 'catalogue')} onOpenRoute={onOpenRoute} onUpgrade={openUpgrade} />
+                <GuidanceHub depth={depth} lines={v5Next} stem={dmStem} archetype={m.archetype} sealSrc={sealSrc} DOM={DOM} tier={tier} Use={Use} onOpenSection={(name) => openDepth(name, null, 'catalogue')} onOpenRoute={onOpenRoute} onUpgrade={openUpgrade} />
               </div></div>
             </div>
           ) : null}
