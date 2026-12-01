@@ -34,10 +34,10 @@ const EVEN = 48;
 export function wheelArcs(m, g) {
   const core = m.els.find((r) => r.isCore);
   if (m.balanced || !core) return null;
-  const coreRel = g.rows[core.el].pole === 'friction';
-  const nRel = m.els.filter((r) => !r.isCore && g.rows[r.el].pole === 'friction').length;
-  const relStart = coreRel ? -36 : 36; const relEnd = 36 + 72 * nRel; const growEnd = coreRel ? 324 : 396;
-  return { release: relEnd > relStart ? [relStart, relEnd] : null, grow: growEnd > relEnd ? [relEnd, growEnd] : null };
+  const nRel = m.els.filter((r) => g.rows[r.el].pole === 'friction').length; const nGrow = m.els.length - nRel;
+  // side by side (owner 2026-12-01, third round): Release is centred on the right of the ring, Grow on the left
+  const half = 36 * nRel;
+  return { release: nRel ? [90 - half, 90 + half] : null, grow: nGrow ? [90 + half, 450 - half] : null, nRel, nGrow };
 }
 
 // where every dot sits in a view: { el: { ang (degrees clockwise from the top), size } }
@@ -54,12 +54,13 @@ export function wheelLayout(m, g, view) {
     [core, ...rest].filter(Boolean).forEach((r, i) => { out[r.el] = { ang: i * 72, size: EVEN }; });
     return out;
   }
-  // RELATIONS (owner 2026-12-01, second round): five even places. The core keeps the top; the energies to
-  // release follow it clockwise and the energies to grow counter-clockwise, so each group is one unbroken arc.
+  // RELATIONS: five even places, two sides. Each side runs from the top downward: the core first if it
+  // belongs to that side, then the heaviest. Release goes down the right, Grow goes down the left.
+  const arcs = wheelArcs(m, g);
   const pole = (r) => g.rows[r.el].pole;
-  out[core.el] = { ang: 0, size: EVEN };
-  rest.filter((r) => pole(r) === 'friction').forEach((r, i) => { out[r.el] = { ang: 72 * (i + 1), size: EVEN }; });
-  rest.filter((r) => pole(r) !== 'friction').forEach((r, i) => { out[r.el] = { ang: 360 - 72 * (i + 1), size: EVEN }; });
+  const side = (want) => [core, ...rest].filter((r) => (pole(r) === 'friction') === want);
+  side(true).forEach((r, i) => { out[r.el] = { ang: arcs.release[0] + 36 + 72 * i, size: EVEN }; });
+  side(false).forEach((r, i) => { out[r.el] = { ang: arcs.grow[1] - 36 - 72 * i, size: EVEN }; });
   return out;
 }
 
@@ -69,7 +70,8 @@ const arcPath = (a0, a1, rad) => { const [x0, y0] = pt(a0, rad); const [x1, y1] 
 
 // VARIANTS UNDER REVIEW (owner 2026-12-01: the vector rim "makes it less fit with the Chinese ink stroke
 // aesthetics"). The dev site reads localStorage elm.dev.wmzone: rim (as shipped) | wash | brush | bloom | break.
-const zoneVariant = () => { try { return localStorage.getItem('elm.dev.wmzone') || 'rim'; } catch { return 'rim'; } };
+const zoneVariant = () => { try { return localStorage.getItem('elm.dev.wmzone') || 'taichi'; } catch { return 'taichi'; } };
+const RING = 103;   // where the sign's own brushed ring sits, in wheel units
 const COL = { release: '#a85c48', grow: '#4a7a52' };
 // a brushed sweep: a filled shape along the arc, heavy where the brush lands and thinning to a point
 const brushPath = (a0, a1, rad, w0, w1) => {
@@ -89,6 +91,15 @@ function Zones({ arcs, on, dots }) {
         <filter id="wm-dry" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.05 0.9" numOctaves="2" seed="5" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="7" result="d" /><feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="1" seed="2" result="g" /><feComposite in="d" in2="g" operator="arithmetic" k1="1.5" k2="0.25" k3="0" k4="0" /></filter>
         {keys.map((k) => <radialGradient key={k} id={`wm-bl-${k}`}><stop offset="0" stopColor={COL[k]} stopOpacity="0.5" /><stop offset="0.55" stopColor={COL[k]} stopOpacity="0.22" /><stop offset="1" stopColor={COL[k]} stopOpacity="0" /></radialGradient>)}
       </defs>
+      {/* TAICHI (owner 2026-12-01, third round): the sign's own ring gives way to two brushed strokes that
+          chase each other round it, rust for Release and green for Grow, each heavy at its head and thinning
+          to its tail, sharing the circle in the chart's own proportion. No outer ring. */}
+      {v === 'taichi' ? keys.map((k) => (
+        <g key={k}>
+          <path d={arcPath(arcs[k][0] + 8, arcs[k][1] - 8, WR + 6)} fill="none" stroke={COL[k]} strokeWidth="66" strokeOpacity="0.1" filter="url(#wm-soft)" />
+          <path d={brushPath(arcs[k][0] + (keys.length === 2 ? 3 : 0), arcs[k][1] + (keys.length === 2 ? 20 : 0), RING, 13, 0.9)} fill={COL[k]} fillOpacity="0.74" filter="url(#wm-dry)" />
+        </g>
+      )) : null}
       {v === 'rim' ? keys.map((k) => (
         <g key={k}>
           <path d={arcPath(arcs[k][0] + 5, arcs[k][1] - 5, WR)} fill="none" stroke={COL[k]} strokeWidth="78" strokeOpacity="0.2" filter="url(#wm-soft)" />
@@ -161,7 +172,7 @@ export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerC
   const order = Object.fromEntries([...m.els].sort((a, b) => b.presence - a.presence).map((r, i) => [r.el, i]));
   const sides = view === 'do' && !m.balanced;
   return (
-    <div className={`wheel mg-wheel wm${view === 'do' ? ' mg-do' : ''}${focus ? ' wm-has-focus' : ''}${intro ? '' : ' wm-nointro'}`} ref={wheelRef}
+    <div className={`wheel mg-wheel wm${view === 'do' ? ' mg-do' : ''}${sides && zoneVariant() === 'taichi' ? ' wm-taichi' : ''}${focus ? ' wm-has-focus' : ''}${intro ? '' : ' wm-nointro'}`} ref={wheelRef}
       style={hidden ? { opacity: 0, pointerEvents: 'none' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
       <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={onSeal} />
       {/* the two zones of the relations view (owner WM3, 2026-12-01): a wash of ink behind each side of the ring */}
