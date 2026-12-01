@@ -352,11 +352,12 @@ export function WheelArrows({ m, g }) {
 }
 
 // ── the energy sheet ──────────────────────────────────────────────
-export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null, strip = null, onClose, onRead, onDomain, cover = false }) {
+export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null, strip = null, onClose, onRead, onDomain, cover = false, focus = null, relation = null }) {
   if (!row) return null;
   return (
-    <div className="mg-sheetwrap" role="dialog" aria-label={row.head}>
+    <div className={`mg-sheetwrap${focus ? ' wm-on' : ''}`} role="dialog" aria-label={row.head}>
       <div className="mg-scrim" onClick={onClose} />
+      {focus}
       <div className="mg-sheet">
         <span className="mg-grab" />
         <div className="mg-shhead">
@@ -366,12 +367,19 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
         </div>
         {/* the illustration slot: a placeholder on the dev site only, until the
             pair art exists */}
-        {strip
+        {/* PROTOTYPE (owner 2026-12-01): the card as an illustrated thumbnail: the Day Master's strip as a box,
+            the two signs with the relation between them, then the story */}
+        {focus && strip ? (
+          <div className="wm-card">
+            <div className="mg-ill mg-strip wm-thumb" style={{ backgroundImage: `url('${strip}')` }} role="img" aria-label={`${row.name}, painted`} />
+            <div className="wm-cardtx">{relation ? <div className="wm-eq">{relation}</div> : null}{row.story ? <p className="mg-story">{row.story}</p> : null}</div>
+          </div>
+        ) : strip
           ? <div className="mg-ill mg-strip" style={{ backgroundImage: `url('${strip}')` }} role="img" aria-label={`${row.name}, painted`} />
           : typeof art === 'string'
           ? <div className={`mg-ill v5-plate e-${row.el}`} style={{ backgroundImage: `url('${art}')` }} role="img" aria-label={`${row.name}, painted`}><ArtTodo path={artTodo} className="on-band" /></div>
           : art ? <div className={`mg-ill e-${row.el}`}><Use id={`el-${row.el}`} /><span>illustration</span></div> : null}
-        {row.story ? <p className="mg-story">{row.story}</p> : null}
+        {row.story && !(focus && strip) ? <p className="mg-story">{row.story}</p> : null}
         {/* the cover (owner 2026-10-22, DES_15 EJ2 A): the sheet keeps the sign,
             the head, the function, the state, the plate and the story, with the
             law's picture line as its caption; the now line and the domain chips

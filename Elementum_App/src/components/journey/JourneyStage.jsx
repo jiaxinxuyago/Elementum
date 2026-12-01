@@ -81,7 +81,8 @@ import { K2_FUNCTIONS } from '../../content/k2.js';
 import { JOURNEY_DEFS } from './journeyDefs.js';
 import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
-import { EnergyLadder, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
+import { EnergyLadder, NameRung, DomainMap, ArtSlot, PERSONA_ART, Equation } from './EnergyJourney.jsx';
+import { WheelMotion, WheelFocus } from './WheelMotion.jsx';
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
 import { resolveAlmanac } from '../dashboard/almanac/almanacResolve.js';
@@ -639,7 +640,11 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   } : null;
 
   // the wheel with its arrows (THE MERGE), shared by the merged beats and the V5 album
-  const mergedWheel = merged ? (
+  // PROTOTYPE (owner 2026-12-01, dev only): the wheel in motion, no arrows; see WheelMotion.jsx
+  const wheelProps = merged ? { m, g: merged, view: wheelView, centerCls, centerSrc, onSeal: () => goScreen('run'), onDot: (el) => setSheetEl(el), fnNoun, Use, Disc } : null;
+  const mergedWheel = merged && DP2 ? (
+    <WheelMotion {...wheelProps} wheelRef={wheelRef} hidden={!!sheetEl && screen === 'catalogue'} />
+  ) : merged ? (
                       <div className={`wheel mg-wheel${wheelView === 'do' ? ' mg-do' : ''}`} ref={wheelRef} aria-label="Dominance wheel: tap any energy to open its sheet">
                         <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={() => goScreen('run')} />
                         <WheelArrows m={m} g={merged} />
@@ -1587,6 +1592,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
           behind an energy page or a domain reading and is there on back */}
       {MERGE_V1 && merged && sheetEl && screen === 'catalogue' && (
         <EnergySheet row={merged.rows[sheetEl]} first={merged.first === sheetEl} Use={Use} DOM={DOM} cover={EJ_LIVE}
+          focus={DP2 ? <WheelFocus {...wheelProps} focus={sheetEl} fromRef={wheelRef} /> : null}
+          relation={DP2 && !merged.rows[sheetEl].isCore ? <Equation s={buildElementScreen(m, sheetEl)} m={m} Use={Use} InkDot={InkDot} mini condition={m.condition} /> : null}
           art={V5_LIVE ? heroSheet.src : IS_DEV_TOOLS} artTodo={heroSheet.painted || stripSheet.painted ? null : energyHero(sheetEl, dmStem)} strip={stripSheet.painted ? stripSheet.src : null}
           onClose={() => setSheetEl(null)}
           onRead={() => goElement(sheetEl)}

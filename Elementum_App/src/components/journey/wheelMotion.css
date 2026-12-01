@@ -1,0 +1,42 @@
+/* ===================================================================
+   ELEMENTUM · the wheel in motion (PROTOTYPE, dev site only, behind DP2)
+   The dots and the sign are the wheel's own; this file only adds the two
+   side labels, the focus state and the single relation stroke.
+   =================================================================== */
+.jny .wheel.wm .node{ will-change:left, top; }
+.jny .wheel.wm .node:hover{ transform:none; }
+.jny .wheel.wm.wm-nointro .node{ animation:none !important; opacity:1; }
+.jny .wheel.wm.wm-nointro .center-seal{ opacity:1; }
+/* the two sides of the relations view */
+.jny .wm-side{ position:absolute; bottom:2px; display:inline-flex; align-items:center; gap:4px; font-family:'Cinzel',Georgia,serif; font-size:8.5px; letter-spacing:1.9px; text-transform:uppercase; opacity:0; transition:opacity .45s ease; pointer-events:none; z-index:2; }
+.jny .wm-side svg{ width:9px; height:9px; }
+.jny .wm-side.l{ left:2px; color:var(--up, #4a7a52); }
+.jny .wm-side.r{ right:2px; color:var(--down, #a85c48); }
+.jny .wm-side.on{ opacity:.92; transition-delay:.5s; }
+/* the labels under a dot change with the view */
+.jny .wheel.wm .node .mg-rv{ transition:opacity .35s ease; }
+.jny .wheel.wm:not(.mg-do) .node .mg-rv{ opacity:0; }
+/* focus: one energy lit, the rest as pale washes */
+.jny .wheel.wm .node{ transition:opacity .45s ease, filter .45s ease; }
+.jny .wheel.wm .node.wm-dim{ opacity:.17; filter:saturate(.35); }
+.jny .wheel.wm .node.wm-dim .pc,.jny .wheel.wm .node.wm-dim .fnlab,.jny .wheel.wm .node.wm-dim .mg-rv,.jny .wheel.wm .node.wm-dim .pip{ opacity:0; transition:opacity .25s ease; }
+.jny .wheel.wm .node.wm-focus{ z-index:5; }
+.jny .wheel.wm .node.wm-focus .mg-rv{ opacity:1; font-size:7.5px; letter-spacing:1.3px; }
+.jny .wheel.wm .node.wm-focus .fnlab{ font-size:8px; }
+.jny .wm-stroke{ position:absolute; left:0; top:0; width:320px; height:320px; overflow:visible; pointer-events:none; z-index:2; mix-blend-mode:multiply; }
+/* the wheel risen above the sheet */
+.jny .wm-focusbox{ position:absolute; inset:0; pointer-events:none; z-index:1; }
+.jny .wm-rise{ position:absolute; left:0; top:0; width:320px; height:320px; transform-origin:50% 0; pointer-events:auto; }
+.jny .wm-rise .wheel{ margin:0; }
+.jny .mg-sheetwrap.wm-on .mg-scrim{ background:linear-gradient(180deg, #efe6d2 0%, #ecdfc4 100%); animation:wmScrim .38s ease both; }
+@keyframes wmScrim{ from{ opacity:0; } to{ opacity:1; } }
+.jny .mg-sheetwrap.wm-on .mg-sheet{ z-index:2; max-height:56%; }
+@media (max-height: 700px){ .jny .mg-sheetwrap.wm-on .mg-sheet{ max-height:60%; } }
+/* the sheet's relation line (the two signs and the word between them) */
+.jny .mg-sheet .wm-eq{ margin:-2px 0 0; }
+@media (prefers-reduced-motion: reduce){ .jny .wm-side,.jny .wheel.wm .node{ transition:none; } }
+/* the card: a boxed strip beside the relation and the story */
+.jny .wm-card{ display:flex; gap:12px; align-items:stretch; }
+.jny .wm-card .mg-ill.mg-strip.wm-thumb{ width:108px; height:auto; min-height:150px; flex:none; border-radius:12px; -webkit-mask-image:none; mask-image:none; background-position:center; }
+.jny .wm-cardtx{ flex:1; min-width:0; display:flex; flex-direction:column; gap:8px; justify-content:center; }
+.jny .wm-cardtx .mg-story{ margin:0; }
