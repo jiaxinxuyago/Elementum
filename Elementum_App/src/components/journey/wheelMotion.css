@@ -80,13 +80,17 @@
    masked to its centre (every sign's ring begins beyond 68% of the plate's radius, measured on the ten plates),
    so the ring is gone, not painted over, and the two strokes are drawn in its place. Dominance shows the plate whole.
    The mask closes and opens as a slow iris, in step with the brush drawing the strokes. */
-.jny .wheel.wm .center-seal{ -webkit-mask-image:radial-gradient(circle closest-side, #000 59%, transparent 67%); mask-image:radial-gradient(circle closest-side, #000 59%, transparent 67%); -webkit-mask-position:center; mask-position:center; -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat; -webkit-mask-size:178% 178%; mask-size:178% 178%; transition:-webkit-mask-size .6s ease .3s, mask-size .6s ease .3s; }
+.jny .wheel.wm .center-seal{ -webkit-mask-image:radial-gradient(circle closest-side, #000 59%, transparent 67%); mask-image:radial-gradient(circle closest-side, #000 59%, transparent 67%); -webkit-mask-position:center; mask-position:center; -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat; -webkit-mask-size:178% 178%; mask-size:178% 178%; transition:-webkit-mask-size .8s ease .45s, mask-size .8s ease .45s; }
 /* going in, the old ring leaves first and fast; coming back, it returns after the strokes have lifted */
-.jny .wheel.wm.wm-taichi .center-seal{ -webkit-mask-size:100% 100%; mask-size:100% 100%; transition:-webkit-mask-size .42s cubic-bezier(.15,.85,.25,1) 0s, mask-size .42s cubic-bezier(.15,.85,.25,1) 0s; }
+.jny .wheel.wm.wm-taichi .center-seal{ -webkit-mask-size:100% 100%; mask-size:100% 100%; transition:-webkit-mask-size .6s cubic-bezier(.15,.85,.25,1) 0s, mask-size .6s cubic-bezier(.15,.85,.25,1) 0s; }
 .jny .wm-zones.zv-taichi{ z-index:1; }
 .jny .wm-zones.zv-taichibw{ z-index:1; mix-blend-mode:multiply; opacity:1; transition:none; }
 /* the word on each dot arrives after the dots have landed */
 .jny .wheel.wm .pip .wm-verb{ animation:none; }
-.jny .wheel.wm.mg-do .pip .wm-verb{ animation:wmVerb .45s ease .1s both; }
+.jny .wheel.wm.mg-do .pip .wm-verb{ animation:wmVerb .7s ease .25s both; }
 @keyframes wmVerb{ from{ opacity:0; } to{ opacity:1; } }
 @media (prefers-reduced-motion: reduce){ .jny .wheel.wm .center-seal{ transition:none; } .jny .wheel.wm.mg-do .pip .wm-verb{ animation:none; } }
+/* on the relations wheel a dot shows its word and what it does to you, without the function noun (owner WM14, 2026-12-01) */
+.jny .wheel.wm.mg-do .node .fnlab{ display:none; }
+.jny .wheel.wm.mg-do .node .mg-rv{ margin-top:13px; }
+.jny .wheel.wm.mg-do .node.wm-focus .fnlab{ display:none; }

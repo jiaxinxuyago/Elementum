@@ -111,7 +111,7 @@ function Zones({ arcs, on, dots, coreEl = 'metal', still = false }) {
           <mask id={`wm-sw-${k}`} maskUnits="userSpaceOnUse" x="-20" y="-20" width="360" height="360">
             <motion.path d={arcPath(a0 - 4, a1 + 6, RING)} fill="none" stroke="#fff" strokeWidth="44" strokeLinecap="butt"
               initial={false} animate={{ pathLength: on ? 1 : 0 }}
-              transition={still ? { duration: 0 } : on ? { duration: 0.95, ease: [0.3, 0.05, 0.2, 1], delay: 0.36 + idx * 0.22 } : { duration: 0.4, ease: 'easeIn' }} />
+              transition={still ? { duration: 0 } : on ? { duration: 1.25, ease: [0.3, 0.05, 0.2, 1], delay: 0.55 + idx * 0.42 } : { duration: 0.55, ease: 'easeIn' }} />
           </mask>
         );
         const ink = k === 'release'
@@ -162,8 +162,9 @@ function Dot({ r, target, order, row, focus, dim, still, onTap, fnNoun, Use, Dis
     const cur = ang.get(); let d = (((target.ang - cur) % 360) + 540) % 360 - 180; if (d === -180) d = 180;
     const s = target.size * (focus ? 1.22 : 1);
     if (still) { ang.set(cur + d); size.set(s); return undefined; }
-    const a1 = animate(ang, cur + d, { type: 'spring', stiffness: 46, damping: 13, mass: 1, delay: order * 0.07 });
-    const a2 = animate(size, s, { type: 'spring', stiffness: 120, damping: 18, delay: order * 0.07 });
+    // ceremonial pace (owner WM15 C): a slow, weighted travel, each dot leaving a clear beat after the one before
+    const a1 = animate(ang, cur + d, { type: 'spring', stiffness: 21, damping: 9.5, mass: 1.15, delay: order * 0.13 });
+    const a2 = animate(size, s, { type: 'spring', stiffness: 60, damping: 16, delay: order * 0.13 });
     return () => { a1.stop(); a2.stop(); };
   }, [target.ang, target.size, focus, order, still, ang, size]);
   return (
