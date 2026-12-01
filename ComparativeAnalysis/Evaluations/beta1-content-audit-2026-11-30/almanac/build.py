@@ -70,7 +70,7 @@ for p in pages:
     dm, cond = m.groups(); h = p['sections'][0]['sub'].split(' · '); el, f, d = h[0], h[1], h[2]
     if fn(dm, el) != f: mech['function_mismatch'].append([p['id'], dm, el, f])
     if cond in GROW and d != 'even' and ((f in GROW[cond]) != (d == 'grow')): mech['direction_mismatch'].append([p['id'], cond, f, d])
-    s1 = p['sections'][1]['sub']; mm = re.match(r'(\w+) over (\w+)', s1); g = p['sections'][2]['sub']; e, ge = mm.groups()
+    s1 = p['sections'][1]['sub']; mm = re.search(r'(\w+) over (\w+)', s1); g = p['sections'][2]['sub']; e, ge = mm.groups()
     want = 'matches' if e == ge else 'feeds' if GEN[ge] == e else 'drains' if GEN[e] == ge else 'presses' if CTRL[e] == ge else 'resists'
     if want != g: mech['ground_mismatch'].append([p['id'], e, ge, g, want])
     if '; clean' not in (p.get('check') or '') and p.get('check'): mech['page_repeats'].append([p['id'], p['check']])

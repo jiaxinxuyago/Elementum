@@ -3,7 +3,7 @@
 //   node ComparativeAnalysis/Prompts/audit/pages.mjs --surface domains   --out <here>/domains
 //   node ComparativeAnalysis/Prompts/audit/pages.mjs --surface blueprint --out <here>/blueprint
 //   node <here>/build.mjs   → seats/pages.json, groups/group-*.md (the full set), groups/sample-{D,B,S}.md (what the
-//                             three auditors read), groups/catalogue-*.md (the cross-reader), sample.json,
+//                             three auditors read), groups/catalogue-{domains,blueprint,seats}.md (the cross-reader), sample.json,
 //                             sample-lead.json (why each page was picked: for the lead only, never an auditor)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -95,6 +95,10 @@ const unD = dom.filter((p) => p.group === 'unreached'), unB = bp.filter((p) => p
 const samples = { D: { title: 'Domains pages, a sample over the eight domains', pages: [...sD, ...unD] }, B: { title: 'Blueprint pages, a sample', pages: [...sB, ...unB] }, S: { title: 'Seat readings, a sample over the four gates and ten characters', pages: sS } };
 for (const [g, v] of Object.entries(samples)) fs.writeFileSync(HERE + `groups/sample-${g}.md`, `# Sample ${g} · ${v.title} · ${v.pages.length} pages\n\n` + v.pages.map(md).join('\n'));
 fs.writeFileSync(HERE + 'sample.json', JSON.stringify(Object.fromEntries(Object.entries(samples).map(([g, v]) => [g, v.pages.map((p) => ({ id: p.id, title: p.title }))])), null, 1));
+for (const p of sD) { const l = dLast[p.group + '|' + born(p.title)]; if (l) (why[p.id] ||= {}).last = l; }
+for (const p of sB) { const l = bLast[born(p.title)]; if (l) (why[p.id] ||= {}).last = l; }
+for (const p of sS) if (last[p.id]) (why[p.id] ||= {}).last = { id: p.id, ...last[p.id] };
+for (const k of Object.keys(why)) if (!samples.D.pages.concat(samples.B.pages, samples.S.pages).some((p) => p.id === k)) delete why[k];
 fs.writeFileSync(HERE + 'sample-lead.json', JSON.stringify(why, null, 1));
 
 // 4 · the catalogues for the cross-reader: every distinct unit of the full set once, with the pages that carry it
@@ -105,6 +109,6 @@ const catalogue = (name, gs) => { const cat = {}; let n = 0;
   fs.writeFileSync(HERE + `groups/${name}.md`, `# Catalogue · ${Object.keys(cat).length} distinct units across ${n} pages\n\n` +
     Object.entries(byFam).sort().map(([f, list]) => `## ${f} · ${list.length}\n\n` + list.sort().map(([k, v]) => `- [${k}] (${v.pages.length} pages: ${v.pages.slice(0, 6).join(', ')}${v.pages.length > 6 ? ', …' : ''})\n  ${v.text}`).join('\n')).join('\n\n') + '\n');
   console.log(name, Object.keys(cat).length, 'units'); };
-catalogue('catalogue-domains-blueprint', ['DA', 'DB', 'DC', 'DD', 'DE', 'BA', 'BB', 'BC']); catalogue('catalogue-seats', ['SA', 'SB']);
+catalogue('catalogue-domains', ['DA', 'DB', 'DC', 'DD', 'DE']); catalogue('catalogue-blueprint', ['BA', 'BB', 'BC']); catalogue('catalogue-seats', ['SA', 'SB']);
 for (const [g, v] of Object.entries(groups)) console.log(g, v.pages.length, 'pages');
 for (const [g, v] of Object.entries(samples)) console.log('sample', g, v.pages.length, 'pages', v.pages.map((p) => p.id).join(' '));

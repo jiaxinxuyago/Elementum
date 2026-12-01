@@ -5,7 +5,7 @@
 **HEADLINE** Fire · Expression · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.clash.month]
 Fire loosens your tongue, and work pushes back
 
-**THE YEAR CARRIES** Fire over Fire · state grow [ENERGY expression · year.grow]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state grow [ENERGY expression · year.grow]
 Fire gives you a whole year of Expression, a voice your chart welcomes. Your words and your work land where you aim them, and the making pleases you as much as the result.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -39,7 +39,7 @@ _Compound check: 148 words, 10 sentences; word "year" ×5; word "work" ×3_
 **HEADLINE** Fire · Mind · release · lift Weighs on you · loudness 1 [TEMPLATED tpl_almanac · head.energy.mind.release]
 Fire keeps you in your head
 
-**THE YEAR CARRIES** Fire over Fire · state heavy [ENERGY mind · year.heavy]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state heavy [ENERGY mind · year.heavy]
 You spend a whole year with Fire, the energy of Mind, as thought that works against your chart. What you have planned stays on paper until you put your hands to one plain task at a time.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -70,7 +70,7 @@ _Compound check: 149 words, 11 sentences; word "year" ×4_
 **HEADLINE** Fire · Order · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.clash.day]
 Fire sharpens you, and home shifts
 
-**THE YEAR CARRIES** Fire over Fire · state grow [ENERGY order · year.grow]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state grow [ENERGY order · year.grow]
 You spend a whole year with Fire, the energy of Order, a firm frame your chart welcomes. You take on a role with clear edges, where others know what to bring you.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -104,7 +104,7 @@ _Compound check: 145 words, 10 sentences; word "year" ×5; word "deadline" ×3; 
 **HEADLINE** Fire · Body · even · lift Even · loudness 2 [TEMPLATED tpl_almanac · head.energy.body.even + TEMPLATED tpl_almanac · head.land.frame.month]
 Fire keeps you level, and work gathers pace
 
-**THE YEAR CARRIES** Fire over Fire · state core_even [ENERGY body · year.core_even]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state core_even [ENERGY body · year.core_even]
 For a whole year you hold Fire, the energy of Body, at an even level for your chart. You meet equals at your usual pitch, neither pushing for ground nor giving it up.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -138,7 +138,7 @@ _Compound check: 146 words, 10 sentences; word "year" ×5; "You" opens 50% of se
 **HEADLINE** Fire · Action · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.action.grow + TEMPLATED tpl_almanac · head.land.clash.month]
 Fire widens your reach, and work pushes back
 
-**THE YEAR CARRIES** Fire over Fire · state need [ENERGY action · year.need]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state need [ENERGY action · year.need]
 This whole year you take in Fire, the energy of Action, a reach your chart runs short of. Each effort you make comes back to you as an offer, a payment or a plan that moves.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -172,7 +172,7 @@ _Compound check: 154 words, 10 sentences; word "year" ×5; word "back" ×3; word
 **HEADLINE** Fire · Body · grow · lift Leans with you · loudness 1 [TEMPLATED tpl_almanac · head.energy.body.grow + TEMPLATED tpl_almanac · head.land.frame.month]
 Fire steadies you, and work gathers pace
 
-**THE YEAR CARRIES** Fire over Fire · state core_under [ENERGY body · year.core_under]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state core_under [ENERGY body · year.core_under]
 Over a whole year you meet Fire, the energy of Body, a strength your chart runs short of. You stand your ground more easily as equals begin to treat you as one of them.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -206,7 +206,7 @@ _Compound check: 145 words, 10 sentences; word "year" ×5; word "work" ×3; word
 **HEADLINE** Fire · Action · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.action.grow + TEMPLATED tpl_almanac · head.land.frame.day]
 Fire widens your reach, and a home matter gathers force
 
-**THE YEAR CARRIES** Fire over Fire · state grow [ENERGY action · year.grow]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state grow [ENERGY action · year.grow]
 You spend a whole year reaching with Fire, the energy of Action, and your chart welcomes it. You see practical plans move at the speed you set, and your effort pays back promptly.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -240,7 +240,7 @@ _Compound check: 159 words, 10 sentences; word "year" ×5; "You" opens 50% of se
 **HEADLINE** Fire · Order · grow · lift Leans with you · loudness 4 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.clash.day]
 Fire sharpens you, and home shifts
 
-**THE YEAR CARRIES** Fire over Fire · state need [ENERGY order · year.need]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state need [ENERGY order · year.need]
 You meet Fire for a whole year, the energy of Order and a frame your chart runs short of. You give your strength a shape inside a clear role and fair rules, as people learn to count on your word.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -274,7 +274,7 @@ _Compound check: 153 words, 10 sentences; word "year" ×5; word "run" ×3; word 
 **HEADLINE** Fire · Action · release · lift Weighs on you · loudness 4 [TEMPLATED tpl_almanac · head.energy.action.release + TEMPLATED tpl_almanac · head.land.punish.month]
 Fire piles tasks on you, and a work dispute grinds on
 
-**THE YEAR CARRIES** Fire over Fire · state heavy [ENERGY action · year.heavy]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state heavy [ENERGY action · year.heavy]
 For a whole year Fire gives you more Action to chase than your chart can use. You face more tasks than hours to give them, and a short list with a plain no keeps your week in hand.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -308,7 +308,7 @@ _Compound check: 167 words, 10 sentences; word "year" ×5; word "task" ×4; word
 **HEADLINE** Fire · Expression · grow · lift Lifts you · loudness 1 [TEMPLATED tpl_almanac · head.energy.expression.grow]
 Fire loosens your tongue
 
-**THE YEAR CARRIES** Fire over Fire · state need [ENERGY expression · year.need]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state need [ENERGY expression · year.need]
 Across a whole year you meet Fire, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out, while what you make starts to be seen beyond your own circle.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -339,7 +339,7 @@ _Compound check: 151 words, 11 sentences; word "year" ×4_
 **HEADLINE** Fire · Order · release · lift Leans against you · loudness 3 [TEMPLATED tpl_almanac · head.energy.order.release + TEMPLATED tpl_almanac · head.land.clash.year]
 Fire presses on you, and a family plan comes loose
 
-**THE YEAR CARRIES** Fire over Fire · state heavy [ENERGY order · year.heavy]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state heavy [ENERGY order · year.heavy]
 For a whole year you answer to Fire, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -373,7 +373,7 @@ _Compound check: 160 words, 10 sentences; word "year" ×5; "You" opens 50% of se
 **HEADLINE** Fire · Action · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.action.grow + TEMPLATED tpl_almanac · head.land.harm.hour]
 Fire widens your reach, and someone younger pulls away
 
-**THE YEAR CARRIES** Fire over Fire · state need [ENERGY action · year.need]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state need [ENERGY action · year.need]
 This whole year you take in Fire, the energy of Action, a reach your chart runs short of. Each effort you make comes back to you as an offer, a payment or a plan that moves.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -407,7 +407,7 @@ _Compound check: 154 words, 10 sentences; word "year" ×5_
 **HEADLINE** Fire · Expression · release · lift Weighs on you · loudness 2 [TEMPLATED tpl_almanac · head.energy.expression.release + TEMPLATED tpl_almanac · head.land.bind.month]
 Fire draws on your reserves, and a work alliance takes shape
 
-**THE YEAR CARRIES** Fire over Fire · state heavy [ENERGY expression · year.heavy]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state heavy [ENERGY expression · year.heavy]
 For a whole year you live with Fire, the energy of Expression, more of it than your chart can use. You speak more sharply than you mean, and a pause before each reply keeps your words kind.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -441,7 +441,7 @@ _Compound check: 160 words, 10 sentences; word "year" ×5_
 **HEADLINE** Fire · Mind · grow · lift Lifts you · loudness 3 [TEMPLATED tpl_almanac · head.energy.mind.grow + TEMPLATED tpl_almanac · head.land.clash.month]
 Fire feeds your thinking, and work pushes back
 
-**THE YEAR CARRIES** Fire over Fire · state need [ENERGY mind · year.need]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state need [ENERGY mind · year.need]
 For a whole year you live with Fire, the energy of Mind, a support your chart runs short of. You take your questions to people who know the answers, and they have the patience to give them.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -475,7 +475,7 @@ _Compound check: 149 words, 10 sentences; word "year" ×5; word "take" ×3; word
 **HEADLINE** Fire · Mind · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.mind.grow + TEMPLATED tpl_almanac · head.land.bind.day]
 Fire feeds your thinking, and home draws you closer
 
-**THE YEAR CARRIES** Fire over Fire · state grow [ENERGY mind · year.grow]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state grow [ENERGY mind · year.grow]
 For a whole year you rest under Fire, the energy of Mind, a shelter your chart welcomes. Your thinking slows to a useful pace, with help offered before you ask for it.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -509,7 +509,7 @@ _Compound check: 149 words, 10 sentences; word "year" ×5; word "home" ×4; word
 **HEADLINE** Fire · Expression · even · lift Even · loudness 2 [TEMPLATED tpl_almanac · head.energy.expression.even + TEMPLATED tpl_almanac · head.land.harm.hour]
 Fire lets you speak plainly, and someone younger pulls away
 
-**THE YEAR CARRIES** Fire over Fire · state even [ENERGY expression · year.even]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state even [ENERGY expression · year.even]
 You spend a whole year with Fire, the energy of Expression, and your chart can take it or leave it. You say what you mean at the length you mean it, while your appetites keep their ordinary size.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -543,7 +543,7 @@ _Compound check: 151 words, 10 sentences; word "year" ×5; "You" opens 50% of se
 **HEADLINE** Fire · Expression · even · lift Even · loudness 1 [TEMPLATED tpl_almanac · head.energy.expression.even]
 Fire lets you speak plainly
 
-**THE YEAR CARRIES** Fire over Fire · state even [ENERGY expression · year.even]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state even [ENERGY expression · year.even]
 You spend a whole year with Fire, the energy of Expression, and your chart can take it or leave it. You say what you mean at the length you mean it, while your appetites keep their ordinary size.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -574,7 +574,7 @@ _Compound check: 146 words, 11 sentences; word "year" ×4_
 **HEADLINE** Fire · Action · release · lift Weighs on you · loudness 1 [TEMPLATED tpl_almanac · head.energy.action.release + TEMPLATED tpl_almanac · head.land.frame.year]
 Fire piles tasks on you, and your family gathers round
 
-**THE YEAR CARRIES** Fire over Fire · state heavy [ENERGY action · year.heavy]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state heavy [ENERGY action · year.heavy]
 For a whole year Fire gives you more Action to chase than your chart can use. You face more tasks than hours to give them, and a short list with a plain no keeps your week in hand.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -608,7 +608,7 @@ _Compound check: 154 words, 10 sentences; word "year" ×5; word "task" ×3; word
 **HEADLINE** Fire · Order · release · lift Leans against you · loudness 2 [TEMPLATED tpl_almanac · head.energy.order.release + TEMPLATED tpl_almanac · head.land.harm.day]
 Fire presses on you, and a small word at home stings
 
-**THE YEAR CARRIES** Fire over Fire · state heavy [ENERGY order · year.heavy]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state heavy [ENERGY order · year.heavy]
 For a whole year you answer to Fire, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -642,7 +642,7 @@ _Compound check: 172 words, 10 sentences; word "year" ×5; word "take" ×3; clos
 **HEADLINE** Fire · Body · release · lift Leans against you · loudness 3 [TEMPLATED tpl_almanac · head.energy.body.release + TEMPLATED tpl_almanac · head.land.clash.year]
 Fire makes you dig in, and a family plan comes loose
 
-**THE YEAR CARRIES** Fire over Fire · state core_over [ENERGY body · year.core_over]
+**THE YEAR CARRIES** pillar 丙午 · Fire over Fire · state core_over [ENERGY body · year.core_over]
 For a whole year you live with Fire, your own energy, on top of a chart that holds plenty. You meet each exchange as a contest of wills, then keep it small by letting minor points go and taking time alone.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]

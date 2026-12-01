@@ -7,7 +7,7 @@ Each block: **PART** engine facts [station key] then the text as the reader sees
 **HEADLINE** Fire · Expression · grow · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.clash.year]
 Fire loosens your tongue, and a family plan comes loose
 
-**TODAY CARRIES** Fire over Earth · state grow [ENERGY expression · day.grow.b]
+**TODAY CARRIES** pillar 丙辰 · Fire over Earth · state grow [ENERGY expression · day.grow.b]
 Fire brings Expression, a gift your chart is glad of. You come up with jokes and sketches quickly today, then pick which ones to share.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -35,7 +35,7 @@ _Compound check: 99 words, 8 sentences; clean_
 **HEADLINE** Metal · Order · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.clash.month]
 Metal sharpens you, and work pushes back
 
-**TODAY CARRIES** Metal over Fire · state need [ENERGY order · day.need.a]
+**TODAY CARRIES** pillar 庚午 · Metal over Fire · state need [ENERGY order · day.need.a]
 Metal brings Order, the firm lines your chart runs short of. Today you put your strength in one clear direction, though finishing what you start takes your own effort.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -75,7 +75,7 @@ _Compound check: 104 words, 10 sentences; word "work" ×3_
 **HEADLINE** Wood · Body · release · lift Leans against you · loudness 2 [TEMPLATED tpl_almanac · head.energy.body.release + TEMPLATED tpl_almanac · head.land.frame.month]
 Wood makes you dig in, and work gathers pace
 
-**TODAY CARRIES** Wood over Metal · state core_over [ENERGY body · day.core_over.a]
+**TODAY CARRIES** pillar 甲申 · Wood over Metal · state core_over [ENERGY body · day.core_over.a]
 Wood brings more Body, your own energy, when your chart does better without it. You push harder than the hours call for, at a cost to your stamina.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -109,7 +109,7 @@ _Compound check: 90 words, 8 sentences; clean_
 **HEADLINE** Earth · Action · grow · lift Lifts you · loudness 3 [TEMPLATED tpl_almanac · head.energy.action.grow + TEMPLATED tpl_almanac · head.land.punish.hour]
 Earth widens your reach, and the young test your patience
 
-**TODAY CARRIES** Earth over Earth · state need [ENERGY action · day.need.b]
+**TODAY CARRIES** pillar 戊戌 · Earth over Earth · state need [ENERGY action · day.need.b]
 Earth brings Action, the drive your chart wants. When a way to earn shows up today, you make the first move yourself.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -143,7 +143,7 @@ _Compound check: 79 words, 8 sentences; clean_
 **HEADLINE** Water · Mind · release · lift Weighs on you · loudness 4 [TEMPLATED tpl_almanac · head.energy.mind.release + TEMPLATED tpl_almanac · head.land.clash.day]
 Water keeps you in your head, and home shifts
 
-**TODAY CARRIES** Water over Water · state heavy [ENERGY mind · day.heavy.b]
+**TODAY CARRIES** pillar 壬子 · Water over Water · state heavy [ENERGY mind · day.heavy.b]
 Water brings Mind, more thought than your chart can use. Plans stay on paper today, as you think a step past where thinking helps.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -186,7 +186,7 @@ _Compound check: 87 words, 10 sentences; word "home" ×3; word "plan" ×3_
 **HEADLINE** Fire · Expression · grow · lift Leans with you · loudness 1 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.frame.year]
 Fire loosens your tongue, and your family gathers round
 
-**TODAY CARRIES** Fire over Wood · state grow [ENERGY expression · day.grow.a]
+**TODAY CARRIES** pillar 丙寅 · Fire over Wood · state grow [ENERGY expression · day.grow.a]
 Fire brings Expression, an outlet that does your chart good. You work fast with hands and words today, while something worth showing starts to form.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -220,7 +220,7 @@ _Compound check: 94 words, 8 sentences; clean_
 **HEADLINE** Metal · Order · grow · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.harm.day]
 Metal sharpens you, and a small word at home stings
 
-**TODAY CARRIES** Metal over Earth · state need [ENERGY order · day.need.a]
+**TODAY CARRIES** pillar 辛丑 · Metal over Earth · state need [ENERGY order · day.need.a]
 Metal brings Order, the firm lines your chart runs short of. Today you put your strength in one clear direction, though finishing what you start takes your own effort.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -260,7 +260,7 @@ _Compound check: 122 words, 9 sentences; clean_
 **HEADLINE** Water · Mind · release · lift Even · loudness 3 [TEMPLATED tpl_almanac · head.energy.mind.release + TEMPLATED tpl_almanac · head.land.punish.hour]
 Water keeps you in your head, and the young test your patience
 
-**TODAY CARRIES** Water over Earth · state heavy [ENERGY mind · day.heavy.a]
+**TODAY CARRIES** pillar 壬戌 · Water over Earth · state heavy [ENERGY mind · day.heavy.a]
 Water brings Mind, a support that weighs on your chart today. You turn the same thoughts over without settling them, while the hours you meant for doing slip past.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -297,7 +297,7 @@ _Compound check: 93 words, 8 sentences; clean_
 **HEADLINE** Wood · Body · release · lift Leans against you · loudness 3 [TEMPLATED tpl_almanac · head.energy.body.release + TEMPLATED tpl_almanac · head.land.bind.month]
 Wood makes you dig in, and a work alliance takes shape
 
-**TODAY CARRIES** Wood over Earth · state core_over [ENERGY body · day.core_over.a]
+**TODAY CARRIES** pillar 乙丑 · Wood over Earth · state core_over [ENERGY body · day.core_over.a]
 Wood brings more Body, your own energy, when your chart does better without it. You push harder than the hours call for, at a cost to your stamina.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -337,7 +337,7 @@ _Compound check: 93 words, 8 sentences; clean_
 **HEADLINE** Water · Mind · release · lift Even · loudness 5 [TEMPLATED tpl_almanac · head.energy.mind.release + TEMPLATED tpl_almanac · head.land.clash.month]
 Water keeps you in your head, and work pushes back
 
-**TODAY CARRIES** Water over Fire · state heavy [ENERGY mind · day.heavy.a]
+**TODAY CARRIES** pillar 壬午 · Water over Fire · state heavy [ENERGY mind · day.heavy.a]
 Water brings Mind, a support that weighs on your chart today. You turn the same thoughts over without settling them, while the hours you meant for doing slip past.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -380,7 +380,7 @@ _Compound check: 122 words, 11 sentences; word "work" ×4; word "today" ×3; wor
 **HEADLINE** Metal · Order · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.punish.hour]
 Metal sharpens you, and the young test your patience
 
-**TODAY CARRIES** Metal over Earth · state need [ENERGY order · day.need.a]
+**TODAY CARRIES** pillar 庚戌 · Metal over Earth · state need [ENERGY order · day.need.a]
 Metal brings Order, the firm lines your chart runs short of. Today you put your strength in one clear direction, though finishing what you start takes your own effort.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -423,7 +423,7 @@ _Compound check: 125 words, 11 sentences; clean_
 **HEADLINE** Water · Mind · release · lift Leans against you · loudness 3 [TEMPLATED tpl_almanac · head.energy.mind.release + TEMPLATED tpl_almanac · head.land.bind.month]
 Water keeps you in your head, and a work alliance takes shape
 
-**TODAY CARRIES** Water over Earth · state heavy [ENERGY mind · day.heavy.b]
+**TODAY CARRIES** pillar 癸丑 · Water over Earth · state heavy [ENERGY mind · day.heavy.b]
 Water brings Mind, more thought than your chart can use. Plans stay on paper today, as you think a step past where thinking helps.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -463,7 +463,7 @@ _Compound check: 90 words, 8 sentences; clean_
 **HEADLINE** Fire · Mind · release · lift Leans against you · loudness 3 [TEMPLATED tpl_almanac · head.energy.mind.release + TEMPLATED tpl_almanac · head.land.clash.year]
 Fire keeps you in your head, and a family plan comes loose
 
-**TODAY CARRIES** Fire over Fire · state heavy [ENERGY mind · day.heavy.b]
+**TODAY CARRIES** pillar 丁巳 · Fire over Fire · state heavy [ENERGY mind · day.heavy.b]
 Fire brings Mind, more thought than your chart can use. Plans stay on paper today, as you think a step past where thinking helps.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -500,7 +500,7 @@ _Compound check: 91 words, 8 sentences; word "plan" ×3_
 **HEADLINE** Earth · Body · release · lift Leans against you · loudness 2 [TEMPLATED tpl_almanac · head.energy.body.release + TEMPLATED tpl_almanac · head.land.bind.year]
 Earth makes you dig in, and your first home calls you back
 
-**TODAY CARRIES** Earth over Wood · state core_over [ENERGY body · day.core_over.b]
+**TODAY CARRIES** pillar 戊寅 · Earth over Wood · state core_over [ENERGY body · day.core_over.b]
 Earth brings more Body, the energy you are made of, when it weighs on you. You take on more than your share, while the people near you carry the extra load.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -537,7 +537,7 @@ _Compound check: 106 words, 8 sentences; clean_
 **HEADLINE** Earth · Body · release · lift Even · loudness 2 [TEMPLATED tpl_almanac · head.energy.body.release + TEMPLATED tpl_almanac · head.land.frame.day]
 Earth makes you dig in, and a home matter gathers force
 
-**TODAY CARRIES** Earth over Water · state core_over [ENERGY body · day.core_over.b]
+**TODAY CARRIES** pillar 己亥 · Earth over Water · state core_over [ENERGY body · day.core_over.b]
 Earth brings more Body, the energy you are made of, when it weighs on you. You take on more than your share, while the people near you carry the extra load.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -571,7 +571,7 @@ _Compound check: 95 words, 8 sentences; close "you take …" ×2_
 **HEADLINE** Metal · Expression · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.star.tianyi]
 Metal loosens your tongue, and someone with standing helps
 
-**TODAY CARRIES** Metal over Metal · state grow [ENERGY expression · day.grow.b]
+**TODAY CARRIES** pillar 庚申 · Metal over Metal · state grow [ENERGY expression · day.grow.b]
 Metal brings Expression, a gift your chart is glad of. You come up with jokes and sketches quickly today, then pick which ones to share.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -596,7 +596,7 @@ _Compound check: 81 words, 8 sentences; "You" opens 50% of sentences_
 **HEADLINE** Wood · Order · grow · lift Leans with you · loudness 4 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.clash.month]
 Wood sharpens you, and work pushes back
 
-**TODAY CARRIES** Wood over Earth · state grow [ENERGY order · day.grow.b]
+**TODAY CARRIES** pillar 甲戌 · Wood over Earth · state grow [ENERGY order · day.grow.b]
 Wood brings Order, a discipline your chart benefits from. You hold your work to a standard that gets checked today, and the care behind it has to show.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -636,7 +636,7 @@ _Compound check: 102 words, 10 sentences; word "work" ×4_
 **HEADLINE** Metal · Expression · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.clash.hour]
 Metal loosens your tongue, and a plan for later moves
 
-**TODAY CARRIES** Metal over Wood · state grow [ENERGY expression · day.grow.b]
+**TODAY CARRIES** pillar 辛卯 · Metal over Wood · state grow [ENERGY expression · day.grow.b]
 Metal brings Expression, a gift your chart is glad of. You come up with jokes and sketches quickly today, then pick which ones to share.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -676,7 +676,7 @@ _Compound check: 126 words, 11 sentences; word "later" ×4_
 **HEADLINE** Water · Action · grow · lift Even · loudness 1 [TEMPLATED tpl_almanac · head.energy.action.grow + TEMPLATED tpl_almanac · head.star.tiande]
 Water widens your reach, and the day's edges soften
 
-**TODAY CARRIES** Water over Fire · state grow [ENERGY action · day.grow.a]
+**TODAY CARRIES** pillar 壬午 · Water over Fire · state grow [ENERGY action · day.grow.a]
 Water brings Action, a push your chart welcomes. Each task you pick up today wants a little more drive, while your effort carries further than it did yesterday.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -707,7 +707,7 @@ _Compound check: 86 words, 8 sentences; joint "while" ×2_
 **HEADLINE** Earth · Mind · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.mind.grow + TEMPLATED tpl_almanac · head.land.clash.day]
 Earth feeds your thinking, and home shifts
 
-**TODAY CARRIES** Earth over Fire · state grow [ENERGY mind · day.grow.b]
+**TODAY CARRIES** pillar 戊午 · Earth over Fire · state grow [ENERGY mind · day.grow.b]
 Earth brings Mind, backing that builds you up. You read and study with ease today, though what you take in needs your full attention.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -747,7 +747,7 @@ _Compound check: 92 words, 10 sentences; word "home" ×3_
 **HEADLINE** Water · Expression · even · lift Even · loudness 2 [TEMPLATED tpl_almanac · head.energy.expression.even + TEMPLATED tpl_almanac · head.land.frame.day]
 Water lets you speak plainly, and a home matter gathers force
 
-**TODAY CARRIES** Water over Metal · state even [ENERGY expression · day.even.b]
+**TODAY CARRIES** pillar 壬申 · Water over Metal · state even [ENERGY expression · day.even.b]
 Water brings Expression, at a level that neither lifts nor tires you. You talk easily today, and your words come out without effort.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -781,7 +781,7 @@ _Compound check: 86 words, 8 sentences; clean_
 **HEADLINE** Metal · Body · even · lift Even · loudness 5 [TEMPLATED tpl_almanac · head.energy.body.even + TEMPLATED tpl_almanac · head.return]
 Metal keeps you level, and your own day comes round
 
-**TODAY CARRIES** Metal over Water · state core_even [ENERGY body · day.core_even.b]
+**TODAY CARRIES** pillar 庚子 · Metal over Water · state core_even [ENERGY body · day.core_even.b]
 Metal brings more Body, a measure of strength that fits you well. You stay on centre today and match your effort to each task you meet.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -818,7 +818,7 @@ _Compound check: 103 words, 10 sentences; word "day" ×4; word "today" ×3_
 **HEADLINE** Metal · Body · even · lift Even · loudness 1 [TEMPLATED tpl_almanac · head.energy.body.even + TEMPLATED tpl_almanac · head.star.taohua]
 Metal keeps you level, and eyes turn your way
 
-**TODAY CARRIES** Metal over Metal · state core_even [ENERGY body · day.core_even.a]
+**TODAY CARRIES** pillar 辛酉 · Metal over Metal · state core_even [ENERGY body · day.core_even.a]
 Metal brings more Body, your own energy, to a chart that stands in balance. It adds a firm push without tipping you over, while your pace stays your own.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -849,7 +849,7 @@ _Compound check: 82 words, 8 sentences; clean_
 **HEADLINE** Water · Expression · even · lift Leans with you · loudness 4 [TEMPLATED tpl_almanac · head.energy.expression.even + TEMPLATED tpl_almanac · head.land.clash.day]
 Water lets you speak plainly, and home shifts
 
-**TODAY CARRIES** Water over Fire · state even [ENERGY expression · day.even.a]
+**TODAY CARRIES** pillar 壬午 · Water over Fire · state even [ENERGY expression · day.even.a]
 Water brings Expression, a gentle measure that suits you. You talk and make things at your usual pace today, while nothing pushes you to say more.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -889,7 +889,7 @@ _Compound check: 91 words, 10 sentences; word "home" ×3_
 **HEADLINE** Fire · Order · grow · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.harm.month]
 Fire sharpens you, and something at work quietly sours
 
-**TODAY CARRIES** Fire over Water · state grow [ENERGY order · day.grow.b]
+**TODAY CARRIES** pillar 丙子 · Fire over Water · state grow [ENERGY order · day.grow.b]
 Fire brings Order, a discipline your chart benefits from. You hold your work to a standard that gets checked today, and the care behind it has to show.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -929,7 +929,7 @@ _Compound check: 116 words, 9 sentences; word "work" ×4_
 **HEADLINE** Water · Order · grow · lift Leans with you · loudness 2 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.bind.hour]
 Water sharpens you, and someone younger leans closer
 
-**TODAY CARRIES** Water over Earth · state grow [ENERGY order · day.grow.a]
+**TODAY CARRIES** pillar 壬戌 · Water over Earth · state grow [ENERGY order · day.grow.a]
 Water brings Order, guidance your chart puts to good use. You take one clear request or rule as your course today and carry it out yourself.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -963,7 +963,7 @@ _Compound check: 93 words, 8 sentences; clean_
 **HEADLINE** Wood · Expression · grow · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.harm.day]
 Wood loosens your tongue, and a small word at home stings
 
-**TODAY CARRIES** Wood over Earth · state need [ENERGY expression · day.need.b]
+**TODAY CARRIES** pillar 甲戌 · Wood over Earth · state need [ENERGY expression · day.need.b]
 Wood brings Expression, a voice your chart wants. You find words easily today and say some of what you have held back.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -994,7 +994,7 @@ _Compound check: 114 words, 9 sentences; clean_
 **HEADLINE** Wood · Expression · grow · lift Even · loudness 4 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.mark.month]
 Wood loosens your tongue, and a new month begins
 
-**TODAY CARRIES** Wood over Metal · state need [ENERGY expression · day.need.a]
+**TODAY CARRIES** pillar 甲申 · Wood over Metal · state need [ENERGY expression · day.need.a]
 Wood brings Expression, an outlet your chart runs short of. Something you make or say today wants a listener, though you choose whether to let it out.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -1031,7 +1031,7 @@ _Compound check: 94 words, 10 sentences; word "month" ×4; word "today" ×3_
 **HEADLINE** Metal · Expression · release · lift Leans against you · loudness 5 [TEMPLATED tpl_almanac · head.energy.expression.release + TEMPLATED tpl_almanac · head.land.clash.day]
 Metal draws on your reserves, and home shifts
 
-**TODAY CARRIES** Metal over Wood · state heavy [ENERGY expression · day.heavy.a]
+**TODAY CARRIES** pillar 庚寅 · Metal over Wood · state heavy [ENERGY expression · day.heavy.a]
 Metal brings Expression, an outlet your chart does better without. You say things before you weigh them today, and a careless remark costs you some goodwill.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -1065,7 +1065,7 @@ _Compound check: 118 words, 11 sentences; word "home" ×4_
 **HEADLINE** Water · Action · grow · lift Leans with you · loudness 1 [TEMPLATED tpl_almanac · head.energy.action.grow + TEMPLATED tpl_almanac · head.star.yima]
 Water widens your reach, and the road calls
 
-**TODAY CARRIES** Water over Metal · state need [ENERGY action · day.need.b]
+**TODAY CARRIES** pillar 壬申 · Water over Metal · state need [ENERGY action · day.need.b]
 Water brings Action, the drive your chart wants. When a way to earn shows up today, you make the first move yourself.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -1096,7 +1096,7 @@ _Compound check: 84 words, 8 sentences; clean_
 **HEADLINE** Wood · Order · grow · lift Leans with you · loudness 5 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.mark.year]
 Wood sharpens you, and spring opens the year
 
-**TODAY CARRIES** Wood over Wood · state need [ENERGY order · day.need.b]
+**TODAY CARRIES** pillar 甲寅 · Wood over Wood · state need [ENERGY order · day.need.b]
 Wood brings Order, an energy your chart wants. You work inside a frame of rules and deadlines today and see each task through.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -1124,7 +1124,7 @@ _Compound check: 88 words, 10 sentences; word "year" ×4; word "today" ×3_
 **HEADLINE** Metal · Action · release · lift Weighs on you · loudness 4 [TEMPLATED tpl_almanac · head.energy.action.release + TEMPLATED tpl_almanac · head.land.clash.day]
 Metal piles tasks on you, and home shifts
 
-**TODAY CARRIES** Metal over Earth · state heavy [ENERGY action · day.heavy.a]
+**TODAY CARRIES** pillar 庚戌 · Metal over Earth · state heavy [ENERGY action · day.heavy.a]
 Metal brings Action, an energy your chart does better without. You take on offers and demands past your strength, as each one drains what you need elsewhere.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -1164,7 +1164,7 @@ _Compound check: 98 words, 10 sentences; word "home" ×3_
 **HEADLINE** Wood · Mind · grow · lift Even · loudness 3 [TEMPLATED tpl_almanac · head.energy.mind.grow + TEMPLATED tpl_almanac · head.land.clash.year]
 Wood feeds your thinking, and a family plan comes loose
 
-**TODAY CARRIES** Wood over Water · state need [ENERGY mind · day.need.a]
+**TODAY CARRIES** pillar 甲子 · Wood over Water · state need [ENERGY mind · day.need.a]
 Wood brings Mind, a support your chart runs short of. You meet a clear thought or a kind word today, and whether you take it in is your choice.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -1192,7 +1192,7 @@ _Compound check: 101 words, 8 sentences; clean_
 **HEADLINE** Water · Order · release · lift Leans against you · loudness 3 [TEMPLATED tpl_almanac · head.energy.order.release + TEMPLATED tpl_almanac · head.land.clash.month]
 Water presses on you, and work pushes back
 
-**TODAY CARRIES** Water over Earth · state heavy [ENERGY order · day.heavy.b]
+**TODAY CARRIES** pillar 壬辰 · Water over Earth · state heavy [ENERGY order · day.heavy.b]
 Water brings Order, more weight than your chart wants. When a deadline tightens or a rule bites, you put more effort into the same result.
 
 **UNDERNEATH** resists [TEMPLATED tpl_almanac · ground.resists]
@@ -1229,7 +1229,7 @@ _Compound check: 93 words, 8 sentences; clean_
 **HEADLINE** Wood · Mind · grow · lift Even · loudness 4 [TEMPLATED tpl_almanac · head.energy.mind.grow + TEMPLATED tpl_almanac · head.land.clash.day]
 Wood feeds your thinking, and home shifts
 
-**TODAY CARRIES** Wood over Earth · state need [ENERGY mind · day.need.b]
+**TODAY CARRIES** pillar 甲戌 · Wood over Earth · state need [ENERGY mind · day.need.b]
 Wood brings Mind, the energy that nourishes you and one your chart wants. Today you find someone who backs you unprompted, and your thinking stands on firmer ground.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -1272,7 +1272,7 @@ _Compound check: 94 words, 10 sentences; word "home" ×3_
 **HEADLINE** Water · Order · release · lift Leans against you · loudness 2 [TEMPLATED tpl_almanac · head.energy.order.release + TEMPLATED tpl_almanac · head.star.tianyi]
 Water presses on you, and someone with standing helps
 
-**TODAY CARRIES** Water over Water · state heavy [ENERGY order · day.heavy.a]
+**TODAY CARRIES** pillar 癸亥 · Water over Water · state heavy [ENERGY order · day.heavy.a]
 Water brings Order, a strain your chart would sooner be spared. You get demands from several sides at once, and each one wants its answer first.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -1303,7 +1303,7 @@ _Compound check: 85 words, 8 sentences; "You" opens 50% of sentences_
 **HEADLINE** Fire · Action · release · lift Weighs on you · loudness 2 [TEMPLATED tpl_almanac · head.energy.action.release + TEMPLATED tpl_almanac · head.land.repeat.month]
 Fire piles tasks on you, and work goes over old ground
 
-**TODAY CARRIES** Fire over Fire · state heavy [ENERGY action · day.heavy.a]
+**TODAY CARRIES** pillar 丙午 · Fire over Fire · state heavy [ENERGY action · day.heavy.a]
 Fire brings Action, an energy your chart does better without. You take on offers and demands past your strength, as each one drains what you need elsewhere.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -1340,7 +1340,7 @@ _Compound check: 107 words, 9 sentences; word "take" ×4; word "task" ×3; word 
 **HEADLINE** Metal · Expression · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.repeat.hour]
 Metal loosens your tongue, and a long plan loops back
 
-**TODAY CARRIES** Metal over Metal · state grow [ENERGY expression · day.grow.a]
+**TODAY CARRIES** pillar 辛酉 · Metal over Metal · state grow [ENERGY expression · day.grow.a]
 Metal brings Expression, an outlet that does your chart good. You work fast with hands and words today, while something worth showing starts to form.
 
 **UNDERNEATH** matches [TEMPLATED tpl_almanac · ground.matches]
@@ -1377,7 +1377,7 @@ _Compound check: 111 words, 9 sentences; "You" opens 44% of sentences_
 **HEADLINE** Earth · Action · even · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.action.even + TEMPLATED tpl_almanac · head.land.bind.year]
 Earth gives you a fair load, and your first home calls you back
 
-**TODAY CARRIES** Earth over Metal · state even [ENERGY action · day.even.a]
+**TODAY CARRIES** pillar 己酉 · Earth over Metal · state even [ENERGY action · day.even.a]
 Earth brings Action, a share of work that suits your chart. You put in a normal day's effort, and what you earn keeps pace with it.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -1405,7 +1405,7 @@ _Compound check: 101 words, 8 sentences; clean_
 **HEADLINE** Earth · Order · release · lift Even · loudness 2 [TEMPLATED tpl_almanac · head.energy.order.release + TEMPLATED tpl_almanac · head.land.harm.hour]
 Earth presses on you, and someone younger pulls away
 
-**TODAY CARRIES** Earth over Metal · state heavy [ENERGY order · day.heavy.a]
+**TODAY CARRIES** pillar 己酉 · Earth over Metal · state heavy [ENERGY order · day.heavy.a]
 Earth brings Order, a strain your chart would sooner be spared. You get demands from several sides at once, and each one wants its answer first.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -1433,7 +1433,7 @@ _Compound check: 104 words, 8 sentences; clean_
 **HEADLINE** Earth · Mind · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.mind.grow + TEMPLATED tpl_almanac · head.land.bind.year]
 Earth feeds your thinking, and your first home calls you back
 
-**TODAY CARRIES** Earth over Metal · state grow [ENERGY mind · day.grow.a]
+**TODAY CARRIES** pillar 己酉 · Earth over Metal · state grow [ENERGY mind · day.grow.a]
 Earth brings Mind, a support that strengthens your chart. You come back to a question you have carried for a while, and seeing it through takes patience.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -1473,7 +1473,7 @@ _Compound check: 102 words, 8 sentences; clean_
 **HEADLINE** Earth · Expression · grow · lift Lifts you · loudness 4 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.clash.month]
 Earth loosens your tongue, and work pushes back
 
-**TODAY CARRIES** Earth over Metal · state need [ENERGY expression · day.need.a]
+**TODAY CARRIES** pillar 己酉 · Earth over Metal · state need [ENERGY expression · day.need.a]
 Earth brings Expression, an outlet your chart runs short of. Something you make or say today wants a listener, though you choose whether to let it out.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]

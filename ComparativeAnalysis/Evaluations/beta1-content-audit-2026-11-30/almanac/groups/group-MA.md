@@ -7,7 +7,7 @@ Each block: **PART** engine facts [station key] then the text as the reader sees
 **HEADLINE** Fire · Expression · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.harm.year]
 Fire loosens your tongue, and an older relative's remark hurts
 
-**THE MONTH CARRIES** Fire over Metal · state grow [ENERGY expression · month.grow.b]
+**THE MONTH CARRIES** pillar 丁酉 · Fire over Metal · state grow [ENERGY expression · month.grow.b]
 Fire brings Expression for a whole month, a flow your chart is glad of. You send words and handiwork out to more people, while the making fills your evenings.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -44,7 +44,7 @@ _Compound check: 101 words, 8 sentences; clean_
 **HEADLINE** Earth · Action · grow · lift Even · loudness 1 [TEMPLATED tpl_almanac · head.energy.action.grow]
 Earth widens your reach
 
-**THE MONTH CARRIES** Earth over Water · state need [ENERGY action · month.need.b]
+**THE MONTH CARRIES** pillar 己亥 · Earth over Water · state need [ENERGY action · month.need.b]
 Earth brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each wants a quick decision.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -75,7 +75,7 @@ _Compound check: 73 words, 8 sentences; clean_
 **HEADLINE** Metal · Order · grow · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.punish.year]
 Metal sharpens you, and a family quarrel returns
 
-**THE MONTH CARRIES** Metal over Earth · state need [ENERGY order · month.need.b]
+**THE MONTH CARRIES** pillar 辛丑 · Metal over Earth · state need [ENERGY order · month.need.b]
 Metal brings Order this month, a discipline your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -112,7 +112,7 @@ _Compound check: 93 words, 8 sentences; clean_
 **HEADLINE** Water · Mind · release · lift Weighs on you · loudness 4 [TEMPLATED tpl_almanac · head.energy.mind.release + TEMPLATED tpl_almanac · head.land.punish.month]
 Water keeps you in your head, and a work dispute grinds on
 
-**THE MONTH CARRIES** Water over Wood · state heavy [ENERGY mind · month.heavy.b]
+**THE MONTH CARRIES** pillar 癸卯 · Water over Wood · state heavy [ENERGY mind · month.heavy.b]
 Water brings Mind this month, more comfort than your chart can use. For weeks you hold plans on paper and give each one another round of thought.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -149,7 +149,7 @@ _Compound check: 99 words, 8 sentences; word "week" ×3_
 **HEADLINE** Wood · Body · release · lift Even · loudness 1 [TEMPLATED tpl_almanac · head.energy.body.release]
 Wood makes you dig in
 
-**THE MONTH CARRIES** Wood over Fire · state core_over [ENERGY body · month.core_over.b]
+**THE MONTH CARRIES** pillar 乙巳 · Wood over Fire · state core_over [ENERGY body · month.core_over.b]
 Wood brings more Body this month, an energy your chart does better without. Week on week you grow more stubborn, while small disagreements turn into stand-offs you keep alive.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -180,7 +180,7 @@ _Compound check: 82 words, 8 sentences; word "energy" ×3; close "you meet …" 
 **HEADLINE** Fire · Expression · grow · lift Lifts you · loudness 3 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.clash.hour]
 Fire loosens your tongue, and a plan for later moves
 
-**THE MONTH CARRIES** Fire over Earth · state grow [ENERGY expression · month.grow.b]
+**THE MONTH CARRIES** pillar 丁未 · Fire over Earth · state grow [ENERGY expression · month.grow.b]
 Fire brings Expression for a whole month, a flow your chart is glad of. You send words and handiwork out to more people, while the making fills your evenings.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -220,7 +220,7 @@ _Compound check: 103 words, 8 sentences; joint "while" ×3_
 **HEADLINE** Earth · Body · release · lift Even · loudness 2 [TEMPLATED tpl_almanac · head.energy.body.release + TEMPLATED tpl_almanac · head.land.frame.day]
 Earth makes you dig in, and a home matter gathers force
 
-**THE MONTH CARRIES** Earth over Water · state core_over [ENERGY body · month.core_over.b]
+**THE MONTH CARRIES** pillar 己亥 · Earth over Water · state core_over [ENERGY body · month.core_over.b]
 Earth brings more Body this month, an energy your chart does better without. Week on week you grow more stubborn, while small disagreements turn into stand-offs you keep alive.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -254,7 +254,7 @@ _Compound check: 97 words, 8 sentences; word "week" ×3_
 **HEADLINE** Metal · Expression · grow · lift Leans with you · loudness 1 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.frame.hour]
 Metal loosens your tongue, and plans for later gain strength
 
-**THE MONTH CARRIES** Metal over Earth · state grow [ENERGY expression · month.grow.b]
+**THE MONTH CARRIES** pillar 辛丑 · Metal over Earth · state grow [ENERGY expression · month.grow.b]
 Metal brings Expression for a whole month, a flow your chart is glad of. You send words and handiwork out to more people, while the making fills your evenings.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -288,7 +288,7 @@ _Compound check: 99 words, 8 sentences; clean_
 **HEADLINE** Water · Action · grow · lift Lifts you · loudness 3 [TEMPLATED tpl_almanac · head.energy.action.grow + TEMPLATED tpl_almanac · head.land.clash.hour]
 Water widens your reach, and a plan for later moves
 
-**THE MONTH CARRIES** Water over Wood · state grow [ENERGY action · month.grow.b]
+**THE MONTH CARRIES** pillar 癸卯 · Water over Wood · state grow [ENERGY action · month.grow.b]
 Water brings Action for a whole month, a drive your chart takes gladly. You trade and take paid work at a quicker pace, while each fresh deal wants its own hours.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -325,7 +325,7 @@ _Compound check: 105 words, 8 sentences; joint "while" ×3_
 **HEADLINE** Wood · Order · grow · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.clash.year]
 Wood sharpens you, and a family plan comes loose
 
-**THE MONTH CARRIES** Wood over Fire · state grow [ENERGY order · month.grow.b]
+**THE MONTH CARRIES** pillar 乙巳 · Wood over Fire · state grow [ENERGY order · month.grow.b]
 Wood brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines give your weeks clear edges, while you give up some freedom to keep to them.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -362,7 +362,7 @@ _Compound check: 105 words, 8 sentences; joint "while" ×2_
 **HEADLINE** Earth · Mind · grow · lift Leans with you · loudness 1 [TEMPLATED tpl_almanac · head.energy.mind.grow]
 Earth feeds your thinking
 
-**THE MONTH CARRIES** Earth over Water · state grow [ENERGY mind · month.grow.b]
+**THE MONTH CARRIES** pillar 己亥 · Earth over Water · state grow [ENERGY mind · month.grow.b]
 Earth brings Mind for a whole month, a comfort your chart is pleased to have. Between busy days you find calm evenings, and they help only when you rest in them.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -393,7 +393,7 @@ _Compound check: 79 words, 8 sentences; clean_
 **HEADLINE** Metal · Body · even · lift Leans with you · loudness 4 [TEMPLATED tpl_almanac · head.energy.body.even + TEMPLATED tpl_almanac · head.land.clash.month]
 Metal keeps you level, and work pushes back
 
-**THE MONTH CARRIES** Metal over Earth · state core_even [ENERGY body · month.core_even.b]
+**THE MONTH CARRIES** pillar 辛丑 · Metal over Earth · state core_even [ENERGY body · month.core_even.b]
 Metal brings more Body for a whole month, an amount your chart meets on equal terms. Strength and will stay at their normal setting while you carry your usual loads.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -433,7 +433,7 @@ _Compound check: 89 words, 8 sentences; clean_
 **HEADLINE** Water · Expression · even · lift Even · loudness 3 [TEMPLATED tpl_almanac · head.energy.expression.even + TEMPLATED tpl_almanac · head.land.punish.day]
 Water lets you speak plainly, and an old row at home flares up
 
-**THE MONTH CARRIES** Water over Wood · state even [ENERGY expression · month.even.b]
+**THE MONTH CARRIES** pillar 癸卯 · Water over Wood · state even [ENERGY expression · month.even.b]
 Water brings Expression for a whole month, a share your chart carries comfortably. What you write and make goes out at your normal rate.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -470,7 +470,7 @@ _Compound check: 94 words, 8 sentences; clean_
 **HEADLINE** Wood · Action · even · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.action.even + TEMPLATED tpl_almanac · head.land.clash.year]
 Wood gives you a fair load, and a family plan comes loose
 
-**THE MONTH CARRIES** Wood over Fire · state even [ENERGY action · month.even.b]
+**THE MONTH CARRIES** pillar 乙巳 · Wood over Fire · state even [ENERGY action · month.even.b]
 Wood brings Action for a whole month, a level your chart meets evenly. Money comes in at its regular rate while you put in the effort your days normally carry.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -504,7 +504,7 @@ _Compound check: 104 words, 8 sentences; joint "while" ×2_
 **HEADLINE** Water · Order · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.bind.day]
 Water sharpens you, and home draws you closer
 
-**THE MONTH CARRIES** Water over Wood · state grow [ENERGY order · month.grow]
+**THE MONTH CARRIES** pillar 壬寅 · Water over Wood · state grow [ENERGY order · month.grow]
 Water brings Order this month, more of a discipline that serves your chart. Your role grows firmer, while you answer for more of the work around it.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -541,7 +541,7 @@ _Compound check: 95 words, 8 sentences; clean_
 **HEADLINE** Metal · Mind · release · lift Leans against you · loudness 3 [TEMPLATED tpl_almanac · head.energy.mind.release + TEMPLATED tpl_almanac · head.land.bind.month]
 Metal keeps you in your head, and a work alliance takes shape
 
-**THE MONTH CARRIES** Metal over Earth · state heavy [ENERGY mind · month.heavy.b]
+**THE MONTH CARRIES** pillar 辛丑 · Metal over Earth · state heavy [ENERGY mind · month.heavy.b]
 Metal brings Mind this month, more comfort than your chart can use. For weeks you hold plans on paper and give each one another round of thought.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -575,7 +575,7 @@ _Compound check: 90 words, 8 sentences; word "week" ×3_
 **HEADLINE** Wood · Expression · grow · lift Leans with you · loudness 3 [TEMPLATED tpl_almanac · head.energy.expression.grow + TEMPLATED tpl_almanac · head.land.clash.year]
 Wood loosens your tongue, and a family plan comes loose
 
-**THE MONTH CARRIES** Wood over Fire · state need [ENERGY expression · month.need.b]
+**THE MONTH CARRIES** pillar 乙巳 · Wood over Fire · state need [ENERGY expression · month.need.b]
 Wood brings Expression this month, a voice your chart wants. You put unspoken thoughts into words, while listeners turn up who want to hear you.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -609,7 +609,7 @@ _Compound check: 100 words, 8 sentences; joint "while" ×2_
 **HEADLINE** Metal · Expression · release · lift Even · loudness 3 [TEMPLATED tpl_almanac · head.energy.expression.release + TEMPLATED tpl_almanac · head.land.clash.year]
 Metal draws on your reserves, and a family plan comes loose
 
-**THE MONTH CARRIES** Metal over Water · state heavy [ENERGY expression · month.heavy]
+**THE MONTH CARRIES** pillar 庚子 · Metal over Water · state heavy [ENERGY expression · month.heavy]
 Metal brings Expression for a whole month, more than your chart can use. You start many things and show them early, as your strength runs low by the last week.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -643,7 +643,7 @@ _Compound check: 108 words, 8 sentences; clean_
 **HEADLINE** Fire · Body · grow · lift Even · loudness 3 [TEMPLATED tpl_almanac · head.energy.body.grow + TEMPLATED tpl_almanac · head.land.clash.hour]
 Fire steadies you, and a plan for later moves
 
-**THE MONTH CARRIES** Fire over Metal · state core_under [ENERGY body · month.core_under.b]
+**THE MONTH CARRIES** pillar 丁酉 · Fire over Metal · state core_under [ENERGY body · month.core_under.b]
 Fire brings more Body for a whole month, a support your chart welcomes. You get your stamina back in legs and lungs, while the extra force wants an outlet in your days.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -683,7 +683,7 @@ _Compound check: 102 words, 8 sentences; joint "while" ×3_
 **HEADLINE** Metal · Action · release · lift Weighs on you · loudness 3 [TEMPLATED tpl_almanac · head.energy.action.release + TEMPLATED tpl_almanac · head.land.punish.month]
 Metal piles tasks on you, and a work dispute grinds on
 
-**THE MONTH CARRIES** Metal over Earth · state heavy [ENERGY action · month.heavy.b]
+**THE MONTH CARRIES** pillar 辛丑 · Metal over Earth · state heavy [ENERGY action · month.heavy.b]
 Metal brings Action this month, more than your chart can use. You say yes to offers and errands until your days have no slack left.
 
 **UNDERNEATH** feeds [TEMPLATED tpl_almanac · ground.feeds]
@@ -717,7 +717,7 @@ _Compound check: 97 words, 8 sentences; clean_
 **HEADLINE** Water · Order · release · lift Even · loudness 2 [TEMPLATED tpl_almanac · head.energy.order.release + TEMPLATED tpl_almanac · head.land.harm.day]
 Water presses on you, and a small word at home stings
 
-**THE MONTH CARRIES** Water over Wood · state heavy [ENERGY order · month.heavy.b]
+**THE MONTH CARRIES** pillar 癸卯 · Water over Wood · state heavy [ENERGY order · month.heavy.b]
 Water brings Order this month, more control than your chart can use. You answer checks and demands from above until your days run to someone else's plan.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -754,7 +754,7 @@ _Compound check: 99 words, 8 sentences; word "small" ×3_
 **HEADLINE** Wood · Mind · grow · lift Leans with you · loudness 1 [TEMPLATED tpl_almanac · head.energy.mind.grow]
 Wood feeds your thinking
 
-**THE MONTH CARRIES** Wood over Fire · state need [ENERGY mind · month.need.b]
+**THE MONTH CARRIES** pillar 乙巳 · Wood over Fire · state need [ENERGY mind · month.need.b]
 Wood brings Mind this month, a support your chart wants. You accept help from an unexpected side, though taking it in costs you a slower week.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -785,7 +785,7 @@ _Compound check: 77 words, 8 sentences; close "you meet …" ×2_
 **HEADLINE** Fire · Order · grow · lift Even · loudness 3 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.punish.hour]
 Fire sharpens you, and the young test your patience
 
-**THE MONTH CARRIES** Fire over Metal · state need [ENERGY order · month.need.b]
+**THE MONTH CARRIES** pillar 丁酉 · Fire over Metal · state need [ENERGY order · month.need.b]
 Fire brings Order this month, a discipline your chart runs short of. You work to clearer lines set by someone above you, and your weeks get a firmer frame.
 
 **UNDERNEATH** presses [TEMPLATED tpl_almanac · ground.presses]
@@ -825,7 +825,7 @@ _Compound check: 92 words, 8 sentences; clean_
 **HEADLINE** Metal · Order · grow · lift Lifts you · loudness 2 [TEMPLATED tpl_almanac · head.energy.order.grow + TEMPLATED tpl_almanac · head.land.frame.year]
 Metal sharpens you, and your family gathers round
 
-**THE MONTH CARRIES** Metal over Water · state grow [ENERGY order · month.grow]
+**THE MONTH CARRIES** pillar 庚子 · Metal over Water · state grow [ENERGY order · month.grow]
 Metal brings Order this month, more of a discipline that serves your chart. Your role grows firmer, while you answer for more of the work around it.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
@@ -859,7 +859,7 @@ _Compound check: 95 words, 8 sentences; joint "while" ×2_
 **HEADLINE** Metal · Body · grow · lift Even · loudness 4 [TEMPLATED tpl_almanac · head.energy.body.grow + TEMPLATED tpl_almanac · head.land.clash.month]
 Metal steadies you, and work pushes back
 
-**THE MONTH CARRIES** Metal over Water · state core_under [ENERGY body · month.core_under]
+**THE MONTH CARRIES** pillar 庚子 · Metal over Water · state core_under [ENERGY body · month.core_under]
 Metal brings more Body this month, a strength your chart runs short of. As your will gathers weight week by week, you take on bigger loads.
 
 **UNDERNEATH** drains [TEMPLATED tpl_almanac · ground.drains]
