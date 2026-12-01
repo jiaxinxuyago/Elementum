@@ -81,7 +81,8 @@ import { K2_FUNCTIONS } from '../../content/k2.js';
 import { JOURNEY_DEFS } from './journeyDefs.js';
 import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
-import { EnergyLadder, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
+import { EnergyLadder, NameRung, DomainMap, ArtSlot, PERSONA_ART, Equation } from './EnergyJourney.jsx';
+import { WheelMotion, WheelFocus } from './WheelMotion.jsx';
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
 import { resolveAlmanac } from '../dashboard/almanac/almanacResolve.js';
@@ -194,8 +195,11 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   const [kwOpen, setKwOpen] = useState(null);      // the keyword sheet (owner 2026-10-14): {word, text, pole, fnLabel}
   const [dotOpen, setDotOpen] = useState(null);    // wheel-dot float — the element's relation with the core
   const [sheetEl, setSheetEl] = useState(null);    // THE MERGE: the energy sheet (replaces the dot card)
-  const [wheelView, setWheelViewS] = useState(readWheelView); // THE MERGE: 'do' (arrows, the default) | 'amt'
-  const setWheelView = (v) => { setWheelViewS(v); try { localStorage.setItem(WHEEL_VIEW_KEY, v); } catch { /* storage off */ } };
+  // THE MERGE: 'do' (arrows, the default) | 'amt'. The wheel in motion (owner WM4, 2026-12-01, dev only) opens on
+  // Dominance ('amt') and keeps its own stored choice, so the older default is untouched for the live site.
+  const wheelKey = DP2 ? `${WHEEL_VIEW_KEY}.wm` : WHEEL_VIEW_KEY;
+  const [wheelView, setWheelViewS] = useState(() => { if (!DP2) return readWheelView(); try { return localStorage.getItem(wheelKey) || 'amt'; } catch { return 'amt'; } });
+  const setWheelView = (v) => { setWheelViewS(v); try { localStorage.setItem(wheelKey, v); } catch { /* storage off */ } };
   const [storyOn, setStoryOn] = useState(false);   // THE MERGE: the first reading's eight cards
   const storyDoneRef = useRef(false);
   const [storyStart, setStoryStart] = useState(0);
@@ -639,7 +643,11 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   } : null;
 
   // the wheel with its arrows (THE MERGE), shared by the merged beats and the V5 album
-  const mergedWheel = merged ? (
+  // PROTOTYPE (owner 2026-12-01, dev only): the wheel in motion, no arrows; see WheelMotion.jsx
+  const wheelProps = merged ? { m, g: merged, view: wheelView, centerCls, centerSrc, onSeal: () => goScreen('run'), onDot: (el) => setSheetEl(el), fnNoun, Use, Disc } : null;
+  const mergedWheel = merged && DP2 ? (
+    <WheelMotion {...wheelProps} wheelRef={wheelRef} hidden={!!sheetEl && screen === 'catalogue'} />
+  ) : merged ? (
                       <div className={`wheel mg-wheel${wheelView === 'do' ? ' mg-do' : ''}`} ref={wheelRef} aria-label="Dominance wheel: tap any energy to open its sheet">
                         <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={() => goScreen('run')} />
                         <WheelArrows m={m} g={merged} />
@@ -915,13 +923,18 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         <div className="mg-wthead">
                           <span className="sec-eyebrow mg-ey">YOUR FIVE ENERGIES</span>
                           <div className="mg-seg" role="group" aria-label="Wheel view">
+                            {DP2 ? <>
+                              <button type="button" aria-pressed={wheelView === 'amt'} onClick={() => setWheelView('amt')}>Dominance</button>
+                              <button type="button" aria-pressed={wheelView === 'do'} onClick={() => setWheelView('do')}>Relations</button>
+                            </> : <>
                             <button type="button" aria-pressed={wheelView === 'do'} onClick={() => setWheelView('do')}>What they do to you</button>
                             <button type="button" aria-pressed={wheelView === 'amt'} onClick={() => setWheelView('amt')}>By amount</button>
+                            </>}
                           </div>
                           {SC_LIVE ? <button type="button" className="sharebtn iconly mg-wshare" aria-label="Share your identity card" onClick={() => setShowShare(true)}><Use id="ico-share" /></button> : null}
                         </div>
                         {mergedWheel}
-                        <p className="mg-whint">Tap an energy. Tap the seal for how you run.</p>
+                        <p className="mg-whint">{DP2 ? 'Tap an energy to read what it does for you. Tap the sign for how you run.' : 'Tap an energy. Tap the seal for how you run.'}</p>
                       </div>
                     )} />
                 )}
@@ -1587,6 +1600,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
           behind an energy page or a domain reading and is there on back */}
       {MERGE_V1 && merged && sheetEl && screen === 'catalogue' && (
         <EnergySheet row={merged.rows[sheetEl]} first={merged.first === sheetEl} Use={Use} DOM={DOM} cover={EJ_LIVE}
+          focus={DP2 ? <WheelFocus {...wheelProps} focus={sheetEl} fromRef={wheelRef} /> : null}
+          relation={DP2 && !merged.rows[sheetEl].isCore ? <Equation s={buildElementScreen(m, sheetEl)} m={m} Use={Use} InkDot={InkDot} mini condition={m.condition} /> : null}
           art={V5_LIVE ? heroSheet.src : IS_DEV_TOOLS} artTodo={heroSheet.painted || stripSheet.painted ? null : energyHero(sheetEl, dmStem)} strip={stripSheet.painted ? stripSheet.src : null}
           onClose={() => setSheetEl(null)}
           onRead={() => goElement(sheetEl)}
