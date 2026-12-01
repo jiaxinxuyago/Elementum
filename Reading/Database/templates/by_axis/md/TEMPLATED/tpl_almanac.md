@@ -20,7 +20,7 @@
 | `units.ENERGY action · day.even.a` | {el} brings Action, a share of work that suits your chart. You put in a normal day's effort, and what you earn keeps pace with it. |
 | `units.ENERGY action · day.even.b` | {el} brings Action, an even measure your chart carries without strain. You take jobs one by one today, while each pays back in step with your effort. |
 | `units.ENERGY action · day.grow.a` | {el} brings Action, a push your chart welcomes. Each task you pick up today wants a little more drive, while your effort carries further than it did yesterday. |
-| `units.ENERGY action · day.grow.b` | {el} brings Action, more of an energy that serves your chart. You find useful work today and choose where your effort goes. |
+| `units.ENERGY action · day.grow.b` | {el} brings Action, more of an energy that serves your chart. You spot useful work today and choose where your effort goes. |
 | `units.ENERGY action · day.heavy.a` | {el} brings Action, an energy your chart does better without. You take on offers and demands past your strength, as each one drains what you need elsewhere. |
 | `units.ENERGY action · day.heavy.b` | {el} brings Action, more effort and drive than your chart can use. Whatever you gain today costs you more strength than it gives back. |
 | `units.ENERGY action · day.need.a` | {el} brings Action, an energy your chart runs short of. You notice a chance to earn or to go further today, and chasing it takes your own push. |
@@ -28,16 +28,16 @@
 | `units.ENERGY action · month.even` | {el} brings Action this month, in a measure your chart takes without strain. You give each week your normal hours of effort, while pay keeps step with them. |
 | `units.ENERGY action · month.even.b` | {el} brings Action for a whole month, a level your chart meets evenly. Money comes in at its regular rate while you put in the effort your days normally carry. |
 | `units.ENERGY action · month.grow` | {el} brings Action this month, more of an energy that serves your chart. Week by week you pick up new jobs, and each one claims a share of your hours. |
-| `units.ENERGY action · month.grow.b` | {el} brings Action for a whole month, a drive your chart takes gladly. You trade and take paid work at a quicker pace, while each fresh deal wants its own hours. |
+| `units.ENERGY action · month.grow.b` | {el} brings Action for a whole month, a drive your chart takes gladly. You trade and pick up paid work at a quicker pace, while each fresh deal wants its own hours. |
 | `units.ENERGY action · month.heavy` | {el} brings Action for a whole month, a pull your chart would rather set down. On too many fronts you meet demands, and by the third week your effort is spread thin. |
 | `units.ENERGY action · month.heavy.b` | {el} brings Action this month, more than your chart can use. You say yes to offers and errands until your days have no slack left. |
 | `units.ENERGY action · month.need` | {el} brings Action for a whole month, an energy your chart runs short of. At work and in trade you find new openings, and each one needs your own push. |
-| `units.ENERGY action · month.need.b` | {el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each wants a quick decision. |
+| `units.ENERGY action · month.need.b` | {el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each needs a quick decision. |
 | `units.ENERGY action · year.even` | {el} brings Action for a whole year, a steady current through your working life. Each season sets the usual pace for your effort and your earnings. |
 | `units.ENERGY action · year.grow` | {el} brings Action for a whole year, more of an energy that serves your chart. A fresh field opens with every season, and each one calls for harder effort from you. |
 | `units.ENERGY action · year.heavy` | {el} brings Action for a whole year, more drive than your chart can use. Chances pull at you from every side, and each one takes a share of your strength. |
 | `units.ENERGY action · year.need` | {el} brings Action for a whole year, an energy your chart runs short of. Your efforts stretch into new places, where you have to build something that lasts. |
-| `units.ENERGY body · day.core_even.a` | {el} brings more Body, your own energy, to a chart that stands in balance. It adds a firm push without tipping you over, while your pace stays your own. |
+| `units.ENERGY body · day.core_even.a` | {el} brings more Body, your own energy, to a chart that stands in balance. It adds a firm push without tipping you over, while your rhythm stays your own. |
 | `units.ENERGY body · day.core_even.b` | {el} brings more Body, a measure of strength that fits you well. You stay on centre today and match your effort to each task you meet. |
 | `units.ENERGY body · day.core_over.a` | {el} brings more Body, your own energy, when your chart does better without it. You push harder than the hours call for, at a cost to your stamina. |
 | `units.ENERGY body · day.core_over.b` | {el} brings more Body, the energy you are made of, when it weighs on you. You take on more than your share, while the people near you carry the extra load. |
@@ -52,7 +52,7 @@
 | `units.ENERGY body · year.core_even` | {el} brings more Body for a whole year, a measured flow of your own energy. Your pace stays even from spring to winter. |
 | `units.ENERGY body · year.core_over` | {el} brings more Body for a whole year, a strength that weighs on your chart. Others give way to you often, while the year shows where your force stops helping. |
 | `units.ENERGY body · year.core_under` | {el} brings more Body for a whole year, a strength your chart runs short of. Your footing grows firmer as the seasons turn, while the year wants you on your own feet. |
-| `units.ENERGY expression · day.even.a` | {el} brings Expression, a gentle measure that suits you. You talk and make things at your usual pace today, while nothing pushes you to say more. |
+| `units.ENERGY expression · day.even.a` | {el} brings Expression, a gentle measure that suits you. You talk and make things in your ordinary way today, while nothing pushes you to say more. |
 | `units.ENERGY expression · day.even.b` | {el} brings Expression, at a level that neither lifts nor tires you. You talk easily today, and your words come out without effort. |
 | `units.ENERGY expression · day.grow.a` | {el} brings Expression, an outlet that does your chart good. You work fast with hands and words today, while something worth showing starts to form. |
 | `units.ENERGY expression · day.grow.b` | {el} brings Expression, a gift your chart is glad of. You come up with jokes and sketches quickly today, then pick which ones to share. |
@@ -60,7 +60,7 @@
 | `units.ENERGY expression · day.heavy.b` | {el} brings Expression, more output than your chart can use. Bit by bit you spend your energy on chatter and small chores today. |
 | `units.ENERGY expression · day.need.a` | {el} brings Expression, an outlet your chart runs short of. Something you make or say today wants a listener, though you choose whether to let it out. |
 | `units.ENERGY expression · day.need.b` | {el} brings Expression, a voice your chart wants. You find words easily today and say some of what you have held back. |
-| `units.ENERGY expression · month.even` | {el} brings Expression this month, sitting evenly in your chart. You talk and make things in your usual way, at a pace that suits you. |
+| `units.ENERGY expression · month.even` | {el} brings Expression this month, sitting evenly in your chart. You talk and make things as you normally do, at a rhythm that suits you. |
 | `units.ENERGY expression · month.even.b` | {el} brings Expression for a whole month, a share your chart carries comfortably. What you write and make goes out at your normal rate. |
 | `units.ENERGY expression · month.grow` | {el} brings Expression this month, more of an outlet that serves your chart. You share more of what you make, and each reply wants more of your time. |
 | `units.ENERGY expression · month.grow.b` | {el} brings Expression for a whole month, a flow your chart is glad of. You send words and handiwork out to more people, while the making fills your evenings. |
@@ -99,11 +99,11 @@
 | `units.ENERGY order · day.heavy.a` | {el} brings Order, a strain your chart would sooner be spared. You get demands from several sides at once, and each one wants its answer first. |
 | `units.ENERGY order · day.heavy.b` | {el} brings Order, more weight than your chart wants. When a deadline tightens or a rule bites, you put more effort into the same result. |
 | `units.ENERGY order · day.need.a` | {el} brings Order, the firm lines your chart runs short of. Today you put your strength in one clear direction, though finishing what you start takes your own effort. |
-| `units.ENERGY order · day.need.b` | {el} brings Order, an energy your chart wants. You work inside a frame of rules and deadlines today and see each task through. |
+| `units.ENERGY order · day.need.b` | {el} brings Order, an energy your chart wants. You work inside a frame of rules and set times today and see each task through. |
 | `units.ENERGY order · month.even` | {el} brings Order this month, a fair measure of duty for your chart. You meet deadlines at a sensible pace, and each fits the effort you usually give. |
 | `units.ENERGY order · month.even.b` | {el} brings Order for a whole month, an even portion of rules and deadlines. You fit the duties that land on your desk into a normal week. |
 | `units.ENERGY order · month.grow` | {el} brings Order this month, more of a discipline that serves your chart. Your role grows firmer, while you answer for more of the work around it. |
-| `units.ENERGY order · month.grow.b` | {el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines give your weeks clear edges, while you give up some freedom to keep to them. |
+| `units.ENERGY order · month.grow.b` | {el} brings Order for a whole month, a guiding hand your chart welcomes. Rules and deadlines put clear edges on your weeks, while you give up some freedom to keep to them. |
 | `units.ENERGY order · month.heavy` | {el} brings Order for a whole month, a weight your chart does better without. Reports and rules fill your weeks, while your own plans wait under the pile. |
 | `units.ENERGY order · month.heavy.b` | {el} brings Order this month, more control than your chart can use. You answer checks and demands from above until your days run to someone else's plan. |
 | `units.ENERGY order · month.need` | {el} brings Order for a whole month, a frame your chart wants. Set hours and clear duties mark out your weeks, while you fill the space inside them. |
@@ -237,8 +237,8 @@
 | `units.PUSH · clash.month` | A settled plan at work comes loose today. Read your day. |
 | `units.PUSH · clash.year` | Something in your first home shifts today. Read your day. |
 | `units.PUSH · mark.birthday` | Your birthday opens a new year today. Read your year. |
-| `units.PUSH · mark.decade` | A different season of your life begins this year. Read your year. |
-| `units.PUSH · mark.gate` | The next ten years of your life take shape this year. Read your year. |
+| `units.PUSH · mark.decade` | The next ten years of your life take shape this year. Read your year. |
+| `units.PUSH · mark.gate` | A different season of your life begins this year. Read your year. |
 | `units.PUSH · mark.month` | The month changes today. Read your month. |
 | `units.PUSH · mark.year` | The new year opens today. Read your year. |
 | `units.PUSH · punish.day` | An old friction at home returns today. Read your day. |
@@ -252,7 +252,7 @@
 | `units.STAR tianyi · day` | You get help from someone with standing, an elder or a near stranger who owes you no favour. You pay for it with a little pride. |
 | `units.STAR yima · day` | You spend the day on the move, with a trip, an errand across town or a change of place. Your plans stretch to fit the distance. |
 | `units.STAR yuede · day` | You hit a setback today that carries something useful inside it. The gain in it comes out only through your own work. |
-| `units.TEMPLATED tpl_almanac · echo.day` | At home you carry the month's pressure and the day's at once, along with a partner or the people you live with. |
+| `units.TEMPLATED tpl_almanac · echo.day` | At home, with a partner or the people you live with, you carry the month's pressure and the day's at once. |
 | `units.TEMPLATED tpl_almanac · echo.hour` | You meet the month's pull and the day's together in your plans for later and with the young people in your life. |
 | `units.TEMPLATED tpl_almanac · echo.month` | Today you meet the pressure the month has put on your work again, now at its sharpest. |
 | `units.TEMPLATED tpl_almanac · echo.year` | With the family you grew up in, you take the month's strain and the day's together as one load. |
@@ -307,7 +307,7 @@
 | `units.TEMPLATED tpl_almanac · head.land.clash.day` | home shifts |
 | `units.TEMPLATED tpl_almanac · head.land.clash.hour` | a plan for later moves |
 | `units.TEMPLATED tpl_almanac · head.land.clash.month` | work pushes back |
-| `units.TEMPLATED tpl_almanac · head.land.clash.year` | a family plan comes loose |
+| `units.TEMPLATED tpl_almanac · head.land.clash.year` | a family plan comes undone |
 | `units.TEMPLATED tpl_almanac · head.land.frame.day` | a home matter gathers force |
 | `units.TEMPLATED tpl_almanac · head.land.frame.hour` | plans for later gain strength |
 | `units.TEMPLATED tpl_almanac · head.land.frame.month` | work gathers pace |
@@ -344,7 +344,7 @@
 | `units.TEMPLATED tpl_almanac · land.day.clash.day` | A plan at home changes at short notice, with a partner or whoever you live with. You give up the evening you had set aside. |
 | `units.TEMPLATED tpl_almanac · land.day.clash.hour` | Something you promised for later gets pushed back, a visit with someone younger or a step in a long project. The delay costs you a piece of their trust and your own timetable. |
 | `units.TEMPLATED tpl_almanac · land.day.clash.month` | A plan you settled at work comes loose, and someone asks you to defend it. You spend time and patience on the case that you had meant for other tasks. |
-| `units.TEMPLATED tpl_almanac · land.day.clash.year` | News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you a slice of your plans. |
+| `units.TEMPLATED tpl_almanac · land.day.clash.year` | News from the family you grew up in changes an arrangement without warning, a visit moved or a date dropped. You rework your day around it, and that costs you a slice of your time. |
 | `units.TEMPLATED tpl_almanac · land.day.frame.day` | Home gathers strength, with a partner or the people you live with pulling the same way. Shared chores call for every pair of hands, your own included. |
 | `units.TEMPLATED tpl_almanac · land.day.frame.hour` | Younger people take up your ideas, and an aim for the years to come picks up speed. You steer something you set going earlier, and it claims more of your hours than you expected. |
 | `units.TEMPLATED tpl_almanac · land.day.frame.month` | Momentum builds at work, and people line up behind a task you care about. Out in front, you give it more hours than you meant to. |
@@ -361,7 +361,7 @@
 | `units.TEMPLATED tpl_almanac · land.day.repeat.hour` | Something meant for later returns in nearly its first form, or a young person puts the same question twice. You answer a second time, more clearly than the first, which costs you time. |
 | `units.TEMPLATED tpl_almanac · land.day.repeat.month` | You pick up a task you thought was finished, or sit through a meeting on familiar points. The same steps take fresh hours, while your newer work waits behind them. |
 | `units.TEMPLATED tpl_almanac · land.day.repeat.year` | You hear your family tell a familiar tale once more, in its usual way. This time one part of it points at you, which costs you some of your calm. |
-| `units.TEMPLATED tpl_almanac · land.month.bind.day` | You tie yourself more firmly to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care. |
+| `units.TEMPLATED tpl_almanac · land.month.bind.day` | You tie yourself more closely to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care. |
 | `units.TEMPLATED tpl_almanac · land.month.bind.hour` | You grow nearer this month to the people after you, a child, a younger relative or someone you train. Small gestures of care pass between you, and they take your time in return. |
 | `units.TEMPLATED tpl_almanac · land.month.bind.month` | You tie your work closer to a colleague or a client this month through an agreement. Its terms take your care week by week. |
 | `units.TEMPLATED tpl_almanac · land.month.bind.year` | You spend more of this month with the family you grew up in, over visits, old recipes or a shared decision. Their claims on your time grow along with the closeness. |
@@ -369,23 +369,23 @@
 | `units.TEMPLATED tpl_almanac · land.month.clash.hour` | Long projects come apart and take new shapes this month, while the young people around you change course. Some hopes you counted on fall away, while you keep track of the rest with close attention. |
 | `units.TEMPLATED tpl_almanac · land.month.clash.month` | A role or a routine at work gives way this month. You rebuild it in a new shape, at the cost of weeks of steady footing. |
 | `units.TEMPLATED tpl_almanac · land.month.clash.year` | Something settled in the family you grew up in shifts this month, a role among siblings or who looks after whom. You lose your old place in it, while the new one is not yet clear. |
-| `units.TEMPLATED tpl_almanac · land.month.frame.day` | You back a shared plan this month with a partner or the people you live with, and it gains strength. Over the weeks, your share of the work behind it grows. |
+| `units.TEMPLATED tpl_almanac · land.month.frame.day` | You back a shared plan this month with a partner or the people you live with, and it gains strength. Over the weeks, your part of the work behind it grows. |
 | `units.TEMPLATED tpl_almanac · land.month.frame.hour` | Things you mean to build gather support this month, as young people around you bring fresh energy to them. You give more of your time as a long project takes on weight. |
 | `units.TEMPLATED tpl_almanac · land.month.frame.month` | You work with new people this month as tasks fall into place and work builds speed. The momentum adds to your load, beyond what you had planned for the month. |
-| `units.TEMPLATED tpl_almanac · land.month.frame.year` | You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes often, while answering it fills your weekends. |
-| `units.TEMPLATED tpl_almanac · land.month.harm.day` | You and a partner or the people you live with misread each other in small ways this month. Each one is small, though together they wear down your evenings. |
+| `units.TEMPLATED tpl_almanac · land.month.frame.year` | You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes again and again, while answering it fills your weekends. |
+| `units.TEMPLATED tpl_almanac · land.month.harm.day` | You and a partner or the people you live with misread each other in small ways this month. Each slip is slight, though together they wear down your evenings. |
 | `units.TEMPLATED tpl_almanac · land.month.harm.hour` | You notice a quiet gap opening this month between you and someone you teach or look after. Words do little to close it, and it costs you time instead. |
 | `units.TEMPLATED tpl_almanac · land.month.harm.month` | Small slights pile up at work this month, a credit not given or a message left unread. You keep your own record straight through each one, and it costs you some calm. |
-| `units.TEMPLATED tpl_almanac · land.month.harm.year` | You run into a coolness in the family you grew up in this month, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them. |
+| `units.TEMPLATED tpl_almanac · land.month.harm.year` | This month you run into a coolness in the family you grew up in, from a word taken badly or a call left unreturned. The distance costs you some of the warmth between you and them. |
 | `units.TEMPLATED tpl_almanac · land.month.punish.day` | An old sore point at home keeps coming back this month, usually over who does what. You lose some patience each round, and the weeks give you little rest between them. |
 | `units.TEMPLATED tpl_almanac · land.month.punish.hour` | A long plan keeps catching on the same problem this month, while someone younger pushes against your rules. You lose some calm each time you hold your line. |
 | `units.TEMPLATED tpl_almanac · land.month.punish.month` | The same friction at work keeps coming back all month, a process that jams or a rule few people like. Week after week, you put your effort into the way round it. |
-| `units.TEMPLATED tpl_almanac · land.month.punish.year` | A family grievance from years back stays alive through this month, raised at each visit or call. You carry its weight between visits, as each mention reopens it. |
+| `units.TEMPLATED tpl_almanac · land.month.punish.year` | A family grievance from years back stays alive through this month, raised at each visit or call. You carry its weight in between, as every mention reopens it. |
 | `units.TEMPLATED tpl_almanac · land.quiet` | No strong pull lands on your chart this time. You meet the period at the pace its energy sets. |
 | `units.TEMPLATED tpl_almanac · land.void` | Today falls in a gap in your chart that opens two days in every twelve. Check twice anything you start today, because it stands on thin ground. |
 | `units.TEMPLATED tpl_almanac · mark.birthday` | Today starts your next year of age. You carry the last one into it, what it taught you and what it cost. |
 | `units.TEMPLATED tpl_almanac · mark.decade` | Around this part of the year you enter a new ten-year cycle of your life. You see each year inside it against this new backdrop. |
-| `units.TEMPLATED tpl_almanac · mark.gate` | One ten-year stretch in your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward. |
+| `units.TEMPLATED tpl_almanac · mark.gate` | One stretch of your life gives way to the next in this season. You bring the years behind you into it, and a fresh side of yourself comes forward. |
 | `units.TEMPLATED tpl_almanac · mark.month` | A new month in your chart starts today, under a different energy. In the first days you notice which of your habits still fit. |
 | `units.TEMPLATED tpl_almanac · mark.year` | A new year in your chart begins today, and its energy runs until next February. You notice the change in pace before you put a name to it. |
 | `units.TEMPLATED tpl_almanac · pillar.return` | Today repeats the day you were born on in a sixty-day cycle, which happens six times a year. You take a second look at what you began two months back. |
