@@ -1022,7 +1022,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         pair head, the law's picture line, the presence bar. Then the
                         boxes and the cards (EnergyJourney.jsx). The previous cards sit
                         under the switch. */}
-                    <NameRung s={elScreen} r={m.byEl[elScreen.el]} towers={towers} strip={DP2 && stripPage.painted ? stripPage.src : null} art={heroPage.src} artTodo={heroPage.painted ? null : energyHero(elScreen.el, dmStem)} Use={Use} InkDot={InkDot} />
+                    <NameRung s={elScreen} r={{ ...m.byEl[elScreen.el], head: merged?.rows[elScreen.el]?.head }} towers={towers} strip={DP2 && stripPage.painted ? stripPage.src : null} art={heroPage.src} artTodo={heroPage.painted ? null : energyHero(elScreen.el, dmStem)} Use={Use} InkDot={InkDot} />
                     {/* the five rungs under the cover (owner CC4 A, 2026-11-29) */}
                     {merged ? <EnergyRungs stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
                     <EnergyLadder s={elScreen} m={m} condition={m.condition} dm={dm} art={heroPage.src} Use={Use} InkDot={InkDot} DOM={DOM} MetricBars={MetricBars}

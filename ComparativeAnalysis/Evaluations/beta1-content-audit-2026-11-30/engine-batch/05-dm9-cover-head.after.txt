@@ -1,0 +1,6 @@
+birth {"year":1995,"month":4,"day":29,"hour":18} · energy page: fire
+cover headline row (.ej-nline): ["Fire forges the Blade\n· THE FORGE SOFTENS THE BLADE"]
+pair headline span: ["Fire forges the Blade"]
+birth {"year":1962,"month":4,"day":17,"hour":14} · energy page: water
+cover headline row (.ej-nline): ["Water wakes the Vine\n· RAIN RAISES THE FOREST"]
+pair headline span: ["Water wakes the Vine"]

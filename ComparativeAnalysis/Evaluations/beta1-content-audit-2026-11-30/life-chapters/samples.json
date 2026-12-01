@@ -1,0 +1,298 @@
+[
+ {
+  "code": "P-1",
+  "finding": "LC-B3",
+  "rule": "A Home Chapter line about the past or the present speaks of the reader at home and the people they live with, and never states that the reader has or had a partner.",
+  "size": 15,
+  "note": "Owner decision not yet made: may a line assume the reader lives with anyone at all? These samples take the conservative reading. The reader is the subject of every sentence, and the people at home appear only as an object (\"the people closest to you\", \"other people's standards\"), and no line says the reader lives with anyone. Coming lines and the Love domain lines keep \"a partner\" and are not touched.",
+  "samples": [
+   {
+    "key": "ENERGY body · chapter.day.grow.lived",
+    "where": "Life Chapters, Home Chapter (ages 35 to 47), the chapter line for a reader who has lived it, Body energy the chart welcomes",
+    "old": "From your mid-thirties to your late forties you drew on {el}, your own energy, and your chart was the better for it. A partner met you as an equal, and the household made you sturdier. You learned to lean on yourself first and on others by choice.",
+    "new": "From your mid-thirties to your late forties you drew on {el}, your own energy, and your chart was the better for it. You stood as an equal at home and said your piece before a household decision was made. You learned to lean on yourself first and on others by choice."
+   },
+   {
+    "key": "ENERGY mind · chapter.day.grow.now",
+    "where": "Life Chapters, Home Chapter, the chapter line for a reader who is in it now, Mind energy the chart welcomes",
+    "old": "Since your mid-thirties you have come home to {el}, the energy of Mind, and your chart is grateful for it. A partner has been your sounding board, and home is where you read, rest and recover. You think things through out loud now, and the answers come quicker.",
+    "new": "Since your mid-thirties you have come home to {el}, the energy of Mind, and your chart is grateful for it. You read and rest there and take each worry to the people closest to you before it grows. You think things through aloud now, and the answers come quicker."
+   },
+   {
+    "key": "ENERGY order · chapter.day.release.now",
+    "where": "Life Chapters, Home Chapter, the chapter line for a reader who is in it now, Order energy the chart works against",
+    "old": "Since your mid-thirties you have kept a home under {el}, the energy of Order, one that works against your chart. You live with duties, a partner with strong views and a household that runs to the clock. You bend more than you would choose, and a walk with someone who hears you out straightens you by morning.",
+    "new": "Since your mid-thirties you have lived at home with {el}, the energy of Order, which works against your chart. You answer to duties at home, to other people's standards and to a household that runs to the clock. You bend more than you would choose, then take back your own pace on the evenings you keep free.",
+    "note": "Also carries LC-4 (no \"under {el}\") and LC-6 (Order is carried by the reader's own pace, so the walk is gone)."
+   }
+  ]
+ },
+ {
+  "code": "P-2",
+  "finding": "LC-B2 + LC-B4",
+  "rule": "A year or decade line says what the reader meets and does with the energy and what it asks of them, and stops before the event or the return.",
+  "size": 25,
+  "note": "25 units on this page: the 9 base year landings (LC-B2) and about 16 welcome lines (LC-B4). The year landings and the year lines also show on Your Almanac's Year page, so each of these rewrites changes that page too. The welcome decade lines (for example \"You build the kind of security that lets you stop counting\") follow the same rule and are not sampled here.",
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.year.clash.month",
+    "where": "Life Chapters, a year card, the line under \"Strikes your Month Gate\" (also Your Almanac, Year page)",
+    "old": "You leave a role or a team you have outgrown this year, by your choice or by theirs, and take everything you learned there with you.",
+    "new": "You meet a sharp strain between yourself and your role or team this year, and work out what you have outgrown before you act on it."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.year.clash.day",
+    "where": "Life Chapters, a year card, the line under \"Strikes your Day Gate\" (also Your Almanac, Year page)",
+    "old": "You change something at home this year, an address or the way the household runs, and give the change patience while it settles.",
+    "new": "You face a strong push to change how you live at home this year, and give every choice about it time to settle."
+   },
+   {
+    "key": "ENERGY action · year.need",
+    "where": "Life Chapters, a year card, the energy line for a year of Action when Action is the energy the chart is shortest of (also Your Almanac, Year page)",
+    "old": "This whole year you take in {el}, the energy of Action, a reach your chart runs short of. Each effort you make comes back to you as an offer, a payment or a plan that moves.",
+    "new": "This whole year you take in {el}, the energy of Action, a reach your chart runs short of. You put your effort into offers and practical plans, and each one asks you to follow it up the same week."
+   }
+  ]
+ },
+ {
+  "code": "P-3",
+  "finding": "LC-B1",
+  "rule": "A reader under 16 gets lines about school, friends and home, with no job, money, bills or partner in them.",
+  "size": 28,
+  "note": "All three are new lines with a proposed key, so \"old\" is the adult line a reader under 16 sees in that slot today. Proposed keys follow the two patterns already in the station: \".early\" for a child line (as in decade.<dir>.early.a) and a suffix on a landing (as in land.year.clash.month.late). The full batch is 10 \"decade now\" lines and 18 landings; the landings are shared with Your Almanac. The resolver change that picks them is the code half of the ruling.",
+  "samples": [
+   {
+    "key": "ENERGY action · decade.release.early.now",
+    "where": "Life Chapters, the current decade of a reader under 16, Action energy the chart works against (proposed new key)",
+    "old": "This decade you live with {el}, more Action than your chart can use, with money to manage and a household that leans on it. Each gain asks more work of you than it asks of others. You split the chores with someone close and keep a clear count of what your life costs to run.",
+    "new": "This decade {el} fills your week with Action your chart does better without, in clubs, chores and plans that all want you at once. You start more things than a week has afternoons for. You get further when you pick one, finish it and tell the next one to wait.",
+    "old_from": "ENERGY action · decade.release.now"
+   },
+   {
+    "key": "ENERGY body · decade.grow.early.now",
+    "where": "Life Chapters, the current decade of a reader under 16, Body energy the chart welcomes (proposed new key)",
+    "old": "You live this decade with {el}, your own energy, and your chart is glad of it. You stand straighter at work and among peers and hold ground you once gave away. You pay for it by sharing credit with equals, a price worth paying.",
+    "new": "This decade gives you more of {el}, your own energy, which your chart wants. You hold your own in class and on a team and say what you think when friends disagree. You share each win with the others, a fair price for a place among them.",
+    "old_from": "ENERGY body · decade.grow.now"
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.year.clash.month.early",
+    "where": "Life Chapters, a year card for a reader under 16, the line under \"Strikes your Month Gate\" (proposed new key, also Your Almanac, Year page)",
+    "old": "You leave a role or a team you have outgrown this year, by your choice or by theirs, and take everything you learned there with you.",
+    "new": "You find school changing sharply around you this year, in a class or among friends, and take it one week at a time.",
+    "old_from": "TEMPLATED tpl_almanac · land.year.clash.month"
+   }
+  ]
+ },
+ {
+  "code": "P-4",
+  "finding": "LC-B7",
+  "rule": "No page uses one opening frame or one carry word a third time, so openers and closes vary while each line keeps its meaning.",
+  "size": 120,
+  "note": "Five samples, one per frame the finding names: \"this chapter\" in the domain lines, \"a whole year\", \"a second year running\", \"This decade\" on a decade still to come, and the carry word \"hands\" with the clause \"than your chart can use\". The per-page check itself is a gate change and is not part of this sample. Owner decision not yet made: what a decade still to come opens on once \"This decade\" is kept for the current one. The sample uses \"In that decade\", which is true for any later decade; \"In your next decade\" would be false for a decade two steps away.",
+  "samples": [
+   {
+    "key": "ENERGY action · chapter_domain.Wealth.release",
+    "where": "Life Chapters, a chapter's \"Where it lands\" line with the Wealth chip, Action energy the chart works against",
+    "old": "In Wealth, you rest easier this chapter with a clear budget than with a bigger income, once every bill has a name and a date.",
+    "new": "In Wealth, you rest easier with a clear budget than with a bigger income, once every bill has a name and a date."
+   },
+   {
+    "key": "ENERGY order · year.heavy",
+    "where": "Life Chapters, a year card, the energy line for the first of two Order years the chart works against (also Your Almanac, Year page)",
+    "old": "For a whole year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then take back a quiet hour alone or talk with someone close.",
+    "new": "All year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then set your own pace for an evening or talk with someone close.",
+    "note": "The close also moves from \"a quiet hour alone\" to the reader's own pace (LC-6)."
+   },
+   {
+    "key": "ENERGY order · year.heavy.b",
+    "where": "Life Chapters, the next year card, the energy line for the second of the two Order years (also Your Almanac, Year page)",
+    "old": "For a second year running you carry {el}, the energy of Order, and the weight does not lift. You meet demands rolled over from last year and guard a few unhurried hours each week on purpose.",
+    "new": "You carry {el}, the energy of Order, into a second year and the weight does not lift. You meet the same demands again and guard a few unhurried hours each week on purpose."
+   },
+   {
+    "key": "ENERGY order · decade.release.coming.a",
+    "where": "Life Chapters, a decade still to come, Order energy the chart works against",
+    "old": "This decade you face {el} as deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and meet the pressure fresher than those around you.",
+    "new": "In that decade you face {el} in deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and go back to the pressure fresher than those around you."
+   },
+   {
+    "key": "ENERGY mind · decade.release.now",
+    "where": "Life Chapters, the current decade, Mind energy the chart works against",
+    "old": "This decade you meet {el}, more Mind than your chart can use, in plans that stay plans and help that comes unasked. You think a step too long before each move. You get the plans going by doing one thing at a time with your own hands.",
+    "new": "This decade you meet {el}, a Mind that pulls against your chart, in plans that stay plans and help that comes unasked. You think a step too long before each move. You get the plans going by finishing one plain job a day, a shelf put up or a letter posted."
+   }
+  ]
+ },
+ {
+  "code": "LC-1",
+  "finding": "LC-B5",
+  "rule": "A \"Working with it\" line has the reader as its subject, names the energy, and says what the reader does that feeds or eases it.",
+  "size": 9,
+  "note": "The model is the one line that passes today (\"You find your tongue and your appetite looser this chapter than your chart can use.\"). These lines have no {el} slot, so the energy is named by its function word (Order, Action) or, for Body, as \"your own energy\".",
+  "samples": [
+   {
+    "key": "ENERGY order · chapter_manual.release",
+    "where": "Life Chapters, the current chapter, the \"Working with it\" line, Order energy the chart works against",
+    "old": "This chapter presses on you from outside. You hold up best with something of your own it cannot reach, a friend, a slower pace or a quiet place.",
+    "new": "You answer to more Order this chapter than your chart can use, set mostly by others. You hold up best when you slow to your own pace and refuse one claim that is not yours."
+   },
+   {
+    "key": "ENERGY body · chapter_manual.release",
+    "where": "Life Chapters, the current chapter, the \"Working with it\" line, Body energy the chart works against",
+    "old": "This chapter fills you with more of your own strength than a day uses up. You are at your best spending it on hard work and on people who need what you know.",
+    "new": "You bring more of your own energy to this chapter than your chart needs, and it shows as stubbornness. You settle it when you give way to someone first on a small point.",
+    "note": "The old line told the reader to spend the strength on hard work, while the chapter line above names over-work as the cost. The new close is the act LC-6 gives to Body."
+   },
+   {
+    "key": "ENERGY action · chapter_manual.grow",
+    "where": "Life Chapters, the current chapter, the \"Working with it\" line, Action energy the chart welcomes",
+    "old": "This chapter rewards you for reaching. You gain most from the offers you take up and put to use straight away.",
+    "new": "You have Action on your side this chapter, the reach your chart welcomes. You use it best when you take up an offer the week it comes and do the first piece of work yourself.",
+    "note": "\"Rewards you\" and \"you gain most\" are gone under P-2 (no return stated)."
+   }
+  ]
+ },
+ {
+  "code": "LC-2",
+  "finding": "LC-B6",
+  "rule": "An \"Underneath\" line says in one clause what the reader notices and in the next names both elements with the locked relation word.",
+  "size": 32,
+  "note": "32 lines: the 20 ground lines rebuilt, and 12 second variants (.b) written in the same pass. A ground line is shared by all five functions, so \"what the reader notices\" has to stay general (\"the strain\" on an energy the chart works against, \"that help\" on one it welcomes) and leans on the chapter or decade line printed just above it. Owner decision not yet made: whether that general noun is concrete enough. The samples keep it general and add nothing the line above does not say.",
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_chapters · ground.feeds.release",
+    "where": "Life Chapters, the \"Underneath\" line of a chapter or decade whose energy the chart works against, when the ground feeds it",
+    "old": "You put the {e} down and it comes back, because the {g} underneath keeps feeding it.",
+    "new": "You notice the strain come back soon after each rest, because the {g} underneath keeps feeding the {e}."
+   },
+   {
+    "key": "TEMPLATED tpl_chapters · ground.matches.release.lived",
+    "where": "Life Chapters, the \"Underneath\" line of a lived chapter or decade whose energy the chart worked against, when the ground is the same element",
+    "old": "You learned the shape of the {e} by heart, since the {g} below it pulled one way from top to bottom.",
+    "new": "You met the strain at full strength through that time, since the {g} underneath matched the {e} above it."
+   },
+   {
+    "key": "TEMPLATED tpl_chapters · ground.presses.grow.lived",
+    "where": "Life Chapters, the \"Underneath\" line of a lived chapter or decade whose energy the chart welcomed, when it holds the ground down",
+    "old": "You had the {e} with work attached, because it spent its strength holding down the {g} below.",
+    "new": "You worked a little harder for that help in those years, because the {e} spent some of its strength holding down the {g} underneath."
+   }
+  ]
+ },
+ {
+  "code": "LC-3",
+  "finding": "LC-B8",
+  "rule": "A past decade that began at age 11 to 15 reads as school, friends and at most a first job, and no line says \"When you were small\" about years that run to 18.",
+  "size": 13,
+  "note": "13 lines: 10 new lines for a decade that starts at 11 to 15 (proposed key decade.<dir>.teen.a, so \"old\" is the adult line shown there today), and the opener of 3 child lines. The resolver change that picks the new key is code.",
+  "samples": [
+   {
+    "key": "ENERGY body · decade.grow.teen.a",
+    "where": "Life Chapters, a past decade that began at age 11 to 15, Body energy the chart welcomed (proposed new key)",
+    "old": "In those years {el} gave you the company of equals, colleagues and friends who matched your pace. You found a firmness in yourself and kept it.",
+    "new": "Through those years you met {el} in friends and classmates who matched your pace, on a team or across a desk. You learned to hold your ground with people your own age, and the habit stayed.",
+    "old_from": "ENERGY body · decade.grow.lived.a"
+   },
+   {
+    "key": "ENERGY order · decade.release.teen.a",
+    "where": "Life Chapters, a past decade that began at age 11 to 15, Order energy the chart worked against (proposed new key)",
+    "old": "You answered to {el} from above in these years, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself.",
+    "new": "In these years you answered to {el} through strict marking, exam dates and adults who set your timetable. You got through by keeping a pace of your own outside school hours.",
+    "old_from": "ENERGY order · decade.release.lived.a"
+   },
+   {
+    "key": "ENERGY body · decade.release.early.a",
+    "where": "Life Chapters, a past decade that began at age 10 or younger, Body energy the chart worked against",
+    "old": "When you were small you had more {el} than a child could hold, and every game turned into a contest. You worked off the extra in hours outdoors on your own and learned to win without a fight.",
+    "new": "In these years {el} gave you more force than a child could hold, and every game turned into a contest. You worked off the extra in hours outdoors on your own and learned to win without a fight.",
+    "note": "Only the opening clause changes, so that the line is true for a decade that runs to 18 or 19. The amount words and the close are left for LC-5 and LC-6 to settle in the batch."
+   }
+  ]
+ },
+ {
+  "code": "LC-4",
+  "finding": "LC-B9",
+  "rule": "An element name never follows \"on\", \"under\", \"bring\" or \"shaped by\", so that no line reads as real fire, water or earth.",
+  "size": 10,
+  "note": "Each sample was read with all five element names in the slot. The gate rule that refuses these phrases is a gate change and is not part of this sample.",
+  "samples": [
+   {
+    "key": "ENERGY mind · year.grow",
+    "where": "Life Chapters, a year card, the energy line for a year of Mind the chart welcomes (also Your Almanac, Year page)",
+    "old": "For a whole year you rest under {el}, the energy of Mind, a shelter your chart welcomes. Your thinking slows to a useful pace, with help offered before you ask for it.",
+    "new": "You have a whole year of {el}, the energy of Mind, a shelter your chart welcomes. You slow your thinking to a useful pace and say yes to help when someone offers it.",
+    "note": "The second sentence now has the reader as its subject and no longer says help will be offered before it is asked for (P-2)."
+   },
+   {
+    "key": "ENERGY mind · decade.grow.late.coming.b",
+    "where": "Life Chapters, a decade still to come for a reader of 55 or over, Mind energy the chart welcomes",
+    "old": "Friends and younger relatives bring {el} to you this decade when they call by and stay for tea. You accept their care easily, and the house feels fuller for it.",
+    "new": "In that decade you take in {el} by letting friends and younger relatives look in on you and stay for tea. You accept their care easily and ask them back the same month.",
+    "note": "Also opens on \"In that decade\" (P-4) and no longer says that visitors will come (P-2)."
+   },
+   {
+    "key": "ENERGY order · chapter.day.grow.lived",
+    "where": "Life Chapters, Home Chapter, the chapter line for a reader who has lived it, Order energy the chart welcomed",
+    "old": "From your mid-thirties to your late forties you kept a home shaped by {el}, the energy of Order, whose firm hand your chart welcomed. You and a partner kept the agreements you made, and each promise kept added to your name. You came away with a household in good order and a reputation for doing what you said.",
+    "new": "From your mid-thirties to your late forties you made your home with {el}, the energy of Order, whose firm hand your chart welcomed. You kept the agreements you made at home and did each task on the day you had named. You came away with a household in good order and a reputation for doing what you said.",
+    "note": "Also carries P-1: \"You and a partner kept the agreements you made\" no longer states a partner."
+   }
+  ]
+ },
+ {
+  "code": "LC-5",
+  "finding": "LC-B10",
+  "rule": "The Body year line for an Underfueled chart uses welcome words, and a Body line the chart works against keeps one plain amount phrase.",
+  "size": 13,
+  "note": "13 units: the one year line, and about 12 Body release lines whose amount words (\"overflows\", \"brimming\", \"runs over\", \"to the brim\") become one plain phrase. Owner decision not yet made: \"one plain amount phrase\" reads either as the same words in every line (\"more of your own energy than your chart needs\") or as one plain phrase per line. The samples take the first reading as far as today's gate allows. The gate refuses five words in a row shared by two Body lines, and a live line already holds \"your own energy, than your chart\", so the second sample says \"more energy of your own than your chart needs\" and the third, in the past tense, \"more strength of its own than it needed\". If the owner wants the identical words in every line, the phrase has to be added to the gate's list of fixed frames before the batch.",
+  "samples": [
+   {
+    "key": "ENERGY body · year.core_under",
+    "where": "Life Chapters, a year card, the energy line for a year of Body on an Underfueled chart (also Your Almanac, Year page)",
+    "old": "Over a whole year you meet {el}, the energy of Body, a strength your chart runs short of. You stand your ground more easily as equals begin to treat you as one of them.",
+    "new": "Over a whole year you meet {el}, the energy of Body, a strength your chart welcomes. You stand your ground in more conversations and take your place among equals without waiting to be asked."
+   },
+   {
+    "key": "ENERGY body · chapter.year.release.now",
+    "where": "Life Chapters, Early Chapter, the chapter line for a reader under 16, Body energy the chart works against",
+    "old": "Since your first years {el}, your own energy, has filled you to the brim though your chart already holds plenty. You want to win every game and have the last word at home. After an afternoon on your own, you come back easier with the children around you.",
+    "new": "Since your first years {el} has given you more energy of your own than your chart needs. You want to win every game and have the last word at home. You are easier with the children around you after you let another child choose the game.",
+    "note": "The close moves from an afternoon alone to giving way to a person (LC-6)."
+   },
+   {
+    "key": "ENERGY body · decade.release.late.lived.a",
+    "where": "Life Chapters, a past decade from age 55 on, Body energy the chart worked against",
+    "old": "Those years heaped {el} onto a chart already running over, and you made a habit of lifting every heavy thing yourself. You learned to let someone close take the other end of the load.",
+    "new": "Those years added {el} to a chart with more strength of its own than it needed, and you lifted every heavy thing yourself. You learned to let someone close take the other end of the load."
+   }
+  ]
+ },
+ {
+  "code": "LC-6",
+  "finding": "LC-B11",
+  "rule": "Each function is carried by one act only it owns: Body gives way to a person, Expression listens to a person, Order sets a pace or refuses a claim, Mind makes or mends a named thing, and only Action finishes one thing over several.",
+  "size": 27,
+  "note": "Done in the same pass as P-4. The three samples are a line that used Action's act (\"one finished over several\") in Expression, one that used it in Order, and a Body line whose carry was \"an hour alone\".",
+  "samples": [
+   {
+    "key": "ENERGY expression · chapter_domain.Career.release",
+    "where": "Life Chapters, a chapter's \"Where it lands\" line with the Career chip, Expression energy the chart works against",
+    "old": "In Career, you earn more trust by finishing one piece than by starting three, and most of all for the work you hand in quietly.",
+    "new": "In Career, you earn more trust when you let a colleague finish and answer in fewer words, and most for the work you hand in quietly."
+   },
+   {
+    "key": "ENERGY order · chapter_domain.Career.release",
+    "where": "Life Chapters, a chapter's \"Where it lands\" line with the Career chip, Order energy the chart works against",
+    "old": "In Career, you work best this chapter with one commitment rather than several and with fewer people to answer to.",
+    "new": "In Career, you work best at a pace you set yourself, with fewer people to answer to and without the tasks that belong to someone else."
+   },
+   {
+    "key": "ENERGY body · decade.release.late.now",
+    "where": "Life Chapters, the current decade of a reader of 55 or over, Body energy the chart works against",
+    "old": "This decade you keep a firm hand on how home and family should run, a surplus of {el} your chart does better without. The people after you push back, and every small choice turns into a stand. With an hour to yourself each morning, you meet the day readier to let little things pass.",
+    "new": "This decade you keep a firm hand on how home and family should run, a surplus of {el} your chart does better without. The people after you push back, and every small choice turns into a stand. You find more peace on the days you let one of them have the final say on a small matter."
+   }
+  ]
+ }
+]

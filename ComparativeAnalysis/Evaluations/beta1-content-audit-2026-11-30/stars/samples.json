@@ -1,0 +1,276 @@
+[
+ {
+  "code": "P-1",
+  "finding": "STAR-A1",
+  "rule": "A Day Gate reading about the past or the present has the reader at home as its subject and never states that the reader has or had a partner.",
+  "size": 35,
+  "note": "35 units: the now and lived Day Gate readings. Readings about what is still ahead keep \"a partner\". Owner decision not yet made: may a line assume the reader lives with anyone? The samples take the conservative reading. The other person appears once, as \"whoever is closest to you\", and otherwise the reader alone acts.",
+  "samples": [
+   {
+    "key": "STAR kuigang · reading.day.now",
+    "where": "Stars, the Thunder Champion card, the reading for the Day Gate (Home Chapter) of a reader who is in it now",
+    "old": "Since your mid-thirties you have made the household's decisions quickly and completely, with no half measures. A partner gives up the argument before it starts, and you lose their view because of it. You want to decide and be right, and the people at home bring you the hardest choices.",
+    "new": "Since your mid-thirties you have made the household's decisions quickly and completely, with no half measures. You close an argument at home before the other side is heard, and you lose that view because of it. You want to decide and be right, and you take the hardest choices at home on yourself."
+   },
+   {
+    "key": "STAR tiande · reading.day.lived",
+    "where": "Stars, the Heavenly Guardian card, the reading for the Day Gate of a reader who has lived it",
+    "old": "Across your mid-thirties and forties you weathered the hard seasons at home better than you had reason to. Quarrels with a partner passed quickly, and some of them you never looked at closely. You still carry the calm of knowing your home held through it.",
+    "new": "Across your mid-thirties and forties you weathered the hard seasons at home better than you had reason to. You let quarrels under your roof pass quickly, and some of them you never looked at closely. You came away with the calm of knowing your home held through it.",
+    "note": "The close also drops \"You still\" (P-4)."
+   },
+   {
+    "key": "STAR hongluan · reading.day.now",
+    "where": "Stars, the Red Matchmaker card, the reading for the Day Gate of a reader who is in it now",
+    "old": "Since your mid-thirties you have felt romance strongly at home, and a partner notices how much you are drawn to them. Attention you never asked for arrives too, while some of your own feelings go unsaid. You want to be loved, and you know exactly whom you let in.",
+    "new": "Since your mid-thirties you have felt love strongly at home, and when you give your heart you give it to one person. You keep the tender part to yourself, and whoever is closest to you hears less of it than you feel. You want to be loved, and you come nearest to it on the days you say so.",
+    "note": "The hardest case: the romance guest at the Day Gate, with no partner stated. It also follows ST-1 (one person, the cost is the feeling left unsaid, no unasked attention)."
+   }
+  ]
+ },
+ {
+  "code": "P-2",
+  "finding": "STAR-A5",
+  "rule": "A decade or year line makes the reader the subject and says what the reader does or is like in that period, so nothing arrives, reaches or is brought and no other person acts.",
+  "size": 14,
+  "note": "The help guests are the hard case, because their classical meaning is help that comes from outside. Each sample turns the gift into something the reader does more easily in the period. Owner decision not yet made: whether a help guest may still say that help exists. The samples take the conservative reading and say only what the reader does.",
+  "samples": [
+   {
+    "key": "STAR tianyi · arriving.year",
+    "where": "Stars, \"Guests on their way\", the Noble Helper under a calendar year",
+    "old": "That year someone senior takes your side right when you need it. You gain the most when you remember their name and return the favour later.",
+    "new": "That year you find it easier to ask for backing, and you ask the people who have the standing to give it. You gain the most when you remember each name and return the favour later.",
+    "note": "\"Someone senior\" is also an age-bound phrase (ST-7)."
+   },
+   {
+    "key": "STAR tiande · arriving.decade.coming",
+    "where": "Stars, \"Guests on their way\", the Heavenly Guardian under the reader's next decade",
+    "old": "Your next decade carries a kind of quiet cover, and setbacks that reach you pass with less weight than they could. You come through its hard months with less damage than you braced for.",
+    "new": "In your next decade you get through hard turns more lightly than you brace for, and you stay calm while they pass. You learn the most in those years when you name what each narrow escape asked of you."
+   },
+   {
+    "key": "STAR tianxi · arriving.year",
+    "where": "Stars, \"Guests on their way\", the Joyful Herald under a calendar year",
+    "old": "That year good news reaches you quickly, and you set the tone at every party and get-together. The ordinary weeks between feel flatter than they really are, and you catch yourself counting down to the next one.",
+    "new": "That year you are quick to mark good news, your own or a friend's, and to set the tone at a get-together. You find the ordinary weeks between flatter than they are, and you do best when you plan something small for them too.",
+    "note": "The close also moves off \"the next one\", which closes this guest in every gate (P-4)."
+   }
+  ]
+ },
+ {
+  "code": "P-4",
+  "finding": "STAR-A4",
+  "rule": "Within one gate and tense no opening phrase leads more than a third of the readings, \"You still\" closes at most a third of the past readings, and no guest uses one kind of close more than three times.",
+  "size": 120,
+  "note": "Five samples, one per stock frame the finding counts: \"Through your twenties\" (18 of 18 Month Gate past readings), \"As a child\" with \"You still\", \"Since your mid-thirties\" (16 of 18), \"From your mid-thirties\" (18 of 18) and \"That year\" (18 of 18). Only the first and last clauses change. The caps themselves are a gate change and are not part of this sample.",
+  "samples": [
+   {
+    "key": "STAR jiesha · reading.month.lived",
+    "where": "Stars, the Swift Hunter card, the reading for the Month Gate (ages 16 to 34) of a reader who has lived it",
+    "old": "Through your twenties you took chances at work while friends and colleagues were still making up their minds. Some of your best early work went out without your name and came back as someone else's. You still carry that fast nerve, and you mark what you make now.",
+    "new": "Between your late teens and your early thirties you took chances at work and in class while friends and colleagues were still making up their minds. Some of your best early work went out without your name and came back as someone else's. You carry that fast nerve today, and you mark what you make now.",
+    "note": "The new opener is also true at both ends of the span (ST-2)."
+   },
+   {
+    "key": "STAR wenchang · reading.year.lived",
+    "where": "Stars, the Bright Scholar card, the reading for the Year Gate (birth to 15) of a reader who has lived it",
+    "old": "As a child you read early and wrote well, and school rewarded you for it. Books were easier company than some of the people in your first home. You still reach for words first when a problem gets hard.",
+    "new": "Growing up you read early and wrote well, and school rewarded you for it. Books were easier company than some of the people in your first home. When a problem gets hard, you reach for words first."
+   },
+   {
+    "key": "STAR jinyu · reading.day.now",
+    "where": "Stars, the Golden Courtier card, the reading for the Day Gate of a reader who is in it now",
+    "old": "Since your mid-thirties you have kept a home with a quiet polish, and visitors relax the moment they arrive. A partner leans on your taste, though the easy pace blunts your own ambition a little. You have a grace that other people find hard to copy.",
+    "new": "At home in these years you keep a quiet polish, and you put visitors at ease the moment they arrive. You let the easy pace blunt your own ambition a little, though your taste stays sure. You have a grace that other people find hard to copy.",
+    "note": "\"A partner leans on your taste\" is gone under P-1."
+   },
+   {
+    "key": "STAR yangren · reading.day.coming",
+    "where": "Stars, the Ram Warrior card, the reading for the Day Gate of a reader who has not reached it",
+    "old": "From your mid-thirties you stand in front of the people you live with, and you guard them with real fierceness. In a disagreement you hold a line long after it has stopped mattering, and a partner feels pushed back. What you want underneath is a home that nobody can take from you.",
+    "new": "In your late thirties and forties you stand in front of the people you live with, and you guard them with real fierceness. In a disagreement you hold a line long after it has stopped mattering, and a partner feels pushed back. What you want underneath is a home that nobody can take from you."
+   },
+   {
+    "key": "STAR guasu · arriving.year",
+    "where": "Stars, \"Guests on their way\", the Quiet Hermit under a calendar year",
+    "old": "That year you keep more to yourself than usual, and the calm suits you. Some invitations go unanswered and the evenings stay still, and you finish the year knowing which friends you want near.",
+    "new": "All through that year you keep more to yourself than usual, and the calm suits you. You let some invitations go unanswered, and you are content to hear the house stay still in the evenings.",
+    "note": "The old close (\"knowing which friends you want near\") is the one this guest uses in every gate, and it said how the year ends."
+   }
+  ]
+ },
+ {
+  "code": "ST-1",
+  "finding": "STAR-A2",
+  "rule": "The Red Matchmaker is one to one: a strong feeling for one person, whose cost is the feeling left unsaid, and unasked attention belongs to the Blossom Charmer only.",
+  "size": 10,
+  "note": "No sample says \"people\", \"admirers\", \"attention\" or \"who gets close\". Each closes on being loved or on saying the feeling. The Day Gate reading of this guest is sampled under P-1.",
+  "samples": [
+   {
+    "key": "STAR hongluan · reading.month.lived",
+    "where": "Stars, the Red Matchmaker card, the reading for the Month Gate of a reader who has lived it",
+    "old": "Through your twenties romance pulled at you strongly, and attraction shaped much of how you spent your time. You hid feelings you wanted to show and drew attention you never chose. You came out of those years knowing whose closeness you value.",
+    "new": "From your late teens into your early thirties romance pulled at you strongly, and your feeling settled on one person at a time. You hid much of what you wanted to show, and you waited a long while before you said it. You came out of those years surer of how to tell someone what you feel."
+   },
+   {
+    "key": "STAR hongluan · arriving.decade.coming",
+    "where": "Stars, \"Guests on their way\", the Red Matchmaker under the reader's next decade",
+    "old": "In your next decade you feel attraction strongly, and people warm to you without much effort on your part. Some of the interest comes from people you never invited, and you decide for yourself who gets close.",
+    "new": "In your next decade you feel love strongly, and you give that feeling to one person more than to a crowd. You keep most of it unspoken at first, and you are happiest in those years once you have told the person it is for."
+   },
+   {
+    "key": "STAR hongluan · reading.hour.now",
+    "where": "Stars, the Red Matchmaker card, the reading for the Hour Gate (age 48 on) of a reader who is in it now",
+    "old": "In your later years attraction still runs warm in you, and people respond to it. The people after you see devotion in the way you love. You are open to being loved here, and you still decide who comes near.",
+    "new": "From your late forties on, love still runs warm in you, and you keep it for one person. The people after you see devotion in the way you love, though you tell them little of it. You are open to being loved at this stage, and you no longer wait for the right moment to show it.",
+    "note": "Also drops \"In your later years\" (ST-2)."
+   }
+  ]
+ },
+ {
+  "code": "ST-2",
+  "finding": "STAR-A3",
+  "rule": "A phrase that names a gate's years is true at both ends of the span, so no \"later years\" from 48, no \"your twenties\" for 16 to 34 and no \"working years\".",
+  "size": 55,
+  "note": "Only the first sentence changes in each sample. The other sentences are the live text, word for word.",
+  "samples": [
+   {
+    "key": "STAR wenchang · reading.hour.now",
+    "where": "Stars, the Bright Scholar card, the reading for the Hour Gate (age 48 on) of a reader who is in it now",
+    "old": "In your later years you stay quick on paper, and you put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you remember your thinking.",
+    "new": "Since your late forties you have stayed quick on paper, and you put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you remember your thinking."
+   },
+   {
+    "key": "STAR huagai · reading.month.now",
+    "where": "Stars, the Temple Poet card, the reading for the Month Gate (ages 16 to 34) of a reader who is in it now",
+    "old": "In these working years you lean toward art, belief or long study, and you reach depth before you reach an audience. Colleagues and friends follow only part of it, and they notice how much time you spend alone. You do your best work in these years with the door closed.",
+    "new": "In study and at work you lean toward art, belief or anything that takes long thought, and you reach depth before you reach an audience. Colleagues and friends follow only part of it, and they notice how much time you spend alone. You do your best work in these years with the door closed."
+   },
+   {
+    "key": "STAR yuede · reading.month.lived",
+    "where": "Stars, the Moon Mender card, the reading for the Month Gate of a reader who has lived it",
+    "old": "Through your twenties you made something of every setback, at work and among friends. People brought you their messes, and you mended more than your part. You still turn a loss into material without thinking about it.",
+    "new": "In your years of study and first jobs you made something of every setback, in class, at work and among friends. People brought you their messes, and you mended more than your part. You still turn a loss into material without thinking about it."
+   }
+  ]
+ },
+ {
+  "code": "ST-3",
+  "finding": "STAR-A6",
+  "rule": "The Empty Seat note speaks of size and never of time, has a past form for a past reading, and names the gift or the cost of the guest above it.",
+  "size": 4,
+  "note": "These are all four texts of the ruling. Two keys are new (proposed: star_void.help.lived and star_void.test.lived); their \"old\" is the present-tense note shown under a past reading today. Showing the note once per card, and once on the Empty Seat's own card when three or more cards carry it, is the code half and is not sampled. Owner decision not yet made: the note under a reading about what is still ahead. The samples keep one present-tense form for now and ahead, as the finding proposes, and add no third form.",
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_stars · star_void.help",
+    "where": "Stars, a help guest's card, the small note under a reading (now or still ahead) whose gate the Empty Seat also holds",
+    "old": "Its gift reaches you late and light, because it shares a place with the Empty Seat.",
+    "new": "You get a lighter share of this gift, because the Empty Seat stands beside it."
+   },
+   {
+    "key": "TEMPLATED tpl_stars · star_void.help.lived",
+    "where": "Stars, a help guest's card, the same note under a reading the reader has lived (proposed new key)",
+    "old": "Its gift reaches you late and light, because it shares a place with the Empty Seat.",
+    "new": "This gift ran lighter for you in those years, with the Empty Seat beside it.",
+    "old_from": "TEMPLATED tpl_stars · star_void.help"
+   },
+   {
+    "key": "TEMPLATED tpl_stars · star_void.test",
+    "where": "Stars, a test guest's card, the small note under a reading (now or still ahead) whose gate the Empty Seat also holds",
+    "old": "With the Empty Seat beside it, its cost lands on you later and lighter.",
+    "new": "This cost weighs less on you than it reads, since the Empty Seat shares its place."
+   },
+   {
+    "key": "TEMPLATED tpl_stars · star_void.test.lived",
+    "where": "Stars, a test guest's card, the same note under a reading the reader has lived (proposed new key)",
+    "old": "With the Empty Seat beside it, its cost lands on you later and lighter.",
+    "new": "You carried this cost more lightly then, with the Empty Seat alongside it.",
+    "old_from": "TEMPLATED tpl_stars · star_void.test"
+   }
+  ]
+ },
+ {
+  "code": "ST-4",
+  "finding": "STAR-A8",
+  "rule": "The chip on a decade card carries no time word, because the card's label already gives the decade.",
+  "size": 18,
+  "note": "Each chip also follows P-2 (the reader is the subject, nothing is brought) and ST-7 (true at any age).",
+  "samples": [
+   {
+    "key": "STAR tianyi · line.arriving",
+    "where": "Stars, \"Guests on their way\", the one-line chip on the Noble Helper's decade card",
+    "old": "This decade brings backing from someone with the power to vouch for you.",
+    "new": "You ask people of standing for help, plainly and without fuss."
+   },
+   {
+    "key": "STAR kongwang · line.arriving",
+    "where": "Stars, \"Guests on their way\", the one-line chip on the Empty Seat's decade card",
+    "old": "This decade brings an empty seat that thins both gains and hardships.",
+    "new": "You work beside an empty seat, and gains and hardships both land lighter.",
+    "note": "Size, not time, as ST-3 rules for the note."
+   },
+   {
+    "key": "STAR taohua · line.arriving",
+    "where": "Stars, \"Guests on their way\", the one-line chip on the Blossom Charmer's decade card",
+    "old": "This decade brings charm and a crowd of admirers.",
+    "new": "You charm people without trying, and you choose whose notice to answer.",
+    "note": "\"A crowd of admirers\" is gone under ST-7."
+   }
+  ]
+ },
+ {
+  "code": "ST-5",
+  "finding": "STAR-A9",
+  "rule": "A pattern from the reader's past is the reader's own repeated behaviour in that span, never an event, a possession or a person who must have existed.",
+  "size": 12,
+  "note": "The test for each line: a reader with a different history can still say \"yes, that was me\".",
+  "samples": [
+   {
+    "key": "STAR yima · reading.year.lived",
+    "where": "Stars, the Post Rider card, the reading for the Year Gate (birth to 15) of a reader who has lived it",
+    "old": "As a child you moved houses or schools several times, and your first home kept changing its shape. You learned early to settle fast in a new place. You still have an ease with change that others have to work for.",
+    "new": "As a child you were the restless one in your first home, and you took to a new street or a new class faster than other children did. You found staying put harder than starting again. You still have an ease with change that others have to work for."
+   },
+   {
+    "key": "STAR lu · reading.year.lived",
+    "where": "Stars, the Rice Planter card, the reading for the Year Gate of a reader who has lived it",
+    "old": "As a child you earned early, with small jobs and chores that made you proud. Someone in your first home showed you that work done well pays its way. You still carry that, along with a stubborn dislike of being helped.",
+    "new": "Growing up you wanted to earn things yourself, and a job you finished alone made you prouder than a present did. You took it from your first home that work done well pays its way. You still carry that, along with a stubborn dislike of being helped."
+   },
+   {
+    "key": "STAR tianyi · reading.month.now",
+    "where": "Stars, the Noble Helper card, the reading for the Month Gate (ages 16 to 34) of a reader who is in it now",
+    "old": "Right now you have a senior colleague or tutor in your corner at work or in study, and their good opinion of you arrives before your work does. That help is real, and it makes the slower proving easy to skip. What you want most is to be seen by someone who can open a door, and you already are.",
+    "new": "In study and at work you win the trust of people above you quickly, and you ask for their backing before your results are in. That help is real, and it makes the slower proving easy to skip. What you want most is to be seen by someone who is able to open a door, and you make yourself easy to see."
+   }
+  ]
+ },
+ {
+  "code": "ST-7",
+  "finding": "STAR-A7 (wording half)",
+  "rule": "A decade or year line holds at any age, so it names no pay, exams, applications, line of work, seniors or admirers.",
+  "size": 10,
+  "note": "Each sample was read for a reader of 8 and a reader of 80. Hiding the two romance guests for a reader under 16 is the code half (P-3) and is not sampled.",
+  "samples": [
+   {
+    "key": "STAR wenchang · arriving.year",
+    "where": "Stars, \"Guests on their way\", the Bright Scholar under a calendar year",
+    "old": "That year you handle exams, applications and anything written with ease. You do your clearest thinking with a pen in your hand.",
+    "new": "That year you read closely and write with ease, whatever the page is for. You do your clearest thinking with a pen in your hand."
+   },
+   {
+    "key": "STAR lu · arriving.year",
+    "where": "Stars, \"Guests on their way\", the Rice Planter under a calendar year",
+    "old": "That year you get paid for what you already know how to do, and the work carries the weight. You feel steadier for having earned it yourself.",
+    "new": "That year you rely on a skill you already have, and you ask for less help than usual. You feel steadier each time you finish a piece of work alone."
+   },
+   {
+    "key": "STAR yima · arriving.decade.coming",
+    "where": "Stars, \"Guests on their way\", the Post Rider under the reader's next decade",
+    "old": "In your next decade you carry a restless, moving energy, and fresh towns and lines of work pull you onward. You settle less than you planned, but you come away richer in places and people.",
+    "new": "In your next decade you carry a restless, moving energy, and you say yes to new ground more readily than before. You settle less than you planned, and you make yourself at ease in each new place quickly.",
+    "note": "\"You come away richer in places and people\" said how the decade ends, so it is gone too (P-2)."
+   }
+  ]
+ }
+]

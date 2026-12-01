@@ -8,7 +8,7 @@
 // ===================================================================
 import { calculateBaziChart } from '../src/engine/calculator.js';
 import { buildEnergyChart } from '../src/engine/buildEnergyChart.js';
-import { buildJourneyModel } from '../src/components/journey/journeyData.js';
+import { buildJourneyModel, buildMergedModel } from '../src/components/journey/journeyData.js';
 import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
@@ -110,6 +110,11 @@ const reader = (birth, hu = false) => {
   const L = resolveEnergyChapters(chart, resolvePositions(chart, false), opts);
   eq('E-2 1949-11-20', 'strip', L.strip.map((x) => `${x.startAge}${x.now ? '*' : ''}`).join(' '), '6 16 26 36 46 56 66 76*');
   eq('E-2 1949-11-20', 'now decade', L.chapters.flatMap((c) => (c.decades || []).filter((d) => d.tense === 'now').map((d) => `${c.key}:${d.startAge}:${d.key}`)).join(' '), 'hour:76:ENERGY mind · decade.release.late.now');
+}
+{ // DM-9 A: the energy page cover reads the pair headline from the merged rows (the journey row has none), so every merged row carries one
+  const { chart, m } = reader({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }); const g = buildMergedModel(m, chart);
+  eq('DM-9 golden', 'cover heads', ['Wood', 'Fire', 'Earth', 'Metal', 'Water'].map((El) => String(g.rows[El.toLowerCase()].head || '').startsWith(`${El} `)).join(' '), 'true true true true true');
+  eq('DM-9 golden', 'journey row has no head', String(m.byEl.fire.head), 'undefined'); // if this ever fails, the cover can read the journey row again
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');
