@@ -195,8 +195,11 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   const [kwOpen, setKwOpen] = useState(null);      // the keyword sheet (owner 2026-10-14): {word, text, pole, fnLabel}
   const [dotOpen, setDotOpen] = useState(null);    // wheel-dot float — the element's relation with the core
   const [sheetEl, setSheetEl] = useState(null);    // THE MERGE: the energy sheet (replaces the dot card)
-  const [wheelView, setWheelViewS] = useState(readWheelView); // THE MERGE: 'do' (arrows, the default) | 'amt'
-  const setWheelView = (v) => { setWheelViewS(v); try { localStorage.setItem(WHEEL_VIEW_KEY, v); } catch { /* storage off */ } };
+  // THE MERGE: 'do' (arrows, the default) | 'amt'. The wheel in motion (owner WM4, 2026-12-01, dev only) opens on
+  // Dominance ('amt') and keeps its own stored choice, so the older default is untouched for the live site.
+  const wheelKey = DP2 ? `${WHEEL_VIEW_KEY}.wm` : WHEEL_VIEW_KEY;
+  const [wheelView, setWheelViewS] = useState(() => { if (!DP2) return readWheelView(); try { return localStorage.getItem(wheelKey) || 'amt'; } catch { return 'amt'; } });
+  const setWheelView = (v) => { setWheelViewS(v); try { localStorage.setItem(wheelKey, v); } catch { /* storage off */ } };
   const [storyOn, setStoryOn] = useState(false);   // THE MERGE: the first reading's eight cards
   const storyDoneRef = useRef(false);
   const [storyStart, setStoryStart] = useState(0);
@@ -920,13 +923,18 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         <div className="mg-wthead">
                           <span className="sec-eyebrow mg-ey">YOUR FIVE ENERGIES</span>
                           <div className="mg-seg" role="group" aria-label="Wheel view">
+                            {DP2 ? <>
+                              <button type="button" aria-pressed={wheelView === 'amt'} onClick={() => setWheelView('amt')}>Dominance</button>
+                              <button type="button" aria-pressed={wheelView === 'do'} onClick={() => setWheelView('do')}>Relations</button>
+                            </> : <>
                             <button type="button" aria-pressed={wheelView === 'do'} onClick={() => setWheelView('do')}>What they do to you</button>
                             <button type="button" aria-pressed={wheelView === 'amt'} onClick={() => setWheelView('amt')}>By amount</button>
+                            </>}
                           </div>
                           {SC_LIVE ? <button type="button" className="sharebtn iconly mg-wshare" aria-label="Share your identity card" onClick={() => setShowShare(true)}><Use id="ico-share" /></button> : null}
                         </div>
                         {mergedWheel}
-                        <p className="mg-whint">Tap an energy. Tap the seal for how you run.</p>
+                        <p className="mg-whint">{DP2 ? 'Tap an energy to read what it does for you. Tap the sign for how you run.' : 'Tap an energy. Tap the seal for how you run.'}</p>
                       </div>
                     )} />
                 )}
