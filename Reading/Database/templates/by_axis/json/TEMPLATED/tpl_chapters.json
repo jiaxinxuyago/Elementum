@@ -34,7 +34,7 @@
       "ENERGY action · chapter_domain.Career.grow": "In Career, you keep more than one thing running this chapter, choosing work that pays as it goes over work that pays at the end.",
       "ENERGY action · chapter_domain.Career.release": "In Career, you earn more this chapter from one role done well than from several begun, because the depth you build counts for more than reach.",
       "ENERGY action · chapter_domain.Family.grow": "At home, you make shared plans rather than private ones this chapter and run the household as a joint venture.",
-      "ENERGY action · chapter_domain.Family.release": "At home, you count for more this chapter by turning up and helping than by putting money toward it.",
+      "ENERGY action · chapter_domain.Family.release": "At home, you count for more this chapter by turning up and helping than by sending money.",
       "ENERGY action · chapter_domain.Growth.grow": "In Growth, you learn this chapter by doing rather than from a book, picking things up from tasks set just beyond your reach.",
       "ENERGY action · chapter_domain.Growth.release": "In Growth, you grow this chapter by staying with what you already have, doing one thing slowly and well instead of starting fresh each season.",
       "ENERGY action · chapter_domain.Health.grow": "In Health, you have the most energy this chapter when your hands are busy with something real and you move through the day rather than saving yourself for later.",
@@ -104,7 +104,7 @@
       "ENERGY body · chapter.day.release.lived": "From your mid-thirties to your late forties you took on {el}, your own energy, when your chart already held too much of it. Home was a place of strong wills and long standoffs, where you rarely backed down first. You got through on an hour's walk before each row set hard and on cooling off before you spoke.",
       "ENERGY body · chapter.day.release.now": "Since your mid-thirties you have lived with {el}, your own energy, in a chart that already has plenty of it. At home you rarely give way first, and the household turns into a contest of wills. You cool it down with time apart for your own interests, and you are learning that yielding at home costs you little.",
       "ENERGY body · chapter.hour.grow.coming": "From your late forties you welcome {el}, your own energy, and your chart takes to it gladly. The people after you stand at your side, and what you have built gives you a firm floor. You grow surer of yourself with each year that passes.",
-      "ENERGY body · chapter.hour.grow.now": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the people after you behind you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide.",
+      "ENERGY body · chapter.hour.grow.now": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the backing of the people after you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide.",
       "ENERGY body · chapter.hour.release.coming": "From your late forties you meet more {el}, your own energy, in a chart already heavy with it. You hold tight to what you have built, while the people after you want a hand on it too. Once you give way in the small fights, you keep your strength for the few that count.",
       "ENERGY body · chapter.hour.release.now": "Since your late forties you have taken on {el}, your own energy, though your chart already overflows with it. You guard what you built closely, even from the people after you who want a hand in it. Each time you yield a piece of the work to younger hands, you find that a lighter grip holds more.",
       "ENERGY body · chapter.month.grow.coming": "From your late teens you take up {el}, your own energy, and your chart is ready for it. Friends and the people you study and work beside give you the nerve to try for what you want. You hold your ground in a crowd of equals without needing anyone to agree first.",
@@ -113,7 +113,7 @@
       "ENERGY body · chapter.month.release.coming": "From your late teens you get more {el}, your own energy, though your chart has plenty already. Every class and every job turns into a contest, with friends who are also rivals. You win more by choosing your fights and cool your temper with a quiet evening alone once a week.",
       "ENERGY body · chapter.month.release.lived": "Between your late teens and your mid-thirties you lived with {el}, your own energy, for a chart already brimming with it. Your friends doubled as rivals while you competed for every piece of work. You grew tougher and choosier about your fights, with time alone at the end of each hard week.",
       "ENERGY body · chapter.month.release.now": "Since your late teens you have worked with {el}, your own energy, pouring into a chart that already runs over with it. Work asks you to prove yourself, and you push harder than any job needs. On the one slow day you keep to yourself each week, you learn where that strength is worth spending.",
-      "ENERGY body · chapter.year.grow.lived": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You left that first home steadier on your own feet than you began.",
+      "ENERGY body · chapter.year.grow.lived": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You came out of those years steadier on your own feet than you began.",
       "ENERGY body · chapter.year.grow.now": "Since your first years you have grown up with {el}, your own energy, and your chart is the stronger for it. Children your age pull you into their games, where you learn to hold your own. You speak up for yourself in a crowd, and a friend who disagrees stays your friend.",
       "ENERGY body · chapter.year.release.lived": "Through your school years you had more {el}, your own energy, than your chart could hold. You fought for your place among the children around you and rarely gave an inch. With an older relative who listened when you dug in, you learned to stand alone without standing against everyone.",
       "ENERGY body · chapter.year.release.now": "Since your first years {el}, your own energy, has filled you to the brim though your chart already holds plenty. You want to win every game and have the last word at home. After an afternoon on your own, you come back easier with the children around you.",
@@ -208,7 +208,7 @@
       "ENERGY expression · chapter_domain.Growth.grow": "In Growth, you learn most from making something of your own and showing it, more than from collecting certificates.",
       "ENERGY expression · chapter_domain.Growth.release": "In Growth, you go further this chapter with slow work out of sight than with quick display, holding one thing back until it is right.",
       "ENERGY expression · chapter_domain.Health.grow": "In Health, you recover your energy through good food and play rather than strict routines, and through whatever you enjoy.",
-      "ENERGY expression · chapter_domain.Health.release": "In Health, you keep your energy with a steady appetite instead of feasts, on evenings when you talk less and stop sooner.",
+      "ENERGY expression · chapter_domain.Health.release": "In Health, you keep your energy with a steady appetite instead of feasts, and with evenings when you talk less and stop sooner.",
       "ENERGY expression · chapter_domain.Love.grow": "In Love, you laugh with a partner more than you keep things serious, and your affection shows openly and easily.",
       "ENERGY expression · chapter_domain.Love.release": "In Love, you win more warmth by hearing a partner out than by making your point, and by asking rather than telling.",
       "ENERGY expression · chapter_domain.Mind.grow": "In your thinking, you work best with a pen in your hand, on ideas you make real rather than ones you only hold.",
@@ -218,7 +218,7 @@
       "ENERGY expression · chapter_domain.Wealth.grow": "In Wealth, you start to be paid for what you enjoy doing, earning from a skill more than by the hour.",
       "ENERGY expression · chapter_domain.Wealth.release": "In Wealth, you keep more by buying once rather than often, letting a treat wait until the end of the month.",
       "ENERGY expression · chapter_manual.grow": "This chapter gives you an outlet your chart enjoys. You gain most by finishing what you start and letting other people see it.",
-      "ENERGY expression · chapter_manual.release": "You find your tongue and your appetite looser this chapter than your chart can use. Your standing holds when you use fewer words, since each one lands harder.",
+      "ENERGY expression · chapter_manual.release": "You find your tongue and your appetite looser this chapter than your chart can use. You keep your standing when you use fewer words, since each one lands harder.",
       "ENERGY expression · decade.grow.coming.a": "In this decade you find an outlet in {el}, one your chart welcomes. You say what you think the moment you think it, and the words come out whole.",
       "ENERGY expression · decade.grow.coming.b": "With {el} this decade you have a skill ready to show and people keen to learn it from you. You teach, make or perform for them and get paid in attention as well as thanks.",
       "ENERGY expression · decade.grow.early.a": "When you were small you found {el} in drawing, music or games you made up yourself. You found something you were good at and showed it to anyone who would look.",
@@ -268,12 +268,12 @@
       "ENERGY expression · year.need": "Across a whole year you meet {el}, the energy of Expression, as an outlet your chart runs short of. You let words you held back find their way out, while what you make starts to be seen beyond your own circle.",
       "ENERGY expression · year.need.b": "{el} stays with you into a second year as the energy of Expression, an outlet your chart wants. You reach people who missed last year's work the first time, while your voice grows steadier with use.",
       "ENERGY mind · chapter.day.grow.coming": "From your mid-thirties you bring {el}, the energy of Mind, into a home and a chart that are ready for it. You find a place there to rest and think, with a partner who cares for you as much as you care for them. Whatever the rest of life asks of you, you recover from it at home.",
-      "ENERGY mind · chapter.day.grow.lived": "Between your mid-thirties and your late forties you lived on {el}, the energy of Mind, as fully as your chart allowed. A partner looked after you, and home was the quiet place where you read and got your strength back. You left those years able to say what you need without apology.",
+      "ENERGY mind · chapter.day.grow.lived": "Between your mid-thirties and your late forties you lived with {el}, the energy of Mind, as fully as your chart allowed. A partner looked after you, and home was the quiet place where you read and got your strength back. You left those years able to say what you need without apology.",
       "ENERGY mind · chapter.day.grow.now": "Since your mid-thirties you have come home to {el}, the energy of Mind, and your chart is grateful for it. A partner has been your sounding board, and home is where you read, rest and recover. You think things through out loud now, and the answers come quicker.",
       "ENERGY mind · chapter.day.release.coming": "From your mid-thirties you meet {el} at home as the energy of Mind, one your chart does better without. A careful partner and a quiet household make it easy for you to think things over too long. You keep the days moving when you finish one practical thing with your hands before you plan the next.",
       "ENERGY mind · chapter.day.release.lived": "From your mid-thirties to your late forties you lived with {el}, the energy of Mind, while your chart worked better without it. The household was soft and settled, with every choice thought over twice. You got out of your head through a practical project shared with a partner, and learned that thinking needs a task.",
-      "ENERGY mind · chapter.day.release.now": "Since your mid-thirties you have lived at home with {el}, the energy of Mind, an energy that works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day alone and see it through with your hands, and your judgement comes back with use.",
-      "ENERGY mind · chapter.hour.grow.coming": "From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You have time at last to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with.",
+      "ENERGY mind · chapter.day.release.now": "Since your mid-thirties you have lived at home with {el}, the energy of Mind, which works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day alone and see it through with your hands, and your judgement comes back with use.",
+      "ENERGY mind · chapter.hour.grow.coming": "From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You have time to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with.",
       "ENERGY mind · chapter.hour.grow.now": "Since your late forties you have had {el}, the energy of Mind, and your chart has welcomed it. You read more, rest better and have found a patient voice with the people after you. You give good advice now because you finally take your own.",
       "ENERGY mind · chapter.hour.release.coming": "From your late forties {el} comes into your life as the energy of Mind, and you meet it against the pull of your chart. The people after you fuss over you more than you need, and the quiet days pile up. You stay sharp with a morning walk and one job done with your hands before noon.",
       "ENERGY mind · chapter.hour.release.now": "Since your late forties you have lived with {el}, the energy of Mind, more of it than your chart can use. People look after you and advise you from every side, and what you built runs without much from you. You find a role beyond being cared for in small jobs done by hand at your own pace.",
@@ -289,8 +289,8 @@
       "ENERGY mind · chapter.year.release.now": "Since your first years you have lived with {el}, the energy of Mind, though your chart does better without it. The grown-ups around you worry on your behalf and smooth each path before you reach it. You grow surer each time you try something on your own and finish it without help.",
       "ENERGY mind · chapter_domain.Career.grow": "In Career, you get further this chapter on good advice than on a bigger title, and your best work happens among people whose judgement you trust.",
       "ENERGY mind · chapter_domain.Career.release": "In Career, you gain more this chapter by starting before you feel ready than by one more round of preparing, because you already know enough to begin.",
-      "ENERGY mind · chapter_domain.Family.grow": "At home, you settle best this chapter in a quiet household rather than a busy one, where you find the ease of being looked after.",
-      "ENERGY mind · chapter_domain.Family.release": "At home, you grow steadier this chapter by doing for others than by waiting to be done for, with every job you take off someone's hands.",
+      "ENERGY mind · chapter_domain.Family.grow": "At home, you settle best this chapter in a quiet household rather than a busy one, and find the ease of being looked after there.",
+      "ENERGY mind · chapter_domain.Family.release": "At home, you grow steadier this chapter by doing for others rather than waiting to be done for, with every job you take off someone's hands.",
       "ENERGY mind · chapter_domain.Growth.grow": "In Growth, you move faster this chapter by asking for help than by working it out alone, since what you learn from someone patient pays you back for years.",
       "ENERGY mind · chapter_domain.Growth.release": "In Growth, you learn more this chapter from practice than from theory, and one real attempt with your hands teaches more than a shelf of advice.",
       "ENERGY mind · chapter_domain.Health.grow": "In Health, you gather strength this chapter by resting before you are tired rather than pushing through, helped by long sleeps and slow mornings.",
@@ -314,8 +314,8 @@
       "ENERGY mind · decade.grow.late.lived.a": "In these years you lived with {el} as time to read and think about your own life. You understood old choices better and forgave a few of them.",
       "ENERGY mind · decade.grow.late.lived.b": "In these years your days held {el} through people who looked out for you, a friend at the door and help before you asked. You took the care you were given and slept better for it.",
       "ENERGY mind · decade.grow.late.now": "This decade you live with {el}, a Mind your chart welcomes, as time to think and friends who look in on you. You read what you like and follow each question as far as it goes. You accept help without counting it and pass on what you have learned to anyone who asks.",
-      "ENERGY mind · decade.grow.lived.a": "{el} came to you in these years through study, a course or a training that finally fitted. You picked up a way of thinking that you still use.",
-      "ENERGY mind · decade.grow.lived.b": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you little.",
+      "ENERGY mind · decade.grow.lived.a": "{el} came to you in these years through study, a course or a training that fitted. You picked up a way of thinking that you still use.",
+      "ENERGY mind · decade.grow.lived.b": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and learned that the cost was small.",
       "ENERGY mind · decade.grow.now": "Your days this decade run on {el}, the Mind your chart welcomes, with study and people who look out for you. A course or a good adviser opens a door you had walked past. You learn faster than you expected and rest without apology.",
       "ENERGY mind · decade.release.coming.a": "This decade you meet {el} as advice you did not ask for, from people who mean well. You trust your own reading of things once you have spent an hour working with your hands.",
       "ENERGY mind · decade.release.coming.b": "This decade {el} fills your shelves with reading and leaves you with plans that stall before they start. You get unstuck by making or mending one small thing before you plan another.",
@@ -355,7 +355,7 @@
       "ENERGY mind · year.need.b": "This is the second year running that you draw on {el}, the energy of Mind, which your chart still runs short of. What you started to understand last year now holds weight, and people come to you to check their thinking.",
       "ENERGY order · chapter.day.grow.coming": "From your mid-thirties you meet {el} at home, the energy of Order, and your chart is ready for it. You give the household a firmer shape, with a partner who keeps you to your word and duties that frame the week. You settle into it, and the relief surprises you.",
       "ENERGY order · chapter.day.grow.lived": "From your mid-thirties to your late forties you kept a home shaped by {el}, the energy of Order, whose firm hand your chart welcomed. You and a partner kept the agreements you made, and each promise kept added to your name. You came away with a household in good order and a reputation for doing what you said.",
-      "ENERGY order · chapter.day.grow.now": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart had needed for years. You hold a clear place there, with a partner who counts on you and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it.",
+      "ENERGY order · chapter.day.grow.now": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart welcomes. You hold a clear place there, with a partner who counts on you and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it.",
       "ENERGY order · chapter.day.release.coming": "From your mid-thirties you run a household on {el}, the energy of Order, against the grain of your chart. You face obligation on obligation, a partner's expectations and a calendar that rarely clears. With time alone in a corner of your own, you keep your temper where others lose theirs.",
       "ENERGY order · chapter.day.release.lived": "Between your mid-thirties and your late forties you lived under {el}, the energy of Order, which worked against your chart. You met duties at home, a partner's standards and a household that expected you on time. You kept an hour each evening for yourself, and learned to put down duties that belonged to others.",
       "ENERGY order · chapter.day.release.now": "Since your mid-thirties you have kept a home under {el}, the energy of Order, one that works against your chart. You live with duties, a partner with strong views and a household that runs to the clock. You bend more than you would choose, and a walk with someone who hears you out straightens you by morning.",
@@ -380,7 +380,7 @@
       "ENERGY order · chapter_domain.Growth.grow": "In Growth, you rise fastest this chapter against a clear standard, when someone you respect tests what you know instead of leaving you to guess at your progress.",
       "ENERGY order · chapter_domain.Growth.release": "In Growth, you learn at your own pace this chapter instead of chasing approval, and grow most in places where your work goes unmarked.",
       "ENERGY order · chapter_domain.Health.grow": "In Health, you have more energy this chapter once your days run to a pattern, with regular meals and set hours instead of grazing.",
-      "ENERGY order · chapter_domain.Health.release": "In Health, you recover faster this chapter by resting instead of testing how much strain you take.",
+      "ENERGY order · chapter_domain.Health.release": "In Health, you recover faster this chapter by resting instead of testing how much strain you will stand.",
       "ENERGY order · chapter_domain.Love.grow": "In Love, you feel safest this chapter when you and a partner make firm plans and agree on how the house runs.",
       "ENERGY order · chapter_domain.Love.release": "In Love, you stay close this chapter by saying no out loud and disagreeing in the open, instead of going along in silence.",
       "ENERGY order · chapter_domain.Mind.grow": "In your thinking, you get further this chapter with a clear method than with loose ideas, given a plain goal and a date to meet it.",
@@ -401,7 +401,7 @@
       "ENERGY order · decade.grow.late.lived.b": "You took on {el} in these years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you.",
       "ENERGY order · decade.grow.late.now": "This decade you find {el} in your place in the family and among friends, the Order your chart wants. People count on you to keep things fair and on time, which gives your days a frame. You take the duty seriously and find it asks something of you each week.",
       "ENERGY order · decade.grow.lived.a": "In these years you lived with {el} through a role with a title, a place in an organisation that gave your days a shape. You kept your word to the people above you, and they noticed.",
-      "ENERGY order · decade.grow.lived.b": "You worked under {el} in these years, through reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight.",
+      "ENERGY order · decade.grow.lived.b": "You worked under {el} in these years, through reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight.",
       "ENERGY order · decade.grow.now": "Your strength takes a shape this decade as you live with {el}, the Order your chart welcomes. You hold a clear role, and people rely on you to keep it. You take on more than you planned, and the weight steadies you.",
       "ENERGY order · decade.release.coming.a": "This decade you face {el} as deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and meet the pressure fresher than those around you.",
       "ENERGY order · decade.release.coming.b": "Your name goes on more things this decade as {el} turns a brighter spotlight on you, with people watching how you handle them. You get through by saying no to the jobs that belong to other people.",
@@ -413,7 +413,7 @@
       "ENERGY order · decade.release.late.lived.b": "Family and neighbours pressed {el} on you in these years, each of them sure of what you owed. You found rest with a friend who wanted only your company.",
       "ENERGY order · decade.release.late.now": "Duties land on you this decade because others expect you to take them, and they come with {el}, an Order that works against your chart. You fill the family calendar while other people set its pace. You get by on a walk most mornings and one friend who lets you be idle.",
       "ENERGY order · decade.release.lived.a": "You answered to {el} from above in these years, a boss or a set of rules that left you little say. You outlasted the pressure by keeping your evenings for yourself.",
-      "ENERGY order · decade.release.lived.b": "You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and kept your own counsel.",
+      "ENERGY order · decade.release.lived.b": "You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and kept your own pace.",
       "ENERGY order · decade.release.now": "This decade you live with {el}, more Order than your chart can use, in deadlines and people who judge your work. You answer to pressure from several sides at once. You get through by keeping your own pace and evenings that belong to you.",
       "ENERGY order · favours.decade.Career.grow": "Keeping a role|starting a new one",
       "ENERGY order · favours.decade.Career.release": "Work you set yourself|orders from above",
@@ -452,9 +452,9 @@
       "TEMPLATED tpl_almanac · land.year.clash.year": "You bend old arrangements this year as plans or an address change among your older relatives, one conversation at a time.",
       "TEMPLATED tpl_almanac · land.year.clash.year.late": "You meet a shift in an old tie to the family you grew up in this year, a new plan or a new place, and give ground slowly.",
       "TEMPLATED tpl_almanac · land.year.frame.day": "You open your home to more people this year, friends who become regulars or family who come to stay, and the household takes more of your time.",
-      "TEMPLATED tpl_almanac · land.year.frame.hour": "You bring the people after you into one shared effort this year, with their energy and yours pulling the same way.",
+      "TEMPLATED tpl_almanac · land.year.frame.hour": "You bring the people after you into one shared project this year, with their effort and yours pulling the same way.",
       "TEMPLATED tpl_almanac · land.year.frame.month": "You start something at work this year that gathers people and momentum, with others lending a hand to the idea.",
-      "TEMPLATED tpl_almanac · land.year.frame.month.late": "You see friends and younger hands gather this year around work you care about, bringing their energy to what you have built.",
+      "TEMPLATED tpl_almanac · land.year.frame.month.late": "You see friends and younger hands gather this year around work you care about, bringing their effort to what you have built.",
       "TEMPLATED tpl_almanac · land.year.frame.year": "You stand at the centre this year as your older relatives gather around one family plan.",
       "TEMPLATED tpl_almanac · land.year.frame.year.late": "You help shape a plan this year that draws your wider family together, with old ties gathering around it.",
       "TEMPLATED tpl_almanac · land.year.harm.day": "You notice a small resentment growing at home this year, unspoken, and give the place you rest more care.",
@@ -467,7 +467,7 @@
       "TEMPLATED tpl_almanac · land.year.punish.hour": "You have your standards tested this year by someone you train or a younger relative, and hold them firm one calm talk at a time.",
       "TEMPLATED tpl_almanac · land.year.punish.month": "You come under closer scrutiny at work this year, every slip noticed and a rule applied more strictly to you, and take it one task at a time.",
       "TEMPLATED tpl_almanac · land.year.punish.month.late": "You find your work under a closer eye this year from the people who share it, and protect your goodwill with a slower pace.",
-      "TEMPLATED tpl_almanac · land.year.punish.year": "You meet closer watching from the older generation this year, with family expectations grinding at you, and keep your patience through time apart.",
+      "TEMPLATED tpl_almanac · land.year.punish.year": "You are watched more closely by the older generation this year, with family expectations grinding at you, and keep your patience through time apart.",
       "TEMPLATED tpl_almanac · land.year.punish.year.late": "You come up against an old standard this year, set long ago in your first home, and give it a calm answer.",
       "TEMPLATED tpl_almanac · land.year.repeat.day": "You come back to an old question at home this year, a habit or a plan set aside, and give it an evening or two.",
       "TEMPLATED tpl_almanac · land.year.repeat.hour": "You pick up something left unfinished with the people after you this year, and go over it a piece at a time.",
@@ -6433,6 +6433,139 @@
           "replaced_by": "polish out-zz-fixes.json",
           "why": "owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A)",
           "date": "2026-11-29"
+        },
+        {
+          "key": "ENERGY order · decade.release.lived.b",
+          "text": "You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and kept your own counsel.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T01",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). To keep your own counsel is to tell no one, so the sentence contradicts itself.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY expression · chapter_manual.release",
+          "text": "You find your tongue and your appetite looser this chapter than your chart can use. Your standing holds when you use fewer words, since each one lands harder.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T02",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The subject of the last sentence is the reader's standing.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY order · chapter.day.grow.now",
+          "text": "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart had needed for years. You hold a clear place there, with a partner who counts on you and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T03",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). A grow line claims a lack.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY mind · decade.grow.lived.a",
+          "text": "{el} came to you in these years through study, a course or a training that finally fitted. You picked up a way of thinking that you still use.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T04",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"Finally\" says the reader waited for it.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY body · chapter.hour.grow.now",
+          "text": "Since your late forties you have drawn strength from {el}, your own energy, and your chart puts it to good use. You have the people after you behind you, and what you built has started to hold its own weight. You stop asking permission for what is plainly yours to decide.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T05",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"after you behind you\" puts two opposite place words side by side and has to be read twice.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY action · chapter_domain.Family.release",
+          "text": "At home, you count for more this chapter by turning up and helping than by putting money toward it.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T06",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"it\" has nothing to refer to.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY mind · chapter.day.release.now",
+          "text": "Since your mid-thirties you have lived at home with {el}, the energy of Mind, an energy that works against your chart. Home gives you so much comfort and counsel that your own decisions wait. You make one small decision a day alone and see it through with your hands, and your judgement comes back with use.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T07",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"energy\" twice in four words.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY expression · chapter_domain.Health.release",
+          "text": "In Health, you keep your energy with a steady appetite instead of feasts, on evenings when you talk less and stop sooner.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T08",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The second half hangs off nothing, so the reader cannot tell what happens \"on evenings\".",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY mind · chapter_domain.Family.release",
+          "text": "At home, you grow steadier this chapter by doing for others than by waiting to be done for, with every job you take off someone's hands.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T09",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The comparison has \"than\" with no \"more\" or \"rather\" before it.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY mind · chapter_domain.Family.grow",
+          "text": "At home, you settle best this chapter in a quiet household rather than a busy one, where you find the ease of being looked after.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T10",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"Where\" attaches to the busy household, the opposite of what is meant.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY mind · decade.grow.lived.b",
+          "text": "In these years you found {el} in a stretch of shelter with someone who backed you and asked little in return. You let yourself be helped and found that it cost you little.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T11",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"Little\" ends both sentences and \"found\" is used twice.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY order · decade.grow.lived.b",
+          "text": "You worked under {el} in these years, through reviews, deadlines and people checking your work. You did your best work under that pressure, and your name began to carry weight.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T12",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"Work\" appears three times in two sentences.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY body · chapter.year.grow.lived",
+          "text": "In your first fifteen years you met {el}, your own energy, and your chart grew stronger for it. Children your age gave you someone to keep up with, in games you had to push your way into. You left that first home steadier on your own feet than you began.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T13",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The Early Chapter ends at fifteen, and the line says the reader left home then.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY order · chapter_domain.Health.release",
+          "text": "In Health, you recover faster this chapter by resting instead of testing how much strain you take.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T14",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The idiom needs a modal; without one the clause does not parse.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY mind · chapter.day.grow.lived",
+          "text": "Between your mid-thirties and your late forties you lived on {el}, the energy of Mind, as fully as your chart allowed. A partner looked after you, and home was the quiet place where you read and got your strength back. You left those years able to say what you need without apology.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T15",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). With Earth in the slot the line says the reader lived on the planet.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.year.punish.year",
+          "text": "You meet closer watching from the older generation this year, with family expectations grinding at you, and keep your patience through time apart.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T16",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"Meet closer watching\" is not idiomatic English.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.year.frame.month.late",
+          "text": "You see friends and younger hands gather this year around work you care about, bringing their energy to what you have built.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T17",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"Energy\" is the page's system word and is used here in its everyday sense.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "TEMPLATED tpl_almanac · land.year.frame.hour",
+          "text": "You bring the people after you into one shared effort this year, with their energy and yours pulling the same way.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T18",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The same clash of \"energy\" with the system word.",
+          "date": "2026-12-01"
+        },
+        {
+          "key": "ENERGY mind · chapter.hour.grow.coming",
+          "text": "From your late forties you take in {el}, the energy of Mind, and your chart opens to it. You have time at last to learn for pleasure, and the people after you come to you for advice. You become the one others think things through with.",
+          "replaced_by": "Beta 1 content audit 2026-11-30, TWEAK LC-T19",
+          "why": "Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). \"At last\" claims the reader went without, which N3 A removed from grow lines.",
+          "date": "2026-12-01"
         }
       ]
     }
@@ -6538,6 +6671,14 @@
       "date": "2026-11-29",
       "ruling": "owner 2026-11-29: the humanized-language batch (H1 A, H2 A; F A, N1 A, POL A; sample S1 A, S2 A, S3 A)",
       "gate": "ComparativeAnalysis/Evaluations/humanized-2026-11-29/life-chapters/batch/gate.mjs --all PASS"
+    },
+    {
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/life-chapters",
+      "count": 484,
+      "replaced_or_retired": 19,
+      "date": "2026-12-01",
+      "ruling": "Beta 1 content audit 2026-11-30, TWEAK LC-T01 to LC-T19: 19 exact whole-unit replacements adopted by the coordinator (PM_04 §4); ids in ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/life-chapters/findings.json and TWEAKS_LANDED.md",
+      "gate": "section gate --all PASS, voice-audit, export --check, npm run check, qa-reading-coverage --n 1200"
     }
   ]
 }

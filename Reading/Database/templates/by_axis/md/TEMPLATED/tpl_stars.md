@@ -22,7 +22,7 @@
 | `units.STAR guasu · line` | Long seasons in your own company leave you steady and self-possessed. |
 | `units.STAR guasu · line.arriving` | This decade gives you long quiet spells and a firmer hold on yourself. |
 | `units.STAR guasu · reading.day.coming` | From your mid-thirties you spend many evenings at home alone, and you choose them. A partner and friends notice when you let their invitations go unanswered. After each quiet stretch, you know better who you miss and why. |
-| `units.STAR guasu · reading.day.lived` | From your mid-thirties into your forties you kept long spells at home to yourself, and you chose each one. Some invitations lapsed, and a partner found the house too still at times. You still carry a calm that does not need a crowd around you. |
+| `units.STAR guasu · reading.day.lived` | From your mid-thirties into your forties you kept long spells at home to yourself, and you chose each one. Some invitations lapsed, and a partner found the house too still. You still carry a calm that does not need a crowd around you. |
 | `units.STAR guasu · reading.day.now` | At home in these years you keep long hours to yourself, and you stay steady in them. Friends stop sending a second invitation, and some weeks the house hardly makes a sound. You want quiet on your own terms, and each spell of it shows you whose company matters. |
 | `units.STAR guasu · reading.hour.coming` | From your late forties you keep long seasons of your own, and you need little from the crowd. The people after you call less when they find you so self-contained. You are clearest in these years about which of them you want close. |
 | `units.STAR guasu · reading.hour.lived` | From your late forties you spent long, unhurried spells on your own, and you liked them. The people after you visited less than they wanted to, and some invitations went unanswered. You came out of those years calm, and clear about which people you missed. |
@@ -36,7 +36,7 @@
 | `units.STAR guchen · line` | You keep an observer's eye and need quiet even inside closeness. |
 | `units.STAR guchen · line.arriving` | This decade brings a need for quiet inside your closest ties. |
 | `units.STAR guchen · reading.day.coming` | From your mid-thirties you keep a quiet corner of home for yourself, even with a partner beside you. A partner reads those hours as distance unless they know the quiet is not about them. You stay longest with someone who lets you sit in silence at the table. |
-| `units.STAR guchen · reading.day.lived` | Through your mid-thirties and forties you kept part of yourself apart, even inside the life you shared with a partner. You watched from the edge, people at home took it as coolness, and it cost you some of the warmth you wanted. You know now that the right person lets you be quiet. |
+| `units.STAR guchen · reading.day.lived` | Through your mid-thirties and forties you kept part of yourself apart, even inside the life you shared with a partner. You watched from the edge, and people at home took it as coolness, which cost you some of the warmth you wanted. You know now that the right person lets you be quiet. |
 | `units.STAR guchen · reading.day.now` | At home these years you need hours of your own inside a shared life, and you see more than you show. A partner feels that quiet as distance, even when nothing is wrong between you. You feel closest to the one who lets you slip away for an hour and welcomes you back. |
 | `units.STAR guchen · reading.hour.coming` | From your late forties your eye rests on the people after you, steady and quiet, and you need time apart even from them. The younger ones read that reserve as a lack of interest. You give them most in the hours after you have had your quiet. |
 | `units.STAR guchen · reading.hour.lived` | From your late forties you watched the people after you from a little way off, close enough to see them and quiet enough to leave them be. Some of them took your distance for not caring, and they came to you less often than you wanted. You kept that clear eye, and the ones who learned to sit with your silence know you best. |
@@ -45,7 +45,7 @@
 | `units.STAR guchen · reading.month.lived` | Through your twenties you watched your circles more closely than you joined them, and you needed time apart even from good friends. Colleagues took that for coolness, and some ties thinned. You still carry the sharp eye those years trained in you. |
 | `units.STAR guchen · reading.month.now` | With colleagues and friends you watch a group before you join it, and you need quiet even among the ones you like best. They take that as distance and stop asking you along. You keep the friendships that let you drift off and come back. |
 | `units.STAR hongluan · arriving.decade.coming` | In your next decade you feel attraction strongly, and people warm to you without much effort on your part. Some of the interest comes from people you never invited, and you decide for yourself who gets close. |
-| `units.STAR hongluan · arriving.decade.now` | This decade warms your heart and draws people toward you with a pull you can feel. What you feel mostly stays unspoken, and you hold more love inside than you show. |
+| `units.STAR hongluan · arriving.decade.now` | This decade warms your heart and draws people toward you with a pull you feel plainly. What you feel mostly stays unspoken, and you hold more love inside than you show. |
 | `units.STAR hongluan · arriving.year` | That year you feel drawn to people more strongly than usual, and they feel drawn back to you. You find love easier to feel than to put into words, and you are careful about who comes close. |
 | `units.STAR hongluan · line` | You draw romance and feel attraction strongly. |
 | `units.STAR hongluan · line.arriving` | This decade carries a warm pull of romance toward you. |
@@ -53,7 +53,7 @@
 | `units.STAR hongluan · reading.day.lived` | From your mid-thirties to your late forties you and a partner stayed strongly drawn to each other. You kept tender feelings to yourself more than you needed to, and admirers turned up whether you wanted them or not. You still give your heart only to people you have chosen. |
 | `units.STAR hongluan · reading.day.now` | Since your mid-thirties you have felt romance strongly at home, and a partner notices how much you are drawn to them. Attention you never asked for arrives too, while some of your own feelings go unsaid. You want to be loved, and you know exactly whom you let in. |
 | `units.STAR hongluan · reading.hour.coming` | From your late forties romance stays alive in you, and warmth draws people your way long after others assume it fades. The people after you learn how love is kept fresh by watching you. You give your heart in these years to the few you trust. |
-| `units.STAR hongluan · reading.hour.lived` | From your late forties you stayed open to romance, and affection came from people you did not see coming. You kept some of what you felt private, and the people after you saw only part of it. You still have a warmth that makes people want to sit near you. |
+| `units.STAR hongluan · reading.hour.lived` | From your late forties you stayed open to romance, and affection arrived from people you did not see coming. You kept some of what you felt private, and the people after you saw only part of it. You still have a warmth that makes people want to sit near you. |
 | `units.STAR hongluan · reading.hour.now` | In your later years attraction still runs warm in you, and people respond to it. The people after you see devotion in the way you love. You are open to being loved here, and you still decide who comes near. |
 | `units.STAR hongluan · reading.month.coming` | From your late teens attraction pulls at you hard, and much of your time goes to the people you are drawn to. Interest you did not invite arrives alongside the interest you want. You learn early in those years to tell the welcome kind from the unwelcome. |
 | `units.STAR hongluan · reading.month.lived` | Through your twenties romance pulled at you strongly, and attraction shaped much of how you spent your time. You hid feelings you wanted to show and drew attention you never chose. You came out of those years knowing whose closeness you value. |
@@ -69,42 +69,42 @@
 | `units.STAR huagai · reading.hour.coming` | From your late forties you put more of yourself into art or belief than into your outward work. Only a few people around you follow where it takes you. You show the people after you that depth does not need a crowd. |
 | `units.STAR huagai · reading.hour.lived` | From your late forties you gave years to art or belief, and the people after you saw a quieter side of you than they had known. Fewer of them understood the work itself. You still keep the inner life those years opened up, and it belongs to you alone. |
 | `units.STAR huagai · reading.hour.now` | In these later years you take your art or faith deeper than ever, and the work grows quieter and more exact. The people after you understand only part of it, though they can tell it matters. You pass on less an explanation than an example of a full inner life. |
-| `units.STAR huagai · reading.month.coming` | In your working years you go deep into study or making, often further than the people around you can follow. The cost is that fewer friends understand what you are working on. You find in those years that you like the quiet better than the crowd. |
+| `units.STAR huagai · reading.month.coming` | In your working years you go deep into study or making, further than the people around you can follow. The cost is that fewer friends understand what you are working on. You find in those years that you like the quiet better than the crowd. |
 | `units.STAR huagai · reading.month.lived` | Through your twenties you took work and study seriously, and what you made went deeper than anyone in your circles asked for. Few of them understood it at the time. You still have a body of work from those years that means something to you. |
 | `units.STAR huagai · reading.month.now` | In these working years you lean toward art, belief or long study, and you reach depth before you reach an audience. Colleagues and friends follow only part of it, and they notice how much time you spend alone. You do your best work in these years with the door closed. |
 | `units.STAR huagai · reading.year.lived` | As a child you had an inner world the first home did not always see, full of drawings, stories or questions about belief. That depth set you a little apart at school. You still carry the habit of making something whole by yourself. |
 | `units.STAR huagai · reading.year.now` | As a child you spend a good part of the day inside your own head, with stories, pictures or big questions about why things are. At school fewer friends follow where your mind goes, and you are happy with more quiet than they are. You already build things from that inner world, a drawing or a story at a time. |
-| `units.STAR jiangxing · arriving.decade.coming` | Your next decade puts people behind you, and groups turn to you when they need a direction. You carry the weight of everyone who follows, and you hold steady under it. |
+| `units.STAR jiangxing · arriving.decade.coming` | Your next decade puts people behind your lead, and groups turn to you when they need a direction. You carry the weight of everyone who follows, and you hold steady under it. |
 | `units.STAR jiangxing · arriving.decade.now` | This decade you end up leading at work and among friends, because people gather around your plans. You carry the whole group's load, and you hold it together more than you admit. |
 | `units.STAR jiangxing · arriving.year` | That year you find yourself at the front of a group that wants someone to set the direction. People follow your call readily, and you feel responsible for every one of them. |
 | `units.STAR jiangxing · line` | People rally to your lead and stay. |
 | `units.STAR jiangxing · line.arriving` | This decade people gather behind your lead. |
 | `units.STAR jiangxing · reading.day.coming` | From your mid-thirties your household looks to you for direction, and a partner trusts your lead on the big decisions. You end up carrying more of the home's weight than you pass on. You hold a family together best when others lead the small things. |
 | `units.STAR jiangxing · reading.day.lived` | From your mid-thirties you were the one the household rallied around. A partner leaned on your lead, and every family decision ended up with you. You still steady a group when it wobbles, the way you did at home. |
-| `units.STAR jiangxing · reading.day.now` | Since your mid-thirties you set the direction at home, and a partner goes along with your plans more than they question them. Keeping everyone together uses up much of your strength. You lead home life best when you hand some of the weight back to a partner. |
+| `units.STAR jiangxing · reading.day.now` | Since your mid-thirties you have set the direction at home, and a partner goes along with your plans more than they question them. Keeping everyone together uses up much of your strength. You lead home life best when you hand some of the weight back to a partner. |
 | `units.STAR jiangxing · reading.hour.coming` | From your late forties the people after you look to you as the one who sets the course. Leading them asks you to carry plans that are no longer only yours. You are steadiest in these years when the group you hold has its own strength. |
 | `units.STAR jiangxing · reading.hour.lived` | From your late forties you led a group, and the people after you learned to lead by watching you. You carried that weight every day, and it was heavy. You still hold people together without raising your voice. |
-| `units.STAR jiangxing · reading.hour.now` | In your later years people still rally when you lead, with the people after you taking their cue from how you hold a group. Carrying everyone wears on you more than it once did. You gain the most in this chapter by training someone to lead beside you. |
+| `units.STAR jiangxing · reading.hour.now` | In your later years people still rally when you lead, with the people after you taking their cue from how you hold a group. Carrying everyone wears on you more than it once did. You gain the most in these years by training someone to lead beside you. |
 | `units.STAR jiangxing · reading.month.coming` | From your late teens you take charge easily, and colleagues and friends fall in behind your plans. You take on the group's weight early in your twenties. You grow into leading as you work out which loads are really yours to carry. |
 | `units.STAR jiangxing · reading.month.lived` | Through your twenties people followed your lead, in study and in your first jobs alike. You carried the group's problems as if they were your own, and that took more out of you than it showed. You keep a team together now with what you learned then. |
-| `units.STAR jiangxing · reading.month.now` | At work these years you are the one colleagues gather around, often before anyone asks you to lead. Most days the team leans its whole weight on you. You want to lead, and you lead well when the load is spread across more people. |
+| `units.STAR jiangxing · reading.month.now` | At work these years you are the one colleagues gather around, before anyone asks you to lead. Most days the team leans its whole weight on you. You want to lead, and you lead well when the load is spread across more people. |
 | `units.STAR jiangxing · reading.year.lived` | As a child you had other children following you at school and at play. Someone in your first home counted on you to keep the younger ones in line, and you took on that weight early. You still step forward when a group stalls. |
 | `units.STAR jiangxing · reading.year.now` | As a child you are the one others follow at school, and games go the way you call them. You feel answerable for the whole group, even for children who are not yours to mind. You lead most happily when the group is small and friendly. |
 | `units.STAR jiesha · arriving.decade.coming` | In your next decade you see a good chance early and act on it the same day. Work you start that fast goes out with no name on it, and you want people to know the idea was yours. |
-| `units.STAR jiesha · arriving.decade.now` | This decade you spot a chance quickly and take it while others are still weighing it up. Your own work is left open for anyone to claim, because what you want most is the next chance before it shuts. |
+| `units.STAR jiesha · arriving.decade.now` | This decade you spot a chance quickly and take it while others are still weighing it up. You leave your own work open for anyone to claim, because what you want most is the next chance before it shuts. |
 | `units.STAR jiesha · arriving.year` | That year you notice a chance and grab it before most people have looked up from their desks. Whoever speaks first ends up with credit for what you began, and you hold on to more of it when you mark your work early. |
 | `units.STAR jiesha · line` | You take the chance before anyone else has decided. |
 | `units.STAR jiesha · line.arriving` | This decade quickens your hand on every chance that passes. |
 | `units.STAR jiesha · reading.day.coming` | From your mid-thirties you make the big home decisions fast, and you settle where to live before a partner has finished thinking it over. That speed wins your household some good chances. A partner feels the choice was made without them, and you get the best of your quickness when you bring them in at the start. |
 | `units.STAR jiesha · reading.day.lived` | Through your mid-thirties and forties you made fast calls on the house, the move and the shape of your home. Some of those quick calls were the best you ever made, and a partner wanted more of a say in them than they got. You have the same nerve today, and you know now how much a shared decision means at home. |
-| `units.STAR jiesha · reading.day.now` | Since your mid-thirties you act on a good chance for the household the day it turns up. A partner who needs longer to decide feels left behind by your pace. You do your best at home when you make those fast calls together, at a speed you both can follow. |
+| `units.STAR jiesha · reading.day.now` | Since your mid-thirties you have acted on a good chance for the household the day it turns up. A partner who needs longer to decide feels left behind by your pace. You do your best at home when you make those fast calls together, at a speed that suits you both. |
 | `units.STAR jiesha · reading.hour.coming` | From your late forties you still spot a good chance quickly, and you move faster than people half your age. A lot of the work you begin passes to others to finish, and the credit goes with it. You are proudest of those years when the people after you know whose idea it was. |
 | `units.STAR jiesha · reading.hour.lived` | From your late forties you stayed quick on a chance long after the people around you had slowed down. You started more than you finished, and the people after you carried much of it forward under their own names. What you kept from those years is the nerve, and the pleasure of having moved first. |
 | `units.STAR jiesha · reading.hour.now` | At this stage of your working life you still see a chance first and act before anyone else has thought it through. You hand much of what you start to the people after you, and your part in it goes unnamed unless you name it yourself. You care more about being the first to move than about seeing a thing through. |
 | `units.STAR jiesha · reading.month.coming` | Once you start work and study in your late teens, you close on a chance before it slips past. Work you leave unmarked passes under someone else's name, and you notice it the day a colleague presents your idea. You move faster than anyone around you in those years, and that speed is yours to keep. |
 | `units.STAR jiesha · reading.month.lived` | Through your twenties you took chances at work while friends and colleagues were still making up their minds. Some of your best early work went out without your name and came back as someone else's. You still carry that fast nerve, and you mark what you make now. |
 | `units.STAR jiesha · reading.month.now` | In these working years you have a quick nerve for a chance, and you move while others are still deciding. The same speed leaves your own work unguarded, and credit slips to whoever names it first. You get the most from that speed when you put your name on your work the day you make it. |
-| `units.STAR jiesha · reading.year.lived` | As a child you grabbed a chance in class and at home before anyone else had noticed it. An older relative or a classmate often got the credit for ideas that started with you. You kept that speed, and you still reach for a chance before the people around you do. |
+| `units.STAR jiesha · reading.year.lived` | As a child you grabbed a chance in class and at home before anyone else had noticed it. An older relative or a classmate got the credit for ideas that started with you. You kept that speed, and you still reach for a chance before the people around you do. |
 | `units.STAR jiesha · reading.year.now` | At school and at home you spot a chance and take it before the others have decided. Classmates who speak first end up with credit for your ideas, and that stings. You are the first to move in your class, and that speed belongs to you. |
 | `units.STAR jinyu · arriving.decade.coming` | In your next decade you slow down a little and get a sharper eye for things that are well made. People trust your taste in these years, and you find the easier life hard to push past. |
 | `units.STAR jinyu · arriving.decade.now` | This decade you find people ready to treat you well, and good things come within reach without much effort. You enjoy the ease, and you lose some of your hunger for hard work inside it. |
@@ -120,12 +120,12 @@
 | `units.STAR jinyu · reading.month.coming` | From your late teens you win colleagues and friends over quickly with your polish. You coast on that smoothness, and your drive goes underused through your twenties. You do well in those years when grace and hard work show up together. |
 | `units.STAR jinyu · reading.month.lived` | Through your twenties you won people over with your manner faster than effort alone would have. Colleagues trusted your taste, and the easy welcome softened your urge to push. You still know at a glance what makes a place feel right. |
 | `units.STAR jinyu · reading.month.now` | In these working years you dress well, keep good company and have a manner people trust. You find it easy to coast on that when you could be climbing. Your taste carries you furthest at work when your effort points the same way. |
-| `units.STAR jinyu · reading.year.lived` | As a child someone in your first home made sure you had nice things and good manners. You learned grace early, and hard effort came to you later than to others. You still bring that early polish into every place you walk into. |
+| `units.STAR jinyu · reading.year.lived` | As a child you had someone in your first home who made sure you had nice things and good manners. You learned grace early, and hard effort came to you later than to others. You still bring that early polish into every place you walk into. |
 | `units.STAR jinyu · reading.year.now` | As a child you are treated gently, and you already have a good eye for nice things. School comes easily when it is pleasant and harder when it is dull. You shine most when something gives you a reason to try for its own sake. |
 | `units.STAR kongwang · arriving.decade.coming` | In your next decade you reach for things that arrive late or thinner than you hoped. Hard stretches in those years land softer too, and you do best on what you already hold. |
 | `units.STAR kongwang · arriving.decade.now` | This decade an empty seat trails your efforts, and much of what you reach for comes slowly or small. You get tired waiting on it, and you stand firmest on work already finished. |
-| `units.STAR kongwang · arriving.year` | That year you chase things that arrive later or lighter than you planned. The hard parts of it thin out the same way, and you hold best to what is already done. |
-| `units.STAR kongwang · line` | What you push for here arrives late, or lighter than you hoped. |
+| `units.STAR kongwang · arriving.year` | That year you chase things that arrive later or lighter than you planned. The hard parts of the year thin out the same way, and you hold best to what is already done. |
+| `units.STAR kongwang · line` | What you push for here arrives late, or lighter than you hope. |
 | `units.STAR kongwang · line.arriving` | This decade brings an empty seat that thins both gains and hardships. |
 | `units.STAR kongwang · reading.hour.coming` | From your late forties an empty seat stands near what you hope to hand on, and the reward of it comes slowly. The people after you take up less of your work than you planned, and waiting on them goes nowhere. You pass on most through the things you have already made. |
 | `units.STAR kongwang · reading.hour.lived` | From your late forties much of what you hoped to hand on reached the people after you later and lighter than you wanted. The hard turns of those years softened the same way. You kept what you made with your own hands, and they still use it. |
@@ -133,21 +133,21 @@
 | `units.STAR kongwang · reading.month.coming` | From your late teens the praise and progress you work for at school and in early jobs come late or thin. You feel the setbacks of that time less, too. You make your best ground in your twenties on work you have already finished. |
 | `units.STAR kongwang · reading.month.lived` | Through your twenties the results you pushed for in study and first jobs arrived late or smaller than you hoped. The hard knocks of those years landed lightly too. You came away with a habit of building on what you already had, instead of waiting on what others said was coming. |
 | `units.STAR kongwang · reading.month.now` | In these working years you push for results at work and in study, and they arrive late or light. You get little back for the hours spent waiting on them. You do your best work in these years on what is already in your hands. |
-| `units.STAR kongwang · reading.year.lived` | As a child you reached for things at school and in your first home that came late or came small. You got through hard days at home more lightly for the same reason. You took from those years a feel for what is solid in your hands. |
-| `units.STAR kongwang · reading.year.now` | In your first home and at school you try for things that come later than you want. Hard days at school weigh less on you as well. You stand surest on the things you already know how to do. |
+| `units.STAR kongwang · reading.year.lived` | As a child you reached for things at school and in your first home that came late or came small. You got through hard days at home more lightly too. You took from those years a feel for what is solid in your hands. |
+| `units.STAR kongwang · reading.year.now` | At home and at school you try for things that come later than you want. Hard days at school weigh less on you as well. You stand surest on the things you already know how to do. |
 | `units.STAR kuigang · line` | You decide fast and all the way, with no middle ground. |
 | `units.STAR kuigang · reading.day.coming` | From your mid-thirties you settle things at home fast and all at once, with a fierce drive. A partner stops arguing with you, and you lose the middle ground between you. People at home hand you the hard calls, and you carry them. |
 | `units.STAR kuigang · reading.day.lived` | From your mid-thirties into your forties you made choices at home fast and whole, all or nothing. A partner learned to stop arguing, and much of the give and take went quiet. You still have the nerve to make a hard call when others hold back. |
-| `units.STAR kuigang · reading.day.now` | Since your mid-thirties you make the household's decisions quickly and completely, with no half measures. A partner gives up the argument before it starts, and you lose their view because of it. You want to decide and be right, and the people at home bring you the hardest choices. |
+| `units.STAR kuigang · reading.day.now` | Since your mid-thirties you have made the household's decisions quickly and completely, with no half measures. A partner gives up the argument before it starts, and you lose their view because of it. You want to decide and be right, and the people at home bring you the hardest choices. |
 | `units.STAR lu · arriving.decade.coming` | Your next decade brings your earning back to what your own hands can do. You stand straighter in these years on work nobody gave you and nobody can take back. |
-| `units.STAR lu · arriving.decade.now` | This decade ties your living to your skill, and each piece of work you finish adds to what you can ask for it. You find help hard to accept in these years, even when it is offered freely. |
+| `units.STAR lu · arriving.decade.now` | This decade ties your living to your skill, and each piece of work you finish adds to what you ask for it. You find help hard to accept in these years, even when it is offered freely. |
 | `units.STAR lu · arriving.year` | That year you get paid for what you already know how to do, and the work carries the weight. You feel steadier for having earned it yourself. |
 | `units.STAR lu · line` | You earn your living from a skill that is yours. |
 | `units.STAR lu · line.arriving` | This decade you live from your own skill. |
 | `units.STAR lu · reading.day.coming` | From your mid-thirties your home rests on what you earn with your own hands. A partner sees how much of your worth you tie to the work, and the hours it takes show at the table. What you build in these years holds because you made every part of it. |
 | `units.STAR lu · reading.day.lived` | From your mid-thirties you ran the household on what you earned, using skill nobody had handed you. You found it hard to let a partner carry any of the load, even when they offered. You still judge a good week by what your hands made. |
 | `units.STAR lu · reading.day.now` | Since your mid-thirties you have run your home on a living you built yourself. That independence steadies you, and it makes asking a partner for help feel like losing ground. Your evenings at home go best when work and the household each get their own hours. |
-| `units.STAR lu · reading.hour.coming` | In your fifties you earn more from the craft you know best than from any employer. The years you spent learning it start to pay you back, and people notice them. You are strongest in these years doing the work you already know. |
+| `units.STAR lu · reading.hour.coming` | From your late forties you earn more from the craft you know best than from any employer. The years you spent learning it start to pay you back, and people notice them. You are strongest in these years doing the work you already know. |
 | `units.STAR lu · reading.hour.lived` | From your late forties you lived on a skill you had mastered, and it kept earning long after others stopped learning theirs. You passed your way of working on to the people after you, and that was your real gift. You carry from those years the plain pride of having earned it. |
 | `units.STAR lu · reading.hour.now` | In these later years you earn from skill you spent decades sharpening, and people ask for you by name. The people after you watch how you work more than they listen to what you say. You are happiest at it once you let some of the work pass to younger hands. |
 | `units.STAR lu · reading.month.coming` | From your late teens you learn in your first jobs that a skill of your own is worth more than any post you hold. You turn down help you could use, because you want to prove you did it alone. You stand firmest in your twenties on work you have finished and can show. |
@@ -155,8 +155,8 @@
 | `units.STAR lu · reading.month.now` | Your working years run on skill, and every job you take adds a little more to what you can do. You measure your worth in finished work, which makes slow weeks feel heavier than they are. You do your best earning here when the skill grows faster than the pay. |
 | `units.STAR lu · reading.year.lived` | As a child you earned early, with small jobs and chores that made you proud. Someone in your first home showed you that work done well pays its way. You still carry that, along with a stubborn dislike of being helped. |
 | `units.STAR lu · reading.year.now` | As a child you already like having something that is yours because you made or earned it. School work you finish by yourself gives you more pride than praise does. You find asking for help harder than other children do, and you grow quickest when a grown-up lets you try first. |
-| `units.STAR taohua · arriving.decade.coming` | In your next decade you draw people in, and more of them like you and seek you out than before. You get noticed faster than you can sort through it, and you choose carefully who gets close. |
-| `units.STAR taohua · arriving.decade.now` | This decade makes you easy to like, and invitations and interest gather around you. More eyes turn your way than you wanted, and you learn which of them to answer. |
+| `units.STAR taohua · arriving.decade.coming` | In your next decade you draw people in, and more of them like you and seek you out than before. You get noticed faster than you sort through it, and you choose carefully who gets close. |
+| `units.STAR taohua · arriving.decade.now` | This decade makes you easy to like, and invitations and interest gather around you. More eyes turn your way than you want, and you learn which of them to answer. |
 | `units.STAR taohua · arriving.year` | That year people warm to you quickly and want your company. You draw some notice you did not want, and by the end you are clearer about whose attention matters to you. |
 | `units.STAR taohua · line` | You draw people in with an easy, warm charm. |
 | `units.STAR taohua · line.arriving` | This decade brings charm and a crowd of admirers. |
@@ -177,8 +177,8 @@
 | `units.STAR tiande · line` | Trouble reaches you, and passes over lightly. |
 | `units.STAR tiande · line.arriving` | This decade softens the hard turns before they reach you. |
 | `units.STAR tiande · reading.day.coming` | From your mid-thirties your home has a steady guard over it, and rough seasons in the household pass without leaving deep marks. Because trouble passes easily, you and a partner can skip the lesson inside it. You keep what matters most by talking through each scare after it has gone. |
-| `units.STAR tiande · reading.day.lived` | Across your mid-thirties and early forties you weathered the hard seasons at home better than you had reason to. Quarrels with a partner passed quickly, and some of them you never looked at closely. You still carry the calm of knowing your home held through it. |
-| `units.STAR tiande · reading.day.now` | Since your mid-thirties you get through trouble at home without much harm, and it leaves quickly. Because it passes so easily, the same strain comes back to the household before you and a partner look at it. You want safety at home, and you have more of it than you think. |
+| `units.STAR tiande · reading.day.lived` | Across your mid-thirties and forties you weathered the hard seasons at home better than you had reason to. Quarrels with a partner passed quickly, and some of them you never looked at closely. You still carry the calm of knowing your home held through it. |
+| `units.STAR tiande · reading.day.now` | Since your mid-thirties you have got through trouble at home without much harm, and it leaves quickly. Because it passes so easily, the same strain comes back to the household before you and a partner look at it. You want safety at home, and you have more of it than you think. |
 | `units.STAR tiande · reading.hour.coming` | From your late forties you meet the hard turns in your work after they have lost their edge. Because you hardly feel those storms, the people after you learn little from them. You pass the most on when you tell them how near each one came. |
 | `units.STAR tiande · reading.hour.lived` | From your late forties you came through rough patches lightly, and plans that wobbled steadied again. Because so little went badly, those years taught you less than they could have. You handed the people after you a steady nerve in a bad week. |
 | `units.STAR tiande · reading.hour.now` | In your later years setbacks brush past you and leave your work standing. That cover makes it easy to stop looking at what went wrong. You give the people after you something real when you show them how you came through. |
@@ -186,20 +186,20 @@
 | `units.STAR tiande · reading.month.lived` | Through your twenties trouble kept missing you by a short distance, at work and among friends. You moved on fast each time and rarely asked why it went well. You still carry an easy steadiness in a crisis. |
 | `units.STAR tiande · reading.month.now` | In these working years you come through setbacks at work and in study with less damage than the people around you. Because it keeps going your way, you get careless about the next one. You stay safe longest when you stop after each close call and ask what it taught you. |
 | `units.STAR tiande · reading.year.lived` | As a child you came through the hard times in your first home with fewer marks than others did. Something kept the worst from reaching you, and you grew up without needing to learn why. You still trust that things come right in the end. |
-| `units.STAR tiande · reading.year.now` | Right now hard days at school or in your first home pass you more gently than they pass others. Because they go so easily, you hardly stop to think about them. You come through rough weeks less shaken than you fear. |
+| `units.STAR tiande · reading.year.now` | Right now hard days at school or at home pass you more gently than they pass others. Because they go so easily, you hardly stop to think about them. You come through rough weeks less shaken than you fear. |
 | `units.STAR tianxi · arriving.decade.coming` | In your next decade you carry a knack for turning ordinary news into a reason to gather. The pull is toward the next party more than the plain days between, and you are happiest when the joy is shared with people you know well. |
 | `units.STAR tianxi · arriving.decade.now` | This decade gives your days a festive edge, and friends carry their glad tidings to you before anyone else. What you lose in quiet weeks you gain in a circle that knows how to celebrate. |
 | `units.STAR tianxi · arriving.year` | That year good news reaches you quickly, and you set the tone at every party and get-together. The ordinary weeks between feel flatter than they really are, and you catch yourself counting down to the next one. |
 | `units.STAR tianxi · line` | A gift for marking occasions, with good news that finds you. |
 | `units.STAR tianxi · line.arriving` | This decade carries gatherings, glad news and a festive mood. |
 | `units.STAR tianxi · reading.day.coming` | From your mid-thirties you turn your home into the place where birthdays and good news get marked, and a partner joins in. You look forward to the next celebration more than to the plain weeks between them. You are happiest at home when the celebrations are small and come often. |
-| `units.STAR tianxi · reading.day.lived` | From your mid-thirties you made your house the place where people gathered, and you hosted more celebrations than most. A partner wanted some of the quiet evenings that the visitors crowded out. You learned in those years how to make people feel welcome at your door. |
+| `units.STAR tianxi · reading.day.lived` | From your mid-thirties you made your house the place where people gathered, and you held more celebrations than most. A partner wanted some of the quiet evenings that the visitors crowded out. You learned in those years how to make people feel welcome at your door. |
 | `units.STAR tianxi · reading.day.now` | Since your mid-thirties friends have brought their news to your home first. You give up quiet evenings for it, and a partner feels the visits eating into time meant for the two of you. You are most at ease when the gatherings include the person you live with. |
 | `units.STAR tianxi · reading.hour.coming` | From your late forties you gather the people after you around your news, and you gather around theirs. In the ordinary months between occasions you find the house slow. You show the younger ones that joy is worth coming together for. |
 | `units.STAR tianxi · reading.hour.lived` | In your later years you gave the people after you a reason to come back, and the family gatherings centred on you. Planning the next one filled the time between more than you meant it to. You still know how to turn a plain day into an occasion. |
 | `units.STAR tianxi · reading.hour.now` | In these later years the people after you bring their good news to you first, and the family meets at your table. You find the slow weeks drag while you wait for the next occasion. You pass on the habit of marking small wins with other people. |
 | `units.STAR tianxi · reading.month.coming` | From your late teens you have a flair for celebration, and in study and first jobs you make friends over shared good news. The pull of the next party works against the slow work that earns the news. You feel most at home in those years wherever people meet to mark something. |
-| `units.STAR tianxi · reading.month.lived` | Through your twenties you were the one who turned a good result into a night out. Some of that energy went into planning the following party instead of the work behind it. You still sense when a moment deserves marking, and you mark it. |
+| `units.STAR tianxi · reading.month.lived` | Through your twenties you were the one who turned a good result into a night out. Some of that energy went into planning the next party instead of the work behind it. You still sense when a moment deserves marking, and you mark it. |
 | `units.STAR tianxi · reading.month.now` | In these working years colleagues and friends bring their wins to you first, and good news gathers around your work. You keep one eye on the next occasion, and the plain weeks in between feel thin. You work best with the circle you have already gathered around you. |
 | `units.STAR tianyi · arriving.decade.coming` | Your next decade brings people of standing within reach, and a word from one of them carries further than your own record. You do best in it when you add your own work to every door they open. |
 | `units.STAR tianyi · arriving.decade.now` | In this decade older hands notice you early, and their backing arrives before your results do. What you build on top of that backing is the part that stays yours. |
@@ -210,24 +210,24 @@
 | `units.STAR tianyi · reading.day.lived` | From your mid-thirties you had someone senior quietly backing your household, and they stood up for you when it counted. That support let you and a partner settle faster than you could have alone, and it spared you some of the building. You still thank everyone who vouched for you, and you mean it. |
 | `units.STAR tianyi · reading.day.now` | Since your mid-thirties someone with weight in the world has kept an eye on you and your partner. Their good word smooths the way for the life you are building together, and you are tempted to wait for it. You find that what you build with your own hands lasts longer than what is handed to you. |
 | `units.STAR tianyi · reading.hour.coming` | From your late forties you become the backer that others once were for you, and younger people come hoping you will speak for them. The risk is being known for whom you know more than for what you made. You stand tallest in your fifties when you hold open each door you were given for the people after you. |
-| `units.STAR tianyi · reading.hour.lived` | From your late forties you were backed by people of standing when little else went your way. Their help kept your later work moving, and at times you leaned on it harder than on your own plans. You passed that same open door on to the people after you. |
+| `units.STAR tianyi · reading.hour.lived` | From your late forties you were backed by people of standing when little else went your way. Their help kept your later work moving, and you leaned on it harder than on your own plans. You passed that same open door on to the people after you. |
 | `units.STAR tianyi · reading.hour.now` | In your later years people with reach still help you, and one introduction from them still carries real weight. If you lean on it too long, your own late work stays thin. You are most yourself now when you open doors for younger people. |
-| `units.STAR tianyi · reading.month.coming` | Through your twenties and early thirties you get backing from senior people at work and in study, often before you have shown them much. A manager or tutor is ready to speak for you, and that ease tempts you to put in less. You grow fastest in these years when each favour rests on work you did yourself. |
+| `units.STAR tianyi · reading.month.coming` | Through your twenties and early thirties you get backing from senior people at work and in study, before you have shown them much. A manager or tutor is ready to speak for you, and that ease tempts you to put in less. You grow fastest in these years when each favour rests on work you did yourself. |
 | `units.STAR tianyi · reading.month.lived` | Through your twenties someone senior saw something in you and said so to the right people. That backing got you through doors your record alone could not open, and some of the climb was done for you. You still remember those names, and you pass the favour on. |
 | `units.STAR tianyi · reading.month.now` | Right now you have a senior colleague or tutor in your corner at work or in study, and their good opinion of you arrives before your work does. That help is real, and it makes the slower proving easy to skip. What you want most is to be seen by someone who can open a door, and you already are. |
 | `units.STAR tianyi · reading.year.lived` | As a child you had an older relative or a kind adult at school who took your side. Their backing gave you a start before you had done anything to earn it, and it left you slow to ask on your own. You still know how much one person's faith can do. |
-| `units.STAR tianyi · reading.year.now` | Right now you have someone at home or at school who stands up for you, at times before you even ask. You get a head start from it, and you find it easy to let that help do the work. You do best when your own effort sits next to the help you are given. |
+| `units.STAR tianyi · reading.year.now` | Right now you have someone at home or at school who stands up for you, before you even ask. You get a head start from it, and you find it easy to let that help do the work. You do best when your own effort sits next to the help you are given. |
 | `units.STAR wangshen · arriving.decade.coming` | Your next decade turns more of your thinking inward, and you plan well beyond what you show. People close to you learn your choices late, and you decide which few people see the whole plan. |
 | `units.STAR wangshen · arriving.decade.now` | This decade you think much further than you let people hear, and you keep your real plan to yourself until it is ready. The people nearest you hear of it last, and you protect that privacy because being fully seen feels unsafe. |
 | `units.STAR wangshen · arriving.year` | That year you think long and quietly, and you plan far past anything you say at the table. The people closest to you find out late, and you pick how much of the plan to show them. |
 | `units.STAR wangshen · line` | You think several moves further than you show. |
-| `units.STAR wangshen · line.arriving` | This decade sharpens the strategy you keep behind your face. |
+| `units.STAR wangshen · line.arriving` | This decade sharpens the strategy you keep behind a calm face. |
 | `units.STAR wangshen · reading.day.coming` | From your mid-thirties you work out far more in the household than you ever say. A partner hears your thinking only once the choice is made, and the gap feels like distance to them. You want to stay partly unseen, and the household runs easier when one person sees all of it. |
 | `units.STAR wangshen · reading.day.lived` | Through your mid-thirties and forties you kept your plans close at home. A partner heard about your decisions after you had already made them, and that left them guessing at what you thought. You know your own strategic mind well now, and you are clearer about whom you let in on it. |
-| `units.STAR wangshen · reading.day.now` | Since your mid-thirties you think through far more at home than you put into words. A partner hears about your plans late and takes the silence as being shut out. You want the safety of not being fully seen, and home feels steadier once you let one person see your whole plan. |
+| `units.STAR wangshen · reading.day.now` | Since your mid-thirties you have thought through far more at home than you put into words. A partner hears about your plans late and takes the silence as being shut out. You want the safety of not being fully seen, and home feels steadier once you let one person see your whole plan. |
 | `units.STAR wangshen · reading.hour.coming` | From your late forties you play a long game in your work, and you think several steps past what you show. The people after you hear your reasons late, and some of what you know stays unshared. You choose in these years who sees the whole plan. |
 | `units.STAR wangshen · reading.hour.lived` | From your late forties you thought further than you ever had, and you planned well past what you showed. The people after you learned your reasons late or pieced them together alone. What you hold from those years is a long-range mind and a careful choice about who sees it. |
-| `units.STAR wangshen · reading.hour.now` | In these later years you think further on than anyone around you guesses. The people who follow you in the work learn your reasons last, often after the plan has already landed. You stay partly hidden by choice, and you picked the few who know all of it. |
+| `units.STAR wangshen · reading.hour.now` | In these later years you think further on than anyone around you guesses. The people who follow you in the work learn your reasons last, after the plan has already landed. You stay partly hidden by choice, and you picked the few who know all of it. |
 | `units.STAR wangshen · reading.month.coming` | In the working years from your late teens you plan well past what you show at work and in study. Your colleagues learn what you were thinking only after you have moved. You do your sharpest work in those years when a plan needs to stay quiet for a long time. |
 | `units.STAR wangshen · reading.month.lived` | Through your twenties you kept your real plans behind a calm face in your first jobs and your studies. Friends and colleagues heard what you meant to do only once it was done. You still carry that strategic streak, and you know who you let see past it. |
 | `units.STAR wangshen · reading.month.now` | In these working years you think three moves further than you let on. Colleagues and friends hear your plans late, and some of them feel left out. You feel safest when part of you stays unseen, and you choose who gets to see the rest. |
@@ -238,14 +238,14 @@
 | `units.STAR wenchang · arriving.year` | That year you handle exams, applications and anything written with ease. You do your clearest thinking with a pen in your hand. |
 | `units.STAR wenchang · line` | You have a quick, lettered mind that works best in words. |
 | `units.STAR wenchang · line.arriving` | This decade sharpens your reading, writing and command of language. |
-| `units.STAR wenchang · reading.day.coming` | From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and at times less of your attention than the page gets. You understand your home best when you talk it through instead of reading about it. |
+| `units.STAR wenchang · reading.day.coming` | From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and less of your attention than the page gets. You understand your home best when you talk it through instead of reading about it. |
 | `units.STAR wenchang · reading.day.lived` | Through your mid-thirties you studied at the kitchen table, and words settled most of what came up between you and a partner. When talking felt harder, you wrote things down. You kept a clear head from those years, and a habit of explaining yourself well. |
-| `units.STAR wenchang · reading.day.now` | Since your mid-thirties you solve household problems by writing them out, and your mind stays sharp on paper. The same habit pulls you into study when a partner wants you present. Your best thinking at home happens when the person across the table hears it first. |
+| `units.STAR wenchang · reading.day.now` | Since your mid-thirties you have solved household problems by writing them out, and your mind stays sharp on paper. The same habit pulls you into study when a partner wants you present. Your best thinking at home happens when the person across the table hears it first. |
 | `units.STAR wenchang · reading.hour.coming` | From your late forties you start handing on your gift for words. Letters, notes and lessons carry your thinking further than you do in person, and some days you vanish into them. What you write in these years counts most when the people after you can read and use it. |
 | `units.STAR wenchang · reading.hour.lived` | From your late forties you ran your work on reading and writing, and you found answers in study that others missed. The hours you gave the page came out of your hours with people. You left the people after you a way of thinking they still use. |
 | `units.STAR wenchang · reading.hour.now` | In your later years you stay quick on paper, and you put hard questions into words before anyone else does. You keep some company at arm's length because study pulls at you. What you write now is how the people after you remember your thinking. |
 | `units.STAR wenchang · reading.month.coming` | From your late teens you do well at exams, essays and the written side of work. The risk is that you start trusting the page more than the colleagues around you. You go furthest when you write to carry an idea to someone who needs it. |
-| `units.STAR wenchang · reading.month.lived` | Through your twenties you were the one who read the brief properly and wrote it up well. Study came easily and became a place to hide from people at times. You still trust words to get you through a hard problem, and they do. |
+| `units.STAR wenchang · reading.month.lived` | Through your twenties you were the one who read the brief properly and wrote it up well. Study came easily and became a place to hide from people. You still trust words to get you through a hard problem, and they do. |
 | `units.STAR wenchang · reading.month.now` | In study and at work you get through exams and reports faster than most people around you. You pay for it in long evenings with books while friends go out without you. You want to understand things, and language is how you get there. |
 | `units.STAR wenchang · reading.year.lived` | As a child you read early and wrote well, and school rewarded you for it. Books were easier company than some of the people in your first home. You still reach for words first when a problem gets hard. |
 | `units.STAR wenchang · reading.year.now` | At school you read fast and write clearly, and tests suit you more than games do. Books feel easier to be with than most games or crowds. You understand things best once you put them into sentences of your own. |
@@ -256,10 +256,10 @@
 | `units.STAR yangren · line.arriving` | This decade hardens your will around the things you protect. |
 | `units.STAR yangren · reading.day.coming` | From your mid-thirties you stand in front of the people you live with, and you guard them with real fierceness. In a disagreement you hold a line long after it has stopped mattering, and a partner feels pushed back. What you want underneath is a home that nobody can take from you. |
 | `units.STAR yangren · reading.day.lived` | Through your mid-thirties and forties you were the one who stood guard over the household. You held firm when your home was pushed, and a partner met that same firmness over small things as often as large ones. Today you know which of those stands at home were worth what they cost. |
-| `units.STAR yangren · reading.day.now` | Since your mid-thirties you guard the people under your roof with a stubborn, fierce will. You hold your ground in every disagreement at home, and a partner feels the push as distance. You are at your best here when the stand you take protects a person and not a point. |
+| `units.STAR yangren · reading.day.now` | Since your mid-thirties you have guarded the people under your roof with a stubborn, fierce will. You hold your ground in every disagreement at home, and a partner feels the push as distance. You are at your best here when the stand you take protects a person and not a point. |
 | `units.STAR yangren · reading.hour.coming` | From your late forties you defend what you have built, and the people after you, with a will that does not bend. Younger people who want to try their own way find you hard to move. You are strongest in these years when you save that force for the few stands that protect them. |
 | `units.STAR yangren · reading.hour.lived` | From your late forties you guarded what was yours and bent for nobody. You stood between the people after you and whatever pressed on them, and some of them found it hard to argue their own case with you. You hold on to a clear sense of the stands that mattered. |
-| `units.STAR yangren · reading.hour.now` | Now that you are past your late forties, you hold to what you have built with a hard, protective edge. The people after you lean on that strength, and they also bump against it when they want to change things. You choose your stands with more care now, and the ones you take carry real weight. |
+| `units.STAR yangren · reading.hour.now` | From your late forties on, you hold to what you have built with a hard, protective edge. The people after you lean on that strength, and they also bump against it when they want to change things. You choose your stands with more care now, and the ones you take carry real weight. |
 | `units.STAR yangren · reading.month.coming` | Once your working years begin, you bring a hard, guarding will to your jobs and your studies. Colleagues find you immovable once you take a position, and fewer of them bring you their doubts. You do your best work in these years on the stands that protect your own people. |
 | `units.STAR yangren · reading.month.lived` | Through your twenties you held your ground at work and in study, and nobody moved you once you had decided. That firmness kept your own work safe, and it also pushed back friends and colleagues who wanted a say. You still carry the same grip, along with a sharper eye for when it helps. |
 | `units.STAR yangren · reading.month.now` | At work and with friends right now you defend your work and your friends before anyone asks. Colleagues stop arguing with you, and their doubts no longer reach you. You hold the line because you want to keep what is yours safe. |
@@ -280,15 +280,15 @@
 | `units.STAR yima · reading.month.lived` | Through your twenties you moved for study, for work or just for new ground. The settled life you pictured kept sliding a little further off. You came out of those years having lived in more places than most people your age. |
 | `units.STAR yima · reading.month.now` | In these working years you keep moving for work and study, and new cities or teams come round faster than you planned. You put down only shallow roots for now. You gain more from all the moving than it takes from you. |
 | `units.STAR yima · reading.year.lived` | As a child you moved houses or schools several times, and your first home kept changing its shape. You learned early to settle fast in a new place. You still have an ease with change that others have to work for. |
-| `units.STAR yima · reading.year.now` | As a child you carry a restless streak, and the first home or the school around you shifts more than other children's do. Settling in takes you less time than it takes most. You are quick to find your footing wherever you land. |
+| `units.STAR yima · reading.year.now` | As a child you carry a restless streak, and your home or your school shifts more than other children's do. Settling in takes you less time than it takes most. You are quick to find your footing wherever you land. |
 | `units.STAR yuede · arriving.decade.coming` | Your next decade gives you a knack for mending, and what breaks around you finds a use in your hands. You find the gain inside each loss, though you also carry repairs that belong to others. |
 | `units.STAR yuede · arriving.decade.now` | This decade turns your setbacks into material, and kindness you gave out years ago comes back to you. You carry more of other people's mending than is fair in these years. |
 | `units.STAR yuede · arriving.year` | That year you turn a bad patch into something useful, and you put it to work. You find the kindness you showed others coming back around. |
-| `units.STAR yuede · line` | You turn a bad turn into something useful, quietly. |
+| `units.STAR yuede · line` | You make something useful out of a bad turn, quietly. |
 | `units.STAR yuede · line.arriving` | This decade helps you mend what breaks and keep the gain. |
 | `units.STAR yuede · reading.day.coming` | From your mid-thirties you become the one at home who fixes what breaks, from plans to quarrels. A partner leans on your patience, and the repairs pile up on your side of the table. You hold the household together best when the two of you share the mending. |
-| `units.STAR yuede · reading.day.lived` | Through your mid-thirties and forties you met each break at home by finding a better way to live together. Much of the mending fell to you, more than a partner noticed. You still see what a loss gave you before anyone else does. |
-| `units.STAR yuede · reading.day.now` | Since your mid-thirties you mend what goes wrong at home without being asked, and the kindness you give there comes back. The cost is that you carry a partner's repairs along with your own. You want a home made whole, and you are making one. |
+| `units.STAR yuede · reading.day.lived` | Through your mid-thirties and forties you met each setback at home by finding a better way to live together. Much of the mending fell to you, more than a partner noticed. You still see what a loss gave you before anyone else does. |
+| `units.STAR yuede · reading.day.now` | Since your mid-thirties you have mended what goes wrong at home without being asked, and the kindness you give there comes back. The cost is that you carry a partner's repairs along with your own. You want a home made whole, and you are making one. |
 | `units.STAR yuede · reading.hour.coming` | From your late forties you have a gift for salvage in your work, and failed plans become the ground for new ones. The people after you bring you what they broke, and the load gets heavy. You do your best work in these years once they learn to mend it themselves. |
 | `units.STAR yuede · reading.hour.lived` | From your late forties you made use of what went wrong, and losses in your work turned into fresh starts. You took on repairs for the people after you that were theirs to make. You left them a way of seeing value in what breaks. |
 | `units.STAR yuede · reading.hour.now` | In your later years you see the use in a setback before others finish counting the cost. Younger people come to you to fix what they broke, and you carry it. You give the people after you the most by showing them the good hidden in a loss. |
@@ -1464,3 +1464,213 @@
 | `retired[231].replaced_by` | batch 2026-11-29-stars-humanized |
 | `retired[231].why` | owner 2026-11-29: the humanized-language pass (H1 A, H2 A; HS1, HS2, HS3, HP1, T1–T24 A) |
 | `retired[231].date` | 2026-11-29 |
+| `retired[232].key` | STAR jiesha · reading.year.lived |
+| `retired[232].text` | As a child you grabbed a chance in class and at home before anyone else had noticed it. An older relative or a classmate often got the credit for ideas that started with you. You kept that speed, and you still reach for a chance before the people around you do. |
+| `retired[232].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T01 |
+| `retired[232].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "often" is a banned hedge. |
+| `retired[232].date` | 2026-12-01 |
+| `retired[233].key` | STAR wangshen · reading.hour.now |
+| `retired[233].text` | In these later years you think further on than anyone around you guesses. The people who follow you in the work learn your reasons last, often after the plan has already landed. You stay partly hidden by choice, and you picked the few who know all of it. |
+| `retired[233].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T02 |
+| `retired[233].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "often" is a banned hedge. |
+| `retired[233].date` | 2026-12-01 |
+| `retired[234].key` | STAR jiangxing · reading.month.now |
+| `retired[234].text` | At work these years you are the one colleagues gather around, often before anyone asks you to lead. Most days the team leans its whole weight on you. You want to lead, and you lead well when the load is spread across more people. |
+| `retired[234].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T03 |
+| `retired[234].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "often" is a banned hedge. |
+| `retired[234].date` | 2026-12-01 |
+| `retired[235].key` | STAR jiangxing · reading.hour.now |
+| `retired[235].text` | In your later years people still rally when you lead, with the people after you taking their cue from how you hold a group. Carrying everyone wears on you more than it once did. You gain the most in this chapter by training someone to lead beside you. |
+| `retired[235].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T04 |
+| `retired[235].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "This chapter" is the system's word for the gate inside a sentence (HS1). The "later years" opener falls under STAR-A3. |
+| `retired[235].date` | 2026-12-01 |
+| `retired[236].key` | STAR jinyu · reading.year.lived |
+| `retired[236].text` | As a child someone in your first home made sure you had nice things and good manners. You learned grace early, and hard effort came to you later than to others. You still bring that early polish into every place you walk into. |
+| `retired[236].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T05 |
+| `retired[236].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). Dangling opener: "As a child" attaches to "someone", so the someone is the child. |
+| `retired[236].date` | 2026-12-01 |
+| `retired[237].key` | STAR kongwang · reading.year.lived |
+| `retired[237].text` | As a child you reached for things at school and in your first home that came late or came small. You got through hard days at home more lightly for the same reason. You took from those years a feel for what is solid in your hands. |
+| `retired[237].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T06 |
+| `retired[237].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). No reason has been given in the unit, so "for the same reason" points at nothing. |
+| `retired[237].date` | 2026-12-01 |
+| `retired[238].key` | STAR hongluan · arriving.decade.now |
+| `retired[238].text` | This decade warms your heart and draws people toward you with a pull you can feel. What you feel mostly stays unspoken, and you hold more love inside than you show. |
+| `retired[238].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T07 |
+| `retired[238].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "You can" is banned. |
+| `retired[238].date` | 2026-12-01 |
+| `retired[239].key` | STAR lu · arriving.decade.now |
+| `retired[239].text` | This decade ties your living to your skill, and each piece of work you finish adds to what you can ask for it. You find help hard to accept in these years, even when it is offered freely. |
+| `retired[239].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T08 |
+| `retired[239].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "You can" is banned. |
+| `retired[239].date` | 2026-12-01 |
+| `retired[240].key` | STAR taohua · arriving.decade.coming |
+| `retired[240].text` | In your next decade you draw people in, and more of them like you and seek you out than before. You get noticed faster than you can sort through it, and you choose carefully who gets close. |
+| `retired[240].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T09 |
+| `retired[240].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "You can" is banned. |
+| `retired[240].date` | 2026-12-01 |
+| `retired[241].key` | STAR jiangxing · arriving.decade.coming |
+| `retired[241].text` | Your next decade puts people behind you, and groups turn to you when they need a direction. You carry the weight of everyone who follows, and you hold steady under it. |
+| `retired[241].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T10 |
+| `retired[241].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Puts people behind you" is the idiom for leaving people in the past, the opposite of the guest's gift. |
+| `retired[241].date` | 2026-12-01 |
+| `retired[242].key` | STAR lu · reading.hour.coming |
+| `retired[242].text` | In your fifties you earn more from the craft you know best than from any employer. The years you spent learning it start to pay you back, and people notice them. You are strongest in these years doing the work you already know. |
+| `retired[242].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T11 |
+| `retired[242].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The gate opens at 48 and the card label beside it says so; "In your fifties" misstates it. |
+| `retired[242].date` | 2026-12-01 |
+| `retired[243].key` | STAR tiande · reading.day.now |
+| `retired[243].text` | Since your mid-thirties you get through trouble at home without much harm, and it leaves quickly. Because it passes so easily, the same strain comes back to the household before you and a partner look at it. You want safety at home, and you have more of it than you think. |
+| `retired[243].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T12 |
+| `retired[243].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" with a starting point takes the present perfect. |
+| `retired[243].date` | 2026-12-01 |
+| `retired[244].key` | STAR wenchang · reading.day.now |
+| `retired[244].text` | Since your mid-thirties you solve household problems by writing them out, and your mind stays sharp on paper. The same habit pulls you into study when a partner wants you present. Your best thinking at home happens when the person across the table hears it first. |
+| `retired[244].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T13 |
+| `retired[244].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" with a starting point takes the present perfect. |
+| `retired[244].date` | 2026-12-01 |
+| `retired[245].key` | STAR yuede · reading.day.lived |
+| `retired[245].text` | Through your mid-thirties and forties you met each break at home by finding a better way to live together. Much of the mending fell to you, more than a partner noticed. You still see what a loss gave you before anyone else does. |
+| `retired[245].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T14 |
+| `retired[245].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Each break at home" beside "a partner" and "live together" reads as a break-up. |
+| `retired[245].date` | 2026-12-01 |
+| `retired[246].key` | STAR guchen · reading.day.lived |
+| `retired[246].text` | Through your mid-thirties and forties you kept part of yourself apart, even inside the life you shared with a partner. You watched from the edge, people at home took it as coolness, and it cost you some of the warmth you wanted. You know now that the right person lets you be quiet. |
+| `retired[246].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T15 |
+| `retired[246].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). Two main clauses are joined by a comma. |
+| `retired[246].date` | 2026-12-01 |
+| `retired[247].key` | STAR tianxi · reading.month.lived |
+| `retired[247].text` | Through your twenties you were the one who turned a good result into a night out. Some of that energy went into planning the following party instead of the work behind it. You still sense when a moment deserves marking, and you mark it. |
+| `retired[247].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T17 |
+| `retired[247].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "The following party" is not the idiom. |
+| `retired[247].date` | 2026-12-01 |
+| `retired[248].key` | STAR jiesha · reading.day.now |
+| `retired[248].text` | Since your mid-thirties you act on a good chance for the household the day it turns up. A partner who needs longer to decide feels left behind by your pace. You do your best at home when you make those fast calls together, at a speed you both can follow. |
+| `retired[248].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T18 |
+| `retired[248].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" takes the present perfect, and "you both can" is the wrong order and a "you can". |
+| `retired[248].date` | 2026-12-01 |
+| `retired[249].key` | STAR yuede · reading.day.now |
+| `retired[249].text` | Since your mid-thirties you mend what goes wrong at home without being asked, and the kindness you give there comes back. The cost is that you carry a partner's repairs along with your own. You want a home made whole, and you are making one. |
+| `retired[249].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T19 |
+| `retired[249].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" with a starting point takes the present perfect. |
+| `retired[249].date` | 2026-12-01 |
+| `retired[250].key` | STAR wangshen · reading.day.now |
+| `retired[250].text` | Since your mid-thirties you think through far more at home than you put into words. A partner hears about your plans late and takes the silence as being shut out. You want the safety of not being fully seen, and home feels steadier once you let one person see your whole plan. |
+| `retired[250].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T20 |
+| `retired[250].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" with a starting point takes the present perfect. |
+| `retired[250].date` | 2026-12-01 |
+| `retired[251].key` | STAR kuigang · reading.day.now |
+| `retired[251].text` | Since your mid-thirties you make the household's decisions quickly and completely, with no half measures. A partner gives up the argument before it starts, and you lose their view because of it. You want to decide and be right, and the people at home bring you the hardest choices. |
+| `retired[251].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T21 |
+| `retired[251].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" with a starting point takes the present perfect. |
+| `retired[251].date` | 2026-12-01 |
+| `retired[252].key` | STAR yangren · reading.day.now |
+| `retired[252].text` | Since your mid-thirties you guard the people under your roof with a stubborn, fierce will. You hold your ground in every disagreement at home, and a partner feels the push as distance. You are at your best here when the stand you take protects a person and not a point. |
+| `retired[252].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T22 |
+| `retired[252].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" with a starting point takes the present perfect. |
+| `retired[252].date` | 2026-12-01 |
+| `retired[253].key` | STAR jiangxing · reading.day.now |
+| `retired[253].text` | Since your mid-thirties you set the direction at home, and a partner goes along with your plans more than they question them. Keeping everyone together uses up much of your strength. You lead home life best when you hand some of the weight back to a partner. |
+| `retired[253].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T23 |
+| `retired[253].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Since" with a starting point takes the present perfect. |
+| `retired[253].date` | 2026-12-01 |
+| `retired[254].key` | STAR huagai · reading.month.coming |
+| `retired[254].text` | In your working years you go deep into study or making, often further than the people around you can follow. The cost is that fewer friends understand what you are working on. You find in those years that you like the quiet better than the crowd. |
+| `retired[254].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T24 |
+| `retired[254].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "often" is a banned hedge. |
+| `retired[254].date` | 2026-12-01 |
+| `retired[255].key` | STAR tianyi · reading.month.coming |
+| `retired[255].text` | Through your twenties and early thirties you get backing from senior people at work and in study, often before you have shown them much. A manager or tutor is ready to speak for you, and that ease tempts you to put in less. You grow fastest in these years when each favour rests on work you did yourself. |
+| `retired[255].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T25 |
+| `retired[255].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "often" is a banned hedge. |
+| `retired[255].date` | 2026-12-01 |
+| `retired[256].key` | STAR tianyi · reading.year.now |
+| `retired[256].text` | Right now you have someone at home or at school who stands up for you, at times before you even ask. You get a head start from it, and you find it easy to let that help do the work. You do best when your own effort sits next to the help you are given. |
+| `retired[256].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T26 |
+| `retired[256].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "At times" is a hedge. |
+| `retired[256].date` | 2026-12-01 |
+| `retired[257].key` | STAR tianyi · reading.hour.lived |
+| `retired[257].text` | From your late forties you were backed by people of standing when little else went your way. Their help kept your later work moving, and at times you leaned on it harder than on your own plans. You passed that same open door on to the people after you. |
+| `retired[257].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T27 |
+| `retired[257].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "At times" is a hedge. |
+| `retired[257].date` | 2026-12-01 |
+| `retired[258].key` | STAR guasu · reading.day.lived |
+| `retired[258].text` | From your mid-thirties into your forties you kept long spells at home to yourself, and you chose each one. Some invitations lapsed, and a partner found the house too still at times. You still carry a calm that does not need a crowd around you. |
+| `retired[258].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T28 |
+| `retired[258].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "At times" is a hedge. |
+| `retired[258].date` | 2026-12-01 |
+| `retired[259].key` | STAR wenchang · reading.day.coming |
+| `retired[259].text` | From your mid-thirties you fill your home with books, notes and long conversations, and you work through family questions on paper. A partner gets your sharpest reasoning, and at times less of your attention than the page gets. You understand your home best when you talk it through instead of reading about it. |
+| `retired[259].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T29 |
+| `retired[259].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "At times" is a hedge. |
+| `retired[259].date` | 2026-12-01 |
+| `retired[260].key` | STAR wenchang · reading.month.lived |
+| `retired[260].text` | Through your twenties you were the one who read the brief properly and wrote it up well. Study came easily and became a place to hide from people at times. You still trust words to get you through a hard problem, and they do. |
+| `retired[260].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T30 |
+| `retired[260].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "At times" is a hedge. |
+| `retired[260].date` | 2026-12-01 |
+| `retired[261].key` | STAR tiande · reading.day.lived |
+| `retired[261].text` | Across your mid-thirties and early forties you weathered the hard seasons at home better than you had reason to. Quarrels with a partner passed quickly, and some of them you never looked at closely. You still carry the calm of knowing your home held through it. |
+| `retired[261].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T31 |
+| `retired[261].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The Day Gate runs to 47. |
+| `retired[261].date` | 2026-12-01 |
+| `retired[262].key` | STAR yangren · reading.hour.now |
+| `retired[262].text` | Now that you are past your late forties, you hold to what you have built with a hard, protective edge. The people after you lean on that strength, and they also bump against it when they want to change things. You choose your stands with more care now, and the ones you take carry real weight. |
+| `retired[262].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T32 |
+| `retired[262].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The Hour Gate opens at 48, so a reader of 48 is in her late forties, not past them. |
+| `retired[262].date` | 2026-12-01 |
+| `retired[263].key` | STAR tiande · reading.year.now |
+| `retired[263].text` | Right now hard days at school or in your first home pass you more gently than they pass others. Because they go so easily, you hardly stop to think about them. You come through rough weeks less shaken than you fear. |
+| `retired[263].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T33 |
+| `retired[263].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). A child who lives there now does not have a "first home" yet; the other now units say "at home". |
+| `retired[263].date` | 2026-12-01 |
+| `retired[264].key` | STAR kongwang · reading.year.now |
+| `retired[264].text` | In your first home and at school you try for things that come later than you want. Hard days at school weigh less on you as well. You stand surest on the things you already know how to do. |
+| `retired[264].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T34 |
+| `retired[264].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The same slip: "your first home" said to a child who lives in it. |
+| `retired[264].date` | 2026-12-01 |
+| `retired[265].key` | STAR yima · reading.year.now |
+| `retired[265].text` | As a child you carry a restless streak, and the first home or the school around you shifts more than other children's do. Settling in takes you less time than it takes most. You are quick to find your footing wherever you land. |
+| `retired[265].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T35 |
+| `retired[265].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The same slip: "the first home" said to a child who lives in it. |
+| `retired[265].date` | 2026-12-01 |
+| `retired[266].key` | STAR taohua · arriving.decade.now |
+| `retired[266].text` | This decade makes you easy to like, and invitations and interest gather around you. More eyes turn your way than you wanted, and you learn which of them to answer. |
+| `retired[266].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T36 |
+| `retired[266].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). Past tense inside a present-tense unit. |
+| `retired[266].date` | 2026-12-01 |
+| `retired[267].key` | STAR hongluan · reading.hour.lived |
+| `retired[267].text` | From your late forties you stayed open to romance, and affection came from people you did not see coming. You kept some of what you felt private, and the people after you saw only part of it. You still have a warmth that makes people want to sit near you. |
+| `retired[267].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T37 |
+| `retired[267].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Came … coming" in six words. |
+| `retired[267].date` | 2026-12-01 |
+| `retired[268].key` | STAR tianxi · reading.day.lived |
+| `retired[268].text` | From your mid-thirties you made your house the place where people gathered, and you hosted more celebrations than most. A partner wanted some of the quiet evenings that the visitors crowded out. You learned in those years how to make people feel welcome at your door. |
+| `retired[268].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T38 |
+| `retired[268].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Host" is the Artisan's word; the guest was renamed the Joyful Herald to avoid it (rulings v5). |
+| `retired[268].date` | 2026-12-01 |
+| `retired[269].key` | STAR jiesha · arriving.decade.now |
+| `retired[269].text` | This decade you spot a chance quickly and take it while others are still weighing it up. Your own work is left open for anyone to claim, because what you want most is the next chance before it shuts. |
+| `retired[269].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T39 |
+| `retired[269].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). The last sentence is a passive whose subject is "Your own work", not the reader. |
+| `retired[269].date` | 2026-12-01 |
+| `retired[270].key` | STAR kongwang · arriving.year |
+| `retired[270].text` | That year you chase things that arrive later or lighter than you planned. The hard parts of it thin out the same way, and you hold best to what is already done. |
+| `retired[270].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T40 |
+| `retired[270].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "It" has nothing to point to but "things". |
+| `retired[270].date` | 2026-12-01 |
+| `retired[271].key` | STAR wangshen · line.arriving |
+| `retired[271].text` | This decade sharpens the strategy you keep behind your face. |
+| `retired[271].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T41 |
+| `retired[271].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Behind your face" is not an idiom; the guest's own lived reading has "behind a calm face". (The chip line also falls under STAR-A8.) |
+| `retired[271].date` | 2026-12-01 |
+| `retired[272].key` | STAR yuede · line |
+| `retired[272].text` | You turn a bad turn into something useful, quietly. |
+| `retired[272].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T42 |
+| `retired[272].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). "Turn a bad turn": the verb and the noun clash. |
+| `retired[272].date` | 2026-12-01 |
+| `retired[273].key` | STAR kongwang · line |
+| `retired[273].text` | What you push for here arrives late, or lighter than you hoped. |
+| `retired[273].replaced_by` | Beta 1 content audit 2026-11-30, TWEAK T43 |
+| `retired[273].why` | Beta 1 content audit 2026-11-30: TWEAK adopted by the coordinator (PM_04 §4). A past tense in the tense-free chip line, which also sits over a gate still ahead. |
+| `retired[273].date` | 2026-12-01 |
