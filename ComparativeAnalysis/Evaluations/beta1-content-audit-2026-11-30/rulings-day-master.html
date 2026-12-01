@@ -1,0 +1,65 @@
+<title>Beta 1 Audit Rulings: Day Master</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* layout: one phone-width column; a score strip, then ruling cards in reader-impact order */
+:root{--bg:#f6f5f2;--card:#ffffff;--fg:#1d2126;--mute:#5d6670;--line:#dcdad3;--acc:#1f5f6b;--accbg:#e3eff0;--warn:#8a4b12;--warnbg:#f6ead9;--q:#eef0ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14181b;--card:#1d2327;--fg:#e8eaeb;--mute:#9aa4ab;--line:#30383d;--acc:#7cc4cf;--accbg:#1c3338;--warn:#e3b27a;--warnbg:#3a2c1a;--q:#232a2e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14181b;--card:#1d2327;--fg:#e8eaeb;--mute:#9aa4ab;--line:#30383d;--acc:#7cc4cf;--accbg:#1c3338;--warn:#e3b27a;--warnbg:#3a2c1a;--q:#232a2e;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font:600 24px/1.2 "Space Grotesk",system-ui,sans-serif;margin:0;text-wrap:balance}
+h2{font:600 19px/1.25 "Space Grotesk",system-ui,sans-serif;margin:18px 0 0;text-wrap:balance}
+p{margin:0}.mute{color:var(--mute)}
+.scores{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.sc b{font:600 26px/1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums;display:block;margin:4px 0}
+.sc small{color:var(--mute);display:block}
+.lab{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.r{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:9px}
+.code{font:600 12px/1 "Space Grotesk",sans-serif;letter-spacing:.04em;color:var(--acc);background:var(--accbg);padding:5px 8px;border-radius:6px;align-self:flex-start}
+.code.eng{color:var(--warn);background:var(--warnbg)}
+.r h3{font:600 16px/1.3 Inter,sans-serif;margin:0;text-wrap:balance}
+.q{background:var(--q);border-radius:8px;padding:9px 11px;font-size:14px}
+.opts{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.opts li{display:grid;grid-template-columns:22px 1fr;gap:6px;font-size:14px}
+.opts li b{font-family:"Space Grotesk",sans-serif}
+.opts li:first-child{font-weight:500}
+.opts li:first-child span::after{content:" (recommended)";color:var(--acc);font-weight:600}
+.ans{background:var(--card);border:1px dashed var(--acc);border-radius:10px;padding:12px;font-size:14px;word-break:break-word}
+.ans code{font:500 13px/1.6 ui-monospace,Menlo,monospace;user-select:all}
+</style>
+<main>
+<div><p class="lab">Beta 1 content audit · 1 December 2026</p>
+<h1>Day Master: what the auditors found, and what needs your call</h1></div>
+<p>Six independent auditors read 30 full Day Master readings, three for each of the ten Day Masters, from the revelation to the five energy pages. This is the section's first audit on its current text. 45 small fixes are being landed without you. The eight rows below change a rule or rebuild many lines. Nothing here is done yet.</p>
+<div class="scores">
+<div class="sc"><span class="lab">Day Master</span><b>3.30</b><small>first audit · pass mark 3.5</small><small>21 major · 111 minor · 45 small</small></div>
+<div class="sc"><span class="lab">Accuracy</span><b>2.87</b><small>the lowest of the eight scores</small><small>28 of 30 pages under 4</small></div>
+</div>
+<p class="mute">What holds: the element relations are right on all 150 energy blocks, 46 of the 50 pair stories are true to their relation, and the Yin headlines and stories are the best writing in the section. What fails is the assembled page: a line written for one situation prints in another, so a page contradicts itself.</p>
+<div class="ans"><span class="lab">To accept every recommendation</span><br><code>DM-ALL A</code><br><span class="mute">Or answer row by row, for example "DM-1 A, DM-5 B". Anything you leave out stays open.</span></div>
+<h2>The rulings</h2>
+<div id="dm"></div>
+<h2>Engine and app behaviour</h2>
+<p class="mute">These change what the app computes or shows, not the wording.</p>
+<div id="eng"></div>
+</main>
+<script>
+const R={dm:[
+["DM-1","Below the five rungs, the energy page ignores how much of the energy the reader has","“You have none of it in your chart.” Three rows down, the same energy “pours more in” and needs releasing.","Your bridging ruling made rung 5 agree with the amount. Everything under it (the remedy, the “in your chart” line, the function teaser, the edge) is still written for too much of the energy and prints unchanged on a little or none. All six auditors named this the main cause. The “in your chart” line is also built in code, still says “catalyst”, “friction”, “Seek it” and “Ease off”, and calls every core a “fire”.",["One rule: a line below the rungs either knows the amount or says nothing about it. First hide what contradicts (code only). Then move the “in your chart” line into the station and rewrite it, rewrite the 25 teasers as manner and not amount, add the missing bridges, and trim each slot to one step. About 55 lines.","Hide what contradicts and stop there. No rewriting.","Write an amount-aware version of every line. About 115 lines."]],
+["DM-2","How does the page speak about the reader’s own element?","A Vine told “You are holding more Wood than your days draw on” beside “0% of your chart. You have none of it.”","The percentages leave the Day Master itself out by design, so a Wood Day Master can show 0% Wood. And all 30 “How am I running?” paragraphs state the condition as an amount of the reader’s element, when it comes from season and support. The two contradict on 6 to 8 of 30 pages.",["Words only. The condition is told as what comes in against what goes out, never as an amount of the element. One sentence changes in each of the 30 paragraphs, the 0% line becomes true of a Day Master, and the share is labelled as what stands beside the Day Master. About 33 lines.","Count the Day Master in the percentages. Every percentage on every chart moves.","Leave it."]],
+["DM-3","Should the page say which rule decided, and should one source decide each energy’s step?","“You score 3 of 7 … Underfueled” on one chart and “You score 3 of 7 … Balanced” on another. “Grow: Body and Mind” against “Release Earth” on one page.","Four engine rules change what the page says and no line says why. On some surfaces a dominant energy flips to Release and on others it stays Grow, so one page gives opposite orders.",["Yes to both. One source for the step, read by every surface (code), and about 10 new lines that give the reason. The classical question about charts flooded by one energy goes to a separate review after Beta 1.","The same, plus change the engine now so a Mind-flooded chart gets a different need. 10 of the 50 types change.","New lines only, no code."]],
+["DM-5","Finish the Yin layer?","The Field’s Wood block: headline “Wood loosens the Field”, then caption “roots hold the hillside” and “Wood is a tree”. The Jewel: “dew beads on the cold blade”.","Every Yin Day Master has its own headline and story. Below them the block falls back to the Yang twin: the first rung, the caption and many advice lines name the tree, the blade or the mountain. The 28 Yin “what it means now” lines are still in the older, vaguer register.",["Yes. Every line that names the Day Master’s object gets a Yin version, or names neither. About 95 lines.","Make the shared lines object-free and drop the caption on Yin pages. About 35 lines, plus the 28 older lines.","Leave it."]],
+["DM-6","What keeps a Day Master the same person in every condition?","The Sun: “You light up a gathering before you’ve said anything.” Then, Underfueled: “you are quiet in a crowd … strangers read you as cool or far away.”","Seven “How am I running?” paragraphs deny the locked identity lines above them; the Underfueled Sun is written as the Candle. About 10 shared condition lines deny a locked line too (“A free weekend fills with projects” on the Mountain’s page, against “Steady, solid, unhurried”).",["One rule: a condition changes the dose of a trait, never whether it shows. Rewrite the 7 paragraphs and about 10 shared lines; the locked lines stay. About 21 lines.","The same, plus a set of gifts, costs and scenes per element (90 lines), so this screen stops reading as one template.","Leave it."]],
+["DM-7","What does “Body to grow” mean?","“Hand one task to someone else this week” is the release step on one screen and the grow step on another.","The ladder reads Body as standing on your own. The energy page’s advice reads it as help from peers.",["Standing on your own, with rest as its fuel. The grow advice drops its hand-off lines (3 to 5 lines).","Body includes the people beside you. About 8 lines change to say so."]],
+["DM-8","Locked and ruled lines the auditors question","“Your chart is even” beside shares of 38 / 29 / 17 / 16 / 0. The Blade “tempered by spring wood” on the screen that says “through the fire”.","Thirteen findings sit on lines you locked or ruled word for word. The widest is the Balanced pair, which reads as false beside the percentages on the same card. Proposed: “Your chart runs in balance.”",["Change the factual ones (the Balanced pair, the Blade’s line, the Vine’s season, two American spellings, a colon, one unclear phrase). Keep the rest, and record the Vine’s “luck” as an exemption.","Keep every locked line; change only the Balanced pair and the spellings.","Send me the thirteen as separate rows."]],
+],eng:[
+["DM-4","Readers with no birth hour","“None of your three other signs backs Wood.” (A no-hour chart has two.)","The percentages and tests correctly ignore the unknown hour. Two things do not: the wording counts “three”, and the choice of which face of each energy to show still reads the hour the reader never gave. That second one is a bug, confirmed on two charts.",["Fix both: the choice ignores an unknown hour, the count comes from the chart, and one line says the chart is read without a birth hour.","Fix the wording only."],1],
+["DM-9","The headline on the energy page cover is blank","The cover should show the pair headline (“Fire forges the Blade”) and shows nothing before the caption.","The cover reads the headline from a place that does not carry it. Read from the code and seen on an audit page; I have not yet confirmed it in a browser. It predates this week.",["Fix it once confirmed in a browser.","Leave it for the design pass."],1],
+["DM-10","The last revelation card repeats the one before","Card 8’s fifth rung and card 9’s “Start here” are word for word the same.","On every page that is not Balanced.",["Card 9 keeps “Start here” and card 8 ends on rung 4 for that energy.","Keep both."],1],
+]};
+for(const [id,rows] of Object.entries(R)){const el=document.getElementById(id);el.style.cssText="display:flex;flex-direction:column;gap:12px;margin-top:10px";
+for(const [c,t,ex,why,opts,eng] of rows){const d=document.createElement("div");d.className="r";
+d.innerHTML=`<span class="code${eng?" eng":""}">${c}</span><h3>${t}</h3><div class="q">${ex}</div><p>${why}</p><ul class="opts">${opts.map((o,i)=>`<li><b>${"ABC"[i]}</b><span>${o}</span></li>`).join("")}</ul>`;el.appendChild(d);}}
+</script>
