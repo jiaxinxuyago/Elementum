@@ -458,7 +458,9 @@ async function scenarioB(browser) {
     // down and the Run chip is the door (K1 A, 2026-10-27); otherwise the first
     // bento tile is How am I running?.
     const door = page.locator('.jscreen[data-screen="catalogue"].active .v5-hub .ty-chips .ty-chip.door', { hasText: 'Run' });
-    const tile = (await door.count()) ? door.first() : page.locator('.jscreen[data-screen="catalogue"].active .v5-bento .v5-bt').first();
+    // The wheel in motion (dev only, owner 2026-12-01) drops the four chips; the sign on the wheel is the door.
+    const sign = page.locator('.jscreen[data-screen="catalogue"].active .v5-hub .wheel.wm .center-seal');
+    const tile = (await door.count()) ? door.first() : (await sign.count()) ? sign.first() : page.locator('.jscreen[data-screen="catalogue"].active .v5-bento .v5-bt').first();
     if (!(await tile.count())) return 'V5 off (no album) — skipped';
     await tile.click();
     await page.waitForSelector('.jscreen[data-screen="run"].active .lf-cards', { timeout: 8000 });

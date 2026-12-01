@@ -935,7 +935,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                           {SC_LIVE ? <button type="button" className="sharebtn iconly mg-wshare" aria-label="Share your identity card" onClick={() => setShowShare(true)}><Use id="ico-share" /></button> : null}
                         </div>
                         {mergedWheel}
-                        <p className="mg-whint">{DP2 ? 'Tap an energy to read what it does for you. Tap the sign for how you run.' : 'Tap an energy. Tap the seal for how you run.'}</p>
+                        <p className="mg-whint">{DP2 ? (wheelView === 'do' ? 'Tap to see what each energy does for you.' : 'Tap each energy.') : 'Tap an energy. Tap the seal for how you run.'}</p>
                       </div>
                     )} />
                 )}

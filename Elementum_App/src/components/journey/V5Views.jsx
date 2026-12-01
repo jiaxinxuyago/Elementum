@@ -23,6 +23,7 @@ import { useEffect, useState } from 'react';
 import { Dial, TypeChips, TypeLine, plateOf } from './MergedViews.jsx';
 import { LifeLine } from './DepthViews.jsx';
 import './v5.css';
+import { DP2 } from '../../designPass.js';
 
 import { markRead, markSeenReading, V5_SECTIONS } from './v5State.js';
 import { LeafReader, ContinueCard, SECTION_ART, minutesOf, useReadMap } from './V5Reader.jsx';
@@ -37,6 +38,16 @@ export function InkDot({ el, size = 40, Use, label }) {
     <span className="v5-dot" style={{ width: size, height: size, backgroundImage: `url('${DOT(el)}')` }} aria-label={label}>
       <Use id={`el-${el}`} />
     </span>
+  );
+}
+
+// one tappable energy in the Grow and Release row: the ink dot with its function under it; a tap opens its card
+function AskDot({ el, g, onEnergy, Use, need = false }) {
+  const row = g.rows[el];
+  return (
+    <button type="button" className={`v5-askdot${need ? ' need' : ''}`} onClick={() => onEnergy(el)} aria-label={`${row.name}, your ${row.fn}: open its card`}>
+      <InkDot el={el} size={38} Use={Use} /><small>{row.fn}</small>{need ? <em>Need</em> : null}
+    </button>
   );
 }
 
@@ -68,7 +79,9 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
     <div className="v5-hub">
       <div className="v5-id">
         <span className="v5-idseal"><img src={sealSrc} alt="" /></span>
-        <div className="v5-idnm"><span className="kick">You are</span><b>{m.archetype}</b></div>
+        {DP2 && typeOn && g.type && onFirstReading
+          ? <button type="button" className="v5-idnm v5-iddoor" onClick={onFirstReading} aria-label={`${m.archetype}: read your Day Master`}><span className="kick">You are</span><b>{m.archetype}<Use id="ico-chev-r" /></b></button>
+          : <div className="v5-idnm"><span className="kick">You are</span><b>{m.archetype}</b></div>}
         <span className="v5-idact">
           {onBirthChart ? <button type="button" className="mg-bchart" onClick={onBirthChart}>Birth chart ›</button> : null}
           {/* THE TYPE (M6 A): the Run chip carries the condition, so the pill steps down */}
@@ -78,11 +91,25 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
       {typeOn && g.type ? (
         <>
           <TypeLine g={g} className="v5-mani" />
-          <TypeChips m={m} g={g} Use={Use} InkDot={InkDot} stamp={(k) => (k === 'run' ? stamp('run') : k === 'needs' ? stamp('energies') : null)}
-            doors={{ archetype: onFirstReading, run: onRun, mode: () => onEnergy(g.type.mode.el), needs: g.type.need ? () => onEnergy(g.type.need.el) : null }} />
+          {/* owner 2026-12-01 (dev only): the four chips step down; the Grow and Release row sits under the wheel */}
+          {DP2 ? null : <TypeChips m={m} g={g} Use={Use} InkDot={InkDot} stamp={(k) => (k === 'run' ? stamp('run') : k === 'needs' ? stamp('energies') : null)}
+            doors={{ archetype: onFirstReading, run: onRun, mode: () => onEnergy(g.type.mode.el), needs: g.type.need ? () => onEnergy(g.type.need.el) : null }} />}
         </>
       ) : <p className="v5-mani">{m.manifesto}</p>}
       {wheelTile}
+      {DP2 ? (
+        <div className="cardstock v5-asktop">
+          <span className="v5-ey">What does my chart ask for?</span>
+          {g.balanced ? (
+            <div className="v5-rx"><span className="v5-rxg"><span className="v5-rxl keep">Keep</span><span className="v5-askrow">{m.els.map((r) => <AskDot key={r.el} el={r.el} g={g} onEnergy={onEnergy} Use={Use} />)}</span></span></div>
+          ) : (
+            <div className="v5-rx">
+              <span className="v5-rxg"><span className="v5-rxl fric"><Use id="ar-down" />Release</span><span className="v5-askrow">{g.ease.map((el) => <AskDot key={el} el={el} g={g} onEnergy={onEnergy} Use={Use} />)}</span></span>
+              <span className="v5-rxg"><span className="v5-rxl cat"><Use id="ar-up" />Grow</span><span className="v5-askrow">{g.seek.map((el) => <AskDot key={el} el={el} g={g} onEnergy={onEnergy} Use={Use} need={g.type?.need?.el === el} />)}</span></span>
+            </div>
+          )}
+        </div>
+      ) : null}
       <div className="v5-readline"><span>{done} of {ids.length} read</span><span className="v5-rlprog"><i style={{ width: `${(done / ids.length) * 100}%` }} /></span><span>{left ? `${left} min left` : 'All read'}</span></div>
       <div className="v5-bento">
         {/* THE TYPE (K3 A): the Run and Needs chips open these pages, so their two tiles step down */}
@@ -105,7 +132,7 @@ export function AlbumHub({ m, g, depth, positions, hourUnknown, sealSrc, condIco
           <div className="v5-bt"><span className="v5-ey">Start here</span><span className="v5-ft">{g.rx}</span></div>
         )}
         </>)}
-        {!g.balanced ? (
+        {!g.balanced && !DP2 ? (
           <div className="v5-bt wide v5-asks">
             <span className="v5-ey">What does my chart ask for?</span>
             <div className="v5-rx">

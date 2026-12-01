@@ -7,12 +7,6 @@
 .jny .wheel.wm .node:hover{ transform:none; }
 .jny .wheel.wm.wm-nointro .node{ animation:none !important; opacity:1; }
 .jny .wheel.wm.wm-nointro .center-seal{ opacity:1; }
-/* the two sides of the relations view */
-.jny .wm-side{ position:absolute; bottom:2px; display:inline-flex; align-items:center; gap:4px; font-family:'Cinzel',Georgia,serif; font-size:8.5px; letter-spacing:1.9px; text-transform:uppercase; opacity:0; transition:opacity .45s ease; pointer-events:none; z-index:2; }
-.jny .wm-side svg{ width:9px; height:9px; }
-.jny .wm-side.l{ left:2px; color:var(--up, #4a7a52); }
-.jny .wm-side.r{ right:2px; color:var(--down, #a85c48); }
-.jny .wm-side.on{ opacity:.92; transition-delay:.5s; }
 /* the labels under a dot change with the view */
 .jny .wheel.wm .node .mg-rv{ transition:opacity .35s ease; }
 .jny .wheel.wm:not(.mg-do) .node .mg-rv{ opacity:0; }
@@ -23,12 +17,19 @@
 .jny .wheel.wm .node.wm-focus{ z-index:5; }
 .jny .wheel.wm .node.wm-focus .mg-rv{ opacity:1; font-size:7.5px; letter-spacing:1.3px; }
 .jny .wheel.wm .node.wm-focus .fnlab{ font-size:8px; }
-/* the two zones: a soft band of ink where each side's dots sit, green for catalysts, rust for frictions */
-.jny .wm-zones{ position:absolute; left:0; top:0; width:320px; height:320px; pointer-events:none; z-index:0; opacity:0; transition:opacity .7s ease; mix-blend-mode:multiply;
-  background:conic-gradient(from 0deg at 48.9% 46%, rgba(168,92,72,0) 0deg, rgba(168,92,72,.30) 20deg, rgba(168,92,72,.30) 150deg, rgba(168,92,72,0) 174deg, rgba(74,122,82,0) 186deg, rgba(74,122,82,.28) 210deg, rgba(74,122,82,.28) 340deg, rgba(74,122,82,0) 360deg);
-  -webkit-mask-image:radial-gradient(circle at 48.9% 46%, transparent 74px, #000 104px, #000 138px, transparent 172px); mask-image:radial-gradient(circle at 48.9% 46%, transparent 74px, #000 104px, #000 138px, transparent 172px);
-  filter:blur(7px); }
-.jny .wm-zones.on{ opacity:1; transition-delay:.25s; }
+/* the two zones: a band of ink behind each stretch of the ring and a brushed rim outside it */
+.jny .wm-zones{ position:absolute; left:0; top:0; width:320px; height:320px; overflow:visible; pointer-events:none; z-index:0; opacity:0; transition:opacity .7s ease; mix-blend-mode:multiply; }
+.jny .wm-zones.on{ opacity:1; transition-delay:.3s; }
+/* in the relations view each dot says its word: Grow, Release or Keep */
+.jny .wheel.wm .pip .wm-verb{ display:none; font-style:normal; font-family:'Cinzel',Georgia,serif; font-size:7px; font-weight:600; letter-spacing:1.3px; text-transform:uppercase; line-height:1; }
+.jny .wheel.wm.mg-do .pip{ width:auto; height:16px; padding:0 7px 0 5px; border-radius:9px; gap:3px; white-space:nowrap; }
+.jny .wheel.wm.mg-do .pip .wm-verb{ display:inline; }
+.jny .wheel.wm.mg-do .pip.who{ padding:0 7px; }
+.jny .wheel.wm.mg-do .pip.who svg{ display:none; }
+.jny .wheel.wm.mg-do .pip.who.wm-friction{ border-color:var(--down); color:var(--down); }
+.jny .wheel.wm.mg-do .pip.who.wm-catalyst{ border-color:var(--up); color:var(--up); }
+.jny .wheel.wm.mg-do .node .fnlab{ margin-top:13px; }
+.jny .wheel.wm.mg-do .node .mg-rv{ margin-top:23px; }
 /* the wheel risen above the sheet */
 .jny .wm-focusbox{ position:absolute; inset:0; pointer-events:none; z-index:1; }
 .jny .wm-rise{ position:absolute; left:0; top:0; width:320px; height:320px; transform-origin:50% 0; pointer-events:auto; }
@@ -39,7 +40,7 @@
 @media (max-height: 700px){ .jny .mg-sheetwrap.wm-on .mg-sheet{ max-height:60%; } }
 /* the sheet's relation line (the two signs and the word between them) */
 .jny .mg-sheet .wm-eq{ margin:-2px 0 0; }
-@media (prefers-reduced-motion: reduce){ .jny .wm-side,.jny .wheel.wm .node{ transition:none; } }
+@media (prefers-reduced-motion: reduce){ .jny .wm-zones,.jny .wheel.wm .node{ transition:none; } }
 /* the card: a boxed strip beside the relation and the story */
 .jny .wm-card{ display:flex; gap:12px; align-items:stretch; }
 .jny .wm-card .mg-ill.mg-strip.wm-thumb{ width:108px; height:auto; min-height:150px; flex:none; border-radius:12px; -webkit-mask-image:none; mask-image:none; background-position:center; }
@@ -55,3 +56,23 @@
 .jny .wm-fn svg{ width:17px; height:17px; align-self:center; fill:none; stroke:currentColor; color:var(--bronzeDark,#6b5339); }
 .jny .wm-fn b{ font-size:21px; font-weight:600; }
 .jny .wm-fn small{ font-family:'EB Garamond',Georgia,serif; font-size:13px; color:var(--inkSoft,#5a5048); }
+/* the Grow and Release row under the wheel (owner 2026-12-01): it takes the place of the four chips */
+.dp2 .jny .v5-hub > .v5-asktop{ order:3; }
+.jny .v5-asktop{ padding:12px 14px 12px; display:flex; flex-direction:column; gap:10px; }
+.jny .v5-asktop .v5-rx{ display:flex; flex-wrap:nowrap; gap:0; align-items:stretch; justify-content:space-between; }
+.jny .v5-asktop .v5-rxg{ display:flex; flex-direction:column; align-items:flex-start; gap:8px; flex:0 1 auto; }
+.jny .v5-asktop .v5-rxg + .v5-rxg{ border-left:1px solid rgba(139,115,85,.28); padding-left:14px; }
+.jny .v5-asktop .v5-rxl{ font-family:'Cinzel',Georgia,serif; font-size:10px; letter-spacing:2px; margin:0; }
+.jny .v5-asktop .v5-rxl.keep{ color:var(--bronzeDark,#6b5339); }
+.jny .v5-asktop .v5-rxg > .v5-askdots,.jny .v5-asktop .v5-rxg{ }
+.jny .v5-askrow{ display:flex; gap:10px; }
+.jny .v5-askdot{ border:0; background:none; padding:0; cursor:pointer; display:inline-flex; flex-direction:column; align-items:center; gap:3px; position:relative; min-width:46px; }
+.jny .v5-askdot small{ font-family:'Cinzel',Georgia,serif; font-size:7.5px; letter-spacing:1.2px; text-transform:uppercase; color:var(--inkSoft,#5a5048); white-space:nowrap; }
+.jny .v5-askdot em{ font-style:normal; font-family:'Cinzel',Georgia,serif; font-size:6.5px; letter-spacing:1.3px; text-transform:uppercase; color:var(--sealRed,#A3402E); }
+.jny .v5-askdot:active{ transform:scale(.96); }
+/* the name strip is the door to the Day Master page now that the Archetype chip is gone */
+.jny button.v5-iddoor{ border:0; background:none; padding:0; text-align:left; cursor:pointer; font:inherit; }
+.jny button.v5-iddoor b{ display:inline-flex; align-items:center; gap:4px; }
+.jny button.v5-iddoor b svg{ width:14px; height:14px; opacity:.55; }
+/* the tap card does not show our own nouns (Catalyst, Friction): the sheet's Grow or Release pill says it */
+.jny .mg-sheet .wm-eq .ej-eq > .ej-eqis,.jny .mg-sheet .wm-eq .ej-eq > .role-pill{ display:none; }

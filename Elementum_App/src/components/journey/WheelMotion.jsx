@@ -5,9 +5,10 @@
 // five ink dots between two arrangements, and a tapped energy brings the wheel
 // up into the top half of the screen with only that energy lit.
 //
-//   RELATIONS  catalysts on the left, frictions on the right, a wash of ink behind each side, every dot the
-//              same size, the core at the top leaning into its own side. A
-//              Balanced chart has no sides: the five sit evenly (ruling 1 A).
+//   RELATIONS  five even places, every dot the same size. The energies to release sit together on one
+//              stretch of the ring and the energies to grow on the other, each stretch washed and rimmed
+//              in its colour, and every dot says Grow, Release or Keep (the reader's words, REA_02 5c;
+//              Catalyst and Friction are our own nouns and are not shown). A Balanced chart has no arcs.
 //   AMOUNT     the heaviest at the top, then clockwise to the lightest, each
 //              dot sized by its share.
 //
@@ -28,7 +29,16 @@ import './wheelMotion.css';
 export const WCX = 156.4; export const WCY = 147.2; export const WR = 121.4;
 const RANK_SIZES = [59, 53, 48, 42, 37];
 const EVEN = 48;
-const SIDE = { 1: [90], 2: [64, 118], 3: [52, 95, 138], 4: [50, 80, 110, 140] };
+// the two arcs of the relations view: where the Release stretch and the Grow stretch of the ring begin and end
+// (degrees clockwise from the top). The five dots are always 72 degrees apart; only the split point moves.
+export function wheelArcs(m, g) {
+  const core = m.els.find((r) => r.isCore);
+  if (m.balanced || !core) return null;
+  const coreRel = g.rows[core.el].pole === 'friction';
+  const nRel = m.els.filter((r) => !r.isCore && g.rows[r.el].pole === 'friction').length;
+  const relStart = coreRel ? -36 : 36; const relEnd = 36 + 72 * nRel; const growEnd = coreRel ? 324 : 396;
+  return { release: relEnd > relStart ? [relStart, relEnd] : null, grow: growEnd > relEnd ? [relEnd, growEnd] : null };
+}
 
 // where every dot sits in a view: { el: { ang (degrees clockwise from the top), size } }
 export function wheelLayout(m, g, view) {
@@ -44,12 +54,33 @@ export function wheelLayout(m, g, view) {
     [core, ...rest].filter(Boolean).forEach((r, i) => { out[r.el] = { ang: i * 72, size: EVEN }; });
     return out;
   }
+  // RELATIONS (owner 2026-12-01, second round): five even places. The core keeps the top; the energies to
+  // release follow it clockwise and the energies to grow counter-clockwise, so each group is one unbroken arc.
   const pole = (r) => g.rows[r.el].pole;
-  out[core.el] = { ang: pole(core) === 'friction' ? 15 : -15, size: EVEN };
-  const right = rest.filter((r) => pole(r) === 'friction'); const left = rest.filter((r) => pole(r) !== 'friction');
-  right.forEach((r, i) => { out[r.el] = { ang: SIDE[right.length][i], size: EVEN }; });
-  left.forEach((r, i) => { out[r.el] = { ang: 360 - SIDE[left.length][i], size: EVEN }; });
+  out[core.el] = { ang: 0, size: EVEN };
+  rest.filter((r) => pole(r) === 'friction').forEach((r, i) => { out[r.el] = { ang: 72 * (i + 1), size: EVEN }; });
+  rest.filter((r) => pole(r) !== 'friction').forEach((r, i) => { out[r.el] = { ang: 360 - 72 * (i + 1), size: EVEN }; });
   return out;
+}
+
+const VERB = { friction: 'Release', catalyst: 'Grow', balanced: 'Keep' };
+const pt = (deg, rad) => [WCX + rad * Math.sin((deg * Math.PI) / 180), WCY - rad * Math.cos((deg * Math.PI) / 180)];
+const arcPath = (a0, a1, rad) => { const [x0, y0] = pt(a0, rad); const [x1, y1] = pt(a1, rad); return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${rad} ${rad} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
+
+// the two zones: a band of ink behind each stretch of the ring and a brushed rim outside it
+function Zones({ arcs, on }) {
+  if (!arcs) return null;
+  return (
+    <svg className={`wm-zones${on ? ' on' : ''}`} viewBox="0 0 320 320" aria-hidden="true">
+      <defs><filter id="wm-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9" /></filter></defs>
+      {[['release', '#a85c48'], ['grow', '#4a7a52']].map(([k, col]) => (arcs[k] ? (
+        <g key={k}>
+          <path d={arcPath(arcs[k][0] + 5, arcs[k][1] - 5, WR)} fill="none" stroke={col} strokeWidth="78" strokeOpacity="0.2" filter="url(#wm-soft)" />
+          <path d={arcPath(arcs[k][0] + 9, arcs[k][1] - 9, WR + 43)} fill="none" stroke={col} strokeWidth="2.4" strokeOpacity="0.62" strokeLinecap="round" />
+        </g>
+      ) : null))}
+    </svg>
+  );
 }
 
 // a still wheel (the share card): the Dominance arrangement as plain left, top and size
@@ -80,10 +111,12 @@ function Dot({ r, target, order, row, focus, dim, still, onTap, fnNoun, Use, Dis
       <Use id={`el-${r.el}`} className="elmark" />
       <span className="pc">{r.presence}%</span>
       {r.isCore
-        ? <span className="pip who"><Disc /></span>
+        ? <span className={`pip who wm-${row.pole}`}><Disc /><i className="wm-verb">{VERB[row.pole]}</i></span>
         : row.pole === 'friction'
-          ? <span className="pip down"><Use id="ar-down" /></span>
-          : <span className={`pip up${r.major ? ' major' : ''}`}><Use id="ar-up" /></span>}
+          ? <span className="pip down"><Use id="ar-down" /><i className="wm-verb">Release</i></span>
+          : row.pole === 'balanced'
+            ? <span className="pip who"><i className="wm-verb">Keep</i></span>
+            : <span className={`pip up${r.major ? ' major' : ''}`}><Use id="ar-up" /><i className="wm-verb">Grow</i></span>}
       <span className="fnlab">{fnNoun(r)}</span>
       <span className={`mg-rv ${row.pole}`}>{row.relLabel}</span>
     </motion.button>
@@ -100,9 +133,7 @@ export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerC
       style={hidden ? { opacity: 0, pointerEvents: 'none' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
       <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={onSeal} />
       {/* the two zones of the relations view (owner WM3, 2026-12-01): a wash of ink behind each side of the ring */}
-      <span className={`wm-zones${sides && !focus ? ' on' : ''}`} aria-hidden="true" />
-      <span className={`wm-side l${sides && !focus ? ' on' : ''}`} aria-hidden="true"><Use id="ar-up" />Catalyst</span>
-      <span className={`wm-side r${sides && !focus ? ' on' : ''}`} aria-hidden="true">Friction<Use id="ar-down" /></span>
+      <Zones arcs={wheelArcs(m, g)} on={sides && !focus} />
       {m.els.map((r) => (
         <Dot key={r.el} r={r} target={layout[r.el]} order={order[r.el]} row={g.rows[r.el]} still={still}
           focus={focus === r.el} dim={!!focus && focus !== r.el} onTap={onDot} fnNoun={fnNoun} Use={Use} Disc={Disc} />
