@@ -1,0 +1,25 @@
+
+L100 born 1946-02-17 03h · 丙戌 庚寅 壬戌 壬寅 · age 80
+  claim: You are in your Late Chapter, carrying Water, in a Water decade.
+  decade strip: 4 14 24 34 44 54 64 74(now)
+  hour chapter · decade from age 74 · now · Water Body
+      [ENERGY body · decade.grow.late.now] This decade you walk with Water in a steadier stride, a backbone your chart welcomes. You take the hill without stopping and hold your ground when the people after you disagree. You decide for yourself where you live, how fast you go and whom you keep close.
+  current decade shown: yes
+
+L106 born 1949-11-20 21h · 己丑 乙亥 甲寅 乙亥 · age 77
+  claim: You are in your Late Chapter, carrying Wood, in a Water decade.
+  decade strip: 6 16 26 36 46 56 66 76(now)
+  hour chapter · decade from age 66 · lived · Water Mind
+      [ENERGY mind · decade.release.late.lived.a] In these years you worried more under Water than the days called for, and your plans stayed on the kitchen table. You took them off the table one job each afternoon until they began to move with you.
+  hour chapter · decade from age 76 · now · Water Mind
+      [ENERGY mind · decade.release.late.now] This decade Water comes to you as worry for the people after you and care pressed on you unasked, a Mind that works against your chart. Your days fill with thinking while the doing waits. You find your footing in plain work with your hands, a shelf mended or a meal cooked from scratch.
+  current decade shown: yes
+
+aged 88, born 1938-03-05 10h (a lived decade past 75 as well) · 戊寅 甲寅 丙申 癸巳 · age 88
+  claim: You are in your Late Chapter, carrying Water, in a Fire decade.
+  decade strip: 10 20 30 40 50 60 70 80(now)
+  hour chapter · decade from age 70 · lived · Fire Body
+      [ENERGY body · decade.release.late.lived.a] Those years heaped Fire onto a chart already running over, and you made a habit of lifting every heavy thing yourself. You learned to let someone close take the other end of the load.
+  hour chapter · decade from age 80 · now · Fire Body
+      [ENERGY body · decade.release.late.now] This decade you keep a firm hand on how home and family should run, a surplus of Fire your chart does better without. The people after you push back, and every small choice turns into a stand. With an hour to yourself each morning, you meet the day readier to let little things pass.
+  current decade shown: yes

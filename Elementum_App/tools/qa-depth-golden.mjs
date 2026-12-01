@@ -8,6 +8,10 @@
 // ===================================================================
 import { calculateBaziChart } from '../src/engine/calculator.js';
 import { buildEnergyChart } from '../src/engine/buildEnergyChart.js';
+import { buildJourneyModel } from '../src/components/journey/journeyData.js';
+import { STEM_CARD_DATA } from '../src/content/index.js';
+import { resolvePositions } from '../src/components/reading/positionsResolve.js';
+import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf } from '../src/engine/depth/index.js';
 
 const CHARTS = {
@@ -94,6 +98,18 @@ for (const [birth, el, want] of [
 ]) {
   const e = buildEnergyChart(calculateBaziChart(birth)).energies.find((x) => x.el === el);
   eq(`god pick ${birth.year}-${birth.month}-${birth.day}${birth.hourUnknown ? ' no hour' : ''}`, el, `${e.leadGod} · ${e.faces.map((f) => f.god).join(',')}`, want);
+}
+// ── the Beta 1 engine batch (owner rulings 2026-12-01): one case per fix, read through the page resolvers ──
+const reader = (birth, hu = false) => {
+  const chart = calculateBaziChart({ location: 'Beijing', ...birth, hourUnknown: hu }); const ec = buildEnergyChart(chart);
+  const m = buildJourneyModel({ chart, ec, identity: {}, card: STEM_CARD_DATA[chart.pillars.day.stem] });
+  return { chart, ec, m, opts: { hourUnknown: hu, condition: m.condition, roles: Object.fromEntries(Object.entries(m.byEl).map(([k, v]) => [k, v.role])), year: 2026, today: '2026-12-01' } };
+};
+{ // E-2 A: a reader of 76 or over keeps the current decade on Life Chapters (L106: aged 77, the decade from 76)
+  const { chart, opts } = reader({ year: 1949, month: 11, day: 20, hour: 21, gender: 'female' });
+  const L = resolveEnergyChapters(chart, resolvePositions(chart, false), opts);
+  eq('E-2 1949-11-20', 'strip', L.strip.map((x) => `${x.startAge}${x.now ? '*' : ''}`).join(' '), '6 16 26 36 46 56 66 76*');
+  eq('E-2 1949-11-20', 'now decade', L.chapters.flatMap((c) => (c.decades || []).filter((d) => d.tense === 'now').map((d) => `${c.key}:${d.startAge}:${d.key}`)).join(' '), 'hour:76:ENERGY mind · decade.release.late.now');
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

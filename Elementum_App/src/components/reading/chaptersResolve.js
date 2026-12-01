@@ -84,6 +84,9 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   const gateNow = gateOfAge(age);
   const luck = (chart?.luckPillars || []).map((l) => ({ stem: l.stem, branch: l.branch, startAge: l.startAge, endAge: l.endAge ?? l.startAge + 9, startYear: l.startYear, endYear: l.endYear ?? l.startYear + 9, ...readEnergy(ctx, l.stem, l.branch, null) }));
   const cur = luck.find((l) => l.startAge <= age && age <= l.endAge) || null;
+  // the decades stop at DEC_MAX, except that the reader's own decade always shows (owner E-2 A, 2026-12-01): the claim
+  // line names it, so a reader of 76 or over still gets it, with any lived decade between 75 and it
+  const decMax = Math.max(DEC_MAX, cur?.startAge ?? 0);
   const decTense = (l) => (l.endAge < age ? 'lived' : l.startAge <= age ? 'now' : 'coming');
   const used = new Set(); const variants = {};
   // the Energy Map's seek: the energies the chart grows, scarcest first; the decade that brings the first
@@ -109,7 +112,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       lines = pick.map((d) => ({ domain: d, ...unit(fk(d), dDomain(d, e), fill) }));
     }
     // decades by start age; the current one sits in the chapter the reader is in (R2 A)
-    const decs = luck.filter((l) => l.endAge >= DEC_MIN && l.startAge <= DEC_MAX && (l === cur ? g === gateNow : gateOfAge(Math.max(l.startAge, 0)) === g)).map((l) => {
+    const decs = luck.filter((l) => l.endAge >= DEC_MIN && l.startAge <= decMax && (l === cur ? g === gateNow : gateOfAge(Math.max(l.startAge, 0)) === g)).map((l) => {
       const dt = decTense(l);
       // the child lines only for a decade lived mostly before sixteen (audit M9 A); the late lines from fifty-five (M5 A)
       const early = dt === 'lived' && g === 'year' && l.startAge <= 10; // at least six of its ten years before 16 (re-audit XR-07)
@@ -176,7 +179,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     claim: { key: 'TEMPLATED tpl_chapters · claim', text: claim, draft: false },
     // the catalogue beat reads `current.persona` as the decade's name
     current: cur ? { el: cur.el, persona: cur.el, startYear: cur.startYear, endYear: cur.endYear } : null,
-    strip: luck.filter((l) => l.startAge <= DEC_MAX).map((l) => ({ startAge: l.startAge, startYear: l.startYear, el: l.el, persona: l.el, step: l.lift.step, pole: l.lift.step >= 2 ? 'helping' : 'heavy', now: l === cur })),
+    strip: luck.filter((l) => l.startAge <= decMax).map((l) => ({ startAge: l.startAge, startYear: l.startYear, el: l.el, persona: l.el, step: l.lift.step, pole: l.lift.step >= 2 ? 'helping' : 'heavy', now: l === cur })),
     chapters, years, lived, fnWord: FN_WORD,
   };
 }
