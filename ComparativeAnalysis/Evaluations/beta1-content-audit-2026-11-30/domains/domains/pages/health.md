@@ -64,7 +64,7 @@ Your health answers to each decade for now.
 **HOW YOU ARE** [TEMPLATED tpl_domains · domain_waiting.Health]
 Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time.
 
-**GAP ROW** Rising Chapter · 16 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.month]
+**GAP ROW** Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.month]
 From sixteen you run your body on the reserve your childhood gave you, because work and study come first.
 
 **SEAT** The Steward inside the Hour Gate · Late Chapter · from 48 · 2040 · coming [POSITION zhengcai_hour_branch · domain_climb.Health.ahead]
@@ -138,7 +138,7 @@ Being looked after keeps you strong.
 **HOW YOU ARE** [POSITION zhengyin_day_branch · domain_climb.Health.recognition]
 You sleep well and eat well when someone at home takes care of you, and both slip in the weeks you are left to cope alone. Because being cared for is how your body settles, you get over a hard stretch fastest with a partner close by. You are strongest in the seasons you feel most looked after.
 
-**GAP ROW** Rising Chapter · 16 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.month]
+**GAP ROW** Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.month]
 From sixteen you run your body on the reserve your childhood gave you, because work and study come first.
 
 **SEAT** The Sage inside the Day Gate · Home Chapter · from 35 · 2027 · coming [POSITION zhengyin_day_branch · domain_climb.Health.ahead]
@@ -194,7 +194,7 @@ Your health answers to each decade for now.
 **HOW YOU ARE** [TEMPLATED tpl_domains · domain_waiting.Health]
 Your health has a character of its own that arrives in a later chapter, and for now each decade steers it. You take your strength from the years you are in, reading your energy one season at a time.
 
-**GAP ROW** Rising Chapter · 16 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.month]
+**GAP ROW** Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.month]
 From sixteen you run your body on the reserve your childhood gave you, because work and study come first.
 
 **SEAT** The General inside the Hour Gate · Late Chapter · from 48 · 2041 · coming [POSITION qisha_hour_branch · domain_climb.Health.ahead]
@@ -228,7 +228,7 @@ You trust your body to fix itself with a good meal and a long sleep, and for mos
 **SEAT** The Artisan inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION shishen_year_branch · domain_climb.Health.lived]
 You were a child who bounced back quickly, from late nights and bad days alike. Your appetite and your sleep were steady, and you came into adulthood with more reserve than most of the people around you.
 
-**GAP ROW** Rising Chapter · 16 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.month]
+**GAP ROW** Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.month]
 From sixteen you run your body on the reserve your childhood gave you, because work and study come first.
 
 **SEAT** The Steward inside the Hour Gate · Late Chapter · from 48 · 2041 · coming [POSITION zhengcai_hour_branch · domain_climb.Health.ahead]
@@ -265,7 +265,7 @@ You get your energy back quickly after tiring weeks and bad nights, and faster s
 **SEAT** The Sage inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION zhengyin_year_branch · domain_climb.Health.lived]
 Whenever you were run down as a child, someone at home made you slow down and kept a watchful eye on you. By your teens you had learned that being looked after was part of getting strong again, and letting others do it came easily.
 
-**GAP ROW** Rising Chapter · 16 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.month]
+**GAP ROW** Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.month]
 From sixteen you run your body on the reserve your childhood gave you, because work and study come first.
 
 **NOTE**
@@ -376,7 +376,7 @@ You feel best in the weeks your body is pushed hard, by training, by heavy work 
 **SEAT** The Artisan at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION shishen_year_stem · domain_climb.Health.lived]
 You ate well and slept soundly in your first years, and eating at home was a joy more than a rule. By your teens you loved a good meal more than most of your friends and treated a full table as part of staying healthy.
 
-**GAP ROW** Rising Chapter · 16 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.month]
+**GAP ROW** Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.month]
 From sixteen you run your body on the reserve your childhood gave you, because work and study come first.
 
 **SEAT** The General inside the Day Gate · Home Chapter · from 35 · 2030 · coming [POSITION qisha_day_branch · domain_climb.Health.ahead]
@@ -481,7 +481,7 @@ You recover quickly from big meals and short nights, and your body has rarely le
 **SEAT** The Artisan at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION shishen_year_stem · domain_climb.Health.lived]
 You ate well and slept soundly in your first years, and eating at home was a joy more than a rule. By your teens you loved a good meal more than most of your friends and treated a full table as part of staying healthy.
 
-**GAP ROW** Rising Chapter · 16 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.month]
+**GAP ROW** Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.month]
 From sixteen you run your body on the reserve your childhood gave you, because work and study come first.
 
 **NOTE**
@@ -555,7 +555,7 @@ You sleep well and eat well when someone at home takes care of you, and both sli
 **SEAT** The Sage inside the Day Gate · Home Chapter · 35 to 47 · lived [POSITION zhengyin_day_branch · domain_climb.Health.lived_past]
 Through the hard stretches of your late thirties and forties, the person who checked on you and kept the house running did more for your health than any plan you made. You learned to accept that care without apology and to give it back in kind.
 
-**GAP ROW** Late Chapter · 48 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.hour]
+**GAP ROW** Late Chapter · 48 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.hour]
 In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape.
 
 **BY DECADE (Advisor)** A Sage decade · 1972 to 1981 [GOD zhengyin · decade_lines.Health.helping.lived]
@@ -586,7 +586,7 @@ You feel best in the weeks your body is pushed hard, by training, by heavy work 
 **SEAT** The General inside the Day Gate · Home Chapter · 35 to 47 · lived [POSITION qisha_day_branch · domain_climb.Health.lived_past]
 Between your mid-thirties and your late forties you held up on nerve through the stretches when home and work both tested you. You left each test tougher and surer of where your limit sat.
 
-**GAP ROW** Late Chapter · 48 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.hour]
+**GAP ROW** Late Chapter · 48 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.hour]
 In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape.
 
 **BY DECADE (Advisor)** A Sage decade · 1976 to 1985 [GOD zhengyin · decade_lines.Health.helping.lived]
@@ -660,7 +660,7 @@ You ate well and slept soundly in your first years, and eating at home was a joy
 **SEAT** The Artisan inside the Day Gate · Home Chapter · 35 to 47 · lived [POSITION shishen_day_branch · domain_climb.Health.lived_past]
 Between your mid-thirties and your late forties you made home cooking the habit you returned to whenever a week got busy. You leaned on that habit to stay well more than on any plan or programme.
 
-**GAP ROW** Late Chapter · 48 to now · no Health seat. [TEMPLATED tpl_domains · domain_gaps.Health.hour]
+**GAP ROW** Late Chapter · 48 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Health.hour]
 In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape.
 
 **BY DECADE (Advisor)** A General decade · 1983 to 1992 [GOD qisha · decade_lines.Health.heavy.lived]

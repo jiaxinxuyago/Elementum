@@ -808,6 +808,12 @@
     "text": "Late autumn presses hard on you, with heavy Earth in command and little to keep you flowing. Fine Metal comes first to reopen your source, then Wood to hold that Earth back, with more rain beside you to feed the Wood. You find your feet again once the pressure is shared out."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 辛, the Alchemist · hidden deep",
     "key": "GOD pianyin · season_need.hidden",
@@ -906,21 +912,22 @@
   ],
   "exempt": [],
   "check": {
-   "words": 528,
-   "sentences": 29,
+   "words": 567,
+   "sentences": 31,
    "findings": [
     "word \"keep\" ×6",
     "word \"people\" ×6",
     "word \"hold\" ×5",
+    "word \"earth\" ×4",
+    "word \"season\" ×4",
     "word \"look\" ×4",
     "word \"want\" ×4",
+    "word \"chart\" ×3",
     "word \"best\" ×3",
     "word \"inside\" ×3",
     "word \"clear\" ×3",
     "word \"behind\" ×3",
-    "word \"earth\" ×3",
     "word \"someone\" ×3",
-    "word \"season\" ×3",
     "word \"talent\" ×3",
     "word \"rul\" ×3",
     "joint \"and you\" ×2",
@@ -928,7 +935,7 @@
     "close \"in your …\" ×2",
     "\"You\" opens 48% of sentences"
    ],
-   "summary": "528 words, 29 sentences; word \"keep\" ×6; word \"people\" ×6; word \"hold\" ×5; word \"look\" ×4; word \"want\" ×4; word \"best\" ×3; word \"inside\" ×3; word \"clear\" ×3; word \"behind\" ×3; word \"earth\" ×3; word \"someone\" ×3; word \"season\" ×3; word \"talent\" ×3; word \"rul\" ×3; joint \"and you\" ×2; close \"you keep …\" ×2; close \"in your …\" ×2; \"You\" opens 48% of sentences"
+   "summary": "567 words, 31 sentences; word \"keep\" ×6; word \"people\" ×6; word \"hold\" ×5; word \"earth\" ×4; word \"season\" ×4; word \"look\" ×4; word \"want\" ×4; word \"chart\" ×3; word \"best\" ×3; word \"inside\" ×3; word \"clear\" ×3; word \"behind\" ×3; word \"someone\" ×3; word \"talent\" ×3; word \"rul\" ×3; joint \"and you\" ×2; close \"you keep …\" ×2; close \"in your …\" ×2; \"You\" opens 48% of sentences"
   }
  },
  {
@@ -989,6 +996,12 @@
     "sub": "十一月庚",
     "key": "SEASON geng.zi · reading",
     "text": "The frost sets deep into you in midwinter, the coldest stretch of your year. The season still turns first to Fire as a small flame fed by Wood, and then to the sun to light and warm you. Your edge holds through the dark months once that fire is lit."
+   },
+   {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
    },
    {
     "head": "2 · SEASON NEED",
@@ -1071,15 +1084,16 @@
   ],
   "exempt": [],
   "check": {
-   "words": 557,
-   "sentences": 32,
+   "words": 596,
+   "sentences": 34,
    "findings": [
     "word \"hold\" ×5",
     "word \"want\" ×5",
+    "word \"chart\" ×4",
     "word \"work\" ×4",
     "word \"keep\" ×4",
+    "word \"season\" ×4",
     "word \"people\" ×4",
-    "word \"chart\" ×3",
     "word \"turn\" ×3",
     "word \"talent\" ×3",
     "word \"mak\" ×3",
@@ -1087,7 +1101,8 @@
     "word \"against\" ×3",
     "word \"alone\" ×3",
     "word \"friend\" ×3",
-    "word \"season\" ×3",
+    "word \"take\" ×3",
+    "word \"year\" ×3",
     "joint \"and you\" ×3",
     "opener \"you keep\" ×3",
     "close \"you keep …\" ×2",
@@ -1095,7 +1110,7 @@
     "close \"in your …\" ×2",
     "\"You\" opens 41% of sentences"
    ],
-   "summary": "557 words, 32 sentences; word \"hold\" ×5; word \"want\" ×5; word \"work\" ×4; word \"keep\" ×4; word \"people\" ×4; word \"chart\" ×3; word \"turn\" ×3; word \"talent\" ×3; word \"mak\" ×3; word \"rul\" ×3; word \"against\" ×3; word \"alone\" ×3; word \"friend\" ×3; word \"season\" ×3; joint \"and you\" ×3; opener \"you keep\" ×3; close \"you keep …\" ×2; close \"you take …\" ×2; close \"in your …\" ×2; \"You\" opens 41% of sentences"
+   "summary": "596 words, 34 sentences; word \"hold\" ×5; word \"want\" ×5; word \"chart\" ×4; word \"work\" ×4; word \"keep\" ×4; word \"season\" ×4; word \"people\" ×4; word \"turn\" ×3; word \"talent\" ×3; word \"mak\" ×3; word \"rul\" ×3; word \"against\" ×3; word \"alone\" ×3; word \"friend\" ×3; word \"take\" ×3; word \"year\" ×3; joint \"and you\" ×3; opener \"you keep\" ×3; close \"you keep …\" ×2; close \"you take …\" ×2; close \"in your …\" ×2; \"You\" opens 41% of sentences"
   }
  },
  {
@@ -1150,6 +1165,12 @@
     "sub": "十二月丁",
     "key": "SEASON ding.chou · reading",
     "text": "You start life at the end of winter, a candle burning low under frozen ground in the last of the cold. You prize Wood most for fuel and Metal next to split it, and you use Earth and Water sparingly. You find your warmth again in the closing weeks of winter, once your wood is cut and dry."
+   },
+   {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
    },
    {
     "head": "2 · SEASON NEED",
@@ -1214,24 +1235,27 @@
   ],
   "exempt": [],
   "check": {
-   "words": 451,
-   "sentences": 27,
+   "words": 490,
+   "sentences": 29,
    "findings": [
     "word \"work\" ×7",
     "word \"people\" ×5",
     "word \"make\" ×4",
     "word \"want\" ×4",
+    "word \"chart\" ×3",
     "word \"mak\" ×3",
     "word \"hold\" ×3",
     "word \"life\" ×3",
+    "word \"earth\" ×3",
+    "word \"take\" ×3",
     "word \"keep\" ×3",
     "joint \"more than\" ×2",
     "joint \"and you\" ×5",
     "close \"you take …\" ×2",
     "close \"you want …\" ×2",
-    "\"You\" opens 70% of sentences"
+    "\"You\" opens 69% of sentences"
    ],
-   "summary": "451 words, 27 sentences; word \"work\" ×7; word \"people\" ×5; word \"make\" ×4; word \"want\" ×4; word \"mak\" ×3; word \"hold\" ×3; word \"life\" ×3; word \"keep\" ×3; joint \"more than\" ×2; joint \"and you\" ×5; close \"you take …\" ×2; close \"you want …\" ×2; \"You\" opens 70% of sentences"
+   "summary": "490 words, 29 sentences; word \"work\" ×7; word \"people\" ×5; word \"make\" ×4; word \"want\" ×4; word \"chart\" ×3; word \"mak\" ×3; word \"hold\" ×3; word \"life\" ×3; word \"earth\" ×3; word \"take\" ×3; word \"keep\" ×3; joint \"more than\" ×2; joint \"and you\" ×5; close \"you take …\" ×2; close \"you want …\" ×2; \"You\" opens 69% of sentences"
   }
  },
  {
@@ -1763,6 +1787,12 @@
     "text": "Late autumn piles Earth around you and swells you with more strength than you can use. Water comes first as a clean current to carry off that excess, and Wood after it to loosen the Earth, while Fire and more Earth only add to the weight. You turn clear and light again once that work is done."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Fire, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "3 · IN PLAIN VIEW",
     "sub": "the General",
     "key": "GOD qisha · seen.plain",
@@ -1807,20 +1837,25 @@
   ],
   "exempt": [],
   "check": {
-   "words": 443,
-   "sentences": 26,
+   "words": 482,
+   "sentences": 28,
    "findings": [
     "word \"earth\" ×4",
     "word \"look\" ×4",
     "word \"people\" ×4",
+    "word \"chart\" ×3",
     "word \"back\" ×3",
+    "word \"fire\" ×3",
+    "word \"take\" ×3",
+    "word \"off\" ×3",
     "word \"best\" ×3",
     "word \"work\" ×3",
+    "word \"ask\" ×3",
     "joint \"and you\" ×3",
     "joint \"until\" ×2",
     "\"You\" opens 46% of sentences"
    ],
-   "summary": "443 words, 26 sentences; word \"earth\" ×4; word \"look\" ×4; word \"people\" ×4; word \"back\" ×3; word \"best\" ×3; word \"work\" ×3; joint \"and you\" ×3; joint \"until\" ×2; \"You\" opens 46% of sentences"
+   "summary": "482 words, 28 sentences; word \"earth\" ×4; word \"look\" ×4; word \"people\" ×4; word \"chart\" ×3; word \"back\" ×3; word \"fire\" ×3; word \"take\" ×3; word \"off\" ×3; word \"best\" ×3; word \"work\" ×3; word \"ask\" ×3; joint \"and you\" ×3; joint \"until\" ×2; \"You\" opens 46% of sentences"
   }
  },
  {
@@ -3077,6 +3112,12 @@
     "text": "In midwinter you are a tree in frozen ground, cold to the core while rain turns to ice around you. This season looks to Fire before anything to thaw you, then to Metal to give your shape an edge, with the sun lending a hand. You come alive in the dark months beside a fire that stays lit."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "second need · 庚, the General · inside a branch, not on show",
     "key": "GOD qisha · season_need.rooted",
@@ -3163,19 +3204,20 @@
   ],
   "exempt": [],
   "check": {
-   "words": 509,
-   "sentences": 29,
+   "words": 548,
+   "sentences": 31,
    "findings": [
     "word \"look\" ×5",
     "word \"first\" ×5",
     "word \"work\" ×4",
     "word \"hold\" ×4",
     "word \"stay\" ×4",
+    "word \"season\" ×4",
+    "word \"chart\" ×3",
     "word \"learn\" ×3",
     "word \"back\" ×3",
     "word \"best\" ×3",
     "word \"noth\" ×3",
-    "word \"season\" ×3",
     "word \"keep\" ×3",
     "word \"people\" ×3",
     "word \"want\" ×3",
@@ -3184,7 +3226,7 @@
     "close \"you want …\" ×2",
     "close \"in your …\" ×2"
    ],
-   "summary": "509 words, 29 sentences; word \"look\" ×5; word \"first\" ×5; word \"work\" ×4; word \"hold\" ×4; word \"stay\" ×4; word \"learn\" ×3; word \"back\" ×3; word \"best\" ×3; word \"noth\" ×3; word \"season\" ×3; word \"keep\" ×3; word \"people\" ×3; word \"want\" ×3; word \"home\" ×3; joint \"and you\" ×3; close \"you want …\" ×2; close \"in your …\" ×2"
+   "summary": "548 words, 31 sentences; word \"look\" ×5; word \"first\" ×5; word \"work\" ×4; word \"hold\" ×4; word \"stay\" ×4; word \"season\" ×4; word \"chart\" ×3; word \"learn\" ×3; word \"back\" ×3; word \"best\" ×3; word \"noth\" ×3; word \"keep\" ×3; word \"people\" ×3; word \"want\" ×3; word \"home\" ×3; joint \"and you\" ×3; close \"you want …\" ×2; close \"in your …\" ×2"
   }
  },
  {
@@ -4028,6 +4070,12 @@
     "text": "You are a jewel born into early spring, the month that hands the year to Wood, and you have little strength of your own. You need soft Earth first to feed and hold you, then a river's Water to bring out your shine, with heavier Metal in support. You show your worth once you are both held and washed."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 己, the Alchemist · hidden deep",
     "key": "GOD pianyin · season_need.hidden",
@@ -4102,15 +4150,17 @@
   ],
   "exempt": [],
   "check": {
-   "words": 500,
-   "sentences": 28,
+   "words": 539,
+   "sentences": 30,
    "findings": [
     "word \"want\" ×5",
     "word \"keep\" ×4",
+    "word \"chart\" ×3",
     "word \"earn\" ×3",
     "word \"best\" ×3",
     "word \"work\" ×3",
     "word \"alone\" ×3",
+    "word \"wood\" ×3",
     "word \"plan\" ×3",
     "word \"someone\" ×3",
     "word \"look\" ×3",
@@ -4119,9 +4169,9 @@
     "joint \"and you\" ×5",
     "close \"you keep …\" ×2",
     "close \"in your …\" ×2",
-    "\"You\" opens 54% of sentences"
+    "\"You\" opens 53% of sentences"
    ],
-   "summary": "500 words, 28 sentences; word \"want\" ×5; word \"keep\" ×4; word \"earn\" ×3; word \"best\" ×3; word \"work\" ×3; word \"alone\" ×3; word \"plan\" ×3; word \"someone\" ×3; word \"look\" ×3; word \"private\" ×3; word \"nobody\" ×3; joint \"and you\" ×5; close \"you keep …\" ×2; close \"in your …\" ×2; \"You\" opens 54% of sentences"
+   "summary": "539 words, 30 sentences; word \"want\" ×5; word \"keep\" ×4; word \"chart\" ×3; word \"earn\" ×3; word \"best\" ×3; word \"work\" ×3; word \"alone\" ×3; word \"wood\" ×3; word \"plan\" ×3; word \"someone\" ×3; word \"look\" ×3; word \"private\" ×3; word \"nobody\" ×3; joint \"and you\" ×5; close \"you keep …\" ×2; close \"in your …\" ×2; \"You\" opens 53% of sentences"
   }
  },
  {
@@ -5447,6 +5497,12 @@
     "text": "Mid-autumn brings you toward evening, your last light spread low across a lake. Water is what the season prizes for you, a river that holds your fading glow and keeps it in view. You keep that evening light longest when no hill of Earth gets in the way and no jewel of Metal pulls your gaze aside."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Metal, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "3 · IN PLAIN VIEW",
     "sub": "the Horizon",
     "key": "GOD piancai · seen.plain",
@@ -5485,17 +5541,19 @@
   ],
   "exempt": [],
   "check": {
-   "words": 434,
-   "sentences": 26,
+   "words": 473,
+   "sentences": 28,
    "findings": [
     "word \"keep\" ×6",
     "word \"best\" ×4",
+    "word \"take\" ×4",
     "word \"someone\" ×4",
+    "word \"chart\" ×3",
     "word \"earn\" ×3",
     "word \"work\" ×3",
     "word \"hold\" ×3",
-    "word \"take\" ×3",
     "word \"alone\" ×3",
+    "word \"metal\" ×3",
     "word \"look\" ×3",
     "joint \"and you\" ×5",
     "opener \"you keep\" ×5",
@@ -5503,7 +5561,7 @@
     "close \"you take …\" ×2",
     "\"You\" opens 50% of sentences"
    ],
-   "summary": "434 words, 26 sentences; word \"keep\" ×6; word \"best\" ×4; word \"someone\" ×4; word \"earn\" ×3; word \"work\" ×3; word \"hold\" ×3; word \"take\" ×3; word \"alone\" ×3; word \"look\" ×3; joint \"and you\" ×5; opener \"you keep\" ×5; close \"you keep …\" ×4; close \"you take …\" ×2; \"You\" opens 50% of sentences"
+   "summary": "473 words, 28 sentences; word \"keep\" ×6; word \"best\" ×4; word \"take\" ×4; word \"someone\" ×4; word \"chart\" ×3; word \"earn\" ×3; word \"work\" ×3; word \"hold\" ×3; word \"alone\" ×3; word \"metal\" ×3; word \"look\" ×3; joint \"and you\" ×5; opener \"you keep\" ×5; close \"you keep …\" ×4; close \"you take …\" ×2; \"You\" opens 50% of sentences"
   }
  },
  {
@@ -6694,6 +6752,12 @@
     "text": "Late autumn presses hard on you, with heavy Earth in command and little to keep you flowing. Fine Metal comes first to reopen your source, then Wood to hold that Earth back, with more rain beside you to feed the Wood. You find your feet again once the pressure is shared out."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 辛, the Alchemist · on show",
     "key": "GOD pianyin · season_need.shown",
@@ -6780,36 +6844,39 @@
   ],
   "exempt": [],
   "check": {
-   "words": 530,
-   "sentences": 29,
+   "words": 569,
+   "sentences": 31,
    "findings": [
     "word \"keep\" ×8",
     "word \"people\" ×6",
+    "word \"take\" ×4",
+    "word \"earth\" ×4",
+    "word \"season\" ×4",
+    "word \"chart\" ×3",
     "word \"best\" ×3",
     "word \"inside\" ×3",
     "word \"word\" ×3",
     "word \"hold\" ×3",
-    "word \"take\" ×3",
-    "word \"earth\" ×3",
+    "word \"lean\" ×3",
     "word \"someone\" ×3",
     "word \"hard\" ×3",
     "word \"com\" ×3",
     "word \"late\" ×3",
     "word \"little\" ×3",
-    "word \"season\" ×3",
     "word \"rul\" ×3",
     "word \"home\" ×3",
     "word \"chapter\" ×3",
     "joint \"and you\" ×3",
     "joint \"because\" ×2",
     "opener \"you keep\" ×4",
+    "opener \"you lean\" ×3",
     "opener \"in your\" ×3",
     "close \"you keep …\" ×3",
-    "close \"you lean …\" ×2",
+    "close \"you lean …\" ×3",
     "close \"in your …\" ×3",
     "\"You\" opens 55% of sentences"
    ],
-   "summary": "530 words, 29 sentences; word \"keep\" ×8; word \"people\" ×6; word \"best\" ×3; word \"inside\" ×3; word \"word\" ×3; word \"hold\" ×3; word \"take\" ×3; word \"earth\" ×3; word \"someone\" ×3; word \"hard\" ×3; word \"com\" ×3; word \"late\" ×3; word \"little\" ×3; word \"season\" ×3; word \"rul\" ×3; word \"home\" ×3; word \"chapter\" ×3; joint \"and you\" ×3; joint \"because\" ×2; opener \"you keep\" ×4; opener \"in your\" ×3; close \"you keep …\" ×3; close \"you lean …\" ×2; close \"in your …\" ×3; \"You\" opens 55% of sentences"
+   "summary": "569 words, 31 sentences; word \"keep\" ×8; word \"people\" ×6; word \"take\" ×4; word \"earth\" ×4; word \"season\" ×4; word \"chart\" ×3; word \"best\" ×3; word \"inside\" ×3; word \"word\" ×3; word \"hold\" ×3; word \"lean\" ×3; word \"someone\" ×3; word \"hard\" ×3; word \"com\" ×3; word \"late\" ×3; word \"little\" ×3; word \"rul\" ×3; word \"home\" ×3; word \"chapter\" ×3; joint \"and you\" ×3; joint \"because\" ×2; opener \"you keep\" ×4; opener \"you lean\" ×3; opener \"in your\" ×3; close \"you keep …\" ×3; close \"you lean …\" ×3; close \"in your …\" ×3; \"You\" opens 55% of sentences"
   }
  },
  {
@@ -7191,6 +7258,12 @@
     "text": "Your heat starts to ebb in late summer, when you were born, fierce on the surface with the first coolness waiting beneath. Water is the main thing you need, a river steadied by Metal that keeps your light strong as it begins to soften. You stay brilliant into the turning weeks when no bank of Earth chokes that river."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "3 · IN PLAIN VIEW",
     "sub": "the Artisan",
     "key": "GOD shishen · seen.plain",
@@ -7229,22 +7302,23 @@
   ],
   "exempt": [],
   "check": {
-   "words": 416,
-   "sentences": 25,
+   "words": 455,
+   "sentences": 27,
    "findings": [
     "word \"work\" ×5",
     "word \"keep\" ×5",
-    "word \"chart\" ×3",
+    "word \"chart\" ×4",
     "word \"sharp\" ×3",
     "word \"talent\" ×3",
     "word \"rest\" ×3",
+    "word \"earth\" ×3",
     "word \"hard\" ×3",
     "word \"people\" ×3",
     "joint \"and you\" ×3",
     "joint \"because\" ×2",
-    "\"You\" opens 64% of sentences"
+    "\"You\" opens 63% of sentences"
    ],
-   "summary": "416 words, 25 sentences; word \"work\" ×5; word \"keep\" ×5; word \"chart\" ×3; word \"sharp\" ×3; word \"talent\" ×3; word \"rest\" ×3; word \"hard\" ×3; word \"people\" ×3; joint \"and you\" ×3; joint \"because\" ×2; \"You\" opens 64% of sentences"
+   "summary": "455 words, 27 sentences; word \"work\" ×5; word \"keep\" ×5; word \"chart\" ×4; word \"sharp\" ×3; word \"talent\" ×3; word \"rest\" ×3; word \"earth\" ×3; word \"hard\" ×3; word \"people\" ×3; joint \"and you\" ×3; joint \"because\" ×2; \"You\" opens 63% of sentences"
   }
  },
  {
@@ -7904,6 +7978,12 @@
     "text": "Your vine freezes where it stands in midwinter, though the light has already begun its slow return. You lean on Fire alone, a sun to thaw you and turn your face toward the coming spring. Rain only adds to your frost, and you start to grow again the moment the sun touches you."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 丙, the Virtuoso · on show",
     "key": "GOD shangguan · season_need.shown",
@@ -7960,22 +8040,24 @@
   ],
   "exempt": [],
   "check": {
-   "words": 480,
-   "sentences": 28,
+   "words": 519,
+   "sentences": 30,
    "findings": [
     "word \"people\" ×6",
     "word \"best\" ×4",
     "word \"work\" ×4",
     "word \"keep\" ×4",
+    "word \"chart\" ×3",
     "word \"else\" ×3",
     "word \"think\" ×3",
     "word \"someone\" ×3",
+    "word \"ask\" ×3",
     "joint \"more than\" ×3",
     "joint \"and you\" ×6",
     "close \"you keep …\" ×2",
-    "\"You\" opens 68% of sentences"
+    "\"You\" opens 67% of sentences"
    ],
-   "summary": "480 words, 28 sentences; word \"people\" ×6; word \"best\" ×4; word \"work\" ×4; word \"keep\" ×4; word \"else\" ×3; word \"think\" ×3; word \"someone\" ×3; joint \"more than\" ×3; joint \"and you\" ×6; close \"you keep …\" ×2; \"You\" opens 68% of sentences"
+   "summary": "519 words, 30 sentences; word \"people\" ×6; word \"best\" ×4; word \"work\" ×4; word \"keep\" ×4; word \"chart\" ×3; word \"else\" ×3; word \"think\" ×3; word \"someone\" ×3; word \"ask\" ×3; joint \"more than\" ×3; joint \"and you\" ×6; close \"you keep …\" ×2; \"You\" opens 67% of sentences"
   }
  },
  {
@@ -9202,6 +9284,12 @@
     "text": "You entered the world in mid-spring with damp vines crowding your flame, green growth that smokes more than it burns. You need Metal before all else to clear that wet growth away, then Wood from a solid tree to give you dry fuel. You glow clean and clear once the smoke lifts and real timber is in reach."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 庚, the Steward · hidden deep",
     "key": "GOD zhengcai · season_need.hidden",
@@ -9276,18 +9364,20 @@
   ],
   "exempt": [],
   "check": {
-   "words": 504,
-   "sentences": 29,
+   "words": 543,
+   "sentences": 31,
    "findings": [
     "word \"work\" ×6",
     "word \"people\" ×5",
     "word \"best\" ×4",
     "word \"else\" ×4",
+    "word \"chart\" ×3",
     "word \"unusual\" ×3",
     "word \"nobody\" ×3",
     "word \"read\" ×3",
     "word \"hold\" ×3",
     "word \"keep\" ×3",
+    "word \"wood\" ×3",
     "word \"look\" ×3",
     "word \"hard\" ×3",
     "joint \"more than\" ×4",
@@ -9295,9 +9385,9 @@
     "close \"you keep …\" ×2",
     "close \"you have …\" ×2",
     "close \"in your …\" ×2",
-    "\"You\" opens 62% of sentences"
+    "\"You\" opens 61% of sentences"
    ],
-   "summary": "504 words, 29 sentences; word \"work\" ×6; word \"people\" ×5; word \"best\" ×4; word \"else\" ×4; word \"unusual\" ×3; word \"nobody\" ×3; word \"read\" ×3; word \"hold\" ×3; word \"keep\" ×3; word \"look\" ×3; word \"hard\" ×3; joint \"more than\" ×4; joint \"and you\" ×5; close \"you keep …\" ×2; close \"you have …\" ×2; close \"in your …\" ×2; \"You\" opens 62% of sentences"
+   "summary": "543 words, 31 sentences; word \"work\" ×6; word \"people\" ×5; word \"best\" ×4; word \"else\" ×4; word \"chart\" ×3; word \"unusual\" ×3; word \"nobody\" ×3; word \"read\" ×3; word \"hold\" ×3; word \"keep\" ×3; word \"wood\" ×3; word \"look\" ×3; word \"hard\" ×3; joint \"more than\" ×4; joint \"and you\" ×5; close \"you keep …\" ×2; close \"you have …\" ×2; close \"in your …\" ×2; \"You\" opens 61% of sentences"
   }
  },
  {
@@ -11378,6 +11468,12 @@
     "text": "You sit in drying ground in late summer, with autumn's first cool hidden under the heat. You need Water for the main work, soaking the ground you draw from, while Fire keeps you warm as that cool creeps in and Metal feeds the water from behind. You thrive at summer's end once heavy Earth stays out of the way."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "second need · 丙, the Virtuoso · inside a branch, not on show",
     "key": "GOD shangguan · season_need.rooted",
@@ -11452,25 +11548,27 @@
   ],
   "exempt": [],
   "check": {
-   "words": 506,
-   "sentences": 29,
+   "words": 545,
+   "sentences": 31,
    "findings": [
     "word \"want\" ×6",
     "word \"people\" ×5",
-    "word \"chart\" ×3",
+    "word \"chart\" ×4",
+    "word \"take\" ×4",
+    "word \"season\" ×4",
     "word \"best\" ×3",
     "word \"answer\" ×3",
     "word \"first\" ×3",
     "word \"keep\" ×3",
-    "word \"take\" ×3",
+    "word \"earth\" ×3",
+    "word \"ask\" ×3",
     "word \"late\" ×3",
     "word \"work\" ×3",
-    "word \"season\" ×3",
     "joint \"and you\" ×3",
     "close \"in your …\" ×2",
     "\"You\" opens 48% of sentences"
    ],
-   "summary": "506 words, 29 sentences; word \"want\" ×6; word \"people\" ×5; word \"chart\" ×3; word \"best\" ×3; word \"answer\" ×3; word \"first\" ×3; word \"keep\" ×3; word \"take\" ×3; word \"late\" ×3; word \"work\" ×3; word \"season\" ×3; joint \"and you\" ×3; close \"in your …\" ×2; \"You\" opens 48% of sentences"
+   "summary": "545 words, 31 sentences; word \"want\" ×6; word \"people\" ×5; word \"chart\" ×4; word \"take\" ×4; word \"season\" ×4; word \"best\" ×3; word \"answer\" ×3; word \"first\" ×3; word \"keep\" ×3; word \"earth\" ×3; word \"ask\" ×3; word \"late\" ×3; word \"work\" ×3; joint \"and you\" ×3; close \"in your …\" ×2; \"You\" opens 48% of sentences"
   }
  },
  {
@@ -11653,6 +11751,12 @@
     "text": "You arrived in early winter, a tree in ground soaked with cold water and at risk of floating loose from your roots. You need Metal and Fire together, the blade to shape you and the flame to warm the blade, with Earth to bank the rising water. You stand firm through the first cold once the flood is held back."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "second need · 丁, the Virtuoso · on show",
     "key": "GOD shangguan · season_need.shown",
@@ -11739,20 +11843,21 @@
   ],
   "exempt": [],
   "check": {
-   "words": 499,
-   "sentences": 27,
+   "words": 538,
+   "sentences": 29,
    "findings": [
     "word \"keep\" ×10",
     "word \"people\" ×6",
+    "word \"chart\" ×4",
     "word \"work\" ×4",
-    "word \"chart\" ×3",
+    "word \"water\" ×4",
     "word \"private\" ×3",
     "word \"best\" ×3",
     "word \"noth\" ×3",
     "word \"thing\" ×3",
-    "word \"water\" ×3",
     "word \"think\" ×3",
     "word \"com\" ×3",
+    "word \"season\" ×3",
     "word \"let\" ×3",
     "word \"chapter\" ×3",
     "joint \"more than\" ×4",
@@ -11760,9 +11865,9 @@
     "opener \"you keep\" ×4",
     "close \"you keep …\" ×3",
     "close \"in your …\" ×2",
-    "\"You\" opens 63% of sentences"
+    "\"You\" opens 62% of sentences"
    ],
-   "summary": "499 words, 27 sentences; word \"keep\" ×10; word \"people\" ×6; word \"work\" ×4; word \"chart\" ×3; word \"private\" ×3; word \"best\" ×3; word \"noth\" ×3; word \"thing\" ×3; word \"water\" ×3; word \"think\" ×3; word \"com\" ×3; word \"let\" ×3; word \"chapter\" ×3; joint \"more than\" ×4; joint \"and you\" ×4; opener \"you keep\" ×4; close \"you keep …\" ×3; close \"in your …\" ×2; \"You\" opens 63% of sentences"
+   "summary": "538 words, 29 sentences; word \"keep\" ×10; word \"people\" ×6; word \"chart\" ×4; word \"work\" ×4; word \"water\" ×4; word \"private\" ×3; word \"best\" ×3; word \"noth\" ×3; word \"thing\" ×3; word \"think\" ×3; word \"com\" ×3; word \"season\" ×3; word \"let\" ×3; word \"chapter\" ×3; joint \"more than\" ×4; joint \"and you\" ×4; opener \"you keep\" ×4; close \"you keep …\" ×3; close \"in your …\" ×2; \"You\" opens 62% of sentences"
   }
  },
  {
@@ -13063,6 +13168,12 @@
     "text": "Midwinter freezes you solid, the field locked under the coldest weeks of the year. It asks for the sun's Fire before anything, the one warmth strong enough to thaw you, and for Wood as a second hand to keep that Fire burning. A candle does little for you here, and you loosen only under real sunlight."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 丙, the Sage · on show",
     "key": "GOD zhengyin · season_need.shown",
@@ -13143,16 +13254,20 @@
   ],
   "exempt": [],
   "check": {
-   "words": 488,
-   "sentences": 28,
+   "words": 527,
+   "sentences": 30,
    "findings": [
     "word \"keep\" ×6",
     "word \"people\" ×5",
     "word \"want\" ×5",
     "word \"look\" ×4",
+    "word \"chart\" ×3",
     "word \"life\" ×3",
     "word \"stand\" ×3",
+    "word \"ask\" ×3",
     "word \"second\" ×3",
+    "word \"season\" ×3",
+    "word \"take\" ×3",
     "word \"help\" ×3",
     "word \"someone\" ×3",
     "joint \"more than\" ×3",
@@ -13160,7 +13275,7 @@
     "close \"in your …\" ×2",
     "\"You\" opens 57% of sentences"
    ],
-   "summary": "488 words, 28 sentences; word \"keep\" ×6; word \"people\" ×5; word \"want\" ×5; word \"look\" ×4; word \"life\" ×3; word \"stand\" ×3; word \"second\" ×3; word \"help\" ×3; word \"someone\" ×3; joint \"more than\" ×3; joint \"and you\" ×4; close \"in your …\" ×2; \"You\" opens 57% of sentences"
+   "summary": "527 words, 30 sentences; word \"keep\" ×6; word \"people\" ×5; word \"want\" ×5; word \"look\" ×4; word \"chart\" ×3; word \"life\" ×3; word \"stand\" ×3; word \"ask\" ×3; word \"second\" ×3; word \"season\" ×3; word \"take\" ×3; word \"help\" ×3; word \"someone\" ×3; joint \"more than\" ×3; joint \"and you\" ×4; close \"in your …\" ×2; \"You\" opens 57% of sentences"
   }
  },
  {
@@ -13968,6 +14083,12 @@
     "text": "Freezing rain frosts you over in midwinter and hides the sun. The month's first need is Water in full flow to keep you clean and moving, and its second the sun's Fire, with Earth and Wood steadying both. You glitter in the cold once those two are close beside you."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "support · 戊, the Sage · on show",
     "key": "GOD zhengyin · season_need.shown",
@@ -14036,32 +14157,34 @@
   ],
   "exempt": [],
   "check": {
-   "words": 508,
-   "sentences": 30,
+   "words": 547,
+   "sentences": 32,
    "findings": [
     "word \"people\" ×8",
     "word \"look\" ×7",
     "word \"keep\" ×6",
+    "word \"chart\" ×4",
     "word \"make\" ×4",
     "word \"first\" ×4",
     "word \"learn\" ×4",
     "word \"home\" ×4",
     "word \"chapter\" ×4",
-    "word \"chart\" ×3",
     "word \"pace\" ×3",
     "word \"work\" ×3",
     "word \"noth\" ×3",
     "word \"show\" ×3",
     "word \"life\" ×3",
+    "word \"water\" ×3",
     "word \"late\" ×3",
+    "word \"take\" ×3",
     "word \"want\" ×3",
     "joint \"and you\" ×4",
     "opener \"in your\" ×3",
     "close \"you take …\" ×2",
     "close \"in your …\" ×3",
-    "\"You\" opens 57% of sentences"
+    "\"You\" opens 56% of sentences"
    ],
-   "summary": "508 words, 30 sentences; word \"people\" ×8; word \"look\" ×7; word \"keep\" ×6; word \"make\" ×4; word \"first\" ×4; word \"learn\" ×4; word \"home\" ×4; word \"chapter\" ×4; word \"chart\" ×3; word \"pace\" ×3; word \"work\" ×3; word \"noth\" ×3; word \"show\" ×3; word \"life\" ×3; word \"late\" ×3; word \"want\" ×3; joint \"and you\" ×4; opener \"in your\" ×3; close \"you take …\" ×2; close \"in your …\" ×3; \"You\" opens 57% of sentences"
+   "summary": "547 words, 32 sentences; word \"people\" ×8; word \"look\" ×7; word \"keep\" ×6; word \"chart\" ×4; word \"make\" ×4; word \"first\" ×4; word \"learn\" ×4; word \"home\" ×4; word \"chapter\" ×4; word \"pace\" ×3; word \"work\" ×3; word \"noth\" ×3; word \"show\" ×3; word \"life\" ×3; word \"water\" ×3; word \"late\" ×3; word \"take\" ×3; word \"want\" ×3; joint \"and you\" ×4; opener \"in your\" ×3; close \"you take …\" ×2; close \"in your …\" ×3; \"You\" opens 56% of sentences"
   }
  },
  {
@@ -14889,6 +15012,12 @@
     "text": "You come close to freezing in midwinter, your birth month, like rain turning to ice before it can fall. Your first need is the sun's Fire to thaw you and keep you moving, and your second is fine Metal to hold your source open under the ice. You warm into yourself slowly, and you are worth the wait."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 丙, the Steward · on show",
     "key": "GOD zhengcai · season_need.shown",
@@ -14969,18 +15098,19 @@
   ],
   "exempt": [],
   "check": {
-   "words": 560,
-   "sentences": 32,
+   "words": 599,
+   "sentences": 34,
    "findings": [
     "word \"people\" ×6",
     "word \"keep\" ×6",
     "word \"work\" ×5",
     "word \"want\" ×5",
+    "word \"chart\" ×4",
     "word \"strength\" ×4",
     "word \"hold\" ×4",
     "word \"rul\" ×4",
-    "word \"chart\" ×3",
     "word \"hand\" ×3",
+    "word \"built\" ×3",
     "word \"best\" ×3",
     "word \"nobody\" ×3",
     "word \"answer\" ×3",
@@ -14991,11 +15121,12 @@
     "word \"time\" ×3",
     "joint \"more than\" ×2",
     "joint \"and you\" ×4",
+    "opener \"your chart\" ×3",
     "close \"you earn …\" ×2",
     "close \"in your …\" ×2",
     "\"You\" opens 53% of sentences"
    ],
-   "summary": "560 words, 32 sentences; word \"people\" ×6; word \"keep\" ×6; word \"work\" ×5; word \"want\" ×5; word \"strength\" ×4; word \"hold\" ×4; word \"rul\" ×4; word \"chart\" ×3; word \"hand\" ×3; word \"best\" ×3; word \"nobody\" ×3; word \"answer\" ×3; word \"count\" ×3; word \"without\" ×3; word \"earn\" ×3; word \"alone\" ×3; word \"time\" ×3; joint \"more than\" ×2; joint \"and you\" ×4; close \"you earn …\" ×2; close \"in your …\" ×2; \"You\" opens 53% of sentences"
+   "summary": "599 words, 34 sentences; word \"people\" ×6; word \"keep\" ×6; word \"work\" ×5; word \"want\" ×5; word \"chart\" ×4; word \"strength\" ×4; word \"hold\" ×4; word \"rul\" ×4; word \"hand\" ×3; word \"built\" ×3; word \"best\" ×3; word \"nobody\" ×3; word \"answer\" ×3; word \"count\" ×3; word \"without\" ×3; word \"earn\" ×3; word \"alone\" ×3; word \"time\" ×3; joint \"more than\" ×2; joint \"and you\" ×4; opener \"your chart\" ×3; close \"you earn …\" ×2; close \"in your …\" ×2; \"You\" opens 53% of sentences"
   }
  },
  {
@@ -15044,6 +15175,12 @@
     "sub": "九月己",
     "key": "SEASON ji.xu · reading",
     "text": "Late autumn packs you hard, with Earth heaped high in its own month. Its first need is Wood to break up that weight, then Water and Fire in turn to soften and warm what is left, and you turn fertile again once the clods are loosened."
+   },
+   {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
    },
    {
     "head": "2 · SEASON NEED",
@@ -15114,27 +15251,29 @@
   ],
   "exempt": [],
   "check": {
-   "words": 445,
-   "sentences": 24,
+   "words": 484,
+   "sentences": 26,
    "findings": [
     "word \"win\" ×5",
     "word \"people\" ×5",
+    "word \"chart\" ×4",
     "word \"work\" ×4",
     "word \"look\" ×4",
+    "word \"season\" ×4",
+    "word \"take\" ×4",
     "word \"keep\" ×4",
-    "word \"chart\" ×3",
     "word \"first\" ×3",
+    "word \"earth\" ×3",
     "word \"late\" ×3",
-    "word \"season\" ×3",
-    "word \"take\" ×3",
     "word \"want\" ×3",
     "joint \"more than\" ×2",
     "joint \"and you\" ×5",
+    "opener \"your chart\" ×3",
     "close \"you win …\" ×2",
     "close \"you keep …\" ×2",
     "\"You\" opens 42% of sentences"
    ],
-   "summary": "445 words, 24 sentences; word \"win\" ×5; word \"people\" ×5; word \"work\" ×4; word \"look\" ×4; word \"keep\" ×4; word \"chart\" ×3; word \"first\" ×3; word \"late\" ×3; word \"season\" ×3; word \"take\" ×3; word \"want\" ×3; joint \"more than\" ×2; joint \"and you\" ×5; close \"you win …\" ×2; close \"you keep …\" ×2; \"You\" opens 42% of sentences"
+   "summary": "484 words, 26 sentences; word \"win\" ×5; word \"people\" ×5; word \"chart\" ×4; word \"work\" ×4; word \"look\" ×4; word \"season\" ×4; word \"take\" ×4; word \"keep\" ×4; word \"first\" ×3; word \"earth\" ×3; word \"late\" ×3; word \"want\" ×3; joint \"more than\" ×2; joint \"and you\" ×5; opener \"your chart\" ×3; close \"you win …\" ×2; close \"you keep …\" ×2; \"You\" opens 42% of sentences"
   }
  },
  {
@@ -15511,6 +15650,12 @@
     "text": "You hit your peak in midsummer, your birth month, a sun at full height with heat pouring off you in every direction. You meet your match only in a high and open river of Water, with Metal behind it to keep that river from shrinking. You rise above ordinary days while that water stays clear and close to you."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Fire, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 壬, the General · on show",
     "key": "GOD qisha · season_need.shown",
@@ -15567,27 +15712,30 @@
   ],
   "exempt": [],
   "check": {
-   "words": 516,
-   "sentences": 29,
+   "words": 555,
+   "sentences": 31,
    "findings": [
     "word \"keep\" ×5",
+    "word \"chart\" ×4",
     "word \"work\" ×4",
     "word \"home\" ×4",
-    "word \"chart\" ×3",
     "word \"hard\" ×3",
     "word \"best\" ×3",
     "word \"hold\" ×3",
     "word \"answer\" ×3",
     "word \"carri\" ×3",
     "word \"day\" ×3",
+    "word \"off\" ×3",
+    "word \"take\" ×3",
+    "word \"ask\" ×3",
     "word \"want\" ×3",
     "word \"people\" ×3",
     "joint \"more than\" ×2",
     "joint \"and you\" ×4",
     "close \"in your …\" ×2",
-    "\"You\" opens 62% of sentences"
+    "\"You\" opens 61% of sentences"
    ],
-   "summary": "516 words, 29 sentences; word \"keep\" ×5; word \"work\" ×4; word \"home\" ×4; word \"chart\" ×3; word \"hard\" ×3; word \"best\" ×3; word \"hold\" ×3; word \"answer\" ×3; word \"carri\" ×3; word \"day\" ×3; word \"want\" ×3; word \"people\" ×3; joint \"more than\" ×2; joint \"and you\" ×4; close \"in your …\" ×2; \"You\" opens 62% of sentences"
+   "summary": "555 words, 31 sentences; word \"keep\" ×5; word \"chart\" ×4; word \"work\" ×4; word \"home\" ×4; word \"hard\" ×3; word \"best\" ×3; word \"hold\" ×3; word \"answer\" ×3; word \"carri\" ×3; word \"day\" ×3; word \"off\" ×3; word \"take\" ×3; word \"ask\" ×3; word \"want\" ×3; word \"people\" ×3; joint \"more than\" ×2; joint \"and you\" ×4; close \"in your …\" ×2; \"You\" opens 61% of sentences"
   }
  },
  {
@@ -15826,6 +15974,12 @@
     "text": "Your mid-spring birth sets you among green boughs as a blade, at your softest of the year. You need the Fire of a steady flame first to forge you and Wood second to feed it, with Metal of your own kind splitting that Wood. You take shape under patient heat more than under force."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 丁, the Magistrate · hidden deep",
     "key": "GOD zhengguan · season_need.hidden",
@@ -15882,17 +16036,19 @@
   ],
   "exempt": [],
   "check": {
-   "words": 497,
-   "sentences": 29,
+   "words": 536,
+   "sentences": 31,
    "findings": [
     "word \"keep\" ×6",
+    "word \"chart\" ×4",
     "word \"earn\" ×4",
-    "word \"chart\" ×3",
+    "word \"wood\" ×4",
+    "word \"built\" ×3",
     "word \"best\" ×3",
     "word \"work\" ×3",
     "word \"trust\" ×3",
+    "word \"take\" ×3",
     "word \"alone\" ×3",
-    "word \"wood\" ×3",
     "word \"move\" ×3",
     "word \"set\" ×3",
     "word \"people\" ×3",
@@ -15902,9 +16058,9 @@
     "joint \"because\" ×2",
     "opener \"you keep\" ×3",
     "close \"you keep …\" ×2",
-    "\"You\" opens 59% of sentences"
+    "\"You\" opens 58% of sentences"
    ],
-   "summary": "497 words, 29 sentences; word \"keep\" ×6; word \"earn\" ×4; word \"chart\" ×3; word \"best\" ×3; word \"work\" ×3; word \"trust\" ×3; word \"alone\" ×3; word \"wood\" ×3; word \"move\" ×3; word \"set\" ×3; word \"people\" ×3; word \"home\" ×3; joint \"more than\" ×2; joint \"and you\" ×3; joint \"because\" ×2; opener \"you keep\" ×3; close \"you keep …\" ×2; \"You\" opens 59% of sentences"
+   "summary": "536 words, 31 sentences; word \"keep\" ×6; word \"chart\" ×4; word \"earn\" ×4; word \"wood\" ×4; word \"built\" ×3; word \"best\" ×3; word \"work\" ×3; word \"trust\" ×3; word \"take\" ×3; word \"alone\" ×3; word \"move\" ×3; word \"set\" ×3; word \"people\" ×3; word \"home\" ×3; joint \"more than\" ×2; joint \"and you\" ×3; joint \"because\" ×2; opener \"you keep\" ×3; close \"you keep …\" ×2; \"You\" opens 58% of sentences"
   }
  },
  {
@@ -19981,6 +20137,12 @@
     "text": "Your shine dulls in the dry, fierce heat of early summer, the month you arrived in. You need a river's Water above all to rinse and cool you, then Wood to keep Earth from piling up, and rain as a lighter help. You are clear right through once the washing reaches you, and people trust what they see."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Fire, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 壬, the Virtuoso · inside a branch, not on show",
     "key": "GOD shangguan · season_need.rooted",
@@ -20067,17 +20229,21 @@
   ],
   "exempt": [],
   "check": {
-   "words": 468,
-   "sentences": 27,
+   "words": 507,
+   "sentences": 29,
    "findings": [
     "word \"keep\" ×6",
     "word \"people\" ×5",
+    "word \"chart\" ×3",
+    "word \"built\" ×3",
     "word \"role\" ×3",
     "word \"best\" ×3",
     "word \"inside\" ×3",
     "word \"clear\" ×3",
     "word \"hold\" ×3",
     "word \"com\" ×3",
+    "word \"season\" ×3",
+    "word \"ask\" ×3",
     "word \"want\" ×3",
     "word \"nobody\" ×3",
     "joint \"more than\" ×2",
@@ -20085,9 +20251,9 @@
     "opener \"you keep\" ×3",
     "close \"you keep …\" ×2",
     "close \"in your …\" ×2",
-    "\"You\" opens 56% of sentences"
+    "\"You\" opens 55% of sentences"
    ],
-   "summary": "468 words, 27 sentences; word \"keep\" ×6; word \"people\" ×5; word \"role\" ×3; word \"best\" ×3; word \"inside\" ×3; word \"clear\" ×3; word \"hold\" ×3; word \"com\" ×3; word \"want\" ×3; word \"nobody\" ×3; joint \"more than\" ×2; joint \"and you\" ×2; opener \"you keep\" ×3; close \"you keep …\" ×2; close \"in your …\" ×2; \"You\" opens 56% of sentences"
+   "summary": "507 words, 29 sentences; word \"keep\" ×6; word \"people\" ×5; word \"chart\" ×3; word \"built\" ×3; word \"role\" ×3; word \"best\" ×3; word \"inside\" ×3; word \"clear\" ×3; word \"hold\" ×3; word \"com\" ×3; word \"season\" ×3; word \"ask\" ×3; word \"want\" ×3; word \"nobody\" ×3; joint \"more than\" ×2; joint \"and you\" ×2; opener \"you keep\" ×3; close \"you keep …\" ×2; close \"in your …\" ×2; \"You\" opens 55% of sentences"
   }
  },
  {
@@ -20762,6 +20928,12 @@
     "text": "You sit in drying ground in late summer, with autumn's first cool hidden under the heat. You need Water for the main work, soaking the ground you draw from, while Fire keeps you warm as that cool creeps in and Metal feeds the water from behind. You thrive at summer's end once heavy Earth stays out of the way."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "second need · 丙, the Virtuoso · on show",
     "key": "GOD shangguan · season_need.shown",
@@ -20836,28 +21008,31 @@
   ],
   "exempt": [],
   "check": {
-   "words": 527,
-   "sentences": 31,
+   "words": 566,
+   "sentences": 33,
    "findings": [
+    "word \"chart\" ×4",
     "word \"keep\" ×4",
     "word \"look\" ×4",
-    "word \"chart\" ×3",
     "word \"best\" ×3",
     "word \"first\" ×3",
     "word \"behind\" ×3",
+    "word \"earth\" ×3",
+    "word \"take\" ×3",
     "word \"work\" ×3",
     "word \"someone\" ×3",
     "word \"taught\" ×3",
     "word \"stay\" ×3",
+    "word \"year\" ×3",
     "word \"people\" ×3",
     "word \"want\" ×3",
     "joint \"more than\" ×2",
     "joint \"and you\" ×3",
     "close \"you take …\" ×2",
     "close \"you have …\" ×2",
-    "\"You\" opens 68% of sentences"
+    "\"You\" opens 67% of sentences"
    ],
-   "summary": "527 words, 31 sentences; word \"keep\" ×4; word \"look\" ×4; word \"chart\" ×3; word \"best\" ×3; word \"first\" ×3; word \"behind\" ×3; word \"work\" ×3; word \"someone\" ×3; word \"taught\" ×3; word \"stay\" ×3; word \"people\" ×3; word \"want\" ×3; joint \"more than\" ×2; joint \"and you\" ×3; close \"you take …\" ×2; close \"you have …\" ×2; \"You\" opens 68% of sentences"
+   "summary": "566 words, 33 sentences; word \"chart\" ×4; word \"keep\" ×4; word \"look\" ×4; word \"best\" ×3; word \"first\" ×3; word \"behind\" ×3; word \"earth\" ×3; word \"take\" ×3; word \"work\" ×3; word \"someone\" ×3; word \"taught\" ×3; word \"stay\" ×3; word \"year\" ×3; word \"people\" ×3; word \"want\" ×3; joint \"more than\" ×2; joint \"and you\" ×3; close \"you take …\" ×2; close \"you have …\" ×2; \"You\" opens 67% of sentences"
   }
  },
  {
@@ -21838,6 +22013,12 @@
     "text": "Early spring lifts you higher each day, the sun climbing as the year opens and your heat building with it. The month honours Water most, a broad river that reflects your light and keeps the warmth in measure, with Metal feeding that river from upstream. You shine clearest when no mountain of Earth stands between you and the world."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "3 · IN PLAIN VIEW",
     "sub": "the Virtuoso",
     "key": "GOD shangguan · seen.plain",
@@ -21906,27 +22087,29 @@
   ],
   "exempt": [],
   "check": {
-   "words": 502,
-   "sentences": 29,
+   "words": 541,
+   "sentences": 31,
    "findings": [
     "word \"people\" ×5",
     "word \"keep\" ×5",
+    "word \"chart\" ×4",
     "word \"work\" ×4",
-    "word \"chart\" ×3",
+    "word \"year\" ×4",
+    "word \"ease\" ×3",
     "word \"mak\" ×3",
     "word \"light\" ×3",
+    "word \"earth\" ×3",
     "word \"show\" ×3",
     "word \"hard\" ×3",
     "word \"look\" ×3",
-    "word \"year\" ×3",
     "word \"want\" ×3",
     "word \"chapter\" ×3",
     "joint \"more than\" ×3",
     "joint \"and you\" ×4",
     "close \"in your …\" ×2",
-    "\"You\" opens 59% of sentences"
+    "\"You\" opens 58% of sentences"
    ],
-   "summary": "502 words, 29 sentences; word \"people\" ×5; word \"keep\" ×5; word \"work\" ×4; word \"chart\" ×3; word \"mak\" ×3; word \"light\" ×3; word \"show\" ×3; word \"hard\" ×3; word \"look\" ×3; word \"year\" ×3; word \"want\" ×3; word \"chapter\" ×3; joint \"more than\" ×3; joint \"and you\" ×4; close \"in your …\" ×2; \"You\" opens 59% of sentences"
+   "summary": "541 words, 31 sentences; word \"people\" ×5; word \"keep\" ×5; word \"chart\" ×4; word \"work\" ×4; word \"year\" ×4; word \"ease\" ×3; word \"mak\" ×3; word \"light\" ×3; word \"earth\" ×3; word \"show\" ×3; word \"hard\" ×3; word \"look\" ×3; word \"want\" ×3; word \"chapter\" ×3; joint \"more than\" ×3; joint \"and you\" ×4; close \"in your …\" ×2; \"You\" opens 58% of sentences"
   }
  },
  {
@@ -22938,6 +23121,12 @@
     "text": "Your mid-spring birth sets you among green boughs as a blade, at your softest of the year. You need the Fire of a steady flame first to forge you and Wood second to feed it, with Metal of your own kind splitting that Wood. You take shape under patient heat more than under force."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 丁, the Magistrate · on show",
     "key": "GOD zhengguan · season_need.shown",
@@ -23030,17 +23219,20 @@
   ],
   "exempt": [],
   "check": {
-   "words": 497,
-   "sentences": 27,
+   "words": 536,
+   "sentences": 29,
    "findings": [
     "word \"keep\" ×8",
-    "word \"take\" ×4",
+    "word \"take\" ×5",
+    "word \"wood\" ×4",
+    "word \"season\" ×4",
     "word \"home\" ×4",
+    "word \"chart\" ×3",
+    "word \"built\" ×3",
     "word \"earn\" ×3",
     "word \"work\" ×3",
     "word \"alone\" ×3",
-    "word \"wood\" ×3",
-    "word \"season\" ×3",
+    "word \"off\" ×3",
     "word \"want\" ×3",
     "word \"private\" ×3",
     "word \"someone\" ×3",
@@ -23050,9 +23242,9 @@
     "close \"you keep …\" ×3",
     "close \"you take …\" ×2",
     "close \"in your …\" ×2",
-    "\"You\" opens 56% of sentences"
+    "\"You\" opens 55% of sentences"
    ],
-   "summary": "497 words, 27 sentences; word \"keep\" ×8; word \"take\" ×4; word \"home\" ×4; word \"earn\" ×3; word \"work\" ×3; word \"alone\" ×3; word \"wood\" ×3; word \"season\" ×3; word \"want\" ×3; word \"private\" ×3; word \"someone\" ×3; joint \"more than\" ×3; joint \"and you\" ×4; opener \"you keep\" ×4; close \"you keep …\" ×3; close \"you take …\" ×2; close \"in your …\" ×2; \"You\" opens 56% of sentences"
+   "summary": "536 words, 29 sentences; word \"keep\" ×8; word \"take\" ×5; word \"wood\" ×4; word \"season\" ×4; word \"home\" ×4; word \"chart\" ×3; word \"built\" ×3; word \"earn\" ×3; word \"work\" ×3; word \"alone\" ×3; word \"off\" ×3; word \"want\" ×3; word \"private\" ×3; word \"someone\" ×3; joint \"more than\" ×3; joint \"and you\" ×4; opener \"you keep\" ×4; close \"you keep …\" ×3; close \"you take …\" ×2; close \"in your …\" ×2; \"You\" opens 55% of sentences"
   }
  },
  {
@@ -23276,6 +23468,12 @@
     "text": "Late autumn piles Earth around you and swells you with more strength than you can use. Water comes first as a clean current to carry off that excess, and Wood after it to loosen the Earth, while Fire and more Earth only add to the weight. You turn clear and light again once that work is done."
    },
    {
+    "head": "2 · SEASON AND STRUCTURE (the bridge line, AU-14)",
+    "sub": "",
+    "key": "TEMPLATED tpl_depth · bridge.season_structure",
+    "text": "Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you."
+   },
+   {
     "head": "2 · SEASON NEED",
     "sub": "first need · 壬, the Virtuoso · hidden deep",
     "key": "GOD shangguan · season_need.hidden",
@@ -23344,14 +23542,16 @@
   ],
   "exempt": [],
   "check": {
-   "words": 478,
-   "sentences": 27,
+   "words": 517,
+   "sentences": 29,
    "findings": [
     "word \"keep\" ×6",
     "word \"look\" ×5",
     "word \"work\" ×5",
+    "word \"earth\" ×5",
     "word \"people\" ×5",
-    "word \"earth\" ×4",
+    "word \"chart\" ×3",
+    "word \"year\" ×3",
     "word \"stay\" ×3",
     "word \"money\" ×3",
     "word \"rul\" ×3",
@@ -23359,7 +23559,7 @@
     "joint \"and you\" ×3",
     "\"You\" opens 48% of sentences"
    ],
-   "summary": "478 words, 27 sentences; word \"keep\" ×6; word \"look\" ×5; word \"work\" ×5; word \"people\" ×5; word \"earth\" ×4; word \"stay\" ×3; word \"money\" ×3; word \"rul\" ×3; word \"want\" ×3; joint \"and you\" ×3; \"You\" opens 48% of sentences"
+   "summary": "517 words, 29 sentences; word \"keep\" ×6; word \"look\" ×5; word \"work\" ×5; word \"earth\" ×5; word \"people\" ×5; word \"chart\" ×3; word \"year\" ×3; word \"stay\" ×3; word \"money\" ×3; word \"rul\" ×3; word \"want\" ×3; joint \"and you\" ×3; \"You\" opens 48% of sentences"
   }
  },
  {

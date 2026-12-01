@@ -200,7 +200,7 @@ You find money through the people closest to you, in a tip from someone you love
 **HOW YOU ARE · the pair line** [TG_PATTERN cai_guan_xiang_sheng · domain_lines.Wealth]
 You also turn money into position, feeling richer when a gain comes with respect than when it comes alone.
 
-**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
 Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on.
 
 **SEAT** The Horizon inside the Day Gate · Home Chapter · from 35 · 2027 · coming [POSITION piancai_day_branch · domain_climb.Wealth.ahead]
@@ -240,7 +240,7 @@ You also turn money into position, feeling richer when a gain comes with respect
 **SEAT** The Steward inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION zhengcai_year_branch · domain_climb.Wealth.lived]
 As a child you kept your coins and small earnings tucked away, and nobody had to tell you to. By your teens you knew that money kept quietly was money that stayed.
 
-**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
 Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on.
 
 **SEAT** The Rival inside the Day Gate · Home Chapter · from 35 · 2028 · coming [POSITION jiecai_day_branch · domain_climb.Wealth.ahead]
@@ -351,7 +351,7 @@ What you make turns into money more easily for you than for most, and the work t
 **SEAT** The Horizon at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION piancai_year_stem · domain_climb.Wealth.lived]
 Growing up you saw money come into your first home through side doors and leave again on visitors and new plans. By your teens you had a quick eye for a chance, and saving was something you had to teach yourself.
 
-**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
 Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on.
 
 **NOTE**
@@ -459,7 +459,7 @@ You find your best chances away from home, in a new city or an unfamiliar market
 **SEAT** The Horizon inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION piancai_year_branch · domain_climb.Wealth.lived]
 When you were young, the things that excited you came from somewhere else, a visitor from far off or news of work in another town. You looked past your own streets for every chance, and a coin from a distance pleased you more than any from next door.
 
-**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
 Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on.
 
 **NOTE**
@@ -573,7 +573,7 @@ What you make turns into money more easily for you than for most, and the work t
 **SEAT** The Rival at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION jiecai_year_stem · domain_climb.Wealth.lived]
 Money in your family moved fast while you were growing up, won boldly and shared out among whoever was close. By your teens you matched your family's daring, spending what you had almost as soon as you had it.
 
-**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.month]
 Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on.
 
 **SEAT** The Horizon inside the Day Gate · Home Chapter · from 35 · 2032 · coming [POSITION piancai_day_branch · domain_climb.Wealth.ahead]
@@ -863,7 +863,7 @@ Growing up you saw money come into your first home through side doors and leave 
 **SEAT** The Steward and the Steward in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION zhengcai_month_stem · domain_climb.Wealth.lived_past]
 Through your Rising Chapter you counted on a salary, raised a step at a time and known well in advance. You built a habit of planning each year before it started and kept to the plan in lean months and good ones.
 
-**GAP ROW** Late Chapter · 48 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.hour]
+**GAP ROW** Late Chapter · 48 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.hour]
 In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in.
 
 **NOTE**
@@ -931,7 +931,7 @@ Growing up you saw money come into your first home through side doors and leave 
 **SEAT** The Horizon inside the Day Gate · Home Chapter · 35 to 47 · lived [POSITION piancai_day_branch · domain_climb.Wealth.lived_past]
 Between your mid-thirties and your late forties you earned the most from an opening someone close handed you, a job offer or a deal over dinner. You lost some of it the same way, on ventures you joined blind, yet the circle that brought you chances only widened.
 
-**GAP ROW** Late Chapter · 48 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.hour]
+**GAP ROW** Late Chapter · 48 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.hour]
 In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in.
 
 **NOTE**
@@ -1128,7 +1128,7 @@ From your late teens to your mid-thirties flush years and thin ones followed eac
 **SEAT** The Horizon inside the Day Gate · Home Chapter · 35 to 47 · lived [POSITION piancai_day_branch · domain_climb.Wealth.lived_past]
 Between your mid-thirties and your late forties you earned the most from an opening someone close handed you, a job offer or a deal over dinner. You lost some of it the same way, on ventures you joined blind, yet the circle that brought you chances only widened.
 
-**GAP ROW** Late Chapter · 48 to now · no Wealth seat. [TEMPLATED tpl_domains · domain_gaps.Wealth.hour]
+**GAP ROW** Late Chapter · 48 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Wealth.hour]
 In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in.
 
 **NOTE**

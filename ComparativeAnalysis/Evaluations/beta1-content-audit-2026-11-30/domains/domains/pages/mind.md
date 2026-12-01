@@ -11,7 +11,7 @@ Your mind has its own character still to come, and for now each decade sets what
 **HOW YOU ARE · the pair line** [TG_PATTERN shang_guan_pei_yin · domain_lines.Mind]
 You also learn best when you can show what you learn, turning every course you finish into something you can say out loud.
 
-**GAP ROW** Home Chapter · 35 to now · no Mind seat. [TEMPLATED tpl_domains · domain_gaps.Mind.day]
+**GAP ROW** Home Chapter · 35 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Mind.day]
 From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you.
 
 **SEAT** The Sage at the Hour Gate · Late Chapter · from 48 · 2039 · in plain view · coming [POSITION zhengyin_hour_stem · domain_climb.Mind.ahead]
@@ -88,7 +88,7 @@ Whatever you were given to read when you were small, you read past it into subje
 **SEAT** The Alchemist and the Virtuoso in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION pianyin_month_stem · domain_climb.Mind.lived_past]
 Through your Rising Chapter your thinking set you apart at work, quick to reach an odd answer and slow to explain it. You handed project after project to a finisher once the puzzle was solved, because the finishing bored you.
 
-**GAP ROW** Home Chapter · 35 to now · no Mind seat. [TEMPLATED tpl_domains · domain_gaps.Mind.day]
+**GAP ROW** Home Chapter · 35 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Mind.day]
 From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you.
 
 **SEAT** The Alchemist and the Virtuoso in your Hour Gate · Late Chapter · from 48 · 2039 · in plain view · coming [POSITION pianyin_hour_stem · domain_climb.Mind.ahead]
@@ -159,7 +159,7 @@ Underneath, you turn pressure into understanding, and the hardest years of your 
 **SEAT** The Alchemist at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION pianyin_year_stem · domain_climb.Mind.lived]
 As a child you reached the right answer by routes nobody had shown you, working things out alone with a book or a puzzle. By your teens you were known as the clever one or the odd one, and both were true.
 
-**GAP ROW** Rising Chapter · 16 to now · no Mind seat. [TEMPLATED tpl_domains · domain_gaps.Mind.month]
+**GAP ROW** Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Mind.month]
 Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions.
 
 **SEAT** The Virtuoso inside the Day Gate · Home Chapter · from 35 · 2027 · coming [POSITION shangguan_day_branch · domain_climb.Mind.ahead]
@@ -270,7 +270,7 @@ You approach a new subject expecting to be taught well, and you go looking for t
 **SEAT** The Sage at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengyin_year_stem · domain_climb.Mind.lived]
 As a child you had books at home and adults who answered your questions, and school came easily. By your teens you drew the special interest of teachers and older relatives, and their attention made you work harder.
 
-**GAP ROW** Rising Chapter · 16 to now · no Mind seat. [TEMPLATED tpl_domains · domain_gaps.Mind.month]
+**GAP ROW** Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Mind.month]
 Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions.
 
 **NOTE**
@@ -338,7 +338,7 @@ Underneath, you turn pressure into understanding, and the hardest years of your 
 **SEAT** The Alchemist at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION pianyin_year_stem · domain_climb.Mind.lived]
 As a child you reached the right answer by routes nobody had shown you, working things out alone with a book or a puzzle. By your teens you were known as the clever one or the odd one, and both were true.
 
-**GAP ROW** Rising Chapter · 16 to now · no Mind seat. [TEMPLATED tpl_domains · domain_gaps.Mind.month]
+**GAP ROW** Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Mind.month]
 Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions.
 
 **SEAT** The Alchemist inside the Day Gate · Home Chapter · from 35 · 2029 · coming [POSITION pianyin_day_branch · domain_climb.Mind.ahead]
@@ -526,7 +526,7 @@ You come at problems from an unexpected direction, and the strange angle is the 
 **SEAT** The Alchemist at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION pianyin_year_stem · domain_climb.Mind.lived]
 As a child you reached the right answer by routes nobody had shown you, working things out alone with a book or a puzzle. By your teens you were known as the clever one or the odd one, and both were true.
 
-**GAP ROW** Rising Chapter · 16 to now · no Mind seat. [TEMPLATED tpl_domains · domain_gaps.Mind.month]
+**GAP ROW** Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Mind.month]
 Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions.
 
 **NOTE**
@@ -794,7 +794,7 @@ You learn by steady absorption, and what you study becomes part of how you think
 **SEAT** The Sage at the Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION zhengyin_month_stem · domain_climb.Mind.lived_past]
 From sixteen to your mid-thirties you took in courses, books and advice from people who knew more, and kept nearly all of it. You learned fastest from the ones who trusted you early, and what they taught became the base you built on.
 
-**GAP ROW** Late Chapter · 48 to now · no Mind seat. [TEMPLATED tpl_domains · domain_gaps.Mind.hour]
+**GAP ROW** Late Chapter · 48 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Mind.hour]
 In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention.
 
 **NOTE**

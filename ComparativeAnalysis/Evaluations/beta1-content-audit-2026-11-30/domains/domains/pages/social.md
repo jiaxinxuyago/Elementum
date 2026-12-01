@@ -63,7 +63,7 @@ The friends you made as a child were your equals, children who kept pace with yo
 **SEAT** The Artisan and the Magistrate in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION shishen_month_stem · domain_climb.Social.lived_past]
 Through your Rising Chapter your closest friends at work came out of shared breaks and long evenings, the colleagues you ate with. You kept many of them after the job ended and saw them over a meal more than anywhere else.
 
-**GAP ROW** Home Chapter · 35 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.day]
+**GAP ROW** Home Chapter · 35 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.day]
 From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings.
 
 **NOTE**
@@ -389,7 +389,7 @@ Your friends are few, level and loyal.
 **HOW YOU ARE** [POSITION bijian_day_branch · domain_climb.Social.recognition]
 Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.
 
-**GAP ROW** Rising Chapter · 16 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.month]
+**GAP ROW** Rising Chapter · 16 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.month]
 Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free.
 
 **SEAT** The Twin inside the Day Gate · Home Chapter · from 35 · 2028 · coming [POSITION bijian_day_branch · domain_climb.Social.ahead]
@@ -601,7 +601,7 @@ People warm to you on first meeting, and they remember how you made them feel lo
 **SEAT** The Artisan at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION shishen_year_stem · domain_climb.Social.lived]
 Other children wanted to sit next to you, and the adults at family meals made a fuss of you. By your teens you had more invitations than you could accept, and the pleasure of company was what took you to them.
 
-**GAP ROW** Rising Chapter · 16 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.month]
+**GAP ROW** Rising Chapter · 16 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.month]
 Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free.
 
 **NOTE**
@@ -770,7 +770,7 @@ You walk into a group and people sort themselves around you, some squaring up an
 **SEAT** The General at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION qisha_year_stem · domain_climb.Social.lived]
 As a child you were the one other children looked to in a fight or a dare, and you did not give way easily. By your teens you ran with a crowd as tough as you, kept everyone else at a distance and picked up diplomacy slowly.
 
-**GAP ROW** Rising Chapter · 16 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.month]
+**GAP ROW** Rising Chapter · 16 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.month]
 Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free.
 
 **NOTE**
@@ -902,7 +902,7 @@ In your Rising Chapter your closest friends were the people you worked hardest b
 **SEAT** The Twin inside the Day Gate · Home Chapter · 35 to 47 · lived [POSITION bijian_day_branch · domain_climb.Social.lived_past]
 In your late thirties and forties you kept each friendship between equals, with nothing owed in either direction. You left those years with a handful of friends who stood on their own.
 
-**GAP ROW** Late Chapter · 48 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.hour]
+**GAP ROW** Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.hour]
 In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.
 
 **BY DECADE (Advisor)** A Twin decade · 1993 to 2002 [GOD bijian · decade_lines.Social.helping.lived]
@@ -954,7 +954,7 @@ Other children took a while to warm to you, because you stood at the edge of eac
 **SEAT** The Magistrate at the Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION zhengguan_month_stem · domain_climb.Social.lived_past]
 Between sixteen and your mid-thirties you were the dependable one in every group, the friend who organised and the colleague who covered. You gave that role weekends and holidays you had planned for yourself, and in return it earned you standing in every circle you belonged to.
 
-**GAP ROW** Late Chapter · 48 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.hour]
+**GAP ROW** Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.hour]
 In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.
 
 **BY DECADE (Advisor)** A Horizon decade · 1984 to 1993 [GOD piancai · decade_lines.Social.heavy.lived]
@@ -1003,7 +1003,7 @@ Neighbours and the adults at school trusted you as a child, partly because of th
 **SEAT** The Rival and the Magistrate in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION jiecai_month_stem · domain_climb.Social.lived_past]
 Across your Rising Chapter you made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You built a habit of sharing the prize with whoever came second, and those rivals were the friends who stayed.
 
-**GAP ROW** Late Chapter · 48 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.hour]
+**GAP ROW** Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.hour]
 In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.
 
 **NOTE**
@@ -1055,7 +1055,7 @@ Through your Rising Chapter your closest friends were people at your own stage, 
 **SEAT** The Horizon inside the Day Gate · Home Chapter · 35 to 47 · lived [POSITION piancai_day_branch · domain_climb.Social.lived_past]
 In your late thirties and forties you made most of your new friends through an invitation into someone else's circle, on a holiday or after a move to a new place. You kept some of those circles longer than you kept the people who brought you in.
 
-**GAP ROW** Late Chapter · 48 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.hour]
+**GAP ROW** Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.hour]
 In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.
 
 **NOTE**
@@ -1135,7 +1135,7 @@ Other children wanted to sit next to you, and the adults at family meals made a 
 **SEAT** The Sage at the Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION zhengyin_month_stem · domain_climb.Social.lived_past]
 Through your Rising Chapter your closest friendships grew out of being taken in, an older colleague who taught you or a friend's family who treated you as their own. You went to those people first for advice and learned from them how to listen.
 
-**GAP ROW** Late Chapter · 48 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.hour]
+**GAP ROW** Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.hour]
 In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.
 
 **BY DECADE (Advisor)** A Magistrate decade · 1973 to 1982 [GOD zhengguan · decade_lines.Social.heavy.lived]
@@ -1270,7 +1270,7 @@ You get noticed in any group, for a quick remark or an opinion nobody else would
 **SEAT** The Virtuoso at the Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION shangguan_year_stem · domain_climb.Social.lived]
 When you were a child, your remarks were the ones other people repeated, at home and at school. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you.
 
-**GAP ROW** Late Chapter · 48 to now · no Social seat. [TEMPLATED tpl_domains · domain_gaps.Social.hour]
+**GAP ROW** Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Social.hour]
 In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle.
 
 **BY DECADE (Advisor)** A Magistrate decade · 1979 to 1988 [GOD zhengguan · decade_lines.Social.helping.lived]

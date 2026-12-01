@@ -66,7 +66,7 @@ You also find your mentors inside the structures you join, where your name gathe
 **SEAT** The Artisan and the Magistrate in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION shishen_month_stem · domain_climb.Career.lived_past]
 From sixteen to your mid-thirties a parent or a first boss mistook your ease for a lack of drive. You answered each doubt with something finished, and a craft of your own grew out of the jobs you enjoyed.
 
-**GAP ROW** Home Chapter · 35 to now · no Career seat. [TEMPLATED tpl_domains · domain_gaps.Career.day]
+**GAP ROW** Home Chapter · 35 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Career.day]
 From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match.
 
 **SEAT** The Artisan at the Hour Gate · Late Chapter · from 48 · 2039 · in plain view · coming [POSITION shishen_hour_stem · domain_climb.Career.ahead]
@@ -115,7 +115,7 @@ You are drawn to work where timing matters, buying and selling or finding things
 **SEAT** The Twin and the Horizon in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION bijian_month_stem · domain_climb.Career.lived_past]
 From sixteen to your mid-thirties you were handed the tasks nobody else would see through on their own, and you built a record of carrying them over the line. You moved to a new team each time someone else took the credit for what you did.
 
-**GAP ROW** Home Chapter · 35 to now · no Career seat. [TEMPLATED tpl_domains · domain_gaps.Career.day]
+**GAP ROW** Home Chapter · 35 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Career.day]
 From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match.
 
 **NOTE**
@@ -173,7 +173,7 @@ You are best in jobs where improving things is the work itself, editing or desig
 **SEAT** The Alchemist and the Virtuoso in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION pianyin_month_stem · domain_climb.Career.lived_past]
 Between sixteen and your mid-thirties, work with an odd corner to it drew you, a niche most people around you ignored. You watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed.
 
-**GAP ROW** Home Chapter · 35 to now · no Career seat. [TEMPLATED tpl_domains · domain_gaps.Career.day]
+**GAP ROW** Home Chapter · 35 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Career.day]
 From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match.
 
 **SEAT** The Alchemist at the Hour Gate · Late Chapter · from 48 · 2039 · in plain view · coming [POSITION pianyin_hour_stem · domain_climb.Career.ahead]
@@ -1030,7 +1030,7 @@ Underneath, you rise at work through the hard stretches and each one adds to you
 **SEAT** The Magistrate and the General in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION zhengguan_month_stem · domain_climb.Career.lived_past]
 Through your Rising Chapter your record spoke for you, each role carried out to the letter and each title kept clean. You were promoted on schedule and rarely had to ask for it.
 
-**GAP ROW** Late Chapter · 48 to now · no Career seat. [TEMPLATED tpl_domains · domain_gaps.Career.hour]
+**GAP ROW** Late Chapter · 48 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Career.hour]
 In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you.
 
 **NOTE**
@@ -1085,7 +1085,7 @@ You are at home inside an organisation with fixed rules and a visible ladder, an
 **SEAT** The Rival and the Magistrate in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION jiecai_month_stem · domain_climb.Career.lived_past]
 From sixteen to your mid-thirties your hardest rivals at work were also your partners on joint bids and shared clients. After deals that soured over a loose split, you learned to settle who got what before a job began.
 
-**GAP ROW** Late Chapter · 48 to now · no Career seat. [TEMPLATED tpl_domains · domain_gaps.Career.hour]
+**GAP ROW** Late Chapter · 48 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Career.hour]
 In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you.
 
 **BY DECADE (Advisor)** A General decade · 1986 to 1995 [GOD qisha · decade_lines.Career.heavy.lived]
@@ -1296,7 +1296,7 @@ You are drawn to work where timing matters, buying and selling or finding things
 **SEAT** The Sage and the Horizon in your Month Gate · Rising Chapter · 16 to 34 · in plain view · lived [POSITION zhengyin_month_stem · domain_climb.Career.lived_past]
 From sixteen to your mid-thirties older people at work backed you, vouched for you or quietly put your name forward. You collected qualifications and references that carried weight wherever you applied and needed to push less than most.
 
-**GAP ROW** Late Chapter · 48 to now · no Career seat. [TEMPLATED tpl_domains · domain_gaps.Career.hour]
+**GAP ROW** Late Chapter · 48 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Career.hour]
 In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you.
 
 **BY DECADE (Advisor)** A Magistrate decade · 1973 to 1982 [GOD zhengguan · decade_lines.Career.heavy.lived]

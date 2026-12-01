@@ -89,7 +89,7 @@ async function domainsSurface() {
   const sectionsOf = ({ p, v }) => {
     const sec = [{ head: 'TITLE', sub: v.intro, key: p.headlineSrc, text: v.headline || '(none)' }, { head: 'HOW YOU ARE', sub: '', key: p.howSrc, text: v.how || '(none)' }];
     if (v.pattern) sec.push({ head: 'HOW YOU ARE · the pair line', sub: '', key: v.pattern.src, text: v.pattern.text });
-    for (const b of v.blocks) sec.push(b.kind === 'gap' ? { head: 'GAP ROW', sub: b.label, key: b.src, text: b.text } : { head: 'SEAT', sub: `${b.name} · ${b.meta}`, key: b.src, text: b.text || '(none)' });
+    for (const b of v.blocks) sec.push(b.kind === 'gap' ? { head: 'GAP ROW', sub: b.label + (b.decInGate ? ' (Seeker view only: the Advisor view shows the decade line in its place, AU-10)' : ''), key: b.src, text: b.text } : { head: 'SEAT', sub: `${b.name} · ${b.meta}`, key: b.src, text: b.text || '(none)' });
     for (const t of v.notes || []) sec.push({ head: 'NOTE', sub: '', key: '', text: t, nonProse: true });
     for (const x of v.byDecade) sec.push({ head: 'BY DECADE (Advisor)', sub: x.label, key: x.src, text: x.text });
     for (const x of v.byYear) sec.push({ head: 'BY YEAR (Advisor)', sub: x.label, key: x.key, text: x.draft ? '(placeholder)' : x.text });
@@ -137,7 +137,7 @@ async function blueprintSurface() {
     const add = (head, sub, u) => u && sec.push({ head, sub, key: u.key, text: u.draft ? '(placeholder)' : u.text });
     add('1 · STRUCTURE', B.title, s.reading); add('1 · WHY', '', s.rule); add('1 · STATE', s.statusLabel, s.status); if (s.rescue) add('1 · WHAT PROTECTS IT', s.rescue.label, s.rescue);
     add('2 · STRONGEST', '', r.strongest); for (const x of r.missing) add('2 · MISSING', x.label, x);
-    if (r.season) add('2 · SEASON', r.seasonCell?.name || '', r.season); for (const x of r.needs) add('2 · SEASON NEED', x.label, x);
+    if (r.season) add('2 · SEASON', r.seasonCell?.name || '', r.season); if (r.bridge) add('2 · SEASON AND STRUCTURE (the bridge line, AU-14)', '', r.bridge); for (const x of r.needs) add('2 · SEASON NEED', x.label, x);
     for (const x of sn.plain) add('3 · IN PLAIN VIEW', x.label, x); for (const x of sn.inside) add('3 · INSIDE', x.label, x); add('3 · CLOSE', '', sn.close);
     for (const x of pairs.pairs) add('4 · PAIRING', x.label, x); for (const x of pairs.bonds) add('4 · BOND', x.label, x); if (pairs.noneHard) add('4 · NO HARD BOND', '', pairs.noneHard);
     return sec;
@@ -221,7 +221,7 @@ async function almanacSurface() {
   const sectionsOf = (m, kind) => {
     const e = m.energy; const sec = [];
     sec.push({ head: 'HEADLINE', sub: `${e.el} · ${e.fn} · ${e.sign > 0 ? 'grow' : e.sign < 0 ? 'release' : 'even'} · lift ${m.lift.word} · loudness ${m.loud}`, key: m.head.keys.join(' + '), text: m.head.text });
-    sec.push({ head: kind === 'year' ? 'THE YEAR CARRIES' : kind === 'month' ? 'THE MONTH CARRIES' : 'TODAY CARRIES', sub: `${e.el} over ${e.gel} · state ${e.state}`, key: m.line.key, text: m.line.text });
+    sec.push({ head: kind === 'year' ? 'THE YEAR CARRIES' : kind === 'month' ? 'THE MONTH CARRIES' : 'TODAY CARRIES', sub: `pillar ${m.stem}${m.branch} · ${e.el} over ${e.gel} · state ${e.state}`, key: m.line.key, text: m.line.text });
     sec.push({ head: 'UNDERNEATH', sub: e.ground, key: m.ground.key, text: m.ground.text });
     // Beta 1 audit 2026-11-30: the action line (ALM-AR1 A), the void note and the other screen-written lines, as AlmanacViews.jsx shows them
     if (m.rule?.text) sec.push({ head: 'USE IT', sub: 'the only line that may give advice', key: m.rule.key, text: m.rule.text });

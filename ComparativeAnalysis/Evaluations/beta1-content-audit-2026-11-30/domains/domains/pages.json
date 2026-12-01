@@ -700,7 +700,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Home Chapter · 35 to now · no Mind seat.",
+    "sub": "Home Chapter · 35 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Mind.day",
     "text": "From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you."
    },
@@ -990,7 +990,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Home Chapter · 35 to now · no Career seat.",
+    "sub": "Home Chapter · 35 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Career.day",
     "text": "From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match."
    },
@@ -1130,7 +1130,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Home Chapter · 35 to now · no Social seat.",
+    "sub": "Home Chapter · 35 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.day",
     "text": "From your mid-thirties you see your friends by plan more than by chance, because home life fills most of your evenings."
    },
@@ -1870,7 +1870,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Home Chapter · 35 to now · no Career seat.",
+    "sub": "Home Chapter · 35 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Career.day",
     "text": "From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match."
    },
@@ -2022,7 +2022,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Home Chapter · 35 to now · no Growth seat.",
+    "sub": "Home Chapter · 35 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Growth.day",
     "text": "From your mid-thirties you grow through the life you already have, the work and the home, while each decade sets the pace of change."
    },
@@ -2234,7 +2234,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Home Chapter · 35 to now · no Mind seat.",
+    "sub": "Home Chapter · 35 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Mind.day",
     "text": "From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you."
    },
@@ -2350,7 +2350,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Home Chapter · 35 to now · no Career seat.",
+    "sub": "Home Chapter · 35 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Career.day",
     "text": "From your mid-thirties you fit work around your home and the life you have chosen, setting your ambitions to match."
    },
@@ -3200,7 +3200,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -3308,7 +3308,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Health seat.",
+    "sub": "Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
     "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
    },
@@ -3734,7 +3734,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -4170,7 +4170,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Mind seat.",
+    "sub": "Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Mind.month",
     "text": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions."
    },
@@ -4431,7 +4431,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Growth seat.",
+    "sub": "Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Growth.month",
     "text": "Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you."
    },
@@ -4529,7 +4529,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -4855,7 +4855,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Health seat.",
+    "sub": "Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
     "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
    },
@@ -5306,7 +5306,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Wealth seat.",
+    "sub": "Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
     "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
    },
@@ -5518,7 +5518,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -5883,7 +5883,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -6171,7 +6171,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Mind seat.",
+    "sub": "Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Mind.month",
     "text": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions."
    },
@@ -6253,7 +6253,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -6612,7 +6612,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Wealth seat.",
+    "sub": "Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
     "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
    },
@@ -6987,7 +6987,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -7305,7 +7305,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Health seat.",
+    "sub": "Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
     "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
    },
@@ -7387,7 +7387,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Social seat.",
+    "sub": "Rising Chapter · 16 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.month",
     "text": "Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free."
    },
@@ -7609,7 +7609,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -7905,7 +7905,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Health seat.",
+    "sub": "Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
     "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
    },
@@ -8117,7 +8117,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Growth seat.",
+    "sub": "Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Growth.month",
     "text": "Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you."
    },
@@ -8458,7 +8458,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Wealth seat.",
+    "sub": "Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
     "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
    },
@@ -8557,7 +8557,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -9198,7 +9198,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Health seat.",
+    "sub": "Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
     "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
    },
@@ -9300,7 +9300,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -9565,7 +9565,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Mind seat.",
+    "sub": "Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Mind.month",
     "text": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions."
    },
@@ -9975,7 +9975,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Growth seat.",
+    "sub": "Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Growth.month",
     "text": "Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you."
    },
@@ -10186,7 +10186,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -10670,7 +10670,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -10869,7 +10869,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Social seat.",
+    "sub": "Rising Chapter · 16 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.month",
     "text": "Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free."
    },
@@ -11049,7 +11049,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -11280,7 +11280,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Wealth seat.",
+    "sub": "Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
     "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
    },
@@ -11530,7 +11530,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Health seat.",
+    "sub": "Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
     "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
    },
@@ -11760,7 +11760,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -11909,7 +11909,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Growth seat.",
+    "sub": "Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Growth.month",
     "text": "Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you."
    },
@@ -12464,7 +12464,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Wealth seat.",
+    "sub": "Rising Chapter · 16 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.month",
     "text": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on."
    },
@@ -12723,7 +12723,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -12942,7 +12942,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -13506,7 +13506,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -13934,7 +13934,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -14210,7 +14210,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Social seat.",
+    "sub": "Rising Chapter · 16 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.month",
     "text": "Since sixteen you have fitted friends in around a full week of study, work and family, seeing most of them on the evenings that week leaves free."
    },
@@ -14313,7 +14313,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -14654,7 +14654,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Health seat.",
+    "sub": "Rising Chapter · 16 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.month",
     "text": "From sixteen you run your body on the reserve your childhood gave you, because work and study come first."
    },
@@ -14752,7 +14752,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -15079,7 +15079,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -15325,7 +15325,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -15481,7 +15481,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Mind seat.",
+    "sub": "Rising Chapter · 16 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Mind.month",
     "text": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions."
    },
@@ -15575,7 +15575,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -15951,7 +15951,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Rising Chapter · 16 to now · no Family seat.",
+    "sub": "Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Family.month",
     "text": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings."
    },
@@ -16364,7 +16364,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Social seat.",
+    "sub": "Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
     "text": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
    },
@@ -16996,7 +16996,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Career seat.",
+    "sub": "Late Chapter · 48 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Career.hour",
     "text": "In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you."
    },
@@ -17257,7 +17257,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Social seat.",
+    "sub": "Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
     "text": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
    },
@@ -17663,7 +17663,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Health seat.",
+    "sub": "Late Chapter · 48 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.hour",
     "text": "In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape."
    },
@@ -17974,7 +17974,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Social seat.",
+    "sub": "Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
     "text": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
    },
@@ -18218,7 +18218,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Career seat.",
+    "sub": "Late Chapter · 48 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Career.hour",
     "text": "In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you."
    },
@@ -18439,7 +18439,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Health seat.",
+    "sub": "Late Chapter · 48 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.hour",
     "text": "In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape."
    },
@@ -19395,7 +19395,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Wealth seat.",
+    "sub": "Late Chapter · 48 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.hour",
     "text": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
    },
@@ -20466,7 +20466,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Wealth seat.",
+    "sub": "Late Chapter · 48 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.hour",
     "text": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
    },
@@ -20652,7 +20652,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Social seat.",
+    "sub": "Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
     "text": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
    },
@@ -21637,7 +21637,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Health seat.",
+    "sub": "Late Chapter · 48 to now · no Health seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Health.hour",
     "text": "In your Late Chapter, you take your energy from the decade you are in, and the people after you give your days their shape."
    },
@@ -21735,7 +21735,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Career seat.",
+    "sub": "Late Chapter · 48 to now · no Career seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Career.hour",
     "text": "In your Late Chapter, you put your work into the people after you and the hours that are yours, and each decade sets what it asks of you."
    },
@@ -21868,7 +21868,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Social seat.",
+    "sub": "Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
     "text": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
    },
@@ -22038,7 +22038,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Mind seat.",
+    "sub": "Late Chapter · 48 to now · no Mind seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Mind.hour",
     "text": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention."
    },
@@ -24882,7 +24882,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Social seat.",
+    "sub": "Late Chapter · 48 to now · no Social seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Social.hour",
     "text": "In your Late Chapter, you keep company with the people after you and the friends who have lasted, with each new decade adding faces to the circle."
    },
@@ -25264,7 +25264,7 @@
    },
    {
     "head": "GAP ROW",
-    "sub": "Late Chapter · 48 to now · no Wealth seat.",
+    "sub": "Late Chapter · 48 to now · no Wealth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10)",
     "key": "TEMPLATED tpl_domains · domain_gaps.Wealth.hour",
     "text": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
    },

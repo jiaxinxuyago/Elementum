@@ -100,7 +100,7 @@ You improve anything you are handed by questioning it first, a method or a belie
 **SEAT** The Virtuoso inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION shangguan_year_branch · domain_climb.Growth.lived]
 You had outgrown some of what your family believed by your teens, and you got there by arguing with it. In school you did best in the subjects that let you question the answer, coasting through the ones that did not.
 
-**GAP ROW** Home Chapter · 35 to now · no Growth seat. [TEMPLATED tpl_domains · domain_gaps.Growth.day]
+**GAP ROW** Home Chapter · 35 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Growth.day]
 From your mid-thirties you grow through the life you already have, the work and the home, while each decade sets the pace of change.
 
 **SEAT** The Twin at the Hour Gate · Late Chapter · from 48 · 2039 · in plain view · coming [POSITION bijian_hour_stem · domain_climb.Growth.ahead]
@@ -199,7 +199,7 @@ Underneath, you answer the years that weigh on you with study and the people who
 **SEAT** The General inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION qisha_year_branch · domain_climb.Growth.lived]
 Each tough season of your childhood left you more capable than the last, at school or at home or in a sport. By your teens you trusted a challenge more than a smooth ride, and went looking for one.
 
-**GAP ROW** Rising Chapter · 16 to now · no Growth seat. [TEMPLATED tpl_domains · domain_gaps.Growth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Growth.month]
 Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you.
 
 **NOTE**
@@ -369,7 +369,7 @@ Your growth keeps time with the decades for now.
 **HOW YOU ARE** [TEMPLATED tpl_domains · domain_waiting.Growth]
 Your growth meets its own character later, and for now each decade sets the pace. You grow in step with the years you are in, changing when they ask it of you.
 
-**GAP ROW** Rising Chapter · 16 to now · no Growth seat. [TEMPLATED tpl_domains · domain_gaps.Growth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Growth.month]
 Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you.
 
 **SEAT** The General at the Hour Gate · Late Chapter · from 48 · 2041 · in plain view · coming [POSITION qisha_hour_stem · domain_climb.Growth.ahead]
@@ -449,7 +449,7 @@ You take your biggest steps from a secure position, with people behind you and a
 **SEAT** The Sage inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION zhengyin_year_branch · domain_climb.Growth.lived]
 As a child you tried new things when someone you trusted stood close by, and you hung back when nobody did. By your teens you were slower than your friends to venture out, because the house felt like the safest place you knew.
 
-**GAP ROW** Rising Chapter · 16 to now · no Growth seat. [TEMPLATED tpl_domains · domain_gaps.Growth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Growth.month]
 Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you.
 
 **SEAT** The Alchemist at the Hour Gate · Late Chapter · from 48 · 2042 · in plain view · coming [POSITION pianyin_hour_stem · domain_climb.Growth.ahead]
@@ -495,7 +495,7 @@ Underneath, you answer the years that weigh on you with study and the people who
 **SEAT** The Twin inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION bijian_year_branch · domain_climb.Growth.lived]
 From your first years you taught yourself what the adults around you had not shown you, and you kept quiet about how hard it was. You came into your teens with a stubborn way of learning, on your own terms and at your own pace.
 
-**GAP ROW** Rising Chapter · 16 to now · no Growth seat. [TEMPLATED tpl_domains · domain_gaps.Growth.month]
+**GAP ROW** Rising Chapter · 16 to now · no Growth seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Growth.month]
 Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you.
 
 **SEAT** The Virtuoso at the Hour Gate · Late Chapter · from 48 · 2044 · in plain view · coming [POSITION shangguan_hour_stem · domain_climb.Growth.ahead]

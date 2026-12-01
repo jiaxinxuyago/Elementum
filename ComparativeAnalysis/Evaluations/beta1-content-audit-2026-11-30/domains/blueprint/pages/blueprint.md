@@ -346,6 +346,9 @@ A free afternoon needs a reason before you let yourself have it. You plan your p
 **2 · SEASON** 九月癸 [SEASON gui.xu · reading]
 Late autumn presses hard on you, with heavy Earth in command and little to keep you flowing. Fine Metal comes first to reopen your source, then Wood to hold that Earth back, with more rain beside you to feed the Wood. You find your feet again once the pressure is shared out.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 辛, the Alchemist · hidden deep [GOD pianyin · season_need.hidden]
 Underneath it all, you keep a thin thread of private study, a trickle that feeds you through the season.
 
@@ -394,7 +397,7 @@ In your Late Chapter, you guide the people after you by rules you write yourself
 **4 · BOND** Day punishes Month · 丑戌刑 [TEMPLATED tpl_depth · bond.punish.month_day.coming]
 In your Home Chapter, you hold the people closest to you to the demands you make at work, until you draw a line where the job stops.
 
-_Compound check: 528 words, 29 sentences; word "keep" ×6; word "people" ×6; word "hold" ×5; word "look" ×4; word "want" ×4; word "best" ×3; word "inside" ×3; word "clear" ×3; word "behind" ×3; word "earth" ×3; word "someone" ×3; word "season" ×3; word "talent" ×3; word "rul" ×3; joint "and you" ×2; close "you keep …" ×2; close "in your …" ×2; "You" opens 48% of sentences_
+_Compound check: 567 words, 31 sentences; word "keep" ×6; word "people" ×6; word "hold" ×5; word "earth" ×4; word "season" ×4; word "look" ×4; word "want" ×4; word "chart" ×3; word "best" ×3; word "inside" ×3; word "clear" ×3; word "behind" ×3; word "someone" ×3; word "talent" ×3; word "rul" ×3; joint "and you" ×2; close "you keep …" ×2; close "in your …" ×2; "You" opens 48% of sentences_
 
 ## B007 · Blueprint · A Virtuoso structure · 伤官格 · 庚 Underfueled · born 1963-12-23 11:00
 
@@ -424,6 +427,9 @@ Odd subjects and second thoughts rarely pull at you. You take knowledge as it is
 
 **2 · SEASON** 十一月庚 [SEASON geng.zi · reading]
 The frost sets deep into you in midwinter, the coldest stretch of your year. The season still turns first to Fire as a small flame fed by Wood, and then to the sun to light and warm you. Your edge holds through the dark months once that fire is lit.
+
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
 
 **2 · SEASON NEED** first need · 丁, the Magistrate · inside a branch, not on show [GOD zhengguan · season_need.rooted]
 Without making a show of it, you keep your commitments and your role in order, the frame that steadies your season.
@@ -464,7 +470,7 @@ In your Late Chapter, you have let go of the career your rising years built and 
 **4 · BOND** Hour clashes with Day · 子午冲 [TEMPLATED tpl_depth · bond.clash.day_hour.lived]
 In your Late Chapter, you have felt the people after you pull against the home you share with a partner, and kept both by moving house or reworking your days.
 
-_Compound check: 557 words, 32 sentences; word "hold" ×5; word "want" ×5; word "work" ×4; word "keep" ×4; word "people" ×4; word "chart" ×3; word "turn" ×3; word "talent" ×3; word "mak" ×3; word "rul" ×3; word "against" ×3; word "alone" ×3; word "friend" ×3; word "season" ×3; joint "and you" ×3; opener "you keep" ×3; close "you keep …" ×2; close "you take …" ×2; close "in your …" ×2; "You" opens 41% of sentences_
+_Compound check: 596 words, 34 sentences; word "hold" ×5; word "want" ×5; word "chart" ×4; word "work" ×4; word "keep" ×4; word "season" ×4; word "people" ×4; word "turn" ×3; word "talent" ×3; word "mak" ×3; word "rul" ×3; word "against" ×3; word "alone" ×3; word "friend" ×3; word "take" ×3; word "year" ×3; joint "and you" ×3; opener "you keep" ×3; close "you keep …" ×2; close "you take …" ×2; close "in your …" ×2; "You" opens 41% of sentences_
 
 ## B008 · Blueprint · An Artisan structure · 食神格 · 丁 Underfueled · born 1961-1-24 20:00
 
@@ -491,6 +497,9 @@ You learned early to reassure yourself and to praise your own effort. You trust 
 
 **2 · SEASON** 十二月丁 [SEASON ding.chou · reading]
 You start life at the end of winter, a candle burning low under frozen ground in the last of the cold. You prize Wood most for fuel and Metal next to split it, and you use Earth and Water sparingly. You find your warmth again in the closing weeks of winter, once your wood is cut and dry.
+
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
 
 **2 · SEASON NEED** second need · 庚, the Steward · on show [GOD zhengcai · season_need.shown]
 You earn steadily and keep good order in plain view, and that careful habit gives the season something solid to hold.
@@ -522,7 +531,7 @@ Your first family stays tied to your working life, with a trade or a contact or 
 **4 · BOND** Hour punishes Month · 丑戌刑 [TEMPLATED tpl_depth · bond.punish.month_hour.lived]
 In your Late Chapter, you have passed the pressure you put on yourself at work to the people you trained, easing it once you saw them repeat your hardest years.
 
-_Compound check: 451 words, 27 sentences; word "work" ×7; word "people" ×5; word "make" ×4; word "want" ×4; word "mak" ×3; word "hold" ×3; word "life" ×3; word "keep" ×3; joint "more than" ×2; joint "and you" ×5; close "you take …" ×2; close "you want …" ×2; "You" opens 70% of sentences_
+_Compound check: 490 words, 29 sentences; word "work" ×7; word "people" ×5; word "make" ×4; word "want" ×4; word "chart" ×3; word "mak" ×3; word "hold" ×3; word "life" ×3; word "earth" ×3; word "take" ×3; word "keep" ×3; joint "more than" ×2; joint "and you" ×5; close "you take …" ×2; close "you want …" ×2; "You" opens 69% of sentences_
 
 ## B009 · Blueprint · A Self-made structure · 建禄格 · 戊 Overfueled · born 1967-5-24 13:00
 
@@ -751,6 +760,9 @@ You look to others to learn what the rules are. You take your routine from a bos
 **2 · SEASON** 九月辛 [SEASON xin.xu · reading]
 Late autumn piles Earth around you and swells you with more strength than you can use. Water comes first as a clean current to carry off that excess, and Wood after it to loosen the Earth, while Fire and more Earth only add to the weight. You turn clear and light again once that work is done.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Fire, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **3 · IN PLAIN VIEW** the General [GOD qisha · seen.plain]
 You read as tough and hard to rattle, the person people send in when the stakes are high.
 
@@ -772,7 +784,7 @@ Your family's expectations follow you into every job, driving you harder than an
 **4 · BOND** Day punishes Month · 戌未刑 [TEMPLATED tpl_depth · bond.punish.month_day.lived]
 In your Home Chapter, you have brought your work standards home and held a partner to what you asked of colleagues until you drew a line where the job stopped.
 
-_Compound check: 443 words, 26 sentences; word "earth" ×4; word "look" ×4; word "people" ×4; word "back" ×3; word "best" ×3; word "work" ×3; joint "and you" ×3; joint "until" ×2; "You" opens 46% of sentences_
+_Compound check: 482 words, 28 sentences; word "earth" ×4; word "look" ×4; word "people" ×4; word "chart" ×3; word "back" ×3; word "fire" ×3; word "take" ×3; word "off" ×3; word "best" ×3; word "work" ×3; word "ask" ×3; joint "and you" ×3; joint "until" ×2; "You" opens 46% of sentences_
 
 ## B013 · Blueprint · A Horizon structure · 偏财格 · 辛 Underfueled · born 1974-3-11 3:00
 
@@ -1303,6 +1315,9 @@ Arguing back is not your first reflex when a plan looks wrong. You follow the br
 **2 · SEASON** 十一月甲 [SEASON jia.zi · reading]
 In midwinter you are a tree in frozen ground, cold to the core while rain turns to ice around you. This season looks to Fire before anything to thaw you, then to Metal to give your shape an edge, with the sun lending a hand. You come alive in the dark months beside a fire that stays lit.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** second need · 庚, the General · inside a branch, not on show [GOD qisha · season_need.rooted]
 Inside, you hold yourself to a demanding standard, and that unseen pressure gives you the backbone your season calls for.
 
@@ -1345,7 +1360,7 @@ In your Late Chapter, you meet the same argument again and again at home with th
 **4 · BOND** Day joins Month · 子申 [TEMPLATED tpl_depth · bond.frame.month_day.lived]
 In your Home Chapter, you have fed your work straight into your household, with a partner backing the same plan or running something with you.
 
-_Compound check: 509 words, 29 sentences; word "look" ×5; word "first" ×5; word "work" ×4; word "hold" ×4; word "stay" ×4; word "learn" ×3; word "back" ×3; word "best" ×3; word "noth" ×3; word "season" ×3; word "keep" ×3; word "people" ×3; word "want" ×3; word "home" ×3; joint "and you" ×3; close "you want …" ×2; close "in your …" ×2_
+_Compound check: 548 words, 31 sentences; word "look" ×5; word "first" ×5; word "work" ×4; word "hold" ×4; word "stay" ×4; word "season" ×4; word "chart" ×3; word "learn" ×3; word "back" ×3; word "best" ×3; word "noth" ×3; word "keep" ×3; word "people" ×3; word "want" ×3; word "home" ×3; joint "and you" ×3; close "you want …" ×2; close "in your …" ×2_
 
 ## B022 · Blueprint · An Alchemist structure · 偏印格 · 癸 Overfueled · no birth hour · born 1973-9-24 13:00
 
@@ -1702,6 +1717,9 @@ Arguing back is not your first reflex when a plan looks wrong. You follow the br
 **2 · SEASON** 正月辛 [SEASON xin.yin · reading]
 You are a jewel born into early spring, the month that hands the year to Wood, and you have little strength of your own. You need soft Earth first to feed and hold you, then a river's Water to bring out your shine, with heavier Metal in support. You show your worth once you are both held and washed.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 己, the Alchemist · hidden deep [GOD pianyin · season_need.hidden]
 Underneath it all, you keep a thin thread of private study, a trickle that feeds you through the season.
 
@@ -1738,7 +1756,7 @@ In your Late Chapter, you have felt the people after you pull against the home y
 **4 · BOND** Month joins Year · 寅午 [TEMPLATED tpl_depth · bond.frame.year_month.lived]
 In your Rising Chapter, you have started your working life at a run, through openings your parents or siblings made for you.
 
-_Compound check: 500 words, 28 sentences; word "want" ×5; word "keep" ×4; word "earn" ×3; word "best" ×3; word "work" ×3; word "alone" ×3; word "plan" ×3; word "someone" ×3; word "look" ×3; word "private" ×3; word "nobody" ×3; joint "and you" ×5; close "you keep …" ×2; close "in your …" ×2; "You" opens 54% of sentences_
+_Compound check: 539 words, 30 sentences; word "want" ×5; word "keep" ×4; word "chart" ×3; word "earn" ×3; word "best" ×3; word "work" ×3; word "alone" ×3; word "wood" ×3; word "plan" ×3; word "someone" ×3; word "look" ×3; word "private" ×3; word "nobody" ×3; joint "and you" ×5; close "you keep …" ×2; close "in your …" ×2; "You" opens 53% of sentences_
 
 ## B028 · Blueprint · A Steward structure · 正财格 · 癸 Underfueled · born 1995-5-12 17:00
 
@@ -2296,6 +2314,9 @@ Odd subjects and second thoughts rarely pull at you. You take knowledge as it is
 **2 · SEASON** 八月丙 [SEASON bing.you · reading]
 Mid-autumn brings you toward evening, your last light spread low across a lake. Water is what the season prizes for you, a river that holds your fading glow and keeps it in view. You keep that evening light longest when no hill of Earth gets in the way and no jewel of Metal pulls your gaze aside.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Metal, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **3 · IN PLAIN VIEW** the Horizon [GOD piancai · seen.plain]
 In company you are easy with newcomers and quick with an offer, the one who always knows someone useful.
 
@@ -2314,7 +2335,7 @@ You save what sits inside for the few people who know you best.
 **4 · BOND** Year and Day share 午 · 自刑 [TEMPLATED tpl_depth · bond.selfpunish.year_day.lived]
 In your Home Chapter, you have met the quarrel you grew up around again in your own home with a partner and ended it by changing your part in it.
 
-_Compound check: 434 words, 26 sentences; word "keep" ×6; word "best" ×4; word "someone" ×4; word "earn" ×3; word "work" ×3; word "hold" ×3; word "take" ×3; word "alone" ×3; word "look" ×3; joint "and you" ×5; opener "you keep" ×5; close "you keep …" ×4; close "you take …" ×2; "You" opens 50% of sentences_
+_Compound check: 473 words, 28 sentences; word "keep" ×6; word "best" ×4; word "take" ×4; word "someone" ×4; word "chart" ×3; word "earn" ×3; word "work" ×3; word "hold" ×3; word "alone" ×3; word "metal" ×3; word "look" ×3; joint "and you" ×5; opener "you keep" ×5; close "you keep …" ×4; close "you take …" ×2; "You" opens 50% of sentences_
 
 ## B037 · Blueprint · A Horizon structure · 偏财格 · 丁 Underfueled · born 1994-10-8 17:00
 
@@ -2817,6 +2838,9 @@ You keep your own pace, with no hard test set for you and no date you cannot mov
 **2 · SEASON** 九月癸 [SEASON gui.xu · reading]
 Late autumn presses hard on you, with heavy Earth in command and little to keep you flowing. Fine Metal comes first to reopen your source, then Wood to hold that Earth back, with more rain beside you to feed the Wood. You find your feet again once the pressure is shared out.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 辛, the Alchemist · on show [GOD pianyin · season_need.shown]
 You work openly from an unusual angle and feed yourself from sources few people use, the support your season looks for.
 
@@ -2859,7 +2883,7 @@ In your Late Chapter, you guide the people after you by rules you write yourself
 **4 · BOND** Day and Hour share 亥 · 自刑 [TEMPLATED tpl_depth · bond.selfpunish.day_hour.coming]
 In your Late Chapter, you see your struggles at home show up again in the people after you, and break the habit in yourself before they take it on.
 
-_Compound check: 530 words, 29 sentences; word "keep" ×8; word "people" ×6; word "best" ×3; word "inside" ×3; word "word" ×3; word "hold" ×3; word "take" ×3; word "earth" ×3; word "someone" ×3; word "hard" ×3; word "com" ×3; word "late" ×3; word "little" ×3; word "season" ×3; word "rul" ×3; word "home" ×3; word "chapter" ×3; joint "and you" ×3; joint "because" ×2; opener "you keep" ×4; opener "in your" ×3; close "you keep …" ×3; close "you lean …" ×2; close "in your …" ×3; "You" opens 55% of sentences_
+_Compound check: 569 words, 31 sentences; word "keep" ×8; word "people" ×6; word "take" ×4; word "earth" ×4; word "season" ×4; word "chart" ×3; word "best" ×3; word "inside" ×3; word "word" ×3; word "hold" ×3; word "lean" ×3; word "someone" ×3; word "hard" ×3; word "com" ×3; word "late" ×3; word "little" ×3; word "rul" ×3; word "home" ×3; word "chapter" ×3; joint "and you" ×3; joint "because" ×2; opener "you keep" ×4; opener "you lean" ×3; opener "in your" ×3; close "you keep …" ×3; close "you lean …" ×3; close "in your …" ×3; "You" opens 55% of sentences_
 
 ## B045 · Blueprint · A Steward structure · 正财格 · 乙 Underfueled · born 1983-10-24 18:00
 
@@ -3024,6 +3048,9 @@ You look to others to learn what the rules are. You take your routine from a bos
 **2 · SEASON** 六月丙 [SEASON bing.wei · reading]
 Your heat starts to ebb in late summer, when you were born, fierce on the surface with the first coolness waiting beneath. Water is the main thing you need, a river steadied by Metal that keeps your light strong as it begins to soften. You stay brilliant into the turning weeks when no bank of Earth chokes that river.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **3 · IN PLAIN VIEW** the Artisan [GOD shishen · seen.plain]
 You seem easygoing and warm, the friend who cooks for everyone and makes hard work look light.
 
@@ -3042,7 +3069,7 @@ You save what sits inside for the few people who know you best.
 **4 · NO HARD BOND** [TEMPLATED tpl_depth · bond.none_hard]
 You move from one chapter of your life to the next without a sharp break, because nothing your chart shows pulls hard against the rest.
 
-_Compound check: 416 words, 25 sentences; word "work" ×5; word "keep" ×5; word "chart" ×3; word "sharp" ×3; word "talent" ×3; word "rest" ×3; word "hard" ×3; word "people" ×3; joint "and you" ×3; joint "because" ×2; "You" opens 64% of sentences_
+_Compound check: 455 words, 27 sentences; word "work" ×5; word "keep" ×5; word "chart" ×4; word "sharp" ×3; word "talent" ×3; word "rest" ×3; word "earth" ×3; word "hard" ×3; word "people" ×3; joint "and you" ×3; joint "because" ×2; "You" opens 63% of sentences_
 
 ## B048 · Blueprint · A Rival structure · 月劫格 · 乙 Overfueled · born 1995-2-13 0:00
 
@@ -3323,6 +3350,9 @@ You learned early to reassure yourself and to praise your own effort. You trust 
 **2 · SEASON** 十一月乙 [SEASON yi.zi · reading]
 Your vine freezes where it stands in midwinter, though the light has already begun its slow return. You lean on Fire alone, a sun to thaw you and turn your face toward the coming spring. Rain only adds to your frost, and you start to grow again the moment the sun touches you.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 丙, the Virtuoso · on show [GOD shangguan · season_need.shown]
 You speak up in front of everyone, letting your talent cut a channel for the force your season keeps pent up in you.
 
@@ -3350,7 +3380,7 @@ You save what sits inside for the few people who know you best.
 **4 · BOND** Day and Hour share 酉 · 自刑 [TEMPLATED tpl_depth · bond.selfpunish.day_hour.lived]
 You have seen what you struggle with at home show up again in the people after you, and broken the habit in yourself before they took it on.
 
-_Compound check: 480 words, 28 sentences; word "people" ×6; word "best" ×4; word "work" ×4; word "keep" ×4; word "else" ×3; word "think" ×3; word "someone" ×3; joint "more than" ×3; joint "and you" ×6; close "you keep …" ×2; "You" opens 68% of sentences_
+_Compound check: 519 words, 30 sentences; word "people" ×6; word "best" ×4; word "work" ×4; word "keep" ×4; word "chart" ×3; word "else" ×3; word "think" ×3; word "someone" ×3; word "ask" ×3; joint "more than" ×3; joint "and you" ×6; close "you keep …" ×2; "You" opens 67% of sentences_
 
 ## B053 · Blueprint · A Self-made structure · 建禄格 · 戊 Overfueled · born 1982-11-1 12:00
 
@@ -3875,6 +3905,9 @@ You learned early to reassure yourself and to praise your own effort. You trust 
 **2 · SEASON** 二月丁 [SEASON ding.mao · reading]
 You entered the world in mid-spring with damp vines crowding your flame, green growth that smokes more than it burns. You need Metal before all else to clear that wet growth away, then Wood from a solid tree to give you dry fuel. You glow clean and clear once the smoke lifts and real timber is in reach.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 庚, the Steward · hidden deep [GOD zhengcai · season_need.hidden]
 Deep in reserve, you hold a small and solid store of earned value, something steady to work with whatever the season brings.
 
@@ -3911,7 +3944,7 @@ In your Late Chapter, you have let go of the career your rising years built and 
 **4 · BOND** Hour joins Day · 巳酉 [TEMPLATED tpl_depth · bond.frame.day_hour.lived]
 In your Late Chapter, you have pulled together with a partner and the young ones you raised or trained around one shared aim and watched your household grow stronger.
 
-_Compound check: 504 words, 29 sentences; word "work" ×6; word "people" ×5; word "best" ×4; word "else" ×4; word "unusual" ×3; word "nobody" ×3; word "read" ×3; word "hold" ×3; word "keep" ×3; word "look" ×3; word "hard" ×3; joint "more than" ×4; joint "and you" ×5; close "you keep …" ×2; close "you have …" ×2; close "in your …" ×2; "You" opens 62% of sentences_
+_Compound check: 543 words, 31 sentences; word "work" ×6; word "people" ×5; word "best" ×4; word "else" ×4; word "chart" ×3; word "unusual" ×3; word "nobody" ×3; word "read" ×3; word "hold" ×3; word "keep" ×3; word "wood" ×3; word "look" ×3; word "hard" ×3; joint "more than" ×4; joint "and you" ×5; close "you keep …" ×2; close "you have …" ×2; close "in your …" ×2; "You" opens 61% of sentences_
 
 ## B062 · Blueprint · A Virtuoso structure · 伤官格 · 己 Overfueled · born 1982-5-26 11:00
 
@@ -4792,6 +4825,9 @@ You learned early to reassure yourself and to praise your own effort. You trust 
 **2 · SEASON** 六月乙 [SEASON yi.wei · reading]
 You sit in drying ground in late summer, with autumn's first cool hidden under the heat. You need Water for the main work, soaking the ground you draw from, while Fire keeps you warm as that cool creeps in and Metal feeds the water from behind. You thrive at summer's end once heavy Earth stays out of the way.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** second need · 丙, the Virtuoso · inside a branch, not on show [GOD shangguan · season_need.rooted]
 Behind the scenes, you sharpen your talent and your opinions, a steady vent for the pressure your season builds up in you.
 
@@ -4828,7 +4864,7 @@ In your Late Chapter, you see your struggles at home show up again in the people
 **4 · BOND** Hour joins Year · 巳酉 [TEMPLATED tpl_depth · bond.frame.year_day_hour.coming]
 In your Late Chapter, you make your own home the place where your first family meets the people who come after you.
 
-_Compound check: 506 words, 29 sentences; word "want" ×6; word "people" ×5; word "chart" ×3; word "best" ×3; word "answer" ×3; word "first" ×3; word "keep" ×3; word "take" ×3; word "late" ×3; word "work" ×3; word "season" ×3; joint "and you" ×3; close "in your …" ×2; "You" opens 48% of sentences_
+_Compound check: 545 words, 31 sentences; word "want" ×6; word "people" ×5; word "chart" ×4; word "take" ×4; word "season" ×4; word "best" ×3; word "answer" ×3; word "first" ×3; word "keep" ×3; word "earth" ×3; word "ask" ×3; word "late" ×3; word "work" ×3; joint "and you" ×3; close "in your …" ×2; "You" opens 48% of sentences_
 
 ## B076 · Blueprint · A Self-made structure · 建禄格 · 戊 Overfueled · born 1989-5-8 11:00
 
@@ -4908,6 +4944,9 @@ You keep your own pace, with no hard test set for you and no date you cannot mov
 **2 · SEASON** 十月甲 [SEASON jia.hai · reading]
 You arrived in early winter, a tree in ground soaked with cold water and at risk of floating loose from your roots. You need Metal and Fire together, the blade to shape you and the flame to warm the blade, with Earth to bank the rising water. You stand firm through the first cold once the flood is held back.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** second need · 丁, the Virtuoso · on show [GOD shangguan · season_need.shown]
 You speak up in front of everyone, letting your talent cut a channel for the force your season keeps pent up in you.
 
@@ -4950,7 +4989,7 @@ In your Late Chapter, you carry the drive of your working years forward, with th
 **4 · NO HARD BOND** [TEMPLATED tpl_depth · bond.none_hard]
 You move from one chapter of your life to the next without a sharp break, because nothing your chart shows pulls hard against the rest.
 
-_Compound check: 499 words, 27 sentences; word "keep" ×10; word "people" ×6; word "work" ×4; word "chart" ×3; word "private" ×3; word "best" ×3; word "noth" ×3; word "thing" ×3; word "water" ×3; word "think" ×3; word "com" ×3; word "let" ×3; word "chapter" ×3; joint "more than" ×4; joint "and you" ×4; opener "you keep" ×4; close "you keep …" ×3; close "in your …" ×2; "You" opens 63% of sentences_
+_Compound check: 538 words, 29 sentences; word "keep" ×10; word "people" ×6; word "chart" ×4; word "work" ×4; word "water" ×4; word "private" ×3; word "best" ×3; word "noth" ×3; word "thing" ×3; word "think" ×3; word "com" ×3; word "season" ×3; word "let" ×3; word "chapter" ×3; joint "more than" ×4; joint "and you" ×4; opener "you keep" ×4; close "you keep …" ×3; close "in your …" ×2; "You" opens 62% of sentences_
 
 ## B078 · Blueprint · A Sage structure · 正印格 · 庚 Overfueled · born 1974-7-8 14:00
 
@@ -5499,6 +5538,9 @@ You keep your own pace, with no hard test set for you and no date you cannot mov
 **2 · SEASON** 十一月己 [SEASON ji.zi · reading]
 Midwinter freezes you solid, the field locked under the coldest weeks of the year. It asks for the sun's Fire before anything, the one warmth strong enough to thaw you, and for Wood as a second hand to keep that Fire burning. A candle does little for you here, and you loosen only under real sunlight.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 丙, the Sage · on show [GOD zhengyin · season_need.shown]
 You take help and learning openly, from people who teach and look after you, and that care feeds you the way your season wants.
 
@@ -5538,7 +5580,7 @@ In your Late Chapter, you smooth over a quiet friction between your home life an
 **4 · BOND** Day joins Year · 巳酉 [TEMPLATED tpl_depth · bond.frame.year_day.lived]
 In your Home Chapter, you have built a household with a partner and had your first family standing behind you with help close at hand.
 
-_Compound check: 488 words, 28 sentences; word "keep" ×6; word "people" ×5; word "want" ×5; word "look" ×4; word "life" ×3; word "stand" ×3; word "second" ×3; word "help" ×3; word "someone" ×3; joint "more than" ×3; joint "and you" ×4; close "in your …" ×2; "You" opens 57% of sentences_
+_Compound check: 527 words, 30 sentences; word "keep" ×6; word "people" ×5; word "want" ×5; word "look" ×4; word "chart" ×3; word "life" ×3; word "stand" ×3; word "ask" ×3; word "second" ×3; word "season" ×3; word "take" ×3; word "help" ×3; word "someone" ×3; joint "more than" ×3; joint "and you" ×4; close "in your …" ×2; "You" opens 57% of sentences_
 
 ## B087 · Blueprint · A Steward structure · 正财格 · 丁 Balanced · no birth hour · born 1985-8-16 14:00
 
@@ -5880,6 +5922,9 @@ You look to others to learn what the rules are. You take your routine from a bos
 **2 · SEASON** 十一月辛 [SEASON xin.zi · reading]
 Freezing rain frosts you over in midwinter and hides the sun. The month's first need is Water in full flow to keep you clean and moving, and its second the sun's Fire, with Earth and Wood steadying both. You glitter in the cold once those two are close beside you.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** support · 戊, the Sage · on show [GOD zhengyin · season_need.shown]
 You take help and learning openly, from people who teach and look after you, and that care feeds you the way your season wants.
 
@@ -5913,7 +5958,7 @@ In your Late Chapter, you carry skills learned in your first home through your c
 **4 · NO HARD BOND** [TEMPLATED tpl_depth · bond.none_hard]
 You move from one chapter of your life to the next without a sharp break, because nothing your chart shows pulls hard against the rest.
 
-_Compound check: 508 words, 30 sentences; word "people" ×8; word "look" ×7; word "keep" ×6; word "make" ×4; word "first" ×4; word "learn" ×4; word "home" ×4; word "chapter" ×4; word "chart" ×3; word "pace" ×3; word "work" ×3; word "noth" ×3; word "show" ×3; word "life" ×3; word "late" ×3; word "want" ×3; joint "and you" ×4; opener "in your" ×3; close "you take …" ×2; close "in your …" ×3; "You" opens 57% of sentences_
+_Compound check: 547 words, 32 sentences; word "people" ×8; word "look" ×7; word "keep" ×6; word "chart" ×4; word "make" ×4; word "first" ×4; word "learn" ×4; word "home" ×4; word "chapter" ×4; word "pace" ×3; word "work" ×3; word "noth" ×3; word "show" ×3; word "life" ×3; word "water" ×3; word "late" ×3; word "take" ×3; word "want" ×3; joint "and you" ×4; opener "in your" ×3; close "you take …" ×2; close "in your …" ×3; "You" opens 56% of sentences_
 
 ## B093 · Blueprint · A Virtuoso structure · 伤官格 · 癸 Underfueled · born 2003-2-19 13:00
 
@@ -6264,6 +6309,9 @@ Odd subjects and second thoughts rarely pull at you. You take knowledge as it is
 **2 · SEASON** 十一月癸 [SEASON gui.zi · reading]
 You come close to freezing in midwinter, your birth month, like rain turning to ice before it can fall. Your first need is the sun's Fire to thaw you and keep you moving, and your second is fine Metal to hold your source open under the ice. You warm into yourself slowly, and you are worth the wait.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 丙, the Steward · on show [GOD zhengcai · season_need.shown]
 You earn steadily and keep good order in plain view, and that careful habit gives the season something solid to hold.
 
@@ -6303,7 +6351,7 @@ In your Home Chapter, you hear old house rules from your childhood in your own v
 **4 · BOND** Hour joins Month · 子辰 [TEMPLATED tpl_depth · bond.frame.month_hour.coming]
 In your Late Chapter, you carry the drive of your working years forward, with the people you train standing beside you as allies.
 
-_Compound check: 560 words, 32 sentences; word "people" ×6; word "keep" ×6; word "work" ×5; word "want" ×5; word "strength" ×4; word "hold" ×4; word "rul" ×4; word "chart" ×3; word "hand" ×3; word "best" ×3; word "nobody" ×3; word "answer" ×3; word "count" ×3; word "without" ×3; word "earn" ×3; word "alone" ×3; word "time" ×3; joint "more than" ×2; joint "and you" ×4; close "you earn …" ×2; close "in your …" ×2; "You" opens 53% of sentences_
+_Compound check: 599 words, 34 sentences; word "people" ×6; word "keep" ×6; word "work" ×5; word "want" ×5; word "chart" ×4; word "strength" ×4; word "hold" ×4; word "rul" ×4; word "hand" ×3; word "built" ×3; word "best" ×3; word "nobody" ×3; word "answer" ×3; word "count" ×3; word "without" ×3; word "earn" ×3; word "alone" ×3; word "time" ×3; joint "more than" ×2; joint "and you" ×4; opener "your chart" ×3; close "you earn …" ×2; close "in your …" ×2; "You" opens 53% of sentences_
 
 ## B099 · Blueprint · A Rival structure · 月劫格 · 己 Overfueled · born 1985-10-27 22:00
 
@@ -6327,6 +6375,9 @@ Arguing back is not your first reflex when a plan looks wrong. You follow the br
 
 **2 · SEASON** 九月己 [SEASON ji.xu · reading]
 Late autumn packs you hard, with Earth heaped high in its own month. Its first need is Wood to break up that weight, then Water and Fire in turn to soften and warm what is left, and you turn fertile again once the clods are loosened.
+
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
 
 **2 · SEASON NEED** first need · 甲, the Magistrate · hidden deep [GOD zhengguan · season_need.hidden]
 Tucked into one deep corner, you keep a slight sense of measure, a quiet check that gives your season some shape.
@@ -6361,7 +6412,7 @@ Your family's expectations follow you into every job, driving you harder than an
 **4 · BOND** Day and Hour share 亥 · 自刑 [TEMPLATED tpl_depth · bond.selfpunish.day_hour.coming]
 In your Late Chapter, you see your struggles at home show up again in the people after you, and break the habit in yourself before they take it on.
 
-_Compound check: 445 words, 24 sentences; word "win" ×5; word "people" ×5; word "work" ×4; word "look" ×4; word "keep" ×4; word "chart" ×3; word "first" ×3; word "late" ×3; word "season" ×3; word "take" ×3; word "want" ×3; joint "more than" ×2; joint "and you" ×5; close "you win …" ×2; close "you keep …" ×2; "You" opens 42% of sentences_
+_Compound check: 484 words, 26 sentences; word "win" ×5; word "people" ×5; word "chart" ×4; word "work" ×4; word "look" ×4; word "season" ×4; word "take" ×4; word "keep" ×4; word "first" ×3; word "earth" ×3; word "late" ×3; word "want" ×3; joint "more than" ×2; joint "and you" ×5; opener "your chart" ×3; close "you win …" ×2; close "you keep …" ×2; "You" opens 42% of sentences_
 
 ## B100 · Blueprint · A Virtuoso structure · 伤官格 · 壬 Underfueled · born 1979-3-6 18:00
 
@@ -6526,6 +6577,9 @@ You learned early to reassure yourself and to praise your own effort. You trust 
 **2 · SEASON** 五月丙 [SEASON bing.wu · reading]
 You hit your peak in midsummer, your birth month, a sun at full height with heat pouring off you in every direction. You meet your match only in a high and open river of Water, with Metal behind it to keep that river from shrinking. You rise above ordinary days while that water stays clear and close to you.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Fire, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 壬, the General · on show [GOD qisha · season_need.shown]
 Up front and in plain sight, you take on demanding work, and its pressure shapes you into the firmness your season wants.
 
@@ -6553,7 +6607,7 @@ In your Home Chapter, you build a household that breaks sharply from the home of
 **4 · BOND** Day clashes with Month · 子午冲 [TEMPLATED tpl_depth · bond.clash.month_day.coming]
 In your Home Chapter, you answer the strain between your work and your home by changing jobs or moving house when it grows too loud.
 
-_Compound check: 516 words, 29 sentences; word "keep" ×5; word "work" ×4; word "home" ×4; word "chart" ×3; word "hard" ×3; word "best" ×3; word "hold" ×3; word "answer" ×3; word "carri" ×3; word "day" ×3; word "want" ×3; word "people" ×3; joint "more than" ×2; joint "and you" ×4; close "in your …" ×2; "You" opens 62% of sentences_
+_Compound check: 555 words, 31 sentences; word "keep" ×5; word "chart" ×4; word "work" ×4; word "home" ×4; word "hard" ×3; word "best" ×3; word "hold" ×3; word "answer" ×3; word "carri" ×3; word "day" ×3; word "off" ×3; word "take" ×3; word "ask" ×3; word "want" ×3; word "people" ×3; joint "more than" ×2; joint "and you" ×4; close "in your …" ×2; "You" opens 61% of sentences_
 
 ## B103 · Blueprint · A Magistrate structure · 正官格 · 癸 Overfueled · born 1970-4-23 7:00
 
@@ -6657,6 +6711,9 @@ You learned early to reassure yourself and to praise your own effort. You trust 
 **2 · SEASON** 二月庚 [SEASON geng.mao · reading]
 Your mid-spring birth sets you among green boughs as a blade, at your softest of the year. You need the Fire of a steady flame first to forge you and Wood second to feed it, with Metal of your own kind splitting that Wood. You take shape under patient heat more than under force.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 丁, the Magistrate · hidden deep [GOD zhengguan · season_need.hidden]
 Tucked into one deep corner, you keep a slight sense of measure, a quiet check that gives your season some shape.
 
@@ -6684,7 +6741,7 @@ In your Home Chapter, you have let your job and your home draw on one circle of 
 **4 · NO HARD BOND** [TEMPLATED tpl_depth · bond.none_hard]
 You move from one chapter of your life to the next without a sharp break, because nothing your chart shows pulls hard against the rest.
 
-_Compound check: 497 words, 29 sentences; word "keep" ×6; word "earn" ×4; word "chart" ×3; word "best" ×3; word "work" ×3; word "trust" ×3; word "alone" ×3; word "wood" ×3; word "move" ×3; word "set" ×3; word "people" ×3; word "home" ×3; joint "more than" ×2; joint "and you" ×3; joint "because" ×2; opener "you keep" ×3; close "you keep …" ×2; "You" opens 59% of sentences_
+_Compound check: 536 words, 31 sentences; word "keep" ×6; word "chart" ×4; word "earn" ×4; word "wood" ×4; word "built" ×3; word "best" ×3; word "work" ×3; word "trust" ×3; word "take" ×3; word "alone" ×3; word "move" ×3; word "set" ×3; word "people" ×3; word "home" ×3; joint "more than" ×2; joint "and you" ×3; joint "because" ×2; opener "you keep" ×3; close "you keep …" ×2; "You" opens 58% of sentences_
 
 ## B105 · Blueprint · A Horizon structure · 偏财格 · 壬 Underfueled · born 1995-2-10 11:00
 
@@ -8406,6 +8463,9 @@ You keep your own pace, with no hard test set for you and no date you cannot mov
 **2 · SEASON** 四月辛 [SEASON xin.si · reading]
 Your shine dulls in the dry, fierce heat of early summer, the month you arrived in. You need a river's Water above all to rinse and cool you, then Wood to keep Earth from piling up, and rain as a lighter help. You are clear right through once the washing reaches you, and people trust what they see.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Fire, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 壬, the Virtuoso · inside a branch, not on show [GOD shangguan · season_need.rooted]
 Behind the scenes, you sharpen your talent and your opinions, a steady vent for the pressure your season builds up in you.
 
@@ -8448,7 +8508,7 @@ In your Rising Chapter, you have made your own way early and away from home, in 
 **4 · BOND** Hour joins Year · 亥卯 [TEMPLATED tpl_depth · bond.frame.year_hour.lived]
 In your Late Chapter, you have taken up something your first family started and built on it beside the people after you.
 
-_Compound check: 468 words, 27 sentences; word "keep" ×6; word "people" ×5; word "role" ×3; word "best" ×3; word "inside" ×3; word "clear" ×3; word "hold" ×3; word "com" ×3; word "want" ×3; word "nobody" ×3; joint "more than" ×2; joint "and you" ×2; opener "you keep" ×3; close "you keep …" ×2; close "in your …" ×2; "You" opens 56% of sentences_
+_Compound check: 507 words, 29 sentences; word "keep" ×6; word "people" ×5; word "chart" ×3; word "built" ×3; word "role" ×3; word "best" ×3; word "inside" ×3; word "clear" ×3; word "hold" ×3; word "com" ×3; word "season" ×3; word "ask" ×3; word "want" ×3; word "nobody" ×3; joint "more than" ×2; joint "and you" ×2; opener "you keep" ×3; close "you keep …" ×2; close "in your …" ×2; "You" opens 55% of sentences_
 
 ## B132 · Blueprint · A Virtuoso structure · 伤官格 · 丁 Underfueled · born 2007-8-11 15:00
 
@@ -8741,6 +8801,9 @@ Odd subjects and second thoughts rarely pull at you. You take knowledge as it is
 **2 · SEASON** 六月乙 [SEASON yi.wei · reading]
 You sit in drying ground in late summer, with autumn's first cool hidden under the heat. You need Water for the main work, soaking the ground you draw from, while Fire keeps you warm as that cool creeps in and Metal feeds the water from behind. You thrive at summer's end once heavy Earth stays out of the way.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** second need · 丙, the Virtuoso · on show [GOD shangguan · season_need.shown]
 You speak up in front of everyone, letting your talent cut a channel for the force your season keeps pent up in you.
 
@@ -8777,7 +8840,7 @@ You have watched your childhood play out again around the young ones in your car
 **4 · BOND** Hour binds with Month · 午未合 [TEMPLATED tpl_depth · bond.bind.month_hour.lived]
 In your Late Chapter, you have kept the colleagues and skills of your rising years close to you.
 
-_Compound check: 527 words, 31 sentences; word "keep" ×4; word "look" ×4; word "chart" ×3; word "best" ×3; word "first" ×3; word "behind" ×3; word "work" ×3; word "someone" ×3; word "taught" ×3; word "stay" ×3; word "people" ×3; word "want" ×3; joint "more than" ×2; joint "and you" ×3; close "you take …" ×2; close "you have …" ×2; "You" opens 68% of sentences_
+_Compound check: 566 words, 33 sentences; word "chart" ×4; word "keep" ×4; word "look" ×4; word "best" ×3; word "first" ×3; word "behind" ×3; word "earth" ×3; word "take" ×3; word "work" ×3; word "someone" ×3; word "taught" ×3; word "stay" ×3; word "year" ×3; word "people" ×3; word "want" ×3; joint "more than" ×2; joint "and you" ×3; close "you take …" ×2; close "you have …" ×2; "You" opens 67% of sentences_
 
 ## B137 · Blueprint · An Artisan structure · 食神格 · 癸 Underfueled · born 1991-3-14 14:00
 
@@ -9192,6 +9255,9 @@ You look to others to learn what the rules are. You take your routine from a bos
 **2 · SEASON** 正月丙 [SEASON bing.yin · reading]
 Early spring lifts you higher each day, the sun climbing as the year opens and your heat building with it. The month honours Water most, a broad river that reflects your light and keeps the warmth in measure, with Metal feeding that river from upstream. You shine clearest when no mountain of Earth stands between you and the world.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **3 · IN PLAIN VIEW** the Virtuoso [GOD shangguan · seen.plain]
 You strike people as quick and outspoken, the one who says what the rest of the meeting was thinking.
 
@@ -9225,7 +9291,7 @@ In your Late Chapter, you keep adding to what you start in your rising years, wi
 **4 · NO HARD BOND** [TEMPLATED tpl_depth · bond.none_hard]
 You move from one chapter of your life to the next without a sharp break, because nothing your chart shows pulls hard against the rest.
 
-_Compound check: 502 words, 29 sentences; word "people" ×5; word "keep" ×5; word "work" ×4; word "chart" ×3; word "mak" ×3; word "light" ×3; word "show" ×3; word "hard" ×3; word "look" ×3; word "year" ×3; word "want" ×3; word "chapter" ×3; joint "more than" ×3; joint "and you" ×4; close "in your …" ×2; "You" opens 59% of sentences_
+_Compound check: 541 words, 31 sentences; word "people" ×5; word "keep" ×5; word "chart" ×4; word "work" ×4; word "year" ×4; word "ease" ×3; word "mak" ×3; word "light" ×3; word "earth" ×3; word "show" ×3; word "hard" ×3; word "look" ×3; word "want" ×3; word "chapter" ×3; joint "more than" ×3; joint "and you" ×4; close "in your …" ×2; "You" opens 58% of sentences_
 
 ## B144 · Blueprint · A Steward structure · 正财格 · 戊 Overfueled · born 1990-4-13 1:00
 
@@ -9655,6 +9721,9 @@ You keep your own pace, with no hard test set for you and no date you cannot mov
 **2 · SEASON** 二月庚 [SEASON geng.mao · reading]
 Your mid-spring birth sets you among green boughs as a blade, at your softest of the year. You need the Fire of a steady flame first to forge you and Wood second to feed it, with Metal of your own kind splitting that Wood. You take shape under patient heat more than under force.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Wood, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 丁, the Magistrate · on show [GOD zhengguan · season_need.shown]
 In plain sight, you keep to the rules and the role you hold, and that visible order gives your season the measure it needs.
 
@@ -9700,7 +9769,7 @@ You have built your own home close to the habits of the one you grew up in and r
 **4 · BOND** Day harms Month · 卯辰害 [TEMPLATED tpl_depth · bond.harm.month_day.lived]
 In your Home Chapter, you have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work.
 
-_Compound check: 497 words, 27 sentences; word "keep" ×8; word "take" ×4; word "home" ×4; word "earn" ×3; word "work" ×3; word "alone" ×3; word "wood" ×3; word "season" ×3; word "want" ×3; word "private" ×3; word "someone" ×3; joint "more than" ×3; joint "and you" ×4; opener "you keep" ×4; close "you keep …" ×3; close "you take …" ×2; close "in your …" ×2; "You" opens 56% of sentences_
+_Compound check: 536 words, 29 sentences; word "keep" ×8; word "take" ×5; word "wood" ×4; word "season" ×4; word "home" ×4; word "chart" ×3; word "built" ×3; word "earn" ×3; word "work" ×3; word "alone" ×3; word "off" ×3; word "want" ×3; word "private" ×3; word "someone" ×3; joint "more than" ×3; joint "and you" ×4; opener "you keep" ×4; close "you keep …" ×3; close "you take …" ×2; close "in your …" ×2; "You" opens 55% of sentences_
 
 ## B151 · Blueprint · A General structure · 七杀格 · 辛 Underfueled · born 1963-6-7 15:00
 
@@ -9798,6 +9867,9 @@ You do the books when you must and not a day sooner. You handle money in bursts 
 **2 · SEASON** 九月辛 [SEASON xin.xu · reading]
 Late autumn piles Earth around you and swells you with more strength than you can use. Water comes first as a clean current to carry off that excess, and Wood after it to loosen the Earth, while Fire and more Earth only add to the weight. You turn clear and light again once that work is done.
 
+**2 · SEASON AND STRUCTURE (the bridge line, AU-14)** [TEMPLATED tpl_depth · bridge.season_structure]
+Your chart is built on Earth, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.
+
 **2 · SEASON NEED** first need · 壬, the Virtuoso · hidden deep [GOD shangguan · season_need.hidden]
 Buried deep, you keep a faint vent for your sharp voice, enough to release the force a closed season would otherwise trap.
 
@@ -9831,7 +9903,7 @@ You have heard old house rules from your childhood in your own voice with a part
 **4 · BOND** Hour punishes Month · 丑戌刑 [TEMPLATED tpl_depth · bond.punish.month_hour.coming]
 In your Late Chapter, you pass the pressure you put on yourself at work to the people you train, easing it once you see them repeat your hardest years.
 
-_Compound check: 478 words, 27 sentences; word "keep" ×6; word "look" ×5; word "work" ×5; word "people" ×5; word "earth" ×4; word "stay" ×3; word "money" ×3; word "rul" ×3; word "want" ×3; joint "and you" ×3; "You" opens 48% of sentences_
+_Compound check: 517 words, 29 sentences; word "keep" ×6; word "look" ×5; word "work" ×5; word "earth" ×5; word "people" ×5; word "chart" ×3; word "year" ×3; word "stay" ×3; word "money" ×3; word "rul" ×3; word "want" ×3; joint "and you" ×3; "You" opens 48% of sentences_
 
 ## B153 · Blueprint · A Horizon structure · 偏财格 · 戊 Underfueled · born 1994-8-20 18:00
 

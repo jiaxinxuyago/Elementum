@@ -1,0 +1,1743 @@
+{
+ "function_mismatch": [],
+ "direction_mismatch": [
+  [
+   "D097",
+   "Overfueled",
+   "Expression",
+   "release"
+  ],
+  [
+   "D098",
+   "Overfueled",
+   "Expression",
+   "release"
+  ],
+  [
+   "M100",
+   "Overfueled",
+   "Expression",
+   "release"
+  ],
+  [
+   "D101",
+   "Overfueled",
+   "Expression",
+   "release"
+  ],
+  [
+   "M102",
+   "Overfueled",
+   "Expression",
+   "release"
+  ]
+ ],
+ "ground_mismatch": [],
+ "laws": [
+  [
+   "ENERGY body · year.core_over",
+   "hedge",
+   "often",
+   "{el} brings more Body for a whole year, a strength that weighs on your chart. Others give way to you often, while the year shows where your force stops helping."
+  ],
+  [
+   "ENERGY expression · day.even.a",
+   "absolute (file only if false or unkind)",
+   "nothing",
+   "{el} brings Expression, a gentle measure that suits you. You talk and make things at your usual pace today, while nothing pushes you to say more."
+  ],
+  [
+   "ENERGY order · year.heavy",
+   "hedge",
+   "often",
+   "{el} brings Order for a whole year, pressure that works against your chart. Demands come from more sides than you can answer, and they test your patience often."
+  ],
+  [
+   "ENERGY order · year.heavy",
+   "you can",
+   "you can",
+   "{el} brings Order for a whole year, pressure that works against your chart. Demands come from more sides than you can answer, and they test your patience often."
+  ],
+  [
+   "GOD bijian · favours.month.Growth.helping",
+   "absolute (file only if false or unkind)",
+   "everyone",
+   "A path you set yourself|a course everyone takes"
+  ],
+  [
+   "GOD piancai · favours.day.Family.heavy",
+   "absolute (file only if false or unkind)",
+   "everyone",
+   "Evenings at home|gifts for everyone"
+  ],
+  [
+   "GOD pianyin · favours.month.Growth.helping",
+   "absolute (file only if false or unkind)",
+   "everyone",
+   "An unusual craft|what everyone learns"
+  ],
+  [
+   "TEMPLATED tpl_almanac · land.day.repeat.day",
+   "absolute (file only if false or unkind)",
+   "never",
+   "The same talk over dinner turns up again, or a small habit at home that never changes. You spend an evening on the rerun, and the choice of what to keep falls to you."
+  ],
+  [
+   "TEMPLATED tpl_almanac · land.month.frame.year",
+   "hedge",
+   "often",
+   "You join your wider family as it pulls together this month around an event or a shared need. Their call on your strength comes often, while answering it fills your weekends."
+  ],
+  [
+   "TEMPLATED tpl_almanac · rule.body.grow",
+   "you can",
+   "you can",
+   "Use your Body on the load only you can carry."
+  ]
+ ],
+ "budget": [
+  [
+   "PUSH · mark.birthday",
+   10,
+   "12-30",
+   "Your birthday opens a new year today. Read your year."
+  ],
+  [
+   "PUSH · mark.month",
+   7,
+   "12-30",
+   "The month changes today. Read your month."
+  ],
+  [
+   "PUSH · mark.year",
+   8,
+   "12-30",
+   "The new year opens today. Read your year."
+  ]
+ ],
+ "page_repeats": [
+  [
+   "D001",
+   {
+    "words": 118,
+    "sentences": 9,
+    "findings": [],
+    "summary": "118 words, 9 sentences; clean"
+   }
+  ],
+  [
+   "M002",
+   {
+    "words": 101,
+    "sentences": 8,
+    "findings": [],
+    "summary": "101 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "Y003",
+   {
+    "words": 148,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"work\" ×3"
+    ],
+    "summary": "148 words, 10 sentences; word \"year\" ×5; word \"work\" ×3"
+   }
+  ],
+  [
+   "D004",
+   {
+    "words": 99,
+    "sentences": 8,
+    "findings": [],
+    "summary": "99 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D005",
+   {
+    "words": 74,
+    "sentences": 8,
+    "findings": [],
+    "summary": "74 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D006",
+   {
+    "words": 104,
+    "sentences": 10,
+    "findings": [
+     "word \"work\" ×3"
+    ],
+    "summary": "104 words, 10 sentences; word \"work\" ×3"
+   }
+  ],
+  [
+   "D007",
+   {
+    "words": 91,
+    "sentences": 8,
+    "findings": [],
+    "summary": "91 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M008",
+   {
+    "words": 89,
+    "sentences": 8,
+    "findings": [],
+    "summary": "89 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D009",
+   {
+    "words": 90,
+    "sentences": 8,
+    "findings": [],
+    "summary": "90 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D010",
+   {
+    "words": 96,
+    "sentences": 10,
+    "findings": [
+     "word \"work\" ×4"
+    ],
+    "summary": "96 words, 10 sentences; word \"work\" ×4"
+   }
+  ],
+  [
+   "D011",
+   {
+    "words": 79,
+    "sentences": 8,
+    "findings": [],
+    "summary": "79 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D012",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [],
+    "summary": "94 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M013",
+   {
+    "words": 73,
+    "sentences": 8,
+    "findings": [],
+    "summary": "73 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D014",
+   {
+    "words": 87,
+    "sentences": 10,
+    "findings": [
+     "word \"home\" ×3",
+     "word \"plan\" ×3"
+    ],
+    "summary": "87 words, 10 sentences; word \"home\" ×3; word \"plan\" ×3"
+   }
+  ],
+  [
+   "D015",
+   {
+    "words": 86,
+    "sentences": 8,
+    "findings": [],
+    "summary": "86 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D016",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [],
+    "summary": "94 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M017",
+   {
+    "words": 99,
+    "sentences": 8,
+    "findings": [
+     "word \"home\" ×3",
+     "joint \"while\" ×2"
+    ],
+    "summary": "99 words, 8 sentences; word \"home\" ×3; joint \"while\" ×2"
+   }
+  ],
+  [
+   "D018",
+   {
+    "words": 112,
+    "sentences": 10,
+    "findings": [
+     "word \"day\" ×4",
+     "close \"you take …\" ×2"
+    ],
+    "summary": "112 words, 10 sentences; word \"day\" ×4; close \"you take …\" ×2"
+   }
+  ],
+  [
+   "D019",
+   {
+    "words": 122,
+    "sentences": 9,
+    "findings": [],
+    "summary": "122 words, 9 sentences; clean"
+   }
+  ],
+  [
+   "M020",
+   {
+    "words": 93,
+    "sentences": 8,
+    "findings": [],
+    "summary": "93 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D021",
+   {
+    "words": 101,
+    "sentences": 10,
+    "findings": [
+     "word \"work\" ×3",
+     "close \"you take …\" ×2"
+    ],
+    "summary": "101 words, 10 sentences; word \"work\" ×3; close \"you take …\" ×2"
+   }
+  ],
+  [
+   "D022",
+   {
+    "words": 93,
+    "sentences": 8,
+    "findings": [],
+    "summary": "93 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M023",
+   {
+    "words": 96,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×2"
+    ],
+    "summary": "96 words, 8 sentences; joint \"while\" ×2"
+   }
+  ],
+  [
+   "D024",
+   {
+    "words": 100,
+    "sentences": 8,
+    "findings": [],
+    "summary": "100 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M025",
+   {
+    "words": 99,
+    "sentences": 8,
+    "findings": [
+     "word \"week\" ×3"
+    ],
+    "summary": "99 words, 8 sentences; word \"week\" ×3"
+   }
+  ],
+  [
+   "D026",
+   {
+    "words": 93,
+    "sentences": 8,
+    "findings": [],
+    "summary": "93 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M027",
+   {
+    "words": 105,
+    "sentences": 8,
+    "findings": [],
+    "summary": "105 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M028",
+   {
+    "words": 82,
+    "sentences": 8,
+    "findings": [
+     "word \"energy\" ×3",
+     "close \"you meet …\" ×2"
+    ],
+    "summary": "82 words, 8 sentences; word \"energy\" ×3; close \"you meet …\" ×2"
+   }
+  ],
+  [
+   "D029",
+   {
+    "words": 97,
+    "sentences": 10,
+    "findings": [
+     "word \"day\" ×3",
+     "word \"today\" ×3"
+    ],
+    "summary": "97 words, 10 sentences; word \"day\" ×3; word \"today\" ×3"
+   }
+  ],
+  [
+   "M030",
+   {
+    "words": 83,
+    "sentences": 8,
+    "findings": [],
+    "summary": "83 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D031",
+   {
+    "words": 122,
+    "sentences": 11,
+    "findings": [
+     "word \"work\" ×4",
+     "word \"today\" ×3",
+     "word \"settl\" ×3"
+    ],
+    "summary": "122 words, 11 sentences; word \"work\" ×4; word \"today\" ×3; word \"settl\" ×3"
+   }
+  ],
+  [
+   "D032",
+   {
+    "words": 114,
+    "sentences": 11,
+    "findings": [
+     "word \"fami\" ×3"
+    ],
+    "summary": "114 words, 11 sentences; word \"fami\" ×3"
+   }
+  ],
+  [
+   "M033",
+   {
+    "words": 103,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×3"
+    ],
+    "summary": "103 words, 8 sentences; joint \"while\" ×3"
+   }
+  ],
+  [
+   "D034",
+   {
+    "words": 125,
+    "sentences": 11,
+    "findings": [],
+    "summary": "125 words, 11 sentences; clean"
+   }
+  ],
+  [
+   "M035",
+   {
+    "words": 97,
+    "sentences": 8,
+    "findings": [
+     "word \"work\" ×4",
+     "word \"month\" ×3"
+    ],
+    "summary": "97 words, 8 sentences; word \"work\" ×4; word \"month\" ×3"
+   }
+  ],
+  [
+   "D036",
+   {
+    "words": 126,
+    "sentences": 11,
+    "findings": [
+     "word \"fami\" ×3",
+     "word \"plan\" ×3",
+     "word \"day\" ×3"
+    ],
+    "summary": "126 words, 11 sentences; word \"fami\" ×3; word \"plan\" ×3; word \"day\" ×3"
+   }
+  ],
+  [
+   "D037",
+   {
+    "words": 90,
+    "sentences": 8,
+    "findings": [],
+    "summary": "90 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D038",
+   {
+    "words": 83,
+    "sentences": 10,
+    "findings": [
+     "word \"month\" ×4",
+     "word \"today\" ×3"
+    ],
+    "summary": "83 words, 10 sentences; word \"month\" ×4; word \"today\" ×3"
+   }
+  ],
+  [
+   "Y039",
+   {
+    "words": 149,
+    "sentences": 11,
+    "findings": [
+     "word \"year\" ×4"
+    ],
+    "summary": "149 words, 11 sentences; word \"year\" ×4"
+   }
+  ],
+  [
+   "D040",
+   {
+    "words": 91,
+    "sentences": 8,
+    "findings": [
+     "word \"plan\" ×3"
+    ],
+    "summary": "91 words, 8 sentences; word \"plan\" ×3"
+   }
+  ],
+  [
+   "D041",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [],
+    "summary": "94 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D042",
+   {
+    "words": 106,
+    "sentences": 8,
+    "findings": [],
+    "summary": "106 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D043",
+   {
+    "words": 93,
+    "sentences": 8,
+    "findings": [
+     "close \"you find …\" ×2"
+    ],
+    "summary": "93 words, 8 sentences; close \"you find …\" ×2"
+   }
+  ],
+  [
+   "D044",
+   {
+    "words": 95,
+    "sentences": 8,
+    "findings": [
+     "close \"you take …\" ×2"
+    ],
+    "summary": "95 words, 8 sentences; close \"you take …\" ×2"
+   }
+  ],
+  [
+   "M045",
+   {
+    "words": 97,
+    "sentences": 8,
+    "findings": [
+     "word \"week\" ×3"
+    ],
+    "summary": "97 words, 8 sentences; word \"week\" ×3"
+   }
+  ],
+  [
+   "D046",
+   {
+    "words": 93,
+    "sentences": 8,
+    "findings": [
+     "close \"you find …\" ×2"
+    ],
+    "summary": "93 words, 8 sentences; close \"you find …\" ×2"
+   }
+  ],
+  [
+   "D047",
+   {
+    "words": 81,
+    "sentences": 8,
+    "findings": [
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "81 words, 8 sentences; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "D048",
+   {
+    "words": 101,
+    "sentences": 8,
+    "findings": [],
+    "summary": "101 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D049",
+   {
+    "words": 102,
+    "sentences": 10,
+    "findings": [
+     "word \"work\" ×4"
+    ],
+    "summary": "102 words, 10 sentences; word \"work\" ×4"
+   }
+  ],
+  [
+   "M050",
+   {
+    "words": 100,
+    "sentences": 8,
+    "findings": [],
+    "summary": "100 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D051",
+   {
+    "words": 104,
+    "sentences": 8,
+    "findings": [],
+    "summary": "104 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M052",
+   {
+    "words": 99,
+    "sentences": 8,
+    "findings": [],
+    "summary": "99 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M053",
+   {
+    "words": 101,
+    "sentences": 8,
+    "findings": [],
+    "summary": "101 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D054",
+   {
+    "words": 126,
+    "sentences": 11,
+    "findings": [
+     "word \"later\" ×4"
+    ],
+    "summary": "126 words, 11 sentences; word \"later\" ×4"
+   }
+  ],
+  [
+   "M055",
+   {
+    "words": 105,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×3"
+    ],
+    "summary": "105 words, 8 sentences; joint \"while\" ×3"
+   }
+  ],
+  [
+   "M056",
+   {
+    "words": 92,
+    "sentences": 8,
+    "findings": [
+     "word \"small\" ×3"
+    ],
+    "summary": "92 words, 8 sentences; word \"small\" ×3"
+   }
+  ],
+  [
+   "M057",
+   {
+    "words": 105,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×2"
+    ],
+    "summary": "105 words, 8 sentences; joint \"while\" ×2"
+   }
+  ],
+  [
+   "D058",
+   {
+    "words": 127,
+    "sentences": 11,
+    "findings": [
+     "word \"home\" ×3"
+    ],
+    "summary": "127 words, 11 sentences; word \"home\" ×3"
+   }
+  ],
+  [
+   "D059",
+   {
+    "words": 86,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×2"
+    ],
+    "summary": "86 words, 8 sentences; joint \"while\" ×2"
+   }
+  ],
+  [
+   "D060",
+   {
+    "words": 75,
+    "sentences": 8,
+    "findings": [
+     "word \"meet\" ×3",
+     "close \"you meet …\" ×2"
+    ],
+    "summary": "75 words, 8 sentences; word \"meet\" ×3; close \"you meet …\" ×2"
+   }
+  ],
+  [
+   "Y061",
+   {
+    "words": 145,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"deadline\" ×3",
+     "close \"you take …\" ×2",
+     "\"You\" opens 60% of sentences"
+    ],
+    "summary": "145 words, 10 sentences; word \"year\" ×5; word \"deadline\" ×3; close \"you take …\" ×2; \"You\" opens 60% of sentences"
+   }
+  ],
+  [
+   "D062",
+   {
+    "words": 92,
+    "sentences": 10,
+    "findings": [
+     "word \"home\" ×3"
+    ],
+    "summary": "92 words, 10 sentences; word \"home\" ×3"
+   }
+  ],
+  [
+   "D063",
+   {
+    "words": 117,
+    "sentences": 11,
+    "findings": [
+     "word \"work\" ×5"
+    ],
+    "summary": "117 words, 11 sentences; word \"work\" ×5"
+   }
+  ],
+  [
+   "D064",
+   {
+    "words": 86,
+    "sentences": 8,
+    "findings": [],
+    "summary": "86 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D065",
+   {
+    "words": 91,
+    "sentences": 8,
+    "findings": [],
+    "summary": "91 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M066",
+   {
+    "words": 92,
+    "sentences": 8,
+    "findings": [
+     "word \"week\" ×3",
+     "close \"you take …\" ×2"
+    ],
+    "summary": "92 words, 8 sentences; word \"week\" ×3; close \"you take …\" ×2"
+   }
+  ],
+  [
+   "D067",
+   {
+    "words": 103,
+    "sentences": 10,
+    "findings": [
+     "word \"day\" ×4",
+     "word \"today\" ×3"
+    ],
+    "summary": "103 words, 10 sentences; word \"day\" ×4; word \"today\" ×3"
+   }
+  ],
+  [
+   "M068",
+   {
+    "words": 79,
+    "sentences": 8,
+    "findings": [],
+    "summary": "79 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D069",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [
+     "close \"you take …\" ×2"
+    ],
+    "summary": "94 words, 8 sentences; close \"you take …\" ×2"
+   }
+  ],
+  [
+   "D070",
+   {
+    "words": 82,
+    "sentences": 8,
+    "findings": [],
+    "summary": "82 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D071",
+   {
+    "words": 83,
+    "sentences": 8,
+    "findings": [],
+    "summary": "83 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M072",
+   {
+    "words": 96,
+    "sentences": 8,
+    "findings": [],
+    "summary": "96 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D073",
+   {
+    "words": 91,
+    "sentences": 10,
+    "findings": [
+     "word \"home\" ×3"
+    ],
+    "summary": "91 words, 10 sentences; word \"home\" ×3"
+   }
+  ],
+  [
+   "M074",
+   {
+    "words": 89,
+    "sentences": 8,
+    "findings": [],
+    "summary": "89 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M075",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [],
+    "summary": "94 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M076",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [],
+    "summary": "94 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M077",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [],
+    "summary": "94 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M078",
+   {
+    "words": 104,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×2"
+    ],
+    "summary": "104 words, 8 sentences; joint \"while\" ×2"
+   }
+  ],
+  [
+   "D079",
+   {
+    "words": 111,
+    "sentences": 9,
+    "findings": [
+     "word \"fami\" ×3"
+    ],
+    "summary": "111 words, 9 sentences; word \"fami\" ×3"
+   }
+  ],
+  [
+   "D080",
+   {
+    "words": 116,
+    "sentences": 9,
+    "findings": [
+     "word \"work\" ×4"
+    ],
+    "summary": "116 words, 9 sentences; word \"work\" ×4"
+   }
+  ],
+  [
+   "Y081",
+   {
+    "words": 146,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "146 words, 10 sentences; word \"year\" ×5; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "D082",
+   {
+    "words": 92,
+    "sentences": 8,
+    "findings": [],
+    "summary": "92 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M083",
+   {
+    "words": 86,
+    "sentences": 8,
+    "findings": [],
+    "summary": "86 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D084",
+   {
+    "words": 93,
+    "sentences": 8,
+    "findings": [],
+    "summary": "93 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M085",
+   {
+    "words": 95,
+    "sentences": 8,
+    "findings": [],
+    "summary": "95 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M086",
+   {
+    "words": 97,
+    "sentences": 8,
+    "findings": [
+     "word \"keep\" ×3",
+     "joint \"while\" ×2"
+    ],
+    "summary": "97 words, 8 sentences; word \"keep\" ×3; joint \"while\" ×2"
+   }
+  ],
+  [
+   "D087",
+   {
+    "words": 86,
+    "sentences": 8,
+    "findings": [
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "86 words, 8 sentences; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "Y088",
+   {
+    "words": 154,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"back\" ×3",
+     "word \"take\" ×3"
+    ],
+    "summary": "154 words, 10 sentences; word \"year\" ×5; word \"back\" ×3; word \"take\" ×3"
+   }
+  ],
+  [
+   "D089",
+   {
+    "words": 114,
+    "sentences": 9,
+    "findings": [],
+    "summary": "114 words, 9 sentences; clean"
+   }
+  ],
+  [
+   "D090",
+   {
+    "words": 94,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×4",
+     "word \"today\" ×3"
+    ],
+    "summary": "94 words, 10 sentences; word \"year\" ×4; word \"today\" ×3"
+   }
+  ],
+  [
+   "D091",
+   {
+    "words": 94,
+    "sentences": 10,
+    "findings": [
+     "word \"month\" ×4",
+     "word \"today\" ×3"
+    ],
+    "summary": "94 words, 10 sentences; word \"month\" ×4; word \"today\" ×3"
+   }
+  ],
+  [
+   "M092",
+   {
+    "words": 90,
+    "sentences": 8,
+    "findings": [
+     "word \"week\" ×3"
+    ],
+    "summary": "90 words, 8 sentences; word \"week\" ×3"
+   }
+  ],
+  [
+   "M093",
+   {
+    "words": 98,
+    "sentences": 8,
+    "findings": [],
+    "summary": "98 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M094",
+   {
+    "words": 100,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×2"
+    ],
+    "summary": "100 words, 8 sentences; joint \"while\" ×2"
+   }
+  ],
+  [
+   "M095",
+   {
+    "words": 95,
+    "sentences": 8,
+    "findings": [],
+    "summary": "95 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D096",
+   {
+    "words": 120,
+    "sentences": 9,
+    "findings": [
+     "word \"home\" ×3"
+    ],
+    "summary": "120 words, 9 sentences; word \"home\" ×3"
+   }
+  ],
+  [
+   "D097",
+   {
+    "words": 118,
+    "sentences": 11,
+    "findings": [
+     "word \"home\" ×4"
+    ],
+    "summary": "118 words, 11 sentences; word \"home\" ×4"
+   }
+  ],
+  [
+   "D098",
+   {
+    "words": 121,
+    "sentences": 9,
+    "findings": [],
+    "summary": "121 words, 9 sentences; clean"
+   }
+  ],
+  [
+   "D099",
+   {
+    "words": 84,
+    "sentences": 8,
+    "findings": [],
+    "summary": "84 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M100",
+   {
+    "words": 108,
+    "sentences": 8,
+    "findings": [],
+    "summary": "108 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D101",
+   {
+    "words": 129,
+    "sentences": 11,
+    "findings": [
+     "word \"fami\" ×3",
+     "word \"day\" ×3"
+    ],
+    "summary": "129 words, 11 sentences; word \"fami\" ×3; word \"day\" ×3"
+   }
+  ],
+  [
+   "M102",
+   {
+    "words": 104,
+    "sentences": 8,
+    "findings": [],
+    "summary": "104 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D103",
+   {
+    "words": 88,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×4",
+     "word \"today\" ×3"
+    ],
+    "summary": "88 words, 10 sentences; word \"year\" ×4; word \"today\" ×3"
+   }
+  ],
+  [
+   "D104",
+   {
+    "words": 87,
+    "sentences": 8,
+    "findings": [],
+    "summary": "87 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D105",
+   {
+    "words": 98,
+    "sentences": 10,
+    "findings": [
+     "word \"home\" ×3"
+    ],
+    "summary": "98 words, 10 sentences; word \"home\" ×3"
+   }
+  ],
+  [
+   "M106",
+   {
+    "words": 102,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×3"
+    ],
+    "summary": "102 words, 8 sentences; joint \"while\" ×3"
+   }
+  ],
+  [
+   "Y107",
+   {
+    "words": 145,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"work\" ×3",
+     "word \"equal\" ×3"
+    ],
+    "summary": "145 words, 10 sentences; word \"year\" ×5; word \"work\" ×3; word \"equal\" ×3"
+   }
+  ],
+  [
+   "D108",
+   {
+    "words": 72,
+    "sentences": 8,
+    "findings": [],
+    "summary": "72 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D109",
+   {
+    "words": 101,
+    "sentences": 8,
+    "findings": [],
+    "summary": "101 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D110",
+   {
+    "words": 92,
+    "sentences": 8,
+    "findings": [],
+    "summary": "92 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D111",
+   {
+    "words": 93,
+    "sentences": 8,
+    "findings": [],
+    "summary": "93 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D112",
+   {
+    "words": 80,
+    "sentences": 8,
+    "findings": [],
+    "summary": "80 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D113",
+   {
+    "words": 94,
+    "sentences": 10,
+    "findings": [
+     "word \"home\" ×3"
+    ],
+    "summary": "94 words, 10 sentences; word \"home\" ×3"
+   }
+  ],
+  [
+   "M114",
+   {
+    "words": 109,
+    "sentences": 8,
+    "findings": [],
+    "summary": "109 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D115",
+   {
+    "words": 99,
+    "sentences": 8,
+    "findings": [],
+    "summary": "99 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M116",
+   {
+    "words": 97,
+    "sentences": 8,
+    "findings": [],
+    "summary": "97 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D117",
+   {
+    "words": 85,
+    "sentences": 8,
+    "findings": [
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "85 words, 8 sentences; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "M118",
+   {
+    "words": 100,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×2"
+    ],
+    "summary": "100 words, 8 sentences; joint \"while\" ×2"
+   }
+  ],
+  [
+   "M119",
+   {
+    "words": 99,
+    "sentences": 8,
+    "findings": [
+     "word \"small\" ×3"
+    ],
+    "summary": "99 words, 8 sentences; word \"small\" ×3"
+   }
+  ],
+  [
+   "M120",
+   {
+    "words": 89,
+    "sentences": 8,
+    "findings": [],
+    "summary": "89 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M121",
+   {
+    "words": 77,
+    "sentences": 8,
+    "findings": [
+     "close \"you meet …\" ×2"
+    ],
+    "summary": "77 words, 8 sentences; close \"you meet …\" ×2"
+   }
+  ],
+  [
+   "M122",
+   {
+    "words": 84,
+    "sentences": 8,
+    "findings": [
+     "word \"work\" ×3",
+     "word \"month\" ×3",
+     "word \"load\" ×3"
+    ],
+    "summary": "84 words, 8 sentences; word \"work\" ×3; word \"month\" ×3; word \"load\" ×3"
+   }
+  ],
+  [
+   "Y123",
+   {
+    "words": 159,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "159 words, 10 sentences; word \"year\" ×5; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "Y124",
+   {
+    "words": 153,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"run\" ×3",
+     "word \"deadline\" ×3",
+     "\"You\" opens 60% of sentences"
+    ],
+    "summary": "153 words, 10 sentences; word \"year\" ×5; word \"run\" ×3; word \"deadline\" ×3; \"You\" opens 60% of sentences"
+   }
+  ],
+  [
+   "D125",
+   {
+    "words": 109,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×4",
+     "word \"life\" ×3"
+    ],
+    "summary": "109 words, 10 sentences; word \"year\" ×4; word \"life\" ×3"
+   }
+  ],
+  [
+   "M126",
+   {
+    "words": 92,
+    "sentences": 8,
+    "findings": [],
+    "summary": "92 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "Y127",
+   {
+    "words": 167,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"task\" ×4",
+     "word \"take\" ×4"
+    ],
+    "summary": "167 words, 10 sentences; word \"year\" ×5; word \"task\" ×4; word \"take\" ×4"
+   }
+  ],
+  [
+   "D128",
+   {
+    "words": 107,
+    "sentences": 9,
+    "findings": [
+     "word \"take\" ×4",
+     "word \"task\" ×3",
+     "word \"work\" ×3",
+     "close \"you take …\" ×2"
+    ],
+    "summary": "107 words, 9 sentences; word \"take\" ×4; word \"task\" ×3; word \"work\" ×3; close \"you take …\" ×2"
+   }
+  ],
+  [
+   "Y129",
+   {
+    "words": 151,
+    "sentences": 11,
+    "findings": [
+     "word \"year\" ×4"
+    ],
+    "summary": "151 words, 11 sentences; word \"year\" ×4"
+   }
+  ],
+  [
+   "Y130",
+   {
+    "words": 160,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "160 words, 10 sentences; word \"year\" ×5; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "Y131",
+   {
+    "words": 154,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5"
+    ],
+    "summary": "154 words, 10 sentences; word \"year\" ×5"
+   }
+  ],
+  [
+   "D132",
+   {
+    "words": 103,
+    "sentences": 8,
+    "findings": [],
+    "summary": "103 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M133",
+   {
+    "words": 89,
+    "sentences": 8,
+    "findings": [],
+    "summary": "89 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D134",
+   {
+    "words": 111,
+    "sentences": 9,
+    "findings": [
+     "\"You\" opens 44% of sentences"
+    ],
+    "summary": "111 words, 9 sentences; \"You\" opens 44% of sentences"
+   }
+  ],
+  [
+   "D135",
+   {
+    "words": 98,
+    "sentences": 8,
+    "findings": [],
+    "summary": "98 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "Y136",
+   {
+    "words": 160,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5"
+    ],
+    "summary": "160 words, 10 sentences; word \"year\" ×5"
+   }
+  ],
+  [
+   "Y137",
+   {
+    "words": 149,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"take\" ×3",
+     "word \"learn\" ×3",
+     "word \"study\" ×3",
+     "close \"you take …\" ×2"
+    ],
+    "summary": "149 words, 10 sentences; word \"year\" ×5; word \"take\" ×3; word \"learn\" ×3; word \"study\" ×3; close \"you take …\" ×2"
+   }
+  ],
+  [
+   "Y138",
+   {
+    "words": 149,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"home\" ×4",
+     "word \"draw\" ×3",
+     "word \"closer\" ×3"
+    ],
+    "summary": "149 words, 10 sentences; word \"year\" ×5; word \"home\" ×4; word \"draw\" ×3; word \"closer\" ×3"
+   }
+  ],
+  [
+   "Y139",
+   {
+    "words": 151,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "151 words, 10 sentences; word \"year\" ×5; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "D140",
+   {
+    "words": 101,
+    "sentences": 8,
+    "findings": [],
+    "summary": "101 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D141",
+   {
+    "words": 108,
+    "sentences": 10,
+    "findings": [],
+    "summary": "108 words, 10 sentences; clean"
+   }
+  ],
+  [
+   "M142",
+   {
+    "words": 95,
+    "sentences": 8,
+    "findings": [
+     "joint \"while\" ×2"
+    ],
+    "summary": "95 words, 8 sentences; joint \"while\" ×2"
+   }
+  ],
+  [
+   "Y143",
+   {
+    "words": 146,
+    "sentences": 11,
+    "findings": [
+     "word \"year\" ×4"
+    ],
+    "summary": "146 words, 11 sentences; word \"year\" ×4"
+   }
+  ],
+  [
+   "D144",
+   {
+    "words": 104,
+    "sentences": 8,
+    "findings": [],
+    "summary": "104 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D145",
+   {
+    "words": 77,
+    "sentences": 8,
+    "findings": [],
+    "summary": "77 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M146",
+   {
+    "words": 101,
+    "sentences": 8,
+    "findings": [
+     "word \"home\" ×3",
+     "joint \"while\" ×2"
+    ],
+    "summary": "101 words, 8 sentences; word \"home\" ×3; joint \"while\" ×2"
+   }
+  ],
+  [
+   "Y147",
+   {
+    "words": 154,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"task\" ×3",
+     "word \"fami\" ×3",
+     "word \"take\" ×3"
+    ],
+    "summary": "154 words, 10 sentences; word \"year\" ×5; word \"task\" ×3; word \"fami\" ×3; word \"take\" ×3"
+   }
+  ],
+  [
+   "D148",
+   {
+    "words": 102,
+    "sentences": 8,
+    "findings": [],
+    "summary": "102 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "D149",
+   {
+    "words": 94,
+    "sentences": 8,
+    "findings": [],
+    "summary": "94 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M150",
+   {
+    "words": 88,
+    "sentences": 8,
+    "findings": [
+     "word \"week\" ×3"
+    ],
+    "summary": "88 words, 8 sentences; word \"week\" ×3"
+   }
+  ],
+  [
+   "Y151",
+   {
+    "words": 172,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "word \"take\" ×3",
+     "close \"you take …\" ×2",
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "172 words, 10 sentences; word \"year\" ×5; word \"take\" ×3; close \"you take …\" ×2; \"You\" opens 50% of sentences"
+   }
+  ],
+  [
+   "D152",
+   {
+    "words": 105,
+    "sentences": 10,
+    "findings": [
+     "word \"work\" ×3"
+    ],
+    "summary": "105 words, 10 sentences; word \"work\" ×3"
+   }
+  ],
+  [
+   "D153",
+   {
+    "words": 97,
+    "sentences": 8,
+    "findings": [],
+    "summary": "97 words, 8 sentences; clean"
+   }
+  ],
+  [
+   "M154",
+   {
+    "words": 101,
+    "sentences": 8,
+    "findings": [
+     "word \"work\" ×3"
+    ],
+    "summary": "101 words, 8 sentences; word \"work\" ×3"
+   }
+  ],
+  [
+   "Y155",
+   {
+    "words": 161,
+    "sentences": 10,
+    "findings": [
+     "word \"year\" ×5",
+     "\"You\" opens 50% of sentences"
+    ],
+    "summary": "161 words, 10 sentences; word \"year\" ×5; \"You\" opens 50% of sentences"
+   }
+  ]
+ ]
+}

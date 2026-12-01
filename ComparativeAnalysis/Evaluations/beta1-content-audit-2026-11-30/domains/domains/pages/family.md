@@ -216,7 +216,7 @@ You treat family as people with a natural claim on your time, your space and you
 **SEAT** The Rival inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION jiecai_year_branch · domain_climb.Family.lived]
 When you were small, clothes and attention were divided among several children, and you learned early to stand up for your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Steward inside the Hour Gate · Late Chapter · from 48 · 2040 · coming [POSITION zhengcai_hour_branch · domain_climb.Family.ahead]
@@ -259,7 +259,7 @@ At home you fight your family's battles, and you take on their problems before t
 **SEAT** The General inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION qisha_year_branch · domain_climb.Family.lived]
 In your first years you quietly took on burdens most children never meet, heavy demands and worries beyond your age. By your teens you were the person your household turned to in a bad week, holding firm when others gave way.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Steward and the Artisan in your Hour Gate · Late Chapter · from 48 · 2040 · in plain view · coming [POSITION zhengcai_hour_stem · domain_climb.Family.ahead]
@@ -317,7 +317,7 @@ You make your household gentle, with voices kept low and nobody left out. Becaus
 **SEAT** The Steward and the Virtuoso in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengcai_year_stem · domain_climb.Family.lived]
 Someone in your first home kept the household running on plans and a careful budget, and you watched closely. By your teens you were the child trusted with the money, the keys or the younger ones.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Sage inside the Day Gate · Home Chapter · from 35 · 2027 · coming [POSITION zhengyin_day_branch · domain_climb.Family.ahead]
@@ -369,7 +369,7 @@ At home you fight your family's battles, and you take on their problems before t
 **SEAT** The General inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION qisha_year_branch · domain_climb.Family.lived]
 In your first years you quietly took on burdens most children never meet, heavy demands and worries beyond your age. By your teens you were the person your household turned to in a bad week, holding firm when others gave way.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Alchemist inside the Hour Gate · Late Chapter · from 48 · 2040 · coming [POSITION pianyin_hour_branch · domain_climb.Family.ahead]
@@ -409,7 +409,7 @@ The expectations you grew up with stay with you, and you feel uneasy when a fami
 **SEAT** The Sage and the Magistrate in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengyin_year_stem · domain_climb.Family.lived]
 When you were small, a gentle adult watched over you and helped with your schoolwork. By your teens you had picked up their manners and their love of learning, and people outside the house saw it in you.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **NOTE**
@@ -449,7 +449,7 @@ You rely on your family more than on friends, because help between you has come 
 **SEAT** The Magistrate and the Steward in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengguan_year_stem · domain_climb.Family.lived]
 Rules at home were spoken aloud when you were small, and someone older made sure everyone kept them. By your teens you knew exactly what was expected of you and met most of it, keeping a few doubts to yourself.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Magistrate and the Twin in your Hour Gate · Late Chapter · from 48 · 2041 · in plain view · coming [POSITION zhengguan_hour_stem · domain_climb.Family.ahead]
@@ -495,7 +495,7 @@ The expectations you grew up with stay with you, and you feel uneasy when a fami
 **SEAT** The Sage and the Magistrate in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengyin_year_stem · domain_climb.Family.lived]
 When you were small, a gentle adult watched over you and helped with your schoolwork. By your teens you had picked up their manners and their love of learning, and people outside the house saw it in you.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The General inside the Hour Gate · Late Chapter · from 48 · 2041 · coming [POSITION qisha_hour_branch · domain_climb.Family.ahead]
@@ -541,7 +541,7 @@ You hold your family together through comfort, the visit kept and the favour don
 **SEAT** The Horizon and the Artisan in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION piancai_year_stem · domain_climb.Family.lived]
 An older relative kept an open door at home and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The General and the Steward in your Hour Gate · Late Chapter · from 48 · 2041 · in plain view · coming [POSITION qisha_hour_stem · domain_climb.Family.ahead]
@@ -596,7 +596,7 @@ Family is your shelter, the place you go back to and the people you look after i
 **SEAT** The Steward and the Sage in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengcai_year_stem · domain_climb.Family.lived]
 Someone in your first home kept the household running on plans and a careful budget, and you watched closely. By your teens you were the child trusted with the money, the keys or the younger ones.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Artisan and the Magistrate in your Hour Gate · Late Chapter · from 48 · 2042 · in plain view · coming [POSITION shishen_hour_stem · domain_climb.Family.ahead]
@@ -654,7 +654,7 @@ You hold your family together through comfort, the visit kept and the favour don
 **SEAT** The Artisan inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION shishen_year_branch · domain_climb.Family.lived]
 When you were small, food and warmth were on hand every day, given before anyone thought to ask. By your teens you judged every home by how it felt to walk into.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Twin and the Horizon in your Hour Gate · Late Chapter · from 48 · 2042 · in plain view · coming [POSITION bijian_hour_stem · domain_climb.Family.ahead]
@@ -709,7 +709,7 @@ You love your family most easily where you are allowed to disagree, and a home t
 **SEAT** The Horizon and the Virtuoso in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION piancai_year_stem · domain_climb.Family.lived]
 An older relative kept an open door at home and spent widely on whoever came through it. Growing up you learned both the warmth of that generosity and what it cost the household.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Steward inside the Hour Gate · Late Chapter · from 48 · 2043 · coming [POSITION zhengcai_hour_branch · domain_climb.Family.ahead]
@@ -770,7 +770,7 @@ Your home is where your family ends up, for meals and holidays and the nights so
 **SEAT** The Rival inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION jiecai_year_branch · domain_climb.Family.lived]
 When you were small, clothes and attention were divided among several children, and you learned early to stand up for your part. By your teens you could win a share and hand it straight back, knowing exactly who had taken more.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Artisan inside the Day Gate · Home Chapter · from 35 · 2030 · coming [POSITION shishen_day_branch · domain_climb.Family.ahead]
@@ -825,7 +825,7 @@ You keep close ties with relatives who live far away, and you are the one who ca
 **SEAT** The Magistrate and the Horizon in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengguan_year_stem · domain_climb.Family.lived]
 Rules at home were spoken aloud when you were small, and someone older made sure everyone kept them. By your teens you knew exactly what was expected of you and met most of it, keeping a few doubts to yourself.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Artisan and the Artisan in your Hour Gate · Late Chapter · from 48 · 2043 · in plain view · coming [POSITION shishen_hour_stem · domain_climb.Family.ahead]
@@ -868,7 +868,7 @@ You stand level with your relatives, present and practical and never fussy. Beca
 **SEAT** The Steward and the Twin in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengcai_year_stem · domain_climb.Family.lived]
 Someone in your first home kept the household running on plans and a careful budget, and you watched closely. By your teens you were the child trusted with the money, the keys or the younger ones.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Virtuoso inside the Hour Gate · Late Chapter · from 48 · 2044 · coming [POSITION shangguan_hour_branch · domain_climb.Family.ahead]
@@ -920,7 +920,7 @@ You love your family most easily where you are allowed to disagree, and a home t
 **SEAT** The Virtuoso inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION shangguan_year_branch · domain_climb.Family.lived]
 As a child you questioned the house rules that everyone else accepted, and you said so out loud. You reached your teens with a name for being difficult and a sharp sense of which opinions to keep to yourself.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Alchemist inside the Hour Gate · Late Chapter · from 48 · 2045 · coming [POSITION pianyin_hour_branch · domain_climb.Family.ahead]
@@ -969,7 +969,7 @@ You run your household on clear duties and fair rules, and the people in it know
 **SEAT** The Virtuoso inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION shangguan_year_branch · domain_climb.Family.lived]
 As a child you questioned the house rules that everyone else accepted, and you said so out loud. You reached your teens with a name for being difficult and a sharp sense of which opinions to keep to yourself.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Magistrate inside the Day Gate · Home Chapter · from 35 · 2032 · coming [POSITION zhengguan_day_branch · domain_climb.Family.ahead]
@@ -1027,7 +1027,7 @@ You show love to your family through ideas and help with problems more than thro
 **SEAT** The Alchemist inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION pianyin_year_branch · domain_climb.Family.lived]
 Instead of the usual fuss you got books, questions and hours of silence from an adult in the house who lived in their own head. What you took from it was the habit of working out your own puzzles before you thought to ask anyone else.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Virtuoso inside the Hour Gate · Late Chapter · from 48 · 2045 · coming [POSITION shangguan_hour_branch · domain_climb.Family.ahead]
@@ -1070,7 +1070,7 @@ You keep your household running, the cupboards full and the bills paid before th
 **SEAT** The Twin and the General in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION bijian_year_stem · domain_climb.Family.lived]
 Someone you looked up to at home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Steward inside the Day Gate · Home Chapter · from 35 · 2033 · coming [POSITION zhengcai_day_branch · domain_climb.Family.ahead]
@@ -1122,7 +1122,7 @@ You rely on your family more than on friends, because help between you has come 
 **SEAT** The Sage and the Steward in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengyin_year_stem · domain_climb.Family.lived]
 When you were small, a gentle adult watched over you and helped with your schoolwork. By your teens you had picked up their manners and their love of learning, and people outside the house saw it in you.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Twin inside the Hour Gate · Late Chapter · from 48 · 2047 · coming [POSITION bijian_hour_branch · domain_climb.Family.ahead]
@@ -1174,7 +1174,7 @@ You rely on your family more than on friends, because help between you has come 
 **SEAT** The Steward inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION zhengcai_year_branch · domain_climb.Family.lived]
 As a child you knew that money at home was handled carefully and that nothing was spent without a reason. Early on you counted your own money and saved it the way the household did.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Twin and the Rival in your Hour Gate · Late Chapter · from 48 · 2049 · in plain view · coming [POSITION bijian_hour_stem · domain_climb.Family.ahead]
@@ -1226,7 +1226,7 @@ The expectations you grew up with stay with you, and you feel uneasy when a fami
 **SEAT** The Magistrate inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION zhengguan_year_branch · domain_climb.Family.lived]
 You knew the rules of your first home without being told, and you rarely needed correcting. You came into your teens holding yourself to an older relative's standards as strictly as if they were your own.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Twin inside the Hour Gate · Late Chapter · from 48 · 2050 · coming [POSITION bijian_hour_branch · domain_climb.Family.ahead]
@@ -1275,7 +1275,7 @@ You keep close ties with relatives who live far away, and you are the one who ca
 **SEAT** The Horizon inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION piancai_year_branch · domain_climb.Family.lived]
 In your first years your family was spread out, and visits and phone calls did the work of living nearby. You grew up able to go months without seeing a relative and pick up exactly where you left off.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Steward and the Rival in your Hour Gate · Late Chapter · from 48 · 2051 · in plain view · coming [POSITION zhengcai_hour_stem · domain_climb.Family.ahead]
@@ -1333,7 +1333,7 @@ You run your household on clear duties and fair rules, and the people in it know
 **SEAT** The Artisan inside the Year Gate · Early Chapter · birth to 15 · lived [POSITION shishen_year_branch · domain_climb.Family.lived]
 When you were small, food and warmth were on hand every day, given before anyone thought to ask. By your teens you judged every home by how it felt to walk into.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Magistrate inside the Day Gate · Home Chapter · from 35 · 2038 · coming [POSITION zhengguan_day_branch · domain_climb.Family.ahead]
@@ -1425,7 +1425,7 @@ You treat family as people with a natural claim on your time, your space and you
 **SEAT** The Steward and the Rival in your Year Gate · Early Chapter · birth to 15 · in plain view · lived [POSITION zhengcai_year_stem · domain_climb.Family.lived]
 Someone in your first home kept the household running on plans and a careful budget, and you watched closely. By your teens you were the child trusted with the money, the keys or the younger ones.
 
-**GAP ROW** Rising Chapter · 16 to now · no Family seat. [TEMPLATED tpl_domains · domain_gaps.Family.month]
+**GAP ROW** Rising Chapter · 16 to now · no Family seat. (Seeker view only: the Advisor view shows the decade line in its place, AU-10) [TEMPLATED tpl_domains · domain_gaps.Family.month]
 From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.
 
 **SEAT** The Horizon inside the Hour Gate · Late Chapter · from 48 · 2053 · coming [POSITION piancai_hour_branch · domain_climb.Family.ahead]
