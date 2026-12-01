@@ -185,3 +185,25 @@ Eight of fifteen reach 80. Below the bar: onboarding, Stars, Blueprint, Almanac,
 **Owner rulings, 2026-12-01: GD5 A (the handscroll), GD7 A (the seals 宫 运 星 局), GD6 A (the scenes keep the paintings borrowed from each section).** The owner also asked for better illustrations for the three tools. One test is painted, `tool_consultant` (a teapot and two cups on a low table), as a square album leaf with one object seen close; the tools row is rebuilt as three album leaves with no card, each with a seal (問 省 典, the glyphs the old Guidance tiles already used). Self-Report and the Codex keep their earlier paintings until the owner approves the look (ART3); their proposed subjects are in the prompts JSON.
 
 **Guidance, the tools and the tap affordance (owner 2026-12-01).** The three tools are boxed rows (a card each: the painted leaf, a seal, the verb, the name, a line, the black arrow button), so they read as things to tap. Every scene on the scroll carries "Read {name}" with the black arrow button. The owner liked the tea table and named the other two subjects ("Bazi codex should be a thick book and the self-report can be an ancient mirror or water reflection"), so both are painted: `tool_codex` (a thick thread-bound book with inkstone and brush) and `tool_selfreport` (an ancient bronze mirror reflecting a plum branch). All three are placed on the Guidance page. Open: ART4, whether each tool's own page takes its new painting as the header.
+
+## 9 · Owner rulings on record, 2026-12-01 (Beta 1 design pass, given in session_01YXTNNT8DuewSUcaXr48n1b)
+
+Recorded before any further work, at the owner's request. Everything stays on the dev link behind `DP2` unless a row says otherwise.
+
+| Code | Ruling | The owner's words where they add to the code | State |
+|---|---|---|---|
+| ART3 | A: the three tool paintings approved (tea table, bronze mirror, thick book) | | Built |
+| ART4 | A: each tool's own page takes its new painting as the header | | To build |
+| GD1 | A: Domains, Life Chapters, Stars and the Blueprint live in Guidance | | Built |
+| GD5 | A: the handscroll | "make sure the reading arrow buttons are more obvious to see" | Built; arrows to strengthen |
+| GD6 | A: the scenes keep the paintings borrowed from each section | | Built |
+| GD7 | A: the seals 宫 运 星 局 | | Built |
+| ART2 | A: the two compatibility looks approved; paint the other four checking pairs | | To paint (4) |
+| OB2 | A: the birth step painting sits at the head of the step, behind the question | | To build, then paint the other five steps |
+| OB1, BP1, CP1, CP2, ST1, IL1, IL5 | A (IL5 A: the Domains painted scrolls as built) | | BP1, CP1, CP2, ST1 to build |
+| Compatibility page | Redesign | "1. 2 user's profile should be simple as just their day master sign, no need for the background thumbnail. 2. The black box at the bottom should be gone 3. the teaser box should have a button to tap into to read, and the teaser should be short" | To build |
+| AL1 | The week on the Almanac hub | "the week section's column chart looks not compatible with our asethetic. If you were to show a week, just show what days are represented by the energy and no need to show the colomns, make sure the asethetic is consistent across the page" | To build |
+| AL2 | A, renamed | "name it as advice and give it a icon for advice session such as a ancient chinese brush" | To build |
+| IL4 | "Remove daily draw" | Read as option B: remove it from elementum.life too. That changes the live site, so it is done as its own commit and reported | To do |
+| EN1 | Not answered. The energy cover stays as built (option A) | | Built |
+| GD3 | Settled by the owner's note: the page is titled "Guidance" | | Built |
