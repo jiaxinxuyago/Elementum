@@ -1,0 +1,84 @@
+<title>Beta 1 Audit Rulings: Life Chapters and Stars</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* layout: one phone-width column; a score strip, then ruling cards in reader-impact order */
+:root{--bg:#f6f5f2;--card:#ffffff;--fg:#1d2126;--mute:#5d6670;--line:#dcdad3;--acc:#1f5f6b;--accbg:#e3eff0;--warn:#8a4b12;--warnbg:#f6ead9;--q:#eef0ec}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14181b;--card:#1d2327;--fg:#e8eaeb;--mute:#9aa4ab;--line:#30383d;--acc:#7cc4cf;--accbg:#1c3338;--warn:#e3b27a;--warnbg:#3a2c1a;--q:#232a2e;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14181b;--card:#1d2327;--fg:#e8eaeb;--mute:#9aa4ab;--line:#30383d;--acc:#7cc4cf;--accbg:#1c3338;--warn:#e3b27a;--warnbg:#3a2c1a;--q:#232a2e;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif;padding-block:20px 48px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:680px;margin:0 auto;display:flex;flex-direction:column;gap:16px}
+h1{font:600 24px/1.2 "Space Grotesk",system-ui,sans-serif;margin:0;text-wrap:balance}
+h2{font:600 19px/1.25 "Space Grotesk",system-ui,sans-serif;margin:18px 0 0;text-wrap:balance}
+p{margin:0}.mute{color:var(--mute)}
+.scores{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px}
+.sc b{font:600 26px/1 "Space Grotesk",sans-serif;font-variant-numeric:tabular-nums;display:block;margin:4px 0}
+.sc small{color:var(--mute);display:block}
+.lab{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.r{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;display:flex;flex-direction:column;gap:9px}
+.code{font:600 12px/1 "Space Grotesk",sans-serif;letter-spacing:.04em;color:var(--acc);background:var(--accbg);padding:5px 8px;border-radius:6px;align-self:flex-start}
+.code.eng{color:var(--warn);background:var(--warnbg)}
+.r h3{font:600 16px/1.3 Inter,sans-serif;margin:0;text-wrap:balance}
+.q{background:var(--q);border-radius:8px;padding:9px 11px;font-size:14px}
+.opts{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.opts li{display:grid;grid-template-columns:22px 1fr;gap:6px;font-size:14px}
+.opts li b{font-family:"Space Grotesk",sans-serif}
+.opts li:first-child{font-weight:500}
+.opts li:first-child span::after{content:" (recommended)";color:var(--acc);font-weight:600}
+.ans{background:var(--card);border:1px dashed var(--acc);border-radius:10px;padding:12px;font-size:14px;word-break:break-word}
+.ans code{font:500 13px/1.6 ui-monospace,Menlo,monospace;user-select:all}
+</style>
+<main>
+<div><p class="lab">Beta 1 content audit · 1 December 2026</p>
+<h1>Life Chapters and Stars: what the auditors found, and what needs your call</h1></div>
+<p>Independent auditors read 111 Life Chapters pages and 120 Stars pages as a reader sees them. Small fixes (19 and 43 lines) are being landed without you. The rows below change a rule or rebuild many lines, so they wait for your code. Nothing here is done yet.</p>
+<div class="scores">
+<div class="sc"><span class="lab">Life Chapters</span><b>3.27</b><small>was 3.11 · pass mark 3.5</small><small>11 major · 73 minor · 19 small</small></div>
+<div class="sc"><span class="lab">Stars</span><b>3.54</b><small>first audit · pass mark 3.5</small><small>10 major · 45 minor · 43 small</small></div>
+</div>
+<p class="mute">Scores are the auditors' mean out of 5 for how the page reads against The Pattern (4 is equal to it). Both sections score lowest on repetition down one page (2.69 and 2.59). The star calculations themselves checked clean: all 19 stars match the classical tables in every cell.</p>
+<div class="ans"><span class="lab">To accept every recommendation</span><br><code>CS-ALL A</code><br><span class="mute">Or answer row by row, for example "P-1 A, LC-1 B". Anything you leave out stays open.</span></div>
+
+<h2>Shared by both sections</h2>
+<div id="shared"></div>
+<h2>Life Chapters</h2>
+<div id="lc"></div>
+<h2>Stars</h2>
+<div id="st"></div>
+<h2>Engine and app behaviour</h2>
+<p class="mute">These change what the app computes or shows, not the wording.</p>
+<div id="eng"></div>
+</main>
+<script>
+const R={shared:[
+["P-1","May a line say the reader has or had a partner?","“A partner looked after you.” “You and a partner stayed strongly drawn to each other.”","15 of 20 Home Chapter lines and 53 of 54 Day Gate star readings state a partner as a fact, in the past or present tense. A single reader reads a false sentence about their own life. Every auditor in both sections filed it on their own.",["No. Past and present lines speak of the reader at home and “the people you live with”. Lines about what is still ahead, and the Love domain, keep “a partner”. Rebuild about 50 lines.","Keep “a partner” in every tense, as first ruled."]],
+["P-2","May a line say what will happen to the reader in a named year or decade?","“You leave a role or a team you have outgrown this year, by your choice or by theirs.” “That year someone senior takes your side right when you need it.” “Your effort pays back promptly.”","The product rule is “not what will happen to you, but how to use what you have”. Nine year lines state a dated event, about 16 welcome lines promise a payoff, and 14 star lines say what arrives. The year lines also show on Your Almanac’s Year page.",["No. Each line says what the reader does with the energy and what it asks of them, and stops before the event or the return. Rebuild about 39 lines, and add the check to the gates.","Rebuild only the worst (the two job and home lines, the Action year lines, the star year lines). About 20 lines.","Keep them."]],
+["P-3","What does a reader under 16 see?","“With money to manage and a household that leans on it” (age 11). A love line under a year for a reader of 8.","Readers aged 8 to 15 get adult text about bills, jobs and partners on Life Chapters, and romance guests on Stars. The year picker lets them sign up. Whether they should see these pages at all is a product question.",["Hide the Career, Wealth and Love lines and the romance guests for a reader under 16 now (code only), and write the child lines in the next batch (about 28 lines).","Close both pages to readers under 16 with one plain line in their place.","Leave as it is."]],
+["P-4","How is repetition down one page brought down?","“This chapter” in 10 lines on one page. “Through your twenties” opens 18 of 18 lines of one kind. 40 of 68 past readings end “You still …”.","Each line passes alone, but a page is built from many lines of one kind, so it reads as one sentence frame down the screen. It is the lowest score in both sections.",["One rewrite pass under a per-page check that refuses a third use of one opener or carry word. About 240 lines across both sections, mostly first and last clauses, no change of meaning.","Fix it in the layout only (the shorter Life Chapters page), with no rewriting.","Keep."]],
+],lc:[
+["LC-1","Rebuild the nine “Working with it” lines with the reader as the subject?","“This chapter presses on you from outside.”","Nine of ten open with the chapter acting on the reader, the form your chapter-name ruling fails. The line is on every page with a current chapter.",["Rebuild the nine on the one that passes (“You find your tongue and your appetite looser this chapter …”).","Keep them."]],
+["LC-2","Rebuild the 20 “Underneath” lines?","“You put the Wood down and it comes back, because the Water underneath keeps feeding it.”","Every one treats an element as an object the reader lifts or puts down. They are the weakest prose on each page and show two to four times a page.",["Rebuild the 20 on one rule (what the reader notices, then both elements and the relation), and write their second variants in the same pass. 32 lines in all, fewer than the 56 on the open list.","Write the 56 second variants on the present model.","Show the line once a page, with no new writing."]],
+["LC-3","What does a past decade that began at age 11 to 15 read?","“The company of equals, colleagues and friends who matched your pace” (ages 11 to 20).","A decade that starts at 10 or younger gets the child line. One that starts at 11 to 15 gets the adult line about colleagues, a boss and bills, in the reader’s school years.",["Write a third form for these decades (10 lines: school, friends, a first job at most), and take “When you were small” out of three lines that run to 18.","Reword the ten adult lines to fit any age from 11.","Leave as it is."]],
+["LC-4","Element names that read literally","“You lived on Earth.” “You rest under Fire.”","The element name is dropped into a phrase where its everyday meaning takes over. About 10 lines.",["Reword the ten and make the gate refuse “on”, “under”, “bring” and “shaped by” before an element name.","Reword the ten only."]],
+["LC-5","Do the Body lines keep their amount words?","“A strength your chart runs short of.” “A chart already brimming with it.”","The Underfueled Body year line uses the lack wording you removed elsewhere. The release lines state an amount, which for Body is the point.",["Rewrite the one Underfueled line with welcome words. The release lines keep one plain amount phrase.","Remove amount words from every Body line (about 12).","Keep all."]],
+["LC-6","Tighten what each of the five functions owns?","“One finished over several begun” appears for all five. Body, Expression and Order all resolve to “an hour alone”.","The five functions should read as five different forces. Three Career lines could swap labels unnoticed.",["Give each function one act only it owns. About 27 lines, in the same pass as P-4.","Fix only the five lines that use another function’s act."]],
+],st:[
+["ST-1","How does the Red Matchmaker differ from the Blossom Charmer?","“Drew attention you never chose” (on the Red Matchmaker).","The Red Matchmaker is the wedding star, one bond and its joy. It carries the Blossom Charmer’s cost and close in most lines, so the two guests read as one. All five auditors filed it.",["The Red Matchmaker is one to one: a strong feeling for one person, its cost the feeling left unsaid. Unasked attention belongs to the Blossom Charmer only. Rebuild about 10 lines.","Rewrite only where the two share a gate.","Keep both."]],
+["ST-2","What may a gate phrase say about the age span?","“In your later years” (said from age 48). “Through your twenties” (for ages 16 to 34). “Working years”.","Three stock phrases misstate the span. Readers of 48 to 55 are told they are old.",["Each phrase is true at both ends of its span. Swap the opening clause in about 55 lines.","Fix “later years” only (19 lines).","Keep."]],
+["ST-3","What does the Empty Seat note say, and how often?","“Its gift reaches you late and light, because it shares a place with the Empty Seat.”","It says “late” under readings that say the gift came early, is in the present tense under past readings, and repeats up to eight times on a page. The classics have the void lessen a star, not delay it.",["Size, not time (“runs lighter”), with a past form. Shown once per card, and once on the Empty Seat’s own card when three or more cards carry it. Four short lines and a small code change.","The four new lines only, shown as often as now.","Shown once per card only, wording unchanged."]],
+["ST-4","What does the decade chip say when the decade is the next one?","“This decade brings …” on a card labelled with the next decade.","Every chip says “This decade”, including on the reader’s next decade.",["No time word in the chip, since the label gives the decade. Rewrite the 18 chips.","Write a second chip for the next decade (18 new lines and a code change).","Keep."]],
+["ST-5","What counts as a pattern from the reader’s past?","“As a child you moved houses or schools several times.”","About 16 lines state an outside fact: house moves, younger siblings, a senior colleague. The classics give a tendency, not a record, and one wrong fact loses the reader.",["The reader’s own repeated behaviour in that span, never an event, a possession or a person who must have existed. Rewrite 12 lines.","Rewrite only the five that most auditors filed.","Keep."]],
+["ST-6","A guest who visits two of the five years shown","The same year line printed word for word under 2027 and 2030.","When a guest visits two or three of the years, or two decades running, the same line prints under each.",["One row per guest with every year in its label. Code only, no new text.","Write a second variant per year line.","Keep."]],
+["ST-7","Age-bound words in decade and year lines","“That year you handle exams, applications and anything written with ease” (shown to a reader of 74).","These lines show at any age, so “you get paid”, “exams” and “someone senior” reach readers of 8 and of 80.",["Rewrite about 10 lines to hold at any age (no pay, exams, seniors, admirers).","Keep."]],
+],eng:[
+["E-1","Readers with no birth hour lose guests","A reader born 1992-05-25 with no hour: 2026 brings two guests and the page shows none.","With the hour unknown, the app still counts stars on the unread hour as already in the chart, so a guest that sits only there gets no card and no year or decade line. It affects 466 of 802 no-hour charts tested, and Life Chapters and the Almanac use the same call. It reads as a bug.",["Fix it: an unknown hour is not counted.","Leave as it is."],1],
+["E-2","Readers of 76 and over lose the current decade","The line above still names the decade.","A cut-off at age 75 drops the current decade from Life Chapters for older readers. Confirmed in code.",["Fix it.","Leave as it is."],1],
+["E-3","“A helper is on the way”","The title can rest on the Blossom Charmer alone, which the classics do not call a helper.","380 of 3,000 charts tested get the title for a mixed guest.",["Change the title to a neutral “A guest is on the way” (plural when several).","Keep."],1],
+["E-4","Three school choices in how stars are counted","The void read from the day only; a returning guest not listed again; a base branch lit by the other base.","Each is a choice between classical schools, not an error. None is new; the auditors only noted them.",["Keep all three as built.","Bring them back as separate rulings."],1],
+["E-5","Year guests and the start of the year","The year turns at the start of spring (about 4 February), and the page labels guests by calendar year.","For about 34 days each January the guests under the new year’s number are not yet in force.",["Keep the calendar label and add the span in small type (“from 4 February”).","Keep as it is.","Switch the list at the start of spring."],1],
+]};
+for(const [id,rows] of Object.entries(R)){const el=document.getElementById(id);el.style.cssText="display:flex;flex-direction:column;gap:12px;margin-top:10px";
+for(const [c,t,ex,why,opts,eng] of rows){const d=document.createElement("div");d.className="r";
+d.innerHTML=`<span class="code${eng?" eng":""}">${c}</span><h3>${t}</h3><div class="q">${ex}</div><p>${why}</p><ul class="opts">${opts.map((o,i)=>`<li><b>${"ABC"[i]}</b><span>${o}</span></li>`).join("")}</ul>`;el.appendChild(d);}}
+</script>
