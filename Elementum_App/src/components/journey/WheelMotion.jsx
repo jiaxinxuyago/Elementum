@@ -70,7 +70,7 @@ const arcPath = (a0, a1, rad) => { const [x0, y0] = pt(a0, rad); const [x1, y1] 
 
 // VARIANTS UNDER REVIEW (owner 2026-12-01: the vector rim "makes it less fit with the Chinese ink stroke
 // aesthetics"). The dev site reads localStorage elm.dev.wmzone: rim (as shipped) | wash | brush | bloom | break.
-const zoneVariant = () => { try { return localStorage.getItem('elm.dev.wmzone') || 'taichi'; } catch { return 'taichi'; } };
+const zoneVariant = () => { try { return localStorage.getItem('elm.dev.wmzone') || 'taichibw:pale'; } catch { return 'taichibw:pale'; } };
 const RING = 103;   // where the sign's own brushed ring sits, in wheel units
 const COL = { release: '#a85c48', grow: '#4a7a52' };
 // a brushed sweep: a filled shape along the arc, heavy where the brush lands and thinning to a point
@@ -79,7 +79,7 @@ const brushPath = (a0, a1, rad, w0, w1) => {
   for (let k = 0; k <= n; k++) { const t = k / n; const a = a0 + (a1 - a0) * t; const w = w1 + (w0 - w1) * Math.pow(1 - t, 0.75) * (0.35 + 0.65 * Math.sin(Math.min(1, t * 9) * Math.PI / 2)); out.push(pt(a, rad + w)); inn.unshift(pt(a, rad - w * 0.8)); }
   return `M${[...out, ...inn].map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(' L')} Z`;
 };
-function Zones({ arcs, on, dots, coreEl = 'metal' }) {
+function Zones({ arcs, on, dots, coreEl = 'metal', still = false }) {
   if (!arcs) return null;
   const v = zoneVariant();
   const keys = ['release', 'grow'].filter((k) => arcs[k]);
@@ -103,15 +103,24 @@ function Zones({ arcs, on, dots, coreEl = 'metal' }) {
       {/* TAICHI IN BLACK AND WHITE (owner 2026-12-01): the same two strokes in ink and in paper white. Black is
           Release (yin, let go) and white is Grow (yang, bring in); the white stroke carries a hair of ink at its edge
           so it reads on the paper. */}
-      {v.startsWith('taichibw') ? keys.map((k) => { const d = brushPath(arcs[k][0] + (keys.length === 2 ? 3 : 0), arcs[k][1] + (keys.length === 2 ? 20 : 0), RING, 13, 0.9);
-        if (k === 'release') return <path key={k} d={d} fill="#26221d" fillOpacity="0.86" filter="url(#wm-dry)" />;
-        // the light stroke, with no contour (owner 2026-12-01: the hairline "gives less of a stroke feeling")
-        const light = v.split(':')[1] || 'outline';
-        if (light === 'pale') return <path key={k} d={d} fill="#6f675c" fillOpacity="0.36" filter="url(#wm-dry)" />;                                   // pale ink, the same ink thinned with water
-        if (light === 'white') return <g key={k}><path d={d} fill="#5a4a36" fillOpacity="0.22" filter="url(#wm-soft)" transform="translate(0 1)" /><path d={d} fill="#fffdf7" filter="url(#wm-dry)" /></g>;   // white pigment, lifted by a soft shadow
-        if (light === 'gold') return <path key={k} d={d} fill="#b08a4a" fillOpacity="0.78" filter="url(#wm-dry)" />;                                  // gold, as on a mounted scroll
-        if (light === 'own') return <path key={k} d={d} style={{ fill: `var(--${coreEl}Deep, #8b7355)` }} fillOpacity="0.8" filter="url(#wm-dry)" />;   // the sign's own colour
-        return <g key={k}><path d={d} fill="#3b342c" fillOpacity="0.5" stroke="#3b342c" strokeOpacity="0.5" strokeWidth="1.6" filter="url(#wm-dry)" /><path d={d} fill="#fffdf6" fillOpacity="0.97" /></g>; }) : null}
+      {v.startsWith('taichibw') ? keys.map((k, idx) => { const a0 = arcs[k][0] + (keys.length === 2 ? 3 : 0); const a1 = arcs[k][1] + (keys.length === 2 ? 20 : 0); const d = brushPath(a0, a1, RING, 13, 0.9);
+        const light = v.split(':')[1] || 'pale';
+        // each stroke is drawn by the brush: a mask sweeps along its arc from the head to the tail (black first,
+        // the pale one a beat after), and is lifted the same way, faster, when the view goes back to Dominance
+        const sweep = (
+          <mask id={`wm-sw-${k}`} maskUnits="userSpaceOnUse" x="-20" y="-20" width="360" height="360">
+            <motion.path d={arcPath(a0 - 4, a1 + 6, RING)} fill="none" stroke="#fff" strokeWidth="44" strokeLinecap="butt"
+              initial={false} animate={{ pathLength: on ? 1 : 0 }}
+              transition={still ? { duration: 0 } : on ? { duration: 0.95, ease: [0.3, 0.05, 0.2, 1], delay: 0.36 + idx * 0.22 } : { duration: 0.4, ease: 'easeIn' }} />
+          </mask>
+        );
+        const ink = k === 'release'
+          ? <path d={d} fill="#26221d" fillOpacity="0.86" filter="url(#wm-dry)" />
+          : light === 'white' ? <g><path d={d} fill="#5a4a36" fillOpacity="0.22" filter="url(#wm-soft)" transform="translate(0 1)" /><path d={d} fill="#fffdf7" filter="url(#wm-dry)" /></g>
+            : light === 'gold' ? <path d={d} fill="#b08a4a" fillOpacity="0.78" filter="url(#wm-dry)" />
+              : light === 'own' ? <path d={d} style={{ fill: `var(--${coreEl}Deep, #8b7355)` }} fillOpacity="0.8" filter="url(#wm-dry)" />
+                : <path d={d} fill="#6f675c" fillOpacity="0.4" filter="url(#wm-dry)" />;   // pale ink (owner WM13 C): the same ink thinned with water
+        return <g key={k}>{sweep}<g mask={`url(#wm-sw-${k})`}>{ink}</g></g>; }) : null}
       {v === 'rim' ? keys.map((k) => (
         <g key={k}>
           <path d={arcPath(arcs[k][0] + 5, arcs[k][1] - 5, WR)} fill="none" stroke={COL[k]} strokeWidth="78" strokeOpacity="0.2" filter="url(#wm-soft)" />
@@ -188,7 +197,7 @@ export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerC
       style={hidden ? { opacity: 0, pointerEvents: 'none' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
       <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={onSeal} />
       {/* the two zones of the relations view (owner WM3, 2026-12-01): a wash of ink behind each side of the ring */}
-      <Zones arcs={wheelArcs(m, g)} on={sides && !focus} coreEl={(m.els.find((r) => r.isCore) || {}).el} dots={m.els.map((r) => ({ el: r.el, ang: layout[r.el].ang, pole: g.rows[r.el].pole }))} />
+      <Zones arcs={wheelArcs(m, g)} on={sides && (!focus || zoneVariant().startsWith('taichi'))} still={still} coreEl={(m.els.find((r) => r.isCore) || {}).el} dots={m.els.map((r) => ({ el: r.el, ang: layout[r.el].ang, pole: g.rows[r.el].pole }))} />
       {m.els.map((r) => (
         <Dot key={r.el} r={r} target={layout[r.el]} order={order[r.el]} row={g.rows[r.el]} still={still}
           focus={focus === r.el} dim={!!focus && focus !== r.el} onTap={onDot} fnNoun={fnNoun} Use={Use} Disc={Disc} />
