@@ -2062,7 +2062,7 @@
   "page_count": 2,
   "key": "STAR lu · reading.month.now",
   "quote": "what you can do",
-  "problem": "The landed gate bans \"often you\" and \"sometimes you\" but not \"often\", \"at times\" or \"you can\" inside a sentence, so 14 units carry a hedge or \"you can\". Thirteen are fixed by the TWEAK rows; lu · reading.month.now (\"what you can do\") has its own MINOR row.",
+  "problem": "The landed gate bans \"often you\" and \"sometimes you\" but not \"often\", \"at times\" or \"you can\" inside a sentence, so 15 units carry a hedge or \"you can\". Fourteen are fixed by the TWEAK rows; lu · reading.month.now (\"what you can do\") has its own MINOR row.",
   "fix": "Add \"often\", \"at times\", \"rarely\" as hedges and \"you can\" / \"you both can\" to the gate's ban list, so the next batch cannot land them.",
   "auditors": [
    "cross"

@@ -140,7 +140,7 @@ M('yima reading.hour.now', ['SC-030'])
 M('huagai line', ['SA-032'])
 n += 1
 add(f'N{n:02d}', 'MINOR', 'Voice (hedges, "you can") · the handoff gate', [S('lu reading.month.now')], ['X-029'], 'what you can do',
-    'The landed gate bans "often you" and "sometimes you" but not "often", "at times" or "you can" inside a sentence, so 14 units carry a hedge or "you can". Thirteen are fixed by the TWEAK rows; lu · reading.month.now ("what you can do") has its own MINOR row.',
+    'The landed gate bans "often you" and "sometimes you" but not "often", "at times" or "you can" inside a sentence, so 15 units carry a hedge or "you can". Fourteen are fixed by the TWEAK rows; lu · reading.month.now ("what you can do") has its own MINOR row.',
     'Add "often", "at times", "rarely" as hedges and "you can" / "you both can" to the gate\'s ban list, so the next batch cannot land them.', kind='process')
 
 # ── TWEAK: exact replacements, built from the live station text ──────────────────────────────────────────────────

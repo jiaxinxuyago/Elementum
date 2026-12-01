@@ -223,6 +223,9 @@ async function almanacSurface() {
     sec.push({ head: 'HEADLINE', sub: `${e.el} · ${e.fn} · ${e.sign > 0 ? 'grow' : e.sign < 0 ? 'release' : 'even'} · lift ${m.lift.word} · loudness ${m.loud}`, key: m.head.keys.join(' + '), text: m.head.text });
     sec.push({ head: kind === 'year' ? 'THE YEAR CARRIES' : kind === 'month' ? 'THE MONTH CARRIES' : 'TODAY CARRIES', sub: `${e.el} over ${e.gel} · state ${e.state}`, key: m.line.key, text: m.line.text });
     sec.push({ head: 'UNDERNEATH', sub: e.ground, key: m.ground.key, text: m.ground.text });
+    // Beta 1 audit 2026-11-30: the action line (ALM-AR1 A), the void note and the other screen-written lines, as AlmanacViews.jsx shows them
+    if (m.rule?.text) sec.push({ head: 'USE IT', sub: 'the only line that may give advice', key: m.rule.key, text: m.rule.text });
+    if (m.isVoid) sec.push({ head: 'VOID NOTE · screen text', sub: 'AlmanacViews.jsx', key: '', text: 'A Void day: what starts today arrives late or light.', nonProse: true });
     if (m.landing.clause) sec.push({ head: 'WHERE IT LANDS · engine clause', sub: `${m.lead.kind}${m.lead.gate ? ' · ' + m.lead.gate : ''} · ${m.rarity}`, key: '', text: m.landing.clause, nonProse: true });
     if (m.landing.body?.text) sec.push({ head: 'WHERE IT LANDS', sub: m.lead.kind, key: m.landing.body.key, text: m.landing.body.text });
     if (m.landing.echo?.text) sec.push({ head: 'ECHO', sub: '', key: m.landing.echo.key, text: m.landing.echo.text });
@@ -230,25 +233,41 @@ async function almanacSurface() {
       if (d.fav && d.fav.lean) sec.push({ head: `FAVOURS · ${d.domain}`, sub: `${d.dir} · weight ${d.lvl}`, key: d.fav.key, text: `${d.fav.lean} over ${d.fav.over}`, nonProse: true });
       if (d.line && !d.line.draft) sec.push({ head: `THE YEAR IN ${d.domain.toUpperCase()}`, sub: 'Domains section', key: d.line.key, text: d.line.text });
     }
+    if (kind === 'month' && m.season) sec.push({ head: 'WHAT YOUR BIRTH SEASON ASKS FOR · screen text', sub: 'AlmanacViews.jsx', key: '', text: `${m.season.map((x) => x.el).join(' and ')}. ${m.season.some((x) => x.state === 'met') ? 'This month brings it.' : m.season.some((x) => x.state === 'trace') ? 'This month holds a trace.' : 'This month brings none.'}`, nonProse: true });
+    if (kind === 'year' && m.decade) sec.push({ head: `YOUR DECADE · year ${m.decade.yearOf} of 10 · engine rows`, sub: `reader's age ${m.age}`, key: '', text: m.ahead.map((a) => `${a.when} · ${a.text}`).join(' / '), nonProse: true });
+    if (kind === 'day' && m.hub) sec.push({ head: 'THE HUB TILES · the same headlines on the Today tab', sub: '', key: '', text: `Today: ${m.head.text} (${m.lift.word}) / This month: ${m.hub.month.head.text} / This year: ${m.hub.year.head.text}${m.ahead[0] ? ` / Next loud day: ${m.ahead[0].head.text}` : ''}`, nonProse: true });
     if (kind === 'day' && PUSHABLE.has(m.lead.kind) && m.loud >= 4) {
       const pk = `PUSH · ${m.lead.key}`; if (ALMANAC_UNITS[pk]) sec.push({ head: 'REMINDER', sub: `title: ${m.head.text}`, key: pk, text: ALMANAC_UNITS[pk] });
     }
     return sec;
   };
   const keysOf = (sec) => sec.flatMap((x) => (x.key ? x.key.split(' + ') : []));
-  const add = (group, title, sec) => { const fresh = keysOf(sec).filter((k) => all.has(k) && !seen.has(k)); if (!fresh.length) return; keysOf(sec).forEach((k) => seen.add(k)); pages.push({ id: `${group[0].toUpperCase()}${String(pages.length + 1).padStart(3, '0')}`, group, title, sections: sec, exempt: ['Wood', 'Fire', 'Earth', 'Metal', 'Water', 'Body', 'Mind', 'Expression', 'Action', 'Order'] }); };
+  const add = (group, title, sec, force) => { const fresh = keysOf(sec).filter((k) => all.has(k) && !seen.has(k)); if (!fresh.length && !force) return; keysOf(sec).forEach((k) => seen.add(k)); pages.push({ id: `${group[0].toUpperCase()}${String(pages.length + 1).padStart(3, '0')}`, group, title, sections: sec, exempt: ['Wood', 'Fire', 'Earth', 'Metal', 'Water', 'Body', 'Mind', 'Expression', 'Action', 'Order'] }); };
   const pad = (n) => String(n).padStart(2, '0');
   let i = 0;
   for (const y of [1995, 1990, 1992, 1984, 2001, 1978, 1969, 1998, 1987, 2004, 1975, 1993]) for (const [mo, hr] of [[1, 2], [4, 18], [7, 11], [10, 6], [12, 22]]) {
     i++; const birth = { year: y, month: mo, day: 3 + ((y + mo * 5) % 25), hour: hr, location: 'Beijing', gender: i % 2 ? 'male' : 'female' };
     const hu = i % 11 === 0; let chart; try { chart = calculateBaziChart(birth); } catch { continue; }
     const bd = `${y}-${pad(mo)}-${pad(birth.day)}`; const dm = chart.pillars.day.stem; const band = buildEnergyChart(chart).band;
-    const who = `born ${bd} ${hr}:00${hu ? ' · no birth hour' : ''} · Day Master ${dm} ${STEM_EL[dm]} · ${{ concentrated: 'Overfueled', balanced: 'Balanced', open: 'Underfueled' }[band]} · pillars ${['year', 'month', 'day', 'hour'].map((g) => chart.pillars[g].stem + chart.pillars[g].branch).join(' ')}`;
+    const who = `born ${bd} ${hr}:00${hu ? ' · no birth hour' : ''} · ${birth.gender} · age ${2026 - y} · Day Master ${dm} ${STEM_EL[dm]} · ${{ concentrated: 'Overfueled', balanced: 'Balanced', open: 'Underfueled' }[band]} · pillars ${['year', 'month', 'day', 'hour'].map((g) => chart.pillars[g].stem + chart.pillars[g].branch).join(' ')}`;
     for (let k = 0; k < 60; k++) { const t = new Date(2026, 9, 1 + k * 7 + (i % 7)); const date = `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`;
       const m = resolveAlmanac(chart, { kind: 'hub', date, hourUnknown: hu, birthDate: bd }); add('day', `Day · ${date} · ${who}`, sectionsOf(m, 'day'));
       if (k % 4 === 0) { const mm = resolveAlmanac(chart, { kind: 'month', date, hourUnknown: hu, birthDate: bd }); add('month', `Month · ${mm.period.start} to ${mm.period.end} · ${who}`, sectionsOf(mm, 'month')); }
       if (k % 26 === 0) { const yy = resolveAlmanac(chart, { kind: 'year', date, hourUnknown: hu, birthDate: bd }); add('year', `Year · ${yy.period.start} to ${yy.period.end} · ${who}`, sectionsOf(yy, 'year')); }
     }
+  }
+  // Beta 1 audit 2026-11-30 (LEAD_BRIEF step 1): four more readers, always shown (two days, the month, the year), because the
+  // greedy list above has no reader under 22 or over 51, one chart without a birth hour, and few 乙 辛 壬 pages.
+  for (const [y, mo, dd, hr, gender, hu] of [[2012, 5, 14, 9, 'female', false], [1950, 2, 16, 20, 'male', false], [2000, 6, 12, 4, 'female', true], [1996, 3, 11, 12, 'male', true]]) {
+    const chart = calculateBaziChart({ year: y, month: mo, day: dd, hour: hr, location: 'Beijing', gender, hourUnknown: hu });
+    const bd = `${y}-${pad(mo)}-${pad(dd)}`; const dm = chart.pillars.day.stem; const band = buildEnergyChart(chart).band;
+    const who = `born ${bd}${hu ? ' · no birth hour' : ` ${hr}:00`} · ${gender} · age ${2026 - y} · Day Master ${dm} ${STEM_EL[dm]} · ${{ concentrated: 'Overfueled', balanced: 'Balanced', open: 'Underfueled' }[band]} · pillars ${['year', 'month', 'day', 'hour'].map((g) => (chart.pillars[g].stem || '') + (chart.pillars[g].branch || '') || 'unknown').join(' ')}`;
+    const kinds = new Set(); let nd = 0;
+    for (let k = 0; k < 40 && nd < 2; k++) { const t = new Date(2026, 11, 1 + k); const date = `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`;
+      const m = resolveAlmanac(chart, { kind: 'hub', date, hourUnknown: hu, birthDate: bd }); const lk = `${m.lead.kind}.${m.lead.gate || ''}`;
+      if (kinds.has(m.lead.kind) || (nd === 0 && k < 39 && !m.lead.gate)) continue; kinds.add(m.lead.kind); nd++; add('day', `Day · ${date} · ${who}`, sectionsOf(m, 'day'), true); }
+    const mm = resolveAlmanac(chart, { kind: 'month', date: '2026-12-10', hourUnknown: hu, birthDate: bd }); add('month', `Month · ${mm.period.start} to ${mm.period.end} · ${who}`, sectionsOf(mm, 'month'), true);
+    const yy = resolveAlmanac(chart, { kind: 'year', date: '2026-12-10', hourUnknown: hu, birthDate: bd }); add('year', `Year · ${yy.period.start} to ${yy.period.end} · ${who}`, sectionsOf(yy, 'year'), true);
   }
   const miss = [...all].filter((k) => !seen.has(k));
   if (miss.length) pages.push({ id: 'U999', group: 'unreached', title: `Units no sampled page reaches (${miss.length}), read raw`, sections: miss.map((k) => ({ head: 'UNIT', sub: '', key: k, text: ALMANAC_UNITS[k] })), exempt: [] });

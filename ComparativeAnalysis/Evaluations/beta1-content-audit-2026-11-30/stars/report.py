@@ -13,7 +13,7 @@ RULE = {
  'STAR-A6': ('What does the Empty Seat note say, and how often?', ['A. Size, not time ("runs lighter"), with a lived form; printed once per card, and once on the Empty Seat\'s own card when three or more cards carry it. Four short texts and a resolver change. (recommended)', 'B. Texts only: the four forms, printed under every reading as now (the resolver keys the note by tense).', 'C. Engine only: once per card, text unchanged.']),
  'STAR-A7': ('May a decade or year unit be shown at any age?', ['A. The units are rewritten to hold from 8 to 86 (no pay, exams, applications, seniors, admirers), and the Red Matchmaker and the Blossom Charmer are not shown as decade or year guests for a year in which the reader is under 16. (recommended)', 'B. Content only: age-neutral rewrites, no engine rule.', 'C. Engine only: hide all decade and year guests for readers under 16.']),
  'STAR-A8': ('What does the decade chip line say when the decade is the next one?', ['A. No time word in the chip; the label gives the decade. Rewrite the 18 chips. (recommended)', 'B. Key the chip by now and coming (18 new chips, a resolver change).', 'C. Keep "This decade".']),
- 'STAR-A9': ('What counts as a "definite past pattern" in a lived or now reading?', ['A. The reader\'s own repeated behaviour or disposition in the span; never an event, a possession, a household member or a third person who must have existed. Add the test to the brief and rewrite the 12 units in N01 to N12. (recommended)', 'B. Rewrite only the four units filed by four or five auditors (N01, N02, N04, N05, N06).', 'C. Keep: Q9 allows definite past patterns.']),
+ 'STAR-A9': ('What counts as a "definite past pattern" in a lived or now reading?', ['A. The reader\'s own repeated behaviour or disposition in the span; never an event, a possession, a household member or a third person who must have existed. Add the test to the brief and rewrite the 12 units in N01 to N12. (recommended)', 'B. Rewrite only the five units filed by four or five auditors (N01, N02, N04, N05, N06).', 'C. Keep: Q9 allows definite past patterns.']),
  'STAR-A10': ('Should a guest who visits two of the five years, or two decades running, print twice?', ['A. One row per guest with every year in its label; one Empty Seat chip for two decades. Engine only, no new text. (recommended)', 'B. A second text variant per year unit.', 'C. Keep.']),
 }
 g = S['groups']; m = S['section_mean']; L = []
@@ -34,7 +34,7 @@ A('Ten rows, nothing done. Answer in codes (for example "STAR-A1 A"). The recomm
 for r in [r for r in F if r['severity'] == 'MAJOR']:
     q, opts = RULE[r['id']]
     A(f"### {r['id']} · {q}\n")
-    A(f"- **Criterion:** {r['criterion']}. **Filed by:** {', '.join(r['auditors'])} ({', '.join(r['raw_ids'])}). **Reach:** {r['page_count']} of 121 pages carry an affected unit. **For:** {r['for']}.")
+    A(f"- **Criterion:** {r['criterion']}. **Filed by:** {', '.join(r['auditors'])} ({', '.join(r['raw_ids'])}). **Reach:** {r['page_count']} of 121 pages carry a unit of the kind named. **For:** {r['for']}.")
     if r['quote']: A(f"- **Example:** \"{r['quote']}\"")
     A(f"- **What is wrong:** {r['problem']}")
     A(f"- **Proposed:** {r['fix']}")
