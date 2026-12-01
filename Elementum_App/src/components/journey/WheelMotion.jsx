@@ -100,6 +100,12 @@ function Zones({ arcs, on, dots }) {
           <path d={brushPath(arcs[k][0] + (keys.length === 2 ? 3 : 0), arcs[k][1] + (keys.length === 2 ? 20 : 0), RING, 13, 0.9)} fill={COL[k]} fillOpacity="0.74" filter="url(#wm-dry)" />
         </g>
       )) : null}
+      {/* TAICHI IN BLACK AND WHITE (owner 2026-12-01): the same two strokes in ink and in paper white. Black is
+          Release (yin, let go) and white is Grow (yang, bring in); the white stroke carries a hair of ink at its edge
+          so it reads on the paper. */}
+      {v === 'taichibw' ? keys.map((k) => { const d = brushPath(arcs[k][0] + (keys.length === 2 ? 3 : 0), arcs[k][1] + (keys.length === 2 ? 20 : 0), RING, 13, 0.9); return k === 'release'
+        ? <path key={k} d={d} fill="#26221d" fillOpacity="0.86" filter="url(#wm-dry)" />
+        : <g key={k}><path d={d} fill="#3b342c" fillOpacity="0.5" stroke="#3b342c" strokeOpacity="0.5" strokeWidth="1.6" filter="url(#wm-dry)" /><path d={d} fill="#fffdf6" fillOpacity="0.97" /></g>; }) : null}
       {v === 'rim' ? keys.map((k) => (
         <g key={k}>
           <path d={arcPath(arcs[k][0] + 5, arcs[k][1] - 5, WR)} fill="none" stroke={COL[k]} strokeWidth="78" strokeOpacity="0.2" filter="url(#wm-soft)" />
@@ -172,7 +178,7 @@ export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerC
   const order = Object.fromEntries([...m.els].sort((a, b) => b.presence - a.presence).map((r, i) => [r.el, i]));
   const sides = view === 'do' && !m.balanced;
   return (
-    <div className={`wheel mg-wheel wm${view === 'do' ? ' mg-do' : ''}${sides && zoneVariant() === 'taichi' ? ' wm-taichi' : ''}${focus ? ' wm-has-focus' : ''}${intro ? '' : ' wm-nointro'}`} ref={wheelRef}
+    <div className={`wheel mg-wheel wm${view === 'do' ? ' mg-do' : ''}${sides && zoneVariant().startsWith('taichi') ? ' wm-taichi' : ''}${focus ? ' wm-has-focus' : ''}${intro ? '' : ' wm-nointro'}`} ref={wheelRef}
       style={hidden ? { opacity: 0, pointerEvents: 'none' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
       <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={onSeal} />
       {/* the two zones of the relations view (owner WM3, 2026-12-01): a wash of ink behind each side of the ring */}

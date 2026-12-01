@@ -81,3 +81,4 @@
 .jny .wheel.wm .center-seal.ms{ -webkit-mask-image:radial-gradient(circle closest-side, #000 56%, transparent 65%); mask-image:radial-gradient(circle closest-side, #000 56%, transparent 65%); -webkit-mask-position:center; mask-position:center; -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat; -webkit-mask-size:175% 175%; mask-size:175% 175%; transition:-webkit-mask-size .7s ease, mask-size .7s ease; }
 .jny .wheel.wm.wm-taichi .center-seal.ms{ -webkit-mask-size:100% 100%; mask-size:100% 100%; }
 .jny .wm-zones.zv-taichi{ z-index:1; }
+.jny .wm-zones.zv-taichibw{ z-index:1; mix-blend-mode:normal; }
