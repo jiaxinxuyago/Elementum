@@ -1,0 +1,67 @@
+{
+ "note": "Lead's own notes for consolidation (never shown to an auditor). Checked on main at 19f568d9 plus this run's pages, 2026-11-30.",
+ "engine_followups": {
+  "source": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/FOLLOWUPS.md, 'Code or engine, not text', as counted in 05_OPEN_ITEMS.md (seven). The 2026-11-29 rulings.json holds the sixteen AU rulings, not these; these are what the AU batch left.",
+  "items": [
+   {
+    "n": 1,
+    "id": "DB-003",
+    "what": "Two seats in one gate each wrote their own past for the same years on a Domains page.",
+    "state": "CLOSED by the AU batch (AU-11, 304c90a)",
+    "evidence": "depthResolve.js joins two seats in one gate into one block with the first seat's beat. 0 of 240 pages now carry two SEAT blocks for one gate.",
+    "new": "The joined label names the same character twice when it holds the stem and the branch: 'The Steward and the Steward in your Month Gate' (16 of 100 joined labels in the 240 pages). Label code, depthResolve.js about line 331."
+   },
+   {
+    "n": 2,
+    "id": "BC-012, BA-014",
+    "what": "A three-gate 三刑 (寅巳申, 丑戌未) borrows the two-gate key of its first and last gate.",
+    "state": "OPEN",
+    "evidence": "depthResolve.js line 290 still builds the key from gs[0] and the last gate when b.trio. B003 (label 'Hour, Month, Day and Year punish each other · 丑戌未刑' over bond.punish.year_hour.coming) and B127 (寅巳申 over bond.punish.year_day.lived). No bond.punish.trio or .full key in depth.js."
+   },
+   {
+    "n": 3,
+    "id": "BB-28",
+    "what": "A three-gate or four-gate frame is labelled with two gates ('Hour joins Year · 巳酉丑').",
+    "state": "OPEN",
+    "evidence": "23 Blueprint pages of 160 carry a frame key with three or four gates under a two-gate label (B023, B032, B041, B043, B053, B054, B074, B075, B080, B081, B091, B092, …)."
+   },
+   {
+    "n": 4,
+    "id": "BB-23",
+    "what": "bond.none_hard ruled out a hard bond at a gate a no-hour chart cannot read.",
+    "state": "CLOSED in text by the AU batch; no engine key added",
+    "evidence": "The one line now reads 'because nothing your chart shows pulls hard against the rest', which holds with or without the hour (B016, B022, B047, B104, B121). A separate no-hour key was not needed."
+   },
+   {
+    "n": 5,
+    "id": "DC-018",
+    "what": "A reader of 48 or 49 reads an Hour lived beat that claims years of the Late Chapter.",
+    "state": "OPEN",
+    "evidence": "depthResolve.js picks lived_past only for the Month and Day Gates (line 318); the Hour Gate has one lived version. The texts were reworded to open on the chapter."
+   },
+   {
+    "n": 6,
+    "id": "four notes: piancai_ge formed.none, pianyin_ge strained.money, qisha_ge strained.mixed, zhengguan_ge strained.mixed",
+    "what": "Notes whose findings asked for an engine change, not a rewrite.",
+    "state": "CLOSED by the AU batch as far as the findings go (AU-1, 0f66bfd), not re-verified chart by chart",
+    "evidence": "The findings behind all four are the band findings BA-002, BB-02 and BC-010: the rules read the raw strength word while the page showed another band. AU-1 makes every state and pairing rule read the band. This run's Blueprint auditor checks band against state on 30 pages."
+   },
+   {
+    "n": 7,
+    "id": "the seal and branch routes",
+    "what": "zhengguan_ge status.formed.cured.seal serves two classical routes; jianlu_ge and yuejie_ge status.formed.none.branch is reached when output shows on a stem.",
+    "state": "OPEN (held by wording)",
+    "evidence": "chartDepth.js lines 134 to 135 return the seal path for both 官逢伤而透印 and 官杀化印; line 173 returns 'branch' whenever wealth is absent and output or officer is present. The notes were written to be true for both."
+   }
+  ],
+  "also_listed_there": "AU-2's counter treats 'late' and 'through' as content words (gate.mjs stop list, not checked here)."
+ },
+ "sample": {
+  "domains": "30 pages of 240 plus D999; 16 are the two lowest of each domain on 2026-11-29, 14 picked for spread. The Domains surface has no reader aged 36 to 55 (its births run 1991 to 2008, then 1958 to 1970), so the Home Chapter is read only at 35 and from 56 on.",
+  "blueprint": "30 of 160 plus B999; 12 are the lowest on 2026-11-29.",
+  "seats": "30 of 70; 10 the lowest on 2026-11-29; three per character, every slot at least four times.",
+  "like_for_like": "sample-lead.json holds each sampled page's 2026-11-29 score where the same chart and domain existed then (27 Domains, 28 Blueprint, 30 seats). Last B on those: Domains 3.00, Blueprint 2.50, seats 3.30."
+ },
+ "surface_changes": "pages.mjs, two one-line additions inside the domains and blueprint surfaces: the Blueprint page now prints the AU-14 bridge line, and a gap row the Advisor view hides is marked 'Seeker view only'.",
+ "mechanical": "mechanical.json: 1,996 distinct units scanned for the laws. Only 'you can' hits (15), most of them a relative clause ('a job you can stay in'), to be read at consolidation."
+}

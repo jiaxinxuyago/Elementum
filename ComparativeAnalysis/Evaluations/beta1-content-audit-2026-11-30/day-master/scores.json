@@ -318,6 +318,117 @@
    }
   }
  },
+ "cross_reader": {
+  "day_masters": [
+   {
+    "day_master": "甲 The Oak",
+    "true_to_classical_image": 4.5,
+    "distinct": 4.0,
+    "same_person": 3.0,
+    "yin_yang": 4.5,
+    "verdict": "参天 holds in every line; \"You start before the path is clear\" is untrue of the Underfueled Oak, who waits months."
+   },
+   {
+    "day_master": "乙 The Vine",
+    "true_to_classical_image": 4.5,
+    "distinct": 3.5,
+    "same_person": 4.5,
+    "yin_yang": 5.0,
+    "verdict": "The best Yin work in the section (藤萝系甲 is the Body story itself); its \"goes around\" is borrowed by the Ocean and the Mountain."
+   },
+   {
+    "day_master": "丙 The Sun",
+    "true_to_classical_image": 4.0,
+    "distinct": 3.0,
+    "same_person": 2.5,
+    "yin_yang": 3.5,
+    "verdict": "Radiant when Overfueled; the Underfueled Sun lights \"one table\" and is the Candle, against its own card 1."
+   },
+   {
+    "day_master": "丁 The Candle",
+    "true_to_classical_image": 4.5,
+    "distinct": 3.5,
+    "same_person": 4.5,
+    "yin_yang": 4.5,
+    "verdict": "柔中 and 昭融 held on every screen; Overfueled and Underfueled show the same unread messages."
+   },
+   {
+    "day_master": "戊 The Mountain",
+    "true_to_classical_image": 4.5,
+    "distinct": 3.5,
+    "same_person": 3.5,
+    "yin_yang": 4.0,
+    "verdict": "固重 held; shares the unthanked-carrier cost with 丙 and 己; one teaser has it \"going around\"."
+   },
+   {
+    "day_master": "己 The Field",
+    "true_to_classical_image": 4.5,
+    "distinct": 3.5,
+    "same_person": 3.5,
+    "yin_yang": 4.0,
+    "verdict": "蓄藏 and growth held; rung 1 and the caption put a hillside on its page; \"steadier\" and \"ground\" lean on 戊."
+   },
+   {
+    "day_master": "庚 The Blade",
+    "true_to_classical_image": 4.0,
+    "distinct": 3.5,
+    "same_person": 3.0,
+    "yin_yang": 4.0,
+    "verdict": "Cuts and says; the locked edge line tempers it with wood, not fire; Underfueled and Balanced withhold the truth the claims say it speaks."
+   },
+   {
+    "day_master": "辛 The Jewel",
+    "true_to_classical_image": 4.5,
+    "distinct": 3.5,
+    "same_person": 4.5,
+    "yin_yang": 4.0,
+    "verdict": "温润而清 held in all three bands; shares \"the flaw\" with 庚; rung 1 gives it a forge."
+   },
+   {
+    "day_master": "壬 The Ocean",
+    "true_to_classical_image": 3.5,
+    "distinct": 3.0,
+    "same_person": 4.5,
+    "yin_yang": 3.0,
+    "verdict": "Ranges and runs deep in the bands; the two locked lines make Yang Water patient, yielding and roundabout."
+   },
+   {
+    "day_master": "癸 The Rain",
+    "true_to_classical_image": 4.5,
+    "distinct": 4.0,
+    "same_person": 4.0,
+    "yin_yang": 4.0,
+    "verdict": "Permeates, takes in, reaches quietly; rung 1 gives it rivers, banks and a spring."
+   }
+  ],
+  "functions": [
+   {
+    "function": "Body",
+    "same_thing_everywhere": 2.5,
+    "verdict": "Self-reliance on the ladder, help from peers in the energy page's grow advice, and a share that can print 0% for the reader's own element."
+   },
+   {
+    "function": "Mind",
+    "same_thing_everywhere": 4.5,
+    "verdict": "\"How you take things in\" on every row; one grow line prescribes the over-preparing its own friction warns of (X-044)."
+   },
+   {
+    "function": "Expression",
+    "same_thing_everywhere": 4.0,
+    "verdict": "Consistent; the need phrase \"a way out\" reads as escape (X-033)."
+   },
+   {
+    "function": "Action",
+    "same_thing_everywhere": 3.5,
+    "verdict": "Consistent in meaning; rung 3 and rung 4 repeat each other at \"present\", and the edge states its gifts at 0% (X-005)."
+   },
+   {
+    "function": "Order",
+    "same_thing_everywhere": 3.5,
+    "verdict": "Consistent in definition; the low \"notice\" row says an outside deadline holds, straight after rung 3 says outside rules sit lightly (X-028)."
+   }
+  ]
+ },
  "per_page": [
   {
    "A1": 3.5,

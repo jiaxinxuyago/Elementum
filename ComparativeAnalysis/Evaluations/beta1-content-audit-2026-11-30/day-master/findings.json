@@ -1,8 +1,46 @@
 [
  {
-  "id": "LM-01",
+  "id": "DM-M01",
   "severity": "MAJOR",
-  "criterion": "A1 / D1 / B (test 5) · ENGINE",
+  "criterion": "A1 · D3",
+  "pages": [
+   "D002",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D017",
+   "D018",
+   "D019",
+   "D021"
+  ],
+  "key": "PAIR * · function.advise_friction (shown in part as THE REMEDY), with the label \"release {El} through {El}\"",
+  "quote": "D002, Fire 2%: \"You have very little. Your thoughts stay in until they are finished.\" then THE REMEDY \"You give out faster than you take in.\" · D013, Water 0%: \"release Water through Earth\"",
+  "problem": "THE REMEDY is written for an energy in excess and prints unchanged when the energy to release is thin or absent: 23 of the 52 remedy blocks on the 30 pages (7 at 0%), on 16 pages. It contradicts rung 3, the bridged rung 5 and the state line above it. On two pages it also sends the reader \"through\" an energy the same page tells her to release or says she has none of (6 blocks, D009 and D010).",
+  "fix": "Engine: show THE REMEDY only when the friction energy is present, abundant or dominant; on a thin or absent friction the block ends on \"What it means now\" (carry.thin and carry.spared already carry the one step). The outlet named must be an energy the chart holds and is not releasing. No units to rewrite; one condition in buildElementScreen / EnergyLadder.",
+  "auditors": [
+   "X-004",
+   "GA-004",
+   "GB-002",
+   "GC-004",
+   "GD-005",
+   "GD-006",
+   "GE-001"
+  ],
+  "ruling": "DM-1",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M02",
+  "severity": "MAJOR",
+  "criterion": "A1 · A2 · B (test 5) · D1 · laws",
   "pages": [
    "D001",
    "D002",
@@ -35,18 +73,1550 @@
    "D029",
    "D030"
   ],
-  "key": "code journeyData.js · buildElementScreen diag (written in the screen model, not in the station)",
-  "quote": "More fuel on a full fire is friction. Ease off Earth.",
-  "problem": "The \"in your chart\" line under The relation on every energy page (12 sentence patterns, 150 blocks on the 30 pages) is written in the screen model, not in the station, so no ruling, voice audit or language pass has reached it. It says \"catalyst\", \"friction\", \"Seek it\", \"Ease off\" and \"Channel it\" beside pills and rungs that say Grow it, Release it and Keep, it writes \"overfueled\" in lower case, the core pattern carries a colon and the Balanced pattern says \"you can let it\".",
-  "fix": "Proposed ruling DM-A1. A (recommended): move the 12 patterns into the station (a slot template beside tpl_dx_line), rewritten in the Grow, Release and Keep words, then ruled. B: remove the line from The relation; rung 3 and \"What it means now\" already state the amount and the step. C: leave it for after Beta 1.",
+  "key": "code journeyData.js · buildElementScreen diag (journeyData.js lines 713 to 744; not in the station)",
+  "quote": "\"Your Wood core is overfueled, and Water pours more in. More fuel on a full fire is friction. Ease off Water.\" (D013, Water 0%) · \"Fire plays its part in the cycle, and you can let it.\" (four times on every Balanced page)",
+  "problem": "The \"in your chart\" line under The relation is 12 sentence patterns written in the screen model, outside the station, so no ruling, voice audit or language pass has reached it. All six auditors and the lead scan filed it. It ignores the amount (it reports a push from an energy at 0%), calls every core a \"fire\" or a \"flame\", uses \"catalyst\" and \"friction\" unexplained, ends on a command in a slot that describes (\"Ease off\", \"Seek it\", \"Channel it\", a third set of step words beside Grow it and Release it), prints \"overfueled\" in lower case, carries a colon (core patterns) and \"you can\" (Balanced), and on a Balanced page is one sentence printed four times.",
+  "fix": "Move the patterns into the station (ST1 A already asks for it) and rewrite them: description only, the pill's own words, the core's own picture or none, a low-amount form, and on a Balanced page one line shown once on the core block. About 16 patterns to write and rule (12 today, plus low-amount forms); a slot template beside tpl_dx_line and a small change in buildElementScreen. Drafts are in GD-012 and GE-002.",
   "auditors": [
-   "lead-mechanical"
+   "LM-01",
+   "GA-013",
+   "GB-048",
+   "GB-049",
+   "GB-050",
+   "GC-017",
+   "GC-018",
+   "GC-019",
+   "GC-020",
+   "GD-012",
+   "GE-002",
+   "X-039",
+   "X-036"
+  ],
+  "ruling": "DM-1",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M03",
+  "severity": "MAJOR",
+  "criterion": "A1 · D2 · C",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "PAIR * · cta_verdict ×25 (THE FUNCTION teaser)",
+  "quote": "D015: \"You show what you feel by making something solid rather than saying it\" under \"You have said it before you meant to.\" · D014, Fire 0%: \"What you feel and think stays inside\" then \"most weeks you judge yourself by how much of you got out.\"",
+  "problem": "The function teaser is one sentence per pair, blind to the amount, to Yin or Yang and to the condition, and it sits straight under rungs 3 and 4, which are keyed to the amount. All five group auditors found it stating as the reader's habit the opposite of the rungs above it (about 40 of the 150 blocks). Two teasers also give the reader another sign's nature (土_水: the Mountain \"going around rather than through\"; 金_火 on the Jewel). 14 of the 25 turn on \"rather than\", so a page repeats one joint up to five times.",
+  "fix": "Rule: a teaser says how the element colours the function (the manner), never how much of it the reader shows, and at most one \"rather than\" among the five of one core. Rewrite the 25 cta_verdict lines to that rule (example, 火_土: \"What you feel comes out as something made, a meal, a plan, a finished page.\"). The other course, two faces per pair by amount, is 50 lines.",
+  "auditors": [
+   "GA-005",
+   "GB-003",
+   "GC-005",
+   "GD-008",
+   "GE-003",
+   "X-012",
+   "X-026",
+   "X-027"
+  ],
+  "ruling": "DM-1",
+  "class": "content"
+ },
+ {
+  "id": "DM-M04",
+  "severity": "MAJOR",
+  "criterion": "A1 · B (tests 1 and 4) · C",
+  "pages": [
+   "D001",
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "K2 * · edge.lead ×50 (THE EDGE)",
+  "quote": "D015, Metal 0%: \"You have none of it in your chart. Chasing results feels foreign\" then \"Metal runs through your wealth, your family and your social life. It is the deal you spot on the table before the price moves\"",
+  "problem": "THE EDGE states the energy's gifts as things the reader has, whatever the amount: 37 of the 98 edge blocks on the pages sit on a thin or absent energy (12 at 0%), on 26 pages. Separately, all 50 edge lines are one frame (\"{El} runs through your A, your B and your C. It is the X, the Y, and the Z.\"): the element is the subject, three pictures stand in one sentence, and the frame returns on up to five blocks of a page.",
+  "fix": "Engine: hold THE EDGE back on an absent energy, and on a thin one show it under a lead that says it is latent (\"When {El} reaches you, it shows in…\"). Words: the 50 edge.lead lines are the function pages' text (frozen 2026-10-17); rebuilding them in the second person with one picture is a 50-unit rewrite for that owner, listed under \"for other sections\".",
+  "auditors": [
+   "X-005",
+   "X-013",
+   "GA-005",
+   "GA-012",
+   "GB-004",
+   "GD-010",
+   "GE-003"
+  ],
+  "ruling": "DM-1",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M05",
+  "severity": "MAJOR",
+  "criterion": "A1 (the amount against the words)",
+  "pages": [
+   "D002",
+   "D004",
+   "D007",
+   "D008",
+   "D010",
+   "D011",
+   "D013",
+   "D014",
+   "D016",
+   "D018",
+   "D019",
+   "D020"
+  ],
+  "key": "PAIR * · mechanism.catalyst_turn, mechanism.friction_turn and their _yin forms, shown in the \"present\" band",
+  "quote": "D016: \"You have a fair amount. You go after what you want and finish most of what you start.\" then \"With too little Metal, your Fire has no solid material to work on.\"",
+  "problem": "In the \"present\" band (and for a core that is abundant on an Underfueled page) \"What it means now\" falls through to the turn written for \"too little\" or \"too much\", so the block says \"a fair amount\" and \"too little\" of one energy a few lines apart: 15 blocks on 11 pages, plus D008's core. BR1 A bridged rung 5; the state line was not bridged.",
+  "fix": "Either two bridge lines in tpl_ladder for the present band (the state line then opens relative to the core: \"You hold a fair amount of {El}, and your {Core} runs short, so even this much costs you\"), or a carry.present clause per pair and pole (50 lines). The engine picks it in stateTurn (journeyData.js lines 618 to 626).",
+  "auditors": [
+   "GA-003",
+   "GB-008",
+   "GC-003",
+   "GD-018",
+   "GD-019",
+   "GE-027"
+  ],
+  "ruling": "DM-1",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M06",
+  "severity": "MAJOR",
+  "criterion": "A1 · D4 · A5",
+  "pages": [
+   "D003",
+   "D007",
+   "D008",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D018",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "TEMPLATED tpl_ladder · bridge.low_release, try_bridged.*, in_you.*.thin / .absent / .abundant on Keep, need_pattern + need_phrase.Mind with bridge.high_grow; TEMPLATED tpl_rx_ribbon · pattern",
+  "quote": "D014, Body 0%, Overfueled: \"You have none of it in your chart. You lean on others to steady you\" then \"There is little here, and your chart runs easier with it small. Leave it that way. Let one contest go this week without stepping in.\" · D029 (Balanced): \"You have very little. You doubt your own footing and give way before you mean to.\" then pill \"Keep\"",
+  "problem": "Where the amount and the step pull apart, the rungs still do not read as sense. (1) The low-release bridge says \"little\" after rung 3 said \"none\", and rungs 3 and 4 state the low amount as a cost that the bridge then tells the reader to leave. (2) A Balanced page has no bridge at all: a thin, absent or plentiful energy is described as a problem and the pill says Keep (4 of 10 blocks on GE's two Balanced pages); D028 even prints a grow step (\"Feed the self. Borrow ground and practice.\") on a Balanced page. (3) The need sentence for Mind says \"rest and support: time to take things in\" and the bridged \"Start here\" under it says to produce. (4) The album ribbon tells the reader to release an energy she holds at 0%.",
+  "fix": "Words: an absent form of the bridge (\"There is none here, and your chart runs easier without it.\"), a keep bridge for a Balanced page, and bridged forms of rung 3 for a low amount to release that state the amount without the cost (about 12 lines in tpl_ladder). Engine: the ribbon leaves an absent energy out of the Release list; a Balanced page shows no carry line with a step.",
+  "auditors": [
+   "GE-004",
+   "GE-007",
+   "X-030",
+   "X-031",
+   "GD-026",
+   "GD-003",
+   "GB-021",
+   "GC-043",
+   "GE-017"
+  ],
+  "ruling": "DM-1",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M07",
+  "severity": "MAJOR",
+  "criterion": "D1 · D6 · pillar 2",
+  "pages": [
+   "D001",
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021"
+  ],
+  "key": "rung 5 (tpl_ladder · try.*) + PAIR * · carry.*.remedy and the turns + PAIR * · function.advise_friction + the diag line; CONDITION * · reading.helps labels",
+  "quote": "D005, the Earth block alone: \"Before you share it, wait one night.\" · \"Ease off Earth.\" · \"Clear the ash. Make less and rest more.\" · \"Plant one seed in a pot. Hold each new idea for a week.\"",
+  "problem": "One energy block gives five to seven instructions (rung 5, the diag line, two in \"What it means now\", two in the remedy), so a page gives about thirty, where the rungs promise one step. The step itself has seven verbs on a page: Grow, Release, Keep, Seek, Ease off, Channel, Refill; \"Keep it small\" sits under a Release header while Keep is the Balanced pill.",
+  "fix": "Rule: one step per slot and no more than two per energy block; the step words are Grow, Release and Keep (Channel and Refill stay only as the two labels the owner ruled, Q7). carry.*.remedy is cut to one sentence and the remedy keeps one of its two closing steps: a trim pass over about 125 carry remedies and 25 advise_friction closes, no new writing.",
+  "auditors": [
+   "GB-006",
+   "GD-013",
+   "X-014"
+  ],
+  "ruling": "DM-1",
+  "class": "content"
+ },
+ {
+  "id": "DM-M08",
+  "severity": "MAJOR",
+  "criterion": "A1",
+  "pages": [
+   "D008",
+   "D009",
+   "D012",
+   "D014",
+   "D018",
+   "D027",
+   "D028",
+   "D029"
+  ],
+  "key": "TEMPLATED tpl_ladder · in_you.Body.absent; STEM_BAND * · yourNature_desc ×30 (sentence 2); the core patterns of the diag line",
+  "quote": "D014 (the Vine, Overfueled): \"You are holding more Wood than your days draw on\" and \"it runs overfueled: more Wood than your chart can spend\" beside \"0% of your chart · absent … You have none of it in your chart. You lean on others to steady you, and your own wants come last.\"",
+  "problem": "A reader whose Day Master is Wood is told Wood is 0% of the chart and that she has none of it (4 of 30 pages), because the share leaves the Day Master stem out. And all 30 band paragraphs, plus the core diag line, state the condition as an amount of the reader's own element, while the condition comes from season, root and allies; on 6 to 8 of the 30 pages the Body share printed on the same page says the opposite. The band paragraphs also state how much the reader speaks, shows or finishes, which the Expression and Action blocks then deny (GD-007: the owner-approved 庚 Overfueled paragraph against \"Your thoughts stay in until they are finished\").",
+  "fix": "See the engine note E2 for the rule (it is intended and documented). Words, no engine change: sentence 2 of each band paragraph names intake against spending, never an amount of the element (\"More comes into you than a day uses\"): one sentence in each of the 30. in_you.Body.absent becomes a line that is true of a Day Master (\"Your Day Master stands alone here, with no more of its element beside it.\"), and the Body share is labelled as what stands beside the Day Master.",
+  "auditors": [
+   "X-001",
+   "X-002",
+   "GE-012",
+   "GD-007",
+   "GA-001",
+   "GC-002"
+  ],
+  "ruling": "DM-2",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M09",
+  "severity": "MAJOR",
+  "criterion": "A1 (classical)",
+  "pages": [
+   "D006",
+   "D009",
+   "D014",
+   "D015",
+   "D018"
+  ],
+  "key": "the condition and the need on charts where the run tests and the shares disagree",
+  "quote": "D014: \"The Metal you need is real stakes from outside\" on a chart that is 84% Water · D018: \"Earth piles up in you faster than the days use it\" with Earth at 5% and Metal at 55%",
+  "problem": "On some charts the three run tests and the element shares point opposite ways and the page asserts both. D014 (乙, Water 84%, Wood 0%) is read as Overfueled with Metal as the need, and Metal generates Water, so \"Start here\" feeds the flood; the page's own remedy names Earth (财破印, 子平真诠). D018 (己 with a full 巳酉丑 Metal frame) is Overfueled with its own element at 5%. D015 is Overfueled with 60% of the chart in the three spending energies; D006 is Underfueled while 滴天髓 reads the chart as supported (丁 \"如有嫡母，可秋可冬\").",
+  "fix": "An engine question for the engine owner, not a wording fix: when the mode is Mind on an Overfueled chart, the need is the Action element (the one that controls the Mind element), not Order (10 of the 50 types); and whether a complete three-branch frame changes the season test. Until ruled, a condition-level bridging sentence where Body + Mind and the run disagree (2 to 4 lines).",
+  "auditors": [
+   "GA-001",
+   "GA-002",
+   "GC-002",
+   "GB-005"
+  ],
+  "ruling": "DM-3",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M10",
+  "severity": "MAJOR",
+  "criterion": "A1 · D3",
+  "pages": [
+   "D009",
+   "D018"
+  ],
+  "key": "CONDITION * · reading.mech[2] and the \"What helps\" rows; TEMPLATED tpl_rx_ribbon · pattern; the pill; the diag line; PAIR * · carry.excess.*",
+  "quote": "D009 (Underfueled, Earth 45%): \"Grow: Body and Mind.\" against \"Release Earth, Fire, Water and Wood. Grow Metal.\" against \"Earth is a catalyst. Seek it.\" under \"YOUR FRICTION · RELEASE IT\"",
+  "problem": "When the excess override turns a dominant energy on the grow side into one to release (owner R1, 2026-09-16), the pill, the ribbon and the state line follow it, and screen 3's rows, \"how it works\" and the diag line do not, so one page gives opposite orders for the same energy.",
+  "fix": "Engine: one source decides the step for each energy and every surface reads it (the screen 3 rows, the ribbon, the pill, the diag line, the header). Words: one bridging line for \"feeds you, and there is too much of it\" and its mirror (2 lines).",
+  "auditors": [
+   "GC-001",
+   "GD-001"
+  ],
+  "ruling": "DM-3",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M11",
+  "severity": "MAJOR",
+  "criterion": "A1 (the run tests true as said)",
+  "pages": [
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D008",
+   "D009",
+   "D011",
+   "D012",
+   "D017",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "TEMPLATED tpl_codex_tests · score, reason.*, root.fail, season.fail, allies.pass",
+  "quote": "D004: \"You score 3 of 7. … Underfueled means your core spends more than it takes in.\" · D003: \"You score 3 of 7. … Balanced means your core takes in about what it spends.\" · D002: \"No Wood sits in the lower half of your chart to hold you up.\" (the hour branch is 卯)",
+  "problem": "The Codex panel exists to explain the condition, and four engine rules it does not tell make its lines false or arbitrary as said. (1) The same score and reason end in two conditions (the Balanced guard, E3 below). (2) \"No {Core} sits in the lower half\" is printed when the root is there and is uprooted by a clash (D002, D027). (3) \"{Month} spends {Core}\" is said of a month that controls the core (火克金, 水克火, 土克水), a relation the page calls \"shapes\". (4) A stem that bonds with the Day Master is counted as an ally with no word of it (D017). Also \"feed\" is used for a root, which is the same element.",
+  "fix": "Words plus slots: a reason line for the guard (\"Three of seven is the middle. Wood holds half of your chart and spends your Earth, so you run Underfueled.\" and its mirror), a third root line for the uprooted case, season.fail by relation (\"presses on\" for a controlling month), a clause for a bonded ally, and \"back\" for \"feed\" in the two reason lines. About 8 lines in tpl_codex_tests and the slots to fill them in buildMergedModel.",
+  "auditors": [
+   "X-009",
+   "GA-009",
+   "GC-007",
+   "GA-008",
+   "GD-015",
+   "GD-014",
+   "GB-025",
+   "GE-013",
+   "X-040",
+   "GB-060",
+   "GC-045"
+  ],
+  "ruling": "DM-3",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M12",
+  "severity": "MAJOR",
+  "criterion": "A1 (no claim the chart cannot know)",
+  "pages": [
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D021",
+   "D022"
+  ],
+  "key": "TEMPLATED tpl_codex_tests · allies.pass, allies.fail; the god pick behind K2 * · edge.lead and the keywords (resolveElementFaces)",
+  "quote": "D013 (no birth hour): \"None of your three other signs backs Wood. It takes two.\" · D022 (no birth hour): \"Water runs through your mind, your growth and your career.\" from the 偏印 cell, which only the unknown hour's 癸 gives",
+  "problem": "A reader with no birth hour has two other stems, and the allies line says \"three\" on all six no-hour pages (the word is fixed in the template; the engine already returns the count). Worse, the god pick for each energy reads the hour pillar the reader never gave (confirmed, engine note E1), so the edge and the keywords on a no-hour page can come from a pillar that is wrong 11 times in 12. \"Signs\" is also unexplained: everywhere else the reader's sign is the Day Master.",
+  "fix": "Engine: resolveElementFaces must not read the hour pillar when the hour is unknown (a fix in one call, buildEnergyChart.js line 60, or in getElementPolaritySplit). Words: an {Of} slot in the two allies lines, a word other than \"signs\" for the other stems, and one line on the run page that the chart is read without a birth hour (3 lines).",
+  "auditors": [
+   "X-010",
+   "GA-007",
+   "GB-001",
+   "GE-006",
+   "GA-010",
+   "GB-026",
+   "GD-035",
+   "GC-044"
+  ],
+  "ruling": "DM-4",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M13",
+  "severity": "MAJOR",
+  "criterion": "A1 (Yin and Yang) · C",
+  "pages": [
+   "D002",
+   "D006",
+   "D008",
+   "D010",
+   "D012",
+   "D014",
+   "D016",
+   "D018",
+   "D019",
+   "D021",
+   "D022",
+   "D024",
+   "D026",
+   "D028",
+   "D030",
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "TEMPLATED tpl_ladder · nature_pair.* ×20; the sheet caption (cycles.js CYCLE_IMAGE_LINES, 10 lines, no station key); PAIR * · carry.* and function.advise_friction lines that name the Yang object; PAIR 土_水 and 水_火 (no Yin relation or turn)",
+  "quote": "己, the Wood block: headline \"Wood loosens the Field\", caption \"roots hold the hillside\", rung 1 \"Wood is a tree: the roots that hold a hillside in place.\" · 乙: \"You are a young tree under too much knife\" · 辛: \"dew beads on the cold blade\" · 丁: \"rain ends the blaze\" under \"the flame shrinks low and then recovers\"",
+  "problem": "The 25 Yin headlines and stories are right and are the best work in the section (ruling CC1 A: \"Yin stems now show their own\"). Below them the block falls back to the Yang twin: rung 1 and the caption are keyed by element, and many carry lines and remedy openers name the tree, the blade, the mountain, the blaze or deep water. All five group auditors and the cross-reader filed it. On the Field's Wood block the story and the next two rows say opposite things. The same relation is also pictured four ways on one screen (story, caption, rung 1, The relation).",
+  "fix": "Rule: every unit that names the core's object has a Yin face, or names neither. To write: about 12 Yin overrides of rung 1 (the STEM ladder override mechanism exists), 10 Yin captions (a new field; the caption has no station home today), Yin relation and turn for 土_水 and 水_火, and a pass over the carry clauses and remedy openers that say tree, trunk, blade, edge, mountain or blaze (about 40 lines). Three Metal-core rung-1 rows that show no relation (X-025) go in the same pass.",
+  "auditors": [
+   "X-006",
+   "GA-006",
+   "GB-007",
+   "GD-009",
+   "GE-009",
+   "GC-037",
+   "GC-038",
+   "GE-042",
+   "X-025"
+  ],
+  "ruling": "DM-5",
+  "class": "content"
+ },
+ {
+  "id": "DM-M14",
+  "severity": "MAJOR",
+  "criterion": "B · A5 (Yin and Yang)",
+  "pages": [
+   "D002",
+   "D006",
+   "D008",
+   "D010",
+   "D012",
+   "D014",
+   "D016",
+   "D018",
+   "D019",
+   "D021",
+   "D022",
+   "D024",
+   "D026",
+   "D028",
+   "D030"
+  ],
+  "key": "PAIR * · mechanism_yin.catalyst_turn ×12, mechanism_yin.friction_turn ×16",
+  "quote": "\"Loosen the schedule. Rain is meant to wander.\" · \"Your chart asks you to feed the self.\" (×4) · \"Leave some ore in the ground. Your silence is part of the deposit.\"",
+  "problem": "The 28 Yin turns keep the older register: they close on a saying about the object, 9 of the 12 catalyst turns use the frame \"Your chart asks…\", and the step is general where the Yang turn's step is one checkable act. Half the readers get a weaker \"What it means now\".",
+  "fix": "Rebuild the 28 Yin turns in the Yang shape: \"With too little / too much {El}, you …\" then one act with a time on it, the Yin object kept as the one image.",
+  "auditors": [
+   "X-007",
+   "GA-029",
+   "GB-017"
+  ],
+  "ruling": "DM-5",
+  "class": "content"
+ },
+ {
+  "id": "DM-M15",
+  "severity": "MAJOR",
+  "criterion": "A1 · D2",
+  "pages": [
+   "D003",
+   "D004",
+   "D005",
+   "D009",
+   "D025",
+   "D026",
+   "D027"
+  ],
+  "key": "STEM * · ladder.recognition, ladder.contrast, dm_claims, inscription, yourNature_desc against STEM_BAND * · yourNature_desc",
+  "quote": "丙: \"You light up a gathering before you've said anything.\" against 丙 Underfueled \"you are quiet in a crowd … strangers read you as cool or far away\" · 庚: \"People come to you when they need the unsoftened truth.\" against 庚 Underfueled \"you see the flaw at once and take days to say so\"",
+  "problem": "The identity lines (card 1, the Day Master page) are one text for three conditions and were written on the stem's surplus form. For seven stem and band cells the band paragraph on screen 3 denies them without a turn, so the hook paragraph reads as a different person. The Underfueled Sun is written as the Candle (\"lighting one table instead of the whole street\"), against 丙火猛烈.",
+  "fix": "Rule: a band paragraph changes the dose of the trait, never whether the trait shows. Rewrite the seven paragraphs named (丙_open, 庚_open, 庚_balanced, 甲_open, 甲_balanced, 戊_balanced, 己_balanced) so the locked claims still hold; drafts are in X-016, GA-014, GA-015, GD-028, GD-029. The locked lines stay.",
+  "auditors": [
+   "X-003",
+   "X-016",
+   "GB-010",
+   "GA-014",
+   "GA-015",
+   "GC-023",
+   "GD-028",
+   "GD-029"
+  ],
+  "ruling": "DM-6",
+  "class": "content"
+ },
+ {
+  "id": "DM-M16",
+  "severity": "MAJOR",
+  "criterion": "D2 · A1 · C",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "CONDITION * · reading.gifts, .costs, .scenes; TEMPLATED tpl_ladder · condition.*.body; TEMPLATED tpl_ladder · in_you.Body.absent / .thin, notice.Body.low",
+  "quote": "Underfueled, on the Blade's and the Mountain's pages: \"It makes you flexible and generous.\" · \"You read people quickly and adjust to them.\" · on the Vine's page \"You say yes to the extra project.\" against its band paragraph \"you say no to most openings\" · Overfueled, on the Mountain's page: \"A free weekend fills with projects by Saturday noon.\" against the locked \"Steady, solid, unhurried.\"",
+  "problem": "The condition reading is one text for all ten Day Masters and all five modes (ruled Q4, Q8), so \"How am I running?\" reads as one template under the band paragraph, and about 10 of its 18 Overfueled and Underfueled gifts, costs and scenes contradict a locked stem line or the band paragraph on the same screen (the Earth and Metal stems most; a Mind-led Overfueled chart is told it acts on its own judgement at once). The low Body rungs do the same: \"You lean on others to steady you … You agree first and wonder later\" on the Blade's and the Jewel's pages.",
+  "fix": "Either keep one text and rewrite the lines that a band paragraph or a locked line denies so they hold for all ten (about 10 lines), or give the gifts, costs and scenes a set per element (5 × 18 = 90 lines) or per leading function. The low Body rungs take a stem override where the shared line contradicts the stem's spine (the mechanism exists: STEM 庚 · ladder.overrides).",
+  "auditors": [
+   "X-008",
+   "GC-006",
+   "GD-004",
+   "GE-005"
+  ],
+  "ruling": "DM-6",
+  "class": "content"
+ },
+ {
+  "id": "DM-M17",
+  "severity": "MAJOR",
+  "criterion": "D3 (one function, one meaning)",
+  "pages": [
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D011",
+   "D012"
+  ],
+  "key": "TEMPLATED tpl_ladder · try.Body.release against PAIR 木_木 / 火_火 / 水_水 · function.advise_catalyst",
+  "quote": "The ladder, Body to release: \"Hand one task to someone else this week and leave it with them.\" · The energy page, Body to grow: \"Hand one errand to someone else this month and leave it with them.\" (木_木) · \"Ask one person for help on a job you usually do alone.\" (火_火)",
+  "problem": "The same act is the release step on the ladder and the grow step on the energy page, because the ladder reads Body as self-reliance and the energy page reads it as 比劫, peers who help (比劫帮身). The grow advice also assumes \"a job you usually do alone\" straight after rung 3 says the reader leans on others.",
+  "fix": "The owner rules what Body to grow means. If it is standing on your own footing, the same-element advise_catalyst cells drop the hand-off lines (3 found, up to 5 cells). If peers belong in Body, function_plain.Body and the Body rungs must say so (about 8 lines).",
+  "auditors": [
+   "X-011"
+  ],
+  "ruling": "DM-7",
+  "class": "content"
+ },
+ {
+  "id": "DM-M18",
+  "severity": "MAJOR",
+  "criterion": "A1",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "TEMPLATED tpl_type · needs.balanced; TEMPLATED tpl_type · circle.balanced",
+  "quote": "\"your five energies stay close to even\" · \"Your chart is even.\" on pages whose shares run 35 / 30 / 24 / 9 / 2 (D022) and 38 / 29 / 17 / 16 / 0 (D028)",
+  "problem": "Balanced is a balance of intake against spending, and these two ruled lines (2026-10-27; BC1 A, 2026-11-14) state it as five even shares, beside percentages on the same card that are far from even. All five group auditors filed it; it shows three times on every Balanced page.",
+  "fix": "The wording is the owner's. Proposed: needs.balanced \"and what comes in about matches what goes out\"; circle.balanced \"Your chart runs in balance. {Bond} is your closest match\". 2 lines.",
+  "auditors": [
+   "GA-011",
+   "GD-002",
+   "GB-023",
+   "GC-021",
+   "GE-010",
+   "GE-011"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-M19",
+  "severity": "MAJOR",
+  "criterion": "D1 · ENGINE",
+  "pages": [
+   "D001",
+   "D002",
+   "D003",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "screen EnergyJourney.jsx NameRung, line 62",
+  "quote": "<span>{r.head}</span>",
+  "problem": "The energy page cover prints `r.head`, and `r` is the journey row (`m.byEl[el]`, passed at JourneyStage.jsx line 1025), which has no `head` field. The pair headline is set only on the merged model's rows (journeyData.js line 958, inside buildMergedModel). A run of the live resolvers on the golden chart returns `m.byEl.wood.head === undefined` and `merged.rows.wood.head === \"Wood is shaped by the Blade\"`. So the cover renders an empty span followed by \"· {caption}\", and the 50 ruled headlines show on the sheet and not on the page they introduce. Read from code and a resolver run; not looked at in a browser.",
+  "fix": "Screen: pass the merged row's headline to NameRung (one prop), or drop the slot. No owner ruling needed unless the headline should stay off the cover.",
+  "auditors": [
+   "LM-02"
+  ],
+  "ruling": "engine",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M20",
+  "severity": "MAJOR",
+  "criterion": "A3 · D1",
+  "pages": [
+   "D001",
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021"
+  ],
+  "key": "TEMPLATED tpl_ladder · try.* / try_bridged.* on revelation card 8, then \"Start here\" on card 9",
+  "quote": "\"Take on one commitment someone else will hold you to.\" (card 8, rung 5) and, one tap later, \"Start here: Take on one commitment someone else will hold you to.\"",
+  "problem": "Card 2 puts the needed energy last, so card 8 ends on its rung 5 and card 9's \"Start here\" prints the same sentence word for word one tap later, on every Overfueled and Underfueled revelation.",
+  "fix": "Screen: on card 9, \"Start here\" names the energy and points back (tpl_rx_ribbon · clauses.start already holds \"Start with {El}, your {Function}.\", ruled and unused), or card 8 drops its rung 5 when the energy is the need.",
+  "auditors": [
+   "GE-008"
+  ],
+  "ruling": "engine",
+  "class": "engine"
+ },
+ {
+  "id": "DM-M21",
+  "severity": "MAJOR",
+  "criterion": "A1",
+  "pages": [
+   "D015",
+   "D016",
+   "D024"
+  ],
+  "key": "the amount bands (energyRoles.js line 22: abundant from 20%)",
+  "quote": "\"20% of your chart · abundant\" · \"You have more than enough.\"",
+  "problem": "The \"abundant\" band starts at 20%, the even share of five, so an average amount is told it is \"more than enough\". It is why a Balanced page reads as three surpluses. The tiers are ruled (owner R2, 2026-09-16).",
+  "fix": "Either start \"abundant\" clearly above the even share (an engine change that moves which row many readers see), or soften the opener of the abundant rows (\"You have a good share.\", 5 lines). Low reader impact; for the engine owner.",
+  "auditors": [
+   "GB-009"
+  ],
+  "ruling": "engine",
+  "class": "engine"
+ },
+ {
+  "id": "DM-L01",
+  "severity": "MINOR",
+  "criterion": "A1 (滴天髓: 庚金带煞, 得火而锐)",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "key": "STEM 庚 · dm_mechanism",
+  "quote": "\"Yang Metal tempered by spring wood, strength that grew against resistance, not in its absence.\"",
+  "problem": "Wood does not temper metal (火克金: the forge does); the page's own element line says \"steel that has already been through the fire\"; and \"spring wood\" is the golden chart's birth month, shown to every Blade.",
+  "fix": "Keep, or: \"Yang Metal tempered in fire, strength that came from being tested, not from being spared.\"",
+  "auditors": [
+   "GD-011",
+   "X-020"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L02",
+  "severity": "MINOR",
+  "criterion": "A1 (滴天髓: 壬水通河, 刚中之德, 周流不滞)",
+  "pages": [
+   "D011",
+   "D020",
+   "D029"
+  ],
+  "key": "STEM 壬 · dm_mechanism ; STEM 壬 · dm_claims[1]",
+  "quote": "\"Yang Water that carves by patience, force that wins by not insisting.\" · \"You move around obstacles rather than through them, and still arrive first.\"",
+  "problem": "The Ocean's two locked lines make Yang Water patient and yielding (癸's nature) and give it the Vine's way round; the classics give 壬 firm, far-running force.",
+  "fix": "Keep, or: edge \"Yang Water that keeps moving, depth that covers distance without thinning.\" · claim \"You have already gone further into the question than the people still asking it.\"",
+  "auditors": [
+   "X-019",
+   "GE-020"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L03",
+  "severity": "MINOR",
+  "criterion": "law (fate word)",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "key": "STEM 乙 · inscription",
+  "quote": "\"You find a way around what stops other people, and they call it luck.\"",
+  "problem": "\"Luck\" is on the banned list. The line reports what other people say and is the Vine's ruled angle (REA_16 §2b).",
+  "fix": "Keep and record the exemption (recommended), or: \"…and they think it came easily.\"",
+  "auditors": [
+   "LM-13",
+   "GA-036",
+   "X-021"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L04",
+  "severity": "MINOR",
+  "criterion": "A1 (三命通会: 乙禄在卯)",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "key": "STEM 乙 · dm_overview",
+  "quote": "\"Late spring is its season\"",
+  "problem": "乙's own month is 卯, the middle of spring; late spring is 辰, an Earth month.",
+  "fix": "\"Mid-spring is its season, when growth stops charging and starts weaving.\"",
+  "auditors": [
+   "GA-038"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L05",
+  "severity": "MINOR",
+  "criterion": "A1 (an absolute that is false on the page)",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "key": "STEM 甲 · inscription",
+  "quote": "\"and never stop to rest under it\"",
+  "problem": "On the Underfueled and Balanced Oak pages the Mind rungs and the band paragraph show the Oak resting.",
+  "fix": "Keep; the cheaper fix is in the unlocked band paragraph and rung (DM-M15).",
+  "auditors": [
+   "GA-037"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L06",
+  "severity": "MINOR",
+  "criterion": "A1 · D4 (an absolute about a whole life)",
+  "pages": [
+   "D007",
+   "D017",
+   "D025"
+  ],
+  "key": "STEM 戊 · inscription",
+  "quote": "\"and nothing has ever offered to hold you\"",
+  "problem": "A claim about the reader's whole life that the chart cannot know and that is unkind if untrue.",
+  "fix": "Owner's call; the auditor's rewrite is in audit/group-GC.md.",
+  "auditors": [
+   "GC-049"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L07",
+  "severity": "MINOR",
+  "criterion": "A1 · A2",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "key": "STEM 丙 · dm_mechanism ; STEM 丙 · inscription ; STEM 丁 · dm_claims[0]",
+  "quote": "\"Yang Fire that gives without dimming, radiance steadied by what it warms.\" · \"run on warmth nobody returns\" · \"You keep a small, exact flame the wind has never found.\"",
+  "problem": "\"Gives without dimming\" denies the cost the Sun's other lines are built on; the inscription needs two reads; the Candle's claim is a picture with nothing to notice under \"You might notice\".",
+  "fix": "Owner's call; rewrites in audit/group-GB.md.",
+  "auditors": [
+   "GB-040",
+   "GB-039",
+   "GB-041"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L08",
+  "severity": "MINOR",
+  "criterion": "A2 (a second meaning)",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "key": "STEM 己 · dm_overview",
+  "quote": "\"the tilled dark earth of the family plot … All things return to it\"",
+  "problem": "In English a family plot is first a burial ground, and the next sentence confirms that reading.",
+  "fix": "\"the family field\" or \"the kitchen garden\"; rewrite in audit/group-GC.md.",
+  "auditors": [
+   "GC-026"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L09",
+  "severity": "MINOR",
+  "criterion": "law (colon)",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "STEM 辛 · dm_overview",
+  "quote": "\"what remains is finish: the ornament, the needle, the struck coin\"",
+  "problem": "A colon in a locked paragraph.",
+  "fix": "\"what remains is finish, the ornament, the needle, the struck coin\"",
+  "auditors": [
+   "GD-041",
+   "X-015"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L10",
+  "severity": "MINOR",
+  "criterion": "A2 (British spelling)",
+  "pages": [
+   "D007",
+   "D011",
+   "D017",
+   "D020",
+   "D025",
+   "D029"
+  ],
+  "key": "STEM 戊 · dm_overview ; STEM 壬 · dm_overview",
+  "quote": "\"Travelers set their course by it\" · \"Past the harbor mouth it keeps its own maps.\"",
+  "problem": "American spelling in a British English corpus, in two locked paragraphs.",
+  "fix": "\"Travellers\" · \"harbour\". Exact and mechanical; held out of tweaks.json only because the lines are locked.",
+  "auditors": [
+   "GC-012",
+   "GE-055"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L11",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D013",
+   "D015",
+   "D017",
+   "D019",
+   "D021"
+  ],
+  "key": "TEMPLATED tpl_type · mode.own (in pattern)",
+  "quote": "\"Body mode. Your chart is heaviest in more of you\"",
+  "problem": "The locked relation words do not work as a noun phrase after the ruled opener (2026-10-27); five auditors could not read it on first pass. On every Body-mode page.",
+  "fix": "\"Body mode. Most of your chart is more of you, and …\" or mode.own \"your own element\".",
+  "auditors": [
+   "X-041",
+   "GB-042",
+   "GD-036",
+   "GE-016",
+   "GC-047"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-L12",
+  "severity": "MINOR",
+  "criterion": "A2 · A1",
+  "pages": [
+   "D001"
+  ],
+  "key": "STEM_BAND 庚_concentrated · yourNature_desc",
+  "quote": "\"You are what the sword is like when it is drawn and never hung back on the wall.\" · \"the surplus turns into an urge to speak the truth\"",
+  "problem": "The owner-approved R2 paragraph (2026-10-17). Its opening needs two reads, \"it\" in sentence 3 has no clear noun, and on the golden chart it says the Blade speaks while the Expression block (6%) says \"Your thoughts stay in until they are finished\".",
+  "fix": "Owner's call; it is the model the other 29 were written to, so a change here is part of DM-2.",
+  "auditors": [
+   "GD-027",
+   "GD-007"
+  ],
+  "ruling": "DM-8",
+  "class": "locked"
+ },
+ {
+  "id": "DM-m001",
+  "severity": "MINOR",
+  "criterion": "D3",
+  "pages": [
+   "D006",
+   "D016"
+  ],
+  "key": "STEM_BAND 丁_concentrated · yourNature_desc, STEM_BAND 丁_open · yourNature_desc, STEM 丁 · ladder.behaviour",
+  "quote": "\"forget to answer the rest of your messages\" · \"let whole group chats pass unread\" · \"you remember what one friend said months ago\" beside card 1 \"You remember the small thing someone told you months ago.\"",
+  "problem": "The Overfueled and Underfueled Candle show the same scene (messages left unread), so the two bands differ in wording and not in direction, and the Underfueled one repeats card 1's notice.",
+  "fix": "丁_open, sentences 2 and 3: \"Less comes into you than your days want, so your attention gives out sooner than your care does. In practice, you sit with one friend for a whole evening and need the next two evenings alone.\" Keep sentences 1 and 4.",
+  "auditors": [
+   "X-017"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m002",
+  "severity": "MINOR",
+  "criterion": "A1 (direction)",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "PAIR 火_木 · story",
+  "quote": "\"The Sun comes up over a forest, and a million leaves open to catch its light and carry it down.\"",
+  "problem": "The picture shows the Sun feeding the leaves, which is Fire giving to Wood; the relation is Wood feeds Fire (\"feeds you\"), so the direction is reversed.",
+  "fix": "\"The Sun climbs out of a great tree's branches at dawn, and the tree holds it up until it is ready for the sky.\" (24 words; the classical 日出扶桑, the tree that bears the sun, and 木火通明)",
+  "auditors": [
+   "X-022",
+   "GB-012"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-022: Headline \"Wood kindles the Sun\". Story \"The Sun rises red through the smoke of a hill of burning brush, and the day takes its first heat from the wood below.\" If the owner wants no fire under the Sun: \"Wood lifts the Sun\" and \"The Sun climbs through the bare crowns of a winter forest, and the tall trunks hold its first light up for the valley.\""
   ]
  },
  {
-  "id": "LM-02",
-  "severity": "MAJOR",
-  "criterion": "D1 · ENGINE (not checked in a browser)",
+  "id": "DM-m003",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "PAIR 火_金 · head, PAIR 火_金 · story",
+  "quote": "\"Metal is heated by the Sun\" · \"The Sun beats down on a tin roof at midday, and the metal grows too hot for a bare hand.\"",
+  "problem": "Nothing is shaped in this picture (the roof is the same roof, only hot), so \"you shape it\" has no image; 穷通宝鉴 gives the forging to 丁 and gives 丙 the warming that frees cold metal.",
+  "fix": "Headline: \"Metal is thawed by the Sun\". Story: \"The Sun climbs over a frosted iron gate, and by noon the metal has let go of its ice and swings free.\" (21 words)",
+  "auditors": [
+   "X-023",
+   "GB-013"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-023: \"The Sun beats down on a tin roof all summer, and the sheets soften, shift and settle into the line of the beams.\""
+  ]
+ },
+ {
+  "id": "DM-m004",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D010",
+   "D011",
+   "D019",
+   "D020",
+   "D028",
+   "D029"
+  ],
+  "key": "PAIR 水_金 · head",
+  "quote": "\"Metal seasons the Ocean\"",
+  "problem": "The verb tells flavouring, not the generating relation the label beside it gives (\"feeds you\"), and \"season\" is already the name of a run test on this page.",
+  "fix": "\"Metal feeds the Ocean\"",
+  "auditors": [
+   "X-024",
+   "GE-039"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-024: 水_金: headline \"Metal fills the Ocean\", story \"The Ocean takes in the cold streams that bead and run from seams of ore in the high rock, and they keep it full.\" 金_水 Yin: \"The Jewel lies cold in the morning air, and a bead of dew forms on its face and runs down into the moss.\""
+  ]
+ },
+ {
+  "id": "DM-m005",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D001",
+   "D005",
+   "D007",
+   "D016",
+   "D017",
+   "D018",
+   "D023",
+   "D025",
+   "D026"
+  ],
+  "key": "TEMPLATED tpl_ladder · notice.Order.low",
+  "quote": "\"A deadline you set yourself slips, while one from someone else holds.\" (under \"Outside rules sit lightly on you, and you answer mostly to yourself.\")",
+  "problem": "Rung 4 says the outside deadline is the one that holds, which is the opposite of rung 3.",
+  "fix": "\"A deadline slips when you are the only one waiting on it.\"",
+  "auditors": [
+   "X-028",
+   "GB-018",
+   "GC-028"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-028: `notice.Order.low`: \"A deadline you set yourself slips, because nobody is waiting on it.\"",
+   "GC-028: \"You learn that a rule exists on the day someone tells you that you broke it.\""
+  ]
+ },
+ {
+  "id": "DM-m006",
+  "severity": "MINOR",
+  "criterion": "D1, A3",
+  "pages": [
+   "D003",
+   "D016",
+   "D018",
+   "D023",
+   "D025",
+   "D026",
+   "D028"
+  ],
+  "key": "TEMPLATED tpl_ladder · notice.Action.mid",
+  "quote": "\"You finish what you start, most of the time.\"",
+  "problem": "Rung 4 repeats rung 3 (\"finish most of what you start\") in place of one moment, and rung 5 says it a third time; \"most of the time\" is a hedge.",
+  "fix": "\"You close the day once its one real task is done.\"",
+  "auditors": [
+   "X-029",
+   "GA-023",
+   "GB-019",
+   "GC-029",
+   "GD-033"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-029: `notice.Action.mid`: \"You cross the main thing off your list before the day ends.\" · `in_you.Body.present`: \"You have a fair amount. You hold your position when it matters, without forcing it.\"",
+   "GB-019: \"The list you wrote on Monday is mostly crossed off by Friday.\"",
+   "GC-029: \"On Friday one thing on your list is still open, and it does not keep you awake.\"",
+   "GD-033: \"You close one task before you open the next one.\""
+  ]
+ },
+ {
+  "id": "DM-m007",
+  "severity": "MINOR",
+  "criterion": "D1 (one word, one thing)",
+  "pages": [
+   "D001",
+   "D002",
+   "D004",
+   "D005",
+   "D006",
+   "D007",
+   "D008",
+   "D009",
+   "D010",
+   "D011",
+   "D012",
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021"
+  ],
+  "key": "TEMPLATED tpl_ladder · need_pattern",
+  "quote": "\"Your chart leans on Order. The Wood you need is rest and support: time to take things in.\"",
+  "problem": "\"Leans on\" is Mind's own phrase (\"the people you lean on\", \"the support you lean on\"), it suggests the chart is helped by its heaviest energy when that energy is usually the one to release, and the type line two cards on says \"Your chart is heaviest in\".",
+  "fix": "\"Your chart is heaviest in {Mode}. The {El} you need is {need phrase}\"",
+  "auditors": [
+   "X-032"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m008",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D999"
+  ],
+  "key": "TEMPLATED tpl_ladder · need_phrase.Expression",
+  "quote": "\"a way out: words, work, something you make\"",
+  "problem": "\"The Wood you need is a way out\" reads as an escape.",
+  "fix": "\"an outlet: words, work, something you make\"",
+  "auditors": [
+   "X-033",
+   "GE-041"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m009",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D029",
+   "D030"
+  ],
+  "key": "TEMPLATED tpl_ladder · condition.Balanced.body against CONDITION balanced · reading.costs1",
+  "quote": "\"It makes you steady and hard to tip over.\" against \"A hard year tips you more than it tips others.\"",
+  "problem": "The card says hard to tip, the cost says tips more easily than others.",
+  "fix": "\"You take in about as much as you give. It keeps you steady through an ordinary week. The work is keeping it that way when a hard season pushes you off centre.\"",
+  "auditors": [
+   "X-034",
+   "GA-021",
+   "GB-022",
+   "GC-022",
+   "GE-014"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-034: `condition.Balanced.body`, sentence 2: \"It makes you steady in an ordinary year.\" Keep the cost.",
+   "GB-022: \"You take in about as much as you give. It makes you steady from week to week. The work is keeping it that way when a hard season pushes you off centre.\"",
+   "GC-022: \"You are steady, so a long hard stretch pushes you off centre before you notice it.\"",
+   "GE-014: \"A long hard stretch pulls you off centre, because you carry no surplus to lean on.\""
+  ]
+ },
+ {
+  "id": "DM-m010",
+  "severity": "MINOR",
+  "criterion": "A2, D1",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D029",
+   "D030"
+  ],
+  "key": "TEMPLATED tpl_ladder · condition.Balanced.try",
+  "quote": "\"Notice which energy a hard week pulls on, and feed it back that weekend.\"",
+  "problem": "On card 3 the reader has not yet met the energies one by one, and \"feed it back\" is not a thing a person can do on a Saturday.",
+  "fix": "\"After a hard week, give the weekend to what the week took most: sleep, company or time alone.\"",
+  "auditors": [
+   "X-042",
+   "GA-022",
+   "GB-024",
+   "GE-015"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-042: \"After a hard week, give the weekend to whatever the week left out: rest, people, or one thing made.\" (The list colon is ruled for this line.)",
+   "GB-024: \"After a hard week, give the weekend to what the week took most of: sleep, quiet or company.\"",
+   "GE-015: \"After a hard week, give the weekend to whatever the week left out: rest, people or making something.\""
+  ]
+ },
+ {
+  "id": "DM-m011",
+  "severity": "MINOR",
+  "criterion": "D3",
+  "pages": [
+   "D004"
+  ],
+  "key": "PAIR 木_水 · mechanism.catalyst_turn",
+  "quote": "\"Learn the whole thing before you take a step.\"",
+  "problem": "The grow step for Mind prescribes the over-preparing that the same cell's friction turn and `in_you.Mind.dominant` name as the cost (\"you wait to feel ready\").",
+  "fix": "\"With too little Water, you grow on thin rain and pay for every new leaf from your own store. Read one chapter before you take the next step.\"",
+  "auditors": [
+   "X-043"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m012",
+  "severity": "MINOR",
+  "criterion": "D2",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "key": "STEM 庚 · ladder.behaviour",
+  "quote": "\"You see the flaw in a plan before anyone asks.\"",
+  "problem": "It is the Jewel's locked claim (\"You notice the flaw everyone else has agreed to overlook\") in other words, so the first behaviour a Blade reads makes her the Jewel; 庚 is the one who cuts and decides (刚健为最).",
+  "fix": "\"You make the call while everyone else is still weighing it.\"",
+  "auditors": [
+   "X-044",
+   "GD-032"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "X-044: The two unlocked ones move: 庚 `ladder.behaviour` \"You say what is wrong with the plan while the others are still nodding.\" · 己 `ladder.behaviour` \"You send people home with more than they came for.\""
+  ]
+ },
+ {
+  "id": "DM-m013",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D004",
+   "D012",
+   "D013"
+  ],
+  "key": "STEM_BAND 甲_concentrated, 甲_open, 癸_open · yourNature_desc",
+  "quote": "\"and the payment is a trail of unfinished work\" · \"and the toll is restless stretches of doubt\" · \"and the bill is the times you spoke up a week late\"",
+  "problem": "The cost noun was rotated to avoid a shared four-word run (21 different nouns across the 30), and these three are not what a person says.",
+  "fix": "\"…and you leave a trail of unfinished work behind you.\" · \"…and you spend the weeks between in restless doubt.\" · \"…and you pay for it each time you speak up a week late.\"",
+  "auditors": [
+   "X-045"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m014",
+  "severity": "MINOR",
+  "criterion": "A3, A2",
+  "pages": [
+   "D022"
+  ],
+  "key": "STEM_BAND 乙_balanced · yourNature_desc",
+  "quote": "\"Your Wood about fits what a day uses\" · \"you change your plans often and your goal rarely. People find you easy to work with, though few of them know how fixed your aim is.\"",
+  "problem": "The second half repeats Your nature (\"Your route changes all the time and your goal stays put\") and the contrast line, and the paragraph ends with no cost, against the field's own rule that the cost is the last sentence. \"About fits\" does not read on first pass.",
+  "fix": "\"You climb the way wisteria climbs, bending all day and still heading for the same spot. You hold about the Wood a day uses, so you bend for a real obstacle and hold your line against a mere preference. You give way on the small things in a meeting and keep the one that matters. People find you easy to work with, and the cost is their surprise on the day you refuse.\" (72 words)",
+  "auditors": [
+   "GA-016"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m015",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D002"
+  ],
+  "key": "STEM_BAND 乙_open · yourNature_desc against CONDITION underfueled · reading.scenes01",
+  "quote": "\"Your Wood is a bit under what your days ask\" · \"you say no to most openings\" against \"You say yes to the extra project.\"",
+  "problem": "\"A bit under\" is printed on a chart that scores 0 of 7, and \"you say no to most openings\" sits one scroll above \"You say yes to the extra project\" on the same screen.",
+  "fix": "\"You are a vine that picks its wall before it climbs. Your Wood runs under what your days ask, so each detour costs you more than it costs others. Knowing that, you let most openings of your own go by and put your whole week into the one or two that will hold. You waste little effort this way, and the cost is the chances you watched go by.\" (72 words)",
+  "auditors": [
+   "GA-017"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m016",
+  "severity": "MINOR",
+  "criterion": "A3, B (test 4)",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "key": "STEM 甲 · ladder.contrast",
+  "quote": "\"Inside, you aren't certain the light is there, and you go anyway.\"",
+  "problem": "It restates the inscription printed directly under it (\"a light you can't prove yet\") and leans on \"the light\", a picture not yet decoded on the card.",
+  "fix": "\"People see someone sure of where they're going. Inside, you have no proof it will work, and you go anyway.\"",
+  "auditors": [
+   "GA-018"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m017",
+  "severity": "MINOR",
+  "criterion": "C, A3",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "key": "STEM 甲 · ladder.recognition",
+  "quote": "\"You start before the path is clear.\"",
+  "problem": "The manifesto on the next line ends \"rises before the path is clear\", so the same five words appear twice in two lines.",
+  "fix": "\"You have begun before anyone says go.\"",
+  "auditors": [
+   "GA-019"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m018",
+  "severity": "MINOR",
+  "criterion": "C, A3",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "key": "STEM 乙 · ladder.recognition",
+  "quote": "\"You get where you're going, one way or another.\"",
+  "problem": "Your nature, a few lines down the same screen, opens \"You get where you were going, one way or another\", and the manifesto says \"gets there anyway\": one claim three times on one screen.",
+  "fix": "\"You have a second way in before the first one closes.\"",
+  "auditors": [
+   "GA-020"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m019",
+  "severity": "MINOR",
+  "criterion": "A1, A2",
+  "pages": [
+   "D013",
+   "D014",
+   "D015",
+   "D016",
+   "D017",
+   "D018",
+   "D019",
+   "D020",
+   "D021"
+  ],
+  "key": "TEMPLATED tpl_ladder · try.Action.grow",
+  "quote": "\"Aim it at one result that matters this week, not five that don't.\"",
+  "problem": "\"It\" has nothing to point to, and \"not five\" assumes a reader who chases too much, on cards that have just said \"put off going after it\" and \"Chasing results feels foreign\".",
+  "fix": "\"Pick one result that matters this week and take its first step today.\"",
+  "auditors": [
+   "GA-024",
+   "GB-020",
+   "GC-030",
+   "GD-034",
+   "GE-026"
+  ],
+  "class": "content",
+  "other_fixes": [
+   "GB-020: \"Pick one result that matters this week, and take its first step today.\"",
+   "GC-030: \"Pick one result that matters this week and take the first step today.\"",
+   "GD-034: \"Take the first step on one result that matters this week.\""
+  ]
+ },
+ {
+  "id": "DM-m020",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D013"
+  ],
+  "key": "PAIR 木_木 · carry.excess.clause + carry.excess.remedy",
+  "quote": "\"only a fire softens the stubborn grain. Set it alight.\"",
+  "problem": "\"Only a fire\" names Expression as the one cure, and the next block is headed \"release Wood through Metal\" and the type's need is Metal.",
+  "fix": "\"You have so much Wood that little bends you, and the grain has set hard. Spend some of it. Make one thing and give it away.\"",
+  "auditors": [
+   "GA-025"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m021",
+  "severity": "MINOR",
+  "criterion": "D4, A2",
+  "pages": [
+   "D004"
+  ],
+  "key": "PAIR 木_土 · carry.excess.clause",
+  "quote": "\"the trunk snaps under the weight\"",
+  "problem": "It states a break as present fact, larger than the cost is, and moves from roots to trunk in one sentence.",
+  "fix": "\"You have piled on more Earth than your roots hold, and you bend under the weight. Set most of it down. Sleep, then lift one thing.\"",
+  "auditors": [
+   "GA-026"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m022",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D013"
+  ],
+  "key": "PAIR 木_水 · carry.spared.clause + remedy",
+  "quote": "\"No rain falls on this tree, and it stands drier and steadier for it. Leave it dry.\"",
+  "problem": "The same card says \"Nothing grows on dry ground\" and \"The tree is only ever as tall as the water under it allows\"; a tree is not steadier for having no water (地潤天和, 植立千古, 滴天髓 on 甲).",
+  "fix": "\"No rain falls on this tree, and your Wood is full without it. Add none for now. Act on what you already know.\"",
+  "auditors": [
+   "GA-027"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m023",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D004"
+  ],
+  "key": "PAIR 木_火 · mechanism.friction_turn",
+  "quote": "\"What you say costs you something unbuilt.\"",
+  "problem": "The sentence needs two reads and does not say what is lost.",
+  "fix": "\"With too much Fire, you burn wood that is still green and spend the sap you need for growing. Each thing you put out comes off something you have yet to build. Take one quiet evening in for every loud thing out.\"",
+  "auditors": [
+   "GA-028"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m024",
+  "severity": "MINOR",
+  "criterion": "A1, D4",
+  "pages": [
+   "D002"
+  ],
+  "key": "PAIR 木_金 · carry.excess.clause + remedy",
+  "quote": "\"You are a young tree under too much knife, cut through before you are able to stand. Put the knife down.\"",
+  "problem": "It shows a tree on the Vine's page, says the reader is \"cut through\", and tells the reader to put down a knife that Order has just defined as other people's rules.",
+  "fix": "\"You are cut back harder than you grow, and little of yours stays long enough to fruit. Drop one standard nobody set you. Rest, read and let one shoot go untrimmed.\"",
+  "auditors": [
+   "GA-030"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m025",
+  "severity": "MINOR",
+  "criterion": "C, law",
+  "pages": [
+   "D002",
+   "D004"
+  ],
+  "key": "PAIR 木_土 · function.advise_friction (part)",
+  "quote": "\"Say no to one request before you say yes again.\" · \"what you can bear\"",
+  "problem": "The Body card on the same page already gives \"Say no to one request this week, and keep the no\", so the reader gets one step twice; \"you can\" is banned.",
+  "fix": "\"Wood is the trunk under everything you reach for, the body that stands before it carries. Let it hold what Earth piles up. You have taken on more than your Wood holds up. Start each week by clearing out one thing you no longer use. Hand one unfinished job back before you accept another.\" (a Yin face is also needed, GA-006)",
+  "auditors": [
+   "GA-031"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m026",
+  "severity": "MINOR",
+  "criterion": "C, A1",
+  "pages": [
+   "D004"
+  ],
+  "key": "PAIR 木_火 · function.advise_friction (part)",
+  "quote": "\"Wait three days before you share your next idea.\"",
+  "problem": "Rung 5 on the same card says \"Before you share it, wait one night\", so the same step comes with two different lengths.",
+  "fix": "\"Water is rain on the roots, cool and patient, and it turns the flame down low until the wood grows back. Let it feed the wood that Fire burns. You give out faster than you take in. Listen to one album from start to finish. Spend one evening this week making something you show nobody.\"",
+  "auditors": [
+   "GA-032"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m027",
+  "severity": "MINOR",
+  "criterion": "C",
+  "pages": [
+   "D013",
+   "D014"
+  ],
+  "key": "PAIR 木_木 · function.advise_friction (part)",
+  "quote": "\"a rule you did not write\"",
+  "problem": "The Metal card on the same page closes \"Take on one rule you did not write and keep it\", and \"Start here\" says the same step a third way.",
+  "fix": "\"Metal is the line that holds, a limit set from outside and a date you cannot move. Let it shape what Wood keeps growing. With no outside line, you rarely stop. Close one open project this week and say it is done. Let someone else set the end point for one plan.\"",
+  "auditors": [
+   "GA-033"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m028",
+  "severity": "MINOR",
+  "criterion": "D4, C",
+  "pages": [
+   "D014"
+  ],
+  "key": "PAIR 木_火 · carry.missing.clause + remedy (and the frame in PAIR 木_土 · carry.missing, PAIR 木_木 · carry.unrooted, PAIR 木_水 · carry.missing)",
+  "quote": "\"so your growth has nowhere to show and gives no warmth. Borrow a flame.\"",
+  "problem": "\"Gives no warmth\" is an unkind absolute, and D014 prints \"Borrow ground\", \"Borrow roots\" and \"Borrow a flame\" on three cards in a row.",
+  "fix": "\"There is no flame in your wood, so what you grow stays unseen. Find one listener this week and show one thing.\" Vary the other \"Borrow…\" openers.",
+  "auditors": [
+   "GA-034"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m029",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "key": "TEMPLATED tpl_ladder · nature_pair.Wood.Earth against PAIR 木_土 · head",
+  "quote": "\"the soil a tree's roots break open\" under \"Earth is bound by the Oak\"",
+  "problem": "Rung 1 pictures the roots breaking the soil, and the headline, story and caption above it picture them binding it (專勝散: gathered against scattered).",
+  "fix": "\"Earth is the ground: the soil a tree's roots take hold of.\"",
+  "auditors": [
+   "GA-035"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m030",
+  "severity": "MINOR",
+  "criterion": "law (\"you can\")",
   "pages": [
    "D001",
    "D002",
@@ -79,18 +1649,1223 @@
    "D029",
    "D030"
   ],
-  "key": "screen EnergyJourney.jsx NameRung",
+  "key": "TEMPLATED tpl_ladder · function_plain.Action",
+  "quote": "\"results you can point to\"",
+  "problem": "\"You can\".",
+  "fix": "\"Action is what you go after: work, money, results to point to.\"",
+  "auditors": [
+   "GA-047",
+   "GE-048"
+  ],
+  "class": "content",
+  "note": "see GA-047; two auditors want \"results to point to\"; the cross-reader and the lead read \"you can\" in a relative clause as lawful. Recommend waive"
+ },
+ {
+  "id": "DM-m031",
+  "severity": "MINOR",
+  "criterion": "law (hedge)",
+  "pages": [
+   "D002",
+   "D003",
+   "D004",
+   "D013",
+   "D014",
+   "D022"
+  ],
+  "key": "PAIR 木_土 · cta_verdict",
+  "quote": "\"are usually the ones that stay yours\"",
+  "problem": "\"Usually\" weakens the claim.",
+  "fix": "\"You build to keep rather than to show, and the things you go after slowly are the ones that stay yours.\"",
+  "auditors": [
+   "GA-049"
+  ],
+  "class": "content",
+  "note": "\"usually\" is not on the hedge list; the auditor's TWEAK is kept as a MINOR"
+ },
+ {
+  "id": "DM-m032",
+  "severity": "MINOR",
+  "criterion": "A1 (word clash)",
+  "pages": [
+   "D013",
+   "D022"
+  ],
+  "key": "TEMPLATED tpl_ladder · notice.Body.high",
+  "quote": "\"You finish alone what two people would finish faster.\"",
+  "problem": "On D013 the Oak's own lines say the work goes unfinished (\"a trail of unfinished work\", \"You gain height without finishing\"), so \"finish\" clashes. The line is one of the best on the page and only the verb needs to move.",
+  "fix": "\"You do alone what two people would do faster.\"",
+  "auditors": [
+   "GA-051"
+  ],
+  "class": "content",
+  "note": "a word choice, not an unambiguous slip; kept as a MINOR"
+ },
+ {
+  "id": "DM-m033",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D015"
+  ],
+  "key": "STEM_BAND 丙_concentrated · yourNature_desc",
+  "quote": "\"There is more Fire in you than a day uses up… and goes home empty.\"",
+  "problem": "The surplus paragraph ends its scene on depletion, which is the Underfueled cost and contradicts its own second sentence and the Overfueled card (\"energy builds up with nowhere to go\").",
+  "fix": "\"You are the sun the whole village plans its day around. There is more Fire in you than a day uses up, and the extra goes out as warmth to whoever is near, asked for or not. Because it keeps pouring, you are the one who lifts the mood, pulls in the person at the edge, and keeps giving after people are full. People bloom around you, and you end up the last person anyone checks on.\" (75 words)",
+  "auditors": [
+   "GB-011"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m034",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "PAIR 火_火 · story",
+  "quote": "\"The Sun burns through the last of the morning haze, and the whole sky fills with one clear, steady blaze.\"",
+  "problem": "\"More of you\" needs a second fire, as the Candle's row of candles has; this story has only the Sun, and the haze it clears is not Fire.",
+  "fix": "\"The Sun reaches noon in high summer, and the heat rising off the baked ground meets it and doubles the day.\" (21 words)",
+  "auditors": [
+   "GB-014"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m035",
+  "severity": "MINOR",
+  "criterion": "A1, A2, law (colon)",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "key": "PAIR 火_火 · mechanism.base",
+  "quote": "\"the old texts say: like lights shine on each other\" · \"One flame set beside another takes nothing from it.\" · \"Fire is the one element fed by its own kind and spent by it.\"",
+  "problem": "The last sentence contradicts the second (takes nothing, then is spent by it) and claims something unique to Fire that is true of every element's own kind; there is also a colon outside the ruled list.",
+  "fix": "\"Fire meets fire and neither has to fight the other for air. The old texts say that like lights shine on each other and like seeks like. One flame set beside another takes nothing from it. Each feeds on what it was given and both grow brighter for the company, until the shared heat outruns what any single hearth can hold. Past that point the two burn through the same fuel twice as fast.\"",
+  "auditors": [
+   "GB-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m036",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D016"
+  ],
+  "key": "PAIR 火_木 · carry.excess.clause + PAIR 火_木 · carry.excess.remedy",
+  "quote": "\"With Wood piled past use, your fire blazes past its task, a flare with no lasting warmth. Take in less. Put one idea to work.\"",
+  "problem": "Too much Wood smothers a fire, it does not make it flare (木多火塞; 穷通宝鉴 on 丁: \"非庚不能劈甲\"), and rung 3 on the same screen describes the smothered case (\"you wait to feel ready\"); the sibling line `carry.thin` even says \"not enough to smother it\".",
+  "fix": "\"With Wood piled this high, your fire is buried under its own fuel and gives more smoke than light. Put one idea to work before you take in another.\"",
+  "auditors": [
+   "GB-016"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m037",
+  "severity": "MINOR",
+  "criterion": "law (colon), D4",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "key": "PAIR 火_水 · function.advise_friction (part)",
+  "quote": "\"Wood is fuel that grows: it drinks the rain\" · \"You take every rule to heart and grow nothing of your own.\"",
+  "problem": "A colon outside the ruled list, and \"nothing of your own\" is an absolute that is both false and unkind (D4: it judges the person, not the act).",
+  "fix": "\"Wood is fuel that grows. It drinks the rain and turns it into something a fire can burn. Let it use what Water pours on you. You take every rule to heart and leave your own plans for last. Begin one thing this month that is only yours.\"",
+  "auditors": [
+   "GB-027"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m038",
+  "severity": "MINOR",
+  "criterion": "A2, B (tests 2, 4)",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "key": "PAIR 火_土 · function.advise_friction (part)",
+  "quote": "\"Wood is slow growth, roots holding ground and leaves fed by rain, something in you before anything comes out.\" · \"Plant one seed in a pot.\"",
+  "problem": "The first sentence stacks three images and ends on a clause that has to be read twice; \"Plant one seed in a pot\" is a literal gardening instruction given as the cure for saying too much.",
+  "fix": "\"Wood is slow growth, the root that holds before the leaf shows. Let it take in what Earth keeps handing out. Whatever you feel or think leaves you before it has had time to grow. Hold each new idea for a week before you share it.\"",
+  "auditors": [
+   "GB-028"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m039",
+  "severity": "MINOR",
+  "criterion": "A1, D1",
+  "pages": [
+   "D005",
+   "D006"
+  ],
+  "key": "PAIR 火_金 · function.advise_friction (part)",
+  "quote": "\"Fire is warmth kept in, the fuel and rest that keep a light lit before it works on anything.\"",
+  "problem": "Fuel and rest are Mind on this page (\"Wood is fuel\", \"Mind is… rest\"); calling Fire the fuel and rest blurs Body with Mind in the one place the cure is 比劫 (your own strength and your peers).",
+  "fix": "\"Fire is your own strength kept back, the part of the light that is not yet working on anything. Let it hold what Metal spends. You spend your strength on everything but yourself, and tired is where you make your worst deals. Talk the next deal through with a friend first.\"",
+  "auditors": [
+   "GB-029"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m040",
+  "severity": "MINOR",
+  "criterion": "A3, C",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "STEM 丙 · ladder.recognition",
+  "quote": "\"You light up a gathering before you've said anything.\"",
+  "problem": "It says what locked claim 2 says a few lines below on the same screen (\"People take their mood from you before you say a word\"), and it is the fourth \"before…\" frame on the Sun's first two screens.",
+  "fix": "\"You are the one people look for when they walk into the party.\"",
+  "auditors": [
+   "GB-030"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m041",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": [
+   "D006",
+   "D016",
+   "D024"
+  ],
+  "key": "STEM 丁 · ladder.recognition",
+  "quote": "\"When you care about something, it gets all of you.\"",
+  "problem": "The same screen then opens Your nature on the inscription (\"What you turn toward gets all of you\") and on \"You give whatever you turn toward your whole attention\": one idea three times, \"gets all of you\" twice.",
+  "fix": "\"You know which friend is not fine before they say so.\" (丁火柔中, 内性昭融)",
+  "auditors": [
+   "GB-031"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m042",
+  "severity": "MINOR",
+  "criterion": "B, D2, C",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "STEM 丙 · ladder.as_line, STEM 丁 · ladder.as_line",
+  "quote": "\"As a Sun, you are that warmth in a person.\" · \"As a Candle, you are that focused warmth in a person.\"",
+  "problem": "The two stems differ by one adjective, the line is generic, and it makes \"warmth\" the fifth of five on the Sun's card 1.",
+  "fix": "丙: \"As a Sun, you give it to everyone in reach, the way daylight does.\" 丁: \"As a Candle, you give it to one person at a time, up close.\"",
+  "auditors": [
+   "GB-032"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m043",
+  "severity": "MINOR",
+  "criterion": "A4, A3",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "STEM 丙 · ladder.contrast",
+  "quote": "\"Inside, you are rarely the one anyone checks on.\"",
+  "problem": "\"Inside\" is followed by what other people do, not what the reader feels, and on D015 the band paragraph closes on the same words (\"the last person anyone checks on\").",
+  "fix": "\"People see someone with warmth to spare. Inside, you are waiting for someone to ask how you are.\"",
+  "auditors": [
+   "GB-033"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m044",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": [
+   "D006"
+  ],
+  "key": "STEM_BAND 丁_open · yourNature_desc",
+  "quote": "\"you remember what one friend said months ago\"",
+  "problem": "It reuses card 1's behaviour line (\"You remember the small thing someone told you months ago\") as the hook paragraph's one moment.",
+  "fix": "\"You are a flame cupped against the wind. Your Fire runs short of what your days want, so you guard your attention and spend it on very few things. In practice, you answer one friend's long message the same night and let whole group chats pass unread. The few who sit close get warmth they do not forget, and the cost shows in how many people have no idea you care.\"",
+  "auditors": [
+   "GB-034"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m045",
+  "severity": "MINOR",
+  "criterion": "B (tests 2, 4)",
+  "pages": [
+   "D006",
+   "D024"
+  ],
+  "key": "K2 木_偏印 · edge.lead",
+  "quote": "\"the next you that slips in by a side door\"",
+  "problem": "No reader can say what this is in her week.",
+  "fix": "\"Wood runs through your mind, your growth and your career. It is the far-apart things in your head that fit together, the new habit you pick up without announcing it, and the shift at work you feel while others still miss it.\"",
+  "auditors": [
+   "GB-035"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m046",
+  "severity": "MINOR",
+  "criterion": "B (tests 3, 4)",
+  "pages": [
+   "D005",
+   "D015"
+  ],
+  "key": "PAIR 火_土 · carry.excess.remedy, PAIR 火_金 · carry.missing.remedy",
+  "quote": "\"Clear the ash.\" · \"Borrow iron.\"",
+  "problem": "Short image commands standing alone that the next sentence does not decode (the checklist's \"Live against it.\" case).",
+  "fix": "火_土: \"Make less this month and rest more.\" 火_金: \"Fill one order and hand one thing over finished.\"",
+  "auditors": [
+   "GB-036"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m047",
+  "severity": "MINOR",
+  "criterion": "D1, B",
+  "pages": [
+   "D015"
+  ],
+  "key": "PAIR 火_火 · mechanism.friction_turn",
+  "quote": "\"you outgrow your hearth and treat every bright person nearby as a rival for the same air. Your warmth turns to glare. Finish one thing before lighting the next.\"",
+  "problem": "Four images in three sentences (hearth, air, glare, lighting), \"every bright person\" is a charge (D4), and the step does not follow from rivalry or glare; \"neither has to fight the other for air\" is said by The relation on the same screen.",
+  "fix": "\"With too much Fire, you fill every space you walk into and leave little for the next bright person. Your warmth turns to glare. Let someone else open the meeting this week.\"",
+  "auditors": [
+   "GB-037"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m048",
+  "severity": "MINOR",
+  "criterion": "A2, C",
+  "pages": [
+   "D005",
+   "D006",
+   "D015",
+   "D016",
+   "D023",
+   "D024"
+  ],
+  "key": "PAIR 火_金 · cta_verdict",
+  "quote": "\"you finish more by picking one thing to provide for than by chasing every opening you spot\"",
+  "problem": "\"Provide for\" a thing is not an idiom, and the sentence needs two reads.",
+  "fix": "\"Your drive goes to whatever is hard to shape, and one thing worked all the way through pays you more than five openings chased.\" (to be redone under GB-003)",
+  "auditors": [
+   "GB-038"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m049",
+  "severity": "MINOR",
+  "criterion": "A1 (band fit), A2, D3",
+  "pages": [
+   "D018"
+  ],
+  "key": "STEM_BAND 己_concentrated · yourNature_desc",
+  "quote": "\"Because it has no pause, you spot what a friend needs before they ask, and you put your own needs at the bottom of the list. People grow around you, and it returns as tiredness that shows up late and all at once.\"",
+  "problem": "Two \"it\"s have no clear noun, the middle sentence repeats notice 1 and the contrast line from screen 1, and the cost of surplus is told as running out, which is the Underfueled card's cost (\"you feel it as a tiredness\"). Too much 己土 holds and crowds (蓄藏, 土重则滞).",
+  "fix": "\"You are the field that stays open through every season. Earth piles up in you faster than the days use it, and the spare turns to looking after whoever lands near you. You keep giving after the other person has had enough, and you hold on to people and plans past their season. People grow around you, and the ones you tend start to feel crowded by the care.\"",
+  "auditors": [
+   "GC-025"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m050",
+  "severity": "MINOR",
+  "criterion": "A2, B",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "key": "STEM 己 · ladder.as_line",
+  "quote": "\"As a Field, you are that quiet care in a person.\"",
+  "problem": "\"That\" points back to the element heading, which says ground, holding, steadying and supporting and never mentions care, so the line has nothing to refer to (the Mountain's \"that ground in a person\" works).",
+  "fix": "\"As a Field, you are that ground as soil, the kind things grow in.\"",
+  "auditors": [
+   "GC-027"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m051",
+  "severity": "MINOR",
+  "criterion": "A1 (relation word, remedy)",
+  "pages": [
+   "D017"
+  ],
+  "key": "PAIR 土_土 · carry.excess.clause + carry.excess.remedy",
+  "quote": "\"only Metal shapes it into something useful. Spend it through Metal.\"",
+  "problem": "Earth feeds Metal, so \"shapes\" is the locked word for the wrong relation, and \"only Metal\" contradicts the remedy heading directly below (\"release Earth through Wood, the Order energy\") and the type's need (Wood). 穷通宝鉴 gives heavy 戊土 the 甲木 first (疏土) and Metal second.",
+  "fix": "\"You carry more Earth than you have a use for, and it sits in you as weight. Spend it on work with an edge. Finish one exact thing today.\"",
+  "auditors": [
+   "GC-031"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m052",
+  "severity": "MINOR",
+  "criterion": "A1 (stem image, band)",
+  "pages": [
+   "D017",
+   "D018"
+  ],
+  "key": "PAIR 土_木 · mechanism.catalyst_turn, PAIR 土_木 · carry.missing.clause",
+  "quote": "\"like soil without roots you shift wherever you are pushed\" / \"the soil shifts under every plan you set down\"",
+  "problem": "Both lines show only on Overfueled Earth pages, where the ground is heavy and packed, so \"shifting\" contradicts \"You are the steadiest person they know\", the sheet (\"the fine roots break up its hard crust\") and the Body remedy (\"Wood pushes up through packed soil\"). 穷通宝鉴 on 戊土: without 甲 the earth is dense and dull, not loose.",
+  "fix": "\"With too little Wood, nothing from outside breaks your ground open, and like packed soil with no roots you set hard where you are. Take on one demand with a date on it.\" / \"You are open ground with no trees, and it packs down harder under every plan you set on it. Join one thing that keeps its own hours.\"",
+  "auditors": [
+   "GC-032"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m053",
+  "severity": "MINOR",
+  "criterion": "A1 (relation word), D1 (one step)",
+  "pages": [
+   "D008"
+  ],
+  "key": "PAIR 土_木 · carry.excess.clause + carry.excess.remedy",
+  "quote": "\"Wood has outgrown the ground that feeds it, and the whole hillside slides. Rest first. Drop every demand you did not choose.\"",
+  "problem": "\"Feeds\" is the locked word for generation, and Earth does not generate Wood. The slide itself is classical (渊海子平, 土弱逢木必为倾陷). The close is two orders, and \"every demand\" is not a step a 67-year-old can take this week.",
+  "fix": "\"Wood has outgrown the ground it stands in, and the whole hillside slides. Rest first, then drop one demand you did not choose.\"",
+  "auditors": [
+   "GC-033"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m054",
+  "severity": "MINOR",
+  "criterion": "A1 (no contradiction on a screen)",
+  "pages": [
+   "D007",
+   "D017",
+   "D025"
+  ],
+  "key": "PAIR 土_火 · head against PAIR 土_火 · mechanism.base",
+  "quote": "\"Fire builds the Mountain\" / \"The flame readies the ground rather than building it\"",
+  "problem": "The headline and the relation card under it say the opposite thing in the same word.",
+  "fix": "In the base, replace the fourth sentence with: \"The flame loosens the cold and leaves a fine black dust that holds water and seed.\" The rest of the unit stays.",
+  "auditors": [
+   "GC-034"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m055",
+  "severity": "MINOR",
+  "criterion": "A2, B",
+  "pages": [
+   "D007"
+  ],
+  "key": "PAIR 土_火 · mechanism.catalyst_turn",
+  "quote": "\"you go cold like ground under a seed\" / \"Take in one warm thing a week, a teacher or a book.\"",
+  "problem": "Ground under a seed is not cold by nature, so the simile does not explain itself, and a teacher is called a thing.",
+  "fix": "\"With too little Fire, you go cold like ground in a long winter, and you live on what you learned long ago. Take in one warm thing a week, a lesson or a book.\"",
+  "auditors": [
+   "GC-035"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m056",
+  "severity": "MINOR",
+  "criterion": "A2 (sense)",
+  "pages": [
+   "D007",
+   "D008"
+  ],
+  "key": "PAIR 土_土 · mechanism.catalyst_turn",
+  "quote": "\"Things only stay put when someone else pushes.\"",
+  "problem": "Things do not stay put by being pushed, so the sentence cannot be followed. (Its \"too little Earth\" is under GC-003.)",
+  "fix": "\"Your Earth spends faster than it refills, so you feel every load in your knees and give ground when someone pushes. Sleep and eat before you decide anything.\"",
+  "auditors": [
+   "GC-036"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m057",
+  "severity": "MINOR",
+  "criterion": "law (colon), A2",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "key": "PAIR 土_土 · mechanism_yin.base",
+  "quote": "\"Thick virtue carries all things, the Book of Changes says of earth: ground laid upon ground\" / \"What everything else moves through, earth remains.\"",
+  "problem": "A colon, a word-for-word gloss of 厚德载物 that a stranger cannot parse (\"thick virtue\"), and a last sentence whose grammar does not close.",
+  "fix": "\"Deep ground carries all things, the Book of Changes says of earth. It is ground laid upon ground, bedrock under soil, the one element whose nature is simply to hold. Nothing reacts here. Ground settles onto ground, and the stillness deepens until whole harvests stand on it without complaint. Everything else moves through, and earth remains.\"",
+  "auditors": [
+   "GC-042"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m058",
+  "severity": "MINOR",
+  "criterion": "law (hedge)",
+  "pages": [
+   "D008",
+   "D025",
+   "D026"
+  ],
+  "key": "TEMPLATED tpl_ladder · in_you.Body.abundant",
+  "quote": "\"You rely on yourself, sometimes past the point it helps.\"",
+  "problem": "\"Sometimes\" weakens the one cost on the line.",
+  "fix": "\"You have more than enough. You rely on yourself, even past the point it helps.\"",
+  "auditors": [
+   "GC-046"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m059",
+  "severity": "MINOR",
+  "criterion": "A2, D1 (one step)",
+  "pages": [
+   "D007"
+  ],
+  "key": "PAIR 土_水 · carry.excess.clause + carry.excess.remedy",
+  "quote": "\"what should water the field washes it away. Bank it. Finish one thing before you start another.\"",
+  "problem": "\"The field\" is the Yin twin's object on a Mountain page, \"Bank it\" reads as a money instruction beside \"work, money, results\", and the line ends on two steps.",
+  "fix": "\"You have more Water than your banks hold, and it floods the ground it should water. Finish one thing before you start another.\"",
+  "auditors": [
+   "GC-048"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m060",
+  "severity": "MINOR",
+  "criterion": "D2",
+  "pages": [
+   "D008"
+  ],
+  "key": "K2 土_劫财 · edge.lead",
+  "quote": "\"the seat at work you took before anyone offered it\"",
+  "problem": "On an Underfueled Field page (\"You do it quietly and take little credit\", \"You doubt yourself, even when the work is good\") the edge shows a person who takes the seat unasked.",
+  "fix": "\"Earth runs through your wealth, your social life and your career. It is the deal you win by asking again, the race that makes a friend of the one you beat, and the work you picked up before anyone thought to hand it out.\"",
+  "auditors": [
+   "GC-050"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m061",
+  "severity": "MINOR",
+  "criterion": "A2 (idiom), A3",
+  "pages": [
+   "D017"
+  ],
+  "key": "STEM_BAND 戊_concentrated · yourNature_desc",
+  "quote": "\"Because you do not post a limit\" / \"you carry a load you have told no one about\"",
+  "problem": "\"Post a limit\" is not an English idiom, and the close is the third telling of the hidden load on this page (contrast line, Your nature, here).",
+  "fix": "\"You are the mountain that every heavy thing ends up resting on. You hold so much Earth that no day spends it all, and the remainder goes into taking on whatever needs carrying. Because you never say where your limit is, people hand you their problems and their plans, and you say you are fine when they ask. You are the steadiest person they know, and they have stopped checking whether that is still true.\"",
+  "auditors": [
+   "GC-051"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m062",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D001"
+  ],
+  "key": "PAIR 金_火 · mechanism.catalyst_turn",
+  "quote": "\"With too little Fire, you are steel that has not been through the forge.\"",
+  "problem": "The same page's element line and The sign say the Blade is \"steel that has already been through the fire\".",
+  "fix": "\"With too little Fire, your strength answers to no one, so it keeps the shape it started with. Take on one deadline you did not set.\"",
+  "auditors": [
+   "GD-016"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m063",
+  "severity": "MINOR",
+  "criterion": "A1, D2",
+  "pages": [
+   "D019"
+  ],
+  "key": "PAIR 金_火 · mechanism_yin.catalyst_turn",
+  "quote": "\"no one tests you, so you keep your first cut and call it character\"",
+  "problem": "The Jewel never keeps a first cut; the inscription, the nature paragraph and this page's band paragraph all say she goes back to fix what was ready to send.",
+  "fix": "\"Without enough Fire, no one tests your work, so you keep polishing it for yourself alone. Your chart asks for heat. Take the demanding role, the audit or the public test.\"",
+  "auditors": [
+   "GD-017"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m064",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D001"
+  ],
+  "key": "PAIR 金_金 · mechanism.friction_turn",
+  "quote": "\"you grind on yourself for lack of real work\"",
+  "problem": "The same page gives Action 33%, \"You have plenty. You build steadily\", so \"for lack of real work\" is false here.",
+  "fix": "\"With too much Metal, you grind on yourself, and you turn every argument into a test of who holds the harder line. Hand the edge one real job this week.\"",
+  "auditors": [
+   "GD-020"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m065",
+  "severity": "MINOR",
+  "criterion": "D1, C",
+  "pages": [
+   "D001"
+  ],
+  "key": "PAIR 金_水 · mechanism.catalyst_turn",
+  "quote": "\"Say one unfinished thing out loud this week.\"",
+  "problem": "The closing step repeats rung 5 on the same screen (\"Say one unfinished thought out loud this week.\").",
+  "fix": "\"With too little Water, you judge a great deal and say very little of it. Your sharpest work stays in your own hands. Show one piece of it before it is finished.\"",
+  "auditors": [
+   "GD-021"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m066",
+  "severity": "MINOR",
+  "criterion": "A1, A2",
+  "pages": [
+   "D010"
+  ],
+  "key": "PAIR 金_土 · carry.missing.clause + carry.missing.remedy",
+  "quote": "\"No Earth feeds your metal, so each judgment comes out with no slow thinking behind it.\"",
+  "problem": "It contradicts the teaser one block above (GD-008), the subject is \"each judgment\" and not the reader, and the spelling elsewhere is \"judgement\".",
+  "fix": "\"No Earth feeds your metal, so you judge on the spot with nothing slower to check it. Borrow it from someone older, one slow conversation at a time.\"",
+  "auditors": [
+   "GD-022"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m067",
+  "severity": "MINOR",
+  "criterion": "A2, B",
+  "pages": [
+   "D009",
+   "D028"
+  ],
+  "key": "PAIR 金_金 · carry.unrooted.clause + carry.unrooted.remedy",
+  "quote": "\"Feed the self. Borrow ground and practice.\"",
+  "problem": "Two clipped commands a friend would not say; \"borrow ground\" is undecoded, and \"practice\" is a noun where the verb \"practise\" is meant.",
+  "fix": "\"You stand without roots and hold your form on will alone. Spend time beside people who are sure of their ground, and practise standing on yours.\"",
+  "auditors": [
+   "GD-023"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m068",
+  "severity": "MINOR",
+  "criterion": "A1, D1",
+  "pages": [
+   "D019"
+  ],
+  "key": "PAIR 金_金 · carry.excess.clause + carry.excess.remedy",
+  "quote": "\"Metal this heavy needs water to take the point off, or your edge cuts whatever it meets. Let it flow out. Say one thing and ship one thing.\"",
+  "problem": "It names Water as the outlet, and the remedy right under it says \"release Metal through Fire\"; it gives three steps; \"edge\" and \"point\" are the Blade's. (Classically the line is the truer one for 辛: 穷通宝鉴 takes 壬 water first for 辛 in an autumn month. See section 5.)",
+  "fix": "\"Metal this heavy grades whatever it meets. Give it one outlet this week: say one thing, or ship one thing.\" If the colon is unwanted: \"Metal this heavy grades whatever it meets. Ship one thing this week before it is perfect.\"",
+  "auditors": [
+   "GD-024"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m069",
+  "severity": "MINOR",
+  "criterion": "A2, D1",
+  "pages": [
+   "D009"
+  ],
+  "key": "PAIR 金_火 · carry.excess.clause + carry.excess.remedy",
+  "quote": "\"Step back from the pressure. Ask fewer opinions and sleep more.\"",
+  "problem": "Three steps where one is asked, and \"ask fewer opinions\" is not English idiom.",
+  "fix": "\"You have too much fire for this much metal, so the edge melts before it takes a shape. Turn down one demand this week and sleep on the rest.\"",
+  "auditors": [
+   "GD-025"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m070",
+  "severity": "MINOR",
+  "criterion": "A2, B",
+  "pages": [
+   "D010"
+  ],
+  "key": "STEM_BAND 辛_open · yourNature_desc",
+  "quote": "\"the cut stone kept in a drawer, still catching the light\" · \"your eye stays sharp while your belief that people want to see the work runs thin\"",
+  "problem": "A stone in a closed drawer catches no light, and the second sentence carries a nine-word subject the reader has to unpick. See GD-007 for the clash with Expression mode.",
+  "fix": "\"You are the cut stone kept in a drawer, as bright as the day it was finished. You hold less Metal than your days are asking for, so your eye stays sharp while you doubt that anyone wants to see the work. You hold a finished piece back for one more pass. What you do complete holds more care than most people's busiest year, and the loss is good work that stays unseen.\"",
+  "auditors": [
+   "GD-030"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m071",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "STEM 辛 · ladder.as_line",
+  "quote": "\"As a Jewel, you are that finish in a person.\"",
+  "problem": "\"That finish\" points at nothing; the line before it says Metal \"sorts, cuts and decides\" and has no finish in it (the Blade's \"that edge\" at least follows \"cuts\").",
+  "fix": "\"As a Jewel, you are that clarity brought to a fine finish.\"",
+  "auditors": [
+   "GD-031"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m072",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "PAIR 金_水 · story_yin",
+  "quote": "\"a thread of cold spring water seeps out past it\"",
+  "problem": "The headline says \"Water springs from the Jewel\" and the relation is 金生水, and in the story the water only passes the stone.",
+  "fix": "\"The Jewel lies cold in a seam of rock, and clear water beads on its face and runs down from it.\"",
+  "auditors": [
+   "GD-037"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m073",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "PAIR 金_水 · mechanism_yin.base",
+  "quote": "\"water is metal's child: cold silver beads the morning dew, and metal, melted, runs bright as any river… At its finest facet it turns liquid\"",
+  "problem": "Three images in three sentences, a colon, \"cold silver beads the morning dew\" is not grammatical, and a stranger cannot say what \"at its finest facet it turns liquid\" means.",
+  "fix": "\"In the old reckoning water is metal's child. Dew gathers on cold silver in the morning, and the classics read that as metal giving water its start. What is hard and fixed in the stone goes out into the world as a clear stream, carrying the stone's brightness with it.\"",
+  "auditors": [
+   "GD-038"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m074",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": [
+   "D001",
+   "D019"
+  ],
+  "key": "PAIR 金_金 · function.advise_friction (part)",
+  "quote": "\"Help one newcomer find their feet in their own way.\"",
+  "problem": "The step has no visible tie to the remedy it sits in (Fire, Order, \"a direction and a judge\").",
+  "fix": "Replace that sentence with: \"Ask one person whose judgement you respect to mark your work.\"",
+  "auditors": [
+   "GD-039"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m075",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "STEM 辛 · ladder.recognition",
+  "quote": "\"You know good from almost good at a glance.\"",
+  "problem": "The nature paragraph on the same screen opens on the same idea (\"You tell real quality from almost-right at once\").",
+  "fix": "\"You feel it when a thing is one pass short of done.\"",
+  "auditors": [
+   "GD-040"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m076",
+  "severity": "MINOR",
+  "criterion": "laws",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "key": "STEM 庚 · yourNature_desc",
+  "quote": "\"and usually ahead of your own company\"",
+  "problem": "\"Usually\" is a frequency word inside a claim, and the sentence is stronger without it.",
+  "fix": "Locked, the owner's fix. Proposed first sentence: \"You put the truth ahead of your own comfort, and ahead of your own company.\"",
+  "auditors": [
+   "GD-042"
+  ],
+  "class": "locked"
+ },
+ {
+  "id": "DM-m077",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D011",
+   "D020",
+   "D029"
+  ],
+  "key": "STEM 壬 · ladder.as_line",
+  "quote": "\"As an Ocean, you are that depth in a person.\"",
+  "problem": "On card 1 it follows \"Water is the element of flow. It moves, senses and finds a way.\", where nothing has been called depth, so \"that depth\" points at nothing.",
+  "fix": "\"As an Ocean, you are Water at its deepest in a person.\"",
+  "auditors": [
+   "GE-018"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m078",
+  "severity": "MINOR",
+  "criterion": "A4, C",
+  "pages": [
+   "D011",
+   "D020",
+   "D029"
+  ],
+  "key": "STEM 壬 · ladder.contrast",
+  "quote": "\"People see someone calm on the surface. Inside, there is a whole current they don't see.\"",
+  "problem": "The reader is not the subject of the second sentence, \"see\" comes twice, and \"whole current\" repeats the claim two lines above it (\"You see the whole current\").",
+  "fix": "\"People see someone calm. Inside, you are a long way ahead of what you say.\"",
+  "auditors": [
+   "GE-019"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m079",
+  "severity": "MINOR",
+  "criterion": "A1, D2",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "key": "STEM 癸 · yourNature_desc",
+  "quote": "\"you take it in the way ground takes rain. Most of it grows something in you.\"",
+  "problem": "In the Rain's own nature paragraph the reader is the ground and the rain is other people, which is the Field's image (己 receives and grows) and reverses 癸 (rain, 「达于天津」, it reaches everything). Locked by YN1 A.",
+  "fix": "For the owner: \"You feel what a day is carrying before anyone says so, and it soaks into you the way rain soaks into everything it meets. Most of it becomes care for the people near you. Some of it was not yours to hold, and you spend a lot of quiet effort working out which is which.\"",
+  "auditors": [
+   "GE-021"
+  ],
+  "class": "locked"
+ },
+ {
+  "id": "DM-m080",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D011"
+  ],
+  "key": "STEM_BAND 壬_open · yourNature_desc",
+  "quote": "\"You carry less Water than your days go through, so you still think past where others stop and lack the energy to explain it. Usually you say the short version\"",
+  "problem": "\"so … still\" joins a cause to something it does not cause, and \"Usually\" is a hedge the sentence is stronger without.",
+  "fix": "\"You are the sea on a calm day, deep and hard to read from shore. You carry less Water than your days go through. You still think past where others stop, and you lack the energy to explain it. So you say the short version, or you say none of it and let the idea go. A few people know how far your mind goes, and the hard part is being understood by so few.\"",
+  "auditors": [
+   "GE-022"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m081",
+  "severity": "MINOR",
+  "criterion": "A2, C",
+  "pages": [
+   "D029"
+  ],
+  "key": "STEM_BAND 壬_balanced · yourNature_desc",
+  "quote": "\"far out and reliably home\" · \"…stays quiet otherwise. So you think several moves ahead\" · \"People get you in a size they are able to carry\"",
+  "problem": "A river does not come home, two sentences in a row turn on \"so\", and \"get you in a size\" is not an idiom.",
+  "fix": "\"You range the way a long river does, far out and still in reach. Your supply of Water and what a day asks of you come out even, so your depth shows up when the moment calls for it and stays quiet otherwise. You think several moves ahead and still enjoy small talk in the kitchen. People get as much of you as they are able to carry, and your furthest ideas stay unspoken.\"",
+  "auditors": [
+   "GE-023"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m082",
+  "severity": "MINOR",
+  "criterion": "B (test 4)",
+  "pages": [
+   "D021"
+  ],
+  "key": "STEM_BAND 癸_concentrated · yourNature_desc",
+  "quote": "\"You are the night rain that has not found a roof.\"",
+  "problem": "Rain does not look for a roof, so the opening picture cannot be decoded and the surplus it should show is missing.",
+  "fix": "\"You are rain that keeps falling after the ground is full. Your store of Water is bigger than a day's worth, and the overflow becomes feeling whatever the people around you feel. Because it does not shut off, you come home from a normal day carrying a colleague's bad mood as if it were yours. You read people better than they read themselves, and you lose hours sorting whose feeling is whose.\"",
+  "auditors": [
+   "GE-024"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m083",
+  "severity": "MINOR",
+  "criterion": "A3",
+  "pages": [
+   "D030"
+  ],
+  "key": "STEM_BAND 癸_balanced · yourNature_desc",
+  "quote": "\"It means you know someone is upset from one text and still sleep well after the call.\"",
+  "problem": "It repeats card 1's notice (\"You know a friend is upset from one text.\") almost word for word two screens later.",
+  "fix": "\"You fall like rain in its right season, soaking in where it is needed. You have about as much Water as your days require, so you take in what a friend feels and let most of it drain off by evening. You hear the worry in a friend's voice and still sleep well after the call. Your gentleness does real work for people, and the catch is that they forget it takes effort.\"",
+  "auditors": [
+   "GE-025"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m084",
+  "severity": "MINOR",
+  "criterion": "D4, A2",
+  "pages": [
+   "D020"
+  ],
+  "key": "PAIR 水_木 · carry.missing.clause + carry.missing.remedy",
+  "quote": "\"No green rises from your water, and the days pass with little new to show for them. Borrow it. Sit in on a class or make beside a friend.\"",
+  "problem": "\"The days pass with little new to show for them\" judges a whole life, \"Borrow it.\" is a two-word command, and \"make beside a friend\" is not English.",
+  "fix": "\"No green rises from your water, so what you think stays unmade. Borrow the habit from someone who has it. Sit in on a class, or make something beside a friend.\"",
+  "auditors": [
+   "GE-028"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m085",
+  "severity": "MINOR",
+  "criterion": "D4, B (test 4)",
+  "pages": [
+   "D012"
+  ],
+  "key": "PAIR 水_水 · carry.unrooted.clause + carry.unrooted.remedy",
+  "quote": "\"You have no spring of your own, so every current you ride is borrowed from somewhere else. Borrow depth.\"",
+  "problem": "It tells a 0-of-7 reader that nothing he has is his own, as an identity and not a state, and \"Borrow depth.\" cannot be acted on.",
+  "fix": "\"Your chart holds no second source of Water, so you run on what other people and places give you. Choose them with care. Rest, and keep one steady friend close.\"",
+  "auditors": [
+   "GE-029"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m086",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D012"
+  ],
+  "key": "PAIR 水_木 · carry.spared.clause + carry.spared.remedy",
+  "quote": "\"No green draws on the water, and the source stays full for you.\"",
+  "problem": "On a page that scores 0 of 7 and says \"You have no spring of your own\" one block earlier, the source is not full.",
+  "fix": "\"No green draws on the water, so what little you have stays with you. Keep it so. Take in before you give out.\"",
+  "auditors": [
+   "GE-030"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m087",
+  "severity": "MINOR",
+  "criterion": "A5, pillar 3",
+  "pages": [
+   "D021"
+  ],
+  "key": "PAIR 水_金 · carry.spared.clause + carry.spared.remedy",
+  "quote": "\"No Metal sits over the water, and the water runs clearer for it. Keep it out.\"",
+  "problem": "Mind is defined two rungs above as \"learning, thinking, rest, the people you lean on\", so \"Keep it out\" reads as an instruction to keep rest and support out.",
+  "fix": "\"No Metal sits over the water, and the water runs clearer for it. Leave it so. Act on what you already know.\"",
+  "auditors": [
+   "GE-031"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m088",
+  "severity": "MINOR",
+  "criterion": "A2",
+  "pages": [
+   "D012"
+  ],
+  "key": "PAIR 水_金 · carry_yin.wide.clause + carry_yin.wide.remedy",
+  "quote": "\"You have plenty of Metal, the cold air that gathers the rain. Use the exact sources you already have.\"",
+  "problem": "Metal is the cold rock in the story above, not the air, and \"the exact sources\" does not say what to use.",
+  "fix": "\"You have plenty of Metal, the cold rock the rain gathers on. Use what you have already learned, and ask the people you already trust.\"",
+  "auditors": [
+   "GE-032"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m089",
+  "severity": "MINOR",
+  "criterion": "A3, D1",
+  "pages": [
+   "D021"
+  ],
+  "key": "PAIR 水_水 · carry.excess.clause + carry.excess.remedy",
+  "quote": "\"so your depth needs something growing to drain into. Drain it into something growing. Build, plant, start.\"",
+  "problem": "The remedy repeats the clause word for word, ends on three one-word commands, and points to Wood while The remedy under it releases Water through Earth.",
+  "fix": "\"Water piled past its banks goes stale, and your depth needs somewhere to run. Give it one channel. Finish one job this week before you start the next.\"",
+  "auditors": [
+   "GE-033"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m090",
+  "severity": "MINOR",
+  "criterion": "A1",
+  "pages": [
+   "D012"
+  ],
+  "key": "TEMPLATED tpl_ladder · in_you.Action.thin with TEMPLATED tpl_ladder · notice.Body.low",
+  "quote": "\"You know what you want and put off going after it.\" · \"You agree first and wonder later what you wanted.\"",
+  "problem": "Two blocks of one page say the reader knows what he wants and does not know what he wanted.",
+  "fix": "in_you.Action.thin: \"You have very little. You see the goal and put off going after it.\"",
+  "auditors": [
+   "GE-034"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m091",
+  "severity": "MINOR",
+  "criterion": "C, D2",
+  "pages": [
+   "D030"
+  ],
+  "key": "K2 土_七杀 · edge.lead, K2 木_食神 · edge.lead",
+  "quote": "\"the pulse that stays slow while the day falls apart\" · \"the slow pulse a bad day cannot speed up\"",
+  "problem": "Two different energies on one page are given the same health picture, so they read as one persona.",
+  "fix": "木_食神: \"Wood runs through your health, your family and your career. It is the appetite that comes back the evening after a bad day, the lamp left on for whoever comes home late, and the work that arrives finished while the loud ones still talk.\"",
+  "auditors": [
+   "GE-035"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m092",
+  "severity": "MINOR",
+  "criterion": "laws (colon), A2",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "key": "PAIR 水_土 · mechanism_yin.base",
+  "quote": "\"and so earth contains water: banks make the stream\" · \"Contained, rain becomes current, direction, force.\"",
+  "problem": "A colon outside the ruled places, and a clipped list a stranger has to rebuild.",
+  "fix": "\"The solid prevails over the flowing, and so earth contains water. Banks make the stream, walls make the well, and rain without a vessel is only weather. Once it is contained, rain has a current, a direction and force. The old texts do not call the banks a prison. They call them the reason the stream arrives.\"",
+  "auditors": [
+   "GE-036"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m093",
+  "severity": "MINOR",
+  "criterion": "laws (colon), A2",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "key": "PAIR 水_水 · mechanism_yin.base",
+  "quote": "\"the Book of Changes says: depth joined to depth\" · \"soft rain remembers\"",
+  "problem": "A colon outside the ruled places, and \"soft rain remembers\" means nothing a stranger can follow.",
+  "fix": "\"Nothing moistens all things like water, the Book of Changes says. Depth joins depth, and clouds feed the rain that returns as cloud. There is no reaction here, only gathering. Still water clears, and the same softness that yields to every stone wears the stone away in the end.\"",
+  "auditors": [
+   "GE-037"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m094",
+  "severity": "MINOR",
+  "criterion": "laws (colon), A2, B1 to B2",
+  "pages": [
+   "D012",
+   "D021",
+   "D030"
+  ],
+  "key": "PAIR 水_金 · mechanism_yin.base",
+  "quote": "\"the old reckoning says: dew beads on cold iron, molten metal runs like a river, and the exact hard thing releases the flowing one\" · \"What the whetted edge concentrates, the rain inherits\"",
+  "problem": "A colon, three pictures in a row, \"whetted\" above the reading level, and a last sentence a stranger cannot follow.",
+  "fix": "\"Water is metal's child, the old reckoning says. Dew beads on cold iron, and the hard thing releases the flowing one. So clarity feeds depth. What the sharp edge gathers, the rain carries on, further than any blade could reach.\"",
+  "auditors": [
+   "GE-038"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m095",
+  "severity": "MINOR",
+  "criterion": "B (test 5)",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021"
+  ],
+  "key": "CONDITION underfueled · reading.mech1, CONDITION overfueled · reading.mech1",
+  "quote": "\"In your chart these three have your birth season or your roots behind them.\"",
+  "problem": "\"Roots\" is a system word that this sentence does not explain (the Codex explains it only behind a tap).",
+  "fix": "Underfueled: \"In your chart these three have your birth month or the lower half of your chart behind them. Your core spends more than it takes in.\" Overfueled: \"In your chart these two have your birth month or the lower half of your chart behind them. Your core takes in more than a day can spend.\"",
+  "auditors": [
+   "GE-040"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-m096",
+  "severity": "MINOR",
+  "criterion": "laws (hedge)",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "key": "PAIR 水_土 · cta_verdict",
+  "quote": "\"a demand with pressure behind it usually gets your fullest answer\"",
+  "problem": "\"usually\" weakens the claim.",
+  "fix": "\"You keep a rule best when you feel its weight rather than read it, and a demand with pressure behind it gets your fullest answer.\"",
+  "auditors": [
+   "GE-056"
+  ],
+  "class": "content",
+  "note": "\"usually\" is not on the hedge list; kept as a MINOR"
+ },
+ {
+  "id": "DM-m097",
+  "severity": "MINOR",
+  "criterion": "laws (hedge)",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "key": "PAIR 水_木 · cta_verdict",
+  "quote": "\"what you make usually outgrows the plan\"",
+  "problem": "\"usually\" weakens the claim.",
+  "fix": "\"You put more into what you make than you ever say about it, and what you make outgrows the plan.\"",
+  "auditors": [
+   "GE-057"
+  ],
+  "class": "content",
+  "note": "\"usually\" is not on the hedge list; kept as a MINOR"
+ },
+ {
+  "id": "DM-m900",
+  "severity": "MINOR",
+  "criterion": "law (colon outside the ruled fields)",
+  "pages": [
+   "D005",
+   "D006",
+   "D008",
+   "D010",
+   "D012",
+   "D015",
+   "D016",
+   "D018",
+   "D019",
+   "D021",
+   "D023",
+   "D024",
+   "D026",
+   "D028",
+   "D030",
+   "D998"
+  ],
+  "key": "PAIR 土_土 · mechanism_yin.base ; PAIR 水_土 · mechanism_yin.base ; PAIR 水_水 · mechanism_yin.base ; PAIR 水_金 · mechanism_yin.base ; PAIR 火_水 · function.advise_friction ; PAIR 火_火 · mechanism.base ; PAIR 金_水 · mechanism_yin.base",
   "quote": "",
-  "problem": "The energy page cover prints `r.head` from the journey row (`m.byEl[el]`), and that row has no `head`: the ruled pair headline lives on the merged row (`buildMergedModel(...).rows[el].head`). Read from the code, the cover shows the caption with no headline before it, so the 50 ruled headlines appear on the sheet and not on the page they introduce.",
-  "fix": "Proposed ruling DM-A2. A (recommended): pass the merged row's headline to the cover. B: drop the headline slot from the cover and keep the caption. Either is a one-line screen change for the coordinator; confirm in a browser first.",
+  "problem": "7 relation and remedy texts still carry a colon where no ruling allows one, after the 24 verified replacements in the TWEAK list.",
+  "fix": "One polish batch: each colon becomes a full stop or a comma. Several of these units are also filed for their sense (see the MINOR rows on the same keys).",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-03",
+  "id": "DM-m901",
+  "severity": "MINOR",
+  "criterion": "D1 · unread text",
+  "pages": [
+   "D999"
+  ],
+  "key": "TEMPLATED tpl_now_line · * (20 clauses)",
+  "quote": "",
+  "problem": "The now line (ruled CC2 A, 2026-11-29) is shown on no live screen: the energy sheet is a cover (EJ_LIVE) and the cover leaves it out.",
+  "fix": "For the coordinator: show it on the page's state rung, as the code comment says, or record the field as not shown.",
+  "auditors": [
+   "LM-18"
+  ],
+  "class": "engine"
+ },
+ {
+  "id": "DM-T01",
   "severity": "TWEAK",
-  "criterion": "A2 · law (no dash)",
+  "criterion": "ruled 2026-10-20 (Q7) with the dash; punctuation law",
   "pages": [
    "D001",
    "D013",
@@ -104,17 +2879,24 @@
    "D021"
   ],
   "key": "CONDITION overfueled · reading.helps",
-  "quote": "Give your extra force a place to go — aim it, don’t store it.",
-  "problem": "An em dash in reading text.",
+  "quote": "go — aim · don’t",
+  "problem": "ruled 2026-10-20 (Q7) with the dash; punctuation law",
   "fix": "Give your extra force a place to go. Aim it, and do not store it.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-03",
+   "GA-043",
+   "GB-044",
+   "GC-010",
+   "GD-044",
+   "GE-044",
+   "X-035"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-04",
+  "id": "DM-T02",
   "severity": "TWEAK",
-  "criterion": "A2 · law (no dash)",
+  "criterion": "ruled 2026-10-20 (Q7) with the dash; punctuation law",
   "pages": [
    "D002",
    "D004",
@@ -128,17 +2910,24 @@
    "D012"
   ],
   "key": "CONDITION underfueled · reading.helps",
-  "quote": "Take in what feeds you — intake isn’t a crutch, it’s your engine.",
-  "problem": "An em dash in reading text.",
-  "fix": "Take in what feeds you. Intake is your engine, and it is not a crutch.",
+  "quote": "you — intake isn’t · crutch, it’s your engine.",
+  "problem": "ruled 2026-10-20 (Q7) with the dash; punctuation law",
+  "fix": "Take in what feeds you. Intake is your engine, not a crutch.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-04",
+   "GA-042",
+   "GB-043",
+   "GC-009",
+   "GD-043",
+   "GE-043",
+   "X-035"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-05",
+  "id": "DM-T03",
   "severity": "TWEAK",
-  "criterion": "A2 · law (no semicolon)",
+  "criterion": "ruled 2026-10-20 with the semicolon; the minimal fix. Four auditors also want \"burn\" and \"equilibrium\" gone: see the MINOR list",
   "pages": [
    "D003",
    "D022",
@@ -152,72 +2941,86 @@
    "D030"
   ],
   "key": "CONDITION balanced · reading.helps",
-  "quote": "Intake and burn hold each other; protect the equilibrium.",
-  "problem": "A semicolon in reading text.",
+  "quote": "other; protect",
+  "problem": "ruled 2026-10-20 with the semicolon; the minimal fix. Four auditors also want \"burn\" and \"equilibrium\" gone: see the MINOR list",
   "fix": "Intake and burn hold each other. Protect the equilibrium.",
   "auditors": [
-   "lead-mechanical"
-  ]
- },
- {
-  "id": "LM-06",
-  "severity": "TWEAK",
-  "criterion": "law (never \"tames\")",
-  "pages": [
-   "D001",
-   "D009",
-   "D027"
+   "LM-05",
+   "GA-044",
+   "GB-045",
+   "GC-011",
+   "GD-045",
+   "GE-045",
+   "X-035"
   ],
-  "key": "PAIR 金_火 · mechanism.base",
-  "quote": "Fire tames metal",
-  "problem": "The relation text says \"tames\", the word the owner locked out of the relation vocabulary (2026-10-20). The sister cell 金_木 says \"metal overcomes wood\" for the same classical 勝.",
-  "fix": "Fire overcomes metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
-  "auditors": [
-   "lead-mechanical"
-  ]
+  "class": "content"
  },
  {
-  "id": "LM-07",
-  "severity": "MINOR",
-  "criterion": "law (never \"tames\")",
+  "id": "DM-T04",
+  "severity": "TWEAK",
+  "criterion": "law or slip",
   "pages": [
    "D003",
-   "D004",
-   "D013"
-  ],
-  "key": "PAIR 木_土 · mechanism.base",
-  "quote": "Wood tames earth",
-  "problem": "The relation text says \"tames\", the word the owner locked out of the relation vocabulary (2026-10-20). The sister cell 金_木 says \"metal overcomes wood\" for the same classical 勝.",
-  "fix": "Wood overcomes earth, the old texts say, because the gathered thing wins over the scattered one: a single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
-  "auditors": [
-   "lead-mechanical"
-  ],
-  "note": "Downgraded from TWEAK by the lead: with \"tames\" changed the unit still carries \":\", so the replacement does not pass the law scan a TWEAK must pass. It goes to the polish round with LM-17."
- },
- {
-  "id": "LM-08",
-  "severity": "TWEAK",
-  "criterion": "law (never \"tames\")",
-  "pages": [
-   "D007",
-   "D008",
-   "D017",
-   "D018",
+   "D022",
+   "D023",
+   "D024",
    "D025",
-   "D026"
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
   ],
-  "key": "PAIR 土_水 · mechanism.base",
-  "quote": "Earth tames water",
-  "problem": "The relation text says \"tames\", the word the owner locked out of the relation vocabulary (2026-10-20). The sister cell 金_木 says \"metal overcomes wood\" for the same classical 勝.",
-  "fix": "Earth overcomes water, the old texts say. The solid wins over the empty, and the bank decides where the river goes. Water on its own spreads thin and finds every low place. Held by ground, it gathers into a channel deep enough to carry boats and turn a mill. The river keeps all its force against the bank and comes away with a direction, while the ground gains a field that drinks.",
+  "key": "CONDITION balanced · reading.gifts[2]",
+  "quote": "can",
+  "problem": "see the change",
+  "fix": "You push hard or hold back, as the moment asks.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-15",
+   "GA-045",
+   "GB-046",
+   "GC-015",
+   "GD-056",
+   "GE-046",
+   "X-036"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-09",
+  "id": "DM-T05",
   "severity": "TWEAK",
-  "criterion": "law (no hedge)",
+  "criterion": "law or slip",
+  "pages": [
+   "D003",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D027",
+   "D028",
+   "D029",
+   "D030"
+  ],
+  "key": "CONDITION balanced · reading.scenes[0][1]",
+  "quote": "can",
+  "problem": "see the change",
+  "fix": "You lead a project or support one, and both feel natural.",
+  "auditors": [
+   "LM-15",
+   "GA-046",
+   "GB-047",
+   "GC-016",
+   "GD-057",
+   "GE-047",
+   "X-036"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T06",
+  "severity": "TWEAK",
+  "criterion": "law or slip",
   "pages": [
    "D005",
    "D006",
@@ -227,17 +3030,20 @@
    "D024"
   ],
   "key": "PAIR 火_土 · cta_verdict",
-  "quote": "what you build tends to outlast the moment",
-  "problem": "The hedge \"tend to\" in a claim about the reader.",
+  "quote": "tends to outlast",
+  "problem": "see the change",
   "fix": "You show what you feel by making something solid rather than saying it, and what you build outlasts the moment.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-09",
+   "GB-052",
+   "X-038"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-10",
+  "id": "DM-T07",
   "severity": "TWEAK",
-  "criterion": "law (no hedge)",
+  "criterion": "law or slip",
   "pages": [
    "D007",
    "D008",
@@ -247,17 +3053,20 @@
    "D026"
   ],
   "key": "PAIR 土_土 · cta_verdict",
-  "quote": "you tend to do your best",
-  "problem": "The hedge \"tend to\" in a claim about the reader.",
+  "quote": "tend to",
+  "problem": "see the change",
   "fix": "You would rather go the distance than win a sprint, and you do your best in the second half of anything long.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-10",
+   "GC-013",
+   "X-038"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-11",
+  "id": "DM-T08",
   "severity": "TWEAK",
-  "criterion": "law (no hedge)",
+  "criterion": "law or slip",
   "pages": [
    "D007",
    "D008",
@@ -267,201 +3076,753 @@
    "D026"
   ],
   "key": "PAIR 土_火 · cta_verdict",
-  "quote": "so you tend to ask what it is for",
-  "problem": "The hedge \"tend to\" in a claim about the reader.",
+  "quote": "tend to",
+  "problem": "see the change",
   "fix": "You take a thing in once you see why it matters to you, so you ask what it is for more than how it works.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-11",
+   "GC-014",
+   "X-038"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-12",
+  "id": "DM-T09",
   "severity": "TWEAK",
-  "criterion": "law (fate word)",
+  "criterion": "the cross-reader (X-030) and GC-046 want a different rewrite; this is the four-auditor form",
+  "pages": [
+   "D001",
+   "D008",
+   "D015",
+   "D016",
+   "D020",
+   "D022",
+   "D023",
+   "D024",
+   "D025",
+   "D026",
+   "D030"
+  ],
+  "key": "TEMPLATED tpl_ladder · in_you.Body.abundant",
+  "quote": "yourself, sometimes",
+  "problem": "the cross-reader (X-030) and GC-046 want a different rewrite; this is the four-auditor form",
+  "fix": "You have more than enough. You rely on yourself past the point it helps.",
+  "auditors": [
+   "LM-14",
+   "GA-048",
+   "GB-051",
+   "GD-054",
+   "GE-050"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T10",
+  "severity": "TWEAK",
+  "criterion": "law or slip",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "key": "PAIR 金_火 · mechanism.base",
+  "quote": "tames",
+  "problem": "see the change",
+  "fix": "Fire overcomes metal, the old texts say, and the forge softens the blade. Cold steel is hard and brittle, and only heat lets it take a shape it can keep. The smith holds the edge in the coals until it glows, works it while it is soft and cools it again. The fire gives the metal nothing it did not already have. It only decides what the steel is made into.",
+  "auditors": [
+   "LM-06",
+   "GD-046",
+   "X-037"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T11",
+  "severity": "TWEAK",
+  "criterion": "GC-008 offers \"holds water to a course\", X-037 \"holds\"; \"overcomes\" matches the sister cells and 勝",
+  "pages": [
+   "D007",
+   "D008",
+   "D017",
+   "D018",
+   "D025",
+   "D026"
+  ],
+  "key": "PAIR 土_水 · mechanism.base",
+  "quote": "tames",
+  "problem": "GC-008 offers \"holds water to a course\", X-037 \"holds\"; \"overcomes\" matches the sister cells and 勝",
+  "fix": "Earth overcomes water, the old texts say. The solid wins over the empty, and the bank decides where the river goes. Water on its own spreads thin and finds every low place. Held by ground, it gathers into a channel deep enough to carry boats and turn a mill. The river keeps all its force against the bank and comes away with a direction, while the ground gains a field that drinks.",
+  "auditors": [
+   "LM-08",
+   "GC-008",
+   "X-037"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T12",
+  "severity": "TWEAK",
+  "criterion": "also clears the colon",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "key": "PAIR 木_土 · mechanism.base",
+  "quote": "tames · one: a",
+  "problem": "also clears the colon",
+  "fix": "Wood overcomes earth, the old texts say, because the gathered thing wins over the scattered one. A single root goes down through loose soil and the whole hillside learns to stay put. The ground loses nothing by it. Held by roots it keeps its rain, its weight and its harvest, where bare soil would wash away in one hard season. What wood takes from earth it gives back as shape.",
+  "auditors": [
+   "LM-07",
+   "GA-039",
+   "X-037"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T13",
+  "severity": "TWEAK",
+  "criterion": "law or slip",
   "pages": [
    "D003",
    "D014"
   ],
   "key": "K2 土_偏财 · edge.lead",
-  "quote": "the luck you hand round before it has cooled",
-  "problem": "\"Luck\" in a reading line (FW rulings: luck is out of every reading line).",
+  "quote": "luck",
+  "problem": "see the change",
   "fix": "Earth runs through your wealth, your family and your social life. It is the chance you spot while it is still far off, the good year that becomes a gift for everyone at home, and the windfall you hand round before it has cooled.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "LM-12",
+   "GA-041",
+   "X-021"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-13",
-  "severity": "MINOR",
-  "criterion": "law (fate word) · LOCKED line",
+  "id": "DM-T14",
+  "severity": "TWEAK",
+  "criterion": "a claim about the past the chart cannot know",
+  "pages": [
+   "D008"
+  ],
+  "key": "STEM_BAND 己_open · yourNature_desc",
+  "quote": "you used to.",
+  "problem": "a claim about the past the chart cannot know",
+  "fix": "You are a smaller field, tended right down to the root. There is less Earth in you than the days ask, so you take on fewer people and fewer favours than most. As a result, the one friend or project you say yes to gets your whole attention for as long as it takes. What you look after does well, and the worry that you are giving too little is the price.",
+  "auditors": [
+   "X-018",
+   "GC-024"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T15",
+  "severity": "TWEAK",
+  "criterion": "British spelling",
+  "pages": [
+   "D006"
+  ],
+  "key": "PAIR 火_火 · mechanism_yin.catalyst_turn",
+  "quote": "apologize",
+  "problem": "British spelling",
+  "fix": "Short on Fire, you apologise for shining, dial your warmth down and wait to be invited. Your chart asks you to feed the self. Take the place at the table you keep declining.",
+  "auditors": [
+   "GB-057"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T16",
+  "severity": "TWEAK",
+  "criterion": "British spelling",
+  "pages": [
+   "D020"
+  ],
+  "key": "STEM_BAND 壬_concentrated · yourNature_desc",
+  "quote": "harbor",
+  "problem": "British spelling",
+  "fix": "You are the water past the harbour mouth, the part that keeps its own maps. You hold more Water than a day gets through, and the rest turns into thinking that runs far ahead of the talk. Because it keeps moving, you have worked out where a conversation is going and lost interest before the others arrive. Your mind covers huge distances, at the price of how little of you reaches the people on shore.",
+  "auditors": [
+   "GE-054"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T17",
+  "severity": "TWEAK",
+  "criterion": "British spelling",
+  "pages": [
+   "D028"
+  ],
+  "key": "STEM_BAND 辛_balanced · yourNature_desc",
+  "quote": "jeweler's",
+  "problem": "British spelling",
+  "fix": "You have the jeweller's eye without having to live under it. Your Metal sits about level with a day's needs, so your best care goes to the work that matters and the rest is allowed to be fine. Thanks to that, you fix the one detail that counts and send the thing off on time. Your work holds its shine for years, and you live with the small flaw you saw and chose to leave.",
+  "auditors": [
+   "GD-055"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T18",
+  "severity": "TWEAK",
+  "criterion": "fate phrasing (FW3)",
+  "pages": [
+   "D015"
+  ],
+  "key": "PAIR 火_土 · carry.wide.clause",
+  "quote": "was meant to warm.",
+  "problem": "fate phrasing (FW3)",
+  "fix": "You have plenty of Earth, the ground your fire warms best.",
+  "auditors": [
+   "GB-058"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T19",
+  "severity": "TWEAK",
+  "criterion": "the bridge before it ends \"Put it to use.\"",
+  "pages": [
+   "D013",
+   "D015",
+   "D017",
+   "D021"
+  ],
+  "key": "TEMPLATED tpl_ladder · try_bridged.Expression.high_grow",
+  "quote": "put · in front of",
+  "problem": "the bridge before it ends \"Put it to use.\"",
+  "fix": "show one finished piece to people this week.",
+  "auditors": [
+   "GB-059",
+   "GE-058"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T20",
+  "severity": "TWEAK",
+  "criterion": "the bridge before it ends \"Leave it that way.\"",
+  "pages": [
+   "D002",
+   "D006",
+   "D008",
+   "D009",
+   "D011",
+   "D012"
+  ],
+  "key": "TEMPLATED tpl_ladder · try_bridged.Action.low_release",
+  "quote": "leave · alone",
+  "problem": "the bridge before it ends \"Leave it that way.\"",
+  "fix": "let one new opportunity go by this month.",
+  "auditors": [
+   "GE-059"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T21",
+  "severity": "TWEAK",
+  "criterion": "as written, water turns the fire to steam",
+  "pages": [
+   "D011",
+   "D012",
+   "D020",
+   "D021",
+   "D029",
+   "D030"
+  ],
+  "key": "TEMPLATED tpl_ladder · nature_pair.Water.Fire",
+  "quote": "turns to steam.",
+  "problem": "as written, water turns the fire to steam",
+  "fix": "Fire is heat and light: what water cools and puts out.",
+  "auditors": [
+   "GE-049"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T22",
+  "severity": "TWEAK",
+  "criterion": "colon",
+  "pages": [
+   "D020",
+   "D021",
+   "D998"
+  ],
+  "key": "PAIR 水_水 · function.advise_friction",
+  "quote": "bank: it",
+  "problem": "colon",
+  "fix": "Seek Earth, the Order energy. Earth is the bank that gives moving water a path and a shore. Let it shape what your Water pours. Without a shore your strength either piles up into weight or spills over. Before Sunday, finish one job you have put off. Keep the same day each week for one steady task.",
+  "auditors": [
+   "GE-051",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T23",
+  "severity": "TWEAK",
+  "criterion": "missing comma",
+  "pages": [
+   "D005",
+   "D015",
+   "D023"
+  ],
+  "key": "PAIR 火_木 · mechanism.base",
+  "quote": "takes",
+  "problem": "missing comma",
+  "fix": "Wood is what a fire is made of before it is a fire. The warmth sits in the grain of a dry branch for years, waiting on one spark, and once the branch takes, the flame has its shape and its hours. Fed on green wood a fire smokes and sulks, and fed on seasoned wood it burns steady into the night and leaves embers hot enough to start the morning.",
+  "auditors": [
+   "GB-053"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T24",
+  "severity": "TWEAK",
+  "criterion": "fallen branches are firewood; the story was ruled CC1 A on 2026-11-29",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "key": "PAIR 木_火 · story",
+  "quote": "logs · keep",
+  "problem": "fallen branches are firewood; the story was ruled CC1 A on 2026-11-29",
+  "fix": "The Oak drops its dry branches each autumn, and they become the firewood that keeps a hearth burning all winter.",
+  "auditors": [
+   "GA-050"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T25",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation, and a broken idiom",
+  "pages": [
+   "D003",
+   "D004",
+   "D013"
+  ],
+  "key": "PAIR 木_金 · mechanism.base",
+  "quote": "has its way with · all",
+  "problem": "colon in The relation, and a broken idiom",
+  "fix": "The hard overcomes the soft, the old texts say, and so metal wins over wood. Left alone a tree grows in every direction, tall and loose and full of shoots that lead nowhere. The knife gives it a shape. It takes the branch that crowds the crown, lets light in and squares the timber for a beam. Nothing in the grain asks for the edge, and everything the tree becomes passes through it.",
+  "auditors": [
+   "GA-040",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T26",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
   "pages": [
    "D002",
    "D014",
    "D022"
   ],
-  "key": "STEM 乙 · inscription",
-  "quote": "and they call it luck",
-  "problem": "The Vine's locked inscription carries \"luck\". It reports what other people say, and the Vine's ruled angle is \"resilience read as ease or luck\" (REA_16 §2b), so it is not a claim about fate.",
-  "fix": "Owner's call, small. A (recommended): keep it as written and record the exemption. B: \"You find a way around what stops other people, and they call it easy.\"",
+  "key": "PAIR 木_金 · mechanism_yin.base",
+  "quote": "comes for wood: the",
+  "problem": "colon in The relation",
+  "fix": "The hard prevails over the soft, and so metal shapes wood. The shears meet the hedge, the pruning knife meets the vine, and wild growth learns the shape it could not find alone. Unpruned, a vine sprawls and fruits little. Under the edge it loses tendrils and gains a harvest.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "GA-052",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-14",
-  "severity": "MINOR",
-  "criterion": "law (hedge words), for the read",
+  "id": "DM-T27",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "key": "PAIR 木_木 · mechanism_yin.base",
+  "quote": "wood: one · sharing · raising",
+  "problem": "colon in The relation",
+  "fix": "Things gather by kind, the Book of Changes says, and so wood stands with wood. One hedge shares one root system, and every vine raises the cover that shelters the next shoot. There is no reaction here, only more of the same green force. A single vine is weather's toy. A wall of them makes its own shade.",
+  "auditors": [
+   "GA-053",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T28",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "key": "PAIR 木_土 · mechanism_yin.base",
+  "quote": "governs earth: the · garden,",
+  "problem": "colon in The relation",
+  "fix": "The concentrated prevails over the scattered, and so wood shapes earth. The root threads the loose soil, binds it, and holds the slope that rain would otherwise carry away. Ground without roots erodes grain by grain. Gripped by the living vine, the same ground becomes terrace, garden and land worth naming.",
+  "auditors": [
+   "GA-054",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T29",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "key": "PAIR 木_火 · mechanism_yin.base",
+  "quote": "it: strip",
+  "problem": "colon in The relation",
+  "fix": "Wood is warm by nature, the classics say, and fire sleeps inside it. Strip the dry vine, strike the stem, and the hidden flame comes out. Every bundle of cuttings is a lantern waiting for permission. What grew for years in silence burns in an evening, and the light was in the wood all along.",
+  "auditors": [
+   "GA-055",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T30",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D002",
+   "D014",
+   "D022"
+  ],
+  "key": "PAIR 木_水 · mechanism_yin.base",
+  "quote": "moistens: rain",
+  "problem": "colon in The relation",
+  "fix": "Water gives life to wood, the old texts say, because it moistens. Rain soaks the ground, the root drinks in the dark, and what was a seed unfolds up the wall. The vine is not raised by effort. It is raised by weather, by the patient water that asks no credit for the green it lifts.",
+  "auditors": [
+   "GA-056",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T31",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "key": "PAIR 土_木 · mechanism_yin.base",
+  "quote": "earth: roots",
+  "problem": "colon in The relation",
+  "fix": "The concentrated prevails over the scattered, and so wood grips earth. Roots thread the field, take hold, and do not ask permission. The ground carries what grows in it, season after season, the way a field carries its crop. It is a weight and a purpose at once. Unrooted ground is only dust waiting for wind.",
+  "auditors": [
+   "GC-039",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T32",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "key": "PAIR 土_金 · mechanism_yin.base",
+  "quote": "earth: it",
+  "problem": "colon in The relation",
+  "fix": "Metal is born of earth. It gathers under the field's stones, condensed out of long pressure and deep moisture, the ground's patience arriving at a point. The field speaks rarely. When it does, what it says is ore, and every refined thing that leaves the soil carries the field's patience inside it.",
+  "auditors": [
+   "GC-040",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T33",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D008",
+   "D018",
+   "D026"
+  ],
+  "key": "PAIR 土_火 · mechanism_yin.base",
+  "quote": "say:",
+  "problem": "colon in The relation",
+  "fix": "Ash is earth, the old texts say, and everything that burns comes down to soil at last. So the field is fed by every fire that visits it, warmth breaking down into richness, the bright and the festive settling in as fertility. Cold ground grows little. Ground that has known flame grows the harvest.",
+  "auditors": [
+   "GC-041",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T34",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
   "pages": [
    "D001",
-   "D008",
    "D009",
+   "D027"
+  ],
+  "key": "PAIR 金_木 · mechanism.base",
+  "quote": "it: timber",
+  "problem": "colon in The relation",
+  "fix": "The hard overcomes the soft, the old texts say, and this is why metal overcomes wood. A blade is only a blade against something that resists it. Timber gives the edge its reason, and the grain decides whether a stroke runs clean. Wood never fights the steel. It takes the shape the cut gives it and keeps growing around the wound, and that is how a forest turns a knife into a craft.",
+  "auditors": [
+   "GD-047",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T35",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "key": "PAIR 金_水 · mechanism.base",
+  "quote": "it: dew",
+  "problem": "colon in The relation",
+  "fix": "Metal feeds water, as the old texts have it. Dew beads on the blade at dawn, drawn from the air by the chill of the steel. The edge does not pour. It makes the water by being what it is, hard and cold and exact, and the drops gather on the clean line without any effort of its own. What the blade cannot say, the dew says for it, running off into the ground.",
+  "auditors": [
+   "GD-048",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T36",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D001",
+   "D009",
+   "D027"
+  ],
+  "key": "PAIR 金_金 · mechanism.base",
+  "quote": "say: strike",
+  "problem": "colon in The relation",
+  "fix": "Metal answers metal, the old texts say. Strike one blade and the one beside it rings at the same pitch. Steel is sharpened on steel, two edges ground together taking a finer line than either could reach alone. Nothing yields in that meeting. Iron piled on iron grows heavier, and an edge with no softer thing before it has nothing left to cut except its own kind.",
+  "auditors": [
+   "GD-049",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T37",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "PAIR 金_木 · mechanism_yin.base",
+  "quote": "ruin: rough · inlay,",
+  "problem": "colon in The relation",
+  "fix": "The hard prevails over the soft, the classics say, and so metal governs wood. The engraver's point meets the grain, the fine saw meets the branch, and the wild green takes a shape it could not find alone. The cut is craft rather than ruin. Rough stock becomes inlay and bramble becomes orchard, under a point that knows what to spare.",
+  "auditors": [
+   "GD-050",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T38",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "PAIR 金_金 · mechanism_yin.base",
+  "quote": "say: the",
+  "problem": "colon in The relation",
+  "fix": "Like answers like, the classics say. The same note struck twice rings once, and louder. When metal stands beside metal there is no reaction, only reinforcement, ore of one seam, stones off one wheel. Such sameness is strength and its own hazard. Two stones in one box keep each other bright, or scratch each other dull.",
+  "auditors": [
+   "GD-051",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T39",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "PAIR 金_火 · mechanism_yin.base",
+  "quote": "stubborn:",
+  "problem": "colon in The relation",
+  "fix": "The refined prevails over the stubborn, and fire alone commands metal. In the kiln the unbending learns to bend, ore gives up its rock, and the stone takes whatever colour the flame decides. Heat is the one argument metal cannot win, and what survives the fire comes out finer than what went in.",
+  "auditors": [
+   "GD-052",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T40",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D010",
+   "D019",
+   "D028"
+  ],
+  "key": "PAIR 金_土 · mechanism_yin.base",
+  "quote": "say: it",
+  "problem": "colon in The relation",
+  "fix": "Metal is born of earth, the old texts say. It lies in the mountain, gathered in stone, grown by slow pressure and the moisture of deep ground. Nothing hurries it. The mountain holds the ore for ages before any stone is cut from it, and every jewel remembers the patience of the rock that made it.",
+  "auditors": [
+   "GD-053",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T41",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
+   "D011",
+   "D020",
+   "D029"
+  ],
+  "key": "PAIR 水_水 · mechanism.base",
+  "quote": "direction: they",
+  "problem": "colon in The relation",
+  "fix": "Water meets water and nothing new is added, only more of the same. Nothing moistens all things like it, the old texts say. Two currents that join learn no new direction. They just run deeper. Depth is the gift and the danger of this pair, since a spring and a flood share one nature and differ in how much there is. The same element alone is its own supply and its own limit.",
+  "auditors": [
+   "GE-052",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
+ },
+ {
+  "id": "DM-T42",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
+  "pages": [
    "D011",
    "D012",
-   "D015",
-   "D016",
    "D020",
    "D021",
-   "D022",
-   "D023",
-   "D024",
-   "D025",
-   "D026",
-   "D027",
    "D029",
    "D030"
   ],
-  "key": "TEMPLATED tpl_ladder · in_you.Body.abundant ; STEM_BAND 庚_open · yourNature_desc ; STEM_BAND 乙_balanced · yourNature_desc ; STEM_BAND 庚_balanced · yourNature_desc ; PAIR 水_水 · cta_verdict ; PAIR 火_火 · mechanism_yin.friction_turn",
-  "quote": "sometimes past the point it helps",
-  "problem": "Six units carry \"sometimes\" or \"often\". REA_16 lets a frequency word stand inside a claim or a directive when the read supports it (owner 2026-09-21, Q0); the audit brief lists both words as hedges. Two read as reflex hedges: \"You rely on yourself, sometimes past the point it helps.\" (a ruled ladder row, on 11 of 30 pages) and \"More often than not, you leave the meeting quiet\" (庚 Underfueled).",
-  "fix": "Rewrite the two: \"You have more than enough. You rely on yourself past the point it helps.\" and, in 庚_open, \"You leave the meeting quiet and replay the true thing on the way home.\" Waive the other four (\"you change your plans often and your goal rarely\", \"the honest remark you sometimes swallow\", \"more often than in company\", \"Dim yourself on purpose sometimes.\"): the frequency is the claim.",
+  "key": "PAIR 水_火 · mechanism.base",
+  "quote": "few: rain",
+  "problem": "colon in The relation",
+  "fix": "Water puts out fire, the old texts say, the way the many overcome the few. Rain falls on the blaze until the ground goes dark and quiet. Fire gives the water its work. Over a flame the cold deep warms, moves and has somewhere to go. Water with no heat under it only sits, and heat with nothing deep enough to meet it spends itself on the air and is gone by morning.",
   "auditors": [
-   "lead-mechanical"
-  ]
- },
- {
-  "id": "LM-15",
-  "severity": "MINOR",
-  "criterion": "law (\"you can\")",
-  "pages": [
-   "D003",
-   "D022",
-   "D023",
-   "D024",
-   "D025",
-   "D026",
-   "D027",
-   "D028",
-   "D029",
-   "D030"
+   "GE-053",
+   "LM-17",
+   "X-015"
   ],
-  "key": "CONDITION balanced · reading.gifts[2] ; CONDITION balanced · reading.scenes[0][1]",
-  "quote": "You can push hard or hold back, as the moment asks.",
-  "problem": "Two lines of the Balanced condition reading open on \"You can\", the capacity form the voice law bans. They are on all ten Balanced pages.",
-  "fix": "Rewrites: \"You push hard or hold back, as the moment asks.\" and \"You lead a project or support one, and both feel natural.\"",
-  "auditors": [
-   "lead-mechanical"
-  ]
+  "class": "content"
  },
  {
-  "id": "LM-16",
-  "severity": "MINOR",
-  "criterion": "law (\"you can\"), recommend waive",
+  "id": "DM-T43",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
   "pages": [
-   "D001",
-   "D002",
-   "D003",
-   "D004",
    "D005",
    "D006",
-   "D007",
-   "D008",
-   "D009",
-   "D010",
-   "D011",
-   "D012",
-   "D013",
-   "D014",
    "D015",
    "D016",
-   "D017",
-   "D018",
-   "D019",
-   "D020",
-   "D021",
-   "D022",
    "D023",
-   "D024",
-   "D025",
-   "D026",
-   "D027",
-   "D028",
-   "D029",
-   "D030",
-   "D998"
+   "D024"
   ],
-  "key": "TEMPLATED tpl_ladder · function_plain.Action ; PAIR 木_土 · function.advise_friction ; PAIR 土_水 · function.advise_catalyst ; PAIR 金_木 · function.advise_balanced ; PAIR 金_火 · function.advise_balanced",
-  "quote": "results you can point to",
-  "problem": "Five units use \"you can\" inside a relative clause (\"results you can point to\", \"what you can bear\", \"money you can spare\", \"a size you can tend\", \"a pace you can meet\"). None is a capacity close.",
-  "fix": "Waive, and record that the law is about \"you can\" as the main verb of a claim.",
+  "key": "PAIR 火_金 · mechanism.base",
+  "quote": "say: the · ore, it",
+  "problem": "colon in The relation",
+  "fix": "Fire works metal, the old texts say. The forge softens the blade, and iron that held one shape for ages gives it up inside the heat. The flame does not break the ore. It loosens it until the hammer can ask for a new line. Every fire wants something hard to work on, and every finished blade keeps the warmth that once made it move.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "GB-054",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-17",
-  "severity": "MINOR",
-  "criterion": "law (colon outside the ruled fields)",
+  "id": "DM-T44",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
   "pages": [
-   "D001",
-   "D002",
-   "D003",
-   "D004",
    "D005",
    "D006",
-   "D008",
-   "D009",
-   "D010",
-   "D011",
-   "D012",
-   "D013",
-   "D014",
    "D015",
    "D016",
-   "D018",
-   "D019",
-   "D020",
-   "D021",
-   "D022",
    "D023",
-   "D024",
-   "D026",
-   "D027",
-   "D028",
-   "D029",
-   "D030",
-   "D998"
+   "D024"
   ],
-  "key": "PAIR 土_土 · mechanism_yin.base ; PAIR 土_木 · mechanism_yin.base ; PAIR 土_火 · mechanism_yin.base ; PAIR 土_金 · mechanism_yin.base ; PAIR 木_土 · mechanism.base ; PAIR 木_土 · mechanism_yin.base ; PAIR 木_木 · mechanism_yin.base ; PAIR 木_水 · mechanism_yin.base ; PAIR 木_火 · mechanism_yin.base ; PAIR 木_金 · mechanism_yin.base ; PAIR 水_土 · mechanism_yin.base ; PAIR 水_水 · function.advise_friction ; PAIR 水_水 · mechanism.base ; PAIR 水_水 · mechanism_yin.base ; PAIR 水_火 · mechanism.base ; PAIR 水_金 · mechanism_yin.base ; PAIR 火_木 · mechanism_yin.base ; PAIR 火_水 · function.advise_friction ; PAIR 火_水 · mechanism.base ; PAIR 火_火 · mechanism.base ; PAIR 火_金 · mechanism.base ; PAIR 金_土 · mechanism_yin.base ; PAIR 金_木 · mechanism.base ; PAIR 金_木 · mechanism_yin.base ; PAIR 金_水 · mechanism.base ; PAIR 金_水 · mechanism_yin.base ; PAIR 金_火 · mechanism_yin.base ; PAIR 金_金 · mechanism.base ; PAIR 金_金 · mechanism_yin.base ; STEM 辛 · dm_overview",
-  "quote": "",
-  "problem": "30 units carry a colon where no ruling allows one: The relation texts (mechanism.base and mechanism_yin.base, left out of the language pass on purpose because they are third person), two remedy texts and the Jewel's locked sign paragraph.",
-  "fix": "One polish batch: each colon becomes a full stop or \"because\". The locked 辛 dm_overview needs the owner. The unit list is in this finding's key.",
+  "key": "PAIR 火_水 · mechanism.base",
+  "quote": "say: the",
+  "problem": "colon in The relation",
+  "fix": "Water ends fire, the old texts say. The many overcome the few, and rain outlasts any blaze. Heat climbs and spreads wherever it finds fuel, and water is the one thing it cannot consume. Poured over a flame, water does not argue with it. It takes the heat into itself, rises as steam and leaves the ground cool and dark, and every fire that meets water learns its true size.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "GB-055",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
  },
  {
-  "id": "LM-18",
-  "severity": "MINOR",
-  "criterion": "D1 · unread text",
+  "id": "DM-T45",
+  "severity": "TWEAK",
+  "criterion": "colon in The relation",
   "pages": [
-   "D999"
+   "D006",
+   "D016",
+   "D024"
   ],
-  "key": "TEMPLATED tpl_now_line · fn_clause.Overfueled.mind",
-  "quote": "",
-  "problem": "The now line (tpl_now_line, 20 clauses, ruled CC2 A on 2026-11-29) is not shown anywhere on the live build: the energy sheet is a cover (EJ_LIVE) and the cover leaves it out. The ruled text has no reader.",
-  "fix": "For the coordinator: either the page's state rung shows it, as the code comment says it would, or the field is recorded as not shown. No rewrite.",
+  "key": "PAIR 火_木 · mechanism_yin.base",
+  "quote": "it: · seasons,",
+  "problem": "colon in The relation",
+  "fix": "Wood is warm by nature and fire sleeps inside it, the classics say, so every flame is fed by what was gathered before it, the dry branches, the stacked seasons and the years of quiet growth surrendered to one bright hour. A flame is only ever as tall as its fuel. The small light borrows everything from what was gathered.",
   "auditors": [
-   "lead-mechanical"
-  ]
+   "GB-056",
+   "LM-17",
+   "X-015"
+  ],
+  "class": "content"
  }
 ]

@@ -16,7 +16,7 @@ This section was audited before. Do not read any earlier report, score or findin
 
 ## What a page is
 
-Every Day, Month and Year page reads **energy first** (owner, 2026-10-20). The page title in your file gives the reader: birth date, gender, age in 2026, Day Master (the stem and its element), condition (Overfueled, Balanced, Underfueled) and the four pillars as year, month, day, hour. "no birth hour" means the reader did not give one, and the Hour Gate must then play no part.
+Every Day, Month and Year page reads **energy first** (owner, 2026-10-20). The page title in your file gives the reader: birth date, gender, age in 2026, Day Master (the stem and its element), condition (Overfueled, Balanced, Underfueled) and the four pillars as year, month, day, hour. "no birth hour" means the reader did not give one, and the Hour Gate must then play no part. (Two such titles, Y124 and D125, still print an hour pillar; ignore it.)
 
 The parts, in screen order. Each part's first line gives the engine facts, then the station key in brackets, then the text as the reader sees it.
 

@@ -1,0 +1,149 @@
+{
+ "note": "Lead-only mechanical scan of every distinct unit on the full page set (Domains 241, Blueprint 161, seats 70). A pointer for consolidation, never shown to an auditor. Hits need reading: \"cured\" in a key is not text, \"may\" can be the month.",
+ "units": 1996,
+ "counts": {
+  "you can": 15
+ },
+ "hits": {
+  "you can": [
+   {
+    "key": "TG_PATTERN shang_guan_pei_yin · domain_lines.Mind",
+    "quote": "You also learn best when you can show what you learn, turning every course you fin",
+    "hit": "you can",
+    "pages": [
+     "D007",
+     "D046",
+     "D098",
+     "D183"
+    ]
+   },
+   {
+    "key": "GOD shangguan · year_domain.Mind",
+    "quote": ", finding flaws in what others accept faster than you can keep quiet about them.",
+    "hit": "you can",
+    "pages": [
+     "D007",
+     "D040",
+     "D051",
+     "D061",
+     "D087",
+     "D091"
+    ]
+   },
+   {
+    "key": "POSITION zhengcai_month_branch · domain_climb.Career.recognition",
+    "quote": "You do your best work in a job you can stay in and get better at, with clear tasks and f",
+    "hit": "you can",
+    "pages": [
+     "D030",
+     "D068",
+     "D100",
+     "D181",
+     "D214"
+    ]
+   },
+   {
+    "key": "TG_PATTERN shishen_zhi_sha · domain_lines.Health + fused_line",
+    "quote": "work with your hands turn pressure into something you can use. You keep your ease right beside your pressur",
+    "hit": "you can",
+    "pages": [
+     "D106"
+    ]
+   },
+   {
+    "key": "POSITION pianyin_hour_stem · domain_climb.Mind.headline",
+    "quote": "You see further than you can explain.",
+    "hit": "you can",
+    "pages": [
+     "D212"
+    ]
+   },
+   {
+    "key": "POSITION pianyin_hour_stem · domain_climb.Mind.recognition",
+    "quote": "ment rests on patterns gathered from odd corners, you can name the answer long before you can show the work",
+    "hit": "you can",
+    "pages": [
+     "D212"
+    ]
+   },
+   {
+    "key": "POSITION piancai_year_stem · domain_climb.Family.recognition",
+    "quote": "r you. You widen the circle you give to past what you can afford, resenting it only later.",
+    "hit": "you can",
+    "pages": [
+     "D999"
+    ]
+   },
+   {
+    "key": "POSITION shangguan_hour_stem · domain_climb.Career.recognition",
+    "quote": "You do your best work where you can say what you think, and a job that asks for quiet",
+    "hit": "you can",
+    "pages": [
+     "D999"
+    ]
+   },
+   {
+    "key": "STRUCTURE shangguan_ge · reading",
+    "quote": "t quietly. You shine where you are judged on what you can do, on a stage or under your own name. When nobod",
+    "hit": "you can",
+    "pages": [
+     "B003",
+     "B007",
+     "B011",
+     "B024",
+     "B025",
+     "B047"
+    ]
+   },
+   {
+    "key": "SEASON xin.xu · reading",
+    "quote": "around you and swells you with more strength than you can use. Water comes first as a clean current to carr",
+    "hit": "you can",
+    "pages": [
+     "B012",
+     "B152"
+    ]
+   },
+   {
+    "key": "STRUCTURE pianyin_ge · status.strained.excess",
+    "quote": "More private thinking fills your days than you can turn into anything. You go deeper into a niche th",
+    "hit": "you can",
+    "pages": [
+     "B022"
+    ]
+   },
+   {
+    "key": "SEASON gui.si · reading",
+    "quote": "heats around you in early summer, and a rain like you can dry out before it lands. Fine Metal is what the s",
+    "hit": "you can",
+    "pages": [
+     "B028"
+    ]
+   },
+   {
+    "key": "STRUCTURE zhengyin_ge · status.strained.excess",
+    "quote": "More support and study surround you than you can put to use, and preparing keeps standing in for d",
+    "hit": "you can",
+    "pages": [
+     "B152"
+    ]
+   },
+   {
+    "key": "STRUCTURE officer · status.broken.unchecked",
+    "quote": "othing to check it, and more is asked of you than you can carry alone. You get through on the allies beside",
+    "hit": "you can",
+    "pages": [
+     "B999"
+    ]
+   },
+   {
+    "key": "STRUCTURE wealth · status.strained.none",
+    "quote": "d the duties that come with it arrive faster than you can hold them. You work hard for gains that slip away",
+    "hit": "you can",
+    "pages": [
+     "B999"
+    ]
+   }
+  ]
+ }
+}
