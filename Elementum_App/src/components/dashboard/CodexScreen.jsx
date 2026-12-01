@@ -142,6 +142,8 @@ export default function CodexScreen({ onBack }) {
     <main style={{ minHeight: '100%', padding: '54px 18px 24px' }}>
       <HorizonHeader
         art="/art/fhdr-codex.png"
+        dpArt="/concept-arts/sections/tool_codex.png"
+        dpPosition="center bottom 24px"
         bgPosition="50% 16%"
         tint="139,163,184"
         ruleColor="rgb(110,134,156)"

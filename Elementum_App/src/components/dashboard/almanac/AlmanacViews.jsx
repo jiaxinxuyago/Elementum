@@ -149,6 +149,21 @@ function Domains({ rows, hor }) {
   );
 }
 function Ribbon({ items, now, bare, onPick, note }) {
+  // Beta 1 (owner AL1, 2026-12-01): no column chart. Each day, or month, shows the ink dot sign of its energy.
+  if (DP2) {
+    const cols = items.length <= 7 ? items.length : items.length === 12 ? 6 : 7;
+    return (
+      <>
+        <div className="al-signs" style={{ gridTemplateColumns: `repeat(${cols},1fr)` }}>{items.map((it) => { const Tag = onPick ? 'button' : 'div'; return (
+          <Tag key={it.date} type={onPick ? 'button' : undefined} className={`al-sc${it.date === now || it.now ? ' now' : ''}`} onClick={onPick ? () => onPick(it.date) : undefined} aria-label={onPick ? `Open ${fmt(it.date)}` : undefined}>
+            <small>{it.lab}</small>
+            <Dot el={it.el} size={items.length <= 7 ? 34 : 26} />
+            <span className="sg">{it.loud >= (bare ? 4 : 2) ? <Sign kind={it.sign} size={10} /> : null}</span>
+          </Tag>); })}</div>
+        <p className="al-t" style={{ fontSize: 12, color: 'var(--inkl)' }}>Each sign is the energy of that {items.length === 12 ? 'month' : 'day'}.{onPick ? ' Tap one to open it.' : ''}</p>
+      </>
+    );
+  }
   return (
     <>
       <div className="al-ribbon" style={{ gridTemplateColumns: `repeat(${items.length},1fr)` }}>{items.map((it) => { const h = Math.abs(it.lift) * 50; const up = it.lift >= 0; const Tag = onPick ? 'button' : 'div'; return (
@@ -197,7 +212,7 @@ function EnergyCard({ m, who, strip = false }) {
       <MixBar mix={m.mix} />
       <Meter lift={m.lift} />
       {art ? <div className="al-natrow"><div className="al-nattext"><T u={m.line} /><T u={m.ground} /></div><SectionArt src={art} shape="strip" /></div> : <><T u={m.line} /><T u={m.ground} /></>}
-      {m.rule?.text ? <div className="al-use"><div className="al-l"><span>Use it</span></div><T u={m.rule} className="al-t al-use-t" /></div> : null}
+      {m.rule?.text ? <div className={`al-use${DP2 ? ' al-advice' : ''}`}><div className="al-l"><span>{DP2 ? <><svg className="al-brush" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 2.5l4 4-9.2 9.2-4-4z" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /><path d="M8.3 11.7l4 4c-.6 2.4-2.6 4.6-6.3 5.6-1.6.4-3 .2-3.6-.2 1.6-.7 2.2-2 2.6-3.6.5-2.3 1.4-4.5 3.3-5.8z" fill="currentColor" /></svg>Advice</> : 'Use it'}</span></div><T u={m.rule} className="al-t al-use-t" /></div> : null}
     </div>
   );
 }

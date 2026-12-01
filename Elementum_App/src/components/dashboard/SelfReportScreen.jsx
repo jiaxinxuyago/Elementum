@@ -101,7 +101,8 @@ export default function SelfReportScreen({ onBack }) {
     <main style={{ minHeight: '100%', padding: '54px 18px 24px' }}>
       <HorizonHeader
         art="/art/fhdr-self.png"
-        dpArt="/concept-arts/sections/guide_selfreport.png"
+        dpArt="/concept-arts/sections/tool_selfreport.png"
+        dpPosition="center bottom 24px"
         bgPosition="50% 20%"
         tint="90,127,168"
         ruleColor="rgb(74,108,150)"

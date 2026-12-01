@@ -230,7 +230,8 @@ export default function AIConsultantScreen({ onBack }) {
       <div style={{ flexShrink: 0, padding: '54px 18px 10px' }}>
         <HorizonHeader
           art="/art/fhdr-consult.png"
-        dpArt="/concept-arts/sections/guide_consultant.png"
+        dpArt="/concept-arts/sections/tool_consultant.png"
+        dpPosition="center bottom 24px"
           bgPosition="50% 34%"
           tint="122,94,154"
           ruleColor="rgb(112,86,144)"
