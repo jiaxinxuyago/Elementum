@@ -16,6 +16,7 @@ import { useUpgrade } from '../UpgradeModal.jsx';
 import HorizonHeader from '../../guidance/HorizonHeader.jsx';
 import InkTile from '../../guidance/InkTile.jsx';
 import { DEPTH_LIVE } from '../../../liveFlags.js';
+import { DP2, SectionArt } from '../../journey/inkArt.jsx';
 
 const TIER_RANK = { free: 0, seeker: 1, advisor: 2 };
 
@@ -44,6 +45,32 @@ export default function GuidanceScreen({ onOpen }) {
   const dayEl = chart?.currentFlowDay?.stemElement || 'Metal';
 
   const open = (card) => (locked(card.tier) ? openUpgrade(card.title) : onOpen?.(card.route));
+
+  // Beta 1 (owner IL3, 2026-12-01): the Daily Draw is out of scope for now. On the dev link the page is a
+  // catalogue of three practices, each a card that opens with its own painting.
+  if (DP2) {
+    const by = Object.fromEntries(GRID.map((c) => [c.key, c]));
+    const card = (c, art, big = false) => (
+      <button type="button" key={c.key} className={`dp-gcard${big ? ' big' : ''}${advisorGlow && c.key === 'consultant' ? ' glow' : ''}`} onClick={() => open(c)}>
+        <SectionArt kind="guide" name={art} shape={big ? 'band' : 'tile'} />
+        <span className="dp-gtier" style={{ color: c.tierColor }}>{locked(c.tier) ? <svg aria-hidden="true"><use href="#ico-lock" /></svg> : null}{c.tierLabel}</span>
+        <span className="dp-gtitle">{c.title}</span>
+        <span className="dp-gsub">{c.subtitle}</span>
+        {big ? <span className="dp-ggo" aria-hidden="true"><svg><use href="#ico-arrow-r" /></svg></span> : null}
+      </button>
+    );
+    return (
+      <main style={{ minHeight: '100%', background: 'transparent', padding: '54px 18px 24px' }}>
+        <HorizonHeader variant="hero" art="/art/guidance-hero.png" bgPosition="50% 20%" sidePad={18} eyebrow="Your Guidance" title="Paths Forward"
+          subtitle="Three ways to walk with your chart, from one question to a reading of your whole life." />
+        <div className="dp-ggrid">
+          {card(by.consultant, 'consultant', true)}
+          {card(by.selfreport, 'selfreport')}
+          {card(by.codex, 'codex')}
+        </div>
+      </main>
+    );
+  }
 
   return (
     <main style={{ minHeight: '100%', background: 'transparent', padding: '54px 18px 24px' }}>

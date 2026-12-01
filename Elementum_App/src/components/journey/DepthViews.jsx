@@ -13,7 +13,7 @@
 // the domain angles By decade and By year.
 // ===================================================================
 
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import './depth.css';
 import { EnergyChaptersPage } from './ChaptersViews.jsx';
 import { DP2, SectionArt, STAR_FAMILY } from './inkArt.jsx';
@@ -122,8 +122,40 @@ export function DepthBeats({ d, positions, hourUnknown, Use, DOM, onOpen }) {
 }
 
 // ── Domains ──────────────────────────────────────────────────────────
+// Beta 1 (owner IL2, 2026-12-01): the catalogue of eight as a row of painted scrolls. One domain fills the
+// screen at a time, its painting is the card, and the eight signs under it are the index. Dev link only.
+function DomainScrolls({ dm, Use, DOM, onOpen }) {
+  const ref = useRef(null); const [at, setAt] = useState(0);
+  const pages = [...dm.pages].sort((x, y) => (y.seats.length - x.seats.length));
+  const go = (i) => { const el = ref.current?.children[i]; if (el) ref.current.scrollTo({ left: el.offsetLeft - ref.current.offsetLeft - 18, behavior: 'smooth' }); };
+  const onScroll = () => { const r = ref.current; if (!r) return; const w = r.children[0]?.offsetWidth || 1; setAt(Math.max(0, Math.min(pages.length - 1, Math.round(r.scrollLeft / (w + 12))))); };
+  return (
+    <>
+      <div className="dp-scrollhead"><span className="laylab">YOUR DOMAINS</span><span className="serifline el-teasetitle dp-title">Eight parts of your life, and who rules them</span></div>
+      <div className="dp-scrolls" ref={ref} onScroll={onScroll}>
+        {pages.map((p, i) => (
+          <button type="button" key={p.domain} className="dp-scroll" onClick={() => onOpen(p.domain)} aria-label={`${p.domain}: ${p.headline || ''}`}>
+            <SectionArt kind="dom" name={p.domain} shape="scroll" />
+            <span className="dp-scrolln">{String(i + 1).padStart(2, '0')} of {String(pages.length).padStart(2, '0')}</span>
+            <span className="dp-scrollfoot">
+              <span className="dp-scrollname"><span className="dp-domring"><Use id={DOM[p.domain]} /></span>{p.domain}<span className="dp-pips">{p.seats.map((s, j) => <i key={j} style={{ background: `var(--${s.el}Deep)` }} />)}</span></span>
+              <span className="dp-scrollh">{p.headline || p.count}</span>
+              <span className="dp-scrollgo">Read {p.domain} <Use id="ico-arrow-r" /></span>
+            </span>
+          </button>
+        ))}
+      </div>
+      <div className="dp-scrollidx" role="tablist" aria-label="The eight domains">
+        {pages.map((p, i) => <button type="button" key={p.domain} role="tab" aria-selected={i === at} className={i === at ? 'on' : ''} onClick={() => go(i)} aria-label={p.domain}><Use id={DOM[p.domain]} /></button>)}
+      </div>
+      <p className="body2 el-domlock" style={{ textAlign: 'center' }}>Every headline and each domain’s first reading are free.</p>
+    </>
+  );
+}
+
 export function DomainsHubPage({ dm, Use, DOM, onOpen }) {
   const top = dm.pages.filter((p) => p.seats.length).slice(0, 2);
+  if (DP2) return <DomainScrolls dm={dm} Use={Use} DOM={DOM} onOpen={onOpen} />;
   return (
     <>
       <div className="cardstock dp-head"><span className="laylab">YOUR DOMAINS</span><span className="serifline el-teasetitle dp-title">Eight parts of your life, and who rules them</span>

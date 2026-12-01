@@ -915,6 +915,12 @@
         "earth": "a whole plain at late-summer harvest, terraced fields of ripe grain stepping up low hills, stacked sheaves, a broad still sky",
         "metal": "a whole valley in clear cold autumn, bare sharp rock ridges, frost on the ground, leafless trees, a thin pale moon in a high clear sky",
         "water": "a whole river valley in deep winter, a wide dark river winding between snow banks, falling snow, far hills lost in mist"
+      },
+      "beta1_tests (owner ART1 A, 2026-12-01; one test per set, the rest after approval)": {
+        "step_day (T-STAGE, ochre)": "a single open wooden gate standing on a low rise at first light, a faint path leading up to it and through it, mist and one pale far hill behind",
+        "compat_fire_metal (T-PAIR, generic: no stem object)": "a rough bar of metal ore lying in a small open forge fire on a stone hearth, the flames wrapping it, the metal glowing and softening at one end, a few sparks rising",
+        "compat_same (T-PAIR, warm grey)": "two matching mountain peaks of the same height standing side by side above a still lake, their two reflections meeting in the water, a thin band of mist between them",
+        "still to paint after approval": "step_year, step_month, step_hour, step_place, step_morning; compat_metal_wood, compat_wood_earth, compat_earth_water, compat_water_fire"
       }
     }
   },

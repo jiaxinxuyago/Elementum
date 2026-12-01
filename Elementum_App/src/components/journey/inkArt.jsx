@@ -61,7 +61,10 @@ export const sectionArt = (kind, name) => (name ? `/concept-arts/sections/${kind
 export const STAR_FAMILY = { tianyi: 'protectors', tiande: 'protectors', yuede: 'protectors', wenchang: 'learned', huagai: 'learned', lu: 'providers', jinyu: 'providers', hongluan: 'heart', tianxi: 'heart', taohua: 'heart', jiangxing: 'movers', yima: 'movers', yangren: 'fierce', jiesha: 'fierce', kuigang: 'fierce', wangshen: 'solitary', guchen: 'solitary', guasu: 'solitary', kongwang: 'empty' };
 // the five steps of the generating cycle, the reason two signs feed each other
 const FEEDS = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' };
-export const compatArt = (a, b) => { const x = String(a || '').toLowerCase(); const y = String(b || '').toLowerCase(); return FEEDS[x] === y ? sectionArt('compat', `${x}_${y}`) : FEEDS[y] === x ? sectionArt('compat', `${y}_${x}`) : null; };
+// one sign checks the other (fire on metal, metal on wood, wood on earth, earth on water, water on fire), or both are the same.
+// Beta 1: one test of each painted (fire_metal, same), the rest after the owner approves the look.
+const CHECKS = { fire: 'metal', metal: 'wood', wood: 'earth', earth: 'water', water: 'fire' };
+export const compatArt = (a, b) => { const x = String(a || '').toLowerCase(); const y = String(b || '').toLowerCase(); if (FEEDS[x] === y) return sectionArt('compat', `${x}_${y}`); if (FEEDS[y] === x) return sectionArt('compat', `${y}_${x}`); if (!DP2) return null; if (x && x === y) return sectionArt('compat', 'same'); if (CHECKS[x] === y) return sectionArt('compat', `${x}_${y}`); if (CHECKS[y] === x) return sectionArt('compat', `${y}_${x}`); return null; };
 export function SectionArt({ kind, name, src = null, shape = 'band', className = '' }) {
   const path = src || sectionArt(kind, name);
   const a = useArtSrc(DP1 ? path : null, null);

@@ -16,7 +16,7 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { motion, useMotionValue, useTransform, useMotionValueEvent, animate } from 'framer-motion';
 import { INK, INK_SOFT, INK_LIGHT, SILK, SILK_FOLD, BRONZE_MID, BRONZE_DARK, StatusBar } from '../../styles/tokens.jsx';
-import { DP1 } from '../../designPass.js';
+import { DP1, DP2 } from '../../designPass.js';
 
 // -------------------------------------------------------------
 // PickerRow — one wheel value. Opacity + scale fall off smoothly
@@ -364,6 +364,7 @@ export function OnboardingShell({
   stepLabel,
   progressValue,
   eyebrow,   // overrides the "Step N of Y" counter line (e.g. friend flow: "Their birth · 1 of 5")
+  art = null,   // Beta 1 (owner OB1 A): the step's painting, blended into the page behind the picker. Dev link only
   pillar: pillarProp = null,   // 0-3: which of the four pillars this step fills (Pre-Beta P1); null hides the strip
 }) {
   const progress =
@@ -400,6 +401,8 @@ export function OnboardingShell({
           zIndex: 0,
         }}
       />
+
+      {DP2 && art ? <img src={`/concept-arts/sections/step_${art}.png`} alt="" className="dp-stepart" /> : null}
 
       {/* progress bar — 3px at very top */}
       <div

@@ -133,6 +133,7 @@ export function Step3_Day({ onBack, onContinue }) {
 
   return (
     <OnboardingShell
+      art="day"
       step={3}
       question="What day?"
       pillar={2}

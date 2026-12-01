@@ -23,7 +23,7 @@ import './almanac.css';
 import { V5_LIVE } from '../../../liveFlags.js';
 import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
 import { elementArt } from '../../../styles/backgrounds.js';
-import { DP2, SectionArt } from '../../journey/inkArt.jsx';
+import { DP2, SectionArt, stripArt } from '../../journey/inkArt.jsx';
 
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
@@ -57,6 +57,13 @@ function T({ u, className = 'al-t' }) {
   return <p className={className}>{u.text}{u.draft ? <span className="al-draft">draft</span> : null}</p>;
 }
 function Dot({ el, size = 48, sign }) {
+  // Beta 1 (owner AL1, 2026-12-01): the Almanac shows each energy as its ink dot sign, the same sign as Your reading
+  if (DP2) return (
+    <span className="al-dot al-inkdot" style={{ width: size, height: size, backgroundImage: `url('/concept-arts/dots/dotf-${el.toLowerCase()}.png')` }}>
+      <Use id={`el-${el.toLowerCase()}`} />
+      {sign !== undefined && sign !== 0 ? <span className="al-badge" style={{ color: sign > 0 ? 'var(--grow)' : 'var(--rel)' }}><Use id={sign > 0 ? 'ar-up' : 'ar-down'} /></span> : null}
+    </span>
+  );
   return (
     <span className="al-dot" style={{ width: size, height: size, background: `radial-gradient(circle at 40% 35%, var(--w${el}) 0 55%, color-mix(in srgb, var(--${el}) 20%, transparent) 100%)`, color: `var(--${el})` }}>
       <Use id={`el-${el.toLowerCase()}`} />
@@ -177,8 +184,11 @@ const Leaves = ({ id, title, children }) => (V5_LIVE
   : children);
 
 // ── the energy card, shared by the three pages ──────────────────────
-function EnergyCard({ m, who }) {
+function EnergyCard({ m, who, strip = false }) {
   const e = m.energy;
+  const { chart } = useChart();
+  // Beta 1 (owner AL1 and the subject rule): the day's and the month's energy card shows the reader's Day Master meeting that energy
+  const art = DP2 && strip && chart?.dayMaster?.stem ? stripArt(chart.dayMaster.stem, e.el.toLowerCase()) : null;
   return (
     <div className="al-card">
       <div className="al-l"><span>What {who} carries</span><Loud n={m.loud} /></div>
@@ -186,8 +196,7 @@ function EnergyCard({ m, who }) {
       {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={34} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 15 }}>{e.gel} underneath</b><span><Use id={FNI[e.fnGround]} /> {e.fnGround}</span></div></div> : null}
       <MixBar mix={m.mix} />
       <Meter lift={m.lift} />
-      <T u={m.line} />
-      <T u={m.ground} />
+      {art ? <div className="al-natrow"><div className="al-nattext"><T u={m.line} /><T u={m.ground} /></div><SectionArt src={art} shape="strip" /></div> : <><T u={m.line} /><T u={m.ground} /></>}
       {m.rule?.text ? <div className="al-use"><div className="al-l"><span>Use it</span></div><T u={m.rule} className="al-t al-use-t" /></div> : null}
     </div>
   );
@@ -225,7 +234,7 @@ export function AlmanacDay({ onBack }) {
       <Back label="Almanac · Day" onBack={onBack} />
       <Hero el={m.energy.el} sign={m.energy.sign} eyebrow={`${WDL[t.getDay()]} ${fmt(date)} · ${/^[AEIOU]/.test(m.energy.el) ? 'an' : 'a'} ${m.energy.el} day`} head={m.head} />
       <Leaves id="almanac-day" title="Today">
-      <EnergyCard m={m} who="today" />
+      <EnergyCard m={m} who="today" strip />
       <LandingCard m={m} who="today" />
       {seeker ? <>
         <div className="al-card"><div className="al-l"><span>Your domains</span><span className="r">ring = weight</span></div><Domains rows={m.domains} hor="day" /></div>
@@ -250,7 +259,7 @@ export function AlmanacMonth({ onBack }) {
       <Back label="Almanac · Month" onBack={onBack} />
       <Hero el={m.energy.el} sign={m.energy.sign} eyebrow={`${fmt(p.start)} to ${fmt(p.end)} · an ${m.energy.el} month`.replace(/an ([^AEIOU])/, 'a $1')} head={m.head} />
       <Leaves id="almanac-month" title="This month">
-      <EnergyCard m={m} who="the month" />
+      <EnergyCard m={m} who="the month" strip />
       {isSeeker(tier) ? <>
         <LandingCard m={m} who="this month" />
         {m.season ? <div className="al-card"><div className="al-l"><span>What your birth season asks for</span></div>
