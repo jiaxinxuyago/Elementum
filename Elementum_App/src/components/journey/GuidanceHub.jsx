@@ -6,6 +6,9 @@
 // "the hub to dig deeper into their Bazi identity after learning the five
 // energy", and each feature should feel like "a new perspective lens".
 //
+// The three tools are album leaves under the scroll: one object seen close, a seal, a verb.
+// (Test painted 2026-12-01: tool_consultant. Self-Report and the Codex keep their earlier paintings until the look is approved.)
+//
 // So each reading is a lens: the question it answers (where, when, who, why),
 // a painting of its own taken from the reader's chart, and the reader's own
 // data drawn over the painting (their heaviest domains, their place on the
@@ -20,9 +23,9 @@ import { IS_DEV_TOOLS } from '../../devtools.js';
 import { SectionArt, STAR_FAMILY, dmArt, sectionArt } from './inkArt.jsx';
 
 const TOOLS = [
-  { key: 'consultant', route: 'app-consultant', tier: 'advisor', label: 'Advisor', verb: 'Ask', title: 'AI Consultant', sub: 'Ask anything, anytime' },
-  { key: 'selfreport', route: 'app-selfreport', tier: 'seeker', label: 'Seeker', verb: 'Tune', title: 'Self-Report', sub: 'Calibrate your reading' },
-  { key: 'codex', route: 'app-codex', tier: 'free', label: 'Free', verb: 'Learn', title: 'BaZi Codex', sub: 'The concepts, in plain words' },
+  { key: 'consultant', seal: '問', art: sectionArt('tool', 'consultant'), route: 'app-consultant', tier: 'advisor', label: 'Advisor', verb: 'Ask', title: 'AI Consultant', sub: 'Ask anything, anytime' },
+  { key: 'selfreport', seal: '省', art: sectionArt('guide', 'selfreport'), route: 'app-selfreport', tier: 'seeker', label: 'Seeker', verb: 'Tune', title: 'Self-Report', sub: 'Calibrate your reading' },
+  { key: 'codex', seal: '典', art: sectionArt('guide', 'codex'), route: 'app-codex', tier: 'free', label: 'Free', verb: 'Learn', title: 'BaZi Codex', sub: 'The concepts, in plain words' },
 ];
 const RANK = { free: 0, seeker: 1, advisor: 2 };
 const VARIANTS = ['scroll', 'hub', 'path'];
@@ -52,7 +55,7 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
       <div className="gh-tools">
         {TOOLS.map((t) => (
           <button type="button" key={t.key} className="gh-tool" onClick={() => (locked(t.tier) ? onUpgrade(t.title) : onOpenRoute(t.route))}>
-            <SectionArt kind="guide" name={t.key} shape="tile" />
+            <span className="gh-leaf"><SectionArt src={t.art} shape="scene" /><span className="gh-seal" aria-hidden="true">{t.seal}</span></span>
             <span className="gh-tv">{t.verb}{locked(t.tier) ? <Use id="ico-lock" /> : null}</span>
             <b>{t.title}</b>
             <small>{t.sub}</small>

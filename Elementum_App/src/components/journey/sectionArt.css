@@ -208,3 +208,12 @@
 .jny .gh .gh-dev button{ font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:1px; text-transform:uppercase; padding:4px 9px; border-radius:999px; border:1px dashed var(--bronzeDark); color:var(--bronzeDark); }
 .jny .gh .gh-dev button.on{ background:var(--ink); color:#f1e9d6; border-style:solid; border-color:var(--ink); }
 @media (max-height: 700px){ .jny .gh-view .sec-art.scene{ height:150px; } .jny .gh-open img{ width:60px; height:60px; } .jny .gh-head h1{ font-size:28px; } }
+/* BETA 1 · the three Guidance tools as album leaves (owner 2026-12-01): no card, the painting on the paper, a seal at its corner */
+.jny .gh .gh-tool{ border:0 !important; background:none !important; padding:0 !important; gap:3px; }
+.jny .gh-leaf{ position:relative; display:block; aspect-ratio:1 / 1; }
+.jny .gh-leaf .sec-art.scene{ position:absolute; inset:0; width:auto; height:auto; background-size:cover; background-position:center 60%;
+  mask-image:linear-gradient(to bottom, transparent 0, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); mask-composite:intersect;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); -webkit-mask-composite:source-in; }
+.jny .gh-leaf .gh-seal{ position:absolute; left:8px; bottom:6px; width:24px; height:24px; font-size:14px; }
+.jny .gh .gh-tool .gh-tv{ margin-top:0; }
+.jny .gh .gh-tool b{ font-size:17px; }
