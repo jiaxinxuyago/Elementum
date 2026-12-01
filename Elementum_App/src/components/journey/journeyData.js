@@ -618,7 +618,8 @@ export function buildElementScreen(model, el) {
   const stateTurn = (() => {
     if (!carry) return null;
     const v = r.volume || volumeOf(r.presence);
-    const line = r.isCore && v === 'absent' ? carry.unrooted
+    // a Balanced page shows no carry line with a step (owner DM-1 A step 1, 2026-12-01): its pill says Keep
+    const line = r.isCore && v === 'absent' ? (model.condition === 'Balanced' ? null : carry.unrooted)
       : r.dx?.condition === 'Underfueled' ? (v === 'absent' ? carry.missing : (!r.isCore && (v === 'abundant' || v === 'dominant')) ? carry.wide : null)
       : r.dx?.condition === 'Overfueled' ? (v === 'absent' ? carry.spared : v === 'thin' ? carry.thin : v === 'dominant' ? carry.excess : null)
       : null;
@@ -699,7 +700,16 @@ export function buildElementScreen(model, el) {
         // rulings: pole-specific): the state the chart gives this energy,
         // in the register's own words for it.
         // (function.advise_balanced is stored, not rendered: catalyst and Balanced pages end on THE EDGE, owner 2026-10-17)
-        fnReading: fn ? { define: stripped, characterLine: characterLine(r, model.condition), metrics: functionMetrics(r, model.band), ledger: r.fnRows, advise: fn[`advise_${pole}`] || '', remedy: pole === 'friction' ? remedyOf(fn[`advise_${pole}`] || '') : null, edge: pole === 'catalyst' ? edgeOf(r) : null } : null,
+        // Below the rungs the page follows the amount (owner DM-1 A step 1, 2026-12-01): THE REMEDY is written for an
+        // energy in excess, so it is held back when the energy to release is thin or absent, and THE EDGE states gifts
+        // the reader has, so it is held back on an absent energy. `held` says which; the advice paragraph goes with it,
+        // or the screens would print it in the block's place. (A thin energy's edge still shows: its "latent" lead is unwritten.)
+        fnReading: fn ? (() => {
+          const vol = r.volume || volumeOf(r.presence);
+          const held = pole === 'friction' ? ((vol === 'thin' || vol === 'absent') ? 'remedy' : null) : (vol === 'absent' ? 'edge' : null);
+          const advise = held ? '' : (fn[`advise_${pole}`] || '');
+          return { define: stripped, characterLine: characterLine(r, model.condition), metrics: functionMetrics(r, model.band), ledger: r.fnRows, advise, held, remedy: pole === 'friction' && !held ? remedyOf(advise) : null, edge: pole === 'catalyst' && !held ? edgeOf(r) : null };
+        })() : null,
       };
     })()),
     // (FACE-SPLIT line + ledger god tags RETIRED the day they shipped —
@@ -971,8 +981,12 @@ export function buildMergedModel(m, chart) {
   const order = m.balanced ? [...m.els].sort((a, b) => b.presence - a.presence) : [...m.skip, ...m.seek];
   const first = m.balanced ? null : m.seek[0] || null;
   const run = RUN_LINES[cond] || RUN_LINES.Balanced;
+  // the ribbon's Release list leaves out an energy the chart does not hold (owner DM-1 A step 1, 2026-12-01); with
+  // nothing left to release, the ribbon reads its Grow sentence alone
+  const ease = m.skip.filter((r) => (r.volume || volumeOf(r.presence)) !== 'absent');
+  const rxPattern = ease.length ? RX_RIBBON.pattern : RX_RIBBON.pattern.split(/(?<=\.)\s+/).filter((x) => !x.includes('{ease}')).join(' ');
   const rx = m.balanced ? RX_RIBBON.clauses.balanced
-    : fillT(RX_RIBBON.pattern, { ease: listJoin(m.skip.map((r) => r.name)), seek: listJoin(m.seek.map((r) => r.name)) });
+    : fillT(rxPattern, { ease: listJoin(ease.map((r) => r.name)), seek: listJoin(m.seek.map((r) => r.name)) });
   const start = first ? fillT(RX_RIBBON.clauses.start, { El: first.name, Function: rows[first.el].fn }) : null;
   // the Codex panel: the three tests (engine strengthTests, 2026-10-20)
   const t = chart?.dayMaster?.strengthTests || null;
@@ -1047,7 +1061,7 @@ export function buildMergedModel(m, chart) {
     runLine: fillT(run.line, { Core: coreName }), runShort: run.short, runHeadline: fillT(run.headline, { Core: coreName }),
     rx, start, codex, score: t ? t.score : null,
     reading: CONDITION_READING[cond] || null, body: coreName, mind: mind ? mind.name : null,
-    ease: m.skip.map((r) => r.el), seek: m.seek.map((r) => r.el),
+    ease: ease.map((r) => r.el), seek: m.seek.map((r) => r.el),
     type, faces,
   };
 }

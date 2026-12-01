@@ -1,0 +1,15 @@
+birth {"year":1951,"month":2,"day":23,"hour":2,"gender":"male"} · energy page: water
+cover: "Your energies · 1% of you"
+"What it means now" box: present
+state line: ["You get a little rain and no more, enough to keep the leaves from curling. Keep it small, with one read and then one decision."]
+remedy or edge blocks: []
+birth {"year":1951,"month":2,"day":23,"hour":2,"gender":"male"} · energy page: wood
+cover: "Your core · 49% of you"
+"What it means now" box: present
+state line: ["You have so much Wood that little bends you, and only a fire softens the stubborn grain. Set it alight. Make one thing and give it away."]
+remedy or edge blocks: ["REMEDY: RELEASE WOOD THROUGH Metal THE ORDER ENERGY WOOD stores 克 METAL SPENDS IT · THE KNIFE PRUNES THE BRANCH METAL "]
+birth {"year":2003,"month":4,"day":8,"hour":8,"gender":"male"} · energy page: metal
+cover: "Your core · 0% of you"
+"What it means now" box: absent
+state line: []
+remedy or edge blocks: []

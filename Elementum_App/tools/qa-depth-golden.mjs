@@ -9,7 +9,7 @@
 import { calculateBaziChart } from '../src/engine/calculator.js';
 import { buildEnergyChart } from '../src/engine/buildEnergyChart.js';
 import fs from 'node:fs';
-import { buildJourneyModel, buildMergedModel } from '../src/components/journey/journeyData.js';
+import { buildJourneyModel, buildMergedModel, buildElementScreen } from '../src/components/journey/journeyData.js';
 import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
@@ -148,6 +148,19 @@ const reader = (birth, hu = false) => {
   }
   const g = reader({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }); const LG = resolveEnergyChapters(g.chart, resolvePositions(g.chart, false), g.opts);
   eq('P-3 golden, aged 31', 'board keeps eight domains', String(LG.chapters.every((c) => c.closed || c.board.length === 8)), 'true');
+}
+{ // DM-1 A step 1: below the rungs the energy page follows the amount. R = THE REMEDY, E = THE EDGE, - = held back; * = a state line shows.
+  const sheet = (birth, hu) => { const { chart, m } = reader(birth, hu); const g = buildMergedModel(m, chart);
+    return `${g.rx} || ${g.order.map((el) => { const r = m.byEl[el]; const sc = buildElementScreen(m, el); const f = sc.fnReading; const fr = r.role === 'friction' || r.coreExcess;
+      return `${r.name} ${r.volume} ${fr ? (f.remedy ? 'R' : f.advise ? 'advice' : '-') : (f.edge ? 'E' : f.advise ? 'advice' : '-')}${sc.mech?.turn ? '*' : ''}`; }).join(' · ')}`; };
+  // D013 (Overfueled, Water absent and to release): no remedy for Water, and the ribbon does not ask the reader to release it
+  eq('DM-1 D013', 'sheet', sheet({ year: 1951, month: 2, day: 23, hour: 2, gender: 'male' }, true), 'Release Wood. Grow Metal, Fire and Earth. || Wood dominant R* · Water absent -* · Metal present E* · Fire abundant E* · Earth thin E*');
+  // D015 (Overfueled, Wood thin and to release, Metal absent and to grow): no remedy for Wood, no edge for Metal; a thin Wood stays on the Release list
+  eq('DM-1 D015', 'sheet', sheet({ year: 1983, month: 6, day: 16, hour: 23, gender: 'male' }, true), 'Release Fire and Wood. Grow Water, Metal and Earth. || Fire abundant R* · Wood thin -* · Water abundant E* · Metal absent -* · Earth abundant E*');
+  // D028 (Balanced, the core absent): no carry line with a step, and no edge on the absent core
+  eq('DM-1 D028', 'sheet', sheet({ year: 2003, month: 4, day: 8, hour: 8, gender: 'male' }, false), 'Keep all five as they are. || Earth abundant E · Water abundant E · Fire present E · Wood present E · Metal absent -');
+  // the golden chart: nothing thin to release and nothing absent, so every block stays
+  eq('DM-1 golden', 'sheet', sheet({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }, false), 'Release Metal and Earth. Grow Fire, Wood and Water. || Metal abundant R* · Earth abundant R* · Fire thin E* · Wood abundant E* · Water thin E*');
 }
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');
