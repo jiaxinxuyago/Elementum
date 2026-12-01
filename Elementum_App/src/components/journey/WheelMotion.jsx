@@ -18,7 +18,10 @@
 // the circle. Reduced motion gets the end state with no travel.
 // ===================================================================
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { motion, useMotionValue, useTransform, animate, useReducedMotion } from 'framer-motion';
+import { motion, useMotionValue, useTransform, animate } from 'framer-motion';
+
+// our own check: the library's hook logs a console warning in development
+const useReducedMotion = () => typeof window !== 'undefined' && !!window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 import './wheelMotion.css';
 
 export const WCX = 156.4; export const WCY = 147.2; export const WR = 121.4;
@@ -111,7 +114,7 @@ export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerC
   const sides = view === 'do' && !m.balanced;
   return (
     <div className={`wheel mg-wheel wm${view === 'do' ? ' mg-do' : ''}${focus ? ' wm-has-focus' : ''}${intro ? '' : ' wm-nointro'}`} ref={wheelRef}
-      style={hidden ? { visibility: 'hidden' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
+      style={hidden ? { opacity: 0, pointerEvents: 'none' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
       <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={onSeal} />
       {focus ? <Stroke key={focus + view} m={m} g={g} layout={layout} el={focus} still={still} /> : null}
       <span className={`wm-side l${sides && !focus ? ' on' : ''}`} aria-hidden="true"><Use id="ar-up" />Catalyst</span>
