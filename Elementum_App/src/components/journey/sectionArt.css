@@ -217,3 +217,18 @@
 .jny .gh-leaf .gh-seal{ position:absolute; left:8px; bottom:6px; width:24px; height:24px; font-size:14px; }
 .jny .gh .gh-tool .gh-tv{ margin-top:0; }
 .jny .gh .gh-tool b{ font-size:17px; }
+/* owner 2026-12-01: the three tools are boxed so they read as things to tap, and every scene on the scroll carries the arrow button */
+.jny .gh-tools{ grid-template-columns:1fr; gap:8px; }
+.jny .gh .gh-tool{ display:grid !important; grid-template-columns:78px 1fr auto; align-items:center; column-gap:12px; padding:6px 12px 6px 6px !important; border-radius:16px; border:1px solid var(--paperHair) !important; background:var(--cardstock,#f8f1e1) !important; box-shadow:var(--shadow-card); }
+.jny .gh-tool .gh-leaf{ width:78px; }
+.jny .gh-tool .gh-leaf .gh-seal{ left:2px; bottom:2px; width:22px; height:22px; font-size:13px; }
+.jny .gh-ttxt{ display:flex; flex-direction:column; gap:2px; min-width:0; padding:0 !important; }
+.jny .gh-tool .gh-ttxt > *{ padding:0; }
+.jny .gh .gh-tool b{ font-size:21px; }
+.jny .gh-tool small{ font-size:13.5px; }
+.jny .gh-tv em{ font-style:normal; color:var(--bronzeDark); letter-spacing:1.4px; }
+.jny .gh-tool .readcirc{ padding:0; }
+.jny .gh-scene .gh-go{ justify-content:flex-start; align-items:center; gap:10px; padding:0 6px; color:var(--ink); }
+.jny .gh-scene .gh-go .readcirc{ padding:0; flex:none; }
+.jny .gh-scene .gh-go .readcirc svg{ width:14px; height:14px; }
+@media (max-height: 700px){ .jny .gh .gh-tool{ grid-template-columns:62px 1fr auto; } .jny .gh-tool .gh-leaf{ width:62px; } }

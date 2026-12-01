@@ -922,10 +922,10 @@
         "compat_same (T-PAIR, warm grey)": "two matching mountain peaks of the same height standing side by side above a still lake, their two reflections meeting in the water, a thin band of mist between them",
         "still to paint after approval": "step_year, step_month, step_hour, step_place, step_morning; compat_metal_wood, compat_wood_earth, compat_earth_water, compat_water_fire"
       },
-      "beta1_tool_leaves (T-LEAF, ochre; one test painted 2026-12-01, the other two after approval)": {
+      "beta1_tool_leaves (T-LEAF, ochre; all three painted 2026-12-01 on the owner's direction: a tea table, a thick book, an ancient mirror)": {
         "tool_consultant": "a small dark clay teapot and two teacups set facing each other on a low wooden table, a thin thread of steam rising from each cup, one pine branch reaching in from the upper corner",
-        "tool_selfreport (proposed)": "a round bronze mirror on a small wooden stand, a single plum branch in blossom reflected in its face",
-        "tool_codex (proposed)": "a thread-bound book lying open beside an ink brush on its rest and a dark inkstone"
+        "tool_codex": "one very thick old thread-bound Chinese book lying closed on a low wooden desk, its many pages showing along the edge, a dark inkstone and an ink brush on a brush rest beside it, one bamboo spray reaching in from the upper corner",
+        "tool_selfreport": "an ancient round bronze mirror standing upright on a small carved wooden stand on a low table, its polished face reflecting a single plum branch in blossom, the real plum branch reaching in from the upper corner"
       }
     }
   },

@@ -24,8 +24,8 @@ import { SectionArt, STAR_FAMILY, dmArt, sectionArt } from './inkArt.jsx';
 
 const TOOLS = [
   { key: 'consultant', seal: '問', art: sectionArt('tool', 'consultant'), route: 'app-consultant', tier: 'advisor', label: 'Advisor', verb: 'Ask', title: 'AI Consultant', sub: 'Ask anything, anytime' },
-  { key: 'selfreport', seal: '省', art: sectionArt('guide', 'selfreport'), route: 'app-selfreport', tier: 'seeker', label: 'Seeker', verb: 'Tune', title: 'Self-Report', sub: 'Calibrate your reading' },
-  { key: 'codex', seal: '典', art: sectionArt('guide', 'codex'), route: 'app-codex', tier: 'free', label: 'Free', verb: 'Learn', title: 'BaZi Codex', sub: 'The concepts, in plain words' },
+  { key: 'selfreport', seal: '省', art: sectionArt('tool', 'selfreport'), route: 'app-selfreport', tier: 'seeker', label: 'Seeker', verb: 'Tune', title: 'Self-Report', sub: 'Calibrate your reading' },
+  { key: 'codex', seal: '典', art: sectionArt('tool', 'codex'), route: 'app-codex', tier: 'free', label: 'Free', verb: 'Learn', title: 'BaZi Codex', sub: 'The concepts, in plain words' },
 ];
 const RANK = { free: 0, seeker: 1, advisor: 2 };
 const VARIANTS = ['scroll', 'hub', 'path'];
@@ -54,11 +54,14 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
       <span className="gh-lab">Three ways to go further</span>
       <div className="gh-tools">
         {TOOLS.map((t) => (
-          <button type="button" key={t.key} className="gh-tool" onClick={() => (locked(t.tier) ? onUpgrade(t.title) : onOpenRoute(t.route))}>
+          <button type="button" key={t.key} className="cardstock gh-tool" onClick={() => (locked(t.tier) ? onUpgrade(t.title) : onOpenRoute(t.route))}>
             <span className="gh-leaf"><SectionArt src={t.art} shape="scene" /><span className="gh-seal" aria-hidden="true">{t.seal}</span></span>
-            <span className="gh-tv">{t.verb}{locked(t.tier) ? <Use id="ico-lock" /> : null}</span>
-            <b>{t.title}</b>
-            <small>{t.sub}</small>
+            <span className="gh-ttxt">
+              <span className="gh-tv">{t.verb}{locked(t.tier) ? <><Use id="ico-lock" /><em>{t.label}</em></> : null}</span>
+              <b>{t.title}</b>
+              <small>{t.sub}</small>
+            </span>
+            <span className="readcirc sm" aria-hidden="true"><Use id="ico-arrow-r" /></span>
           </button>
         ))}
       </div>
@@ -105,7 +108,7 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
                   </span>
                 </span>
                 <span className="gh-l">{l.line}</span>
-                <span className="gh-go">Read {l.name} <Use id="ico-arrow-r" /></span>
+                <span className="gh-go">Read {l.name}<span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
               </button>
             ))}
             <span className="gh-rod end" aria-hidden="true" />
