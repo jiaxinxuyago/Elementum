@@ -44,7 +44,7 @@ const born = (y, m, d, h, g = 'female') => calculateBaziChart({ year: y, month: 
 const yearPage = (c, bd) => resolveAlmanac(c, { kind: 'year', date: '2026-12-01', birthDate: bd });
 // ALM-9 E3: an exact pillar repeat (伏吟) is once in 60 years for a year and once in 5 years for a month; other leads keep the branch cycle
 { const y = yearPage(born(1966, 6, 15, 10), '1966-06-15'); eq('ALM-9 伏吟 year', `${y.lead.key} ${y.lead.type} ${y.rarity}`, 'punish.year 伏吟 once in 60 years');
-  const m = resolveAlmanac(born(2021, 12, 20, 10, 'male'), { kind: 'month', date: '2026-12-10', birthDate: '2021-12-20' }); eq('ALM-9 伏吟 month', `${m.lead.key} ${m.lead.type} ${m.rarity}`, 'punish.month 伏吟 once in 5 years');
+  const m = resolveAlmanac(born(2001, 12, 20, 10, 'male'), { kind: 'month', date: '2026-12-10', birthDate: '2001-12-20' }); eq('ALM-9 伏吟 month', `${m.lead.key} ${m.lead.type} ${m.rarity}`, 'punish.month 伏吟 once in 5 years');
   eq('ALM-9 plain year', yearPage(ch, '1995-04-29').rarity, 'once in 12 years'); }
 // ALM-9 E4: a reader of 14 is shown the Month Gate at 16. E5: a year-only row sorts by the birthday, after a dated row earlier in its year
 eq('ALM-9 rows at 14', yearPage(born(2012, 4, 12, 9), '2012-04-12').ahead.map((a) => `${a.when} ${a.text}`).join(' | '), '2027-02-04 A Fire year begins | 2028 Your Month Gate opens, at 16 | 2035 A new decade, at 23');
@@ -58,6 +58,15 @@ eq('ALM-9 rows sort', yearPage(born(1979, 6, 14, 10), '1979-06-14').ahead.map((a
   eq('ALM-3 tested rows', favs(vine, '1962-04-17', 'hub', '2026-12-02'), 'Career:tested:clash.month Love:tested:harm.day Family:tested:punish.hour Social:open:zhengguan day.Social.helping'); // the landing's pair, not the god's helping one
   eq('ALM-3 heavy energy', favs(born(1988, 2, 10, 12), '1988-02-10', 'hub', '2026-12-15'), 'Career:mixed:bind.month Mind:tested:pianyin day.Mind.heavy Growth:tested:pianyin day.Growth.heavy'); // a heavy pair stays on a row the energy alone tests
 }
+
+// P-3 A: a reader under sixteen. The Month Gate's landings are held back (no lead, no mark on the map, no weight on a
+// domain) and the Career and Wealth pairs are not shown. 2015-08-20 (aged 11): 6 Dec 2026 strikes the Month and Hour Gates.
+{ const kid = born(2015, 8, 20, 15, 'male'); const d = resolveAlmanac(kid, { kind: 'hub', date: '2026-12-06', birthDate: '2015-08-20' });
+  eq('P-3 day lead', `${d.age} ${d.lead.key} ${d.bonds.map((b) => `${b.kind}@${b.gate}`).join(' ')}`, '11 clash.hour clash@hour punish@hour');
+  eq('P-3 Career and Wealth rows', d.domains.filter((x) => x.domain === 'Career' || x.domain === 'Wealth').map((x) => `${x.domain}:${x.lvl >= 2 ? (x.fav ? 'pair' : x.held || '-') : 'unlit'}`).join(' '), 'Career:age Wealth:unlit');
+  const cx = A.almanacContext(kid, { birthDate: '2015-08-20' });
+  eq('P-3 no Month Gate lead in 60 days', String(A.leadsFor(cx, '2026-12-01', 60).some((r) => r.lead.gate === 'month' || r.bonds.some((b) => b.gate === 'month'))), 'false');
+  eq('P-3 adult control', String(A.leadsFor(ctx, '2026-12-01', 60).some((r) => r.lead.gate === 'month')), 'true'); }
 
 console.log(fails ? `${fails} mismatch(es)` : 'almanac golden: all match');
 process.exit(fails ? 1 : 0);

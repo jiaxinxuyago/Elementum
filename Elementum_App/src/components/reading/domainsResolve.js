@@ -34,6 +34,9 @@ export const DEPTH_RULES_V2 = BLUEPRINT_RULES_LIVE || IS_DEV_TOOLS;
 export const DEC_MIN = 10; export const DEC_MAX = 75;
 // AU-5 A (owner 2026-11-29): a decade lived mostly before 16 (its midpoint before 16) is not shown on Career, Wealth
 // and Love, whose decade lines read adult work, money and partners.
+// A reader under sixteen (owner P-3 A, 2026-12-01), shared by Life Chapters, Stars and Your Almanac: the domains whose lines
+// assume adult work, money and a partner, and the two romance guests (红鸾 the Red Matchmaker, 桃花 the Blossom Charmer).
+export const MINOR_AGE = 16; export const ADULT_DOMAINS = new Set(['Career', 'Wealth', 'Love']); export const ROMANCE_GUESTS = new Set(['hongluan', 'taohua']);
 export const childhoodDecade = (l, d) => ['Career', 'Wealth', 'Love'].includes(d) && (l.startAge + (l.endAge ?? l.startAge + 9)) / 2 < 16;
 export const GATE_ORDER = ['year', 'month', 'day', 'hour'];
 export const GATE_START = { year: 0, month: 16, day: 35, hour: 48 };

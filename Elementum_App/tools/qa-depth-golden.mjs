@@ -132,5 +132,22 @@ const reader = (birth, hu = false) => {
   eq('ST-6 1977-05-09', 'decade cards', T.arriving.map((x) => `${x.id}:${x.decade.startYear}-${x.decade.endYear}`).join(' '), 'kongwang:2026-2045 yuede:2026-2035 hongluan:2026-2035 huagai:2026-2035 tianyi:2036-2045 tiande:2036-2045 yima:2036-2045');
   eq('ST-6 1977-05-09', 'Empty Seat card', `${T.arriving[0].where} · ${T.arriving[0].reading.key}`, 'With your Horizon and Steward decades, 2026 to 2045 · STAR kongwang · arriving.decade.now');
 }
+{ // P-3 A: a reader under sixteen. Life Chapters: no Career, Wealth or Love line or chip, no year landing in a year lived under
+  // sixteen. Stars: neither romance guest (红鸾, 桃花) with a decade or under a year lived under sixteen.
+  const adult = /Career|Wealth|Love/;
+  for (const [birth, yearsWant, guestsWant] of [
+    [{ year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }, '2026:14:- 2027:15:- 2028:16:punish.hour 2029:17:clash.day 2030:18:clash.month 2031:19:clash.hour', '2029 · the Blossom Charmer'], // 桃花 comes at 17, so it stays
+    [{ year: 2015, month: 8, day: 20, hour: 15, gender: 'male' }, null, '2026 · the Ram Warrior | 2027 · the Temple Poet | 2030 · the Empty Seat'], // 桃花 at 14 (2029) is held back
+  ]) {
+    const { chart, opts } = reader(birth); const L = resolveEnergyChapters(chart, resolvePositions(chart, false), opts); const S = resolveStars(chart, opts); const k = `P-3 ${birth.year}-${birth.month}-${birth.day}`;
+    eq(k, 'adult chips, lines or favours', String(L.chapters.some((c) => c.board?.some((b) => adult.test(b.domain)) || c.lines?.some((x) => adult.test(x.domain)) || c.decades.some((d) => d.favours?.some((f) => adult.test(f.domain))))), 'false');
+    eq(k, 'landings and romance guests under 16', String(L.years.some((y) => L.age + y.year - L.years[0].year < 16 && (y.land || y.stars.some((x) => /hongluan|taohua/.test(x.id))))), 'false');
+    if (yearsWant) eq(k, 'year landings', L.years.map((y) => `${y.year}:${L.age + y.year - L.years[0].year}:${y.land ? `${y.land.kind}.${y.land.gate}` : '-'}`).join(' '), yearsWant);
+    eq(k, 'year guests', S.yearStars.map((x) => x.label).join(' | '), guestsWant);
+    eq(k, 'romance decade guests under 16', String(S.arriving.some((a) => /hongluan|taohua/.test(a.id) && a.decade.startAge < 16)), 'false');
+  }
+  const g = reader({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }); const LG = resolveEnergyChapters(g.chart, resolvePositions(g.chart, false), g.opts);
+  eq('P-3 golden, aged 31', 'board keeps eight domains', String(LG.chapters.every((c) => c.closed || c.board.length === 8)), 'true');
+}
 if (fails) { console.log(`\n${fails} mismatch(es).`); process.exit(1); }
 console.log('PASS: the in-depth layer matches the round-8 golden values, the S1 structure cases and the R1 state rules.');

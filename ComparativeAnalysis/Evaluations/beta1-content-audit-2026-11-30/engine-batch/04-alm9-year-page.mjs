@@ -12,7 +12,7 @@ const page = (label, birth, kind, date = '2026-12-01') => {
   if (m.ahead) { console.log(`  age ${m.age} · the rows ahead:`); for (const a of m.ahead) console.log(`    ${a.when} · ${a.text}`); }
 };
 page('E3 · the year repeats her year pillar', { year: 1966, month: 6, day: 15, hour: 10 }, 'year');
-page('E3 · the month repeats his month pillar', { year: 2021, month: 12, day: 20, hour: 10, gender: 'male' }, 'month', '2026-12-10');
+page('E3 · the month repeats his month pillar', { year: 2001, month: 12, day: 20, hour: 10, gender: 'male' }, 'month', '2026-12-10');
 page('E3 · control, a plain clash year', { year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }, 'year');
 page('E4 · a reader of 14', { year: 2012, month: 4, day: 12, hour: 9 }, 'year');
 page('E5 · a decade that turns in 2027', { year: 1979, month: 6, day: 14, hour: 10 }, 'year');

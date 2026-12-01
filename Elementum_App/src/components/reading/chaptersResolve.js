@@ -20,7 +20,7 @@ import { ALMANAC_UNITS } from '../../content/almanac.js';
 import { STEM_ELEM, HIDDEN_STEMS, getTenGod } from '../../engine/index.js';
 import { flowYears, arrivingStars } from '../../engine/depth/index.js';
 import { almanacContext, energyMix, liftOf, groundRelation, energyState, periodOf, DOMAINS, RULING, GATE_DOMAIN } from '../../engine/almanac/index.js';
-import { readerAge, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX } from './domainsResolve.js';
+import { readerAge, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, MINOR_AGE, ADULT_DOMAINS, ROMANCE_GUESTS } from './domainsResolve.js';
 
 
 const CHAPTER = { year: 'Early Chapter', month: 'Rising Chapter', day: 'Home Chapter', hour: 'Late Chapter' };
@@ -88,6 +88,9 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
   // line names it, so a reader of 76 or over still gets it, with any lived decade between 75 and it
   const decMax = Math.max(DEC_MAX, cur?.startAge ?? 0);
   const decTense = (l) => (l.endAge < age ? 'lived' : l.startAge <= age ? 'now' : 'coming');
+  // a reader under sixteen (owner P-3 A, 2026-12-01): no Career, Wealth or Love domain line or chip, no year landing in a
+  // year lived under sixteen, and neither romance guest under such a year. Code only; the child lines are a later batch.
+  const minor = age < MINOR_AGE; const held = (d) => minor && ADULT_DOMAINS.has(d);
   const used = new Set(); const variants = {};
   // the Energy Map's seek: the energies the chart grows, scarcest first; the decade that brings the first
   const seekEls = Object.entries(ctx.sign).filter(([, s]) => s > 0).sort((a, b) => (ctx.presence[a[0]] ?? 0) - (ctx.presence[b[0]] ?? 0)).map(([e]) => e);
@@ -105,9 +108,9 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     let lines = [];
     if (e && t !== 'lived') {
       const gd = GATE_DOMAIN[g]; const fk = (d) => `ENERGY ${e.fn.toLowerCase()} · chapter_domain.${d}.${e.dir}`;
-      let pick = [gd, ...ranked(e.weights).filter((d) => d !== gd)].filter((d) => !used.has(fk(d))).slice(0, 3);
+      let pick = [gd, ...ranked(e.weights).filter((d) => d !== gd)].filter((d) => !held(d) && !used.has(fk(d))).slice(0, 3);
       // a chapter keeps at least two lines: when the repeats are dropped, the next domains not yet read fill in (re-audit G1-016)
-      if (pick.length < 2) pick = [...pick, ...DOMAINS.filter((d) => !pick.includes(d) && !used.has(fk(d)))].slice(0, 2);
+      if (pick.length < 2) pick = [...pick, ...DOMAINS.filter((d) => !held(d) && !pick.includes(d) && !used.has(fk(d)))].slice(0, 2);
       pick.forEach((d) => used.add(fk(d)));
       lines = pick.map((d) => ({ domain: d, ...unit(fk(d), dDomain(d, e), fill) }));
     }
@@ -130,7 +133,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
         d.ground = l.ground ? unit(groundKeys(l.ground.rel, l.dir, false), dGround('now'), { el: l.el, g: l.ground.el }) : null;
         // the favours skip the domains the chapter has already read (audit M6 A)
         const shown = new Set(lines.map((x) => x.domain));
-        d.favours = ranked(l.weights).filter((dm) => !shown.has(dm)).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`, `What ${l.fn} brings|the rest`) }));
+        d.favours = ranked(l.weights).filter((dm) => !held(dm) && !shown.has(dm)).slice(0, 3).map((dm) => ({ domain: dm, ...pair(`ENERGY ${l.fn.toLowerCase()} · favours.decade.${dm}.${l.dir}`, `What ${l.fn} brings|the rest`) }));
       }
       return d;
     });
@@ -138,7 +141,7 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     const out = { ...base, energy: e, decades: decs,
       energyU: unit(`ENERGY ${e.fn.toLowerCase()} · chapter.${g}.${e.dir}.${t}`, dChapter(CHAPTER[g], e, t), fill),
       groundU: e.ground ? unit(groundKeys(e.ground.rel, e.dir, t === 'lived'), dGround(t), fill) : null,
-      board: DOMAINS.map((d) => ({ domain: d, w: e.weights[d] })),
+      board: DOMAINS.filter((d) => !held(d)).map((d) => ({ domain: d, w: e.weights[d] })),
       lines, manual: null };
     if (t === 'now') {
       const first = seekEls[0];
@@ -159,15 +162,16 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     const e = readEnergy(ctx, y.stem, y.branch, null);
     // years come in pairs of one element: the second of a pair reads the .b line
     const yk = `ENERGY ${e.fn.toLowerCase()} · year.${stateOf(e)}`; const ykey = yk === prevKey ? `${yk}.b` : yk; prevKey = yk;
-    const b = y.bonds.map((x) => ({ ...x, g: x.gates.find((gg) => GATE_ORDER.includes(gg)) })).filter((x) => x.g)
+    const b0 = y.bonds.map((x) => ({ ...x, g: x.gates.find((gg) => GATE_ORDER.includes(gg)) })).filter((x) => x.g)
       .sort((a, c) => (BOND_PRI[c.type] - BOND_PRI[a.type]) || (GATE_RANK[c.g] - GATE_RANK[a.g]))[0] || null;
+    const under = age + (y.year - yearNow) < MINOR_AGE; const b = under ? null : b0; // P-3 A: no landing in a year lived under sixteen
     const kind = b ? BOND_KIND[b.type] : null;
     return {
       year: y.year, el: e.el, fn: e.fn, dir: e.dir, state: stateOf(e), lift: e.lift, status: y.year === yearNow ? 'now' : 'coming',
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
       ...unit(ykey, `{el} brings ${e.fn} for a whole year, and you feel it ${e.dir === 'grow' ? 'lift you' : 'weigh on you'}.`, { el: e.el }),
       land: b ? { kind, gate: b.g, label: `${LAND_VERB[kind]} your ${GATE_NAME[b.g]}`, ...unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`) } : null,
-      stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en).map((s) => ({ id: s.id, en: s.en })),
+      stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en && !(under && ROMANCE_GUESTS.has(s.id))).map((s) => ({ id: s.id, en: s.en })),
     };
   });
   const lived = cur ? Array.from({ length: Math.max(0, yearNow - cur.startYear) }, (_, i) => { const yr = cur.startYear + i; const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥'; const st = HS[(((yr - 4) % 10) + 10) % 10]; return { year: yr, el: STEM_ELEM[st], step: liftOf(ctx, energyMix(st, EB[(((yr - 4) % 12) + 12) % 12])).step }; }) : [];

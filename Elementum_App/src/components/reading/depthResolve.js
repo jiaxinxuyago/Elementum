@@ -21,7 +21,7 @@ const UNITS = { ...DEPTH_UNITS, ...STAR_UNITS };
 import { TG_PERSONA } from '../../content/index.js';
 import { TG_PATTERNS } from '../../content/tgPatterns.js';
 import { GATES } from '../../content/positions.js';
-import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, childhoodDecade } from './domainsResolve.js';
+import { readerAge, decadePole, RULING, GATE_ORDER, GATE_START, GATE_SPAN, DEC_MIN, DEC_MAX, DEPTH_RULES_V2, childhoodDecade, MINOR_AGE, ROMANCE_GUESTS } from './domainsResolve.js';
 import { pairingContext, pairingHolds, STATE_PAIRING, ruleStrength } from '../../engine/depth/pairings.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf, STRUCTURE_NAME } from '../../engine/depth/index.js';
 import { relationOf } from '../../engine/index.js';
@@ -137,7 +137,9 @@ export function resolveStars(chart, opts = {}) {
   const arriving = [];
   for (const l of [cur, next].filter(Boolean)) {
     const t = l === cur ? 'now' : 'coming';
-    for (const s of arrivingStars(chart, l, { hourUnknown: c.hourUnknown }).filter((x) => !x.natal)) {
+    // P-3 A (owner 2026-12-01): neither romance guest comes with a decade the reader is in, or enters, under sixteen
+    const young = age < MINOR_AGE && l.startAge < MINOR_AGE;
+    for (const s of arrivingStars(chart, l, { hourUnknown: c.hourUnknown }).filter((x) => !x.natal && !(young && ROMANCE_GUESTS.has(x.id)))) {
       const m = starMeta(s.id, s);
       arriving.push({ id: s.id, ...m, decade: { ...l, persona: persona(l.god) }, where: `With your ${persona(l.god)} decade, ${l.startYear} to ${l.endYear}`, line: unit(`STAR ${s.id} · line.arriving`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits with this decade.`),
         reading: unit(`STAR ${s.id} · arriving.decade.${t}`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits with this decade. ${STAR_GLOSS[s.id]}`) });
@@ -157,7 +159,8 @@ export function resolveStars(chart, opts = {}) {
   if (nowYear != null) for (let y = nowYear; y <= nowYear + 4; y++) {
     const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥';
     const p = { stem: HS[(((y - 4) % 10) + 10) % 10], branch: EB[(((y - 4) % 12) + 12) % 12] };
-    for (const s of arrivingStars(chart, p, { hourUnknown: c.hourUnknown }).filter((x) => !x.natal)) {
+    const young = age + (y - nowYear) < MINOR_AGE; // P-3 A: nor under a year the reader lives under sixteen
+    for (const s of arrivingStars(chart, p, { hourUnknown: c.hourUnknown }).filter((x) => !x.natal && !(young && ROMANCE_GUESTS.has(x.id)))) {
       const m = starMeta(s.id, s);
       yearRows.push({ id: s.id, year: y, ...m, reading: unit(`STAR ${s.id} · arriving.year`, `${bare(m.en).replace(/^./, (x) => x.toUpperCase())} visits ${y === nowYear ? 'this year' : 'that year'}. ${STAR_GLOSS[s.id]}`) });
     }

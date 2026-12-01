@@ -19,7 +19,7 @@ import { buildEnergyChart, HIDDEN_STEMS, STEM_ELEM } from '../../../engine/index
 import { seasonOf } from '../../../engine/depth/index.js';
 import {
   almanacContext, periodOf, readPeriod, leadsFor, pushSchedule, isoDay,
-  DOMAINS, GATE_LIFE, GOD_ID, KIND,
+  DOMAINS, GATE_LIFE, GOD_ID, KIND, MINOR_AGE,
 } from '../../../engine/almanac/index.js';
 
 const unit = (key, draft) => (ALMANAC_UNITS[key] ? { key, text: ALMANAC_UNITS[key], draft: false } : { key, text: draft, draft: true });
@@ -105,6 +105,8 @@ function domainBoard(r, hor, yearGod) {
       if (x.why.includes('energy')) row.line = depthUnit(`GOD ${GOD_ID[yearGod]} · year_domain.${d}`, `The year touches your ${lc(d)}.`);
       return row;
     }
+    // a reader under sixteen is not shown the Career and Wealth pairs (owner P-3 A, 2026-12-01)
+    if (r.age != null && r.age < MINOR_AGE && (d === 'Career' || d === 'Wealth')) { row.held = 'age'; return row; }
     // the pair follows the state of its row (owner ALM-3 A, 2026-12-01). The god's pair shows only where the row still
     // reads as the energy alone would mark it: open on a helping energy, tested on a heavy one. A row a landing has
     // turned (tested or mixed under a helping energy, mixed or open under a heavy one) shows that landing's pair, and

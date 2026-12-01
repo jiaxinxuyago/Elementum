@@ -123,6 +123,7 @@ const ageOn = (ctx, day) => {
   const by = Number(ctx.birthDate.slice(0, 4)); const md = ctx.birthDate.slice(5);
   return Number(day.slice(0, 4)) - by - (day.slice(5) < md ? 1 : 0);
 };
+export const MINOR_AGE = 16;
 export const liveGateAt = (age) => (age == null ? 'month' : age < 16 ? 'year' : age < 35 ? 'month' : age < 48 ? 'day' : 'hour');
 
 // ── what a period carries ─────────────────────────────────────────
@@ -195,6 +196,9 @@ export function readPeriod(ctx, period, opts = {}) {
       bonds.push({ kind: 'punish', type: '伏吟', gate: g, branches: [branch, branch] });
     }
   }
+  // a reader under sixteen has not reached the Month Gate, and its landings speak of work (owner P-3 A, 2026-12-01):
+  // they are held back, so they never lead, mark the map or weigh on a domain
+  if (age != null && age < MINOR_AGE) for (let i = bonds.length - 1; i >= 0; i--) if (bonds[i].gate === 'month') bonds.splice(i, 1);
   // the echo: a day hits, hard, the gate the month already hits hard
   let monthHard = new Set();
   if (kind === 'day') { const mp = periodOf('month', day); monthHard = new Set(branchBonds(ctx.chart, { hourUnknown: ctx.hourUnknown, extra: { label: 'now', branch: mp.branch } }).filter((b) => KIND[BOND_KIND[b.type]][2] < 0).flatMap((b) => b.gates)); }
