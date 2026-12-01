@@ -67,18 +67,50 @@ const VERB = { friction: 'Release', catalyst: 'Grow', balanced: 'Keep' };
 const pt = (deg, rad) => [WCX + rad * Math.sin((deg * Math.PI) / 180), WCY - rad * Math.cos((deg * Math.PI) / 180)];
 const arcPath = (a0, a1, rad) => { const [x0, y0] = pt(a0, rad); const [x1, y1] = pt(a1, rad); return `M${x0.toFixed(1)} ${y0.toFixed(1)} A${rad} ${rad} 0 ${a1 - a0 > 180 ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`; };
 
-// the two zones: a band of ink behind each stretch of the ring and a brushed rim outside it
-function Zones({ arcs, on }) {
+// VARIANTS UNDER REVIEW (owner 2026-12-01: the vector rim "makes it less fit with the Chinese ink stroke
+// aesthetics"). The dev site reads localStorage elm.dev.wmzone: rim (as shipped) | wash | brush | bloom | break.
+const zoneVariant = () => { try { return localStorage.getItem('elm.dev.wmzone') || 'rim'; } catch { return 'rim'; } };
+const COL = { release: '#a85c48', grow: '#4a7a52' };
+// a brushed sweep: a filled shape along the arc, heavy where the brush lands and thinning to a point
+const brushPath = (a0, a1, rad, w0, w1) => {
+  const n = 28; const out = []; const inn = [];
+  for (let k = 0; k <= n; k++) { const t = k / n; const a = a0 + (a1 - a0) * t; const w = w1 + (w0 - w1) * Math.pow(1 - t, 0.75) * (0.35 + 0.65 * Math.sin(Math.min(1, t * 9) * Math.PI / 2)); out.push(pt(a, rad + w)); inn.unshift(pt(a, rad - w * 0.8)); }
+  return `M${[...out, ...inn].map(([x, y]) => `${x.toFixed(1)} ${y.toFixed(1)}`).join(' L')} Z`;
+};
+function Zones({ arcs, on, dots }) {
   if (!arcs) return null;
+  const v = zoneVariant();
+  const keys = ['release', 'grow'].filter((k) => arcs[k]);
   return (
-    <svg className={`wm-zones${on ? ' on' : ''}`} viewBox="0 0 320 320" aria-hidden="true">
-      <defs><filter id="wm-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9" /></filter></defs>
-      {[['release', '#a85c48'], ['grow', '#4a7a52']].map(([k, col]) => (arcs[k] ? (
+    <svg className={`wm-zones zv-${v}${on ? ' on' : ''}`} viewBox="0 0 320 320" aria-hidden="true">
+      <defs>
+        <filter id="wm-soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="9" /></filter>
+        <filter id="wm-bleed" x="-30%" y="-30%" width="160%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="3" seed="11" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="34" result="d" /><feGaussianBlur in="d" stdDeviation="5.5" /></filter>
+        <filter id="wm-dry" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.05 0.9" numOctaves="2" seed="5" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="7" result="d" /><feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="1" seed="2" result="g" /><feComposite in="d" in2="g" operator="arithmetic" k1="1.5" k2="0.25" k3="0" k4="0" /></filter>
+        {keys.map((k) => <radialGradient key={k} id={`wm-bl-${k}`}><stop offset="0" stopColor={COL[k]} stopOpacity="0.5" /><stop offset="0.55" stopColor={COL[k]} stopOpacity="0.22" /><stop offset="1" stopColor={COL[k]} stopOpacity="0" /></radialGradient>)}
+      </defs>
+      {v === 'rim' ? keys.map((k) => (
         <g key={k}>
-          <path d={arcPath(arcs[k][0] + 5, arcs[k][1] - 5, WR)} fill="none" stroke={col} strokeWidth="78" strokeOpacity="0.2" filter="url(#wm-soft)" />
-          <path d={arcPath(arcs[k][0] + 9, arcs[k][1] - 9, WR + 43)} fill="none" stroke={col} strokeWidth="2.4" strokeOpacity="0.62" strokeLinecap="round" />
+          <path d={arcPath(arcs[k][0] + 5, arcs[k][1] - 5, WR)} fill="none" stroke={COL[k]} strokeWidth="78" strokeOpacity="0.2" filter="url(#wm-soft)" />
+          <path d={arcPath(arcs[k][0] + 9, arcs[k][1] - 9, WR + 43)} fill="none" stroke={COL[k]} strokeWidth="2.4" strokeOpacity="0.62" strokeLinecap="round" />
         </g>
-      ) : null))}
+      )) : null}
+      {/* A · wash only: one pool of diluted ink per group, with a bled, uneven edge */}
+      {v === 'wash' ? keys.map((k) => <path key={k} d={arcPath(arcs[k][0] + 8, arcs[k][1] - 8, WR + 4)} fill="none" stroke={COL[k]} strokeWidth="84" strokeOpacity="0.3" strokeLinecap="round" filter="url(#wm-bleed)" />) : null}
+      {/* B · brush sweep: a faint wash and one dry-brush stroke along each group, heavy where it lands, thinning out */}
+      {v === 'brush' ? keys.map((k) => (
+        <g key={k}>
+          <path d={arcPath(arcs[k][0] + 6, arcs[k][1] - 6, WR)} fill="none" stroke={COL[k]} strokeWidth="76" strokeOpacity="0.13" filter="url(#wm-soft)" />
+          <path d={brushPath(arcs[k][0] + 7, arcs[k][1] - 7, WR + 44, 6.5, 0.6)} fill={COL[k]} fillOpacity="0.62" filter="url(#wm-dry)" />
+        </g>
+      )) : null}
+      {/* C · bloom: no arcs; pigment bleeds out from under each dot in its group's colour */}
+      {v === 'bloom' ? dots.map((d) => { const [x, y] = pt(d.ang, WR); const k = d.pole === 'friction' ? 'release' : 'grow'; return <circle key={d.el} cx={x} cy={y} r="50" fill={`url(#wm-bl-${k})`} filter="url(#wm-bleed)" />; }) : null}
+      {/* D · the break: a quiet wash, and one short dry stroke of ink across the ring where the two groups part */}
+      {v === 'break' ? (<>
+        {keys.map((k) => <path key={k} d={arcPath(arcs[k][0] + 8, arcs[k][1] - 8, WR)} fill="none" stroke={COL[k]} strokeWidth="78" strokeOpacity="0.2" filter="url(#wm-soft)" />)}
+        {keys.length === 2 ? [arcs.release[0], arcs.release[1]].map((a) => { const [x0, y0] = pt(a, WR - 34); const [x1, y1] = pt(a + 2, WR + 40); return <path key={a} d={`M${x0.toFixed(1)} ${y0.toFixed(1)} Q${pt(a + 5, WR)[0].toFixed(1)} ${pt(a + 5, WR)[1].toFixed(1)} ${x1.toFixed(1)} ${y1.toFixed(1)}`} fill="none" stroke="#3b342c" strokeWidth="3.4" strokeOpacity="0.5" strokeLinecap="round" filter="url(#wm-dry)" />; }) : null}
+      </>) : null}
     </svg>
   );
 }
@@ -133,7 +165,7 @@ export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerC
       style={hidden ? { opacity: 0, pointerEvents: 'none' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
       <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={onSeal} />
       {/* the two zones of the relations view (owner WM3, 2026-12-01): a wash of ink behind each side of the ring */}
-      <Zones arcs={wheelArcs(m, g)} on={sides && !focus} />
+      <Zones arcs={wheelArcs(m, g)} on={sides && !focus} dots={m.els.map((r) => ({ el: r.el, ang: layout[r.el].ang, pole: g.rows[r.el].pole }))} />
       {m.els.map((r) => (
         <Dot key={r.el} r={r} target={layout[r.el]} order={order[r.el]} row={g.rows[r.el]} still={still}
           focus={focus === r.el} dim={!!focus && focus !== r.el} onTap={onDot} fnNoun={fnNoun} Use={Use} Disc={Disc} />
