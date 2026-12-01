@@ -118,7 +118,8 @@
 .jny .gh-lab{ font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--inkLight); padding:6px 4px 0; }
 .jny .gh button{ appearance:none; font:inherit; cursor:pointer; text-align:left; color:var(--ink); background:none; border:0; padding:0; min-width:0; }
 /* the framed view: a double rule round the painting, like a window cut in a garden wall */
-.jny .gh-frame{ position:relative; display:block; border-radius:12px; padding:4px; border:1px solid var(--bronzeDark); background:rgba(255,253,246,.55); box-shadow:inset 0 0 0 3px rgba(248,241,225,.9), inset 0 0 0 4px rgba(107,83,57,.28); overflow:hidden; }
+/* owner 2026-12-01: no contour round a thumbnail. The painting lies on the paper with soft edges. */
+.jny .gh-frame{ position:relative; display:block; border-radius:12px; overflow:hidden; }
 .jny .gh-frame .sec-art{ border-radius:8px; -webkit-mask-image:none; mask-image:none; background-position:center 62% !important; }
 .jny .gh-q{ display:flex; align-items:center; gap:6px; font-family:Cinzel,Georgia,serif; font-size:9px; letter-spacing:2.6px; text-transform:uppercase; color:var(--seal,#a04030); }
 .jny .gh-q em{ font-style:normal; margin-left:auto; padding:1px 7px; border-radius:999px; border:1px solid var(--paperHair); color:var(--bronzeDark); letter-spacing:1.2px; font-size:8px; }
@@ -171,3 +172,39 @@
 .jny .gh-tool small{ font-family:'EB Garamond',Georgia,serif; font-size:12px; line-height:1.25; color:var(--inkSoft); }
 @media (max-height: 700px){ .jny .gh-lens .sec-art.tile{ height:84px; } .jny .gh-head h1{ font-size:25px; } .jny .gh-step .gh-frame{ min-height:124px; } .jny .gh-n{ font-size:20px; } }
 .jny .gh-step .gh-guests i{ max-width:100%; overflow:hidden; text-overflow:ellipsis; font-size:6.8px; letter-spacing:.8px; }
+/* BETA 1 · the Guidance handscroll (owner 2026-12-01): a long scroll unrolled sideways between two rollers.
+   Silk mounting above and below, the paper between, each scene a painting that fades into the paper, a vermilion seal for its mark. */
+.jny .gh-head h1{ font-size:34px; }
+.jny .gh-reel{ margin:2px -18px 0; padding:10px 0 14px; overflow-x:auto; scrollbar-width:none; }
+.jny .gh-reel::-webkit-scrollbar{ display:none; }
+.jny .gh-paper{ position:relative; display:flex; align-items:stretch; width:max-content; margin:0 18px; padding:14px 0;
+  background:linear-gradient(to bottom, #c9b68f 0, #d9c9a4 9px, #f7f0df 10px, #f9f3e4 50%, #f7f0df calc(100% - 10px), #d9c9a4 calc(100% - 9px), #c9b68f 100%);
+  box-shadow:0 10px 22px rgba(43,39,34,.16), 0 1px 0 rgba(107,83,57,.35), 0 -1px 0 rgba(107,83,57,.35); }
+.jny .gh-rod{ flex:none; width:13px; margin:-22px 0; border-radius:6px; background:linear-gradient(to right, #3a2c20, #7a5e42 45%, #2f241b); box-shadow:2px 0 8px rgba(43,39,34,.28); position:relative; z-index:2; }
+.jny .gh-rod.end{ box-shadow:-2px 0 8px rgba(43,39,34,.28); }
+.jny .gh-open{ flex:none; width:150px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:3px; text-align:center; padding:0 12px; }
+.jny .gh-open img{ width:74px; height:74px; object-fit:contain; margin-bottom:6px; }
+.jny .gh-open small{ font-family:Cinzel,Georgia,serif; font-size:8px; letter-spacing:1.8px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-open b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; font-weight:500; line-height:1.05; }
+.jny .gh-open span{ font-family:'EB Garamond',Georgia,serif; font-size:13.5px; color:var(--inkSoft); }
+.jny .gh-open em{ font-style:normal; display:inline-flex; align-items:center; gap:5px; margin-top:12px; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh-open em svg{ width:12px; height:12px; }
+.jny .gh button.gh-scene{ flex:none; width:236px; display:flex; flex-direction:column; gap:6px; padding:0 10px 4px; scroll-snap-align:center; }
+.jny .gh-view{ position:relative; display:block; }
+.jny .gh-view .sec-art.scene{ width:100%; height:210px; background-size:cover; background-position:center 55%;
+  -webkit-mask-image:linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 16%, #000 70%, transparent 100%); -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right, transparent 0, #000 14%, #000 86%, transparent 100%), linear-gradient(to bottom, transparent 0, #000 16%, #000 70%, transparent 100%); mask-composite:intersect; }
+.jny .gh-cap{ display:flex; align-items:center; gap:9px; padding:0 6px; margin-top:-6px; }
+.jny .gh-seal{ flex:none; width:30px; height:30px; display:flex; align-items:center; justify-content:center; border-radius:4px; background:#a8402e; color:#f6ecd8; font-family:'Noto Serif SC',serif; font-size:17px; line-height:1; transform:rotate(-3deg); box-shadow:inset 0 0 0 1.5px rgba(246,236,216,.55), 0 1px 3px rgba(43,39,34,.25); }
+.jny .gh-capt{ display:flex; flex-direction:column; gap:1px; min-width:0; flex:1; }
+.jny .gh-scene .gh-l{ padding:0 6px; min-height:3.9em; font-size:14px; }
+.jny .gh-scene .gh-go{ padding:0 6px; margin-top:0; }
+.jny .gh-scene .gh-doms{ left:22px; bottom:26px; } .jny .gh-scene .gh-life{ left:26px; right:26px; bottom:28px; } .jny .gh-scene .gh-guests{ left:22px; right:22px; bottom:26px; } .jny .gh-scene .gh-zh{ left:24px; top:12px; }
+.jny .gh-doms i, .jny .gh-guests i, .jny .gh-zh, .jny .gh-life i{ border-color:rgba(107,83,57,.45); }
+.jny .gh-idx{ display:flex; justify-content:center; gap:10px; }
+.jny .gh .gh-idx button{ width:26px; height:26px; border-radius:4px; border:1px solid rgba(168,64,46,.5); color:#a8402e; font-family:'Noto Serif SC',serif; font-size:14px; display:flex; align-items:center; justify-content:center; }
+.jny .gh .gh-idx button.on{ background:#a8402e; color:#f6ecd8; border-color:#a8402e; }
+.jny .gh-dev{ display:flex; justify-content:center; gap:6px; padding-top:6px; }
+.jny .gh .gh-dev button{ font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:1px; text-transform:uppercase; padding:4px 9px; border-radius:999px; border:1px dashed var(--bronzeDark); color:var(--bronzeDark); }
+.jny .gh .gh-dev button.on{ background:var(--ink); color:#f1e9d6; border-style:solid; border-color:var(--ink); }
+@media (max-height: 700px){ .jny .gh-view .sec-art.scene{ height:150px; } .jny .gh-open img{ width:60px; height:60px; } .jny .gh-head h1{ font-size:28px; } }
