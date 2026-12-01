@@ -1,8 +1,6 @@
 # Day Master section · the six sealed auditors, ready to dispatch
 
-The section lead's session has no tool that spawns a subagent, so the auditors below were prepared and not run. Whoever
-can spawn them: one independent subagent per row, each given only its prompt. Do not give them each other's reports, the
-lead's mechanical scan (`mechanical.json`), or any expectation of a score. Then run `python3 scores.py` and consolidate.
+The section lead's session had no tool that spawns a subagent, so the coordinator dispatched the six auditors below with these prompts on 2026-11-30. Their reports are in `audit/`. Consolidation: `python3 collect_rows.py`, `python3 tweaks_build.py`, `python3 consolidate.py`, `python3 scores.py`, `python3 report_build.py`.
 
 All paths are from the repo root. Folder: `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/day-master/` (below, `DM/`).
 

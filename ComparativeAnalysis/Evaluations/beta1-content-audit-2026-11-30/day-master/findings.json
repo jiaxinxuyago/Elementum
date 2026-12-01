@@ -443,7 +443,7 @@
   "key": "TEMPLATED tpl_codex_tests · allies.pass, allies.fail; the god pick behind K2 * · edge.lead and the keywords (resolveElementFaces)",
   "quote": "D013 (no birth hour): \"None of your three other signs backs Wood. It takes two.\" · D022 (no birth hour): \"Water runs through your mind, your growth and your career.\" from the 偏印 cell, which only the unknown hour's 癸 gives",
   "problem": "A reader with no birth hour has two other stems, and the allies line says \"three\" on all six no-hour pages (the word is fixed in the template; the engine already returns the count). Worse, the god pick for each energy reads the hour pillar the reader never gave (confirmed, engine note E1), so the edge and the keywords on a no-hour page can come from a pillar that is wrong 11 times in 12. \"Signs\" is also unexplained: everywhere else the reader's sign is the Day Master.",
-  "fix": "Engine: resolveElementFaces must not read the hour pillar when the hour is unknown (a fix in one call, buildEnergyChart.js line 60, or in getElementPolaritySplit). Words: an {Of} slot in the two allies lines, a word other than \"signs\" for the other stems, and one line on the run page that the chart is read without a birth hour (3 lines).",
+  "fix": "Engine: resolveElementFaces must not read the hour pillar when the hour is unknown (a fix in one call, buildEnergyChart.js line 59, or in getElementPolaritySplit). Words: an {Of} slot in the two allies lines, a word other than \"signs\" for the other stems, and one line on the run page that the chart is read without a birth hour (3 lines).",
   "auditors": [
    "X-010",
    "GA-007",
