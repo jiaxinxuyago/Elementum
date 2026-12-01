@@ -52,6 +52,12 @@ export function wheelLayout(m, g, view) {
   return out;
 }
 
+// a still wheel (the share card): the Dominance arrangement as plain left, top and size
+export function wheelSeat(m, g, el) {
+  const t = wheelLayout(m, g, 'amt')[el]; const a = (t.ang * Math.PI) / 180;
+  return { width: t.size, height: t.size, left: +(WCX + WR * Math.sin(a) - t.size / 2).toFixed(1), top: +(WCY - WR * Math.cos(a) - t.size / 2).toFixed(1) };
+}
+
 function Dot({ r, target, order, row, focus, dim, still, onTap, fnNoun, Use, Disc }) {
   const ang = useMotionValue(target.ang); const size = useMotionValue(target.size);
   const left = useTransform([ang, size], ([a, s]) => WCX + WR * Math.sin((a * Math.PI) / 180) - s / 2);

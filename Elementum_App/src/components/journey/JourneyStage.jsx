@@ -82,7 +82,7 @@ import { JOURNEY_DEFS } from './journeyDefs.js';
 import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
 import { EnergyLadder, NameRung, DomainMap, ArtSlot, PERSONA_ART, Equation } from './EnergyJourney.jsx';
-import { WheelMotion, WheelFocus } from './WheelMotion.jsx';
+import { WheelMotion, WheelFocus, wheelSeat } from './WheelMotion.jsx';
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
 import { resolveAlmanac } from '../dashboard/almanac/almanacResolve.js';
@@ -389,7 +389,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
         rv.style.display = 'none';
         if (ghost) { ghost.remove(); ghost = null; }
         wheel.classList.remove('wpre');
-        model.introOrder.forEach((el, i) => {
+        // the wheel in motion opens on Dominance, so the ink lands heaviest first, clockwise (dev only)
+        (DP2 ? [...model.els].sort((x, y) => y.presence - x.presence).map((r) => r.el) : model.introOrder).forEach((el, i) => {
           const n = wheel.querySelector(`.node[data-el="${el}"]`);
           if (n) n.style.setProperty('--nd', `${180 + i * 380}ms`);
         });
@@ -1793,7 +1794,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   <div className="wheel">
                     <span className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-hidden="true" />
                     {m.els.map((r) => (
-                      <span key={r.el} className={`node n-${r.el}`} style={{ width: r.size, height: r.size, left: r.seat.left, top: r.seat.top }} aria-hidden="true">
+                      <span key={r.el} className={`node n-${r.el}`} style={DP2 && merged ? wheelSeat(m, merged, r.el) : { width: r.size, height: r.size, left: r.seat.left, top: r.seat.top }} aria-hidden="true">
                         <Use id={`el-${r.el}`} className="elmark" />
                         <span className="pc">{r.presence}%</span>
                         {r.isCore ? <span className="pip who"><Disc /></span> : r.role === 'friction' ? <span className="pip down"><Use id="ar-down" /></span> : <span className={`pip up${r.major ? ' major' : ''}`}><Use id="ar-up" /></span>}
