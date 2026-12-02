@@ -23,7 +23,7 @@ const sortObj = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o
 
 // ── the gate (REA_20 §6) ────────────────────────────────────────────
 const BANNED = ['fate', 'fated', 'destiny', 'destined', 'lucky', 'luck', 'unlucky', 'fortune', 'fortunate', 'verdict', 'journey', 'navigate', 'landscape', 'tapestry', 'unlock', 'resonate', 'resonates', 'vibrant', 'realm', 'profound', 'pivotal', 'crucial', 'universe', 'cosmic', 'manifest', 'vibration', 'zodiac', 'chart', 'element', 'elements', 'bazi', 'stem', 'branch', 'clash', 'delve', 'testament', 'robust', 'seamless', 'foster', 'elevate', 'room', 'rooms'];
-const HEDGES = ['may', 'might', 'could', 'perhaps', 'maybe', 'likely', 'probably', 'possibly', 'seems', 'seem', 'tends', 'tend'];
+const HEDGES = ['may', 'might', 'could', 'perhaps', 'maybe', 'likely', 'probably', 'possibly', 'seems', 'seem'];
 const NATURES = ['wood', 'earth', 'metal', 'water'];
 const words = (t) => t.replace(/\{[a-z]+\}/g, 'x').split(/\s+/).filter(Boolean);
 // [family, min words, max words]
@@ -40,8 +40,9 @@ export function gateUnit(key, text) {
   if (fam === 'hex' && /\b(this|your|the (top|bottom|first|second|third|fourth|fifth|sixth)) line\b/i.test(text)) out.push('describes the figure');
   for (const w of BANNED) if (low.includes(` ${w} `)) out.push(`banned word "${w}"`);
   for (const w of HEDGES) if (low.includes(` ${w} `)) out.push(`hedge "${w}"`);
+  if (/\btends? to\b/i.test(text)) out.push('hedge "tends to"');
   if (['react', 'domain', 'land', 'star', 'turn', 'meet'].includes(fam) && low.includes(' fire ')) out.push('nature word "fire" in a unit used every year');
-  if (fam !== 'makeup' && fam !== 'world' && fam !== 'hex') for (const w of NATURES) if (low.includes(` ${w} `)) out.push(`nature word "${w}" outside a slot`);
+  if (fam !== 'makeup' && fam !== 'world' && fam !== 'hex' && fam !== 'hexname') for (const w of NATURES) if (low.includes(` ${w} `)) out.push(`nature word "${w}" outside a slot`);
   if (/\bnot\b[^.]{0,60}\bbut\b/i.test(text)) out.push('"not X but Y"');
   const slots = text.match(/\{[a-z]+\}/g) || []; const ok = fam === 'makeup' ? ['{dm}', '{top}'] : fam === 'lunar' ? ['{name}', '{start}', '{lny}'] : fam === 'turn' ? [] : [];
   for (const s of slots) if (!ok.includes(s)) out.push(`slot ${s} is not allowed in ${fam}`);

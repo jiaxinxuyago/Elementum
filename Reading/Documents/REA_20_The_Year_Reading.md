@@ -172,11 +172,11 @@ About 130 units a year and about 690 written once. The two years in scope come t
 
 Built (engine only, wired to no page): the year's dates and name, the Lunar New Year table, what the animal carries, the four meetings, the reactions of §3a, the turning points, the world's sign table, the reader's hexagram for a year, with their tests in `npm run check`.
 
-Written (station, read by no page yet): the Fire Horse year's Free tier, 100 units (19 lines to repeat, 19 on how the year feels, 19 on the reader's makeup, 25 on what the Horse brings, 15 on the seasons, 3 closing lines), batch 1 of 2026-12-02, gated and voice-audit clean. Also written: the Seeker tier, 190 units used in every year (22 reactions each in two strengths with their subtitles, 30 domain paragraphs, 24 landings, 19 stars with subtitles, 9 turning points, the 4 rare meetings, the plain subtitles and two teasers), batch 2 of 2026-12-02. The station holds 294 units.
+Written (station, read by no page yet): the Fire Horse year's Free tier, 100 units (19 lines to repeat, 19 on how the year feels, 19 on the reader's makeup, 25 on what the Horse brings, 15 on the seasons, 3 closing lines), batch 1 of 2026-12-02, gated and voice-audit clean. Also written: the Seeker tier, 190 units used in every year (22 reactions each in two strengths with their subtitles, 30 domain paragraphs, 24 landings, 19 stars with subtitles, 9 turning points, the 4 rare meetings, the plain subtitles and two teasers), batch 2 of 2026-12-02. Also written: the Advisor tier for the Fire Horse year. The world's sign (Fellowship, ten titled parts, batch of 2026-12-02) and the reader's own sign for every hexagram (64 names, 64 sign paragraphs, 384 line paragraphs, batch 3), with a note for a reader with no birth hour. The station holds 830 units.
 
 Built: `resolveYear` in `src/components/dashboard/almanac/yearResolve.js` joins the words to a chart, one titled paragraph per topic, at most four reactions. `tools/qa-year-coverage.mjs` (in `npm run check`) walks 1,620 charts through the Fire Horse year and fails on any missing unit.
 
-Not built: the page (the resolver is read by no screen), the rest of the words (the Advisor world reading, the 448 units of the reader's own hexagram, the Fire Goat year), the tier gates, the year before and the year after. Nothing a reader sees has changed.
+Not built: the page (the resolver is read by no screen), the Fire Goat year's words (its Free tier, its world reading), the tier gates, the year before and the year after. Nothing a reader sees has changed.
 
 ## §10 · Log
 
