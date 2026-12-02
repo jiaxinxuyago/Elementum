@@ -236,3 +236,15 @@ Recorded before any further work, at the owner's request. Everything stays on th
 **Built on dev behind `DP2`, 2026-12-02 (third note).**
 - The Guidance scroll keeps two actions apart. Reading: each scene ends in a plain block button with the book sign and the words "Read Domains" (no arrow, no knob, so it is not taken for a slider); the whole scene still opens on a tap. Sliding: under the scroll, a chevron at each end of the seal row (disabled at the scroll's ends), the four seals, and one line, "Slide the scroll, or tap a seal to jump." The opening panel's "Unroll" is a real button. Once a session the scroll moves a little and settles, unless the reader asks for reduced motion.
 - The Month page ends with "Your chart this month". The "month, day by day" card (the ribbon and the dated list of loud days) is not shown on dev; elementum.life keeps it until release.
+
+## 10 · Owner rulings on record, 2026-12-02 (fourth note), recorded before the work
+
+| Code | Ruling, in the owner's words where they add to the code |
+|---|---|
+| REL1 | A, with: "Just make sure the new hub is the first introduction page of Guidance from our dev link in the new version. Nothing is pushed to Elementum.life yet. Elementum.life should stay as the older version for everything. Confirm this is correcr" |
+| ENG1 | A: fix the Consultant's year and month in the engine before 1 January. "Make sure the documentation is updated" |
+| ENG2 | A: "Keep solar term, but show the lunar year transtion in solar terms, if that make sense. Also, for every year, we not only show the element, but also show the 12 animal zodiac for each year, make sure both the illustration and and reading contains the zodiac animal and the element. In addition, 卦象 reading for each year should also be added for advisor tiers but remained locked with teasers for other tiers. This year reading rule must be applied and documented in the associated documentation. A thorough reading and reasoning system from Bazi for this should be established. Ask me questions if you have any about this and start another session to do so if better. This is a substantial reading task that should be added to our systematic documentation" |
+| GD8 | Not approved: "The design does not look good, make the button concise and be an organic part of the scroll. Refer to the black arrow button we keep using, the design iconography should be consistent." |
+| OB5 | A: the birth step sequence (pine, moon, sun, incense, river crossing, taichi, bell pavilion) is approved |
+
+What follows from REL1: elementum.life is to be the older version in everything. One change of this session had reached it, the Daily Draw's removal (3107520, on "IL4 Yes"). It is put back on elementum.life; the Draw stays retired on the dev link only.
