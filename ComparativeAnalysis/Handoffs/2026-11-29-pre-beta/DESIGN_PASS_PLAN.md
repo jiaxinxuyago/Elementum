@@ -421,3 +421,9 @@ The owner's words: "The keywords and bars should be shown immediately when click
 - **Shared:** the bars moved to `components/journey/MetricBars.jsx`. No content module changed. Keywords and teasers are the station's existing words.
 - **Checked:** golden, B and Balanced on the revelation at 390x844, golden at 390x667. All gates pass.
 - **Not done:** the keywords of a weighing energy read hard ("Sealed-off", "Unteachable", "Keeps score"). That is how the station writes them, and on a first reading it may be a harsh welcome. A question for the owner (RV4).
+
+### Sent to the owner, 2026-12-02: the App Map, Version 2
+
+- Same link: https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS. Now 69 screens. Two sections added: **The revelation** (the Naming and its nine cards) and **The five energy pages** (each opening on its cover, three keywords and four bars). Build at main aeeeaaa.
+- One ruling added: **RV4**, a weighing energy shows hard keywords in the revelation: A show them as written (recommended, built) · B in the revelation show keywords only for the energies the chart grows on.
+- Open rulings unchanged otherwise: GD11 to GD14, MET1 to MET7.
