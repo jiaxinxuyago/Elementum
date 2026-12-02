@@ -14,6 +14,7 @@ import { HS, EB, STEM_ELEM, HIDDEN_STEMS, getTenGod } from '../calculator.js';
 import { periodOf } from './index.js';
 import { lunarNewYear } from './lunarNewYear.js';
 import { natal, yearHexagram } from './heluo.js';
+import { reactions, worldSign } from './yearReactions.js';
 
 export const YEAR_ANIMAL = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌: 'Dog', 亥: 'Pig' };
 const CLASH = (a, b) => (EB.indexOf(a) - EB.indexOf(b) + 12) % 12 === 6;
@@ -38,7 +39,7 @@ export function natalHexagrams(chart) {
  * @param chart  the engine chart
  * @param when   a local date ('YYYY-MM-DD' or Date) inside the year, or a 立春 year number
  * @returns { baziYear, start, end, stem, branch, pillar, element, animal, lunarNewYear,
- *            carries: { stem, god, family, surface, agrees }, meetings: [key], hexagram }
+ *            carries: { stem, god, family, surface, agrees }, meetings: [key], reactions: [{ name, … }], world: { number, zh }, hexagram }
  *   hexagram: null without a birth hour, else { number, zh, lines, line, changed, age, period }
  */
 export function yearSign(chart, when = new Date()) {
@@ -60,6 +61,8 @@ export function yearSign(chart, when = new Date()) {
     element: STEM_ELEM[p.stem], animal: YEAR_ANIMAL[p.branch], lunarNewYear: lunarNewYear(Number(p.start.slice(0, 4))),
     carries: under ? { stem: main, god: under.zh, family: under.family, surface: surface.zh, agrees: under.family === surface.family } : null,
     meetings,
+    reactions: reactions(chart, p.stem, { decade }),
+    world: worldSign(p.baziYear),
     hexagram: h ? { number: h.hex.number, zh: h.hex.zh, lines: h.hex.lines, line: h.line, changed: h.changed, age: h.age, period: h.period } : null,
   };
 }

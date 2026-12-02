@@ -48,5 +48,15 @@ for (let y = 0; y < 60; y += 7) for (let m = 0; m < 60; m += 11) for (let d = 0;
   for (let a = 0; a < 110; a++) { const r = yearHexagram(n, by, by + a); if (!r || !(r.line >= 1 && r.line <= 6) || !r.hex.number) { bad++; console.error('✗ no year hexagram', y, m, d, h, sex, a); break; } }
 }
 eq('no hour, no hexagram', natal({ ...P('甲寅 甲戌 己卯 壬申'), hour: { stem: null, branch: null } }, 'male'), null);
+// the year against the reference chart (REA_20 §3a, the approved sample): the Fire Horse year
+{
+  const { calculateBaziChart } = await import('../src/engine/calculator.js'); const { yearSign } = await import('../src/engine/almanac/yearSign.js');
+  const { turningPoints } = await import('../src/engine/almanac/yearReactions.js'); const { almanacContext } = await import('../src/engine/almanac/index.js');
+  const ch = calculateBaziChart({ year: 1995, month: 4, day: 29, hour: 18, location: 'Beijing', gender: 'male' }); const s = yearSign(ch, 2026);
+  eq('reference chart, 2026 reactions', s.reactions.map((r) => r.name), ['羊刃驾杀', '食神制杀', '杀印相生', '官杀混杂', '财生官杀', 'feeds_heavy']);
+  eq('reference chart, 2026 world sign', s.world.zh, '同人'); eq('reference chart, 2026 hexagram', [s.hexagram.zh, s.hexagram.line], ['大过', 5]);
+  const t = turningPoints(almanacContext(ch, { birthDate: '1995-04-29' }), '2026-07-01');
+  eq('reference chart, 2026 turning months', t.filter((x) => x.kind !== 'loud').map((x) => `${x.kind} ${x.stem}${x.branch}`), ['double 甲午', 'clash 庚子']);
+}
 if (bad) { console.error(`✗ 河洛理数: ${bad} difference(s)`); process.exit(1); }
 console.log(`✓ 河洛理数: five classical births, the line periods, five 流年 runs and ${charts} charts over 110 years`);

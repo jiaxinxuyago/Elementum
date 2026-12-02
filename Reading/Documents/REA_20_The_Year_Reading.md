@@ -38,11 +38,11 @@ The classics read a year stem first and branch second (三命通会 "岁用天�
 | 1 | The year's energy | The stem's element, and the function it is for this reader (its ten god to the Day Master, as one of the five functions). | `readPeriod` (`energy.fn`) |
 | 2 | The reader's makeup | How that energy sits in the chart: an energy the chart lacks, one that serves it, one it has too much of, or the core itself (`need`, `grow`, `heavy`, `even`, the three core states), read against the chart's dominance and band. | `energyState`, `buildEnergyChart` |
 | 3 | What the animal carries | The branch's hidden stems (渊海子平 地支藏遁歌), the main one as a second function under the first, and whether the two agree. How the stem sits on its branch (matches, feeds, drains, presses, resists). | `yearSign().carries`, `groundRelation` |
-| 4 | The reactions | The named patterns the year's ten god forms with the gods already in the chart and in the current decade (§3a). | to build |
+| 4 | The reactions | The named patterns the year's ten god forms with the gods already in the chart and in the current decade (§3a). | `reactions` in `yearReactions.js` |
 | 5 | Where the animal lands | The year's branch against the four gates: 合, 三合 and 半合, 冲, 刑, 害, and the same branch again. 破 is not read (任铁樵: "尤属不经，削之可也"). | `branchBonds` |
 | 6 | The year and you | Four rare meetings read against the day pillar and the decade, as the 子平 books do: the year equals the day pillar, the year opposes the day pillar in stem and branch (天克地冲), the year equals the decade pillar (岁运并临), the year equals the birth-year pillar (真太岁). | `yearSign().meetings` |
 | 7 | The stars | The stars the year's pillar brings that the chart does not already hold (天乙贵人, 将星, 空亡 and the rest of the Stars section's set). | `arrivingStars` |
-| 8 | The turning points | The three months of the year that move this chart most: the month that doubles the year's branch, the month that clashes it, and the loudest month for the chart, each with its 节 dates. | `flowMonths`, `readPeriod` |
+| 8 | The turning points | The three months of the year that move this chart most: the month that doubles the year's branch, the month that clashes it, and the loudest month for the chart, each with its 节 dates. | `turningPoints` in `yearReactions.js` |
 
 The folk 犯太岁 list by birth-year animal is not in 三命通会, 渊海子平 or 滴天髓 and is not used by name. Its branch cases are layer 5 on the first-home gate.
 
@@ -73,7 +73,7 @@ A reaction is read when the year's stem god meets a god that stands in the chart
 | 比肩 or 劫财 | a weak Day Master | 比劫帮身 | allies give the reader their footing back |
 | any | the year feeds an element the chart has too much of | (the element cycle) | where the year costs |
 
-Sources: 子平真诠 and 滴天髓阐微 for the pattern names, 三命通会 卷二 for the year against the chart. This table is the rule. Its detection is not built (§9).
+Sources: 子平真诠 and 滴天髓阐微 for the pattern names, 三命通会 卷二 for the year against the chart. This table is the rule, and `reactions` follows it. `tools/qa-heluo.mjs` pins the reference chart's Fire Horse year: 羊刃驾杀, 食神制杀, 杀印相生, 官杀混杂 (from the decade), 财生官杀, and the cost through Earth.
 
 ### §3b · From layers to domains
 
@@ -167,9 +167,9 @@ About 130 units a year and about 690 written once. The two years in scope come t
 
 ## §9 · Built and not built
 
-Built (engine only, wired to no page): the year's dates and name, the Lunar New Year table, what the animal carries, the four meetings, the reader's hexagram for a year with its tests.
+Built (engine only, wired to no page): the year's dates and name, the Lunar New Year table, what the animal carries, the four meetings, the reactions of §3a, the turning points, the world's sign table, the reader's hexagram for a year, with their tests in `npm run check`.
 
-Not built: the reactions of §3a, the turning points, the world's sign table in code, the resolver that orders a tier's paragraphs, the station file and every word in it, the page, the tier gates, the year before and the year after. Nothing a reader sees has changed.
+Not built: the resolver that orders a tier's paragraphs, the station file and every word in it, the page, the tier gates, the year before and the year after. Nothing a reader sees has changed.
 
 ## §10 · Log
 
