@@ -397,3 +397,27 @@ The owner's words: "After addressing my feedback, give me an artifact of all the
   - MET6 the compatibility rules: A a BaZi reader reviews before release · B release as drafted.
   - MET7 the three domain measures: A keep (built) · B remove.
 - **Still in the queue:** Codex entries opening with their sign, profile and the birth chart, the Year page for three tiers (waits on the year reading), the Fire Goat painting before 4 February 2027, measures for Life Chapters, all three test charts at both heights for this round's Almanac and compatibility work, the outside audit.
+
+### Owner's feedback on the App Map, 2026-12-02 (RV, the revelation and the energy pages)
+
+The owner's words: "2 Critical parts are missing from this App Map. 1. The revelation sequence after the onboarding sequence. (Re-design each energy so that the revelation sequence only shows the function and teaser of each energy function with metrics) 2. Metric and keywords on each energy reading page. We used to have 3 keywords describing each energy, and 3-4 metrics of each energy. These are critical information that cannot be missed".
+
+- **RV1, the revelation sequence:** show it whole on the map, and redesign its energy cards so each shows only the energy's function, its teaser and its metrics.
+- **RV2, the energy reading pages:** three keywords and three to four metrics on every energy page, where they cannot be missed.
+- Both dev only, behind the design switch. The map is republished at the same link when both are in.
+
+### Owner's follow-up, 2026-12-02 (RV3)
+
+The owner's words: "The keywords and bars should be shown immediately when clicking into the energy page. Plus I would argue they need to be added to the revelation sequence as well, what do you think? Although the revelation sequence should be as concise as possible, limit text but metric data to allure the user to dive into the readings".
+
+- Energy page: the keywords and the bars are in view the moment the page opens, at both phone heights.
+- Revelation: each energy's card carries the three keywords and the bars. My answer to "what do you think": yes. Text on that card is cut to one headline (the function) and one teaser line. The function's definition is dropped there (the card before the five already defines every function).
+
+### Build note, 2026-12-02: RV1 to RV3, the revelation's energy cards and the energy pages (dev only)
+
+- **Why they were missed:** on the energy page the three keywords and the bars sat inside the closed "The character" box, one tap down. On the revelation, each energy's card carried five blocks of text and no bar.
+- **Energy page (`EnergyMeasure` in `EnergyJourney.jsx`):** a card straight under the cover with the keyword chips (a tap opens the word, as before), the three computed bars (REA_19) and a fourth, two-ended bar for what the chart asks of that energy (Release to Grow, from the existing character line). The Character box no longer repeats them. In view when the page opens: ends at 647 of 768 at 390x844 and 579 of 591 at 390x667.
+- **Revelation (`LadderReading` in `LadderViews.jsx`):** each of the five energy cards is now one headline ("Fire is your Order."), the three keywords, the share of the chart, the three bars, and one teaser line (the energy page's own function teaser, `buildElementScreen(...).verdict`). Dropped from that card: the nature line, the function's definition, "In you", "You might notice" and the Try line. They remain on the energy page.
+- **Shared:** the bars moved to `components/journey/MetricBars.jsx`. No content module changed. Keywords and teasers are the station's existing words.
+- **Checked:** golden, B and Balanced on the revelation at 390x844, golden at 390x667. All gates pass.
+- **Not done:** the keywords of a weighing energy read hard ("Sealed-off", "Unteachable", "Keeps score"). That is how the station writes them, and on a first reading it may be a harsh welcome. A question for the owner (RV4).

@@ -161,8 +161,48 @@ export function Relay({ from, to, Use, InkDot }) {
   );
 }
 
+// ── the energy in three words and four measures (RV2, owner 2026-12-02, dev only) ──
+// "We used to have 3 keywords describing each energy, and 3-4 metrics of each energy. These are critical
+// information that cannot be missed". The words and the bars sat inside the closed Character box. Here they
+// open the page, straight under the cover: the keyword chips (a tap opens the word), the three computed bars
+// (REA_19), and the direction the chart asks of this energy as a fourth, two-ended bar.
+export function EnergyMeasure({ s, m, MetricBars, onKeyword }) {
+  const r = m.byEl[s.el];
+  const friction = r.role === 'friction' || r.coreExcess;
+  const rows = s.fnReading?.ledger || [];
+  const chips = rows.length ? rows.map((row) => ({ word: row.word, text: row.text })) : (r.adj || []).map((a) => ({ word: a, text: '' }));
+  const cl = s.fnReading?.characterLine;
+  const metrics = s.fnReading?.metrics;
+  if (!chips.length && !metrics) return null;
+  const at = cl ? (cl.dir === 'grow' ? 5 : cl.dir === 'release' ? 1 : 3) : null;
+  return (
+    <div className="cardstock ej-measure">
+      <span className="ej-mey">{s.elName}, your {s.fnLabel}, in words and measures</span>
+      {chips.length ? (
+        <div className="ej-mwords">{chips.slice(0, 4).map((c) => (
+          <button key={c.word} type="button" className={`ej-mword${friction ? ' down' : ''}`} aria-haspopup="dialog" disabled={!c.text} onClick={() => onKeyword(c)}>{c.word}</button>
+        ))}</div>
+      ) : null}
+      {MetricBars && metrics ? <MetricBars m={metrics} /> : null}
+      {at ? (
+        <div className="el-metrics ej-mdir" role="list" aria-label={`What your chart asks of ${s.elName}`}>
+          <div className="el-metric style" role="listitem">
+            <span className="el-metric-row">
+              <span className="el-metric-lab">Your chart asks</span>
+              <span className="el-metric-track" aria-label={cl.dir === 'grow' ? 'Grow this energy' : cl.dir === 'release' ? 'Release this energy' : 'Keep this energy as it is'}>
+                {[1, 2, 3, 4, 5].map((i) => <span key={i} className={`el-metric-seg${i === at ? ' mark' : ''}`} />)}
+              </span>
+            </span>
+            <span className="el-metric-ends"><span>Release</span><span>Grow</span></span>
+          </div>
+        </div>
+      ) : null}
+    </div>
+  );
+}
+
 // ── the page's ladder (rungs 2 to 6) ──
-export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, MetricBars, onFunction, onDomains, onKeyword, onEnergy, onDomain }) {
+export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, MetricBars, onFunction, onDomains, onKeyword, onEnergy, onDomain, lean = false }) {
   const [open, setOpen] = useState(null);
   const r = m.byEl[s.el];
   const toggle = (k) => setOpen((v) => (v === k ? null : k));
@@ -199,9 +239,9 @@ export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, Metri
       ) : null}
 
       {/* ④ THE CHARACTER */}
-      {(chips.length || fnLine || s.fnReading?.metrics) ? (
+      {(lean ? (fnLine || cl) : (chips.length || fnLine || s.fnReading?.metrics)) ? (
         <Box id="ch" ey={`The character · ${s.elName} in your chart`} open={open === 'ch'} onToggle={() => toggle('ch')}
-          line={<span className="ej-chline">{chips.length ? chips.map((c) => c.word).join(' · ') : fnLine}</span>}>
+          line={<span className="ej-chline">{lean ? (fnLine || cl?.verdict) : chips.length ? chips.map((c) => c.word).join(' · ') : fnLine}</span>}>
           {fnLine ? <p className="serifline ej-fnline">{fnLine}</p> : null}
           {cl ? (
             <div className={`el-charrow dir-${cl.dir}`}>
@@ -212,8 +252,8 @@ export function EnergyLadder({ s, m, condition, dm, art, Use, InkDot, DOM, Metri
               </span>
             </div>
           ) : null}
-          {MetricBars && s.fnReading?.metrics ? <MetricBars m={s.fnReading.metrics} /> : null}
-          {chips.length ? (
+          {!lean && MetricBars && s.fnReading?.metrics ? <MetricBars m={s.fnReading.metrics} /> : null}
+          {!lean && chips.length ? (
             <div className="el-kwblock">
               <span className="wd-adj el-fnadj el-kwrow">{chips.map((c) => (
                 <button key={c.word} type="button" className={`wd-adjchip el-fnchipbtn${friction ? ' down' : ''}`} aria-haspopup="dialog" disabled={!c.text} onClick={() => onKeyword(c)}>

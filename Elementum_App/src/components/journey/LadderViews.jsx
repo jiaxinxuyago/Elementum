@@ -14,7 +14,9 @@
 import { useState } from 'react';
 import { LADDER, STEM_LADDER, LADDER_NOTICE_BAND, ladderTry } from '../../content/ladder.js';
 import { Dial, Pill, plateOf } from './MergedViews.jsx';
-import { dmArt, dmStage, stripArt, useArtSrc, ArtTodo } from './inkArt.jsx';
+import { dmArt, dmStage, stripArt, useArtSrc, ArtTodo, DP2 } from './inkArt.jsx';
+import { buildElementScreen } from './journeyData.js';
+import MetricBars from './MetricBars.jsx';
 export { Taichi } from './Taichi.jsx';
 
 // the five washes (Ink_Painting_System.md): the dominance bar's segments
@@ -44,6 +46,10 @@ export function LadderReading({ m, g, claims = [], Use, InkDot, onShare, onEnter
     go((e.clientX - r.left) < r.width / 3 ? -1 : 1);
   };
   const row = c.el ? g.rows[c.el] : null;
+  // RV1 (owner 2026-12-02, dev only): an energy's card shows its function, the function's teaser and its measures.
+  // The teaser and the bars are the energy page's own (buildElementScreen), so the two never disagree.
+  const es = row && DP2 ? buildElementScreen(m, row.el) : null;
+  const words = es ? ((es.fnReading?.ledger || []).length ? es.fnReading.ledger.map((x) => x.word) : (m.byEl[row.el]?.adj || [])).slice(0, 3) : [];
   const strip = useArtSrc(row ? stripArt(m.stem, row.el) : null, null);
   const side = !!(row && strip.painted);
   const cond = LADDER.condition[g.condition] || LADDER.condition.Balanced;
@@ -107,6 +113,25 @@ export function LadderReading({ m, g, claims = [], Use, InkDot, onShare, onEnter
             <h3>{cond.heading}</h3>
             <p>{cond.body}</p>
             <p className="ld-try"><b>Try this:</b> {cond.try}</p>
+          </>
+        ) : row && es ? (
+          <>
+            <span className="mg-signrow">
+              <InkDot el={row.el} size={52} Use={Use} label={row.name} />
+              <span className="mg-sk">{row.name} · your {row.fn}</span>
+            </span>
+            {/* RV3 (owner 2026-12-02): "limit text but metric data to allure the user". One headline, the three words,
+                the measures, one teaser line. The function's definition is on the card before the five. */}
+            <p className="ld-fn">{row.name} is your {row.fn}.</p>
+            {words.length ? <span className="ld-words" aria-label={`Three words for your ${row.fn}`}>{words.map((w) => <i key={w}>{w}</i>)}</span> : null}
+            <div className="ld-measure">
+              <span className="ld-inyou">
+                <span className="ld-lab">In you<em>{row.presence}% of your chart</em></span>
+                {bar(row.el)}
+              </span>
+              <MetricBars m={es.fnReading?.metrics} />
+            </div>
+            {es.verdict ? <p className="ld-tease">{es.verdict}</p> : null}
           </>
         ) : row ? (
           <>

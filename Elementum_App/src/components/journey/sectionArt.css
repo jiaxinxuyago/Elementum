@@ -377,3 +377,40 @@
 .jny .dp-mrow.d-tested .dp-mtrack > i.on{ background:#9e5540; }
 .jny .dp-mrow > em{ font-style:normal; font-family:'EB Garamond',Georgia,serif; font-size:9.5px; letter-spacing:1px; text-transform:uppercase; color:var(--inkLight); text-align:right; white-space:nowrap; }
 .jny .dp-mends{ display:flex; justify-content:space-between; margin:-4px 72px 0 102px; font-family:'EB Garamond',Georgia,serif; font-size:9.5px; letter-spacing:.8px; text-transform:uppercase; color:var(--inkLight); }
+
+/* ── the energy in words and measures, straight under its cover (RV2, owner 2026-12-02, dev only) ── */
+.jny .ej-measure{ display:flex; flex-direction:column; gap:10px; padding:13px 15px 15px; }
+.jny .ej-mey{ font-family:'EB Garamond',Georgia,serif; font-size:10px; font-weight:500; letter-spacing:2.2px; text-transform:uppercase; color:var(--sealRed,#a8402e); }
+.jny .ej-mwords{ display:flex; flex-wrap:wrap; gap:7px; }
+.jny .ej-mword{ appearance:none; cursor:pointer; font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:500; line-height:1; color:var(--ink); background:rgba(107,83,57,.09); border:0; border-radius:8px; padding:8px 12px; }
+.jny .ej-mword.down{ background:rgba(163,84,62,.11); }
+.jny .ej-mword:disabled{ cursor:default; opacity:1; }
+.jny .ej-measure .el-metrics{ margin:0; }
+.jny .ej-measure .ej-mdir{ padding-top:9px; border-top:1px solid rgba(88,74,62,.12); }
+
+/* ── the revelation's energy card (RV1, owner 2026-12-02, dev only): the function, its teaser, its measures ── */
+.jny .mg-fr.ladder .mg-card p.ld-fn{ font-family:'Cormorant Garamond',Georgia,serif; font-size:31px; line-height:1.04; font-weight:500; color:#2b2722; margin-top:6px; text-wrap:balance; }
+.jny .mg-fr.ladder .mg-card p.ld-tease{ font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; line-height:1.26; font-weight:500; color:#2b2722; padding-left:11px; border-left:2px solid #a8402e; }
+.jny .ld-measure{ display:flex; flex-direction:column; gap:12px; width:100%; align-self:stretch; margin-top:8px; }
+.jny .ld-measure .el-metrics{ margin:0; gap:11px; }
+.jny .ld-measure .el-measure{ background:rgba(250,246,238,.8); border:1px solid rgba(139,115,85,.28); padding:13px 13px 12px; }
+.jny .ld-measure .el-metric-lab{ flex:0 0 47%; font-size:13.5px; }
+.jny .ld-measure .el-metric-seg{ height:8px; }
+.jny .ld-measure .el-metric-ends span:first-child{ margin-left:47%; }
+@media (max-height: 700px){ .jny .mg-fr.ladder .mg-card p.ld-fn{ font-size:26px; } .jny .mg-fr.ladder .mg-card p.ld-tease{ font-size:17px; } .jny .ld-measure{ gap:9px; margin-top:4px; } }
+.jny .ld-words{ display:flex; flex-wrap:wrap; gap:6px; width:100%; }
+.jny .ld-words > i{ font-style:normal; font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; font-weight:500; line-height:1; color:#2b2722; background:rgba(250,246,238,.82); box-shadow:inset 0 0 0 1px rgba(139,115,85,.3); border-radius:8px; padding:7px 10px; }
+/* a two-ended bar in a narrow column: the track runs the full width, its two ends named under it */
+.jny .ld-measure .el-metric.style .el-metric-lab{ display:none; }
+.jny .ld-measure .el-metric.style .el-metric-ends span:first-child{ margin-left:0; padding-left:0; }
+.jny .ld-measure .el-metric.style{ padding-top:10px; border-top:1px solid rgba(139,115,85,.2); }
+@media (max-height: 700px){ .jny .ld-words > i{ font-size:15px; padding:5px 8px; } }
+/* short phones: the words and all four bars stay above the tab bar when the energy page opens */
+@media (max-height: 700px){
+  .jny .ej-name.dp-cover{ min-height:148px; } .jny .ej-name.dp-cover > .ej-cstrip{ min-height:126px; }
+  .jny .ej-measure{ gap:7px; padding:10px 13px 11px; }
+  .jny .ej-mword{ font-size:16.5px; padding:6px 10px; } .jny .ej-mwords{ gap:6px; }
+  .jny .ej-measure .el-measure{ padding:9px 11px 8px; } .jny .ej-measure .el-metrics{ gap:6px; }
+  .jny .ej-measure .ej-mdir{ padding-top:7px; }
+}
+@media (max-height: 700px){ .jny .ej-mey{ display:none; } }
