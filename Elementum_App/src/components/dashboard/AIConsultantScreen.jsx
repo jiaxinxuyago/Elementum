@@ -253,7 +253,7 @@ export default function AIConsultantScreen({ onBack }) {
           {contextOpen ? 'Context loaded' : 'Context loaded, tap to view'}
         </button>
         {contextOpen && (
-          <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkSoft, marginTop: 4, lineHeight: 1.5 }}>
+          <div className="mo-in" style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11.5, color: inkSoft, marginTop: 4, lineHeight: 1.5 }}>
             {['✓ Full chart', '✓ Energy Manual', srActive ? '✓ Self-Report' : GUIDE.selfReportOff].filter(Boolean).join(' · ')}
           </div>
         )}

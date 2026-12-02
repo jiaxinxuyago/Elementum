@@ -6,6 +6,7 @@
 // restores them across devices. Google button is added with the Google OAuth
 // setup (follow-on); email/password works today.
 // ===================================================================
+import { leaveThen } from '../../lib/motion.js';
 import { useState } from 'react';
 import { useAuth } from '../../store/authContext.jsx';
 import { Icon } from '../shared/icons';
@@ -108,12 +109,14 @@ export default function AuthModal({ open, onClose, onSuccess, purchase = false, 
 
   return (
     <div
+      className="mo-modal"
       // stopPropagation: when stacked above the paywall sheet, dismissing the
       // auth scrim must not also dismiss the paywall underneath.
-      onClick={(e) => { e.stopPropagation(); onClose?.(); }}
+      onClick={(e) => { e.stopPropagation(); leaveThen(e.currentTarget, () => onClose?.()); }}
       style={{ position: 'absolute', inset: 0, background: 'rgba(0,0,0,0.4)', zIndex: 210, display: 'flex', alignItems: 'flex-end' }}
     >
       <div
+        className="mo-modal-sheet"
         role="dialog" aria-modal="true" aria-label="Sign in"
         onClick={(e) => e.stopPropagation()}
         style={{
@@ -125,7 +128,7 @@ export default function AuthModal({ open, onClose, onSuccess, purchase = false, 
       >
         <style>{`@keyframes authUp { from { transform: translateY(100%); } to { transform: translateY(0); } }`}</style>
         <button
-          type="button" aria-label="Close" onClick={onClose}
+          type="button" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.mo-modal'), () => onClose?.())}
           style={{ position: 'absolute', top: 16, right: 16, width: 32, height: 32, borderRadius: 999, background: 'transparent', border: 'none', color: inkLight, cursor: 'pointer', display: 'flex', alignItems: 'center', justifyContent: 'center' }}
         >
           <Icon id="ico-dismiss" size={18} />

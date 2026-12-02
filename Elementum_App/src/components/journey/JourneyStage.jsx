@@ -63,6 +63,7 @@ function MetricBars({ m }) {
 import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
+import { leaveThen } from '../../lib/motion.js';
 import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs } from './MergedViews.jsx';
 import { DP1, DP2, SectionArt, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
@@ -1636,9 +1637,9 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       )}
       {dot && (
         <div className="wordpop open" role="presentation">
-          <div className="wp-scrim" onClick={() => setDotOpen(null)} />
+          <div className="wp-scrim" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setDotOpen(null))} />
           <div className={`wp-sheet wp-dotcard wp-cover ${dot.tint}`} role="dialog" aria-label={`${dot.r.name}: its reading and its relation with your core`}>
-            <button className="wp-x wp-coverx" aria-label="Close" onClick={() => setDotOpen(null)}><Use id="ico-close" /></button>
+            <button className="wp-x wp-coverx" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setDotOpen(null))}><Use id="ico-close" /></button>
             <div className="wp-inner">
               {/* THE CTA IS THE THUMBNAIL (owner 2026-09-04): the cover = one
                   tappable art object — claim, keyword chips, equation, and
@@ -1661,11 +1662,11 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
           level so it tops the function page, like the glossary sheet. */}
       {kwOpen && (
         <div className="wordpop open" role="presentation">
-          <div className="wp-scrim" onClick={() => setKwOpen(null)} />
+          <div className="wp-scrim" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setKwOpen(null))} />
           <div className={`wp-sheet ${kwOpen.pole === 'friction' ? 't-fric' : 't-cat'}`} role="dialog" aria-modal="true" aria-label={`${kwOpen.word}, in your ${kwOpen.fnLabel}`}>
             <div className="wp-band">
               <span className="wp-wm el-fnwm"><Use id={`fn-${kwOpen.fnKey}`} /></span>
-              <button className="wp-x" aria-label="Close" onClick={() => setKwOpen(null)}><Use id="ico-close" /></button>
+              <button className="wp-x" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setKwOpen(null))}><Use id="ico-close" /></button>
               <span className="wp-ey">{kwOpen.elName} is your {kwOpen.fnLabel}</span>
               <div className="wp-chipwrap">
                 <span className={`role-pill ${kwOpen.pole === 'friction' ? 'fric' : 'cat'}`}>{kwOpen.word}</span>
@@ -1683,11 +1684,11 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
           the price gate (free) or the landing in THE DOMAINS (unlocked). */}
       {domSheet && (
         <div className="wordpop open" role="presentation">
-          <div className="wp-scrim" onClick={() => setDomSheet(null)} />
+          <div className="wp-scrim" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setDomSheet(null))} />
           <div className={`wp-sheet t-cat el-domsheet pv-${domSheet.el || ''}`} role="dialog" aria-modal="true" aria-label={`${domSheet.word}, in The Domains`}>
             <div className="wp-band el-domband">
               <span className="wp-wm el-fnwm"><Use id={DOM[domSheet.word] || 'dom-career'} /></span>
-              <button className="wp-x" aria-label="Close" onClick={() => setDomSheet(null)}><Use id="ico-close" /></button>
+              <button className="wp-x" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setDomSheet(null))}><Use id="ico-close" /></button>
               <span className="wp-ey">The Domains · {domSheet.elName}</span>
               <div className="wp-chipwrap"><span className="role-pill cat">{domSheet.word}</span></div>
             </div>
@@ -1710,11 +1711,11 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       {/* A2 · glossary sheet — root-level so it tops every screen layer */}
       {fnNote && (
         <div className="wordpop open" role="presentation">
-          <div className="wp-scrim" onClick={() => setFnOpen(null)} />
+          <div className="wp-scrim" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setFnOpen(null))} />
           <div className={`wp-sheet ${fnNote.tint}`} role="dialog" aria-label="What this word means">
             <div className="wp-band">
               <span className="wp-wm">{fnNote.icon === 'cond' ? <Use id={condIcon} /> : fnNote.icon ? <Use id={fnNote.icon} /> : <Use id={`el-${m.core.el}`} />}</span>
-              <button className="wp-x" aria-label="Close" onClick={() => setFnOpen(null)}><Use id="ico-close" /></button>
+              <button className="wp-x" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.wordpop'), () => setFnOpen(null))}><Use id="ico-close" /></button>
               <span className="wp-ey">In your reading</span>
               <div className="wp-chipwrap">
                 <span className={`role-pill ${fnNote.pill}`}>
@@ -1740,10 +1741,10 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       {/* A1 · the locked Tiles identity card + share rail */}
       {showShare && (
         <div className="scov open" role="dialog" aria-modal="true" aria-label="Your identity card">
-          <div className="scrim2" onClick={() => setShowShare(false)} />
+          <div className="scrim2" onClick={(e) => leaveThen(e.currentTarget.closest('.scov'), () => setShowShare(false))} />
           <div className="scbody">
             <span className="sc-hint">Your identity card</span>
-            <button className="scclose" aria-label="Close" onClick={() => setShowShare(false)}><Use id="ico-close" /></button>
+            <button className="scclose" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.scov'), () => setShowShare(false))}><Use id="ico-close" /></button>
             {SC_LIVE ? (
             <div className="share-card" data-var="naming" data-type={TYPE_V1 && merged?.type ? '1' : undefined} ref={cardRef}>
               {/* The share card (owner 2026-10-26, DES_15 AL: L3's column and side

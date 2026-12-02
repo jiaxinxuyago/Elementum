@@ -9,6 +9,7 @@
 // true 1080×1920 regardless of the on-screen preview scale.
 // ===================================================================
 
+import { leaveThen } from '../../lib/motion.js';
 import { useRef, useState, useLayoutEffect, useCallback } from 'react';
 import ShareIdentityCard from './ShareIdentityCard.jsx';
 import { downloadCardPng, shareCard, copyText } from '../../lib/cardExport.js';
@@ -66,9 +67,9 @@ export default function ShareCardOverlay({ identity, dayMaster, onClose }) {
 
   return (
     <div className="sc-overlay" role="dialog" aria-modal="true">
-      <div className="sc-overlay-scrim" onClick={onClose} />
+      <div className="sc-overlay-scrim" onClick={(e) => leaveThen(e.currentTarget.closest('.sc-overlay'), onClose)} />
       <div className="sc-overlay-body">
-        <button type="button" className="sc-close" aria-label="Close" onClick={onClose}>
+        <button type="button" className="sc-close" aria-label="Close" onClick={(e) => leaveThen(e.currentTarget.closest('.sc-overlay'), onClose)}>
           <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
             <path d="M6 6 L18 18 M18 6 L6 18" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" fill="none" />
           </svg>

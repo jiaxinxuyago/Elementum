@@ -1,0 +1,57 @@
+/* ===================================================================
+   ELEMENTUM · the motion pass (2026-12-02), dev only: every rule sits
+   under html.dp2, so elementum.life is untouched until the pass goes live.
+   One rhythm for the whole app: things arrive on the app's ease-out in
+   about 0.3s, and leave a little faster on an ease-in in 0.2s. Nothing
+   appears or vanishes on a hard cut. Helpers: src/lib/motion.js.
+   =================================================================== */
+@keyframes moFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes moFadeOut { from { opacity: 1; } to { opacity: 0; } }
+@keyframes moPop { from { opacity: 0; transform: translateY(10px) scale(.96); } to { opacity: 1; transform: none; } }
+@keyframes moPopOut { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(6px) scale(.97); } }
+@keyframes moRise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes moSheetDown { from { transform: translateY(0); } to { transform: translateY(100%); } }
+
+.dp2 .mo-leave, .dp2 .mo-leave * { pointer-events: none !important; }
+
+/* content that a tap reveals in place (an opened answer, a chosen place, a toggled note) */
+.dp2 .mo-in { animation: moRise .3s cubic-bezier(.22,1,.36,1) both; }
+
+/* ── the word cards (a keyword, a function, a domain, an ink dot) ── */
+.dp2 .jny .wordpop.open .wp-scrim { animation: moFade .26s ease-out both; }
+.dp2 .jny .wordpop.open .wp-sheet { animation: moPop .32s cubic-bezier(.22,1,.36,1) both; }
+.dp2 .jny .wordpop.mo-leave .wp-scrim { animation: moFadeOut .2s ease-in both; }
+.dp2 .jny .wordpop.mo-leave .wp-sheet { animation: moPopOut .2s ease-in both; }
+
+/* ── the identity card overlays ── */
+.dp2 .jny .scov.open .scrim2, .dp2 .sc-overlay .sc-overlay-scrim { animation: moFade .28s ease-out both; }
+.dp2 .jny .scov.open .scbody, .dp2 .sc-overlay .sc-overlay-body { animation: moPop .36s cubic-bezier(.22,1,.36,1) both; }
+.dp2 .jny .scov.mo-leave .scrim2, .dp2 .sc-overlay.mo-leave .sc-overlay-scrim { animation: moFadeOut .2s ease-in both; }
+.dp2 .jny .scov.mo-leave .scbody, .dp2 .sc-overlay.mo-leave .sc-overlay-body { animation: moPopOut .2s ease-in both; }
+
+/* ── the bottom sheets (membership, sign in) ── */
+.dp2 .mo-modal { animation: moFade .26s ease-out both; }
+.dp2 .mo-modal.mo-leave { animation: moFadeOut .2s ease-in both; }
+.dp2 .mo-modal.mo-leave .mo-modal-sheet { animation: moSheetDown .2s ease-in both !important; }
+
+/* ── the energy card ── */
+.dp2 .jny .mg-sheetwrap .mg-scrim { animation: moFade .3s ease-out both; }
+.dp2 .jny .mg-sheetwrap.mo-leave .mg-scrim { animation: moFadeOut .3s ease-in both; }
+.dp2 .jny .mg-sheetwrap.mo-leave .mg-sheet { animation: moSheetDown .28s cubic-bezier(.4,0,.8,.4) both; }
+
+/* ── a journey page that is drawn at the moment it opens (an energy page, a domain page)
+   arrives with the same settle as the pages that are always there ── */
+@keyframes moScreenIn { from { opacity: 0; transform: translateX(16px); } to { opacity: 1; transform: none; } }
+.dp2 .jny .jscreen.active { transition: none; animation: moScreenIn 260ms cubic-bezier(.22,1,.36,1) backwards; }
+
+/* ── the ceremony: the loading screen blooms to white, and the white melts off the page that follows ── */
+.mo-whiteout { position: absolute; inset: 0; z-index: 300; background: #fff; pointer-events: none; animation: moFadeOut 900ms cubic-bezier(.4,0,.2,1) 220ms both; }
+
+/* ── the card reader's progress line fills instead of jumping ── */
+.dp2 .lf-prog i { transition: background-color .3s ease-out; }
+
+@media (prefers-reduced-motion: reduce) {
+  .dp2 .mo-in, .dp2 .mo-modal, .dp2 .jny .wordpop.open .wp-scrim, .dp2 .jny .wordpop.open .wp-sheet,
+  .dp2 .jny .scov.open .scrim2, .dp2 .jny .scov.open .scbody, .dp2 .sc-overlay .sc-overlay-scrim,
+  .dp2 .sc-overlay .sc-overlay-body, .dp2 .jny .mg-sheetwrap .mg-scrim, .dp2 .jny .jscreen.active { animation: none; }
+}

@@ -16,6 +16,7 @@
 //   FirstReading    the eight cards after the Naming, on the Naming's ground
 // ===================================================================
 
+import { leaveThen } from '../../lib/motion.js';
 import { LADDER, STEM_LADDER, LADDER_NOTICE_BAND, ladderTry } from '../../content/ladder.js';
 import { dmArt, dmStage, stripArt, useArtSrc, ArtTodo, SectionArt } from './inkArt.jsx';
 
@@ -354,9 +355,10 @@ export function WheelArrows({ m, g }) {
 // ── the energy sheet ──────────────────────────────────────────────
 export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null, strip = null, onClose, onRead, onDomain, cover = false, focus = null, relation = null }) {
   if (!row) return null;
+  const close = (e) => leaveThen(e.currentTarget.closest('.mg-sheetwrap'), onClose, 300);
   return (
     <div className={`mg-sheetwrap${focus ? ' wm-on' : ''}`} role="dialog" aria-label={row.head}>
-      <div className="mg-scrim" onClick={onClose} />
+      <div className="mg-scrim" onClick={close} />
       {focus}
       <div className="mg-sheet">
         <span className="mg-grab" />

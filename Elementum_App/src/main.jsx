@@ -1,5 +1,6 @@
 import { createRoot } from 'react-dom/client';
 import './styles/global.css';
+import './styles/motion.css';
 import App from './App.jsx';
 import { IS_DEV_TOOLS } from './devtools.js';
 import { initMonitoring } from './infra/monitoring.js';

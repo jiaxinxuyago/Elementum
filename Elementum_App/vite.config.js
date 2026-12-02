@@ -44,6 +44,33 @@ function pruneDevAssets() {
   };
 }
 
+// ── Painting manifest ───────────────────────────────────────────────
+// `virtual:art-manifest` lists every painting under public/concept-arts, read
+// when the server starts or the build runs. The app uses it to know at once
+// whether a painting exists, so a page reserves its picture's place on the
+// first frame and nothing jumps when the picture arrives (motion pass 2026-12-02).
+function artManifest() {
+  const ID = 'virtual:art-manifest'; const RID = '\0' + ID;
+  const walk = (dir, base, out) => {
+    for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+      const rel = base + '/' + e.name;
+      if (e.isDirectory()) walk(path.join(dir, e.name), rel, out);
+      else if (/\.(png|jpe?g|webp)$/i.test(e.name)) out.push(rel);
+    }
+    return out;
+  };
+  return {
+    name: 'elementum-art-manifest',
+    resolveId(id) { return id === ID ? RID : null; },
+    load(id) {
+      if (id !== RID) return null;
+      const root = path.resolve(process.cwd(), 'public/concept-arts');
+      const list = fs.existsSync(root) ? walk(root, '/concept-arts', []).filter((f) => !/^\/concept-arts\/(five-elements|scenes)\//.test(f)) : [];
+      return `export default new Set(${JSON.stringify(list.sort())});`;
+    },
+  };
+}
+
 // ── Dev-tools build (the elementum-dev Worker) ──────────────────────
 // VITE_DEVTOOLS=1 turns on IS_DEV_TOOLS (src/devtools.js) in a production
 // build. The build is marked noindex and ships a disallow-all robots.txt so
@@ -93,6 +120,7 @@ export default defineConfig({
     },
   },
   plugins: [
+    artManifest(),
     react(),
     pruneDevAssets(),
     devToolsBuild(),

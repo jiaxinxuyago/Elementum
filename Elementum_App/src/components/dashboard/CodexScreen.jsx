@@ -192,7 +192,7 @@ export default function CodexScreen({ onBack }) {
 
             {/* Expanded body */}
             {isOpen && (
-              <div style={{ padding: '0 16px 16px' }}>
+              <div className="mo-in" style={{ padding: '0 16px 16px' }}>
                 {/* Definition — always shown */}
                 <p style={{
                   fontFamily: "'EB Garamond', Georgia, serif", fontSize: 15,
