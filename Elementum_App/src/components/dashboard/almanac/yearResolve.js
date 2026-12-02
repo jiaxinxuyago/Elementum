@@ -41,7 +41,9 @@ export function resolveYear(chart, opts = {}) {
 
   // ── Seeker: the reactions, the domains, the landings, the stars, the meetings, the turning points ──
   const strength = isStrong(chart) ? 'strong' : 'weak'; const seeker = [];
-  for (const x of sign.reactions) seeker.push(sec(`react.${x.id}`, `title.react.${x.id}`, `react.${x.id}.${strength}`, x.name === 'feeds_heavy' ? {} : { mark: x.name }));
+  // at most four reactions, so the page stays readable: the first three named ones, and where the year costs
+  const cost = sign.reactions.find((x) => x.name === 'feeds_heavy'); const named = sign.reactions.filter((x) => x !== cost).slice(0, cost ? 3 : 4);
+  for (const x of [...named, ...(cost ? [cost] : [])]) seeker.push(sec(`react.${x.id}`, `title.react.${x.id}`, `react.${x.id}.${strength}`, x.name === 'feeds_heavy' ? {} : { mark: x.name }));
   const god = getTenGod(ctx.dm, period.stem)?.zh;
   for (const d of RULING[god] || []) seeker.push(sec(`domain.${d}`, `title.domain.${d}`, `domain.${GOD_ID[god]}.${d}`));
   const bonds = [...r.bonds].sort((a, b) => KIND[b.kind][0] - KIND[a.kind][0]); const seenGate = new Set();
