@@ -82,3 +82,27 @@ The design director lays out the Year page and paints the year signs. This sessi
 ## 8 · Answers from the owner
 
 (The design director writes here any answer the owner gives in the design session. Pull and read this section before each rulings page.)
+
+### 2026-12-02, about 20:00 UTC · the owner answered YR1 to YR5 in the design session (verbatim)
+
+- "YR1 C"
+- "YR2 A, free tier has the current year, seeker tier has one year after if after June, plus one year before. Advisor tier has the same but deeper angles."
+- "YR3 A"
+- "YR4 A"
+- "YR 5 The year in progress for free tier, only seeker tier has the next, but not full treatment until the advisor is unlocked"
+
+**What that rules (the design director's reading; the owner's words above are the record):**
+
+| Code | Ruled |
+|---|---|
+| YR1 | C: both. The reader's own 卦象 for the year, derived from their chart, and the year's 卦象 that is the same for every reader. Bring the classical basis and the cost of each method before any content is written. |
+| YR2 | A: only years carry an animal, never the reader as an identity. |
+| YR3 | A: one plain line on the Year page with the Lunar New Year's date, beside the 立春 dates the reading runs on. |
+| YR4 | A: the hexagram's figure and name are free; its reading is locked. |
+| YR5 and the tiers | Free: the year in progress. Seeker: also the year after ("if after June") and the year before. Advisor: the same years with "deeper angles", and the "full treatment" opens only with Advisor. |
+
+**Open points the owner has not settled, to bring back on your rulings page:**
+1. "if after June": from 1 July by the Western calendar, or from a solar term (立秋, about 7 August, is the midpoint of the 立春 year)? The design director asked the owner; see below for the answer if it has come.
+2. The exact line between the tiers for one year: what a free reader reads of the year in progress, what Seeker adds, and what "deeper angles" and "full treatment" hold for Advisor (the 卦象 readings, where the year lands, the domains, the twelve months). Today on the Almanac's Year page a free reader sees only the headline and everything else opens with Advisor, so this ruling changes what is free and what is paid. Write the tier table out and ask the owner to confirm it (a money ruling, PM_04 rule 4).
+3. The year before: its reading is of a year already lived. Say how it is voiced (the Life Chapters "lived" register exists).
+
