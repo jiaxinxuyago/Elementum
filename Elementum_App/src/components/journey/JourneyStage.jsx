@@ -611,6 +611,17 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
     blueprint: depth.blueprint.title.replace(/ · .*/, ''),
   } : {};
   const domView = DEPTH_V1 && domPage ? resolveDomainView(domPage, chart, DOMAINS_CONTENT, depthOpts) : null;
+  // MET (owner 2026-12-02, dev only): a domain in three measures, each read from numbers the engine already holds.
+  // Weight: how many of the reader's seats rule it. This year: the Almanac's level for it. How it comes: the share of
+  // its seats held by growing energies against weighing ones (the reader's own element is left out).
+  const domMeasure = (() => {
+    if (!DP2 || !domView || !m) return null;
+    const seats = domView.blocks.filter((b) => b.kind === 'seat'); const n = seats.reduce((a, b) => a + (b.count || 1), 0);
+    const roles = seats.map((b) => m.byEl[b.seat?.el]?.role).filter((r) => r === 'catalyst' || r === 'friction');
+    const share = roles.length ? roles.filter((r) => r === 'catalyst').length / roles.length : 0.5;
+    let year; try { year = (resolveAlmanac(chart, { kind: 'year', date: isoDay(new Date()), hourUnknown })?.domains || []).find((r) => r.domain === domView.domain) || null; } catch { year = null; }
+    return { seats: n, weight: Math.min(5, n + 1), year, effort: roles.length ? (share >= 0.8 ? 1 : share >= 0.6 ? 2 : share >= 0.4 ? 3 : share >= 0.2 ? 4 : 5) : null };
+  })();
   const openDepth = (name, arg, from = 'catalogue') => {
     if (name === 'domain') { openDomain(arg, from); return; }
     setDepthFrom(from); goScreen(name);
@@ -1553,10 +1564,10 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 {V5_LIVE ? (
                   <LeafReader key={domView.domain} id={`domain-${domView.domain}`} title={domView.domain} Use={Use}
                     units=".dp-head, .dp-step, .dp-seats > .dp-seat, .dp-seats > .dp-gaprow, .dp-dec, .dp-yr" pinned=".dp-tabs">
-                    <DomainReadingPage v={domView} positions={allPositions} age={depth.chapters.age} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onChapters={() => openDepth('chapters', null, 'domain')} Use={Use} DOM={DOM} />
+                    <DomainReadingPage measure={domMeasure} v={domView} positions={allPositions} age={depth.chapters.age} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onChapters={() => openDepth('chapters', null, 'domain')} Use={Use} DOM={DOM} />
                   </LeafReader>
                 ) : (
-                <DomainReadingPage key={domView.domain} v={domView} positions={allPositions} age={depth.chapters.age} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onChapters={() => openDepth('chapters', null, 'domain')} Use={Use} DOM={DOM} />
+                <DomainReadingPage key={domView.domain} measure={domMeasure} v={domView} positions={allPositions} age={depth.chapters.age} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onChapters={() => openDepth('chapters', null, 'domain')} Use={Use} DOM={DOM} />
                 )}
               </div></div>
             </div>

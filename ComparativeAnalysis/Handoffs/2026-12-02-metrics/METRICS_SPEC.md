@@ -44,10 +44,10 @@ Spread over 3,000 random pairs (level 1 to 5): Ease 9 30 18 35 8. Teamwork 9 20 
 
 **The owner's day measures against what exists:** health is Health. Exhaustion to motivation is the lift. Intimacy is Love. Mood and energy have no rule of their own today. Two ways to add them are in the rulings (MET3).
 
-## 4 · Guidance: a domain, a chapter (not built)
+## 4 · Guidance: a domain (built), a chapter (not built)
 
-Proposed, from numbers the engine already holds:
-- **A domain page:** Weight (how many of the seven seats rule it), Now (the level the current year gives it, from the Almanac), and one two-ended bar, Comes easily to Takes effort (the share of its seats held by growing energies).
+From numbers the engine already holds:
+- **A domain page (built, `domMeasure` in `JourneyStage.jsx`):** Weight, five steps (the number of the reader's seats that rule it, plus one, capped at five). This year, three steps with its direction (the Almanac's level for that area in the year in progress). How it comes, two ends, Easily to With effort (the share of its ruling seats held by growing energies against weighing ones. The reader's own element is left out).
 - **Life Chapters:** one bar per chapter for how much of the chart sits in that gate.
 - **Stars:** no bar. A guest is present or absent.
 

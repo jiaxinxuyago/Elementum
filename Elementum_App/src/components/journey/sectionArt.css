@@ -363,3 +363,17 @@
 .al .al-landgate.none{ opacity:.6; padding-top:10px; }
 .al .al-landgate > em{ font-style:normal; font-size:9px; letter-spacing:.6px; color:#6b5339; }
 .al .al-li .al-inkdot{ justify-self:center; }
+
+/* ── a domain in three measures (MET, owner 2026-12-02, dev only) ── */
+.jny .dp-measure{ display:flex; flex-direction:column; gap:8px; margin-top:12px; padding-top:11px; border-top:1px solid rgba(88,74,62,.12); }
+.jny .dp-mrow{ display:grid; grid-template-columns:92px 1fr 62px; align-items:center; gap:10px; }
+.jny .dp-mlab{ font-family:'EB Garamond',Georgia,serif; font-size:13.5px; color:var(--ink); white-space:nowrap; }
+.jny .dp-mtrack{ display:grid; grid-template-columns:repeat(5,1fr); gap:3px; }
+.jny .dp-mtrack.three{ grid-template-columns:repeat(3,1fr); }
+.jny .dp-mtrack > i{ height:7px; border-radius:2px; background:rgba(20,16,10,.09); }
+.jny .dp-mtrack > i.on{ background:var(--bronze,#8b7355); }
+.jny .dp-mtrack > i.mark{ background:var(--ink,#26221D); }
+.jny .dp-mrow.d-open .dp-mtrack > i.on{ background:#587a4d; }
+.jny .dp-mrow.d-tested .dp-mtrack > i.on{ background:#9e5540; }
+.jny .dp-mrow > em{ font-style:normal; font-family:'EB Garamond',Georgia,serif; font-size:9.5px; letter-spacing:1px; text-transform:uppercase; color:var(--inkLight); text-align:right; white-space:nowrap; }
+.jny .dp-mends{ display:flex; justify-content:space-between; margin:-4px 72px 0 102px; font-family:'EB Garamond',Georgia,serif; font-size:9.5px; letter-spacing:.8px; text-transform:uppercase; color:var(--inkLight); }

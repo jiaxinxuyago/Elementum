@@ -176,7 +176,20 @@ export function DomainsHubPage({ dm, Use, DOM, onOpen }) {
   );
 }
 
-export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgrade, onChapters, Use, DOM }) {
+// MET (owner 2026-12-02): a domain in three measures, drawn like the energy pages' bars
+const YEAR_CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };
+function DomainMeasure({ x, domain }) {
+  if (!x) return null;
+  return (
+    <div className="dp-measure" role="list" aria-label={`${domain} in measures`}>
+      <div className="dp-mrow" role="listitem"><span className="dp-mlab">Weight</span><span className="dp-mtrack" aria-label={`Weight: level ${x.weight} of 5`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= x.weight ? 'on' : ''} />)}</span><em>{x.seats === 0 ? 'no seat' : `${x.seats} ${x.seats === 1 ? 'seat' : 'seats'}`}</em></div>
+      {x.year ? <div className={`dp-mrow d-${x.year.dir}`} role="listitem"><span className="dp-mlab">This year</span><span className="dp-mtrack three" aria-label={`This year: ${YEAR_CUE[x.year.dir]}, weight ${x.year.lvl} of 3`}>{[1, 2, 3].map((i) => <i key={i} className={i <= x.year.lvl ? 'on' : ''} />)}</span><em>{YEAR_CUE[x.year.dir]}</em></div> : null}
+      {x.effort ? <div className="dp-mrow style" role="listitem"><span className="dp-mlab">How it comes</span><span className="dp-mtrack" aria-label={`How it comes: nearer ${x.effort < 3 ? 'easily' : x.effort > 3 ? 'with effort' : 'neither'}`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i === x.effort ? 'mark' : ''} />)}</span><em /></div> : null}
+      {x.effort ? <div className="dp-mends"><span>Easily</span><span>With effort</span></div> : null}
+    </div>
+  );
+}
+export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgrade, onChapters, Use, DOM, measure = null }) {
   const [tab, setTab] = useState(0);
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const seatBlocks = v.blocks.filter((b) => b.kind === 'seat'); const seatCount = seatBlocks.reduce((n, b) => n + (b.count || 1), 0);
@@ -185,7 +198,8 @@ export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgr
       <div className="cardstock dp-head"><SectionArt kind="dom" name={v.domain} shape="band" /><span className="laylab"><Use id={DOM[v.domain]} className="dp-labic" />THE DOMAINS · {v.domain.toUpperCase()}</span>
         {v.headline && <span className="serifline el-teasetitle dp-title">{v.headline}</span>}
         <p className="body2" style={{ margin: '0 0 2px' }}>{v.intro}</p>
-        <LifeLine positions={positions} age={age} lit={v.lit} hourUnknown={hourUnknown} large /></div>
+        <LifeLine positions={positions} age={age} lit={v.lit} hourUnknown={hourUnknown} large />
+        <DomainMeasure x={measure} domain={v.domain} /></div>
       <div className="dp-tabs" role="tablist">
         {['By position', 'By decade', 'By year'].map((t, i) => (
           <button type="button" role="tab" aria-selected={tab === i} key={t} className={`dp-tab${tab === i ? ' on' : ''}${i > 0 ? ' adv' : ''}`} onClick={() => setTab(i)}>{t}{i > 0 ? ' · Advisor' : ''}</button>
