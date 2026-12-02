@@ -36,6 +36,8 @@ const SLOTS = [
   [/^(fn|dom|star)_(\w+)\.jpg$/, (m) => `sections/${m[1]}_${m[2]}.png`, 720, 720, null],
   // Beta 1 (owner OB1 A, 2026-12-01): the birth steps, a tall stage painting blended into the page behind the picker
   [/^step_(\w+)\.jpg$/, (m) => `sections/step_${m[1]}.png`, 880, 1100, null],
+  // Beta 1 (owner ENG2 A, 2026-12-02): the year's sign, its zodiac animal in its element's season
+  [/^yearsign_(\w+)\.jpg$/, (m) => `sections/yearsign_${m[1]}.png`, 1100, 733, null],
   [/^(chapter|compat|guide|year)_(\w+)\.jpg$/, (m) => `sections/${m[1]}_${m[2]}.png`, 1100, 733, null],
 ];
 const DIRS = ['DayMaster', 'Pairs', 'Energy', 'DesignPass'];

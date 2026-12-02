@@ -22,7 +22,7 @@ import { buildEnergyChart } from '../../engine/index.js';
 import { buildIdentity } from '../reading/identity.js';
 import { buildJourneyModel } from '../journey/journeyData.js';
 import { buildVariableGroups, VARIABLE_REGISTRY_NOTE } from './devVariables.js';
-import { DESIGN_BEFORE, DESIGN_KEY } from '../../designPass.js';
+import { DESIGN_BEFORE, DESIGN_KEY, DRAW_ON } from '../../designPass.js';
 
 // Tier → pigment. Matches the pricing card gradients in DES_04 §19.
 const TIER_ACCENT = {
@@ -50,7 +50,7 @@ const SCREEN_GROUPS = [
   { label: 'Onboarding', screens: ['welcome', 'step1', 'step2', 'step3', 'step4', 'step4a', 'step5', 'step6', 'step6a', 'step7', 'step7a', 'loading'] },
   { label: 'Tabs', screens: ['app-today', 'app-guidance', 'app-reading', 'app-compat', 'app-profile'] },
   { label: 'Your Almanac', screens: ['app-day', 'app-month', 'app-year'] },
-  { label: 'Guidance', screens: ['app-codex', 'app-manual', 'app-selfreport', 'app-consultant'] },
+  { label: 'Guidance', screens: ['app-codex', ...(DRAW_ON ? ['app-draw'] : []), 'app-manual', 'app-selfreport', 'app-consultant'] },
   { label: 'Chart + compat', screens: ['app-pillars', 'chart-resonance', 'compat-friends'] },
 ];
 

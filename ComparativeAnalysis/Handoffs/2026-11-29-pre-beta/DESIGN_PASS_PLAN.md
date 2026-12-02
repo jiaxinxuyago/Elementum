@@ -248,3 +248,11 @@ Recorded before any further work, at the owner's request. Everything stays on th
 | OB5 | A: the birth step sequence (pine, moon, sun, incense, river crossing, taichi, bell pavilion) is approved |
 
 What follows from REL1: elementum.life is to be the older version in everything. One change of this session had reached it, the Daily Draw's removal (3107520, on "IL4 Yes"). It is put back on elementum.life; the Draw stays retired on the dev link only.
+
+**Built 2026-12-02 after the rulings of section 10.**
+- **REL1, elementum.life is the older version again.** `DRAW_LIVE = true`: the Daily Draw is back on elementum.life (its tile, "Five practices", its page). It is retired on the dev link only, through `DRAW_ON = DRAW_LIVE && !DP2` in `src/designPass.js` (the Draw shows wherever the pass is off: elementum.life and the dev bar's before view). Checked in the before view: the old Guidance page shows the Draw and the Draw opens.
+- **The Guidance hub is the handscroll only.** The hub and path layouts and the dev-only layout switch are removed, so the Guidance tab on the dev link always opens the scroll. The earlier three-card Guidance page is removed from `GuidanceScreen.jsx`. The Guidance styles are consolidated into one block in `sectionArt.css`.
+- **GD8, second try.** To read: the app's own black arrow button (`readcirc`), on each scene's title row beside the seal and the name, and on each tool row. To slide: the four seals with a quiet chevron either side, and a swipe. No block button, no outlined pill, no hint line.
+- **ENG2 A, the design half.** The Year page names the year by its element and animal from the pillar ("The Fire Horse year") and shows `yearsign_fire_horse`, one test painting of the animal in its element's season; a year without a painting falls back to the element's season. The reading words, the lunar year's line and the 卦象 are the new session's: `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/KICKOFF.md`.
+- **OB5 A:** the birth step sequence is approved; nothing to build.
+- Seventeen paintings generated in this session so far; twelve in use on dev, five retired.

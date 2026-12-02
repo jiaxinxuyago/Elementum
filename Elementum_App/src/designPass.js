@@ -17,13 +17,16 @@
 // "before the whole pass". Production never reads the stored choice.
 // ===================================================================
 import { IS_DEV_TOOLS } from './devtools.js';
-import { DP2_LIVE } from './liveFlags.js';
+import { DP2_LIVE, DRAW_LIVE } from './liveFlags.js';
 
 export const DESIGN_KEY = 'elm.dev.design';
 const stored = () => { try { return localStorage.getItem(DESIGN_KEY); } catch { return null; } };
 export const DESIGN_BEFORE = IS_DEV_TOOLS && stored() === 'before';
 export const DP1 = !DESIGN_BEFORE;
 export const DP2 = (DP2_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
+// The Daily Draw shows wherever the pass is off (elementum.life, the dev bar's before view) and is retired
+// wherever the pass is on (owner IL3 and REL1): the new Guidance hub has no Draw.
+export const DRAW_ON = DRAW_LIVE && !DP2;
 if (typeof document !== 'undefined') {
   const c = document.documentElement.classList;
   c.toggle('dp1', DP1); c.toggle('dp2', DP2); c.toggle('dp-before', DESIGN_BEFORE);

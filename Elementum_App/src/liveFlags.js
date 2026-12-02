@@ -76,7 +76,8 @@ export const RS_LIVE = true;
 // the owner's word.
 export const DP2_LIVE = false;
 
-// The Daily Draw (Elemental Draw). Owner IL4, 2026-12-02: "Remove daily draw", on elementum.life as well.
-// Off hides its tile on the Guidance page and sends its old address to Guidance. The screen and its
-// content (ElementalDrawScreen.jsx, tpl_elemental_draw) are kept, not deleted. Turn on to restore it.
-export const DRAW_LIVE = false;
+// The Daily Draw (Elemental Draw). Owner IL4 (2026-12-02) removed it from both sites; the owner then ruled
+// REL1 the same day: "Elementum.life should stay as the older version for everything". So it is live here
+// again, and it is retired on the dev link only, with the rest of the design pass (DRAW_ON in designPass.js:
+// off while the pass is on). Set this to false to retire it everywhere when the pass is released.
+export const DRAW_LIVE = true;

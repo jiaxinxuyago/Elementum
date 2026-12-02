@@ -23,7 +23,7 @@ import './almanac.css';
 import { V5_LIVE } from '../../../liveFlags.js';
 import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
 import { elementArt } from '../../../styles/backgrounds.js';
-import { DP2, SectionArt, stripArt } from '../../journey/inkArt.jsx';
+import { DP2, SectionArt, sectionArt, stripArt, useArtSrc } from '../../journey/inkArt.jsx';
 
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
@@ -229,6 +229,13 @@ function LandingCard({ m, who }) {
     </div>
   );
 }
+// the twelve animals of the year's branch (the year's own sign, never the reader's identity: BIZ_07 pillar 1)
+const YEAR_ANIMAL = { 子: 'Rat', 丑: 'Ox', 寅: 'Tiger', 卯: 'Rabbit', 辰: 'Dragon', 巳: 'Snake', 午: 'Horse', 未: 'Goat', 申: 'Monkey', 酉: 'Rooster', 戌: 'Dog', 亥: 'Pig' };
+// the year's painting: its animal in its element's season when that one is painted, the element's season until then
+function YearArt({ el, animal }) {
+  const a = useArtSrc(animal ? sectionArt('yearsign', `${el}_${animal}`) : null, sectionArt('year', el));
+  return <SectionArt src={a.src} shape="band" />;
+}
 function Hero({ el, sign, eyebrow, head, art = null }) {
   // Beta 1 (owner 2026-12-01): a painting opens its card, it never floats between cards
   if (art) return (
@@ -300,7 +307,8 @@ export function AlmanacYear({ onBack }) {
   return (
     <main className="al"><Sprite />
       <Back label="Almanac · Year" onBack={onBack} />
-      <Hero el={m.energy.el} sign={m.energy.sign} eyebrow={`${fmt(p.start)} ${p.start.slice(0, 4)} to ${fmt(p.end)} ${p.end.slice(0, 4)}`} head={m.head} art={DP2 ? <SectionArt kind="year" name={m.energy.el} shape="band" /> : null} />
+      {/* Beta 1 (owner ENG2 A, 2026-12-02): the year is named by its element and its zodiac animal, and its painting shows both */}
+      <Hero el={m.energy.el} sign={m.energy.sign} eyebrow={`${DP2 && YEAR_ANIMAL[m.branch || p.branch] ? `The ${m.energy.el} ${YEAR_ANIMAL[m.branch || p.branch]} year · ` : ''}${fmt(p.start)} ${p.start.slice(0, 4)} to ${fmt(p.end)} ${p.end.slice(0, 4)}`} head={m.head} art={DP2 ? <YearArt el={m.energy.el} animal={YEAR_ANIMAL[m.branch || p.branch]} /> : null} />
       {DP2 ? null : <SectionArt kind="year" name={m.energy.el} shape="band" />}
       <Leaves id="almanac-year" title="This year">
       {tier === 'advisor' ? <>
