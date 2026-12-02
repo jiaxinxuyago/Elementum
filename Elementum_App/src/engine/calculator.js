@@ -20,7 +20,8 @@ import { termInstant } from './almanac/solarTerms.js';
 // birthplaces and 小寒–立春 births; all previously-verified charts unchanged).
 // v5 (2026-11-29, LC-M1R A): the luck start counts from the birth instant to the exact 节 (term-day births).
 // v6 (2026-12-02, ENG1 A): the current flow's year turns at 立春, its month on the 节's local day and
-// its day at the reader's midnight, as Your Almanac reads them. The birth chart is unchanged.
+// its day at the reader's midnight, as Your Almanac reads them. The birth chart is unchanged. Where the
+// older version shows (elementum.life until ENG1_LIVE), setLegacyCurrentFlow keeps the output as it was.
 export const ENGINE_VERSION = 6;
 
 // ---------- Heavenly Stems / Earthly Branches / element maps ----------
@@ -547,6 +548,27 @@ export const TG_PATTERN_LABELS = {
   tested:  "Tested",
 };
 
+// ── The older version of the current flow (before ENG1) ─────────────────────
+// Kept only while elementum.life stays on the older version (owner REL1 and
+// ENG1-REL, 2026-12-02: ENG1 goes to the dev link's new version first). The
+// app turns it on where the older version shows (store/chartContext.jsx, from
+// ENG1 in designPass.js); tools and every other caller get the calendar above.
+// The code is as it was: the Western year, the 节 at its Beijing clock time on
+// the reader's clock, the day in elapsed milliseconds. Delete with ENG1_LIVE.
+let legacyCurrentFlow = false;
+export function setLegacyCurrentFlow(on) { legacyCurrentFlow = !!on; }
+function legacyCurrentFlowAt(now, anchor, exact) {
+  const cy=now.getFullYear();
+  const fysi=((cy-4)%10+10)%10, fybi=((cy-4)%12+12)%12;
+  const fmIdx=exact ? exactMonthAndYear(now, 120).idx : getSolarMonthIndex(now);
+  const fdEl=Math.floor((now-anchor)/86400000);
+  return {
+    year: { year: cy, stem: HS[fysi], branch: EB[fybi] },
+    month: { stem: HS[(((fysi%5)*2+2)%10+fmIdx-1+10)%10], branch: EB[(fmIdx+1)%12] },
+    day: { stem: HS[fdEl%10], branch: EB[(fdEl+10)%12] },
+  };
+}
+
 // ── MAIN ENTRY POINT ────────────────────────────────────────────────────────
 // input: {
 //   year, month, day, hour, gender,
@@ -659,7 +681,7 @@ export function calculateBaziChart(input) {
 
   const now=new Date();
   // ENG1: the year from 立春, the month from its 节 and the day from midnight, on the reader's own clock, as Your Almanac reads them
-  const flow=currentFlowAt(now);
+  const flow=legacyCurrentFlow ? legacyCurrentFlowAt(now, anchor, !!exact) : currentFlowAt(now);
   const fyStem=flow.year.stem,fyBranch=flow.year.branch;
   const fmStem=flow.month.stem,fmBranch=flow.month.branch;
   const fdStem=flow.day.stem,fdBranch=flow.day.branch;

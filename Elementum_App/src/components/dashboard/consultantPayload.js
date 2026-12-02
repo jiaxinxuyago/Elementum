@@ -12,8 +12,9 @@
 // honor the "persona vocabulary, never raw jargon" rule.
 // ===================================================================
 
-import { resolveElementFaces, energyContext, elementScore, flowLevel, BRANCH_ELEM } from '../../engine/index.js';
+import { resolveElementFaces, yearEnergy, energyContext, elementScore, flowLevel, BRANCH_ELEM } from '../../engine/index.js';
 import { periodOf, isoDay } from '../../engine/almanac/index.js';
+import { ENG1 } from '../../designPass.js';
 import { STEM_CARD_DATA, TG_PERSONA, getDailyGuidance, composeSelfReport } from '../../content/index.js';
 import { PERSONA_READING, DM_READING } from '../../content/reading/index.js';
 
@@ -92,8 +93,8 @@ export function buildConsultantPayload(chart, selfReport) {
     // see the same year/day readings the Today tab composes) ────────────────
     today: (() => {
       const d = new Date();
-      // the reader's own calendar day, as the weekday beside it and the currents below (not the UTC date)
-      return { date: isoDay(d), weekday: d.toLocaleDateString('en-US', { weekday: 'long' }) };
+      // ENG1: the reader's own calendar day, as the weekday beside it and the currents below (the older version sends the UTC date)
+      return { date: ENG1 ? isoDay(d) : d.toISOString().slice(0, 10), weekday: d.toLocaleDateString('en-US', { weekday: 'long' }) };
     })(),
     // Today's composed guidance — the same narrative/do/avoid the app shows.
     dailyGuidance: (() => {
@@ -107,15 +108,16 @@ export function buildConsultantPayload(chart, selfReport) {
       } catch { return null; }
     })(),
     // The month runs from its 节 and the year from 立春 (ENG1), so each carries its own dates: in January the
-    // year is still last year's until early February.
+    // year is still last year's until early February. The older version's chart has no dates, and none are sent.
     currents: {
       day: chart.currentFlowDay ? { element: chart.currentFlowDay.stemElement, persona: personaName(chart.currentFlowDay.stemTenGod?.zh) } : null,
       month: chart.currentFlowMonth ? { from: chart.currentFlowMonth.start, to: chart.currentFlowMonth.end, element: chart.currentFlowMonth.stemElement, persona: personaName(chart.currentFlowMonth.stemTenGod?.zh) } : null,
       year: chart.currentFlowYear ? { year: chart.currentFlowYear.year, from: chart.currentFlowYear.start, to: chart.currentFlowYear.end, element: chart.currentFlowYear.stemElement, persona: personaName(chart.currentFlowYear.stemTenGod?.zh) } : null,
     },
-    // This year's month-by-month flow: the twelve 节 months of the 立春 year, with their dates, compact.
+    // This year's month-by-month flow, compact. ENG1: the twelve 节 months of the 立春 year, with their dates.
+    // The older version: the Year page's map on twelve Western months.
     yearFlow: (() => {
-      try { return solarYearFlow(chart, new Date()); }
+      try { return ENG1 ? solarYearFlow(chart, new Date()) : yearEnergy(chart).map((m) => ({ m: m.label, el: m.element, level: m.level })); }
       catch { return null; }
     })(),
     // Life Chapters (canonical term — never "decades"/"luck pillars" in speech):

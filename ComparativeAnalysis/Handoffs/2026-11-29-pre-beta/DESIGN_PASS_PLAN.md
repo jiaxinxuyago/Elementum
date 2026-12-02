@@ -259,7 +259,17 @@ What follows from REL1: elementum.life is to be the older version in everything.
 
 ## 11 · ENG1 built (engine session `session_01YXTNNRuachg55GGbDKQYeC`, 2026-12-02)
 
-**ENG1 is ruled A (§10) and built; it is on a branch, not on `main`, and nothing is released.** The change sits on the branch `claude/blissful-lovelace-282u50` as three commits, each of which can be taken or dropped on its own. The first is what ENG1 A names (the year and the month). The second and third go beyond its words and wait for the owner's word (ENG1-D, ENG1-C in `PM_04` §3). Both sites build from `main` only, so readers see none of it until the branch is merged; merging releases it to elementum.life as well as the dev link, which REL1 says is to stay as it is, so the merge waits for the owner's word too.
+**ENG1 is ruled A (§10), built, and on `main` behind a release switch: the dev link's new version shows it; elementum.life is unchanged.**
+
+| Code | Ruling, given in this session on 2026-12-02 |
+|---|---|
+| ENG1-D | A: the day pillar turns at the reader's midnight, with ENG1 |
+| ENG1-C | A: the Consultant's context carries the year's and month's dates and the twelve 节 months, with ENG1 |
+| ENG1-REL | In the owner's words: "Merge to main now but pushed it to the dev link new version tab" |
+
+What follows from ENG1-REL with REL1 ("Elementum.life should stay as the older version for everything"): the change is merged to `main` behind `ENG1_LIVE = false` (`liveFlags.js`). `ENG1` (`designPass.js`) is on in the dev link's new version and off on elementum.life and in the dev bar's "before" view, which keep the older reckoning exactly. Checked: with the switch off, 5,832 charts and their Consultant contexts on each of six clocks (November 2026 to February 2028) are byte for byte what `main` gave before; and in a browser, with the clock at 15 January 2027, the elementum.life build reads 2027 丁未 · 辛丑 · 甲午, the dev build's new version 2026 丙午 (2026-02-04 to 2027-02-03) · 辛丑 · 甲午, and the dev build's "before" view 2027 丁未.
+
+**Still open, the owner's to rule (ENG1-LIVE, `PM_04` §3):** ENG1 A says "before 1 January", and elementum.life is on the older reckoning. From 1 January to 3 February 2027 its Consultant will take the Western year unless `ENG1_LIVE` is set to `true` before then (one line; then the older reckoning is deleted).
 
 *What the check found.* The calendar note in §9 is right about the year and too wide about the month, and there is a third fault it did not list. Measured against `periodOf` on every day of 2026 to 2028, at 00:30, noon and 23:30, on seven clocks:
 - **Year (as noted).** `currentFlowYear` came from the Western year, so it was a year ahead from 1 January to 立春: 33 or 34 days each year.
@@ -284,10 +294,10 @@ On the three dates asked for, the month pillar is the same before and after; onl
 
 *What a reader would notice.* Only the AI Consultant, and the pages no reader sees. For a sample chart (born 15 June 1990, Day Master 辛) on 15 January 2027 the Consultant's context changes from `year: 2027, Fire, The General` to `year: 2026, from 2026-02-04, to 2027-02-03, Fire, The Magistrate`: before, the Consultant would have spoken of the wrong persona for the year for 34 days. Your Almanac, Your reading, Life Chapters, Stars and Domains do not read these fields and do not change. The legacy pages (shown only with no chart) read the same fields: in January the old Year page would title the year 2026.
 
-*What was changed (branch only).*
+*What was changed.*
 1. `calculator.js`: `currentFlowAt(date)` reads the year, month and day the way `periodOf` does (the reader's own day; a 节's whole local day belongs to the month it opens; 立春 opens the year). `currentFlowYear.year` is the 立春 year number; the year and the month carry `start` and `end`. `ENGINE_VERSION` 6, so a chart cached that day recomputes. The birth chart is not touched. `periodOf` is not touched: the calculator cannot import it (the import would be circular), so `tools/qa-flow-calendar.mjs` holds the two together on every day of 2024 to 2030 in eight time zones (0 differences), and is added to `npm run check`.
 2. The day pillar counts calendar days, so it turns at the reader's midnight on every clock (the second commit).
-3. `consultantPayload.js` (the third commit): `currents.year` and `currents.month` carry their dates; `yearFlow` is the twelve 节 months of the 立春 year with their dates (the same branch elements and levels as before, which were laid on Western months); `today.date` is the reader's own date, not the UTC date. In late January this series is the year that is ending, as on the Almanac's Year page; if the owner would rather the Consultant always saw the twelve months ahead, that is a small change.
+3. `consultantPayload.js` (the third commit, read through `ENG1`): `currents.year` and `currents.month` carry their dates; `yearFlow` is the twelve 节 months of the 立春 year with their dates (the same branch elements and levels as before, which were laid on Western months); `today.date` is the reader's own date, not the UTC date. In late January this series is the year that is ending, as on the Almanac's Year page; if the owner would rather the Consultant always saw the twelve months ahead, that is a small change.
 
 Not changed: `temporal.js` `yearEnergy` and its Western month map stay for the legacy Year page (a comment says it is approximate). `monthGrid` and `flowWindows` do not use that map; they lay real day pillars on a Western month page.
 
@@ -295,7 +305,9 @@ Not changed: `temporal.js` `yearEnergy` and its Western month map stay for the l
 
 *Documentation (ENG1 A: "Make sure the documentation is updated").* `DEV_01` §2.8 (the current flow, new), §4 (the chart's three current flow entries) and §6 (version 6); `DEV_04` (the fix and its check); `INF_01` (the Consultant's context); `PM_04` §3 (ENG1 ruled; the rows below queued).
 
-*What is asked of the owner now.* ENG1-D: take the day at midnight (the second commit)? ENG1-C: take the Consultant's dates and 节 months (the third commit)? And the release: merge to `main` before 1 January, which changes the Consultant on elementum.life too.
+4. The release switch (the fourth commit): `ENG1_LIVE` in `liveFlags.js`, `ENG1` in `designPass.js`. The engine's default is the new calendar; `store/chartContext.jsx` turns the older reckoning on where `ENG1` is off (`setLegacyCurrentFlow`), and the cached chart remembers which reckoning made it, so the dev bar's switch and the release take effect the same day.
+
+*What is asked of the owner now.* ENG1-LIVE, above. ENG3, ENG4 and ENG5, below.
 
 **Seen while testing ENG1, outside it, not changed. Each is the owner's to rule (`PM_04` §3: ENG3, ENG4, ENG5).**
 - **The birth chart's day pillar depends on the device's time zone.** `calculator.js` counts the birth day in elapsed milliseconds from local 1 January 1900, so the same birth data gives the day before on some devices when the birth falls in the first hour after midnight (true solar time), sometimes the second hour. Measured over 19,596 births (the 15th of each month, 1950 to 2020, hours 0 to 22) against a plain calendar count: UTC 0; Shanghai 29 (the summer time years 1986 to 1991); Tokyo 8; Taipei 85; Berlin 271; Sydney 243; Los Angeles 468; New York 475; London 497; Bangkok 852; Seoul 899; Hong Kong 1,039; Auckland 1,101; Paris 1,147; Singapore and Kuala Lumpur 1,320 (6.7%). Example: 15 July 1990, 00:30 reads 辛巳 on a UTC device and 庚辰 on a London, New York or Shanghai device. The day pillar is the Day Master, so these readers get another chart. The golden regression runs on one clock and does not see it.
