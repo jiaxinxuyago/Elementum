@@ -260,7 +260,7 @@ function useModel(kind, date) {
 // V5 (DES_15 R2/R7): the page's cards read one at a time; the back row and the
 // hero stay above them. Layout only.
 const Leaves = ({ id, title, children }) => (V5_LIVE
-  ? <LeafReader id={id} title={title} track={false} units=".al-card" minChars={900} Use={Use}>{children}</LeafReader>
+  ? <LeafReader id={id} title={title} track={false} units=".al-card" minChars={DP2 ? 200 : 900} Use={Use}>{children}</LeafReader>
   : children);
 
 // ── the energy card, shared by the three pages ──────────────────────
@@ -319,7 +319,115 @@ function Hero({ el, sign, eyebrow, head, art = null, m = null }) {
 }
 
 // ── the Day ─────────────────────────────────────────────────────────
-export function AlmanacDay({ onBack }) {
+// ── the Almanac, laid out by the owner's rules of 2026-12-02 (UX-R1 to UX-R5, dev only) ─────────────
+// R1 the reading about the person first, nothing that explains the system · R2 at most two data marks in view ·
+// R3 one page, one job, and a reason to go on · R5 the technical reading is not thrown away: the general part is a
+// door to the Codex, the part read from this chart is the Advisor layer, locked with a line for the other tiers.
+const WHO = { day: 'today', month: 'this month', year: 'this year' };
+const CODEX_NOTE = { clashescombos: 'Clashes and combinations', voidbranch: 'Void days', fiveelements: 'The five elements', luckcycles: 'Decades and years' };
+function Advice({ m }) {
+  if (!m.rule?.text) return null;
+  return (
+    <div className="al-use al-advice"><div className="al-l"><span><svg className="al-brush" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 2.5l4 4-9.2 9.2-4-4z" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" /><path d="M8.3 11.7l4 4c-.6 2.4-2.6 4.6-6.3 5.6-1.6.4-3 .2-3.6-.2 1.6-.7 2.2-2 2.6-3.6.5-2.3 1.4-4.5 3.3-5.8z" fill="currentColor" /></svg>Advice</span></div><T u={m.rule} className="al-t al-use-t" /></div>
+  );
+}
+// the two parts of life a time touches most, each with one stroke. The rest are named in a line, never drawn.
+function TopAreas({ rows, hor, bare = false }) {
+  const lit = rows.filter((r) => r.lvl >= 1 && !r.held).sort((a, b) => b.lvl - a.lvl);
+  const top = lit.slice(0, 2); const rest = lit.slice(2); const quiet = rows.filter((r) => r.lvl < 1);
+  if (!top.length) return <p className="al-also">All eight parts of your life are quiet {WHO[hor]}.</p>;
+  return (
+    <>
+      <div className="al-top2">{top.map((r) => (
+        <div className={`al-area d-${r.dir}`} key={r.domain} role="group" aria-label={`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+          <div className="al-areahead"><Use id={DOMI[r.domain]} /><b>{r.domain}</b><em>{CUE[r.dir]}</em></div>
+          <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
+          {bare ? null : r.line ? <T u={r.line} /> : r.fav && !r.fav.draft ? <p className="al-t al-favline"><b>{r.fav.lean}</b> over {r.fav.over}</p> : null}
+        </div>))}</div>
+      {rest.length || quiet.length ? <p className="al-also">{rest.length ? `Also touched: ${rest.map((r) => r.domain).join(', ')}. ` : ''}{quiet.length ? `Quiet: ${quiet.map((r) => r.domain).join(', ')}.` : ''}</p> : null}
+    </>
+  );
+}
+// the two doors behind a reading: how it was read from this chart (Advisor), and the terms (the Codex)
+function Behind({ hor, tier, open, onToggle, onOpenCodex, codexKey = 'fiveelements' }) {
+  const { openUpgrade } = useUpgrade(); const adv = tier === 'advisor';
+  return (
+    <div className="al-card al-behind">
+      <div className="al-l"><span>Behind this reading</span></div>
+      <button type="button" className="al-door" aria-expanded={adv ? open : undefined} onClick={() => (adv ? onToggle() : openUpgrade?.('Advisor'))}>
+        <span className="al-doorseal" aria-hidden="true">解</span>
+        <span className="al-doortxt"><b>How {WHO[hor]} was read from your chart</b><small>The gates it touches, the energy under it and what it adds to your five energies{adv ? '' : '. With Advisor'}</small></span>
+        <span className={`al-doorgo${adv && open ? ' open' : ''}`} aria-hidden="true"><Use id={adv ? 'ico-chev-r' : 'ico-lock'} /></span>
+      </button>
+      {onOpenCodex ? (
+        <button type="button" className="al-door" onClick={() => onOpenCodex(codexKey)}>
+          <span className="al-doorseal" aria-hidden="true">典</span>
+          <span className="al-doortxt"><b>The terms, in the Codex</b><small>{CODEX_NOTE[codexKey] || 'How a chart is read'}</small></span>
+          <span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span>
+        </button>
+      ) : null}
+    </div>
+  );
+}
+// the Advisor layer: the technical reading of this period from this chart, kept whole
+function Workings({ m, who, what, season = false }) {
+  const e = m.energy; const L = m.landing;
+  return (
+    <>
+      <div className="al-card al-work"><div className="al-l"><span>The energy {who} carries</span><Loud n={m.loud} /></div>
+        <div className="al-row"><Dot el={e.el} size={44} sign={e.sign} /><div className="al-fx"><b>{e.el}{e.ground === 'matches' ? `, over ${e.gel}` : ''}</b><span><Use id={FNI[e.fn]} /> {e.fn} · {e.sign > 0 ? 'you grow it' : e.sign < 0 ? 'you release it' : 'you hold it even'}</span></div></div>
+        {e.ground !== 'matches' ? <div className="al-row" style={{ paddingLeft: 8 }}><Dot el={e.gel} size={32} sign={e.signGround} /><div className="al-fx"><b style={{ fontSize: 15 }}>{e.gel} underneath</b><span><Use id={FNI[e.fnGround]} /> {e.fnGround}</span></div></div> : null}
+        <T u={m.line} /><T u={m.ground} /></div>
+      <div className="al-card al-work"><div className="al-l"><span>Where it lands</span><span className="r">{m.rarity}</span></div>
+        <LandMap gel={e.gel} bonds={m.bonds} gates={m.gates} live={m.live} age={m.age} who={who} />
+        {L.clause ? <p className="al-t">{L.clause}</p> : null}</div>
+      <div className="al-card al-work"><div className="al-l"><span>Your five energies {what}</span></div><ChartToday c={m.chartToday} what={what} /></div>
+      {season && m.season ? <div className="al-card al-work"><div className="al-l"><span>What your birth season asks for</span></div>
+        <div className="al-slots">{m.season.map((x) => <span key={x.stem} className={`al-slot wash s-${x.state}`} style={{ color: `var(--${x.el})`, background: x.state === 'met' ? `var(--w${x.el})` : x.state === 'trace' ? `linear-gradient(to top, var(--w${x.el}) 25%, transparent 25%)` : undefined }}><Use id={`el-${x.el.toLowerCase()}`} /></span>)}
+          <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((x) => x.el).join(' and ')}. {m.season.some((x) => x.state === 'met') ? 'This month brings it.' : m.season.some((x) => x.state === 'trace') ? 'This month holds a trace.' : 'This month brings none.'}</span></div></div> : null}
+    </>
+  );
+}
+function DayFlow({ m, date, setDate, tier, onOpenCodex }) {
+  const seeker = isSeeker(tier); const adv = tier === 'advisor'; const L = m.landing; const [work, setWork] = React.useState(false);
+  const codexKey = m.isVoid ? 'voidbranch' : m.bonds.length ? 'clashescombos' : 'fiveelements';
+  return (
+    <Leaves id="almanac-day" title="Today">
+      <div className="al-card al-glance">
+        <Meter lift={m.lift} />
+        <T u={L.body} /><T u={L.echo} />
+        {m.isVoid ? <div className="al-row" style={{ gap: 8 }}><Sign kind="void" size={18} /><span className="al-t" style={{ fontSize: 13 }}>A Void day: what starts today arrives late or light.</span></div> : null}
+        <Advice m={m} />
+      </div>
+      {seeker ? <>
+        <div className="al-card"><div className="al-l"><span>Where today lands in your life</span></div><TopAreas rows={m.domains} hor="day" /></div>
+        <div className="al-card"><div className="al-l"><span>This week</span></div><Ribbon items={m.week} now={date} onPick={setDate} note="Tap a day to open it." /></div>
+      </> : <Lock tier="Seeker" what="The two parts of your life today touches most, and your week, open with Seeker." />}
+      {adv ? <div className="al-card"><div className="al-l"><span>Days to plan around</span><span className="r">the next five weeks</span></div>
+        <div className="al-list">{m.ahead.map((a) => <button type="button" key={a.date} className="al-li" onClick={() => setDate(a.date)}><span className="d">{fmt(a.date)}</span><Dot el={a.el} size={22} /><span>{a.head.text}</span></button>)}</div></div>
+        : seeker ? <Lock tier="Advisor" what="The days to plan around in the next five weeks open with Advisor." /> : null}
+      <Behind hor="day" tier={tier} open={work} onToggle={() => setWork((v) => !v)} onOpenCodex={onOpenCodex} codexKey={codexKey} />
+      {adv && work ? <Workings m={m} who="today" what="today" /> : null}
+    </Leaves>
+  );
+}
+function MonthFlow({ m, tier, onOpenCodex }) {
+  const seeker = isSeeker(tier); const adv = tier === 'advisor'; const L = m.landing; const [work, setWork] = React.useState(false);
+  return (
+    <Leaves id="almanac-month" title="This month">
+      <div className="al-card al-glance">
+        <Meter lift={m.lift} />
+        {seeker ? <><T u={L.body} /><T u={L.echo} /></> : null}
+        <Advice m={m} />
+      </div>
+      {seeker ? <div className="al-card"><div className="al-l"><span>Where this month lands in your life</span></div><TopAreas rows={m.domains} hor="month" /></div>
+        : <Lock tier="Seeker" what="What this month brings you, and the two parts of your life it touches most, open with Seeker." />}
+      <Behind hor="month" tier={tier} open={work} onToggle={() => setWork((v) => !v)} onOpenCodex={onOpenCodex} codexKey={m.bonds.length ? 'clashescombos' : 'fiveelements'} />
+      {adv && work ? <Workings m={m} who="the month" what="this month" season /> : null}
+    </Leaves>
+  );
+}
+export function AlmanacDay({ onBack, onOpenCodex }) {
   const { tier } = useChart(); const [date, setDate] = React.useState(() => isoDay(new Date()));
   const m = useModel('day', date); if (!m) return <main className="al"><Back label="Almanac · Day" onBack={onBack} /></main>;
   const t = atNoon(date); const seeker = isSeeker(tier); const adv = tier === 'advisor';
@@ -327,7 +435,8 @@ export function AlmanacDay({ onBack }) {
     <main className="al"><Sprite />
       <Back label="Almanac · Day" onBack={onBack} />
       <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${WDL[t.getDay()]} ${fmt(date)} · ${/^[AEIOU]/.test(m.energy.el) ? 'an' : 'a'} ${m.energy.el} day`} head={m.head} />
-      <Leaves id="almanac-day" title="Today">
+      {DP2 ? <DayFlow m={m} date={date} setDate={setDate} tier={tier} onOpenCodex={onOpenCodex} /> : null}
+      {DP2 ? null : <Leaves id="almanac-day" title="Today">
       <EnergyCard m={m} who="today" strip />
       <LandingCard m={m} who="today" />
       {seeker ? <>
@@ -338,13 +447,13 @@ export function AlmanacDay({ onBack }) {
       {adv ? <div className="al-card"><div className="al-l"><span>Days to plan around</span><span className="r">the next five weeks</span></div>
         <div className="al-list">{m.ahead.map((a) => <button type="button" key={a.date} className="al-li" onClick={() => setDate(a.date)}><span className="d">{fmt(a.date)}</span>{DP2 ? <Dot el={a.el} size={22} /> : <span style={{ color: `var(--${a.el})` }}><Use id={`el-${a.el.toLowerCase()}`} /></span>}<span>{a.head.text}</span></button>)}</div></div>
         : seeker ? <Lock tier="Advisor" what="The days to plan around in the next five weeks open with Advisor." /> : null}
-      </Leaves>
+      </Leaves>}
     </main>
   );
 }
 
 // ── the Month ───────────────────────────────────────────────────────
-export function AlmanacMonth({ onBack }) {
+export function AlmanacMonth({ onBack, onOpenCodex }) {
   const { tier } = useChart(); const m = useModel('month', isoDay(new Date()));
   if (!m) return <main className="al"><Back label="Almanac · Month" onBack={onBack} /></main>;
   const p = m.period;
@@ -352,7 +461,8 @@ export function AlmanacMonth({ onBack }) {
     <main className="al"><Sprite />
       <Back label="Almanac · Month" onBack={onBack} />
       <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={`${fmt(p.start)} to ${fmt(p.end)} · an ${m.energy.el} month`.replace(/an ([^AEIOU])/, 'a $1')} head={m.head} />
-      <Leaves id="almanac-month" title="This month">
+      {DP2 ? <MonthFlow m={m} tier={tier} onOpenCodex={onOpenCodex} /> : null}
+      {DP2 ? null : <Leaves id="almanac-month" title="This month">
       <EnergyCard m={m} who="the month" strip />
       {isSeeker(tier) ? <>
         <LandingCard m={m} who="this month" />
@@ -366,7 +476,7 @@ export function AlmanacMonth({ onBack }) {
         {DP2 ? null : <div className="al-card"><div className="al-l"><span>The month, day by day</span><span className="r">{m.marked.length} loud days</span></div><Ribbon items={m.days} now={m.today} bare note="Bars coloured by each day's energy. Signs mark the loud days." />
           <div className="al-list">{m.marked.map((a) => <div key={a.date} className="al-li"><span className="d">{fmt(a.date)}</span><Sign kind={a.sign} size={16} /><span>{a.head.text}</span></div>)}</div></div>}
       </> : <Lock tier="Seeker" what={DP2 ? 'Where the month lands, your domains and the season open with Seeker.' : 'Where the month lands, your domains, the season and every day of the month open with Seeker.'} />}
-      </Leaves>
+      </Leaves>}
     </main>
   );
 }
@@ -397,7 +507,7 @@ function YearSwitch({ items, which, onPick, onLocked }) {
     </div>
   );
 }
-function AlmanacYearB1({ onBack }) {
+function AlmanacYearB1({ onBack, onOpenCodex }) {
   const { tier, chart, birthData } = useChart(); const { openUpgrade } = useUpgrade();
   const today = isoDay(new Date());
   const [which, setWhich] = React.useState('now');
@@ -425,9 +535,10 @@ function AlmanacYearB1({ onBack }) {
       <Leaves id={`almanac-year-${item.which}`} title={y.name}>
         <div className="al-card yr-sec yr-first">
           {y.mantra ? <p className="yr-mantra"><small>{item.lived ? 'The line of that year' : 'A line to keep this year'}</small>{y.mantra}</p> : null}
+          <Meter lift={m.lift} />
           {y.free[0] ? <><h3>{y.free[0].title}</h3><p className="al-t">{y.free[0].text}</p></> : null}
         </div>
-        <div className="al-card"><div className="al-l"><span>{item.lived ? 'That year in eight measures' : 'The year in eight measures'}</span><span className="r">longer bar, more weight</span></div><Domains rows={m.domains} hor="year" bare /><Meter lift={m.lift} /></div>
+        <div className="al-card"><div className="al-l"><span>{item.lived ? 'Where that year landed in your life' : 'Where the year lands in your life'}</span></div><TopAreas rows={m.domains} hor="year" bare /></div>
         {y.free.slice(1).map(sec)}
         {y.closing ? <div className="al-card yr-close"><p>{y.closing}</p></div> : null}
         {!full && y.teaseSeeker && tier === 'free' ? <div className="al-card al-lock yr-tease"><h3>The rest of your year</h3><p className="al-t">{y.teaseSeeker}</p><button type="button" onClick={() => openUpgrade?.('Seeker')}>Open with Seeker</button></div> : null}
@@ -445,6 +556,8 @@ function AlmanacYearB1({ onBack }) {
         {adv && item.which === 'now' && m.decade ? <div className="al-card"><div className="al-l"><span>Your decade · year {m.decade.yearOf} of 10</span></div>
           <BeadCount k={m.decade.yearOf} n={10} />
           <div className="al-list">{m.ahead.map((a) => <div key={a.when} className="al-li"><span className="d">{a.when.length > 4 ? fmt(a.when) : a.when}</span>{a.el ? <Dot el={a.el} size={22} /> : <Use id="dom-love" />}<span>{a.text}</span></div>)}</div></div> : null}
+        {onOpenCodex ? <div className="al-card al-behind"><div className="al-l"><span>Behind this reading</span></div>
+          <button type="button" className="al-door" onClick={() => onOpenCodex('luckcycles')}><span className="al-doorseal" aria-hidden="true">典</span><span className="al-doortxt"><b>The terms, in the Codex</b><small>Decades and years</small></span><span className="al-doorgo" aria-hidden="true"><Use id="ico-arrow-r" /></span></button></div> : null}
       </Leaves>
     </main>
   );

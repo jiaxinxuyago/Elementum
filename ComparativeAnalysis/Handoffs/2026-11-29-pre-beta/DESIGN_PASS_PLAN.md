@@ -508,3 +508,16 @@ Read as rules:
 - **UX-R4, tiers.** Free: a personal portrait, at least two paragraphs filling two thirds of a phone screen, and one teaser. Seeker: the period's energy first, then the areas of life it touches most, read through the ten gods, the clashes and the stars, given only as conclusions.
 - **DV0 A stands, approved ("Otherwise, I'd approve this direction"),** with one change: the brush stroke on a bar is to be subtler, not a swift stroke from a big brush.
 - Words that decode the system inside existing Day and Month lines are content. They go to the coordinator. The layout can stop showing a decoding line. It cannot rewrite one.
+
+### Owner's follow-up, 2026-12-02 (UX-R5, where the technical readings go)
+
+The owner's words: "All the specific technical readings explaining how Bazi works, should be added in codex or provided after advisor tiers. Think of ways of how to navigate each knowledge points to Codex or locked advisor content".
+
+- **UX-R5.** A technical reading is not deleted. A general one (what a gate is, what a clash is) lives in the Codex. A specific one (how this day was read from this chart) is Advisor content. A reading page carries a quiet door to each: one to the Codex entry, one to the Advisor layer, locked with a teaser for the other tiers.
+
+### Build note, 2026-12-02: the Almanac rebuilt to UX-R1 to UX-R5, and the quieter stroke (dev only)
+
+- The full record, with the research, the crowding numbers before and after, the content the coordinator needs to write and the proposals for the other features: `ComparativeAnalysis/Handoffs/2026-12-02-reading-flow/READING_FLOW.md`.
+- Code: `DayFlow`, `MonthFlow`, `TopAreas`, `Behind`, `Workings`, `Advice` in `AlmanacViews.jsx`. The Year page takes the lift on its first card and two areas in place of eight bars. The Almanac reads one card at a time under the switch. `CodexScreen` opens at an entry it is asked for. `App.jsx` passes `openCodexAt` to the three pages.
+- `BrushLevel` is now a thin, even line of ink that thins only at its tail.
+- Not done: the short phone, charts other than the golden one, the other crowded features (compatibility 7 marks, energy page 5, domain page 4), the Year page's length for Advisor (31 cards).

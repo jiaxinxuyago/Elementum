@@ -12,7 +12,7 @@
 //   Void & Empty Branch · Yin/Yang Polarity.
 // ===================================================================
 
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useChart } from '../../store/chartContext.jsx';
 import { useUpgrade } from './UpgradeModal.jsx';
 import { Icon } from '../shared/icons';
@@ -129,7 +129,10 @@ const ENTRIES = [
 export default function CodexScreen({ onBack }) {
   const { chart, tier } = useChart();
   const { openUpgrade } = useUpgrade();
-  const [open, setOpen] = useState(() => new Set(['fourpillars']));
+  // a reading page can ask for one entry (UX-R5, owner 2026-12-02): it opens, and the page scrolls to it
+  const [asked] = useState(() => { try { const k = sessionStorage.getItem('elm.codex.open'); if (k) sessionStorage.removeItem('elm.codex.open'); return k || null; } catch { return null; } });
+  const [open, setOpen] = useState(() => new Set([asked || 'fourpillars']));
+  useEffect(() => { if (!asked) return; const el = document.querySelector(`[data-codex="${asked}"]`); if (el) el.scrollIntoView({ block: 'start' }); }, [asked]);
   const isFree = tier === 'free';
 
   const toggle = (k) => setOpen((s) => {
@@ -159,7 +162,7 @@ export default function CodexScreen({ onBack }) {
         const locked = isFree && e.tier === 'seeker';
         const chartRef = e.ref(chart);
         return (
-          <div key={e.key} style={{
+          <div key={e.key} data-codex={e.key} style={{
             background: cardstockBg, border: `1px solid ${paperHair}`,
             borderRadius: 14, marginBottom: 10, overflow: 'hidden',
           }}>

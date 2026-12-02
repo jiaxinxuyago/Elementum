@@ -1,6 +1,6 @@
 /* ELEMENTUM · the ink marks (owner DV0 A, 2026-12-02). See InkMarks.jsx. */
 .ink-level{ display:flex; flex-direction:column; gap:2px; width:100%; min-width:0; }
-.ink-level > svg{ display:block; width:100%; height:11px; overflow:visible; }
+.ink-level > svg{ display:block; width:100%; height:7px; overflow:visible; }
 .ink-ticks{ display:grid; width:100%; }
 .ink-ticks > i{ justify-self:end; width:2px; height:2px; border-radius:50%; background:#2f2a24; opacity:.32; }
 .ink-thread{ position:relative; display:block; width:100%; height:12px; }

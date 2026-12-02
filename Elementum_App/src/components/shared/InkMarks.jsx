@@ -21,7 +21,6 @@ import { useEffect } from 'react';
 import './inkMarks.css';
 
 const INK = '#2f2a24';
-const PAPER = '#f8f1e1';
 export const INK_TONE = { ink: INK, down: '#9e5540', open: '#587a4d', tested: '#9e5540', mixed: '#927750', quiet: INK, seal: '#a8402e' };
 
 // the two filters that roughen an edge the way a brush does. Added to the page once.
@@ -35,33 +34,30 @@ function ensureDefs() {
   svg.style.position = 'absolute';
   svg.innerHTML = '<defs>'
     + '<filter id="ink-rough" x="-8%" y="-40%" width="116%" height="180%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.5" xChannelSelector="R" yChannelSelector="G"/></filter>'
+    + '<filter id="ink-soft" x="-4%" y="-30%" width="108%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="1" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="0.7" xChannelSelector="R" yChannelSelector="G"/></filter>'
     + '<filter id="ink-rough2" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="2" seed="9" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4" xChannelSelector="R" yChannelSelector="G"/></filter>'
     + '</defs>';
   document.body.appendChild(svg);
 }
 const useInk = () => { useEffect(() => { ensureDefs(); }, []); };
 
-// one stroke: a blunt head at the left, a tail that runs thin to the right
+// one even line of ink: a soft round head, a steady body, and a tail that thins only over its last stretch.
+// Owner, 2026-12-02: "the ink-stroke on the bar should be more subtle than looking like a swift stroke from a big brush".
 const strokePath = (L, h) => {
-  const a = Math.min(8, L * 0.2); const f = (n) => n.toFixed(1);
-  return `M1,${f(h * 0.52)} C1,${f(h * 0.12)} ${f(a)},0.6 ${f(L * 0.28)},${f(h * 0.1)} C${f(L * 0.62)},${f(h * 0.2)} ${f(L * 0.86)},${f(h * 0.34)} ${f(L)},${f(h * 0.46)} `
-    + `C${f(L * 0.88)},${f(h * 0.64)} ${f(L * 0.6)},${f(h * 0.86)} ${f(L * 0.28)},${f(h * 0.93)} C${f(a)},${f(h)} 1,${f(h * 0.9)} 1,${f(h * 0.52)} Z`;
+  const f = (n) => n.toFixed(1); const t = Math.max(6, L - Math.min(16, L * 0.22));   // where the tail begins
+  return `M1.5,${f(h * 0.5)} C1.5,${f(h * 0.2)} 3,${f(h * 0.14)} 5,${f(h * 0.14)} L${f(t)},${f(h * 0.2)} C${f(t + (L - t) * 0.6)},${f(h * 0.26)} ${f(L)},${f(h * 0.42)} ${f(L)},${f(h * 0.5)} `
+    + `C${f(L)},${f(h * 0.58)} ${f(t + (L - t) * 0.6)},${f(h * 0.74)} ${f(t)},${f(h * 0.8)} L5,${f(h * 0.86)} C3,${f(h * 0.86)} 1.5,${f(h * 0.8)} 1.5,${f(h * 0.5)} Z`;
 };
 
 /** How much: a brush stroke `level` of `max` long. `tone` is a key of INK_TONE. */
 export function BrushLevel({ level = 0, max = 5, tone = 'ink', ticks = true }) {
   useInk();
-  const W = 150; const H = 11; const L = Math.max(10, (W * Math.min(level, max)) / max); const color = INK_TONE[tone] || INK;
+  const W = 150; const H = 7; const L = Math.max(10, (W * Math.min(level, max)) / max); const color = INK_TONE[tone] || INK;
   return (
     <span className="ink-level" aria-hidden="true">
       <svg viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none">
-        <path d={strokePath(W, H)} fill={INK} opacity=".08" />
-        {level > 0 ? (
-          <g filter="url(#ink-rough)">
-            <path d={strokePath(L, H)} fill={color} opacity=".9" />
-            <path d={`M${(L * 0.5).toFixed(1)},${(H * 0.4).toFixed(1)} L${(L * 0.93).toFixed(1)},${(H * 0.46).toFixed(1)}`} stroke={PAPER} strokeWidth=".9" opacity=".55" fill="none" />
-          </g>
-        ) : null}
+        <path d={strokePath(W, H)} fill={INK} opacity=".09" />
+        {level > 0 ? <path d={strokePath(L, H)} fill={color} opacity=".82" filter="url(#ink-soft)" /> : null}
       </svg>
       {ticks ? <span className="ink-ticks" style={{ gridTemplateColumns: `repeat(${max}, 1fr)` }}>{Array.from({ length: max }, (_, i) => <i key={i} />)}</span> : null}
     </span>

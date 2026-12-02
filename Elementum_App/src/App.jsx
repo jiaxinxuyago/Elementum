@@ -491,6 +491,8 @@ export default function App() {
   // 'profile') to the corresponding FLOW screen ('app-*'). Used as the
   // `onTabChange` callback by every DashboardShell render.
   const routeTab = (tabKey) => setScreen(`app-${tabKey}`);
+  // UX-R5 (owner 2026-12-02): a reading page can open the Codex at the entry that explains its terms
+  const openCodexAt = (key) => { try { if (key) sessionStorage.setItem('elm.codex.open', key); } catch { /* storage off */ } setScreen('app-codex'); };
 
   // Back handler: previous in the linear sequence, respecting conditionals
   // (so that a user on step5 who came through step4a returns to step4a).
@@ -608,6 +610,7 @@ export default function App() {
       rendered = (
         <DashboardShell active="today" onTabChange={routeTab} bg={PLATE_BG.day}>
           <DayPage
+            onOpenCodex={openCodexAt}
             onBack={goto('app-today')}
             onOpen={routeOpen}
           />
@@ -617,14 +620,14 @@ export default function App() {
     case 'app-month':
       rendered = (
         <DashboardShell active="today" onTabChange={routeTab} bg={PLATE_BG.month}>
-          <MonthPage onBack={goto('app-today')} />
+          <MonthPage onBack={goto('app-today')} onOpenCodex={openCodexAt} />
         </DashboardShell>
       );
       break;
     case 'app-year':
       rendered = (
         <DashboardShell active="today" onTabChange={routeTab} bg={PLATE_BG.year}>
-          <YearPage onBack={goto('app-today')} />
+          <YearPage onBack={goto('app-today')} onOpenCodex={openCodexAt} />
         </DashboardShell>
       );
       break;
