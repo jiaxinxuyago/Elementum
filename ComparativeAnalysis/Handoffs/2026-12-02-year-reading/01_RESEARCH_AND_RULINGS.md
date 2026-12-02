@@ -42,6 +42,31 @@ Language research (one agent, web): The Pattern (second person, present tense, n
 
 The owner answered YR1 to YR5 twice: to this session ("YR1 A · YR2 A · YR3 A · YR4 A · YR5 A") and in the design session (KICKOFF section 8: "YR1 C", and the years by tier). The order of the two is not known to this session. The owner's new direction (section 0b) came after this session's answers. Nothing is built on either reading of YR1 beyond the engine code, which serves both. The second sample page now asks: YT4 (the world's sign only, or both), YT5 (the table of years by tier) and YT6 ("after June": 1 July or the start of autumn). The year before is proposed in the past tense, in the Life Chapters "lived" register.
 
+## 0d · The direction is ruled (2026-12-02, about 21:00 UTC). This is the standing brief for the year reading.
+
+The owner's words to this session, in order, verbatim:
+
+1. "YT1 A · YT2 A · YT3 A Free and Seeker tier should also include the energy perspective and how the energy work with the user's energy dominance and blueprints. Now the language fits better but the reading is lack of depth. A year is a long time that could bring a lot of changes to a person. Dive deeper starting from free tiers and seeker tiers should also have analysis from energy reactions such as ten-god positioning and pattern (ie 食神制杀), energy 刑冲克害 plus the stars （天乙贵人）etc"
+2. "For advisor tier, explain how will the world change and what the energy is like for everyone from a deeper in depth perspective. Research about the yearly reading from well-known bazi and western psychic and curate your content more thoroughly and in-depth to give more juicy content"
+3. "YD1 A · YD2 A · YT4 B · YT5 A · YT6 A"
+
+The sample these rule on: https://claude.ai/artifact/VGhDkRPtJqnrZpqhZe9fuu (version 5: the Fire Horse year on the reference chart, all three tiers).
+
+| Code | Ruled | What it means |
+|---|---|---|
+| YT1 | A | The direction of the second sample: soft, personal, second person, a mantra line, no technical explanation. Write the Fire Horse and the Fire Goat years. |
+| YT2 | A | The world's 卦象 comes from 邵雍's year sequence (皇极经世 值年卦): 2025 革, 2026 同人, 2027 临, 2028 损. |
+| YT3 | A | The month ribbon and the decade strip stay with Advisor. |
+| YT4 | B | Both 卦象 (the owner's "YR1 C"): the world's sign, and under it the reader's own hexagram for the year (河洛理数, built), in the same soft voice. |
+| YT5 | A | Years by tier. Free: the year in progress, the portrait. Seeker: the year in progress with energy and domains, the year after as a portrait only once it opens, the year before in full in the past tense. Advisor: all three years in full with the 卦象. |
+| YT6 | A | The year after opens on 1 July. |
+| YD1 | A | The depth of version 3 onward. Free: how the year feels, how its energy meets the reader's own makeup, what the animal brings, the year by season, a closing line, one teaser. Seeker: the reactions between the year and the chart, the domains, the turning points with dates. |
+| YD2 | A | Seeker headings carry the classical name of what is at work (食神制杀) as a small mark, shown and never explained. |
+
+Advisor's world reading is ten short parts per year (the sign, the mood, what comes to light, what ends, work and money, who gathers, who is heard, the body of the world, how the year turns, what it asks of you), written fresh for each year from published readings East and West and the hexagram's own text. No event, place or person is named.
+
+What the research for the Advisor reading reached and did not: `Reading/Documents/REA_20_The_Year_Reading.md` §5.
+
 ## 1 · State
 
 - **Part A (ENG1) is not this session's.** It was built and merged by session_01YXTNNRuachg55GGbDKQYeC (KICKOFF section 0). This session had built the same fix in parallel before the correction arrived, reached the same pillars (15 Jan 2027 丙午 辛丑, 3 Feb 丙午 辛丑, 5 Feb 丁未 壬寅, clock UTC) and did not merge it. Leftover: the remote branch `claude/year-reading-calendar-fix` (one commit, deploys nowhere). The session was not permitted to delete it. It is safe to delete.

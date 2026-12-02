@@ -1,0 +1,178 @@
+# REA_20 · The Year Reading
+
+| | |
+|---|---|
+| **Scope** | What a year says to one reader: the year's name (element and animal), how it meets the reader's chart, the domains it moves, its turning points, and its 卦象. The reasoning system from BaZi, the tiers, the voice, the tables and where the words live. |
+| **Version** | 0.1 · 2026-12-02 (born on the owner's rulings of the day: ENG2 A, YR2 to YR5, YT1 to YT6, YD1, YD2). The rule is set. The words and most of the engine are not built yet (§9). |
+| **Owner rulings** | ENG2 A: "for every year, we not only show the element, but also show the 12 animal zodiac for each year, make sure both the illustration and and reading contains the zodiac animal and the element. In addition, 卦象 reading for each year should also be added for advisor tiers but remained locked with teasers for other tiers. This year reading rule must be applied and documented in the associated documentation. A thorough reading and reasoning system from Bazi for this should be established." The later words are in §6 and in `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/01_RESEARCH_AND_RULINGS.md` §0b and §0d. |
+| **Station** | Planned: `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json` (§8). Not created yet. |
+| **Engine** | `Elementum_App/src/engine/almanac/yearSign.js`, `heluo.js`, `lunarNewYear.js` (built, wired to no page). The calendar is `DEV_01` §2.8. |
+| **Record** | `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/` (the kickoff, the research with its sources, the samples, the rulings in the owner's words). |
+
+## §1 · What the year reading is
+
+A year is read for one person. It answers three questions in three tiers, and each tier is a complete reading of its own.
+
+| Tier | The question | What is read |
+|---|---|---|
+| Free | How will this year feel for me? | The portrait: a line to repeat, how the year feels, how its energy meets the reader's own makeup, what the animal brings, how the year changes by season, a closing line, and one teaser for Seeker. |
+| Seeker | What does it do in my life? | A line to repeat, the reactions between the year and the chart, the domains the year moves most, the turning points with dates, and one teaser for Advisor. Conclusions only. |
+| Advisor | What is the year for the world, and for me inside it? | Everything above, the world's 卦象 with its reading of the year for everyone, the reader's own 卦象 for the year, the month ribbon and the decade strip. |
+
+**Years by tier (YT5 A, YT6 A).** Free reads the year in progress. Seeker also reads the year before, in full and in the past tense, and the year after as a portrait only, from 1 July. Advisor reads all three in full with the 卦象.
+
+**The year** is the 立春 year (`DEV_01` §2.8). The Lunar New Year is shown as one plain line beside the 立春 date (YR3 A) and no pillar depends on it.
+
+## §2 · The name and the guardrail
+
+The year is named by the element of its stem and the animal of its branch: 丙午 is the Fire Horse year. Sixty names. Both the painting and the words carry the element and the animal (ENG2 A). The name goes on every year the app lists.
+
+**The animal is the year's sign and never the reader's (YR2 A, BIZ_07 pillar 1).** No reading names an animal for the reader. Where the year's branch meets the reader's birth-year branch, the reading speaks of the reader's first home and family.
+
+## §3 · The reasoning system
+
+The classics read a year stem first and branch second (三命通会 "岁用天元", 渊海子平 "岁君看干", 任铁樵 "然地支不可不究"). The element leads and the animal is the second voice. Every sentence of a year reading must trace to one of the eight layers below. The reader is shown the conclusion and never the layer.
+
+| # | Layer | The rule | Engine |
+|---|---|---|---|
+| 1 | The year's energy | The stem's element, and the function it is for this reader (its ten god to the Day Master, as one of the five functions). | `readPeriod` (`energy.fn`) |
+| 2 | The reader's makeup | How that energy sits in the chart: an energy the chart lacks, one that serves it, one it has too much of, or the core itself (`need`, `grow`, `heavy`, `even`, the three core states), read against the chart's dominance and band. | `energyState`, `buildEnergyChart` |
+| 3 | What the animal carries | The branch's hidden stems (渊海子平 地支藏遁歌), the main one as a second function under the first, and whether the two agree. How the stem sits on its branch (matches, feeds, drains, presses, resists). | `yearSign().carries`, `groundRelation` |
+| 4 | The reactions | The named patterns the year's ten god forms with the gods already in the chart and in the current decade (§3a). | to build |
+| 5 | Where the animal lands | The year's branch against the four gates: 合, 三合 and 半合, 冲, 刑, 害, and the same branch again. 破 is not read (任铁樵: "尤属不经，削之可也"). | `branchBonds` |
+| 6 | The year and you | Four rare meetings read against the day pillar and the decade, as the 子平 books do: the year equals the day pillar, the year opposes the day pillar in stem and branch (天克地冲), the year equals the decade pillar (岁运并临), the year equals the birth-year pillar (真太岁). | `yearSign().meetings` |
+| 7 | The stars | The stars the year's pillar brings that the chart does not already hold (天乙贵人, 将星, 空亡 and the rest of the Stars section's set). | `arrivingStars` |
+| 8 | The turning points | The three months of the year that move this chart most: the month that doubles the year's branch, the month that clashes it, and the loudest month for the chart, each with its 节 dates. | `flowMonths`, `readPeriod` |
+
+The folk 犯太岁 list by birth-year animal is not in 三命通会, 渊海子平 or 滴天髓 and is not used by name. Its branch cases are layer 5 on the first-home gate.
+
+### §3a · The reactions (layer 4)
+
+A reaction is read when the year's stem god meets a god that stands in the chart (a visible stem, or the main hidden stem of a branch) or in the current decade. Each is written twice where the Day Master's strength changes its meaning.
+
+| The year brings | Meets in the chart | Classical name | The conclusion it gives |
+|---|---|---|---|
+| 七杀 | 食神 | 食神制杀 | the reader's own craft and pleasure take the heat out of pressure |
+| 七杀 | 正印 or 偏印 | 杀印相生 | pressure turns into learning and standing |
+| 七杀 | 羊刃, a strong Day Master | 羊刃驾杀 | strength meets its match and becomes command |
+| 七杀 or 正官 | the other of the two, in chart or decade | 官杀混杂 | two authorities at once, and a choice between them |
+| 七杀 or 正官 | 正财 or 偏财 | 财生官杀 | what was built is spent on the challenge |
+| 正官 | 伤官 | 伤官见官 | the urge to speak out against the rule that binds |
+| 正官 | 正印 or 偏印 | 官印相生 | duty brings trust and a place |
+| 食神 | 偏印 | 枭神夺食 | overthinking takes the joy out of making |
+| 食神 or 伤官 | 正财 or 偏财 | 食伤生财 | talent finds its market |
+| 食神 | 七杀 | 食神制杀 | the reader gets the better of an old pressure |
+| 伤官 | 正印 | 伤官配印 | a sharp voice gains a discipline |
+| 正财 or 偏财 | 比肩 or 劫财 | 比劫夺财 | gains are shared, contested or lent away |
+| 正财 or 偏财 | 正印 or 偏印 | 财坏印 | wanting more pulls against rest and study |
+| 正财 or 偏财 | 食神 or 伤官 | 食伤生财 | effort turns into income |
+| 正印 or 偏印 | 食神 | 枭神夺食 | caution quiets the reader's own voice |
+| 正印 or 偏印 | 七杀 or 正官 | 杀印相生, 官印相生 | support arrives through the people above |
+| 正印 or 偏印 | 正财 or 偏财 | 财坏印 | practical demands interrupt recovery |
+| 比肩 or 劫财 | 正财 or 偏财 | 比劫夺财 | peers arrive, and so do rivals for the same prize |
+| 比肩 or 劫财 | a weak Day Master | 比劫帮身 | allies give the reader their footing back |
+| any | the year feeds an element the chart has too much of | (the element cycle) | where the year costs |
+
+Sources: 子平真诠 and 滴天髓阐微 for the pattern names, 三命通会 卷二 for the year against the chart. This table is the rule. Its detection is not built (§9).
+
+### §3b · From layers to domains
+
+A domain is read when one of layers 1, 4, 5, 6 or 7 points at it: the year's function rules it (the Almanac's `RULING` table), a gate the animal lands on stands for it (`GATE_DOMAIN`), or an arriving star belongs to it. The Seeker reading shows the domains the year moves most, at most five, each as one paragraph that folds together everything that points there.
+
+## §4 · The 卦象
+
+Two are read, both for Advisor (YT4 B). Neither reading describes the figure or explains how it is found (owner: "we do not want any explanation on how the 卦象 looks, just show what it is and what it represents").
+
+### §4a · The world's sign (YT2 A)
+
+From 邵雍's 皇极经世 as it is commonly reconstructed: the sixty-year hexagram 鼎 opens on 甲子 1984, and the years walk the 先天 circle one hexagram a year, passing over 乾, 坤, 坎 and 离.
+
+| Year | Pillar | Sign | Year | Pillar | Sign |
+|---|---|---|---|---|---|
+| 2024 | 甲辰 | 丰 | 2029 | 己酉 | 节 |
+| 2025 | 乙巳 | 革 | 2030 | 庚戌 | 中孚 |
+| 2026 | 丙午 | 同人 | 2031 | 辛亥 | 归妹 |
+| 2027 | 丁未 | 临 | 2032 | 壬子 | 睽 |
+| 2028 | 戊申 | 损 | | | |
+
+Two published lists agree on every year from 2020 to 2032, and a Taiwan column names 同人 for 丙午 2026. The yearly step is a later popular reconstruction and no classical commentator was found for it. Lists diverge after 2043. The table is entered by hand for the years in scope and is not computed.
+
+It is read with the age it stands in: 九紫离火运, 2024 to 2043.
+
+**The reading** is how the year changes the world and what it is like for everyone (owner: "a higher-level, universal reading on how the year will impact the world and people as an entirety … Do a overall psychic prediction here and avoid concrete event predictions"). Ten short parts, the same for every reader: the sign, the mood, what comes to light, what ends, work and money, who gathers, who is heard, the body of the world, how the year turns, what it asks of you. It is written fresh for each year from three grounds, and each claim must stand on at least one: the hexagram's own judgment, image and lines in the 周易; the year's pillar and its age (the elements that rise and fall, the 纳音, the traditions attached to the pillar); and published readings of the year by BaZi and feng shui practitioners and by Western astrologers. No event, place, person, date or market is named.
+
+### §4b · The reader's own hexagram (YT4 B)
+
+By 河洛理数, from the eight characters. The method, its source (《河洛真数》, 1592), the worked examples used as tests, and the school choices are in the record §0 and §2a, and in `heluo.js`. In short: the pillars' numbers give a birth hexagram and its ruling line, each line rules six or nine years, and one line moves each year. It needs the birth hour. A reader without one has no hexagram of their own, and the card says so.
+
+The reading is one paragraph for the hexagram and one for the reader's line (64 and 384 units), in the same voice as the rest: what this year is for the reader, drawn from the hexagram's own image, with no account of the figure.
+
+## §5 · Sources
+
+Classical: 三命通会 卷二 (论太岁, 总论岁运), 渊海子平 (论太岁吉凶, 地支藏遁歌), 滴天髓阐微 (岁运, 任铁樵 on 刑, 害 and 破), 子平真诠, 周易, 《河洛真数》 起例. Links and quoted passages: the record §2, §3.
+
+Language: The Pattern (second person, present tense, no astrology words, one tension per passage, a permission at the end), CHANI and Co-Star (one line to repeat). Links: the record §0b.
+
+Not verified: the wording of the 1632 《河洛理数》, the age of the five-fold 犯太岁 list, who fixed the 皇极 yearly step, a verbatim classical sentence for the 立春 year start. No YouTube, TikTok or Instagram transcript could be opened, and several well-known practitioners publish sign-by-sign pieces only.
+
+## §6 · The voice
+
+The owner's law for this section (2026-12-02): "The yearly reading should also be read as daily mantras and mean to be soft, personal, and sometimes inspirational and motivating, most importantly emotionally resonating. NO technical explanations." And: "Do not explain the technicalities and the system, only reveal the readings." And: "A year is a long time that could bring a lot of changes to a person. Dive deeper."
+
+This sets aside, for the year reading only, the earlier line that a reading says how to use a period and never looks ahead. The year reading looks ahead, softly.
+
+**Do**
+1. Speak to "you", in the present tense, in plain statements.
+2. Open each reading with a line to repeat: one clause, under twelve words, a vow or a permission.
+3. Start from a line the reader feels seen by, then hold one tension per paragraph.
+4. Name feelings and places in everyday words: sleep, shoulders, the table, the door.
+5. Make the year the one that acts: it asks, brings, hands, softens.
+6. Pair every hard thing with what eases it.
+7. Show change across the year: the seasons, the turning points.
+8. End each tier on a permission or an instruction the reader can keep.
+
+**Do not**
+1. No stems, branches, ten gods, clashes or any mechanism in a sentence. The classical name of a reaction may stand beside a Seeker heading as a small mark, shown and never explained (YD2 A).
+2. No concrete event, date of an outcome, sum of money, illness or break-up. The turning points give dates of a mood, never of an event.
+3. No fate, destiny, lucky, fortune, verdict. No em dash, no semicolon, no italic, no hedges. The bans of REA_16 stand.
+4. No paragraph of praise without friction, and no warning without a way through.
+5. No animal for the reader (§2).
+
+The approved exemplar is version 5 of the sample page, kept in the record: https://claude.ai/artifact/VGhDkRPtJqnrZpqhZe9fuu.
+
+## §7 · The page
+
+The design director lays out the Year page and paints the year signs. This document and its engine supply the data and the words. The data one year hands the page (`yearSign`, to be extended as the layers are built): the dates, the pillar, the element, the animal, the Lunar New Year, what the animal carries, the meetings, the reader's hexagram, and for each tier the resolved paragraphs in order. A line that does not fit a layout comes back to the words, not into the screen.
+
+## §8 · Where the words will live
+
+One station file, `TEMPLATED/tpl_year.json`, station first, with these key families. A unit that is written for one year carries the pillar in its key.
+
+| Family | Key | Count |
+|---|---|---|
+| The line to repeat | `mantra.<pillar>.<function>.<state>` | about 23 a year |
+| How the year feels | `feel.<pillar>.<function>.<state>` | about 23 a year |
+| The reader's makeup | `makeup.<pillar>.<function>.<state>.<band>` | about 35 a year |
+| What the animal brings | `animal.<pillar>.<landing or none>` | about 25 a year |
+| The year by season | `seasons.<pillar>.<function>.<sign>` | about 15 a year |
+| The reactions | `react.<name>.<strong or weak>` | about 40, once |
+| The domains | `domain.<god>.<Domain>`, `domain.land.<kind>.<gate>`, `domain.star.<id>` | about 180, once |
+| The turning points | `turn.<kind>.<sign>` | about 12, once |
+| The year and you | `meet.<key>` | 4, once |
+| The lunar line, the teasers | `lunar`, `tease.<tier>` | about 6 |
+| The world's sign | `world.<pillar>.<part>` | 10 a year |
+| The reader's hexagram | `hex.<number>`, `hex.<number>.<line>` | 448, once |
+
+About 130 units a year and about 690 written once. The two years in scope come to about 950 units.
+
+## §9 · Built and not built
+
+Built (engine only, wired to no page): the year's dates and name, the Lunar New Year table, what the animal carries, the four meetings, the reader's hexagram for a year with its tests.
+
+Not built: the reactions of §3a, the turning points, the world's sign table in code, the resolver that orders a tier's paragraphs, the station file and every word in it, the page, the tier gates, the year before and the year after. Nothing a reader sees has changed.
+
+## §10 · Log
+
+| Date | Change | Ruling |
+|---|---|---|
+| 2026-12-02 | Born: the three tiers, the eight layers, the two 卦象, the voice, the key families | owner ENG2 A, YR2 A, YR3 A, YR4 A, YT1 A, YT2 A, YT3 A, YT4 B, YT5 A, YT6 A, YD1 A, YD2 A (2026-12-02) |
