@@ -277,3 +277,15 @@
 @media (max-height: 700px){ .dp-stepsign{ top:18px; } .dp-stepsign svg{ width:44px; height:44px; } }
 /* the step counter keeps a soft halo of paper where it crosses a step painting */
 .dp-stepcount{ text-shadow:0 0 2px #F1E9D6, 0 0 7px #F1E9D6, 0 0 13px #F1E9D6, 0 0 20px #F1E9D6; color:#5a5048 !important; }
+/* BETA 1 · the Guidance scroll, two actions kept apart (owner 2026-12-02).
+   READ is a plain block button with a book and no arrow, so it is not taken for a slider.
+   SLIDE lives under the scroll: a chevron at each end of the seal row, the seals, and one line that says so. */
+.jny .gh-scene .gh-read{ align-self:flex-start; display:inline-flex; align-items:center; gap:9px; margin:4px 6px 0; padding:11px 16px 11px 13px; border-radius:11px; background:#26221D; color:#F3EDDF; font-family:Cinzel,Georgia,serif; font-size:10px; letter-spacing:2.2px; text-transform:uppercase; box-shadow:0 5px 14px rgba(40,30,20,.24); }
+.jny .gh-scene .gh-read svg{ width:16px; height:16px; flex:none; }
+.jny .gh .gh-unroll{ display:inline-flex; align-items:center; gap:4px; margin-top:12px; padding:7px 8px 7px 12px; border-radius:999px; border:1px solid rgba(107,83,57,.45); font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2px; text-transform:uppercase; color:var(--bronzeDark); }
+.jny .gh .gh-unroll svg{ width:13px; height:13px; }
+.jny .gh-nav{ display:flex; align-items:center; justify-content:center; gap:14px; }
+.jny .gh .gh-chev{ width:34px; height:34px; border-radius:50%; border:1px solid rgba(43,39,34,.55); color:var(--ink); display:flex; align-items:center; justify-content:center; background:rgba(248,241,225,.7); }
+.jny .gh .gh-chev svg{ width:16px; height:16px; }
+.jny .gh .gh-chev:disabled{ opacity:.28; cursor:default; }
+.jny .gh-hint{ margin:-4px 0 0; text-align:center; font-family:'EB Garamond',Georgia,serif; font-size:12.5px; color:var(--inkLight); }

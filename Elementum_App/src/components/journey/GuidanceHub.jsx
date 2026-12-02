@@ -18,7 +18,7 @@
 //   'path'  a path that descends from the sign through the four lenses
 // Dev link only (DP2). The layout is read from localStorage 'elm.dev.gh'.
 // ===================================================================
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 import { SectionArt, STAR_FAMILY, dmArt, sectionArt } from './inkArt.jsx';
 
@@ -33,7 +33,16 @@ const variantOf = () => { try { const v = localStorage.getItem('elm.dev.gh'); re
 
 export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, tier, onOpenSection, onOpenRoute, onUpgrade, Use, DOM }) {
   const [variant, setVariant] = useState(variantOf);
-  const reel = useRef(null); const [at, setAt] = useState(0);
+  const reel = useRef(null); const [at, setAt] = useState(0); const [edge, setEdge] = useState('start');
+  // once a session the scroll moves a little and settles, to show that it slides (not with reduced motion)
+  useEffect(() => {
+    const r = reel.current; if (!r || variant !== 'scroll') return undefined;
+    let seen = false; try { seen = sessionStorage.getItem('elm.gh.nudge') === '1'; } catch { /* storage off */ }
+    if (seen || (typeof window !== 'undefined' && window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)) return undefined;
+    const a = setTimeout(() => r.scrollTo({ left: 64, behavior: 'smooth' }), 700); const b = setTimeout(() => r.scrollTo({ left: 0, behavior: 'smooth' }), 1500);
+    try { sessionStorage.setItem('elm.gh.nudge', '1'); } catch { /* storage off */ }
+    return () => { clearTimeout(a); clearTimeout(b); };
+  }, [variant]);
   const heavy = depth.dm.pages.filter((p) => p.seats.length).slice(0, 2);
   const chap = (String(depth.chapters.chapters.find((c) => c.key === depth.chapters.gateNow)?.name || '').match(/Early|Rising|Home|Late/) || ['Rising'])[0];
   const S = depth.stars; const guests = [...S.help, ...S.test, ...S.arriving];
@@ -82,8 +91,12 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
   // The handscroll (owner 2026-12-01): one long scroll unrolled sideways between its two rollers.
   // It opens on the reader's sign, then four scenes, each marked with a vermilion seal.
   if (variant === 'scroll') {
-    const onScroll = () => { const r = reel.current; if (!r) return; const kids = [...r.querySelectorAll('.gh-scene')]; const mid = r.scrollLeft + r.clientWidth / 2; let best = 0; kids.forEach((k, i) => { if (k.offsetLeft <= mid) best = i; }); setAt(best); };
-    const go = (i) => { const k = reel.current?.querySelectorAll('.gh-scene')[i]; if (k) reel.current.scrollTo({ left: k.offsetLeft - 28, behavior: 'smooth' }); };
+    // Two actions, kept apart (owner 2026-12-02): SLIDING the scroll belongs to the row under it (the two
+    // chevrons, the four seals, a swipe); READING belongs to the scene (a plain button with a book, no arrow,
+    // so it cannot be taken for a slider). The four stops: the scroll's opening, then each later scene.
+    const stops = () => { const r = reel.current; if (!r) return [0]; const max = r.scrollWidth - r.clientWidth; return [...r.querySelectorAll('.gh-scene')].map((k, i) => (i === 0 ? 0 : Math.min(max, k.offsetLeft - 28))); };
+    const onScroll = () => { const r = reel.current; if (!r) return; const st = stops(); const max = r.scrollWidth - r.clientWidth; let best = 0; st.forEach((x, i) => { if (x <= r.scrollLeft + 40) best = i; }); if (r.scrollLeft >= max - 4) best = st.length - 1; setAt(best); setEdge(r.scrollLeft < 8 ? 'start' : r.scrollLeft >= max - 4 ? 'end' : ''); };
+    const go = (i) => { const st = stops(); const k = Math.max(0, Math.min(st.length - 1, i)); reel.current?.scrollTo({ left: st[k], behavior: 'smooth' }); };
     return (
       <div className="gh gh-scrollv">
         {head}
@@ -95,7 +108,7 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
               <small>The scroll opens with</small>
               <b>{archetype}</b>
               <span>and your five energies</span>
-              <em>Unroll <Use id="ico-arrow-r" /></em>
+              <button type="button" className="gh-unroll" onClick={() => go(1)}>Unroll <Use id="ico-chev-r" /></button>
             </div>
             {lenses.map((l) => (
               <button type="button" key={l.key} className="gh-scene" onClick={() => onOpenSection(l.key)}>
@@ -108,15 +121,20 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
                   </span>
                 </span>
                 <span className="gh-l">{l.line}</span>
-                <span className="gh-go">Read {l.name}<span className="readcirc sm"><Use id="ico-arrow-r" /></span></span>
+                <span className="gh-read"><Use id="tab-reading" />Read {l.name}</span>
               </button>
             ))}
             <span className="gh-rod end" aria-hidden="true" />
           </div>
         </div>
-        <div className="gh-idx" role="tablist" aria-label="The four readings">
-          {lenses.map((l, i) => <button type="button" key={l.key} role="tab" aria-selected={i === at} className={i === at ? 'on' : ''} onClick={() => go(i)} aria-label={l.name}>{l.seal}</button>)}
+        <div className="gh-nav">
+          <button type="button" className="gh-chev" onClick={() => go(at - 1)} disabled={edge === 'start'} aria-label="Slide the scroll back"><Use id="ico-chev-l" /></button>
+          <div className="gh-idx" role="tablist" aria-label="The four readings">
+            {lenses.map((l, i) => <button type="button" key={l.key} role="tab" aria-selected={i === at} className={i === at ? 'on' : ''} onClick={() => go(i)} aria-label={l.name}>{l.seal}</button>)}
+          </div>
+          <button type="button" className="gh-chev" onClick={() => go(at + 1)} disabled={edge === 'end'} aria-label="Slide the scroll on"><Use id="ico-chev-r" /></button>
         </div>
+        <p className="gh-hint">Slide the scroll, or tap a seal to jump.</p>
         {tools}
         {devSwitch}
       </div>

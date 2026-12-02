@@ -282,9 +282,11 @@ export function AlmanacMonth({ onBack }) {
             <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((s) => s.el).join(' and ')}. {m.season.some((s) => s.state === 'met') ? 'This month brings it.' : m.season.some((s) => s.state === 'trace') ? 'This month holds a trace.' : 'This month brings none.'}</span></div></div> : null}
         <div className="al-card"><div className="al-l"><span>Your domains</span></div><Domains rows={m.domains} hor="month" /></div>
         <div className="al-card"><div className="al-l"><span>Your chart this month</span></div><ChartToday c={m.chartToday} what="the month" /></div>
-        <div className="al-card"><div className="al-l"><span>The month, day by day</span><span className="r">{m.marked.length} loud days</span></div><Ribbon items={m.days} now={m.today} bare note="Bars coloured by each day's energy. Signs mark the loud days." />
-          <div className="al-list">{m.marked.map((a) => <div key={a.date} className="al-li"><span className="d">{fmt(a.date)}</span><Sign kind={a.sign} size={16} /><span>{a.head.text}</span></div>)}</div></div>
-      </> : <Lock tier="Seeker" what="Where the month lands, your domains, the season and every day of the month open with Seeker." />}
+        {/* Beta 1 (owner 2026-12-02): "a calendar view of the month reading is not necessary, we only need an
+            overview of the month like the Today's reading". The day by day card stays on elementum.life until release. */}
+        {DP2 ? null : <div className="al-card"><div className="al-l"><span>The month, day by day</span><span className="r">{m.marked.length} loud days</span></div><Ribbon items={m.days} now={m.today} bare note="Bars coloured by each day's energy. Signs mark the loud days." />
+          <div className="al-list">{m.marked.map((a) => <div key={a.date} className="al-li"><span className="d">{fmt(a.date)}</span><Sign kind={a.sign} size={16} /><span>{a.head.text}</span></div>)}</div></div>}
+      </> : <Lock tier="Seeker" what={DP2 ? 'Where the month lands, your domains and the season open with Seeker.' : 'Where the month lands, your domains, the season and every day of the month open with Seeker.'} />}
       </Leaves>
     </main>
   );
