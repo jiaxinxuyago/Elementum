@@ -17,6 +17,7 @@ import { useState, useRef } from 'react';
 import './depth.css';
 import { EnergyChaptersPage } from './ChaptersViews.jsx';
 import { DP2, SectionArt, STAR_FAMILY } from './inkArt.jsx';
+import { GatesFigure, ShareFigure, SeasonFigure, SeekEase } from './BlueprintFigures.jsx';
 
 const GATE_NAME = { year: 'Early', month: 'Rising', day: 'Home', hour: 'Late' };
 const GATE_AGES = { year: 'birth–15', month: '16–34', day: '35–47', hour: '48 on' };
@@ -285,7 +286,7 @@ export function StarsPage({ S, tier, onUpgrade, Use }) {
 // ── Energy Blueprint ─────────────────────────────────────────────────
 const Lab = ({ children }) => <b className="el-funclab">{children}</b>;
 const Meta = ({ children }) => <span className="dp-seatmeta">{children}</span>;
-export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null }) {
+export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null, cols = null, shares = null }) {
   const head = (
     <div className="cardstock dp-head dp-deep">{art ? <SectionArt src={art} shape="band wide" /> : null}<span className="laylab">{tier !== 'advisor' && <Use id="ico-lock" className="dp-labic" />}YOUR ENERGY BLUEPRINT</span><span className="serifline el-teasetitle dp-title">{B.title}</span>
       <p className="body2" style={{ margin: 0 }}>The decoding of your chart: why the rest of your reading comes out the way it does.</p></div>
@@ -299,6 +300,55 @@ export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null 
     </>
   );
   const { structure: s, runs: r, seen, pairs } = B;
+  // BP1 A (owner 2026-12-01, dev only): seven cards, each part opening with a figure made of the chart's own signs
+  if (cols && B.fig) {
+    const month = cols.find((c) => c.key === 'month'); const hasSeason = !!r.season || r.needs.length > 0;
+    const se = <SeekEase seek={seek} ease={ease} Use={Use} />;
+    return (
+      <>
+        {head}
+        <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">1 · Your structure</span>
+          <GatesFigure cols={cols} mode="structure" pick={B.fig.pick} Use={Use} />
+          <U u={s.reading} />
+          <Meta>why · the revealed-stem rule</Meta><U u={s.rule} />
+          <p className="elpos-domread dp-text"><Lab>{s.statusLabel}</Lab> {s.status.text}{s.status.draft ? <span className="dp-draft">draft</span> : null}</p>
+          {s.rescue && <><Meta>{s.rescue.label}</Meta><U u={s.rescue} /></>}
+        </div>
+        <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">2 · What your chart runs on and lacks</span>
+          <ShareFigure shares={shares} top={B.fig.top} Use={Use} />
+          <p className="elpos-domread dp-text"><Lab>Strongest.</Lab> {r.strongest.text}{r.strongest.draft ? <span className="dp-draft">draft</span> : null}</p>
+          {r.missing.length > 0 && <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Missing.</Lab></p>}
+          {r.missing.map((x) => <div key={x.god}><Meta>{x.label}</Meta><U u={x} /></div>)}
+          {hasSeason ? null : se}
+        </div>
+        {hasSeason ? (
+          <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">2 · What your season asks</span>
+            <SeasonFigure col={month} asks={B.fig.asks} hourUnknown={cols.some((c) => c.unset)} Use={Use} />
+            {r.season && <><p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Your season · 调候.</Lab></p><Meta>{r.seasonCell.name} · 穷通宝鉴</Meta><U u={r.season} />{r.bridge && <U u={r.bridge} />}</>}
+            {r.needs.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
+            {se}
+          </div>
+        ) : null}
+        <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">3 · Seen</span>
+          <GatesFigure cols={cols} mode="plain" Use={Use} />
+          <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>In plain view.</Lab></p>
+          {seen.plain.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
+        </div>
+        <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">3 · Unseen</span>
+          <GatesFigure cols={cols} mode="inside" Use={Use} />
+          <p className="elpos-domread dp-text" style={{ marginBottom: 0 }}><Lab>Inside.</Lab></p>
+          {seen.inside.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
+          <U u={seen.close} />
+        </div>
+        <div className="cardstock dp-bp dp-bpf"><span className="dp-stepey">4 · Pairings and clashes</span>
+          <GatesFigure cols={cols} mode="ties" bonds={pairs.bonds} Use={Use} />
+          {pairs.pairs.map((x) => <div key={x.key}><Meta>{x.label}</Meta><U u={x} /></div>)}
+          {pairs.bonds.map((x, i) => <div key={x.key + i}><Meta>{x.label}</Meta><U u={x} /></div>)}
+          {pairs.noneHard && <U u={pairs.noneHard} className="body2 el-domlock dp-note" />}
+        </div>
+      </>
+    );
+  }
   return (
     <>
       {head}

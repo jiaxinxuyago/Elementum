@@ -327,3 +327,18 @@ Not changed: `temporal.js` `yearEnergy` and its Western month map stay for the l
 - YS1 A: the Fire Horse year painting is approved. The Fire Goat is painted before 4 February 2027, each later year as it comes.
 - EN1 A: the energy page cover with the Day Master strip as a vertical box is approved.
 
+
+### Build note, 2026-12-02: BP1 A, the Blueprint's paid pages (dev only)
+
+- **Seven cards.** The head, then six parts: 1 Your structure, 2 What your chart runs on and lacks, 2 What your season asks, 3 Seen, 3 Unseen, 4 Pairings and clashes. A chart with no season cell keeps Seek and Ease on the first part 2 card and shows six.
+- **A figure opens each part**, built only from signs the app already has (`src/components/journey/BlueprintFigures.jsx`):
+  - structure: the four gates, stems over branches, the Month branch marked "strongest seat", its hidden stems under it with the one that names the structure lit, and "shows here" on the stems it shows on (the same count the rule line states);
+  - runs on and lacks: the five ink dot signs sized by the shares the wheel shows, the leading one or two lit;
+  - season: the birth month's branch, then a stem seal for each stem the season asks for, with its rank and where it sits (on show, inside, hidden deep, not in your chart);
+  - seen and unseen: the same four gates with the stems lit, then with the branches lit;
+  - pairings: the four branches with a line for each tie, solid above the row for binds and joins, dashed below for clashes, punishments, harms and repeats;
+  - Seek and Ease use the ink dot signs.
+- **Data.** `resolveBlueprint` now also returns `fig` (leading elements, the season's asks, the structure's picked stem) and each bond carries `kind` and `gates`. No reading text changed. The shares come from the journey model, the gates from `buildPillars`.
+- **Unchanged:** the free and Seeker locked rows (PB-A2 A), the "before" view (old five cards), elementum.life.
+- **Checked:** golden, B, Balanced and a no-hour chart, as Advisor, at 390x844 and 390x667, cards and one page. No sideways overflow, no page errors.
+- **Not done:** the head card is still a title and a painting alone; the missing characters (ten gods) have no sign of their own, so the "Missing" lines have no figure; a chart with four ties on one side of the row has not been seen on a phone.

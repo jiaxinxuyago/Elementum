@@ -75,6 +75,7 @@ import { DOMAINS_CONTENT } from '../../content/domains.js';
 import { DomainsHub, DomainPage, DomainTiles } from './DomainsViews.jsx';
 import GuidanceHub from './GuidanceHub.jsx';
 import { DepthBeats, DomainsHubPage, DomainReadingPage, ChaptersPage, StarsPage, BlueprintPage } from './DepthViews.jsx';
+import { buildPillars } from '../reading/pillars.js';
 import { resolveChapters, resolveStars, resolveBlueprint, resolveDomainView } from '../reading/depthResolve.js';
 import { SLOT_RANK } from '../../content/positions.js';
 import { PAIR_CELLS } from '../../content/pairs.js';
@@ -591,6 +592,9 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   // the catalogue takeaway strip + dot-card hints derive from the same
   // resolution the element pages use; element seats sort by SLOT_RANK.
   const allPositions = m ? resolvePositions(chart, hourUnknown) : [];
+  // BP1 A (dev only): the Blueprint's figures read the chart's own gates and the shares the wheel shows
+  const bpCols = DP2 && m ? buildPillars(chart, hourUnknown) : null;
+  const bpShares = DP2 && m ? Object.fromEntries(m.els.map((r) => [r.el, r.presence])) : null;
   // THE DOMAINS (DOM-1): every domain page, composed chart-wide from the seats + the decades
   const depthOpts = m ? { hourUnknown, condition: m.condition, roles: Object.fromEntries(Object.entries(m.byEl).map(([k, v]) => [k, v.role])) } : null;
   const dm = (DOMAINS_V2 || DEPTH_V1) && m ? resolveDomains(chart, allPositions, DOMAINS_CONTENT, depthOpts) : null;
@@ -1580,13 +1584,13 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
                 {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} />}
                 {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} />}
-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
                   </LeafReader>
                 ) : (<>
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
                 {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} />}
                 {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} />}
-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
                 </>)}
               </div></div>
             </div>
