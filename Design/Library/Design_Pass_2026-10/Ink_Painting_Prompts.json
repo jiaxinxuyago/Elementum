@@ -938,6 +938,14 @@
       "beta1_year_signs (T-BAND, the year's element tint; owner ENG2 A 2026-12-02: the year's illustration shows the zodiac animal and the element; ONE TEST painted, the next years after approval)": {
         "yearsign_fire_horse (丙午, 2026)": "a single horse standing on a low ridge in a summer valley at dusk, its mane and tail lifted by a warm wind, painted in a few bold xieyi brushstrokes, the low red sun behind far hills and a warm glow over the valley. The horse is the darkest, most distinct form in the painting and is large enough to read at a glance",
         "next (not painted)": "yearsign_fire_goat (丁未, from 4 Feb 2027), yearsign_earth_monkey (戊申, 2028), yearsign_earth_rooster (己酉, 2029), yearsign_metal_dog (庚戌, 2030)"
+      },
+      "beta1_compat_checking_pairs (T-PAIR, generic: one element works on the other; owner ART2 A 2026-12-02; all five checking pairs and the same-element pair are painted)": {
+        "fire_metal": "a rough bar of metal ore lying in a small open forge fire on a stone hearth, the flames wrapping it, the metal glowing and softening at one end, a few sparks rising",
+        "metal_wood": "a woodcutter's axe left standing with its blade set in a freshly cut tree stump, a few pale wood chips on the ground, one young branch with new leaves beside it. The axe blade is the darkest form",
+        "wood_earth": "an old tree on an earthen bank, its strong roots breaking through the soil and gripping the bank, cracks running through the earth around them. The roots are the darkest form",
+        "earth_water": "a long low earthen dyke holding back a still pond, the water lying calm and level against the bank, a few reeds at its foot. The dyke is the darkest form",
+        "water_fire": "steady rain falling on a small open campfire of stacked branches, the flames bending low, white steam rising where the rain meets the embers. The fire with its steam is the darkest form",
+        "same": "two matching mountain peaks of the same height standing side by side above a still lake, their two reflections meeting in the water"
       }
     }
   },

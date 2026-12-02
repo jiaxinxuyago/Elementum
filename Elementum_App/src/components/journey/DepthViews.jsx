@@ -254,18 +254,19 @@ export function StarsPage({ S, tier, onUpgrade, Use }) {
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const yearStars = S.yearStars.filter((s) => adv ? shown(s.reading) : true);
   const years = [...new Set(yearStars.flatMap((s) => s.years))].sort();
-  // one painting per guest family, on the first card of that family down the page
+  // one painting per guest family, on the first card of that family down the page.
+  // Beta 1 (owner ST1 A, 2026-12-01): on the dev link every guest card opens with its family's painting.
   const lead = new Set(); const fam = new Set();
   [...S.help, ...S.test, ...S.arriving].forEach((x) => { const f = STAR_FAMILY[x.id]; if (f && !fam.has(f)) { fam.add(f); lead.add(x); } });
   return (
     <>
       <div className="cardstock dp-head"><span className="laylab"><Use id="ico-spark" className="dp-labic" />YOUR STARS</span><span className="serifline el-teasetitle dp-title">{S.claim.text}</span>
         <p className="body2" style={{ margin: 0 }}>The stars are an older, lighter layer of your reading. Each one is a guest that colours one part of your life at certain ages, and none of them outweighs the rest of your chart.</p></div>
-      {S.help.length > 0 && <><span className="dp-stepey dp-stephead">Guests who help</span>{S.help.map((s) => <StarCard key={s.id} s={s} kind="help" seeker={seeker} art={lead.has(s)} />)}</>}
-      {S.test.length > 0 && <><span className="dp-stepey dp-stephead">Guests who test</span>{S.test.map((s) => <StarCard key={s.id} s={s} kind="test" seeker={seeker} art={lead.has(s)} />)}</>}
+      {S.help.length > 0 && <><span className="dp-stepey dp-stephead">Guests who help</span>{S.help.map((s) => <StarCard key={s.id} s={s} kind="help" seeker={seeker} art={DP2 || lead.has(s)} />)}</>}
+      {S.test.length > 0 && <><span className="dp-stepey dp-stephead">Guests who test</span>{S.test.map((s) => <StarCard key={s.id} s={s} kind="test" seeker={seeker} art={DP2 || lead.has(s)} />)}</>}
       {(S.arriving.length > 0 || years.length > 0) && <span className="dp-stepey dp-stephead">Guests on their way</span>}
-      {seeker ? S.arriving.map((s) => <StarCard key={s.id + s.decade.startYear} s={s} kind="come" seeker art={lead.has(s)} />) : S.arriving.map((s) => (
-        <div key={s.id + s.decade.startYear} className="cardstock dp-starcard come"><span className="dp-star come" style={{ alignSelf: 'flex-start' }}>{s.en}</span><span className="dp-zh">a star · {s.zh}</span><span className="dp-seatmeta">{s.where}</span><p className="dp-locked">The guests your decades bring open with Seeker.</p></div>
+      {seeker ? S.arriving.map((s) => <StarCard key={s.id + s.decade.startYear} s={s} kind="come" seeker art={DP2 || lead.has(s)} />) : S.arriving.map((s) => (
+        <div key={s.id + s.decade.startYear} className="cardstock dp-starcard come">{DP2 ? <SectionArt kind="star" name={STAR_FAMILY[s.id]} shape="band low" /> : null}<span className="dp-star come" style={{ alignSelf: 'flex-start' }}>{s.en}</span><span className="dp-zh">a star · {s.zh}</span><span className="dp-seatmeta">{s.where}</span><p className="dp-locked">The guests your decades bring open with Seeker.</p></div>
       ))}
       {years.length > 0 && (adv ? (
         <div className="cardstock dp-seats">
