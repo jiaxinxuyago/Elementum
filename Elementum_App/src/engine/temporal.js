@@ -26,6 +26,10 @@ const GENERATOR_OF = { Fire: 'Wood', Earth: 'Fire', Metal: 'Earth', Water: 'Meta
 
 // Calendar-month → dominant branch element via the BaZi solar calendar
 // (months anchored on the seasonal branches). Index 0 = January.
+// Approximate: the solar month turns at its 节, between the 3rd and the 8th,
+// so the first days of each Western month belong to the branch before. Read
+// only by the legacy Year page (yearEnergy); the Consultant's series uses the
+// real 节 months (consultantPayload.js, ENG1).
 //   Jan 丑 Earth · Feb 寅 Wood · Mar 卯 Wood · Apr 辰 Earth · May 巳 Fire
 //   Jun 午 Fire · Jul 未 Earth · Aug 申 Metal · Sep 酉 Metal · Oct 戌 Earth
 //   Nov 亥 Water · Dec 子 Water
