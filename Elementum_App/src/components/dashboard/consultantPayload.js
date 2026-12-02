@@ -12,7 +12,8 @@
 // honor the "persona vocabulary, never raw jargon" rule.
 // ===================================================================
 
-import { resolveElementFaces, yearEnergy } from '../../engine/index.js';
+import { resolveElementFaces, energyContext, elementScore, flowLevel, BRANCH_ELEM } from '../../engine/index.js';
+import { periodOf, isoDay } from '../../engine/almanac/index.js';
 import { STEM_CARD_DATA, TG_PERSONA, getDailyGuidance, composeSelfReport } from '../../content/index.js';
 import { PERSONA_READING, DM_READING } from '../../content/reading/index.js';
 
@@ -24,6 +25,20 @@ const ELEMENTS = ['Wood', 'Fire', 'Earth', 'Metal', 'Water'];
 // ever SPEAK it. Chinese glyphs stay out of every ten-god field for the
 // same reason (identity.stem / pillar glyphs remain as internal keys).
 const personaName = (god) => (god && TG_PERSONA[god]) || null;
+
+// This year's twelve 节 months, from 立春 to the next 立春, each with its real dates (ENG1): the month turns
+// between the 3rd and the 8th, not on the 1st. The level reads the month branch's element against the chart,
+// as the Year page's map did for Western months.
+const MONTH_SHORT = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+function solarYearFlow(chart, today) {
+  const ctx = energyContext(chart); const out = []; let day = periodOf('year', today).start;
+  for (let i = 0; i < 12; i++) {
+    const p = periodOf('month', day); const el = BRANCH_ELEM[p.branch];
+    out.push({ m: MONTH_SHORT[Number(p.start.slice(5, 7)) - 1], from: p.start, to: p.end, el, level: flowLevel(elementScore(el, ctx)) });
+    const [y, m, d] = p.end.split('-').map(Number); day = isoDay(new Date(y, m - 1, d + 1, 12));
+  }
+  return out;
+}
 
 export function buildConsultantPayload(chart, selfReport) {
   if (!chart?.dayMaster) return '';
@@ -77,7 +92,8 @@ export function buildConsultantPayload(chart, selfReport) {
     // see the same year/day readings the Today tab composes) ────────────────
     today: (() => {
       const d = new Date();
-      return { date: d.toISOString().slice(0, 10), weekday: d.toLocaleDateString('en-US', { weekday: 'long' }) };
+      // the reader's own calendar day, as the weekday beside it and the currents below (not the UTC date)
+      return { date: isoDay(d), weekday: d.toLocaleDateString('en-US', { weekday: 'long' }) };
     })(),
     // Today's composed guidance — the same narrative/do/avoid the app shows.
     dailyGuidance: (() => {
@@ -90,14 +106,16 @@ export function buildConsultantPayload(chart, selfReport) {
         } : null;
       } catch { return null; }
     })(),
+    // The month runs from its 节 and the year from 立春 (ENG1), so each carries its own dates: in January the
+    // year is still last year's until early February.
     currents: {
       day: chart.currentFlowDay ? { element: chart.currentFlowDay.stemElement, persona: personaName(chart.currentFlowDay.stemTenGod?.zh) } : null,
-      month: chart.currentFlowMonth ? { element: chart.currentFlowMonth.stemElement, persona: personaName(chart.currentFlowMonth.stemTenGod?.zh) } : null,
-      year: chart.currentFlowYear ? { year: chart.currentFlowYear.year, element: chart.currentFlowYear.stemElement, persona: personaName(chart.currentFlowYear.stemTenGod?.zh) } : null,
+      month: chart.currentFlowMonth ? { from: chart.currentFlowMonth.start, to: chart.currentFlowMonth.end, element: chart.currentFlowMonth.stemElement, persona: personaName(chart.currentFlowMonth.stemTenGod?.zh) } : null,
+      year: chart.currentFlowYear ? { year: chart.currentFlowYear.year, from: chart.currentFlowYear.start, to: chart.currentFlowYear.end, element: chart.currentFlowYear.stemElement, persona: personaName(chart.currentFlowYear.stemTenGod?.zh) } : null,
     },
-    // This year's month-by-month flow (the Year page's map), compact.
+    // This year's month-by-month flow: the twelve 节 months of the 立春 year, with their dates, compact.
     yearFlow: (() => {
-      try { return yearEnergy(chart).map((m) => ({ m: m.label, el: m.element, level: m.level })); }
+      try { return solarYearFlow(chart, new Date()); }
       catch { return null; }
     })(),
     // Life Chapters (canonical term — never "decades"/"luck pillars" in speech):
