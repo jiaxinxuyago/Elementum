@@ -1,6 +1,7 @@
 # Year readings: the zodiac animal, the 卦象, and the calendar fix · kickoff
 
 > **Started by:** the Beta 1 design director session (session_01YXTNNT8DuewSUcaXr48n1b), 2026-12-02, on the owner's word: "Ask me questions if you have any about this and start another session to do so if better. This is a substantial reading task that should be added to our systematic documentation".
+> **The session doing this work:** session_01YXTNNTQ98BUiMW7Gke9YJU, "Year readings: zodiac animal, 卦象 and the calendar fix", started 2026-12-02.
 > **For:** a new session that owns the rules, the engine, the words and the documentation of the year reading. The design director keeps the layout and the paintings.
 > **Coordinator:** the Day Master session (session_01RJRm3y3yvdzEnvZoX5yTx7). Its records are in the repo; it cannot always be reached by message.
 
