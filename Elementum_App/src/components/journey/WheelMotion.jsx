@@ -213,6 +213,7 @@ export function WheelFocus({ fromRef, ...wheel }) {
   const still = useReducedMotion();
   const box = useRef(null);
   const [geo, setGeo] = useState(null);
+  const [back, setBack] = useState(false);
   useLayoutEffect(() => {
     const host = box.current?.parentElement; const from = fromRef?.current;
     if (!host || !from) return undefined;
@@ -226,13 +227,16 @@ export function WheelFocus({ fromRef, ...wheel }) {
     measure();
     const ro = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
     const sheet = host.querySelector('.mg-sheet'); if (ro && sheet) ro.observe(sheet);
-    return () => { if (ro) ro.disconnect(); };
+    // the sheet is leaving (motion.js leaveThen): the wheel flies home to its tile
+    const home = () => setBack(true);
+    host.addEventListener('mo-leave', home);
+    return () => { if (ro) ro.disconnect(); host.removeEventListener('mo-leave', home); };
   }, [fromRef]);
   return (
     <div ref={box} className="wm-focusbox">
       {geo ? (
-        <motion.div className="wm-rise" initial={still ? false : { x: geo.x0, y: geo.y0, scale: 1 }} animate={{ x: geo.x1, y: geo.y1, scale: geo.scale }}
-          transition={{ type: 'spring', stiffness: 150, damping: 22, mass: 0.9 }}>
+        <motion.div className="wm-rise" initial={still ? false : { x: geo.x0, y: geo.y0, scale: 1 }} animate={back ? { x: geo.x0, y: geo.y0, scale: 1 } : { x: geo.x1, y: geo.y1, scale: geo.scale }}
+          transition={back ? { duration: 0.28, ease: [0.4, 0, 0.2, 1] } : { type: 'spring', stiffness: 150, damping: 22, mass: 0.9 }}>
           <WheelMotion {...wheel} intro={false} />
         </motion.div>
       ) : null}

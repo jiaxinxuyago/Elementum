@@ -17,6 +17,7 @@
 // flagged in the drift notes; the modal simply upgrades in place + closes.
 // ===================================================================
 
+import { leaveThen } from '../../lib/motion.js';
 import { createContext, useContext, useState, useCallback, useEffect } from 'react';
 import { useChart } from '../../store/chartContext.jsx';
 import { useAuth } from '../../store/authContext.jsx';
@@ -242,8 +243,9 @@ export function UpgradeModalHost() {
 
   return (
     <div
+      className="mo-modal"
       // Scrim — covers the phone frame, dims content beneath
-      onClick={closeUpgrade}
+      onClick={(e) => leaveThen(e.currentTarget, closeUpgrade)}
       style={{
         position: 'absolute',
         inset: 0,
@@ -255,6 +257,7 @@ export function UpgradeModalHost() {
     >
       {/* Sheet — stops click propagation so taps inside don't dismiss */}
       <div
+        className="mo-modal-sheet"
         role="dialog"
         aria-modal="true"
         aria-label="Upgrade"
@@ -278,7 +281,7 @@ export function UpgradeModalHost() {
         <button
           type="button"
           aria-label="Close"
-          onClick={closeUpgrade}
+          onClick={(e) => leaveThen(e.currentTarget.closest('.mo-modal'), closeUpgrade)}
           style={{
             position: 'absolute',
             top: 16, right: 16,
@@ -419,7 +422,7 @@ export function UpgradeModalHost() {
         {/* Not now */}
         <button
           type="button"
-          onClick={closeUpgrade}
+          onClick={(e) => leaveThen(e.currentTarget.closest('.mo-modal'), closeUpgrade)}
           style={{
             display: 'block',
             margin: '8px auto 0',

@@ -113,7 +113,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
   if (phase === 'rounds') {
     const r = ROUNDS[round];
     return (
-      <Shell onBack={() => round === 0 ? setPhase('intro') : (setRound(round - 1), setPicks(picks.slice(0, -1)))}>
+      <Shell k={`r${round}`} onBack={() => round === 0 ? setPhase('intro') : (setRound(round - 1), setPicks(picks.slice(0, -1)))}>
         <div style={{ fontFamily: "'EB Garamond', Georgia, serif", fontSize: 11, color: inkLight, letterSpacing: 1, marginBottom: 14 }}>
           {round + 1} of {ROUNDS.length}
         </div>
@@ -140,7 +140,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
   }[result.confidence];
 
   return (
-    <Shell onBack={onBack}>
+    <Shell k="result" onBack={onBack}>
       <Eyebrow>Your hour resonates with</Eyebrow>
       <div style={{ textAlign: 'center', margin: '8px 0 16px' }}>
         <div style={{ fontFamily: "'Noto Serif SC', serif", fontSize: 56, color: bronzeDark, lineHeight: 1 }}>{top.br}</div>
@@ -169,7 +169,7 @@ export default function ChartResonanceScreen({ onBack, onDone }) {
 }
 
 // ── layout pieces ──
-function Shell({ onBack, children }) {
+function Shell({ onBack, children, k = 'intro' }) {
   return (
     <div style={{ minHeight: '100%', background: silk, padding: '54px 18px 28px', display: 'flex', flexDirection: 'column' }}>
       <button type="button" onClick={onBack} style={{
@@ -177,7 +177,8 @@ function Shell({ onBack, children }) {
         padding: 0, marginBottom: 18, display: 'inline-flex', alignItems: 'center', gap: 6,
         fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13,
       }}><Icon id="ico-chev-l" size={15} color={inkLight} /> Back</button>
-      {children}
+      {/* each step settles in (motion pass 2026-12-02) */}
+      <div key={k} className="mo-in" style={{ display: 'flex', flexDirection: 'column', flex: 1 }}>{children}</div>
     </div>
   );
 }

@@ -403,6 +403,7 @@ function ReturningUserGate({ screen, onEnter }) {
 
 export default function App() {
   const [screen, setScreenState] = useState(readHash);
+  const [whiteOut, setWhiteOut] = useState(0);
   // The energy a Day Master diagnosis row asked to open (P4 v4, see openEnergy).
   const [energyTarget, setEnergyTarget] = useState(null);
   // THE DEPTH doors (owner B4, dev site only): the section page a door outside
@@ -571,7 +572,8 @@ export default function App() {
       rendered = <Step7A_NotifyTime onBack={back} onContinue={() => startLoading('reveal')} />;
       break;
     case 'loading':
-      rendered = <LoadingScreen onComplete={() => setScreen(loadingNextRef.current)} />;
+      // motion pass (2026-12-02): the loading screen ends on full white, and that white now melts off the next page
+      rendered = <LoadingScreen onComplete={() => { if (DP2) setWhiteOut((n) => n + 1); setScreen(loadingNextRef.current); }} />;
       break;
     case 'reveal':
       // P6 journey: the Naming ceremony ink-dissolves, the seal descends into
@@ -742,6 +744,7 @@ export default function App() {
             <ErrorBoundary><Suspense fallback={<ScreenFallback />}>
               <div key={screen} className="el-screen-enter" style={{ position: 'absolute', inset: 0 }}>{rendered}</div>
             </Suspense></ErrorBoundary>
+            {whiteOut > 0 && <div key={whiteOut} className="mo-whiteout" aria-hidden="true" onAnimationEnd={() => setWhiteOut(0)} />}
             {/* One global D13 glyph sprite feeds every #tab-/#el-/#ico- <use>
                 across the app (the tab bar, wheel, shelf …). */}
             <ReadingSprite />

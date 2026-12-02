@@ -2,6 +2,7 @@
 // ELEMENTUM · V5 card reader + Continue reading (DES_15 R2, R3, R7)
 // Light on purpose: the Almanac pages import it without the journey views.
 // ===================================================================
+import { replay } from '../../lib/motion.js';
 import { useEffect, useLayoutEffect, useRef, useState, useCallback } from 'react';
 import { readMap, markRead, getLast, setLast, V5_SECTIONS, rj, wj, MK } from './v5State.js';
 import './v5.css';
@@ -54,6 +55,20 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
   }, [unitEls, cards, cur, pinned, labels]);
 
   useLayoutEffect(() => { apply(); });
+  // motion pass (2026-12-02): a turned card arrives from the side it was turned to,
+  // and the switch between cards and one page settles in instead of cutting
+  const turn = useRef(0);
+  const seen = useRef(null);
+  useLayoutEffect(() => {
+    const key = `${cards ? 'c' : 'p'}${cur}`;
+    if (seen.current !== null && seen.current !== key) {
+      const d = turn.current;
+      replay(bodyRef.current, d
+        ? [{ opacity: 0, transform: `translateX(${d > 0 ? 18 : -18}px)` }, { opacity: 1, transform: 'none' }]
+        : [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: d ? 320 : 280 });
+    }
+    seen.current = key; turn.current = 0;
+  }, [cards, cur]);
   useEffect(() => {
     const root = bodyRef.current; if (!root) return undefined;
     const raf = requestAnimationFrame(() => measure());
@@ -67,6 +82,7 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
     const to = Math.max(0, Math.min(n - 1, cur + d));
     if (to === cur) return;
     setIdx(to);
+    turn.current = d;
     if (track) { setLast({ id, idx: to, n, title, route }); if (to === n - 1) markRead(id); }
     const s = sw(); if (s) s.scrollTop = 0;
   };

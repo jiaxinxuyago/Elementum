@@ -17,6 +17,7 @@ import { useEffect, useState } from 'react';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 import './sectionArt.css';
 import { DP1, DP2 } from '../../designPass.js';
+import ART_MANIFEST from 'virtual:art-manifest';
 
 // the design pass switches live in src/designPass.js; re-exported for the views
 export { DP1, DP2 };
@@ -32,18 +33,30 @@ export const energyHero = (el, stem) => (el ? `/concept-arts/energy/hero_${el}_$
 
 // The painted file when it exists, the fallback until it does. Starts on the
 // fallback so a missing painting never flashes an empty band.
+// Motion pass (2026-12-02, dev only): the build's painting manifest answers "is it painted?" on the
+// first frame, so a card or a page never draws once without its picture and again with it. A path the
+// manifest does not cover is still probed, and every answer is kept for the rest of the visit.
+const KNOWN = DP2 ? ART_MANIFEST : null;
+const SEEN = {};
+const known = (src) => {
+  if (!KNOWN || !src) return undefined;
+  if (SEEN[src] !== undefined) return SEEN[src];
+  return src.startsWith('/concept-arts/') ? KNOWN.has(src) : undefined;
+};
 export function useArtSrc(src, fallback) {
   const [ok, setOk] = useState({});
+  const sure = known(src);
   useEffect(() => {
-    if (!src || ok[src] !== undefined) return undefined;
+    if (!src || sure !== undefined || ok[src] !== undefined) return undefined;
     let live = true;
     const im = new Image();
-    im.onload = () => { if (live) setOk((o) => ({ ...o, [src]: true })); };
-    im.onerror = () => { if (live) setOk((o) => ({ ...o, [src]: false })); };
+    im.onload = () => { SEEN[src] = true; if (live) setOk((o) => ({ ...o, [src]: true })); };
+    im.onerror = () => { SEEN[src] = false; if (live) setOk((o) => ({ ...o, [src]: false })); };
     im.src = src;
     return () => { live = false; };
-  }, [src, ok]);
-  return { src: src && ok[src] ? src : fallback, painted: !!(src && ok[src]) };
+  }, [src, ok, sure]);
+  const yes = sure !== undefined ? sure : !!(src && ok[src]);
+  return { src: src && yes ? src : fallback, painted: !!(src && yes) };
 }
 
 // Dev only: a quiet marker naming the file a slot is waiting for.
