@@ -22,6 +22,8 @@ Built after the rulings (engine only, nothing a reader sees, nothing wired to a 
 
 School choices as built (each a variant in section 2a, to be written into REA_20): a 天数 above 25 loses 25 once. 乾 and 坤 take the 1592 main text's 元堂 rule, with 冬至 and 夏至 taken as 22 December and 21 June. The 至尊卦 exception is not applied, because the classical wording files it under the yearly changes and the sources disagree on what it covers. The year is the 立春 year and age is 虚岁. The year's line is the line that moved that year. Two assumptions no source covers: a reader with no birth hour gets no hexagram, and when both natal hexagrams are spent (age 73 to 109, by the chart) the count starts again at 先天.
 
+**The sample before the batch (with the owner, no answer yet):** https://claude.ai/artifact/4wQSvoRvcxUJUGFAevrRvs. Draft words on the reference chart (1995-04-29 18:00 Beijing, male: 先天 升 元堂 6, 2026 大过 line 5, 2027 姤 line 6): the Fire Horse and Fire Goat portraits, the lunar line, two second-function lines, and 大过 and 姤 in full. Two rulings: YS1 (the voice and the shape) and YS2 (English hexagram names: our own plain image names, or the standard translations). No word of it is in the station or the app. The batch does not start until YS1 and YS2 are ruled.
+
 ## 1 · State
 
 - **Part A (ENG1) is not this session's.** It was built and merged by session_01YXTNNRuachg55GGbDKQYeC (KICKOFF section 0). This session had built the same fix in parallel before the correction arrived, reached the same pillars (15 Jan 2027 丙午 辛丑, 3 Feb 丙午 辛丑, 5 Feb 丁未 壬寅, clock UTC) and did not merge it. Leftover: the remote branch `claude/year-reading-calendar-fix` (one commit, deploys nowhere). The session was not permitted to delete it. It is safe to delete.
