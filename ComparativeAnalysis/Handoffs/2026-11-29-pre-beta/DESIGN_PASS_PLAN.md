@@ -427,3 +427,10 @@ The owner's words: "The keywords and bars should be shown immediately when click
 - Same link: https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS. Now 69 screens. Two sections added: **The revelation** (the Naming and its nine cards) and **The five energy pages** (each opening on its cover, three keywords and four bars). Build at main aeeeaaa.
 - One ruling added: **RV4**, a weighing energy shows hard keywords in the revelation: A show them as written (recommended, built) · B in the revelation show keywords only for the energies the chart grows on.
 - Open rulings unchanged otherwise: GD11 to GD14, MET1 to MET7.
+
+### Build note, 2026-12-02: the Year page for three tiers (dev only)
+
+- Asked for by the year-reading session's note of 2026-12-02 (its words and data were ready), and already in this queue by the owner's rulings YR1 to YR6. Their handoff: `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/02_FOR_THE_DESIGN_DIRECTOR.md`. My reply: `03_FROM_THE_DESIGN_DIRECTOR.md` in the same folder.
+- Built as described in that reply: the year switch, the portrait for Free with one teaser, the full year for Seeker with the classical marks and the dated turning points, the two 卦象 for Advisor, the month ribbon and decade with Advisor. Three keywords and the eight bars at every depth.
+- Ruling to ask the owner: **YP1**, does a Free reader see the year's eight bars: A yes (built, in line with MET5 A) · B from Seeker.
+- Not done: Fire Goat and Wood Snake paintings, the short phone, a chart with no birth hour, past-tense subtitles for the lived year (asked of the year-reading session).

@@ -414,3 +414,38 @@
   .jny .ej-measure .ej-mdir{ padding-top:7px; }
 }
 @media (max-height: 700px){ .jny .ej-mey{ display:none; } }
+
+/* ── the Year page for three tiers (Beta 1, dev only; words and data from the year reading, REA_20) ──
+   One topic, one titled paragraph. The classical mark small beside its subtitle. The 卦象 drawn and named, never described. */
+.al .yr-switch{ display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+.al .yr-switch button{ appearance:none; cursor:pointer; text-align:left; font:inherit; background:var(--card); border:1px solid var(--hair); border-radius:12px; padding:8px 10px; display:flex; flex-direction:column; gap:1px; color:var(--inks); min-width:0; }
+.al .yr-switch button.on{ background:#26221D; border-color:#26221D; color:#F3EDDF; }
+.al .yr-switch small{ font-size:8.5px; letter-spacing:1.3px; text-transform:uppercase; opacity:.78; white-space:nowrap; }
+.al .yr-switch b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:16.5px; font-weight:600; line-height:1.1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.al .yr-switch em{ font-style:normal; display:inline-flex; align-items:center; gap:3px; font-size:9px; letter-spacing:1px; text-transform:uppercase; color:var(--bronze); }
+.al .yr-switch em svg{ width:9px; height:9px; }
+.al .yr-switch button:disabled{ opacity:.5; cursor:default; }
+.al .yr-hero h1{ font-size:27px; }
+.al .yr-lunar{ margin:8px 8px 0; font-size:12.5px; line-height:1.4; color:var(--inkl); }
+.al .yr-sec h3, .al .yr-tease h3{ margin:0; display:flex; align-items:baseline; justify-content:space-between; gap:10px; font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:600; line-height:1.12; color:var(--ink); }
+.al .yr-mark{ flex:none; font-family:'Noto Serif SC','Songti SC',serif; font-size:11px; font-weight:400; letter-spacing:1px; color:var(--inkl); }
+.al .yr-mantra{ margin:0 0 4px; padding:2px 0 2px 12px; border-left:2px solid #a8402e; font-family:'Cormorant Garamond',Georgia,serif; font-size:23px; font-weight:500; line-height:1.18; color:var(--ink); display:flex; flex-direction:column; gap:4px; }
+.al .yr-mantra small{ font-family:'EB Garamond',Georgia,serif; font-size:9.5px; letter-spacing:2px; text-transform:uppercase; color:var(--bronze); }
+.al .yr-close p{ margin:0; text-align:center; font-family:'Cormorant Garamond',Georgia,serif; font-size:20px; line-height:1.25; color:var(--ink); }
+.al .yr-turns{ display:flex; flex-direction:column; }
+.al .yr-turn{ display:grid; grid-template-columns:64px 1fr; gap:10px; padding:9px 0; border-top:1px solid var(--hair); }
+.al .yr-turn:first-child{ border-top:0; padding-top:2px; }
+.al .yr-turn .d{ font-family:'Cormorant Garamond',Georgia,serif; font-size:16px; font-weight:600; color:var(--ink); display:flex; flex-direction:column; line-height:1.15; }
+.al .yr-turn .d i{ font-style:normal; font-family:'EB Garamond',Georgia,serif; font-size:11px; font-weight:400; color:var(--inkl); }
+.al .yr-turn p{ margin:0; }
+.al .yr-signrow{ display:flex; align-items:center; gap:14px; }
+.al .yr-signrow small{ display:block; font-size:9.5px; letter-spacing:2px; text-transform:uppercase; color:var(--bronze); }
+.al .yr-signrow > div > b{ display:flex; align-items:baseline; gap:8px; font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; font-weight:600; line-height:1.1; color:var(--ink); }
+.al .yr-signrow > div > b span{ font-family:'Noto Serif SC','Songti SC',serif; font-size:15px; font-weight:400; color:var(--inkl); }
+.al .yr-hex{ flex:none; display:flex; flex-direction:column; gap:5px; width:54px; }
+.al .yr-hex > i{ display:flex; gap:8px; height:6px; }
+.al .yr-hex > i > b{ flex:1; background:#2B2722; border-radius:1px; }
+.al .yr-hex > i.yang{ gap:0; }
+.al .yr-hex > i.me > b{ background:#a8402e; }
+.al .yr-signlock{ appearance:none; cursor:pointer; align-self:flex-start; display:inline-flex; align-items:center; gap:6px; border:1px solid var(--bronze); background:none; color:var(--bronze); border-radius:99px; padding:6px 14px; font-family:'EB Garamond',Georgia,serif; font-size:13px; }
+.al .yr-signlock svg{ width:12px; height:12px; }

@@ -18,7 +18,10 @@ import { resolveAlmanac, almanacPushCodes } from './almanacResolve.js';
 import { syncPushSchedule } from '../../../infra/push.js';
 import { ALMANAC_PUSH } from '../../../liveFlags.js';
 import { IS_DEV_TOOLS } from '../../../devtools.js';
-import { isoDay, ELEMENTS, KIND } from '../../../engine/almanac/index.js';
+import { isoDay, ELEMENTS, KIND, periodOf } from '../../../engine/almanac/index.js';
+import { hexOf } from '../../../engine/almanac/heluo.js';
+import { STEM_ELEM } from '../../../engine/index.js';
+import { yearPlan, resolveYear } from './yearResolve.js';
 import './almanac.css';
 import { V5_LIVE } from '../../../liveFlags.js';
 import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
@@ -158,7 +161,7 @@ function Ring({ lvl, dir }) {
   );
 }
 const CUE = { quiet: 'Quiet', open: 'Open', tested: 'Tested', mixed: 'Mixed' };
-function Domains({ rows, hor }) {
+function Domains({ rows, hor, bare = false }) {
   // elementum.life never shows an unwritten line; the dev site shows it tagged
   const written = (r) => IS_DEV_TOOLS || (r.line ? !r.line.draft : !!(r.fav && !r.fav.draft));
   // a row held back by rule (r.held: an even energy shows no god pair, ALM-3 A) is not a line waiting to be written
@@ -175,12 +178,12 @@ function Domains({ rows, hor }) {
             <span className="al-btrack">{[1, 2, 3].map((i) => <i key={i} className={i <= r.lvl ? 'on' : ''} />)}</span>
             <em>{CUE[r.dir]}</em>
           </div>))}</div>
-        {pairs.length ? <div className="al-face">
+        {!bare && pairs.length ? <div className="al-face">
           <div className="al-l"><span>What the {hor} favours</span></div>
           <div className="al-facehead"><span className="g"><Use id="ar-up" />Lean into</span><i /><span className="r"><Use id="ar-down" />Ease off</span></div>
           {pairs.map((r) => <div className="al-facerow" key={r.domain}><span className="lean">{r.fav.lean}</span><i><Use id={DOMI[r.domain]} /></i><span className="not">{r.fav.over}</span></div>)}
         </div> : null}
-        {lines.length ? <div style={{ borderTop: '1px solid var(--hair)', paddingTop: 6 }}>
+        {!bare && lines.length ? <div style={{ borderTop: '1px solid var(--hair)', paddingTop: 6 }}>
           {pairs.length ? null : <div className="al-l"><span>What the {hor} favours</span></div>}
           {lines.map((r) => <div className="al-fav" key={r.domain}><Use id={DOMI[r.domain]} /><T u={r.line} /></div>)}
         </div> : null}
@@ -362,7 +365,85 @@ export function AlmanacMonth({ onBack }) {
 }
 
 // ── the Year ────────────────────────────────────────────────────────
-export function AlmanacYear({ onBack }) {
+// ── the Year, Beta 1 (dev only): the year reading for three tiers ─────
+// The words and the data are the year-reading session's (yearResolve.js, REA_20, handoff 02_FOR_THE_DESIGN_DIRECTOR.md).
+// The owner's rulings that bind this layout: one topic, one titled paragraph, never two joined · the classical mark
+// shown small and never explained · the 卦象 shown and never described · Free reads the portrait and one teaser,
+// Seeker the full year and one teaser, Advisor the two signs · the month ribbon and decade stay with Advisor ·
+// no label gives the reader an animal (the animal is the year's). The eight bars and the keywords are MET.
+const HEX_LINES = (() => { const out = {}; for (let n = 0; n < 64; n++) { const l = [0, 1, 2, 3, 4, 5].map((i) => (n >> i) & 1); try { out[hexOf(l).number] = l; } catch { /* not a figure */ } } return out; })();
+function Hexagram({ lines, mark = null }) {
+  if (!lines) return null;
+  // drawn top line first; the array runs bottom to top
+  return <span className="yr-hex" aria-hidden="true">{[5, 4, 3, 2, 1, 0].map((i) => <i key={i} className={`${lines[i] ? 'yang' : 'yin'}${mark === i + 1 ? ' me' : ''}`}><b /><b /></i>)}</span>;
+}
+function YearSwitch({ items, which, onPick, onLocked }) {
+  return (
+    <div className="yr-switch" role="tablist" aria-label="Which year">
+      {items.map((it) => (
+        <button type="button" role="tab" key={it.which} aria-selected={it.which === which} disabled={it.wait} className={`${it.which === which ? 'on' : ''}${it.locked ? ' locked' : ''}`} onClick={() => (it.locked ? onLocked(it) : onPick(it.which))}>
+          <small>{it.which === 'before' ? 'The year before' : it.which === 'after' ? 'The year after' : 'This year'}</small>
+          <b>{it.label}</b>
+          {it.locked ? <em><Use id="ico-lock" />{it.locked}</em> : it.wait ? <em>from 1 July</em> : null}
+        </button>
+      ))}
+    </div>
+  );
+}
+function AlmanacYearB1({ onBack }) {
+  const { tier, chart, birthData } = useChart(); const { openUpgrade } = useUpgrade();
+  const today = isoDay(new Date());
+  const [which, setWhich] = React.useState('now');
+  const plan = React.useMemo(() => yearPlan(today, tier), [today, tier]);
+  const item = plan.find((x) => x.which === which) || plan.find((x) => x.which === 'now');
+  const bd = birthData?.year ? `${birthData.year}-${String(birthData.month).padStart(2, '0')}-${String(birthData.day).padStart(2, '0')}` : null;
+  const y = React.useMemo(() => { if (!chart) return null; try { return resolveYear(chart, { date: item.date, birthDate: bd, hourUnknown: !!birthData?.hourUnknown, lived: item.lived }); } catch (err) { console.warn('[year]', err); return null; } }, [chart, item.date, item.lived, bd, birthData]);
+  const m = useModel('year', item.date);
+  // the three years of the switch, named by the year's own element and animal (never the reader's)
+  const tabs = React.useMemo(() => { const yr = Number(periodOf('year', today).start.slice(0, 4)); return [['before', `${yr - 1}-07-01`], ['now', today], ['after', `${yr + 1}-07-01`]].map(([w, d]) => { const p = periodOf('year', d); const inPlan = plan.some((x) => x.which === w); return { which: w, label: `${STEM_ELEM[p.stem]} ${YEAR_ANIMAL[p.branch]}`, locked: inPlan ? null : tier === 'free' ? 'Seeker' : null, wait: !inPlan && tier !== 'free' }; }); }, [today, plan, tier]);
+  if (!y || !m) return <AlmanacYearOld onBack={onBack} />;
+  const depth = item.depth; const full = depth === 'seeker' || depth === 'advisor'; const adv = depth === 'advisor';
+  const S = y.sign; const sec = (x) => <div className="al-card yr-sec" key={x.key || x.id}><h3>{x.title}{x.mark ? <span className="yr-mark">{x.mark}</span> : null}</h3><p className="al-t">{x.text}</p></div>;
+  return (
+    <main className="al"><Sprite />
+      <Back label="Almanac · Year" onBack={onBack} />
+      <YearSwitch items={tabs} which={item.which} onPick={setWhich} onLocked={(it) => openUpgrade?.(it.locked)} />
+      <div className="al-hero dp-open yr-hero">
+        <YearArt el={S.element} animal={S.animal} />
+        <div className="al-herorow"><Dot el={S.element} size={56} /><div style={{ minWidth: 0 }}>
+          <div className="e">{fmt(S.start)} {S.start.slice(0, 4)} to {fmt(S.end)} {S.end.slice(0, 4)}</div>
+          <h1>{y.name}</h1><Words m={m} /></div></div>
+        <p className="yr-lunar">{y.lunar}</p>
+      </div>
+      <Leaves id={`almanac-year-${item.which}`} title={y.name}>
+        <div className="al-card yr-sec yr-first">
+          {y.mantra ? <p className="yr-mantra"><small>{item.lived ? 'The line of that year' : 'A line to keep this year'}</small>{y.mantra}</p> : null}
+          {y.free[0] ? <><h3>{y.free[0].title}</h3><p className="al-t">{y.free[0].text}</p></> : null}
+        </div>
+        <div className="al-card"><div className="al-l"><span>{item.lived ? 'That year in eight measures' : 'The year in eight measures'}</span><span className="r">longer bar, more weight</span></div><Domains rows={m.domains} hor="year" bare /><Meter lift={m.lift} /></div>
+        {y.free.slice(1).map(sec)}
+        {y.closing ? <div className="al-card yr-close"><p>{y.closing}</p></div> : null}
+        {!full && y.teaseSeeker && tier === 'free' ? <div className="al-card al-lock yr-tease"><h3>The rest of your year</h3><p className="al-t">{y.teaseSeeker}</p><button type="button" onClick={() => openUpgrade?.('Seeker')}>Open with Seeker</button></div> : null}
+        {!full && tier !== 'free' ? <Lock tier="Advisor" what={`The whole of ${String(y.name).replace(/^The /, 'the ')}, with its turning points and its two signs, opens with Advisor.`} /> : null}
+        {full ? y.seeker.map(sec) : null}
+        {full && y.turns?.items?.length ? <div className="al-card yr-sec"><h3>{y.turns.title}</h3>
+          <div className="yr-turns">{y.turns.items.map((t) => <div key={t.start} className="yr-turn"><span className="d">{fmt(t.start)}<i>to {fmt(t.end)}</i></span><p className="al-t">{t.text}</p></div>)}</div></div> : null}
+        {full && !adv && y.teaseAdvisor ? <div className="al-card al-lock yr-tease"><h3>The year’s two signs</h3><p className="al-t">{y.teaseAdvisor}</p><button type="button" onClick={() => openUpgrade?.('Advisor')}>Open with Advisor</button></div> : null}
+        {adv && y.world ? <div className="al-card yr-sec yr-sign"><div className="yr-signrow"><Hexagram lines={HEX_LINES[y.world.number]} /><div><small>{y.world.parts[0]?.title || 'The world’s sign'}</small><b>{y.world.name}<span>{y.world.zh}</span></b></div></div>{y.world.parts[0] ? <p className="al-t">{y.world.parts[0].text}</p> : null}</div> : null}
+        {adv && y.world ? y.world.parts.slice(1).map(sec) : null}
+        {y.own && !y.own.none ? <div className="al-card yr-sec yr-sign"><div className="yr-signrow"><Hexagram lines={y.own.lines} mark={y.own.line} /><div><small>{y.own.title}</small><b>{y.own.name}<span>{y.own.zh}</span></b></div></div>
+          {adv ? <><p className="al-t">{y.own.text}</p><h3>{y.own.lineTitle}</h3><p className="al-t">{y.own.lineText}</p></> : <button type="button" className="yr-signlock" onClick={() => openUpgrade?.('Advisor')}><Use id="ico-lock" />Read your sign with Advisor</button>}</div> : null}
+        {adv && y.own?.none ? <div className="al-card yr-sec"><h3>{y.own.title}</h3><p className="al-t">{y.own.text}</p></div> : null}
+        {adv && item.which === 'now' ? <div className="al-card"><div className="al-l"><span>The year, month by month</span><span className="r">● brings what your season asks</span></div><Ribbon items={m.months} note="Bars: lift or weight. Signs: each month's lead." /></div> : null}
+        {adv && item.which === 'now' && m.decade ? <div className="al-card"><div className="al-l"><span>Your decade · year {m.decade.yearOf} of 10</span></div>
+          <div className="al-prog">{[...Array(10)].map((_, i) => <i key={i} style={{ background: i < m.decade.yearOf ? `color-mix(in srgb, var(--${m.decade.el}) ${i === m.decade.yearOf - 1 ? 100 : 55}%, transparent)` : undefined }} />)}</div>
+          <div className="al-list">{m.ahead.map((a) => <div key={a.when} className="al-li"><span className="d">{a.when.length > 4 ? fmt(a.when) : a.when}</span>{a.el ? <Dot el={a.el} size={22} /> : <Use id="dom-love" />}<span>{a.text}</span></div>)}</div></div> : null}
+      </Leaves>
+    </main>
+  );
+}
+export function AlmanacYear(props) { return DP2 ? <AlmanacYearB1 {...props} /> : <AlmanacYearOld {...props} />; }
+function AlmanacYearOld({ onBack }) {
   const { tier } = useChart(); const m = useModel('year', isoDay(new Date()));
   if (!m) return <main className="al"><Back label="Almanac · Year" onBack={onBack} /></main>;
   const p = m.period;
