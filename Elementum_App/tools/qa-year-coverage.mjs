@@ -14,7 +14,7 @@ import { YEAR_UNITS } from '../src/content/year.js';
 // the reader's own sign is checked from the day its units are in the station
 const HEX = Object.keys(YEAR_UNITS).some((k) => k.startsWith('hexname.'));
 
-const YEARS = ['2026-06-15']; // one local date inside each written year
+const YEARS = ['2026-06-15', '2027-06-15']; // one local date inside each written year
 if (process.argv.includes('--show')) {
   const m = resolveYear(calculateBaziChart({ year: 1995, month: 4, day: 29, hour: 18, location: 'Beijing', gender: 'male' }), { date: YEARS[0], birthDate: '1995-04-29' });
   console.log(`${m.name}\n\n"${m.mantra}"\n`); for (const s of m.free) console.log(`## ${s.title}\n${s.text}\n`); console.log(`${m.closing}\n\n[Seeker] ${m.teaseSeeker}\n`);

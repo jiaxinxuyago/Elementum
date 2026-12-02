@@ -26,7 +26,10 @@ export function resolveYear(chart, opts = {}) {
   const ctx = almanacContext(chart, { hourUnknown, birthDate: opts.birthDate });
   const period = periodOf('year', date); const r = readPeriod(ctx, period, { asOf: typeof date === 'string' ? date : undefined });
   const sign = yearSign(chart, date); const P = sign.pillar; const e = r.energy; const fn = lc(e.fn); const sg = SIGN(e.sign);
-  const missing = []; const u = (key) => { const t = YEAR_UNITS[key]; if (t == null) missing.push(key); return t ?? null; };
+  // a year already lived is read in the past tense: its own units carry the prefix "lived." and nothing else is shown
+  // for it (owner YT5 A). Subtitles are shared.
+  const lived = !!opts.lived; const L = (key) => (lived && !key.startsWith('title.') ? `lived.${key}` : key);
+  const missing = []; const u = (key0) => { const key = L(key0); const t = YEAR_UNITS[key]; if (t == null) missing.push(key); return t ?? null; };
   const sec = (id, titleKey, textKey, extra = {}) => { const text = u(textKey); const title = u(titleKey); return text && title ? { id, title, text, key: textKey, ...extra } : null; };
 
   // ── Free: the portrait ──────────────────────────────────────────
@@ -58,15 +61,36 @@ export function resolveYear(chart, opts = {}) {
   const WORLD_PARTS = ['sign', 'mood', 'light', 'ends', 'work', 'gathers', 'heard', 'body', 'turns', 'asks'];
   const world = sign.world ? { zh: sign.world.zh, number: sign.world.number, name: u(`worldname.${P}`), parts: WORLD_PARTS.map((k) => sec(`world.${k}`, `title.world.${k}`, `world.${P}.${k}`)).filter(Boolean) } : null;
   const h = sign.hexagram;
-  const own = h
+  // the reader's own sign is read for the year in progress and the year after, never for a year already lived
+  const own = lived ? null : h
     ? { zh: h.zh, number: h.number, lines: h.lines, line: h.line, title: u('title.hex'), name: u(`hexname.${h.number}`), text: u(`hex.${h.number}`), lineTitle: u('title.hexline'), lineText: u(`hex.${h.number}.${h.line}`) }
     : { none: true, title: u('title.hex'), text: u('hex.none') };
 
   const out = {
-    sign, name: `The ${sign.element} ${sign.animal} year`, mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
+    sign, lived, name: `The ${sign.element} ${sign.animal} year`, mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
     free: free.filter(Boolean), seeker: seeker.filter(Boolean), turns: turnTitle ? { title: turnTitle, items: turns } : null,
     world: world && world.name && world.parts.length ? world : null, own,
-    teaseSeeker: u(`tease.seeker.${P}`), teaseAdvisor: u(`tease.advisor.${P}`), missing,
+    teaseSeeker: lived ? null : u(`tease.seeker.${P}`), teaseAdvisor: lived ? null : u(`tease.advisor.${P}`), missing,
   };
   return out.free.length ? out : null;
+}
+
+/**
+ * Which years a tier reads today, and how deep (owner YT5 A, YT6 A, 2026-12-02).
+ *   Free     the year in progress: the portrait
+ *   Seeker   the year in progress in full without the 卦象 · the year before in full, in the past tense ·
+ *            the year after as a portrait only, from 1 July
+ *   Advisor  all three in full, with the 卦象
+ * @param today  a local date 'YYYY-MM-DD'
+ * @param tier   'free' | 'seeker' | 'advisor'
+ * @returns [{ which: 'before'|'now'|'after', date, lived, depth: 'portrait'|'seeker'|'advisor' }] in time order
+ */
+export function yearPlan(today, tier) {
+  const now = periodOf('year', today); const y = Number(now.start.slice(0, 4));
+  const paid = tier === 'seeker' || tier === 'advisor'; const full = tier === 'advisor' ? 'advisor' : 'seeker';
+  const out = [];
+  if (paid) out.push({ which: 'before', date: `${y - 1}-07-01`, lived: true, depth: full });
+  out.push({ which: 'now', date: today, lived: false, depth: paid ? full : 'portrait' });
+  if (paid && today >= `${y}-07-01`) out.push({ which: 'after', date: `${y + 1}-07-01`, lived: false, depth: tier === 'advisor' ? 'advisor' : 'portrait' });
+  return out;
 }

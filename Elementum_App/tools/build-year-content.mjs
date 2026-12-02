@@ -29,7 +29,7 @@ const words = (t) => t.replace(/\{[a-z]+\}/g, 'x').split(/\s+/).filter(Boolean);
 // [family, min words, max words]
 const BUDGET = { title: [1, 7], worldname: [1, 3], hexname: [1, 4], mantra: [3, 12], closing: [4, 14], tease: [15, 60], lunar: [8, 30], feel: [50, 85], makeup: [50, 85], animal: [50, 85], land: [45, 90], star: [35, 90], seasons: [50, 85], react: [45, 95], domain: [40, 90], turn: [20, 60], meet: [40, 95], world: [30, 95], hex: [35, 90], open: [25, 70] };
 export function gateUnit(key, text) {
-  const out = []; const fam = key.split('.')[0]; const b = BUDGET[fam];
+  const out = []; const fam = key.replace(/^lived\./, '').split('.')[0]; const b = BUDGET[fam]; // a "lived." unit is the same family in the past tense
   if (!b) out.push(`unknown family "${fam}"`);
   if (typeof text !== 'string' || !text.trim()) return [...out, 'empty'];
   const n = words(text).length; if (b && (n < b[0] || n > b[1])) out.push(`${n} words, budget ${b[0]} to ${b[1]}`);
@@ -46,8 +46,8 @@ export function gateUnit(key, text) {
   if (/\bnot\b[^.]{0,60}\bbut\b/i.test(text)) out.push('"not X but Y"');
   const slots = text.match(/\{[a-z]+\}/g) || []; const ok = fam === 'makeup' ? ['{dm}', '{top}'] : fam === 'lunar' ? ['{name}', '{start}', '{lny}'] : fam === 'turn' ? [] : [];
   for (const s of slots) if (!ok.includes(s)) out.push(`slot ${s} is not allowed in ${fam}`);
-  if (fam === 'feel' && !/Fire (Horse|Goat)/.test(text)) out.push('the year is not named');
-  if (fam === 'animal' && !/The (Horse|Goat)|the (Horse|Goat)/.test(text)) out.push('the animal is not named');
+  if (fam === 'feel' && !/(Fire|Wood|Earth|Metal|Water) (Rat|Ox|Tiger|Rabbit|Dragon|Snake|Horse|Goat|Monkey|Rooster|Dog|Pig)/.test(text)) out.push('the year is not named');
+  if (fam === 'animal' && !/[Tt]he (Rat|Ox|Tiger|Rabbit|Dragon|Snake|Horse|Goat|Monkey|Rooster|Dog|Pig)/.test(text)) out.push('the animal is not named');
   return out;
 }
 function gateSet(units, label) {
