@@ -14,6 +14,7 @@
 import { useState } from 'react';
 import { FEEDS, TAMES, CYCLE_IMAGE_LINES } from '../../content/cycles.js';
 import { ArtTodo, SectionArt } from './inkArt.jsx';
+import { ThreadEnds } from '../shared/InkMarks.jsx';
 import './energy.css';
 
 const EL_NAME = { metal: 'Metal', wood: 'Wood', fire: 'Fire', earth: 'Earth', water: 'Water' };
@@ -185,15 +186,9 @@ export function EnergyMeasure({ s, m, MetricBars, onKeyword }) {
       ) : null}
       {MetricBars && metrics ? <MetricBars m={metrics} /> : null}
       {at ? (
-        <div className="el-metrics ej-mdir" role="list" aria-label={`What your chart asks of ${s.elName}`}>
-          <div className="el-metric style" role="listitem">
-            <span className="el-metric-row">
-              <span className="el-metric-lab">Your chart asks</span>
-              <span className="el-metric-track" aria-label={cl.dir === 'grow' ? 'Grow this energy' : cl.dir === 'release' ? 'Release this energy' : 'Keep this energy as it is'}>
-                {[1, 2, 3, 4, 5].map((i) => <span key={i} className={`el-metric-seg${i === at ? ' mark' : ''}`} />)}
-              </span>
-            </span>
-            <span className="el-metric-ends"><span>Release</span><span>Grow</span></span>
+        <div className="ink-rows ej-mdir" role="list" aria-label={`What your chart asks of ${s.elName}`}>
+          <div className="ink-row style" role="listitem" aria-label={cl.dir === 'grow' ? 'Grow this energy' : cl.dir === 'release' ? 'Release this energy' : 'Keep this energy as it is'}>
+            <span className="ink-lab el-metric-lab">Your chart asks</span><ThreadEnds at={at} ends={['Release', 'Grow']} />
           </div>
         </div>
       ) : null}

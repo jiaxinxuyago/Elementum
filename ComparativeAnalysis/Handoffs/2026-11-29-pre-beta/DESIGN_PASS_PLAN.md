@@ -465,3 +465,29 @@ The owner's words: "Dash line are widely used across the app and it does not loo
   - DV10 one headline number: A inside a brush ring · B no ring.
   - DV11 the dashed Tames arrow inside the dominance wheel: A leave the wheel alone · B redraw that arrow with one clean break.
 - **Next, once picked:** one shared component file for the marks, then replace the six block styles and the dashes behind the dev switch, family by family, with screens at both heights.
+
+### Owner's ruling, 2026-12-02: DV0 A
+
+The owner's words: "DV0 A, and show me mockup/exemplar pages with all the measure iconography applied in its relevant pages respectively".
+
+- **DV0 A, the whole recommended set:** DV1 A a brush stroke for how much · DV2 A a vermilion bead on a thread for a place between two ends · DV3 A the brush stroke in three lengths, washed by direction · DV4 A a bead on a washed thread for the lift · DV5 A ripples for loudness · DV6 A a tie as one line, broken once for a clash · DV7 A a pale wash for locked, missing, not known · DV8 A a hairline that fades at both ends · DV9 A beads on a thread for a count · DV10 A the headline number inside a brush ring · DV11 A the dominance wheel left alone.
+- To build on the dev build behind the design switch, then show the owner each relevant page with the marks applied, as real screens.
+
+### Build note, 2026-12-02: DV0 A applied (dev only)
+
+- **The marks** are one shared file, `Elementum_App/src/components/shared/InkMarks.jsx` (with `inkMarks.css`): `BrushLevel`, `ThreadBead`, `ThreadEnds`, `BeadCount`, `Ripples`, `BrushRing`. Two small SVG filters roughen an edge the way a brush does, added to the page once.
+- **Where each is used:**
+  - DV1 A brush stroke: the energy pages and the revelation (`MetricBars.jsx`), the compatibility reveal, Weight on a domain page.
+  - DV2 A bead on a thread: the style bar, "Your chart asks", "Who gives", "How it comes".
+  - DV3 A washed stroke in three lengths: the eight areas on Day, Month and Year, "This year" on a domain page.
+  - DV4 A bead on a washed thread: the lift.
+  - DV5 A ripples: loudness.
+  - DV6 A one line, broken once: the Blueprint ties (joins unbroken with 合 above, clashes broken with 冲 刑 害 in the break), and Where it lands.
+  - DV7 A pale wash: Advisor tabs, the reading-mode pill, gap rows, an arriving guest, empty season slots, the unknown Hour pillar and its chip, the hour-unknown notes, the Void sign as an open ring.
+  - DV8 A fading hairline: rules inside the Blueprint, Domains and energy cards and the birth chart.
+  - DV9 A beads on a thread: the decade on the Year page and the Almanac hub.
+  - DV10 A brush ring: the compatibility percentage.
+  - DV11 A: the dominance wheel is untouched, its Tames arrow is still dashed.
+- The dash and wash rules are CSS under `.dp2` (the class on `<html>` behind the dev-only switch), at the end of `sectionArt.css`. elementum.life is unchanged.
+- **Checked:** golden chart at 390x844 on each page, the Balanced chart for clashes, a chart with no birth hour for the wash. All gates pass.
+- **Not done:** the card counters at the top of each reading keep their plain segments. Dev-only draft tags and painting placeholders keep their dashes (a reader never sees them). Not checked at 390x667. The filters have not been timed on a slow phone.

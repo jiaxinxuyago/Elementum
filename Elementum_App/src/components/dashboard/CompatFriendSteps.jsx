@@ -17,6 +17,7 @@
 // ===================================================================
 
 import { useMemo, useState } from 'react';
+import { DP2 } from '../../designPass.js';
 import {
   INK, INK_SOFT, INK_LIGHT, BRONZE_MID,
   PIG_METAL, PIG_WOOD, PIG_WATER, PIG_FIRE, PIG_EARTH,
@@ -258,7 +259,7 @@ export function FriendCurrent({ friend, update, onBack, onContinue }) {
           {curBtn('yang', 'Forward / Yang', '↑ Outward')}
           {curBtn('yin', 'Inward / Yin', '↓ Receptive')}
         </div>
-        <div style={{ marginTop: 4, padding: '12px 14px', borderRadius: 10, border: '1px dashed rgba(139,115,85,0.35)', background: 'rgba(139,115,85,0.05)', fontFamily: "'EB Garamond', serif", fontSize: 12.5, color: INK_SOFT, lineHeight: 1.55, textAlign: 'center' }}>
+        <div style={{ marginTop: 4, padding: '12px 14px', borderRadius: 10, border: DP2 ? '1px solid transparent' : '1px dashed rgba(139,115,85,0.35)', background: 'rgba(139,115,85,0.05)', fontFamily: "'EB Garamond', serif", fontSize: 12.5, color: INK_SOFT, lineHeight: 1.55, textAlign: 'center' }}>
           Either choice is structural only. We use it<br />to read 大运, not to name them.
         </div>
         <div onClick={() => finish('yang')} style={{ textAlign: 'center', fontFamily: "'EB Garamond', serif", fontSize: 13.5, color: INK_LIGHT, cursor: 'pointer', textDecoration: 'underline', textUnderlineOffset: 3, marginTop: 2 }}>

@@ -12,6 +12,7 @@
 // ===================================================================
 
 import { useState } from 'react';
+import { DP2 } from '../../designPass.js';
 import { useChart } from '../../store/chartContext.jsx';
 import { STEM_CARD_DATA, TG_CARD_DATA } from '../../content/index.js';
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
@@ -163,7 +164,7 @@ export default function EnergyManualScreen({ onBack, onOpenConsultant }) {
         <button type="button" onClick={onOpenConsultant} style={{
           appearance: 'none', background: 'transparent', border: 'none', color: bronzeDark, cursor: 'pointer',
           fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, letterSpacing: 0.3, padding: '6px 0',
-          borderBottom: `1px dashed ${paperHair}`, display: 'inline-flex', alignItems: 'center', gap: 5,
+          borderBottom: DP2 ? `1px solid ${paperHair}` : `1px dashed ${paperHair}`, display: 'inline-flex', alignItems: 'center', gap: 5,
         }}>Ask {GUIDE.inline} about this →</button>
       )}
     </main>

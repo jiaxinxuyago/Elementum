@@ -28,6 +28,7 @@ import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
 import { elementArt } from '../../../styles/backgrounds.js';
 import { DP2, SectionArt, sectionArt, stripArt, useArtSrc } from '../../journey/inkArt.jsx';
 import { periodKeywords } from '../../../engine/functionMetrics.js';
+import { BrushLevel, ThreadBead, BeadCount, Ripples } from '../../shared/InkMarks.jsx';
 
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
@@ -46,7 +47,7 @@ const SIGN = {
   frame: <path d="M12 4.5 20 19H4L12 4.5Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />,
   repeat: <g fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12a7 7 0 1 1-2.1-5" /><path d="M17.5 3.5v3.8h-3.8" /></g>,
   star: <path d="M12 3.5 13.9 10.1 20.5 12 13.9 13.9 12 20.5 10.1 13.9 3.5 12 10.1 10.1Z" fill="currentColor" />,
-  void: <circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeDasharray="2.6 2.6" />,
+  void: DP2 ? <path d="M17.6 6.8A7.5 7.5 0 1 0 19.4 11" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /> : <circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeDasharray="2.6 2.6" />,
 };
 const signOf = (kind) => (kind in KIND ? kind : kind === 'star' ? 'star' : kind === 'void' ? 'void' : kind === 'return' || kind === 'turned' || kind === 'mark' ? 'repeat' : null);
 const signColor = (k) => (k === 'star' ? '#b8962e' : k === 'void' ? 'var(--inkl)' : k in KIND ? (KIND[k][2] > 0 ? 'var(--grow)' : 'var(--rel)') : 'var(--inkl)');
@@ -75,8 +76,14 @@ function Dot({ el, size = 48, sign }) {
     </span>
   );
 }
-function Loud({ n }) { return <span className="al-loud" aria-label={`Loudness ${n} of 5`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= n ? 'on' : ''} style={{ height: 4 + i * 2.4 }} />)}</span>; }
+function Loud({ n }) { if (DP2) return <span className="al-ripple" role="img" aria-label={`Loudness ${n} of 5`}><Ripples n={n} /></span>; return <span className="al-loud" aria-label={`Loudness ${n} of 5`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= n ? 'on' : ''} style={{ height: 4 + i * 2.4 }} />)}</span>; }
 function Meter({ lift }) {
+  if (DP2) return (
+    <div className="al-lift" role="img" aria-label={lift.word}>
+      <ThreadBead at={lift.step + 1} max={5} tone="ink" wash />
+      <div className="al-meterl"><span>weighs</span><b>{lift.word}</b><span>lifts</span></div>
+    </div>
+  );
   const cols = ['#9e5540', '#c08a6f', '#cdbe9e', '#8fa982', '#587a4d']; const s = lift.step;
   return (
     <>
@@ -122,8 +129,8 @@ function LandMap({ gel, bonds, gates, live, age, who }) {
     <div className="al-land" role="img" aria-label={`Where ${who} lands on your four gates`}>
       <div className="al-landtop"><Dot el={gel} size={40} /><small>{who}</small></div>
       <div className="al-landlines">
-        <svg viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true">{bonds.map((b, i) => <line key={i} x1="50" y1="0" x2={gx[b.gate]} y2="44" stroke={signColor(b.kind)} strokeWidth="1.5" strokeLinecap="round" strokeDasharray={KIND[b.kind]?.[2] > 0 ? undefined : '4 4'} vectorEffect="non-scaling-stroke" />)}</svg>
-        {bonds.map((b, i) => <span key={i} className="al-landsign" style={{ left: `${(50 + gx[b.gate]) / 2}%` }}><Sign kind={b.kind} size={14} /></span>)}
+        <svg viewBox="0 0 100 44" preserveAspectRatio="none" aria-hidden="true">{bonds.map((b, i) => <line key={i} x1="50" y1="0" x2={gx[b.gate]} y2="44" stroke={signColor(b.kind)} strokeWidth="1.5" strokeLinecap="round" vectorEffect="non-scaling-stroke" />)}</svg>
+        {bonds.map((b, i) => <span key={i} className={`al-landsign${KIND[b.kind]?.[2] > 0 ? ' soft' : ''}`} style={{ left: `${(50 + gx[b.gate]) / 2}%` }}><Sign kind={b.kind} size={14} /></span>)}
       </div>
       <div className="al-landrow">{['year', 'month', 'day', 'hour'].map((g) => { const seat = gates[g]; if (!seat) return <span key={g} className="al-landgate none"><small>hour unknown</small></span>; const hit = bonds.some((b) => b.gate === g); return (
         <span key={g} className={`al-landgate${hit ? ' hit' : ''}`}><Dot el={seat.el} size={34} /><small>{GATES[g]}</small>{g === live && age != null ? <em>you · {age}</em> : null}</span>); })}</div>
@@ -175,7 +182,7 @@ function Domains({ rows, hor, bare = false }) {
         <div className="al-bars" role="list">{rows.map((r) => (
           <div className={`al-bar d-${r.dir}`} key={r.domain} role="listitem" aria-label={`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
             <Use id={DOMI[r.domain]} /><b>{r.domain}</b>
-            <span className="al-btrack">{[1, 2, 3].map((i) => <i key={i} className={i <= r.lvl ? 'on' : ''} />)}</span>
+            <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
             <em>{CUE[r.dir]}</em>
           </div>))}</div>
         {!bare && pairs.length ? <div className="al-face">
@@ -350,7 +357,7 @@ export function AlmanacMonth({ onBack }) {
       {isSeeker(tier) ? <>
         <LandingCard m={m} who="this month" />
         {m.season ? <div className="al-card"><div className="al-l"><span>What your birth season asks for</span></div>
-          <div className="al-slots">{m.season.map((s) => <span key={s.stem} className="al-slot" style={{ color: `var(--${s.el})`, borderStyle: s.state === 'none' ? 'dashed' : 'solid', background: s.state === 'met' ? `var(--w${s.el})` : s.state === 'trace' ? `linear-gradient(to top, var(--w${s.el}) 25%, transparent 25%)` : undefined }}><Use id={`el-${s.el.toLowerCase()}`} /></span>)}
+          <div className="al-slots">{m.season.map((s) => <span key={s.stem} className={`al-slot${DP2 ? ` wash s-${s.state}` : ''}`} style={{ color: `var(--${s.el})`, borderStyle: DP2 ? undefined : s.state === 'none' ? 'dashed' : 'solid', background: s.state === 'met' ? `var(--w${s.el})` : s.state === 'trace' ? `linear-gradient(to top, var(--w${s.el}) 25%, transparent 25%)` : undefined }}><Use id={`el-${s.el.toLowerCase()}`} /></span>)}
             <span className="al-t" style={{ fontSize: 13 }}>{m.season.map((s) => s.el).join(' and ')}. {m.season.some((s) => s.state === 'met') ? 'This month brings it.' : m.season.some((s) => s.state === 'trace') ? 'This month holds a trace.' : 'This month brings none.'}</span></div></div> : null}
         <div className="al-card"><div className="al-l"><span>{DP2 ? 'Your month in eight measures' : 'Your domains'}</span>{DP2 ? <span className="r">longer bar, more weight</span> : null}</div><Domains rows={m.domains} hor="month" /></div>
         <div className="al-card"><div className="al-l"><span>Your chart this month</span></div><ChartToday c={m.chartToday} what="the month" /></div>
@@ -436,7 +443,7 @@ function AlmanacYearB1({ onBack }) {
         {adv && y.own?.none ? <div className="al-card yr-sec"><h3>{y.own.title}</h3><p className="al-t">{y.own.text}</p></div> : null}
         {adv && item.which === 'now' ? <div className="al-card"><div className="al-l"><span>The year, month by month</span><span className="r">● brings what your season asks</span></div><Ribbon items={m.months} note="Bars: lift or weight. Signs: each month's lead." /></div> : null}
         {adv && item.which === 'now' && m.decade ? <div className="al-card"><div className="al-l"><span>Your decade · year {m.decade.yearOf} of 10</span></div>
-          <div className="al-prog">{[...Array(10)].map((_, i) => <i key={i} style={{ background: i < m.decade.yearOf ? `color-mix(in srgb, var(--${m.decade.el}) ${i === m.decade.yearOf - 1 ? 100 : 55}%, transparent)` : undefined }} />)}</div>
+          <BeadCount k={m.decade.yearOf} n={10} />
           <div className="al-list">{m.ahead.map((a) => <div key={a.when} className="al-li"><span className="d">{a.when.length > 4 ? fmt(a.when) : a.when}</span>{a.el ? <Dot el={a.el} size={22} /> : <Use id="dom-love" />}<span>{a.text}</span></div>)}</div></div> : null}
       </Leaves>
     </main>
@@ -513,7 +520,7 @@ export function AlmanacHub({ onOpen }) {
       <div className="al-tiles">{tile(h.month, 'This month', 'app-month')}{tile(h.year, 'This year', 'app-year')}</div>
       {h.decade ? <button type="button" className="al-card al-tile" onClick={() => onOpen?.('app-decade')}>
         <div className="al-l"><span>Life chapter · year {h.decade.yearOf} of 10</span><span className="r">{h.decade.startYear} to {h.decade.endYear}</span></div>
-        <div className="al-prog">{[...Array(10)].map((_, i) => <i key={i} style={{ background: i < h.decade.yearOf ? `var(--${h.decade.el})` : undefined }} />)}</div>
+        {DP2 ? <BeadCount k={h.decade.yearOf} n={10} /> : <div className="al-prog">{[...Array(10)].map((_, i) => <i key={i} style={{ background: i < h.decade.yearOf ? `var(--${h.decade.el})` : undefined }} />)}</div>}
       </button> : null}
     </main>
   );

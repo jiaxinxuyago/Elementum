@@ -1,0 +1,29 @@
+/* ELEMENTUM · the ink marks (owner DV0 A, 2026-12-02). See InkMarks.jsx. */
+.ink-level{ display:flex; flex-direction:column; gap:2px; width:100%; min-width:0; }
+.ink-level > svg{ display:block; width:100%; height:11px; overflow:visible; }
+.ink-ticks{ display:grid; width:100%; }
+.ink-ticks > i{ justify-self:end; width:2px; height:2px; border-radius:50%; background:#2f2a24; opacity:.32; }
+.ink-thread{ position:relative; display:block; width:100%; height:12px; }
+.ink-thread::before{ content:""; position:absolute; left:6px; right:6px; top:50%; height:1px; background:rgba(47,42,36,.5); transform:translateY(-.5px); }
+.ink-thread.wash::after{ content:""; position:absolute; left:6px; right:6px; top:50%; height:5px; border-radius:3px; transform:translateY(-50%); background:linear-gradient(to right, rgba(158,85,64,.35), rgba(47,42,36,.05) 50%, rgba(88,122,77,.4)); }
+.ink-threadticks{ position:absolute; left:6px; right:6px; top:50%; display:flex; justify-content:space-between; transform:translateY(-50%); z-index:1; }
+.ink-threadticks > i{ width:2.2px; height:2.2px; border-radius:50%; background:#2f2a24; opacity:.45; margin:0 -1.1px; }
+.ink-bead{ position:absolute; top:0; width:12px; height:12px; margin-left:-6px; overflow:visible; z-index:2; }
+.ink-ended{ display:flex; flex-direction:column; gap:3px; width:100%; min-width:0; }
+.ink-ends{ display:flex; justify-content:space-between; gap:8px; font-family:'EB Garamond',Georgia,serif; font-size:9.5px; letter-spacing:.9px; text-transform:uppercase; color:#857d72; line-height:1.2; }
+.ink-count{ position:relative; display:flex; align-items:center; justify-content:space-between; width:100%; height:12px; }
+.ink-count::before{ content:""; position:absolute; left:4px; right:4px; top:50%; height:1px; background:rgba(47,42,36,.4); }
+.ink-count > i{ position:relative; width:8px; height:8px; border-radius:50%; background:#f8f1e1; box-shadow:inset 0 0 0 1px rgba(47,42,36,.35); }
+.ink-count > i.on{ background:#2f2a24; box-shadow:none; filter:url(#ink-rough); }
+.ink-count > i.now{ width:10px; height:10px; background:#a8402e; box-shadow:none; filter:url(#ink-rough); }
+.ink-ripples{ display:block; width:34px; height:18px; flex:none; overflow:visible; }
+.ink-ring{ position:relative; display:inline-block; flex:none; }
+.ink-ring > svg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.ink-ringin{ position:absolute; inset:0; display:flex; align-items:baseline; justify-content:center; padding-top:27%; box-sizing:border-box; }
+/* a labelled row: the name, then the mark */
+.ink-rows{ display:flex; flex-direction:column; gap:10px; }
+.ink-row{ display:grid; grid-template-columns:42% 1fr; align-items:center; column-gap:10px; }
+.ink-row.three{ grid-template-columns:42% 1fr auto; }
+.ink-row > .ink-lab{ min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.ink-row.style{ align-items:start; }
+.ink-row.style > .ink-lab{ padding-top:0; line-height:12px; }

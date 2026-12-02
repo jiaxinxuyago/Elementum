@@ -449,3 +449,49 @@
 .al .yr-hex > i.me > b{ background:#a8402e; }
 .al .yr-signlock{ appearance:none; cursor:pointer; align-self:flex-start; display:inline-flex; align-items:center; gap:6px; border:1px solid var(--bronze); background:none; color:var(--bronze); border-radius:99px; padding:6px 14px; font-family:'EB Garamond',Georgia,serif; font-size:13px; }
 .al .yr-signlock svg{ width:12px; height:12px; }
+
+/* ══ DV0 A applied (owner 2026-12-02, dev only): one mark for each kind of number, and no dashes ══
+   The marks themselves are in shared/InkMarks.jsx. Here: where they sit, and every dashed outline or rule
+   a reader could meet turned into a pale wash (DV7 A) or a hairline that fades at both ends (DV8 A).
+   `.dp2` is on <html> only behind the dev-only design switch. The dominance wheel is not touched (DV11 A). */
+.cb-mrow.ink-row{ display:grid; grid-template-columns:38% 1fr; align-items:center; column-gap:10px; }
+.cb-metric.style .cb-mrow.ink-row{ align-items:start; }
+.cb-ringnum{ display:inline-flex; align-items:baseline; font-family:'Cormorant Garamond',Georgia,serif; }
+.cb-ringnum b{ font-size:25px; font-weight:500; } .cb-ringnum small{ font-size:11px; color:#857D72; }
+.jny .dp-measure .ink-row.three{ grid-template-columns:92px 1fr 62px; }
+.jny .dp-mcue{ font-style:normal; font-family:'EB Garamond',Georgia,serif; font-size:9.5px; letter-spacing:1px; text-transform:uppercase; color:var(--inkLight); text-align:right; white-space:nowrap; }
+.jny .ej-measure .ink-rows, .jny .ld-measure .ink-rows{ gap:11px; }
+.jny .ld-measure .ink-row{ grid-template-columns:47% 1fr; }
+.jny .ld-measure .ink-row.style{ grid-template-columns:1fr; padding-top:10px; border-top:1px solid rgba(139,115,85,.2); }
+.jny .ld-measure .ink-row.style > .ink-lab{ display:none; }
+.jny .el-metrics.ink-rows .el-metric-lab{ flex:none; }
+.al .al-ripple{ display:inline-flex; align-items:flex-end; }
+.al .al-lift{ display:flex; flex-direction:column; gap:5px; }
+.al .al-slot.wash{ border:0; }
+.al .al-slot.wash.s-none{ background:rgba(107,83,57,.1); }
+.al .al-slot.wash.s-none > svg{ opacity:.45; }
+.al .al-landsign.soft{ background:none; transform:translate(-50%,-50%) translate(13px,-2px); }
+.jny .bpf-arcs path.hard{ stroke-dasharray:none; }
+.jny .bpf-tie{ background:none; padding:0; }
+.jny .bpf-tie.soft > b{ color:#4a433b; }
+.jny .bpf-gates.m-ties{ padding-top:18px; }
+/* DV7 A · locked, missing, not known: a pale wash, never an outline of dashes */
+.dp2 .jny .dp-tab.adv{ border-style:solid; border-color:transparent; background:rgba(107,83,57,.11); }
+.dp2 .jny .dp-tab.adv.on{ background:var(--ink); border-color:var(--ink); }
+.dp2 .lf-mode{ border:0; background:rgba(107,83,57,.1); }
+.dp2 .jny .lc-full{ border:0; background:rgba(107,83,57,.1); }
+.dp2 .jny .lc-newdec{ border:0; background:rgba(168,64,46,.1); }
+.dp2 .jny .dp-gaprow, .dp2 .jny .dl-gap, .dp2 .jny .dl-closed{ border-style:solid; border-color:transparent; background:rgba(107,83,57,.07); }
+.dp2 .jny .dl-tile.ghost{ border-style:solid; border-color:transparent; background:rgba(107,83,57,.07); }
+.dp2 .jny .dp-star.come{ border:0; background:rgba(107,83,57,.12); }
+.dp2 .jny .dp-starcard.come{ border-left:3px solid rgba(107,83,57,.3); }
+.dp2 .jny .gh-guests i.more{ border-style:solid; }
+.dp2 .reading .bz-col.unset{ border:1.5px solid transparent; background:rgba(107,83,57,.07); }
+.dp2 .reading .hour-chip{ border:0; background:rgba(107,83,57,.09); }
+.dp2 .reading .sp-rg.k-miss{ border-style:solid; border-color:transparent; background:rgba(107,83,57,.08); }
+.dp2 .reading .ghosted-card .layer{ border-style:solid; border-color:transparent; }
+.dp2 .reading .gate-strip.focus-ring{ outline-style:solid; outline-width:1px; }
+.dp2 .reading .ring-peek::before{ border-style:solid; opacity:.35; }
+/* DV8 A · a rule inside a card: a hairline that fades at both ends */
+.dp2 .jny .dp-dec, .dp2 .jny .ej-bb, .dp2 .reading .bz-hidden{ border-top:0; background-image:linear-gradient(to right, transparent, rgba(43,39,34,.4) 18%, rgba(43,39,34,.4) 82%, transparent); background-size:100% 1px; background-position:top; background-repeat:no-repeat; }
+.dp2 .jny .dp-gate{ border-left:1px solid rgba(43,39,34,.12); }

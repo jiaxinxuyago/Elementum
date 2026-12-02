@@ -6,6 +6,7 @@
 // ===================================================================
 
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { DP2 } from '../../designPass.js';
 import {
   INK,
   INK_SOFT,
@@ -916,7 +917,7 @@ export function Step6A_EnergyCurrent({ onBack, onContinue }) {
             marginTop: 4,
             padding: '12px 14px',
             borderRadius: 10,
-            border: `1px dashed rgba(139,115,85,0.35)`,
+            border: DP2 ? '1px solid transparent' : `1px dashed rgba(139,115,85,0.35)`,
             background: 'rgba(139,115,85,0.05)',
             fontFamily: "'EB Garamond', serif",
             fontSize: 12.5,

@@ -18,6 +18,7 @@ import './depth.css';
 import { EnergyChaptersPage } from './ChaptersViews.jsx';
 import { DP2, SectionArt, STAR_FAMILY } from './inkArt.jsx';
 import { GatesFigure, ShareFigure, SeasonFigure, SeekEase } from './BlueprintFigures.jsx';
+import { BrushLevel, ThreadEnds } from '../shared/InkMarks.jsx';
 
 const GATE_NAME = { year: 'Early', month: 'Rising', day: 'Home', hour: 'Late' };
 const GATE_AGES = { year: 'birth–15', month: '16–34', day: '35–47', hour: '48 on' };
@@ -182,10 +183,9 @@ function DomainMeasure({ x, domain }) {
   if (!x) return null;
   return (
     <div className="dp-measure" role="list" aria-label={`${domain} in measures`}>
-      <div className="dp-mrow" role="listitem"><span className="dp-mlab">Weight</span><span className="dp-mtrack" aria-label={`Weight: level ${x.weight} of 5`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i <= x.weight ? 'on' : ''} />)}</span><em>{x.seats === 0 ? 'no seat' : `${x.seats} ${x.seats === 1 ? 'seat' : 'seats'}`}</em></div>
-      {x.year ? <div className={`dp-mrow d-${x.year.dir}`} role="listitem"><span className="dp-mlab">This year</span><span className="dp-mtrack three" aria-label={`This year: ${YEAR_CUE[x.year.dir]}, weight ${x.year.lvl} of 3`}>{[1, 2, 3].map((i) => <i key={i} className={i <= x.year.lvl ? 'on' : ''} />)}</span><em>{YEAR_CUE[x.year.dir]}</em></div> : null}
-      {x.effort ? <div className="dp-mrow style" role="listitem"><span className="dp-mlab">How it comes</span><span className="dp-mtrack" aria-label={`How it comes: nearer ${x.effort < 3 ? 'easily' : x.effort > 3 ? 'with effort' : 'neither'}`}>{[1, 2, 3, 4, 5].map((i) => <i key={i} className={i === x.effort ? 'mark' : ''} />)}</span><em /></div> : null}
-      {x.effort ? <div className="dp-mends"><span>Easily</span><span>With effort</span></div> : null}
+      <div className="ink-row three" role="listitem" aria-label={`Weight: level ${x.weight} of 5`}><span className="ink-lab dp-mlab">Weight</span><BrushLevel level={x.weight} /><em className="dp-mcue">{x.seats === 0 ? 'no seat' : `${x.seats} ${x.seats === 1 ? 'seat' : 'seats'}`}</em></div>
+      {x.year ? <div className="ink-row three" role="listitem" aria-label={`This year: ${YEAR_CUE[x.year.dir]}, weight ${x.year.lvl} of 3`}><span className="ink-lab dp-mlab">This year</span><BrushLevel level={x.year.lvl} max={3} tone={x.year.dir} /><em className="dp-mcue">{YEAR_CUE[x.year.dir]}</em></div> : null}
+      {x.effort ? <div className="ink-row three style" role="listitem" aria-label={`How it comes: nearer ${x.effort < 3 ? 'easily' : x.effort > 3 ? 'with effort' : 'neither'}`}><span className="ink-lab dp-mlab">How it comes</span><ThreadEnds at={x.effort} ends={['Easily', 'With effort']} /><em className="dp-mcue" /></div> : null}
     </div>
   );
 }

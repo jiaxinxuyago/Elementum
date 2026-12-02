@@ -19,6 +19,7 @@ import { useUpgrade } from '../UpgradeModal.jsx';
 import { ElementMark, Icon } from '../../shared/icons';
 import { MoodboardArt } from '../VisualTile.jsx';
 import StemSeal, { stemSealSrc } from '../../shared/StemSeal.jsx';
+import { BrushLevel, ThreadEnds, BrushRing } from '../../shared/InkMarks.jsx';
 import { stemArt, elementArt } from '../../../styles/backgrounds.js';
 import { DP2, SectionArt, compatArt } from '../../journey/inkArt.jsx';
 import {
@@ -36,13 +37,10 @@ function CompatBars({ m }) {
     <div className="cb-metrics" role="list" aria-label="How the two of you measure">
       {m.bars.map((b) => (
         <div key={b.key} className={`cb-metric${b.kind === 'style' ? ' style' : ''}`} role="listitem">
-          <span className="cb-mrow">
-            <span className="cb-mlab">{b.label}</span>
-            <span className="cb-mtrack" aria-label={b.kind === 'style' ? `${b.label}: nearer ${b.level < 3 ? b.ends[0] : b.level > 3 ? b.ends[1] : 'neither'}` : `${b.label}: level ${b.level} of 5`}>
-              {[1, 2, 3, 4, 5].map((i) => <span key={i} className={`cb-mseg${b.kind === 'style' ? (i === b.level ? ' mark' : '') : (i <= b.level ? ' on' : '')}`} />)}
-            </span>
+          <span className="ink-row cb-mrow" aria-label={b.kind === 'style' ? `${b.label}: nearer ${b.level < 3 ? b.ends[0] : b.level > 3 ? b.ends[1] : 'neither'}` : `${b.label}: level ${b.level} of 5`}>
+            <span className="ink-lab cb-mlab">{b.label}</span>
+            {b.kind === 'style' ? <ThreadEnds at={b.level} ends={b.ends} /> : <BrushLevel level={b.level} />}
           </span>
-          {b.kind === 'style' && b.ends ? <span className="cb-mends"><span>{b.ends[0]}</span><span>{b.ends[1]}</span></span> : null}
           {b.facts?.[0] ? <span className="cb-mfact">{b.facts[0]}</span> : null}
         </div>
       ))}
@@ -60,7 +58,7 @@ function CompatResultB1({ r, isSeeker, onUnlock, onAgain }) {
   );
   return (
     <main className="cb" style={{ minHeight: '100%', padding: '54px 18px 24px' }}>
-      <div className="cb-pair">{who('You', r.user)}<span className="cb-score"><b>{r.score}</b><small>%</small></span>{who(r.name, r.other)}</div>
+      <div className="cb-pair">{who('You', r.user)}<BrushRing size={66}><span className="cb-ringnum"><b>{r.score}</b><small>%</small></span></BrushRing>{who(r.name, r.other)}</div>
       <div className="cb-bond"><span>{r.user.element} meets {r.other.element}</span><h1>{r.archetype}</h1>{r.headline ? <p>{r.headline}</p> : null}</div>
       <div className="cb-rel" aria-label={rel.join(' ')}><span className="cb-dot" style={{ backgroundImage: `url('${DOTB1(rel[0])}')` }} /><b>{rel[0]}</b><em>{rel[1]}</em><b>{rel[2]}</b><span className="cb-dot" style={{ backgroundImage: `url('${DOTB1(rel[2])}')` }} /></div>
       <section className="cb-card">

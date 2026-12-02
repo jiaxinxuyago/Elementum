@@ -46,6 +46,10 @@ function arcsOf(bonds, soft) {
   return out;
 }
 
+// DV6 A (owner 2026-12-02): a join is one unbroken line with its character over it. A clash, a punishment or a harm
+// is the same line broken once, with its character standing in the break. Nothing dashed.
+const qAt = (p0, p1, p2, t) => [(1 - t) * (1 - t) * p0[0] + 2 * (1 - t) * t * p1[0] + t * t * p2[0], (1 - t) * (1 - t) * p0[1] + 2 * (1 - t) * t * p1[1] + t * t * p2[1]];
+const qPart = (p0, p1, p2, t0, t1) => { const a = qAt(p0, p1, p2, t0); const b = qAt(p0, p1, p2, t1); const d = [2 * (1 - t0) * (p1[0] - p0[0]) + 2 * t0 * (p2[0] - p1[0]), 2 * (1 - t0) * (p1[1] - p0[1]) + 2 * t0 * (p2[1] - p1[1])]; const c = [a[0] + (d[0] * (t1 - t0)) / 2, a[1] + (d[1] * (t1 - t0)) / 2]; return `M ${a[0].toFixed(1)} ${a[1].toFixed(1)} Q ${c[0].toFixed(1)} ${c[1].toFixed(1)} ${b[0].toFixed(1)} ${b[1].toFixed(1)}`; };
 function Arcs({ arcs, up }) {
   if (!arcs.length) return null;
   return (
@@ -53,12 +57,15 @@ function Arcs({ arcs, up }) {
       <svg viewBox={`0 0 400 ${ARC_H}`} preserveAspectRatio="none">
         {arcs.map((a, i) => {
           const base = up ? ARC_H : 0; const peak = up ? ARC_H - 2 * a.h : 2 * a.h;
-          return <path key={i} d={`M ${a.x1} ${base} Q ${(a.x1 + a.x2) / 2} ${peak} ${a.x2} ${base}`} className={SOFT.has(a.kind) ? 'soft' : 'hard'} vectorEffect="non-scaling-stroke" />;
+          const p0 = [a.x1, base]; const p1 = [(a.x1 + a.x2) / 2, peak]; const p2 = [a.x2, base];
+          if (SOFT.has(a.kind) || !a.label) return <path key={i} d={`M ${p0[0]} ${p0[1]} Q ${p1[0]} ${p1[1]} ${p2[0]} ${p2[1]}`} className="soft" vectorEffect="non-scaling-stroke" />;
+          const g = Math.min(0.22, 15 / Math.abs(a.x2 - a.x1));   // the break, wide enough for one character
+          return <g key={i}><path d={qPart(p0, p1, p2, 0, 0.5 - g)} className="hard" vectorEffect="non-scaling-stroke" /><path d={qPart(p0, p1, p2, 0.5 + g, 1)} className="hard" vectorEffect="non-scaling-stroke" /></g>;
         })}
       </svg>
       {arcs.filter((a) => a.label).map((a, i) => (
-        <span key={i} className="bpf-tie" style={{ left: `${(a.x1 + a.x2) / 8}%`, [up ? 'bottom' : 'top']: a.h - 7 }}>
-          <b>{TIE_ZH[a.kind]}</b>{TIE_WORD[a.kind]}
+        <span key={i} className={`bpf-tie ${SOFT.has(a.kind) ? 'soft' : 'hard'}`} style={{ left: `${(a.x1 + a.x2) / 8}%`, [up ? 'bottom' : 'top']: SOFT.has(a.kind) ? a.h + 1 : a.h - 8 }} title={TIE_WORD[a.kind]}>
+          <b>{TIE_ZH[a.kind]}</b>
         </span>
       ))}
     </div>
