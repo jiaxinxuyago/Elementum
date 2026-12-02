@@ -521,3 +521,18 @@ The owner's words: "All the specific technical readings explaining how Bazi work
 - Code: `DayFlow`, `MonthFlow`, `TopAreas`, `Behind`, `Workings`, `Advice` in `AlmanacViews.jsx`. The Year page takes the lift on its first card and two areas in place of eight bars. The Almanac reads one card at a time under the switch. `CodexScreen` opens at an entry it is asked for. `App.jsx` passes `openCodexAt` to the three pages.
 - `BrushLevel` is now a thin, even line of ink that thins only at its tail.
 - Not done: the short phone, charts other than the golden one, the other crowded features (compatibility 7 marks, energy page 5, domain page 4), the Year page's length for Advisor (31 cards).
+
+### Owner's request, 2026-12-02 (MAP2) and what was sent
+
+The owner's words: "After addressing the feedbacks from above. Deliver to me a full mock up of each major pages and major user journey sequences for every features and reading content journeys for me to review the overall updates from this round of design updates".
+
+- The App Map (https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS) is to be captured again whole from the dev build and republished at the same link, with every feature in its journey order.
+- Sent before it: the page for this round, https://claude.ai/artifact/55KHMCEuFN2YC9UrBagcvr ("Elementum Reading Flow", Version 1): the rules, the Almanac before and after, the two doors, the research, and rulings UX1 to UX7.
+- **Rulings open from this round (first option recommended):**
+  - UX1 compatibility reveal, seven marks: A the number and two measures, the other four inside the reading · B keep six.
+  - UX2 energy page, five marks on its first card: A keywords and the two character bars first, the other two on the next card · B keep four together.
+  - UX3 revelation, four marks on an energy card: A keywords and the two character bars only · B keep the share and the style bar.
+  - UX4 domain page, four marks: A Weight and This year first · B keep three together.
+  - UX5 Year page, 31 cards for Advisor: A four chapters · B one run.
+  - UX6 the two doors: A on every reading with a technical layer · B the Almanac only.
+  - UX7 a Free portrait for a day and a month: A the content side writes two personal paragraphs for each · B leave as is.
