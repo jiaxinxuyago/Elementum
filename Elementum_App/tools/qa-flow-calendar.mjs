@@ -62,25 +62,27 @@ const diffs = []; let checked = 0;
 for (let d = new RealDate(2024, 0, 1, 12); d.getFullYear() < 2031; d.setDate(d.getDate() + 1)) {
   for (const [h, mi] of [[0, 0], [0, 30], [12, 0], [23, 59]]) {
     const t = new RealDate(d.getFullYear(), d.getMonth(), d.getDate(), h, mi); checked++;
-    const f = currentFlowAt(t); const py = periodOf('year', t); const pm = periodOf('month', t);
-    const a = [yearLine(f.year, f.year.year), monthLine(f.month)]; const b = [yearLine(py, py.baziYear), monthLine(pm)];
+    const f = currentFlowAt(t); const py = periodOf('year', t); const pm = periodOf('month', t); const pd = periodOf('day', t);
+    const a = [yearLine(f.year, f.year.year), monthLine(f.month), `${f.day.stem}${f.day.branch}`]; const b = [yearLine(py, py.baziYear), monthLine(pm), `${pd.stem}${pd.branch}`];
     if (a[0] !== b[0]) diffs.push(`${stamp(t)} year: chart ${a[0]} · periodOf ${b[0]}`);
     if (a[1] !== b[1]) diffs.push(`${stamp(t)} month: chart ${a[1]} · periodOf ${b[1]}`);
+    if (a[2] !== b[2]) diffs.push(`${stamp(t)} day: chart ${a[2]} · periodOf ${b[2]}`);
   }
 }
 
 // 2 · the same through the chart, with the clock set by hand
 const BIRTH = { year: 1990, month: 6, day: 15, hour: 10, gender: 'female', longitude: 120, location: 'Beijing' };
 const through = (t) => { clock = t.getTime(); const c = calculateBaziChart(BIRTH); clock = null; return c; };
-const SHOWN = [[2027, 1, 1], [2027, 1, 4], [2027, 1, 5], [2027, 1, 6], [2027, 1, 15], [2027, 2, 3], [2027, 2, 4], [2027, 2, 5], [2027, 6, 21], [2027, 12, 7], [2027, 12, 31]];
+const SHOWN = [[2027, 1, 1], [2027, 1, 4], [2027, 1, 5], [2027, 1, 6], [2027, 1, 15], [2027, 2, 3], [2027, 2, 4], [2027, 2, 5], [2027, 6, 21], [2027, 7, 15], [2027, 12, 7], [2027, 12, 31]];
 const rows = [];
 for (const [y, m, dd] of SHOWN) for (const [h, mi] of [[0, 30], [12, 0], [23, 30]]) {
   const t = new RealDate(y, m - 1, dd, h, mi); const c = through(t); checked++;
-  const py = periodOf('year', t); const pm = periodOf('month', t);
-  const cy = c.currentFlowYear; const cm = c.currentFlowMonth;
+  const py = periodOf('year', t); const pm = periodOf('month', t); const pd = periodOf('day', t);
+  const cy = c.currentFlowYear; const cm = c.currentFlowMonth; const cd = c.currentFlowDay;
+  if (`${cd.stem}${cd.branch}` !== `${pd.stem}${pd.branch}`) diffs.push(`${stamp(t)} chart day ${cd.stem}${cd.branch} · periodOf ${pd.stem}${pd.branch}`);
   if (`${cy.year} ${cy.stem}${cy.branch}` !== `${py.baziYear} ${py.stem}${py.branch}`) diffs.push(`${stamp(t)} chart year ${cy.year} ${cy.stem}${cy.branch} · periodOf ${py.baziYear} ${py.stem}${py.branch}`);
   if (`${cm.stem}${cm.branch}` !== `${pm.stem}${pm.branch}`) diffs.push(`${stamp(t)} chart month ${cm.stem}${cm.branch} · periodOf ${pm.stem}${pm.branch}`);
-  if (h === 12) rows.push(`  ${y}-${pad(m)}-${pad(dd)}  year ${cy.year} ${cy.stem}${cy.branch} (${cy.start} to ${cy.end})  month ${cm.stem}${cm.branch} (${cm.start} to ${cm.end})`);
+  if (h === 12) rows.push(`  ${y}-${pad(m)}-${pad(dd)}  year ${cy.year} ${cy.stem}${cy.branch} (${cy.start} to ${cy.end})  month ${cm.stem}${cm.branch} (${cm.start} to ${cm.end})  day ${cd.stem}${cd.branch}`);
 }
 
 console.log(`${zone}: ${checked} readings, ${diffs.length} difference${diffs.length === 1 ? '' : 's'}`);
