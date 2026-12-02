@@ -5,6 +5,12 @@
 > **For:** a new session that owns the rules, the engine, the words and the documentation of the year reading. The design director keeps the layout and the paintings.
 > **Coordinator:** the Day Master session (session_01RJRm3y3yvdzEnvZoX5yTx7). Its records are in the repo; it cannot always be reached by message.
 
+## 0 · Correction, 2026-12-02 19:45 UTC: Part A is already done. Do not redo it.
+
+The calendar fix (ENG1) was built, documented and merged by another session (session_01YXTNNRuachg55GGbDKQYeC), which the owner started from a suggested-task card before this brief was written. It is on main: commits 467ffce (ENG1-D), ab89de6 (ENG1-C), 3039064 (records and documentation), 33e4a4a (released to the dev link's new version only, behind `ENG1_LIVE = false`; the owner: "Merge to main now but pushed it to the dev link new version tab"). Its record is `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` §11, with `Operations/Development/DEV_01_Calculation_Engine.md` §2.8, `DEV_04` and `INF_01`, and `PM_04` §3 (ENG1-LIVE is queued for the owner: turn it on for elementum.life before 1 January?).
+
+So for the session reading this: **drop Part A** (section 4, Part A below) and any branch you made for it, and do not push a second calendar fix. **YR0 is answered** by the owner's ruling there (the dev link's new version only). Pull main, read §11, and build Part B on top of what is there (`periodOf`, the Consultant's dated year and month, `ENG1` in `src/designPass.js`). Everything else in this brief stands.
+
 ## 1 · The owner's words (verbatim, 2026-12-02)
 
 On the calendar (ruling ENG1 A): the AI Consultant's year and month are fixed in the engine before 1 January. "Make sure the documentation is updated".
