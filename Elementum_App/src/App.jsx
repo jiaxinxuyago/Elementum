@@ -9,7 +9,7 @@ import {
 } from './store/chartContext.jsx';
 import { AuthProvider, useAuth } from './store/authContext.jsx';
 import { calculateBaziChart, computeCompatibility } from './engine/index.js';
-import { DP2 } from './designPass.js';
+import { DP2, DRAW_ON } from './designPass.js';
 const GUIDE_SECTIONS = ['domains', 'chapters', 'stars', 'blueprint'];
 import WelcomeScreen from './components/onboarding/WelcomeScreen.jsx';
 import {
@@ -63,7 +63,7 @@ const YearPage = lazy(() => import('./components/dashboard/YearPage.jsx'));
 const DevBar = lazy(() => import('./components/dev/DevBar.jsx'));
 import { IS_DEV_TOOLS } from './devtools.js';
 import { MERGE_V1 } from './components/journey/mergeFlag.js';
-import { DEPTH_LIVE, V5_LIVE, DRAW_LIVE } from './liveFlags.js';
+import { DEPTH_LIVE, V5_LIVE } from './liveFlags.js';
 import { hasSeenReading } from './components/journey/v5State.js';
 const ReadingDayMasterScreen = lazy(() => import('./components/reading/ReadingDayMasterScreen.jsx'));
 const ReadingPillarChartScreen = lazy(() => import('./components/reading/ReadingPillarChartScreen.jsx'));
@@ -284,7 +284,7 @@ const FLOW = [
   // read-seasonal, read-locked), the pre-journey Energy Map (app-energymap),
   // the raw chart alias (chart-reveal) and the d13preview harness. Old links
   // land on the live page through ROUTE_ALIAS below.
-].filter((name) => DRAW_LIVE || name !== 'app-draw');
+].filter((name) => DRAW_ON || name !== 'app-draw');
 
 // Old deep links from the retired routes land on the page that replaced them.
 const ROUTE_ALIAS = {
@@ -292,7 +292,7 @@ const ROUTE_ALIAS = {
   'read-tengods': 'app-reading', 'read-forces': 'app-reading', 'read-chapters': 'app-reading',
   'read-patterns': 'app-reading', 'read-seasonal': 'app-reading', 'read-locked': 'app-reading',
   'chart-reveal': 'app-pillars', 'app-decade': 'app-reading',
-  ...(DRAW_LIVE ? {} : { 'app-draw': 'app-guidance' }),
+  ...(DRAW_ON ? {} : { 'app-draw': 'app-guidance' }),
 };
 
 // Which dashboard tab is "active" for a given screen — drives the single
@@ -420,7 +420,7 @@ export default function App() {
     const asked = typeof next === 'function' ? next(screen) : next;
     // THE MERGE (owner 2026-10-18/20; live 2026-10-21): the Day Master page
     // is part of Your reading now, so its routes land there.
-    const name = MERGE_V1 && (asked === 'app-daymaster' || asked === 'read-daymaster') ? 'app-reading' : asked;
+    const name = MERGE_V1 && (asked === 'app-daymaster' || asked === 'read-daymaster') ? 'app-reading' : !DRAW_ON && asked === 'app-draw' ? 'app-guidance' : asked;
     if (name !== 'app-reading') { setEnergyTarget(null); setSectionTarget(null); }
     // Beta 1 (GD1 A): a reading opened in Guidance does not follow the reader to the Your reading tab
     else if (DP2) setSectionTarget((t) => (GUIDE_SECTIONS.includes(t) ? null : t));
@@ -641,7 +641,7 @@ export default function App() {
       );
       break;
     case 'app-draw':
-      if (!DRAW_LIVE) { rendered = null; break; }
+      if (!DRAW_ON) { rendered = null; break; }
       rendered = (
         <DashboardShell active="guidance" onTabChange={routeTab} veil>
           <ElementalDrawScreen onBack={goto('app-guidance')} />

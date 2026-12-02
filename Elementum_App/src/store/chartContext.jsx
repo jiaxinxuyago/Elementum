@@ -7,7 +7,8 @@
 // ===================================================================
 
 import { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
-import { calculateBaziChart, ENGINE_VERSION } from '../engine/index.js';
+import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow } from '../engine/index.js';
+import { ENG1 } from '../designPass.js';
 import { supabase } from '../infra/supabase.js';
 import { effectiveTier } from '../infra/entitlement.js';
 import { useAuth } from './authContext.jsx';
@@ -92,6 +93,13 @@ function computeChart(b) {
     return null;
   }
 }
+// ENG1 (owner 2026-12-02): the chart's current flow follows the solar-term calendar on the dev link's new
+// version; elementum.life and the dev bar's "before" view keep the older reckoning until ENG1_LIVE. Set once,
+// before any chart is computed. The cache remembers which reckoning made it, so the dev bar's switch (and the
+// release) recompute the chart the same day.
+setLegacyCurrentFlow(!ENG1);
+const FLOW_MODE = ENG1 ? 'terms' : 'older';
+
 // Returns the chart to seed state with: the cached chart if its engine version
 // matches AND it was computed today; otherwise a fresh recompute from birthData
 // (or null if no birth data). The date check matters because the calculator
@@ -102,7 +110,7 @@ function loadInitialChart() {
   const stored = readJSON(CHART_KEY);
   if (
     stored && stored.engineVersion === ENGINE_VERSION && stored.chart &&
-    stored.computedOn === new Date().toDateString()
+    stored.computedOn === new Date().toDateString() && (stored.flow || 'older') === FLOW_MODE
   ) {
     return stored.chart;
   }
@@ -239,7 +247,7 @@ export function ChartProvider({ children }) {
   }, [birthData]);
   useEffect(() => {
     try {
-      if (chart) localStorage.setItem(CHART_KEY, JSON.stringify({ engineVersion: ENGINE_VERSION, computedOn: new Date().toDateString(), chart }));
+      if (chart) localStorage.setItem(CHART_KEY, JSON.stringify({ engineVersion: ENGINE_VERSION, computedOn: new Date().toDateString(), flow: FLOW_MODE, chart }));
       else localStorage.removeItem(CHART_KEY);
     } catch { /* storage unavailable (private mode) — ignore */ }
   }, [chart]);

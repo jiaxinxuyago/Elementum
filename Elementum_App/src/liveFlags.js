@@ -76,7 +76,18 @@ export const RS_LIVE = true;
 // the owner's word.
 export const DP2_LIVE = false;
 
-// The Daily Draw (Elemental Draw). Owner IL4, 2026-12-02: "Remove daily draw", on elementum.life as well.
-// Off hides its tile on the Guidance page and sends its old address to Guidance. The screen and its
-// content (ElementalDrawScreen.jsx, tpl_elemental_draw) are kept, not deleted. Turn on to restore it.
-export const DRAW_LIVE = false;
+// The Daily Draw (Elemental Draw). Owner IL4 (2026-12-02) removed it from both sites; the owner then ruled
+// REL1 the same day: "Elementum.life should stay as the older version for everything". So it is live here
+// again, and it is retired on the dev link only, with the rest of the design pass (DRAW_ON in designPass.js:
+// off while the pass is on). Set this to false to retire it everywhere when the pass is released.
+export const DRAW_LIVE = true;
+
+// ENG1_LIVE — the chart's current flow on the solar-term calendar (owner ENG1 A, ENG1-D A, ENG1-C A,
+// 2026-12-02): the year the chart carries for "now" turns at 立春, the month on its 节, the day at the
+// reader's midnight, and the AI Consultant's context carries their dates. Release, in the owner's words:
+// "Merge to main now but pushed it to the dev link new version tab", with REL1 ("Elementum.life should stay
+// as the older version for everything"). Off here means the dev link's new version only
+// (ENG1 = (ENG1_LIVE || IS_DEV_TOOLS) && not the dev bar's "before" view, in designPass.js); elementum.life
+// keeps the older reckoning, which takes the Western year from 1 January to 立春. Flip to true only on the
+// owner's word, then delete the older reckoning (setLegacyCurrentFlow in engine/calculator.js).
+export const ENG1_LIVE = false;

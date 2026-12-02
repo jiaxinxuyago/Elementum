@@ -15,8 +15,8 @@ import { useChart } from '../../../store/chartContext.jsx';
 import { useUpgrade } from '../UpgradeModal.jsx';
 import HorizonHeader from '../../guidance/HorizonHeader.jsx';
 import InkTile from '../../guidance/InkTile.jsx';
-import { DEPTH_LIVE, DRAW_LIVE } from '../../../liveFlags.js';
-import { DP2, SectionArt } from '../../journey/inkArt.jsx';
+import { DEPTH_LIVE } from '../../../liveFlags.js';
+import { DRAW_ON } from '../../../designPass.js';
 
 const TIER_RANK = { free: 0, seeker: 1, advisor: 2 };
 
@@ -46,32 +46,6 @@ export default function GuidanceScreen({ onOpen }) {
 
   const open = (card) => (locked(card.tier) ? openUpgrade(card.title) : onOpen?.(card.route));
 
-  // Beta 1 (owner IL3, 2026-12-01): the Daily Draw is out of scope for now. On the dev link the page is a
-  // catalogue of three practices, each a card that opens with its own painting.
-  if (DP2) {
-    const by = Object.fromEntries(GRID.map((c) => [c.key, c]));
-    const card = (c, art, big = false) => (
-      <button type="button" key={c.key} className={`dp-gcard${big ? ' big' : ''}${advisorGlow && c.key === 'consultant' ? ' glow' : ''}`} onClick={() => open(c)}>
-        <SectionArt kind="guide" name={art} shape={big ? 'band' : 'tile'} />
-        <span className="dp-gtier" style={{ color: c.tierColor }}>{locked(c.tier) ? <svg aria-hidden="true"><use href="#ico-lock" /></svg> : null}{c.tierLabel}</span>
-        <span className="dp-gtitle">{c.title}</span>
-        <span className="dp-gsub">{c.subtitle}</span>
-        {big ? <span className="dp-ggo" aria-hidden="true"><svg><use href="#ico-arrow-r" /></svg></span> : null}
-      </button>
-    );
-    return (
-      <main style={{ minHeight: '100%', background: 'transparent', padding: '54px 18px 24px' }}>
-        <HorizonHeader variant="hero" art="/art/guidance-hero.png" bgPosition="50% 20%" sidePad={18} eyebrow="Your Guidance" title="Paths Forward"
-          subtitle="Three ways to walk with your chart, from one question to a reading of your whole life." />
-        <div className="dp-ggrid">
-          {card(by.consultant, 'consultant', true)}
-          {card(by.selfreport, 'selfreport')}
-          {card(by.codex, 'codex')}
-        </div>
-      </main>
-    );
-  }
-
   return (
     <main style={{ minHeight: '100%', background: 'transparent', padding: '54px 18px 24px' }}>
       <HorizonHeader
@@ -81,19 +55,19 @@ export default function GuidanceScreen({ onOpen }) {
         sidePad={18}
         eyebrow="Your Guidance"
         title="Paths Forward"
-        subtitle={DRAW_LIVE ? 'Five ways to walk with your chart, from a daily question to a reading of your whole life.' : 'Three ways to walk with your chart, from one question to a reading of your whole life.'}
+        subtitle={DRAW_ON ? 'Five ways to walk with your chart, from a daily question to a reading of your whole life.' : 'Three ways to walk with your chart, from one question to a reading of your whole life.'}
       />
 
       {/* Five practices — mono divider */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 9, marginTop: 13 }}>
         <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 9, letterSpacing: '2px', textTransform: 'uppercase', color: 'rgb(133,125,114)' }}>
-          {DRAW_LIVE ? 'Five practices' : 'Three practices'}
+          {DRAW_ON ? 'Five practices' : 'Three practices'}
         </span>
         <span style={{ flex: 1, height: 1, background: 'rgba(120,100,70,0.16)' }} />
       </div>
 
-      {/* Featured Elemental Draw (retired with DRAW_LIVE, owner IL4 2026-12-02) */}
-      {DRAW_LIVE ? <div style={{ marginTop: 14 }}>
+      {/* Featured Elemental Draw (shown while DRAW_ON: elementum.life and the dev bar's before view) */}
+      {DRAW_ON ? <div style={{ marginTop: 14 }}>
         <InkTile
           variant="featured"
           tint={FEATURED.tint}
@@ -109,7 +83,7 @@ export default function GuidanceScreen({ onOpen }) {
       </div> : null}
 
       {/* 2×2 feature grid */}
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 11, marginTop: DRAW_LIVE ? 11 : 14 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 11, marginTop: DRAW_ON ? 11 : 14 }}>
         {GRID.filter((c) => !(DEPTH_LIVE && c.key === 'manual')).map((c) => (
           <InkTile
             key={c.key}

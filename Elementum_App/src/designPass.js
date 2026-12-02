@@ -15,15 +15,24 @@
 // pass. It is a layout and painting comparison: the reading words are today's.
 // New design work must read DP1 or DP2 from here so "before" keeps meaning
 // "before the whole pass". Production never reads the stored choice.
+//
+// ENG1 the chart's current flow on the solar-term calendar (not design work,
+//      but released the same way: the dev link's new version only, until
+//      ENG1_LIVE in liveFlags.js). The "before" view shows the older
+//      reckoning, as elementum.life does.
 // ===================================================================
 import { IS_DEV_TOOLS } from './devtools.js';
-import { DP2_LIVE } from './liveFlags.js';
+import { DP2_LIVE, DRAW_LIVE, ENG1_LIVE } from './liveFlags.js';
 
 export const DESIGN_KEY = 'elm.dev.design';
 const stored = () => { try { return localStorage.getItem(DESIGN_KEY); } catch { return null; } };
 export const DESIGN_BEFORE = IS_DEV_TOOLS && stored() === 'before';
 export const DP1 = !DESIGN_BEFORE;
 export const DP2 = (DP2_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
+// The Daily Draw shows wherever the pass is off (elementum.life, the dev bar's before view) and is retired
+// wherever the pass is on (owner IL3 and REL1): the new Guidance hub has no Draw.
+export const DRAW_ON = DRAW_LIVE && !DP2;
+export const ENG1 = (ENG1_LIVE || IS_DEV_TOOLS) && !DESIGN_BEFORE;
 if (typeof document !== 'undefined') {
   const c = document.documentElement.classList;
   c.toggle('dp1', DP1); c.toggle('dp2', DP2); c.toggle('dp-before', DESIGN_BEFORE);

@@ -8,7 +8,8 @@
 // periodOf (the import would be circular), so this check holds the two
 // together: every local day of 2024–2030, at four times of day, on the clocks
 // of several time zones, and the same through calculateBaziChart with the
-// clock set by hand.
+// clock set by hand. The engine's default is checked; the older reckoning that
+// elementum.life keeps until ENG1_LIVE (setLegacyCurrentFlow) gets one reading.
 //
 //   node tools/qa-flow-calendar.mjs          # check (exit 1 on any difference)
 //   node tools/qa-flow-calendar.mjs --show   # also print the pillars around the turn of 2027
@@ -49,7 +50,7 @@ globalThis.Date = class extends RealDate {
   constructor(...a) { if (a.length === 0 && clock != null) super(clock); else super(...a); }
   static now() { return clock != null ? clock : RealDate.now(); }
 };
-const { calculateBaziChart, currentFlowAt } = await import('../src/engine/calculator.js');
+const { calculateBaziChart, currentFlowAt, setLegacyCurrentFlow } = await import('../src/engine/calculator.js');
 const { periodOf } = await import('../src/engine/almanac/index.js');
 
 const pad = (n) => String(n).padStart(2, '0');
@@ -84,6 +85,12 @@ for (const [y, m, dd] of SHOWN) for (const [h, mi] of [[0, 30], [12, 0], [23, 30
   if (`${cm.stem}${cm.branch}` !== `${pm.stem}${pm.branch}`) diffs.push(`${stamp(t)} chart month ${cm.stem}${cm.branch} · periodOf ${pm.stem}${pm.branch}`);
   if (h === 12) rows.push(`  ${y}-${pad(m)}-${pad(dd)}  year ${cy.year} ${cy.stem}${cy.branch} (${cy.start} to ${cy.end})  month ${cm.stem}${cm.branch} (${cm.start} to ${cm.end})  day ${cd.stem}${cd.branch}`);
 }
+
+// 3 · the older version (elementum.life until ENG1_LIVE) still reads as it did: the Western year on 15 January
+setLegacyCurrentFlow(true);
+{ const c = through(new RealDate(2027, 0, 15, 12)); const got = `${c.currentFlowYear.year} ${c.currentFlowYear.stem}${c.currentFlowYear.branch} ${c.currentFlowMonth.stem}${c.currentFlowMonth.branch}`; checked++;
+  if (got !== '2027 丁未 辛丑') diffs.push(`older version, 2027-01-15: ${got}, was 2027 丁未 辛丑`); }
+setLegacyCurrentFlow(false);
 
 console.log(`${zone}: ${checked} readings, ${diffs.length} difference${diffs.length === 1 ? '' : 's'}`);
 if (process.argv.includes('--show')) for (const r of rows) console.log(r);

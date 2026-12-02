@@ -209,7 +209,9 @@ Five-element control cycle:    Wood → Earth → Water → Fire → Metal → W
 
 ### 2.8 The Current Flow: the year, month and day for now [HARD]
 
-Added 2026-12-02 on the owner's ruling ENG1 A (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` §10, §11).
+Added 2026-12-02 on the owner's rulings ENG1 A, ENG1-D A and ENG1-C A (`ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` §10, §11).
+
+**Release state.** This is the engine's default and what the dev link's new version shows. elementum.life and the dev bar's "before" view keep the older reckoning until `ENG1_LIVE` (`liveFlags.js`) is set to `true`: the app calls `setLegacyCurrentFlow(true)` where `ENG1` (`designPass.js`) is off. The older reckoning is described in the last bullet below and is deleted at release.
 
 The chart carries three pillars for the moment it was computed: `currentFlowYear`, `currentFlowMonth`, `currentFlowDay`. They follow the same solar-term calendar as the birth pillars and as Your Almanac (`engine/almanac/index.js` `periodOf`). Lunar months (农历) are not used.
 
@@ -221,15 +223,17 @@ Month      = the last 节 whose local date is on or before today; a 节's whole 
              belongs to the month it opens. Branch as §2.2.
              Stem by 五虎遁 from the 立春 year's stem, counted from 寅 (the 丑 month is +11)
 Year stem  = HS[(year − 4) mod 10]     Year branch = EB[(year − 4) mod 12]
+Day        = calendar days from 1 January 1900 (甲戌) to today, mod 60. It turns at
+             midnight on the reader's clock, in summer time as in winter time
 ```
 
 - `currentFlowYear.year` is the 立春 year number. On 15 January 2027 it is 2026 (丙午), and it turns to 2027 (丁未) on 4 February 2027 on a Beijing clock. Do not print it beside a Western date without its `start` and `end`.
 - `currentFlowYear` and `currentFlowMonth` carry `start` and `end` (local dates, both inclusive).
 - The 节 instants come from the exact table (`engine/almanac/solarTerms.js`, 1900 to 2100); outside it, from the approximate dates of §2.2.
 - Code: `calculator.js` `currentFlowAt(date)`. It cannot import `periodOf` (the import would be circular), so `tools/qa-flow-calendar.mjs` (part of `npm run check`) compares the two on every day of 2024 to 2030 in eight time zones.
-- Before ENGINE_VERSION 6 the year came from the Western calendar year (a year ahead from 1 January to 立春), and the month turned at the Beijing clock time of the 节 read on the reader's clock, with the wrong stem from 1 January to 小寒.
+- The older reckoning (before ENGINE_VERSION 6, and still where `ENG1` is off): the year came from the Western calendar year (a year ahead from 1 January to 立春); the month turned at the Beijing clock time of the 节 read on the reader's clock, with the wrong stem from 1 January to 小寒; the day was counted in elapsed milliseconds from local 1 January 1900, so it turned up to an hour late after midnight in summer time, and all year on some clocks (Singapore 65 minutes, Paris 51).
 
-Who reads these entries: the AI Consultant's context (`components/dashboard/consultantPayload.js`) and the legacy Today, Month and Year pages shown only when there is no chart. Your Almanac reads `periodOf` directly.
+Who reads these entries: the AI Consultant's context (`components/dashboard/consultantPayload.js`; with `ENG1` it also sends the year's and month's dates, the twelve 节 months with their dates, and the reader's own date), today's guidance (`content/dailyGuidance.js`, the day), and the legacy Today, Month and Year pages shown only when there is no chart. Your Almanac reads `periodOf` directly.
 
 ---
 
@@ -617,7 +621,7 @@ Run these against any new implementation before going to production:
 
 | Version | Date | Changes |
 |---|---|---|
-| 1.1 | 2026-12-02 | §2.8 added: the current flow's year turns at 立春 and its month on the 节's local day, as Your Almanac (owner ENG1 A). §4 shows the three current flow entries with their dates. `ENGINE_VERSION` 6. The birth pillars are unchanged. |
+| 1.1 | 2026-12-02 | §2.8 added: the current flow's year turns at 立春, its month on the 节's local day and its day at the reader's midnight, as Your Almanac (owner ENG1 A, ENG1-D A). §4 shows the three current flow entries with their dates. `ENGINE_VERSION` 6. On the dev link's new version only until `ENG1_LIVE`. The birth pillars are unchanged. |
 | 1.0 | April 2026 | Extracted from monolith Bible. All calculation content locked. |
 | 0.9 | March 2026 | Corrected 辰月 seasonal phase for Metal. Bond modifiers added. |
 | 0.8 | March 2026 | Hybrid C+D+B+A algorithm replacing raw character count. |
