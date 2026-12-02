@@ -32,6 +32,8 @@ function godsOf(chart, hourUnknown) {
   }
   return out;
 }
+// the station's id for each reaction (REA_20 §8: react.<id>.<family of the year's god>.<strong|weak>)
+export const REACTION_ID = { 羊刃驾杀: 'yangren_qisha', 食神制杀: 'shishen_qisha', 杀印相生: 'sha_yin', 官杀混杂: 'guansha', 财生官杀: 'cai_guansha', 伤官见官: 'shangguan_guan', 官印相生: 'guan_yin', 枭神夺食: 'xiao_shi', 食伤生财: 'shishang_cai', 伤官配印: 'shangguan_yin', 比劫夺财: 'bijie_cai', 财坏印: 'cai_yin', 比劫帮身: 'bijie_bang', feeds_heavy: 'feeds_heavy' };
 // [the year's gods, the gods it must meet, the name, read by strength]
 const TABLE = [
   [['七杀'], ['食神'], '食神制杀', false], [['七杀'], ['正印', '偏印'], '杀印相生', false],
@@ -48,14 +50,15 @@ const TABLE = [
  * @param chart     the engine chart
  * @param yearStem  the year's stem
  * @param opts      { hourUnknown, decade: { stem, branch } }
- * @returns [{ name, god, meets, where: 'chart'|'decade', strong }] in the table's order, each name once
+ * @returns [{ id, name, god, meets, where: 'chart'|'decade', strong }] in the table's order, each name once
  */
 export function reactions(chart, yearStem, opts = {}) {
   const dm = chart.pillars.day.stem; const god = getTenGod(dm, yearStem).zh; const strong = isStrong(chart);
   const hourUnknown = opts.hourUnknown ?? !!chart.meta?.hourUnknown;
   const inChart = godsOf(chart, hourUnknown); const inDecade = new Set();
   if (opts.decade?.stem) { inDecade.add(getTenGod(dm, opts.decade.stem).zh); const m = (HIDDEN_STEMS[opts.decade.branch] || [])[0]?.s; if (m) inDecade.add(getTenGod(dm, m).zh); }
-  const out = []; const seen = new Set(); const push = (r) => { if (!seen.has(r.name)) { seen.add(r.name); out.push(r); } };
+  const fam = getTenGod(dm, yearStem).family; // officer · wealth · output · seal · self
+  const out = []; const seen = new Set(); const push = (r) => { if (!seen.has(r.name)) { seen.add(r.name); out.push({ ...r, id: `${REACTION_ID[r.name]}.${r.name === 'feeds_heavy' ? 'any' : fam}` }); } };
   const branches = ['year', 'month', 'day', 'hour'].filter((k) => !(k === 'hour' && hourUnknown)).map((k) => chart.pillars[k]?.branch);
   if (god === '七杀' && strong && BLADE[dm] && branches.includes(BLADE[dm])) push({ name: '羊刃驾杀', god, meets: '羊刃', where: 'chart', strong });
   for (const [ys, ms, name] of TABLE) {

@@ -1,0 +1,60 @@
+// ===================================================================
+// ELEMENTUM · yearResolve — the year reading's page model (REA_20)
+// ===================================================================
+// Joins the engine's reading of a year for one chart to the station's
+// words (content/year.js), tier by tier. One topic, one titled paragraph
+// (owner 2026-12-02): every section is { id, title, mark?, text, key }.
+// A unit that is not written leaves its section out and is listed in
+// `missing`, so a year whose words are not written yet returns null.
+//   resolveYear(chart, { date, birthDate, hourUnknown }) →
+//     { sign, name, mantra, closing, free: [section], seeker: [section], teaseSeeker, teaseAdvisor, missing }
+// ===================================================================
+import { YEAR_UNITS } from '../../../content/year.js';
+import { buildEnergyChart, getTenGod } from '../../../engine/index.js';
+import { arrivingStars } from '../../../engine/depth/index.js';
+import { almanacContext, periodOf, readPeriod, RULING, GOD_ID, GATE_DOMAIN, KIND } from '../../../engine/almanac/index.js';
+import { yearSign } from '../../../engine/almanac/yearSign.js';
+import { turningPoints } from '../../../engine/almanac/yearReactions.js';
+
+const lc = (s) => String(s || '').toLowerCase();
+const SIGN = (s) => (s > 0 ? 'grow' : s < 0 ? 'release' : 'even');
+const isStrong = (chart) => { const s = String(chart?.dayMaster?.strength || ''); return /strong/.test(s) && !/weak/.test(s); };
+
+export function resolveYear(chart, opts = {}) {
+  const date = opts.date || new Date(); const hourUnknown = opts.hourUnknown ?? !!chart?.meta?.hourUnknown;
+  const ctx = almanacContext(chart, { hourUnknown, birthDate: opts.birthDate });
+  const period = periodOf('year', date); const r = readPeriod(ctx, period, { asOf: typeof date === 'string' ? date : undefined });
+  const sign = yearSign(chart, date); const P = sign.pillar; const e = r.energy; const fn = lc(e.fn); const sg = SIGN(e.sign);
+  const missing = []; const u = (key) => { const t = YEAR_UNITS[key]; if (t == null) missing.push(key); return t ?? null; };
+  const sec = (id, titleKey, textKey, extra = {}) => { const text = u(textKey); const title = u(titleKey); return text && title ? { id, title, text, key: textKey, ...extra } : null; };
+
+  // ── Free: the portrait ──────────────────────────────────────────
+  const ec = buildEnergyChart(chart); const dmEl = lc(chart.dayMaster.element);
+  const top = [...ec.energies].filter((x) => x.el !== dmEl && x.el !== lc(e.el)).sort((a, b) => b.presence - a.presence)[0]?.el || dmEl;
+  const lead = r.lead?.gate ? `${r.lead.kind}.${r.lead.gate}` : 'none';
+  const makeup = sec('makeup', 'title.makeup', `makeup.${P}.${fn}.${e.state}`);
+  if (makeup) makeup.text = makeup.text.replace(/\{dm\}/g, dmEl).replace(/\{top\}/g, top);
+  const free = [
+    sec('feel', 'title.feel', `feel.${P}.${fn}.${e.state}`), makeup,
+    sec('animal', `title.animal.${P}`, `animal.${P}.${lead}`), sec('seasons', 'title.seasons', `seasons.${P}.${fn}.${sg}`),
+  ];
+
+  // ── Seeker: the reactions, the domains, the landings, the stars, the meetings, the turning points ──
+  const strength = isStrong(chart) ? 'strong' : 'weak'; const seeker = [];
+  for (const x of sign.reactions) seeker.push(sec(`react.${x.id}`, `title.react.${x.id}`, `react.${x.id}.${strength}`, x.name === 'feeds_heavy' ? {} : { mark: x.name }));
+  const god = getTenGod(ctx.dm, period.stem)?.zh;
+  for (const d of RULING[god] || []) seeker.push(sec(`domain.${d}`, `title.domain.${d}`, `domain.${GOD_ID[god]}.${d}`));
+  const bonds = [...r.bonds].sort((a, b) => KIND[b.kind][0] - KIND[a.kind][0]); const seenGate = new Set();
+  for (const b of bonds) { if (seenGate.has(b.gate)) continue; seenGate.add(b.gate); seeker.push(sec(`land.${b.gate}`, `title.land.${b.gate}`, `land.${b.kind}.${b.gate}`, { mark: b.type, domain: GATE_DOMAIN[b.gate] })); }
+  for (const s of arrivingStars(chart, { stem: period.stem, branch: period.branch }, { hourUnknown })) if (!s.natal) seeker.push(sec(`star.${s.id}`, `title.star.${s.id}`, `star.${s.id}`, { mark: s.zh }));
+  for (const m of sign.meetings) seeker.push(sec(`meet.${m}`, `title.meet.${m}`, `meet.${m}`));
+  const turns = turningPoints(ctx, period.start).map((t) => { const text = u(`turn.${t.kind}.${SIGN(t.sign)}`); return text ? { kind: t.kind, start: t.start, end: t.end, text } : null; }).filter(Boolean);
+  const turnTitle = u('title.turn');
+
+  const out = {
+    sign, name: `The ${sign.element} ${sign.animal} year`, mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
+    free: free.filter(Boolean), seeker: seeker.filter(Boolean), turns: turnTitle ? { title: turnTitle, items: turns } : null,
+    teaseSeeker: u(`tease.seeker.${P}`), teaseAdvisor: u(`tease.advisor.${P}`), missing,
+  };
+  return out.free.length ? out : null;
+}
