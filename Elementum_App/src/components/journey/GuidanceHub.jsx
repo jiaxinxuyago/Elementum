@@ -20,12 +20,8 @@
 // ===================================================================
 import { useEffect, useRef, useState } from 'react';
 import { SectionArt, STAR_FAMILY, dmArt, sectionArt } from './inkArt.jsx';
+import { GUIDE } from '../guidance/guideName.js';
 
-const TOOLS = [
-  { key: 'consultant', seal: '問', art: sectionArt('tool', 'consultant'), route: 'app-consultant', tier: 'advisor', label: 'Advisor', verb: 'Ask', title: 'AI Consultant', sub: 'Ask anything, anytime' },
-  { key: 'selfreport', seal: '省', art: sectionArt('tool', 'selfreport'), route: 'app-selfreport', tier: 'seeker', label: 'Seeker', verb: 'Tune', title: 'Self-Report', sub: 'Calibrate your reading' },
-  { key: 'codex', seal: '典', art: sectionArt('tool', 'codex'), route: 'app-codex', tier: 'free', label: 'Free', verb: 'Learn', title: 'BaZi Codex', sub: 'The concepts, in plain words' },
-];
 const RANK = { free: 0, seeker: 1, advisor: 2 };
 
 export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, tier, onOpenSection, onOpenRoute, onUpgrade, Use, DOM }) {
@@ -101,19 +97,21 @@ export default function GuidanceHub({ depth, lines, stem, archetype, sealSrc, ti
         </div>
         <button type="button" className="gh-chev" onClick={() => go(at + 1)} disabled={edge === 'end'} aria-label="Slide the scroll on"><Use id="ico-chev-r" /></button>
       </div>
-      <span className="gh-lab">Three ways to go further</span>
-      <div className="gh-tools">
-        {TOOLS.map((t) => (
-          <button type="button" key={t.key} className="cardstock gh-tool" onClick={() => (locked(t.tier) ? onUpgrade(t.title) : onOpenRoute(t.route))}>
-            <span className="gh-leaf"><SectionArt src={t.art} shape="scene" /><span className="gh-seal" aria-hidden="true">{t.seal}</span></span>
-            <span className="gh-ttxt">
-              <span className="gh-tv">{t.verb}{locked(t.tier) ? <><Use id="ico-lock" /><em>{t.label}</em></> : null}</span>
-              <b>{t.title}</b>
-              <small>{t.sub}</small>
-            </span>
-            <span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span>
-          </button>
-        ))}
+      {/* under the scroll (GD10, owner 2026-12-02): the Guide leads, the Codex beside it, both in view without scrolling */}
+      <div className="gh-desk">
+        <button type="button" className="cardstock gh-ask" onClick={() => (locked('advisor') ? onUpgrade(GUIDE.ask) : onOpenRoute('app-consultant'))} aria-label={`${GUIDE.ask}. Any question, answered from your chart`}>
+          <span className="gh-deskart"><SectionArt src={sectionArt('tool', 'consultant')} shape="scene" /><span className="gh-seal" aria-hidden="true">問</span>
+            {locked('advisor') ? <span className="gh-tv"><Use id="ico-lock" /><em>Advisor</em></span> : null}</span>
+          <span className="gh-asktxt">
+            <b>{GUIDE.ask}</b>
+            <span className="gh-field"><span>What is on your mind?</span><span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
+          </span>
+        </button>
+        <button type="button" className="cardstock gh-codex" onClick={() => onOpenRoute('app-codex')} aria-label="BaZi Codex. The concepts, in plain words">
+          <span className="gh-deskart"><SectionArt src={sectionArt('tool', 'codex')} shape="scene" /><span className="gh-seal" aria-hidden="true">典</span></span>
+          <span className="gh-codextxt"><b>BaZi Codex</b><small>The concepts, in plain words</small></span>
+          <span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span>
+        </button>
       </div>
     </div>
   );

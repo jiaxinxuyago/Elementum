@@ -15,6 +15,7 @@ import { useState } from 'react';
 import { useChart } from '../../store/chartContext.jsx';
 import { STEM_CARD_DATA, TG_CARD_DATA } from '../../content/index.js';
 import HorizonHeader from '../guidance/HorizonHeader.jsx';
+import { GUIDE } from '../guidance/guideName.js';
 import {
   ink, inkSoft, inkLight, bronzeDark, silk,
   paperHair, cardstockBg, pigments, withAlpha,
@@ -163,7 +164,7 @@ export default function EnergyManualScreen({ onBack, onOpenConsultant }) {
           appearance: 'none', background: 'transparent', border: 'none', color: bronzeDark, cursor: 'pointer',
           fontFamily: "'EB Garamond', Georgia, serif", fontSize: 13, letterSpacing: 0.3, padding: '6px 0',
           borderBottom: `1px dashed ${paperHair}`, display: 'inline-flex', alignItems: 'center', gap: 5,
-        }}>Ask your consultant about this →</button>
+        }}>Ask {GUIDE.inline} about this →</button>
       )}
     </main>
   );

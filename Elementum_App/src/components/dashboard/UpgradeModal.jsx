@@ -33,6 +33,7 @@ const ARCHETYPE_NAMES = {
 };
 import { Icon } from '../shared/icons';
 import StemSeal from '../shared/StemSeal.jsx';
+import { GUIDE } from '../guidance/guideName.js';
 import { ink, inkSoft, inkLight, bronzeDark, gold, advisor, cream, metal, wood, fire, earth, water, pigments } from '../../styles/tokens';
 
 const UpgradeContext = createContext(null);
@@ -88,14 +89,14 @@ const SEEKER_FEATURES = [
 ];
 const ADVISOR_FEATURES = [
   'Everything in Seeker',
-  'AI Consultant — full chat',
+  GUIDE.plan,
   'AI-tailored daily readings',
 ];
 // Founding pass — beta-only one-time offer (S5 A, 2026-10-22): Seeker for life
 // plus 12 months of Advisor; capped at 300 passes, closed at public launch.
 const FOUNDING_FEATURES = [
   'Seeker for life: every full reading, forever',
-  'Advisor for your first 12 months: AI Consultant + AI-tailored daily readings',
+  `Advisor for your first 12 months: ${GUIDE.founding} + AI-tailored daily readings`,
   'Energy Manual, full readings, Codex, unlimited Draw',
   'Founding member, locked in before public launch',
 ];

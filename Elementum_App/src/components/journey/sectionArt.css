@@ -165,7 +165,6 @@
 .jny .gh-head{ padding:4px 4px 0; }
 .jny .gh-head h1{ margin:4px 0 4px; font-family:'Cormorant Garamond',Georgia,serif; font-size:34px; font-weight:500; line-height:1.04; color:var(--ink); }
 .jny .gh-head p{ margin:0; font-family:'EB Garamond',Georgia,serif; font-size:14.5px; line-height:1.4; color:var(--inkSoft); }
-.jny .gh-lab{ font-family:'JetBrains Mono',monospace; font-size:9px; letter-spacing:2px; text-transform:uppercase; color:var(--inkLight); padding:6px 4px 0; }
 .jny .gh button{ appearance:none; font:inherit; cursor:pointer; text-align:left; color:var(--ink); background:none; border:0; padding:0; min-width:0; }
 /* the scroll */
 .jny .gh-reel{ margin:2px -18px 0; padding:10px 0 14px; overflow-x:auto; scrollbar-width:none; }
@@ -217,21 +216,41 @@
 .jny .gh .gh-chev{ width:32px; height:32px; display:flex; align-items:center; justify-content:center; color:var(--bronzeDark); }
 .jny .gh .gh-chev svg{ width:18px; height:18px; }
 .jny .gh .gh-chev:disabled{ opacity:.22; cursor:default; }
-/* the three tools: a boxed row each, a painted leaf with its seal, the same black arrow button */
-.jny .gh-tools{ display:grid; grid-template-columns:1fr; gap:8px; }
-.jny .gh button.gh-tool{ display:grid; grid-template-columns:78px 1fr auto; align-items:center; column-gap:12px; padding:6px 12px 6px 6px; border-radius:16px; border:1px solid var(--paperHair); background:var(--cardstock,#f8f1e1); box-shadow:var(--shadow-card); }
-.jny .gh-leaf{ position:relative; display:block; width:78px; aspect-ratio:1 / 1; }
-.jny .gh-leaf .sec-art.scene{ position:absolute; inset:0; width:auto; height:auto; background-size:cover; background-position:center 60%;
-  -webkit-mask-image:linear-gradient(to bottom, transparent 0, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); -webkit-mask-composite:source-in;
-  mask-image:linear-gradient(to bottom, transparent 0, #000 12%, #000 80%, transparent 100%), linear-gradient(to right, transparent 0, #000 12%, #000 88%, transparent 100%); mask-composite:intersect; }
-.jny .gh-leaf .gh-seal{ position:absolute; left:2px; bottom:2px; width:22px; height:22px; font-size:13px; }
-.jny .gh-ttxt{ display:flex; flex-direction:column; gap:2px; min-width:0; }
+/* under the scroll (GD10, owner 2026-12-02): the Guide leads at about two thirds of the width, the Codex beside it.
+   Each card opens with its painting, which fades down into the paper. Both sit in view without scrolling. */
+.jny .gh-desk{ display:grid; grid-template-columns:minmax(0,2.05fr) minmax(0,1fr); gap:10px; align-items:stretch; }
+.jny .gh button.gh-ask, .jny .gh button.gh-codex{ position:relative; display:flex; flex-direction:column; padding:0; overflow:hidden; border-radius:18px; border:1px solid var(--paperHair); background:var(--cardstock,#f8f1e1); box-shadow:var(--shadow-card); }
+.jny .gh button.gh-ask{ box-shadow:0 10px 24px rgba(43,39,34,.16), var(--shadow-card); }
+.jny .gh-deskart{ position:relative; display:block; flex:none; width:100%; height:84px; }
+.jny .gh-deskart .sec-art.scene{ position:absolute; inset:0; width:auto; height:auto; background-size:cover; background-position:center 56%;
+  -webkit-mask-image:linear-gradient(to bottom, #000 0, #000 62%, transparent 100%); mask-image:linear-gradient(to bottom, #000 0, #000 62%, transparent 100%); }
+.jny .gh-deskart .gh-seal{ position:absolute; left:10px; bottom:-4px; width:26px; height:26px; font-size:15px; }
+.jny .gh-deskart .gh-tv{ position:absolute; right:8px; top:8px; padding:2px 8px; border-radius:999px; background:rgba(248,241,225,.92); border:1px solid var(--paperHair); }
 .jny .gh-tv{ display:flex; align-items:center; gap:5px; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2.2px; text-transform:uppercase; color:#a8402e; }
 .jny .gh-tv svg{ width:10px; height:10px; color:var(--bronzeDark); }
 .jny .gh-tv em{ font-style:normal; color:var(--bronzeDark); letter-spacing:1.4px; }
-.jny .gh-tool b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:500; line-height:1.1; }
-.jny .gh-tool small{ font-family:'EB Garamond',Georgia,serif; font-size:13.5px; line-height:1.25; color:var(--inkSoft); }
-@media (max-height: 700px){ .jny .gh-view .sec-art.scene{ height:150px; } .jny .gh-open img{ width:60px; height:60px; } .jny .gh-head h1{ font-size:28px; } .jny .gh-n{ font-size:20px; } .jny .gh button.gh-tool{ grid-template-columns:62px 1fr auto; } .jny .gh-leaf{ width:62px; } }
+.jny .gh-asktxt{ display:flex; flex-direction:column; gap:8px; padding:9px 12px 12px; flex:1; justify-content:flex-end; }
+.jny .gh-asktxt > b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:25px; font-weight:500; line-height:1.02; }
+/* the question line: it reads as a place to ask, and carries the app's own black arrow button */
+.jny .gh-field{ display:flex; align-items:center; justify-content:space-between; gap:8px; padding:4px 4px 4px 14px; border-radius:999px; background:rgba(255,253,246,.78); box-shadow:inset 0 0 0 1px rgba(107,83,57,.3); }
+.jny .gh-field > span:first-child{ font-family:'EB Garamond',Georgia,serif; font-size:14.5px; color:var(--inkSoft); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.jny .gh-field .readcirc{ width:32px; height:32px; }
+.jny .gh-codextxt{ display:flex; flex-direction:column; gap:2px; padding:9px 10px 0; flex:1; }
+.jny .gh-codextxt > b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:18px; font-weight:500; line-height:1.08; }
+.jny .gh-codextxt > small{ font-family:'EB Garamond',Georgia,serif; font-size:12.5px; line-height:1.22; color:var(--inkSoft); }
+.jny .gh-codex > .readcirc{ width:28px; height:28px; margin:4px 9px 10px auto; }
+.jny .gh-codex > .readcirc svg{ width:12px; height:12px; }
+@media (max-height: 700px){
+  .jny .gh{ gap:9px; }
+  .jny .gh-view .sec-art.scene{ height:120px; } .jny .gh-open img{ width:56px; height:56px; } .jny .gh-head h1{ font-size:28px; } .jny .gh-n{ font-size:20px; }
+  .jny .gh-deskart{ height:40px; } .jny .gh-deskart .sec-art.scene{ background-position:center 64%; }
+  .jny .gh-deskart .gh-seal{ width:22px; height:22px; font-size:13px; bottom:-6px; }
+  .jny .gh-deskart .gh-tv{ top:5px; right:6px; }
+  .jny .gh-asktxt{ padding:7px 10px 9px; gap:6px; } .jny .gh-asktxt > b{ font-size:21px; padding-left:30px; }
+  .jny .gh-field .readcirc{ width:28px; height:28px; } .jny .gh-field{ padding:3px 3px 3px 12px; }
+  .jny .gh-codextxt{ padding:7px 9px 0; } .jny .gh-codextxt > b{ font-size:16.5px; } .jny .gh-codextxt > small{ display:none; }
+  .jny .gh-codex > .readcirc{ width:26px; height:26px; margin:2px 8px 8px auto; }
+}
 
 /* ── Blueprint figures (BP1 A, owner 2026-12-01, dev only) ─────────────
    One figure opens each part of the paid Blueprint, made of the chart's

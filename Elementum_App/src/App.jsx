@@ -10,6 +10,7 @@ import {
 import { AuthProvider, useAuth } from './store/authContext.jsx';
 import { calculateBaziChart, computeCompatibility } from './engine/index.js';
 import { DP2, DRAW_ON } from './designPass.js';
+import { GUIDE } from './components/guidance/guideName.js';
 const GUIDE_SECTIONS = ['domains', 'chapters', 'stars', 'blueprint'];
 import WelcomeScreen from './components/onboarding/WelcomeScreen.jsx';
 import {
@@ -790,7 +791,7 @@ function DevHelpers() {
   }, [playWelcomeBack]);
   // Dev hook: open the upgrade modal (used to QA the Founding-pass card).
   useEffect(() => {
-    if (typeof window !== 'undefined') window.__openUpgrade = (label) => openUpgrade(label || 'AI Consultant');
+    if (typeof window !== 'undefined') window.__openUpgrade = (label) => openUpgrade(label || GUIDE.ask);
   }, [openUpgrade]);
   // Dev hooks: flip tier + the one-time Self-Report entitlement for testing.
   useEffect(() => {

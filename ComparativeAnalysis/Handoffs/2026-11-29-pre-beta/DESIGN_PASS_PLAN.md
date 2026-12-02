@@ -342,3 +342,26 @@ Not changed: `temporal.js` `yearEnergy` and its Western month map stay for the l
 - **Unchanged:** the free and Seeker locked rows (PB-A2 A), the "before" view (old five cards), elementum.life.
 - **Checked:** golden, B, Balanced and a no-hour chart, as Advisor, at 390x844 and 390x667, cards and one page. No sideways overflow, no page errors.
 - **Not done:** the head card is still a title and a painting alone; the missing characters (ten gods) have no sign of their own, so the "Missing" lines have no figure; a chart with four ties on one side of the row has not been seen on a phone.
+
+### Owner's ruling, 2026-12-02 (GD10, the Guidance hub under the scroll)
+
+The owner's words: "On the guidance hub page, we can remove the Self report section, that is no longer needed as long as we have the AI consultant. Below the scroll the AI consultant should be the most important feature from the hub so make this section bigger and the codex section next to it so that the user don't need to scroll down for more features. AI Consultant should be next to Codex but significantly bigger and more obvious. More importantly, we want this consultant to be very humanized and do not mention AI, think of a better name for it that let the user immediately understand that you can ask questions to it."
+
+- **Self-Report leaves the hub** (dev only, behind the design switch). Its screen and route stay in the code. elementum.life is unchanged.
+- **Under the scroll: two cards side by side**, the consultant about two thirds of the width and plainly the lead, the Codex beside it. Both visible without scrolling at 390x844 and 390x667.
+- **The consultant gets a human name with no "AI"** that says at once that you can ask it questions. The name is the owner's to rule (GD11). The dev build carries the recommended one until then.
+
+### Build note, 2026-12-02: GD10, the Guidance hub under the scroll (dev only)
+
+- Self-Report is off the hub. Its screen, route and purchase stay in the code and on elementum.life.
+- Two cards side by side under the scroll: the consultant at about two thirds of the width, opening with the tea table, its name, and a question line ("What is on your mind?") that carries the black arrow button. The Codex beside it. Both end above the tab bar at 390x844 (760 of 768) and 390x667 (584 of 591). On the short phone the scroll's paintings are 120px tall and the Codex drops its second line.
+- The name on the dev build is **"Ask your Guide"** (the screen is titled "Your Guide"), in one place: `src/components/guidance/guideName.js`. It is carried to the hub, the chat screen's header and system lines, the upgrade sheet's title and feature line, the Codex's link and the Self-Report screen. elementum.life keeps "AI Consultant".
+- The dev greeting no longer points the reader to a Self-Report in Guidance.
+- **Left as it is, for the owner to rule:** the privacy notice before the first message still says the chart is "sent to our AI provider (Anthropic)". The upgrade sheet still lists "AI-tailored daily readings". Self-Report is a paid add-on (one-time purchase) that feeds the consultant's context, and on dev there is now no door to it.
+
+### Owner's direction, 2026-12-02 (MET, metrics on Guidance, Compatibility and the Almanac)
+
+The owner's words: "Also while working on the guidance, compatibility and Almanac pages, metrics are very important to be included. We want specific metrics to measure certain relations, a domain, and a day or a year. When analyzing compatability, we could show metrics on the reveal page which reads better than a paragraph of teaser. Compatibility metrics can be: 1. Friendship 2. Collaboration 3. Attraction 4. Sex...etc, find good metrics to measure interpersonal relationships. For Almanac, a day can be measure from: health, exhaustion to motivation, mood, energy, intimacy, etc.. A year can be measured in: Career, Health, Finance, Family, Love, etc. Year should also include 2-3 keywords that echos with what we have for each energy readings, for example, for a fire year for me (1995/04/29 18:00 Beijing), the year could mean leadership, motivation to me. This is the same as each energy function reading page which should already have the metrics (chart bars) included here. So we could do the same to visually and concretely analyze the readings not limited to text. Please take in this idea while designing these pages. And take my example as inspirations but do not limit yourself into using this. Think critically, thoroughly and do complete research into the readings and find the best metrics to show in the readings for each section, feature and reading topics".
+
+- Scope: the compatibility reveal (metrics in place of the teaser paragraph), the Almanac day and year (and month), the Guidance readings, in the manner of the energy pages' bars.
+- A metric shown to a reader must come from a rule in the engine, with its rule written down. Research first, then rulings, then one test screen.
