@@ -248,3 +248,48 @@ Recorded before any further work, at the owner's request. Everything stays on th
 | OB5 | A: the birth step sequence (pine, moon, sun, incense, river crossing, taichi, bell pavilion) is approved |
 
 What follows from REL1: elementum.life is to be the older version in everything. One change of this session had reached it, the Daily Draw's removal (3107520, on "IL4 Yes"). It is put back on elementum.life; the Draw stays retired on the dev link only.
+
+## 11 · ENG1 built (engine session `session_01YXTNNRuachg55GGbDKQYeC`, 2026-12-02)
+
+**ENG1 is ruled A (§10) and built; it is on a branch, not on `main`, and nothing is released.** The change sits on the branch `claude/blissful-lovelace-282u50` as three commits, each of which can be taken or dropped on its own. The first is what ENG1 A names (the year and the month). The second and third go beyond its words and wait for the owner's word (ENG1-D, ENG1-C in `PM_04` §3). Both sites build from `main` only, so readers see none of it until the branch is merged; merging releases it to elementum.life as well as the dev link, which REL1 says is to stay as it is, so the merge waits for the owner's word too.
+
+*What the check found.* The calendar note in §9 is right about the year and too wide about the month, and there is a third fault it did not list. Measured against `periodOf` on every day of 2026 to 2028, at 00:30, noon and 23:30, on seven clocks:
+- **Year (as noted).** `currentFlowYear` came from the Western year, so it was a year ahead from 1 January to 立春: 33 or 34 days each year.
+- **Month (narrower, and one more cause).** The stem was wrong from 1 January to 小寒 only, four or five days (壬子 where the calendar says 庚子). From 小寒 to 立春 it was already right (辛丑): the old formula counted the 丑 month back from the new year's 寅 month, which lands on the right stem. The second cause: the month turned at the Beijing clock time of the 节, read on the reader's own clock, not on the 节's local day as Your Almanac turns it. So on the twelve 节 days a year the chart and the Almanac disagreed for part of the day on a Beijing clock, and for up to a day and a half on other clocks (16 to 23 days a year in all, by clock).
+- **Day (new).** `currentFlowDay` counted elapsed milliseconds from local 1 January 1900, so the day pillar stayed on yesterday after midnight wherever the clock's offset today is ahead of what it was in 1900. In summer time only, for 60 minutes: London, Berlin, New York, Chicago, Los Angeles, Toronto, Sydney. All year: Singapore and Kuala Lumpur 65 minutes, Madrid 75, Paris 51, Seoul 33, Hong Kong 24, Bangkok 18, Kolkata 9, Auckland 30 (Madrid, Paris and Auckland an hour more in summer time). Never: UTC, Shanghai, Taipei, Tokyo. The chart is cached once per local day, so a reader who opened the app in that time kept yesterday's day for the whole day in the Consultant's context. Sydney and Auckland are in summer time now.
+
+*The pillars before and after (year · month · day), clock set by hand, a Beijing clock at noon unless a time is given.*
+
+| Local date | Before (`main`) | After (branch) | Your Almanac (`periodOf`) |
+|---|---|---|---|
+| 1 Jan 2027 | 丁未 · 壬子 · 庚辰 | 丙午 · 庚子 · 庚辰 | 丙午 · 庚子 · 庚辰 |
+| 5 Jan 2027 (小寒, 22:05) | 丁未 · 壬子 · 甲申 | 丙午 · 辛丑 · 甲申 | 丙午 · 辛丑 · 甲申 |
+| **15 Jan 2027** | 丁未 · 辛丑 · 甲午 | 丙午 · 辛丑 · 甲午 | 丙午 · 辛丑 · 甲午 |
+| **3 Feb 2027** | 丁未 · 辛丑 · 癸丑 | 丙午 · 辛丑 · 癸丑 | 丙午 · 辛丑 · 癸丑 |
+| 4 Feb 2027, 08:00 (立春, 09:42) | 丁未 · 辛丑 · 甲寅 | 丁未 · 壬寅 · 甲寅 | 丁未 · 壬寅 · 甲寅 |
+| **5 Feb 2027** | 丁未 · 壬寅 · 乙卯 | 丁未 · 壬寅 · 乙卯 | 丁未 · 壬寅 · 乙卯 |
+| 7 Dec 2026, 09:00 (大雪, 10:48) | 丙午 · 己亥 · 乙卯 | 丙午 · 庚子 · 乙卯 | 丙午 · 庚子 · 乙卯 |
+| 3 Dec 2026, 00:30, Sydney clock | 丙午 · 己亥 · 庚戌 | 丙午 · 己亥 · 辛亥 | 丙午 · 己亥 · 辛亥 |
+| 15 Jul 2027, 00:30, London clock | 丁未 · 丁未 · 甲午 | 丁未 · 丁未 · 乙未 | 丁未 · 丁未 · 乙未 |
+
+On the three dates asked for, the month pillar is the same before and after; only the year changes on 15 January and 3 February, and nothing changes on 5 February. On a New York clock 立春 2027 falls on 3 February at 20:42, so there 3 February is already 丁未 · 壬寅 after the change, as on the Almanac (before: 丁未 · 辛丑).
+
+*What a reader would notice.* Only the AI Consultant, and the pages no reader sees. For a sample chart (born 15 June 1990, Day Master 辛) on 15 January 2027 the Consultant's context changes from `year: 2027, Fire, The General` to `year: 2026, from 2026-02-04, to 2027-02-03, Fire, The Magistrate`: before, the Consultant would have spoken of the wrong persona for the year for 34 days. Your Almanac, Your reading, Life Chapters, Stars and Domains do not read these fields and do not change. The legacy pages (shown only with no chart) read the same fields: in January the old Year page would title the year 2026.
+
+*What was changed (branch only).*
+1. `calculator.js`: `currentFlowAt(date)` reads the year, month and day the way `periodOf` does (the reader's own day; a 节's whole local day belongs to the month it opens; 立春 opens the year). `currentFlowYear.year` is the 立春 year number; the year and the month carry `start` and `end`. `ENGINE_VERSION` 6, so a chart cached that day recomputes. The birth chart is not touched. `periodOf` is not touched: the calculator cannot import it (the import would be circular), so `tools/qa-flow-calendar.mjs` holds the two together on every day of 2024 to 2030 in eight time zones (0 differences), and is added to `npm run check`.
+2. The day pillar counts calendar days, so it turns at the reader's midnight on every clock (the second commit).
+3. `consultantPayload.js` (the third commit): `currents.year` and `currents.month` carry their dates; `yearFlow` is the twelve 节 months of the 立春 year with their dates (the same branch elements and levels as before, which were laid on Western months); `today.date` is the reader's own date, not the UTC date. In late January this series is the year that is ending, as on the Almanac's Year page; if the owner would rather the Consultant always saw the twelve months ahead, that is a small change.
+
+Not changed: `temporal.js` `yearEnergy` and its Western month map stay for the legacy Year page (a comment says it is approximate). `monthGrid` and `flowWindows` do not use that map; they lay real day pillars on a Western month page.
+
+*Gates, 2026-12-02.* `npx eslint .` 0 errors; `node tools/qa-engine-regression.mjs` matches the golden (6 cases, no change, nothing re-blessed: the golden does not hold the current flow); `npm run build` passes; `npm run check` exit 0.
+
+*Documentation (ENG1 A: "Make sure the documentation is updated").* `DEV_01` §2.8 (the current flow, new), §4 (the chart's three current flow entries) and §6 (version 6); `DEV_04` (the fix and its check); `INF_01` (the Consultant's context); `PM_04` §3 (ENG1 ruled; the rows below queued).
+
+*What is asked of the owner now.* ENG1-D: take the day at midnight (the second commit)? ENG1-C: take the Consultant's dates and 节 months (the third commit)? And the release: merge to `main` before 1 January, which changes the Consultant on elementum.life too.
+
+**Seen while testing ENG1, outside it, not changed. Each is the owner's to rule (`PM_04` §3: ENG3, ENG4, ENG5).**
+- **The birth chart's day pillar depends on the device's time zone.** `calculator.js` counts the birth day in elapsed milliseconds from local 1 January 1900, so the same birth data gives the day before on some devices when the birth falls in the first hour after midnight (true solar time), sometimes the second hour. Measured over 19,596 births (the 15th of each month, 1950 to 2020, hours 0 to 22) against a plain calendar count: UTC 0; Shanghai 29 (the summer time years 1986 to 1991); Tokyo 8; Taipei 85; Berlin 271; Sydney 243; Los Angeles 468; New York 475; London 497; Bangkok 852; Seoul 899; Hong Kong 1,039; Auckland 1,101; Paris 1,147; Singapore and Kuala Lumpur 1,320 (6.7%). Example: 15 July 1990, 00:30 reads 辛巳 on a UTC device and 庚辰 on a London, New York or Shanghai device. The day pillar is the Day Master, so these readers get another chart. The golden regression runs on one clock and does not see it.
+- **The birth clock is read as Beijing time for every birthplace.** True solar time is taken as clock + 4 minutes × (longitude − 120°), which holds for a UTC+8 clock. For 15 June 1990 at 10:00 the hour pillar is 癸巳 at 120°E, 己亥 for New York (the 21:00 to 23:00 hour) and 己丑 for London; at 12:30 New York also moves to the next day (壬子 for 辛亥, another Day Master). The verified cases are all Chinese births.
+- **The chart's current chapter flag turns on 1 January.** `luckPillars[].isCurrent` uses the calendar year less the birth year; the Life Chapters pages turn a chapter at the birthday (R17 A). For the sample chart the flag says ages 43 to 52 from 1 January 2033 and the Life Chapters page says ages 33 to 42 until 15 June 2033. The flag feeds the Consultant's `lifeChapters` and the Codex line "Your current chapter".

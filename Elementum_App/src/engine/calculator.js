@@ -19,7 +19,7 @@ import { termInstant } from './almanac/solarTerms.js';
 // forces cached charts to recompute on next open (affects non-120°E
 // birthplaces and 小寒–立春 births; all previously-verified charts unchanged).
 // v5 (2026-11-29, LC-M1R A): the luck start counts from the birth instant to the exact 节 (term-day births).
-// v6 (ENG1, prepared 2026-12-02): the current flow's year turns at 立春, its month on the 节's local day and
+// v6 (2026-12-02, ENG1 A): the current flow's year turns at 立春, its month on the 节's local day and
 // its day at the reader's midnight, as Your Almanac reads them. The birth chart is unchanged.
 export const ENGINE_VERSION = 6;
 
@@ -66,7 +66,7 @@ export function getBaziYear(date) {
   const y = date.getFullYear();
   return date < getSolarTermDate(y, 1) ? y - 1 : y;
 }
-// ── ENG1 (prepared 2026-12-02, held for the owner's ruling) ─────────────────
+// ── ENG1 (owner A, 2026-12-02; DEV_01 §2.8) ─────────────────────────────────
 // The year, month and day the chart carries for "now", on the Almanac's reckoning
 // (almanac/index.js periodOf): the reader's own calendar day; a 节's whole
 // local day belongs to the month it opens; 立春 opens the year, not 1 January.
