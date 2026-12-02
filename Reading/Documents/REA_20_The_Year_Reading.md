@@ -176,7 +176,7 @@ Written (station, read by no page yet): the Fire Horse year's Free tier, 100 uni
 
 Built: `resolveYear` in `src/components/dashboard/almanac/yearResolve.js` joins the words to a chart, one titled paragraph per topic, at most four reactions. `tools/qa-year-coverage.mjs` (in `npm run check`) walks 1,620 charts through the Fire Horse year and fails on any missing unit.
 
-Not built: the page (the resolver is read by no screen) that orders a tier's paragraphs, the rest of the words (the Advisor world reading, the 448 units of the reader's own hexagram, the Fire Goat year), the tier gates, the year before and the year after. Nothing a reader sees has changed.
+Not built: the page (the resolver is read by no screen), the rest of the words (the Advisor world reading, the 448 units of the reader's own hexagram, the Fire Goat year), the tier gates, the year before and the year after. Nothing a reader sees has changed.
 
 ## §10 · Log
 
