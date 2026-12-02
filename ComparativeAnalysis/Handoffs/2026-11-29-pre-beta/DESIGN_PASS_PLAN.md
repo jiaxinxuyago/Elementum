@@ -536,3 +536,9 @@ The owner's words: "After addressing the feedbacks from above. Deliver to me a f
   - UX5 Year page, 31 cards for Advisor: A four chapters · B one run.
   - UX6 the two doors: A on every reading with a technical layer · B the Almanac only.
   - UX7 a Free portrait for a day and a month: A the content side writes two personal paragraphs for each · B leave as is.
+
+### Sent to the owner, 2026-12-02: the App Map, Version 4
+
+- Same link: https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS. 79 screens, all captured again from the dev build at main 77bb1c1 (golden chart, 390x844). Twelve sections in journey order: first run, the revelation, Your reading, the five energy pages, the Almanac hub and a day card by card, a month, the Year page by tier, Guidance and its readings, the Blueprint, the Guide and the Codex, compatibility, profile and the birth chart.
+- Open rulings carried on the page: UX1 to UX7 (this round), GD11 to GD14, MET1, MET2, MET4, MET5 with YP1, MET6, RV4. MET3 and MET7 are overtaken by the owner's two-marks rule and by UX4.
+- Rebuild: capture jobs `map`, `rv`, `en`, `yp`, `yp2`, `ux` into `map2`, then `build-map2.py`, in the session scratchpad (not in the repo).
