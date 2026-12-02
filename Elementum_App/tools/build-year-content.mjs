@@ -27,7 +27,7 @@ const HEDGES = ['may', 'might', 'could', 'perhaps', 'maybe', 'likely', 'probably
 const NATURES = ['wood', 'earth', 'metal', 'water'];
 const words = (t) => t.replace(/\{[a-z]+\}/g, 'x').split(/\s+/).filter(Boolean);
 // [family, min words, max words]
-const BUDGET = { title: [1, 7], mantra: [3, 12], closing: [4, 14], tease: [15, 60], lunar: [8, 30], feel: [50, 85], makeup: [50, 85], animal: [50, 85], land: [45, 90], star: [35, 90], seasons: [50, 85], react: [45, 95], domain: [40, 90], turn: [20, 60], meet: [40, 95], world: [35, 90], hex: [35, 90], open: [25, 70] };
+const BUDGET = { title: [1, 7], worldname: [1, 3], hexname: [1, 4], mantra: [3, 12], closing: [4, 14], tease: [15, 60], lunar: [8, 30], feel: [50, 85], makeup: [50, 85], animal: [50, 85], land: [45, 90], star: [35, 90], seasons: [50, 85], react: [45, 95], domain: [40, 90], turn: [20, 60], meet: [40, 95], world: [30, 95], hex: [35, 90], open: [25, 70] };
 export function gateUnit(key, text) {
   const out = []; const fam = key.split('.')[0]; const b = BUDGET[fam];
   if (!b) out.push(`unknown family "${fam}"`);
@@ -36,10 +36,12 @@ export function gateUnit(key, text) {
   if (/[—–;:()!?*_]/.test(text)) out.push('banned punctuation (dash, semicolon, colon, bracket, ! ? * _)');
   if (/[㐀-鿿]/.test(text)) out.push('Chinese in speech');
   const low = ` ${text.toLowerCase().replace(/[^a-z{}' ]+/g, ' ')} `;
+  if (fam === 'hex') for (const w of ['hexagram', 'trigram', 'yin', 'yang', 'omen', 'misfortune']) if (low.includes(` ${w} `)) out.push(`banned word "${w}"`);
+  if (fam === 'hex' && /\b(this|your|the (top|bottom|first|second|third|fourth|fifth|sixth)) line\b/i.test(text)) out.push('describes the figure');
   for (const w of BANNED) if (low.includes(` ${w} `)) out.push(`banned word "${w}"`);
   for (const w of HEDGES) if (low.includes(` ${w} `)) out.push(`hedge "${w}"`);
   if (['react', 'domain', 'land', 'star', 'turn', 'meet'].includes(fam) && low.includes(' fire ')) out.push('nature word "fire" in a unit used every year');
-  if (fam !== 'makeup' && fam !== 'world') for (const w of NATURES) if (low.includes(` ${w} `)) out.push(`nature word "${w}" outside a slot`);
+  if (fam !== 'makeup' && fam !== 'world' && fam !== 'hex') for (const w of NATURES) if (low.includes(` ${w} `)) out.push(`nature word "${w}" outside a slot`);
   if (/\bnot\b[^.]{0,60}\bbut\b/i.test(text)) out.push('"not X but Y"');
   const slots = text.match(/\{[a-z]+\}/g) || []; const ok = fam === 'makeup' ? ['{dm}', '{top}'] : fam === 'lunar' ? ['{name}', '{start}', '{lny}'] : fam === 'turn' ? [] : [];
   for (const s of slots) if (!ok.includes(s)) out.push(`slot ${s} is not allowed in ${fam}`);

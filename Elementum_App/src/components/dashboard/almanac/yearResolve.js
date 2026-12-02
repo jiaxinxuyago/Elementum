@@ -7,7 +7,8 @@
 // A unit that is not written leaves its section out and is listed in
 // `missing`, so a year whose words are not written yet returns null.
 //   resolveYear(chart, { date, birthDate, hourUnknown }) →
-//     { sign, name, mantra, closing, free: [section], seeker: [section], teaseSeeker, teaseAdvisor, missing }
+//     { sign, name, mantra, closing, free: [section], seeker: [section], turns, world: { zh, name, parts: [section] },
+//       own: { zh, name, text, lineTitle, lineText } | { none, text }, teaseSeeker, teaseAdvisor, missing }
 // ===================================================================
 import { YEAR_UNITS } from '../../../content/year.js';
 import { buildEnergyChart, getTenGod } from '../../../engine/index.js';
@@ -53,9 +54,18 @@ export function resolveYear(chart, opts = {}) {
   const turns = turningPoints(ctx, period.start).map((t) => { const text = u(`turn.${t.kind}.${SIGN(t.sign)}`); return text ? { kind: t.kind, start: t.start, end: t.end, text } : null; }).filter(Boolean);
   const turnTitle = u('title.turn');
 
+  // ── Advisor: the world's sign, then the reader's own (owner YT4 B). Neither describes the figure. ──
+  const WORLD_PARTS = ['sign', 'mood', 'light', 'ends', 'work', 'gathers', 'heard', 'body', 'turns', 'asks'];
+  const world = sign.world ? { zh: sign.world.zh, number: sign.world.number, name: u(`worldname.${P}`), parts: WORLD_PARTS.map((k) => sec(`world.${k}`, `title.world.${k}`, `world.${P}.${k}`)).filter(Boolean) } : null;
+  const h = sign.hexagram;
+  const own = h
+    ? { zh: h.zh, number: h.number, lines: h.lines, line: h.line, title: u('title.hex'), name: u(`hexname.${h.number}`), text: u(`hex.${h.number}`), lineTitle: u('title.hexline'), lineText: u(`hex.${h.number}.${h.line}`) }
+    : { none: true, title: u('title.hex'), text: u('hex.none') };
+
   const out = {
     sign, name: `The ${sign.element} ${sign.animal} year`, mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
     free: free.filter(Boolean), seeker: seeker.filter(Boolean), turns: turnTitle ? { title: turnTitle, items: turns } : null,
+    world: world && world.name && world.parts.length ? world : null, own,
     teaseSeeker: u(`tease.seeker.${P}`), teaseAdvisor: u(`tease.advisor.${P}`), missing,
   };
   return out.free.length ? out : null;
