@@ -1,6 +1,6 @@
 {
  "date": "2026-12-02",
- "provenance": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
+ "provenance": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02). Names 49 and 54 are as later ruled (first written \"Shedding the Old\" and \"The Marrying Maiden\", both kept in the station's __ore).",
  "units": {
   "hex.1": "A great strength wakes in you this year, the kind that starts things and keeps them going. It feels like a clear sky over your head and a steady push at your back, and it asks you to move every day the way the sky moves, without stopping and without strain. It is tiring. The weight lands on your sleep and your shoulders. Choose one thing worth building and give it your mornings. Keep going at a pace you can hold.",
   "hex.1.1": "Your strength is real this year and it is still under the water, like a dragon resting in the deep before anyone knows it is there. The waiting itches. You want to show what you have, and showing it now spends it early. Let the plan stay quiet a while longer. Keep working where nobody is watching, and let the work grow strong before you bring it to the table.",
@@ -493,13 +493,13 @@
   "hexname.46": "Rising",
   "hexname.47": "Hemmed In",
   "hexname.48": "The Well",
-  "hexname.49": "Shedding the Old",
+  "hexname.49": "Revolution",
   "hexname.5": "Waiting",
   "hexname.50": "The Cauldron",
   "hexname.51": "Thunder",
   "hexname.52": "Keeping Still",
   "hexname.53": "Gradual Progress",
-  "hexname.54": "The Marrying Maiden",
+  "hexname.54": "The Younger Bride",
   "hexname.55": "Abundance",
   "hexname.56": "The Wanderer",
   "hexname.57": "Gentle Wind",
