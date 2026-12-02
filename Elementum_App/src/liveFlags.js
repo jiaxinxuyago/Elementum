@@ -75,3 +75,8 @@ export const RS_LIVE = true;
 // site only (DP2 = DP2_LIVE || IS_DEV_TOOLS in inkArt.jsx). Flip to true only on
 // the owner's word.
 export const DP2_LIVE = false;
+
+// The Daily Draw (Elemental Draw). Owner IL4, 2026-12-02: "Remove daily draw", on elementum.life as well.
+// Off hides its tile on the Guidance page and sends its old address to Guidance. The screen and its
+// content (ElementalDrawScreen.jsx, tpl_elemental_draw) are kept, not deleted. Turn on to restore it.
+export const DRAW_LIVE = false;

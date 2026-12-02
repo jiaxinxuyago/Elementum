@@ -15,7 +15,7 @@ import { useChart } from '../../../store/chartContext.jsx';
 import { useUpgrade } from '../UpgradeModal.jsx';
 import HorizonHeader from '../../guidance/HorizonHeader.jsx';
 import InkTile from '../../guidance/InkTile.jsx';
-import { DEPTH_LIVE } from '../../../liveFlags.js';
+import { DEPTH_LIVE, DRAW_LIVE } from '../../../liveFlags.js';
 import { DP2, SectionArt } from '../../journey/inkArt.jsx';
 
 const TIER_RANK = { free: 0, seeker: 1, advisor: 2 };
@@ -81,19 +81,19 @@ export default function GuidanceScreen({ onOpen }) {
         sidePad={18}
         eyebrow="Your Guidance"
         title="Paths Forward"
-        subtitle="Five ways to walk with your chart, from a daily question to a reading of your whole life."
+        subtitle={DRAW_LIVE ? 'Five ways to walk with your chart, from a daily question to a reading of your whole life.' : 'Three ways to walk with your chart, from one question to a reading of your whole life.'}
       />
 
       {/* Five practices — mono divider */}
       <div style={{ display: 'flex', alignItems: 'center', gap: 9, marginTop: 13 }}>
         <span style={{ fontFamily: "'JetBrains Mono', monospace", fontSize: 9, letterSpacing: '2px', textTransform: 'uppercase', color: 'rgb(133,125,114)' }}>
-          Five practices
+          {DRAW_LIVE ? 'Five practices' : 'Three practices'}
         </span>
         <span style={{ flex: 1, height: 1, background: 'rgba(120,100,70,0.16)' }} />
       </div>
 
-      {/* Featured Elemental Draw */}
-      <div style={{ marginTop: 14 }}>
+      {/* Featured Elemental Draw (retired with DRAW_LIVE, owner IL4 2026-12-02) */}
+      {DRAW_LIVE ? <div style={{ marginTop: 14 }}>
         <InkTile
           variant="featured"
           tint={FEATURED.tint}
@@ -106,10 +106,10 @@ export default function GuidanceScreen({ onOpen }) {
           action={FEATURED.action}
           onClick={() => open(FEATURED)}
         />
-      </div>
+      </div> : null}
 
       {/* 2×2 feature grid */}
-      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 11, marginTop: 11 }}>
+      <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 11, marginTop: DRAW_LIVE ? 11 : 14 }}>
         {GRID.filter((c) => !(DEPTH_LIVE && c.key === 'manual')).map((c) => (
           <InkTile
             key={c.key}

@@ -926,6 +926,14 @@
         "tool_consultant": "a small dark clay teapot and two teacups set facing each other on a low wooden table, a thin thread of steam rising from each cup, one pine branch reaching in from the upper corner",
         "tool_codex": "one very thick old thread-bound Chinese book lying closed on a low wooden desk, its many pages showing along the edge, a dark inkstone and an ink brush on a brush rest beside it, one bamboo spray reaching in from the upper corner",
         "tool_selfreport": "an ancient round bronze mirror standing upright on a small carved wooden stand on a low table, its polished face reflecting a single plum branch in blossom, the real plum branch reaching in from the upper corner"
+      },
+      "beta1_birth_steps (T-STAGE, ochre; all six painted, owner OB1 A and OB2 A; the gender step uses the taichi sign)": {
+        "step_year": "an old weathered stone gateway standing beneath one great ancient pine tree on a low rise, the pine's roots gripping the ground, far pale hills behind",
+        "step_month": "a small open wooden garden gate beside a flowering plum tree in early spring, a low garden wall running off into the mist, a pale hill behind",
+        "step_day": "a single open wooden gate standing on a low rise at first light, a faint path leading up to it and through it, mist and one pale far hill behind",
+        "step_hour": "a roofed wooden gate at dusk with a single lit paper lantern hanging from its beam, a path leading through, pale reeds beside it",
+        "step_place": "a river crossing with a line of stepping stones and one small moored boat, a few rooftops of a far village on the other bank, low hills behind",
+        "step_morning": "a small open pavilion on a low hilltop at sunrise with a temple bell hanging under its roof, the pale morning sun just above a far ridge, mist lying in the valley"
       }
     }
   },

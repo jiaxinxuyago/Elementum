@@ -46,6 +46,7 @@ export function Step1_Year({ onBack, onContinue }) {
 
   return (
     <OnboardingShell
+      art="year"
       step={1}
       question="When were you born?"
       pillar={0}
@@ -89,6 +90,7 @@ export function Step2_Month({ onBack, onContinue }) {
 
   return (
     <OnboardingShell
+      art="month"
       step={2}
       question="Which month?"
       pillar={1}
@@ -179,6 +181,7 @@ export function Step4_Hour({ onBack, onContinue, onApproximate, onUnknown }) {
 
   return (
     <OnboardingShell
+      art="hour"
       step={4}
       question="What time?"
       pillar={3}
@@ -545,6 +548,7 @@ export function Step5_Location({ onBack, onContinue }) {
 
   return (
     <OnboardingShell
+      art="place"
       step={5}
       question="Where were you born?"
       subtitle={
@@ -956,6 +960,7 @@ export function Step7_Notify({ onBack, onContinue, onChangeTime }) {
 
   return (
     <OnboardingShell
+      art="morning"
       step={7}
       question="Stay in tune with your energy?"
       subtitle={

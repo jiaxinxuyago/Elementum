@@ -105,9 +105,11 @@
 .dp-ggo{ position:absolute; right:14px; bottom:16px; width:40px; height:40px; padding:0 !important; border-radius:50%; background:rgb(43,39,34); color:rgb(241,233,214); display:flex; align-items:center; justify-content:center; }
 .dp-ggo svg{ width:18px; height:18px; }
 @media (max-height: 700px){ .dp-gcard .sec-art.band{ height:112px; } .dp-gcard .sec-art.tile{ height:84px; } }
-/* BETA 1 · the birth steps (owner OB1 A, 2026-12-01): the step's painting lies on the page's own mist, at the foot, under the picker */
-.dp-stepart{ position:absolute; left:50%; bottom:74px; width:118%; transform:translateX(-50%); aspect-ratio:4 / 5; object-fit:cover; object-position:center bottom; mix-blend-mode:multiply; opacity:.9; pointer-events:none; z-index:0;
-  -webkit-mask-image:linear-gradient(to bottom, transparent 30%, #000 62%, #000 86%, transparent 100%); mask-image:linear-gradient(to bottom, transparent 30%, #000 62%, #000 86%, transparent 100%); }
+/* BETA 1 · the birth steps (owner OB2 A, 2026-12-01): the step's painting lies on the page's own mist at the head
+   of the step, behind the question, where the paper is free. The picker stays clear. */
+.dp-stepart{ position:absolute; left:50%; top:0; width:112%; transform:translate(-50%, calc(-100% + 178px)); aspect-ratio:4 / 5; object-fit:cover; object-position:center bottom; mix-blend-mode:multiply; opacity:.82; pointer-events:none; z-index:0;
+  -webkit-mask-image:linear-gradient(to bottom, transparent 52%, #000 74%, #000 90%, transparent 100%); mask-image:linear-gradient(to bottom, transparent 52%, #000 74%, #000 90%, transparent 100%); }
+@media (max-height: 700px){ .dp-stepart{ transform:translate(-50%, calc(-100% + 150px)); } }
 /* BETA 1 · Guidance as the hub of the four readings (owner GD1 A and the hub note, 2026-12-01).
    Each reading is a lens: a framed view (the garden window), its question, the reader's own data over the painting. */
 .jny .gh{ display:flex; flex-direction:column; gap:12px; }

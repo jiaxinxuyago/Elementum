@@ -63,7 +63,7 @@ const YearPage = lazy(() => import('./components/dashboard/YearPage.jsx'));
 const DevBar = lazy(() => import('./components/dev/DevBar.jsx'));
 import { IS_DEV_TOOLS } from './devtools.js';
 import { MERGE_V1 } from './components/journey/mergeFlag.js';
-import { DEPTH_LIVE, V5_LIVE } from './liveFlags.js';
+import { DEPTH_LIVE, V5_LIVE, DRAW_LIVE } from './liveFlags.js';
 import { hasSeenReading } from './components/journey/v5State.js';
 const ReadingDayMasterScreen = lazy(() => import('./components/reading/ReadingDayMasterScreen.jsx'));
 const ReadingPillarChartScreen = lazy(() => import('./components/reading/ReadingPillarChartScreen.jsx'));
@@ -284,7 +284,7 @@ const FLOW = [
   // read-seasonal, read-locked), the pre-journey Energy Map (app-energymap),
   // the raw chart alias (chart-reveal) and the d13preview harness. Old links
   // land on the live page through ROUTE_ALIAS below.
-];
+].filter((name) => DRAW_LIVE || name !== 'app-draw');
 
 // Old deep links from the retired routes land on the page that replaced them.
 const ROUTE_ALIAS = {
@@ -292,6 +292,7 @@ const ROUTE_ALIAS = {
   'read-tengods': 'app-reading', 'read-forces': 'app-reading', 'read-chapters': 'app-reading',
   'read-patterns': 'app-reading', 'read-seasonal': 'app-reading', 'read-locked': 'app-reading',
   'chart-reveal': 'app-pillars', 'app-decade': 'app-reading',
+  ...(DRAW_LIVE ? {} : { 'app-draw': 'app-guidance' }),
 };
 
 // Which dashboard tab is "active" for a given screen — drives the single
@@ -640,6 +641,7 @@ export default function App() {
       );
       break;
     case 'app-draw':
+      if (!DRAW_LIVE) { rendered = null; break; }
       rendered = (
         <DashboardShell active="guidance" onTabChange={routeTab} veil>
           <ElementalDrawScreen onBack={goto('app-guidance')} />
