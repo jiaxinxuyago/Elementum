@@ -319,3 +319,11 @@ Not changed: `temporal.js` `yearEnergy` and its Western month map stay for the l
 - **ST1 A:** every Stars guest card opens with its family's painting, on the card pager and on the one-page view (eight of eight cards on the golden chart). Two guests of one family in a row show the same painting, as the ruling accepts.
 - The owner's answers to YR1 to YR5 are in `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/KICKOFF.md` §8 and were sent on to the year-reading session.
 - Twenty-one paintings generated in this session; sixteen in use on dev, five retired.
+
+**Owner rulings, 2026-12-02 (evening), recorded before the work:** "YR6 A, ART5 A, GD9 A, YS1 A, EN1 A".
+- YR6 A: "if after June" is from 1 July (sent to the year-reading session, brief §8).
+- ART5 A: the four new compatibility pair paintings are approved. All six pair paintings are approved.
+- GD9 A: the Guidance scroll's buttons are approved as built (the black arrow button on each scene and tool, the seals with a chevron either side).
+- YS1 A: the Fire Horse year painting is approved. The Fire Goat is painted before 4 February 2027, each later year as it comes.
+- EN1 A: the energy page cover with the Day Master strip as a vertical box is approved.
+

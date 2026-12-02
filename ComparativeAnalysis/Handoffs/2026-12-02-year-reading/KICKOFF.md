@@ -106,3 +106,7 @@ The design director lays out the Year page and paints the year signs. This sessi
 2. The exact line between the tiers for one year: what a free reader reads of the year in progress, what Seeker adds, and what "deeper angles" and "full treatment" hold for Advisor (the 卦象 readings, where the year lands, the domains, the twelve months). Today on the Almanac's Year page a free reader sees only the headline and everything else opens with Advisor, so this ruling changes what is free and what is paid. Write the tier table out and ask the owner to confirm it (a money ruling, PM_04 rule 4).
 3. The year before: its reading is of a year already lived. Say how it is voiced (the Life Chapters "lived" register exists).
 
+### 2026-12-02, about 21:00 UTC · the owner answered YR6 in the design session
+
+- "YR6 A": "if after June" means from 1 July by the ordinary calendar. The year after opens for Seeker from 1 July of the year in progress.
+
