@@ -19,8 +19,8 @@ import { termInstant } from './almanac/solarTerms.js';
 // forces cached charts to recompute on next open (affects non-120°E
 // birthplaces and 小寒–立春 births; all previously-verified charts unchanged).
 // v5 (2026-11-29, LC-M1R A): the luck start counts from the birth instant to the exact 节 (term-day births).
-// v6 (ENG1, prepared 2026-12-02): the current flow's year turns at 立春 and its month on the 节's local day,
-// as Your Almanac reads them. The birth chart is unchanged.
+// v6 (ENG1, prepared 2026-12-02): the current flow's year turns at 立春, its month on the 节's local day and
+// its day at the reader's midnight, as Your Almanac reads them. The birth chart is unchanged.
 export const ENGINE_VERSION = 6;
 
 // ---------- Heavenly Stems / Earthly Branches / element maps ----------
@@ -67,14 +67,17 @@ export function getBaziYear(date) {
   return date < getSolarTermDate(y, 1) ? y - 1 : y;
 }
 // ── ENG1 (prepared 2026-12-02, held for the owner's ruling) ─────────────────
-// The year and month the chart carries for "now", on the Almanac's reckoning
+// The year, month and day the chart carries for "now", on the Almanac's reckoning
 // (almanac/index.js periodOf): the reader's own calendar day; a 节's whole
 // local day belongs to the month it opens; 立春 opens the year, not 1 January.
+// The day is counted in calendar days from 1 January 1900 (甲戌), so it turns at
+// midnight on the reader's clock whatever that clock's offset is in summer or
+// was in 1900 (elapsed milliseconds from a local 1900 midnight turned it late).
 // periodOf cannot be imported here (its module imports this one), so
 // tools/qa-flow-calendar.mjs holds the two together on every day of the year.
 const isoLocal = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 const dayBefore = (iso) => { const [y, m, d] = iso.split('-').map(Number); return isoLocal(new Date(y, m - 1, d - 1, 12)); };
-/** @returns {{ year: { year, start, end, stem, branch }, month: { start, end, stem, branch } }} for a local Date */
+/** @returns {{ year: { year, start, end, stem, branch }, month: { start, end, stem, branch }, day: { stem, branch } }} for a local Date */
 export function currentFlowAt(date) {
   const y = date.getFullYear(), today = isoLocal(date);
   // the 节 of last year, this year and next year in order, each on the local day it falls
@@ -88,7 +91,9 @@ export function currentFlowAt(date) {
   const lichun = terms.filter((t) => t.idx === 1);
   const cur = lichun.filter((t) => t.day <= today).pop(), nxt = lichun.find((t) => t.day > today);
   const t = terms[k], by = cur.year, ysi = ((by - 4) % 10 + 10) % 10;
+  const dn = Math.round((Date.UTC(y, date.getMonth(), date.getDate()) - Date.UTC(1900, 0, 1)) / 86400000);
   return {
+    day: { stem: HS[(dn % 10 + 10) % 10], branch: EB[((dn + 10) % 12 + 12) % 12] },
     year: { year: by, start: cur.day, end: dayBefore(nxt.day), stem: HS[ysi], branch: EB[((by - 4) % 12 + 12) % 12] },
     // 五虎遁 from the 立春 year's stem; the month's place counts from 寅 (小寒, the 丑 month, is +11)
     month: { start: t.day, end: dayBefore(terms[k + 1].day), stem: HS[(((ysi % 5) * 2 + 2) % 10 + (t.idx + 11) % 12) % 10], branch: EB[(t.idx + 1) % 12] },
@@ -653,12 +658,11 @@ export function calculateBaziChart(input) {
   });
 
   const now=new Date();
-  // ENG1: the year from 立春 and the month from its 节, on the reader's own day, as Your Almanac reads them
+  // ENG1: the year from 立春, the month from its 节 and the day from midnight, on the reader's own clock, as Your Almanac reads them
   const flow=currentFlowAt(now);
   const fyStem=flow.year.stem,fyBranch=flow.year.branch;
   const fmStem=flow.month.stem,fmBranch=flow.month.branch;
-  const fdEl=Math.floor((now-anchor)/86400000);
-  const fdStem=HS[fdEl%10],fdBranch=EB[(fdEl+10)%12];
+  const fdStem=flow.day.stem,fdBranch=flow.day.branch;
 
   const dmEl = STEM_ELEM[dayStem];
   const partialChart = {
