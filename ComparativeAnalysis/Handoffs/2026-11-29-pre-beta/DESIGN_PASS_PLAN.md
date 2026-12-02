@@ -379,3 +379,21 @@ The owner's words: "After addressing my feedback, give me an artifact of all the
 - **Almanac, any day, month or year:** eight life areas (Career, Wealth, Love, Family, Social, Health, Mind, Growth), each with a level 0 to 3 and a direction (open, tested, mixed, quiet), a lift (weighs on you to lifts you), a loudness 1 to 5, and what the period adds to each of the reader's five energies (`engine/almanac/index.js`). Shown today as rings and a meter.
 - **Year keywords:** the owner's example (a Fire year means leadership and motivation for a Geng Metal reader) is what the energy bars already say. Fire is that reader's Order, whose bars are Leadership (the year's stem, 丙) and Responsibility (the branch's main stem, 丁). Rule proposed: a period's keywords are the bar names of the two characters it brings, plus the function's name.
 - **Compatibility:** one table score per pair of elements (`engine/compatibility.js`, 15 numbers). The friend's whole chart is computed and then only its Day Master is used. Real measures need new rules that read both charts.
+
+### Sent to the owner, 2026-12-02: the whole app on one page, and the rulings open
+
+- **Page:** https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS ("Elementum App Map", Version 1). 57 real screens from the dev build at main 3e370f9, golden chart, 390x844, in journey order: first run, Your reading and the energy pages, the Almanac (hub, day, month, year), Guidance (hub, Domains, a domain, Life Chapters, Stars), the Blueprint's seven cards, the Guide and the Codex, compatibility, profile and the birth chart. Rebuild: the `map` capture job, then `build-map.py`, both in the session scratchpad (not in the repo).
+- **Built this round, all dev only:** BP1 A (ee933e7), GD10 (d51969f), MET on compatibility and the Almanac (e40e866), MET on the domain pages (3e370f9). Every deploy run succeeded.
+- **Rulings open (first option recommended):**
+  - GD11 the consultant's name: A "Ask your Guide" (on dev) · B "Ask the Elder" · C "The Tea Table".
+  - GD12 the privacy notice still names "our AI provider (Anthropic)": A keep that sentence · B reword to "our language provider".
+  - GD13 "AI-tailored daily readings" on the upgrade sheet: A "Daily readings tailored to you" · B leave.
+  - GD14 Self-Report, a paid add-on with no door on dev: A retire at release · B keep it, reached from Profile.
+  - MET1 the compatibility set: A Ease, Teamwork, Spark, Closeness, Staying power, Who gives (built) · B the owner's four names · C seven bars.
+  - MET2 the reveal's percentage: A work it out from the five bars · B keep the table · C drop it.
+  - MET3 a day's measures: A the eight areas plus the lift (built) · B add Mood and Energy with new rules.
+  - MET4 keywords: A the reader's own bar names (built) · B written by hand per year.
+  - MET5 who sees the compatibility bars: A everyone, the reading with Seeker (built) · B Seeker.
+  - MET6 the compatibility rules: A a BaZi reader reviews before release · B release as drafted.
+  - MET7 the three domain measures: A keep (built) · B remove.
+- **Still in the queue:** Codex entries opening with their sign, profile and the birth chart, the Year page for three tiers (waits on the year reading), the Fire Goat painting before 4 February 2027, measures for Life Chapters, all three test charts at both heights for this round's Almanac and compatibility work, the outside audit.
