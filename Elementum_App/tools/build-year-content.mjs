@@ -22,7 +22,7 @@ const OUT = path.join(APP, 'src/content/year.js');
 const sortObj = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
 
 // ── the gate (REA_20 §6) ────────────────────────────────────────────
-const BANNED = ['fate', 'fated', 'destiny', 'destined', 'lucky', 'luck', 'unlucky', 'fortune', 'fortunate', 'verdict', 'journey', 'navigate', 'landscape', 'tapestry', 'unlock', 'resonate', 'resonates', 'vibrant', 'realm', 'profound', 'pivotal', 'crucial', 'universe', 'cosmic', 'manifest', 'vibration', 'zodiac', 'chart', 'element', 'elements', 'bazi', 'stem', 'branch', 'clash', 'delve', 'testament', 'robust', 'seamless', 'foster', 'elevate'];
+const BANNED = ['fate', 'fated', 'destiny', 'destined', 'lucky', 'luck', 'unlucky', 'fortune', 'fortunate', 'verdict', 'journey', 'navigate', 'landscape', 'tapestry', 'unlock', 'resonate', 'resonates', 'vibrant', 'realm', 'profound', 'pivotal', 'crucial', 'universe', 'cosmic', 'manifest', 'vibration', 'zodiac', 'chart', 'element', 'elements', 'bazi', 'stem', 'branch', 'clash', 'delve', 'testament', 'robust', 'seamless', 'foster', 'elevate', 'room', 'rooms'];
 const HEDGES = ['may', 'might', 'could', 'perhaps', 'maybe', 'likely', 'probably', 'possibly', 'seems', 'seem', 'tends', 'tend'];
 const NATURES = ['wood', 'earth', 'metal', 'water'];
 const words = (t) => t.replace(/\{[a-z]+\}/g, 'x').split(/\s+/).filter(Boolean);

@@ -5,7 +5,7 @@
 | **Scope** | What a year says to one reader: the year's name (element and animal), how it meets the reader's chart, the domains it moves, its turning points, and its 卦象. The reasoning system from BaZi, the tiers, the voice, the tables and where the words live. |
 | **Version** | 0.1 · 2026-12-02 (born on the owner's rulings of the day: ENG2 A, YR2 to YR5, YT1 to YT6, YD1, YD2). The rule is set. The words and most of the engine are not built yet (§9). |
 | **Owner rulings** | ENG2 A: "for every year, we not only show the element, but also show the 12 animal zodiac for each year, make sure both the illustration and and reading contains the zodiac animal and the element. In addition, 卦象 reading for each year should also be added for advisor tiers but remained locked with teasers for other tiers. This year reading rule must be applied and documented in the associated documentation. A thorough reading and reasoning system from Bazi for this should be established." The later words are in §6 and in `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/01_RESEARCH_AND_RULINGS.md` §0b and §0d. |
-| **Station** | Planned: `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json` (§8). Not created yet. |
+| **Station** | `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json` (§8), built and gated by `Elementum_App/tools/build-year-content.mjs`, transcribed to `src/content/year.js`. |
 | **Engine** | `Elementum_App/src/engine/almanac/yearSign.js`, `heluo.js`, `lunarNewYear.js` (built, wired to no page). The calendar is `DEV_01` §2.8. |
 | **Record** | `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/` (the kickoff, the research with its sources, the samples, the rulings in the owner's words). |
 
@@ -169,7 +169,9 @@ About 130 units a year and about 690 written once. The two years in scope come t
 
 Built (engine only, wired to no page): the year's dates and name, the Lunar New Year table, what the animal carries, the four meetings, the reactions of §3a, the turning points, the world's sign table, the reader's hexagram for a year, with their tests in `npm run check`.
 
-Not built: the resolver that orders a tier's paragraphs, the station file and every word in it, the page, the tier gates, the year before and the year after. Nothing a reader sees has changed.
+Written (station, read by no page yet): the Fire Horse year's Free tier, 100 units (19 lines to repeat, 19 on how the year feels, 19 on the reader's makeup, 25 on what the Horse brings, 15 on the seasons, 3 closing lines), batch 1 of 2026-12-02, gated and voice-audit clean.
+
+Not built: the resolver that orders a tier's paragraphs, the rest of the words (Seeker, Advisor, the Fire Goat year), the page, the tier gates, the year before and the year after. Nothing a reader sees has changed.
 
 ## §10 · Log
 
