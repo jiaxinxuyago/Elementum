@@ -491,3 +491,8 @@ The owner's words: "DV0 A, and show me mockup/exemplar pages with all the measur
 - The dash and wash rules are CSS under `.dp2` (the class on `<html>` behind the dev-only switch), at the end of `sectionArt.css`. elementum.life is unchanged.
 - **Checked:** golden chart at 390x844 on each page, the Balanced chart for clashes, a chart with no birth hour for the wash. All gates pass.
 - **Not done:** the card counters at the top of each reading keep their plain segments. Dev-only draft tags and painting placeholders keep their dashes (a reader never sees them). Not checked at 390x667. The filters have not been timed on a slow phone.
+
+### Sent to the owner, 2026-12-02: the ink marks on real pages
+
+- **Page:** https://claude.ai/artifact/XgiQsfNiX8bRFMEYSMK1AU ("Elementum Measures Applied", Version 1). Real screens from the dev build at main 12166fb, each page whole with a close-up of its marks: an energy page, the revelation, the compatibility reveal, the Almanac day, the year and month, a domain page, the Blueprint's ties, the birth chart with no hour. Source: `build-applied.py` and the `dv` and `dvz` capture jobs in the session scratchpad.
+- One small question left with the owner: the card counters at the top of each reading keep plain segments. Beads there too, or leave.
