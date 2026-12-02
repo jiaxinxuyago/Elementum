@@ -19,7 +19,9 @@ import { termInstant } from './almanac/solarTerms.js';
 // forces cached charts to recompute on next open (affects non-120°E
 // birthplaces and 小寒–立春 births; all previously-verified charts unchanged).
 // v5 (2026-11-29, LC-M1R A): the luck start counts from the birth instant to the exact 节 (term-day births).
-export const ENGINE_VERSION = 5;
+// v6 (ENG1, prepared 2026-12-02): the current flow's year turns at 立春 and its month on the 节's local day,
+// as Your Almanac reads them. The birth chart is unchanged.
+export const ENGINE_VERSION = 6;
 
 // ---------- Heavenly Stems / Earthly Branches / element maps ----------
 export const HS = ["甲","乙","丙","丁","戊","己","庚","辛","壬","癸"];
@@ -63,6 +65,34 @@ function exactMonthAndYear(birth, lon) {
 export function getBaziYear(date) {
   const y = date.getFullYear();
   return date < getSolarTermDate(y, 1) ? y - 1 : y;
+}
+// ── ENG1 (prepared 2026-12-02, held for the owner's ruling) ─────────────────
+// The year and month the chart carries for "now", on the Almanac's reckoning
+// (almanac/index.js periodOf): the reader's own calendar day; a 节's whole
+// local day belongs to the month it opens; 立春 opens the year, not 1 January.
+// periodOf cannot be imported here (its module imports this one), so
+// tools/qa-flow-calendar.mjs holds the two together on every day of the year.
+const isoLocal = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+const dayBefore = (iso) => { const [y, m, d] = iso.split('-').map(Number); return isoLocal(new Date(y, m - 1, d - 1, 12)); };
+/** @returns {{ year: { year, start, end, stem, branch }, month: { start, end, stem, branch } }} for a local Date */
+export function currentFlowAt(date) {
+  const y = date.getFullYear(), today = isoLocal(date);
+  // the 节 of last year, this year and next year in order, each on the local day it falls
+  // (outside the exact table, 1900–2100, the approximate date)
+  const terms = [];
+  for (const yy of [y - 1, y, y + 1]) for (let i = 0; i < 12; i++) {
+    const at = termInstant(yy, i);
+    terms.push({ idx: i, year: yy, day: isoLocal(at == null ? getSolarTermDate(yy, i) : new Date(at)) });
+  }
+  let k = 0; for (let j = 0; j < terms.length; j++) if (terms[j].day <= today) k = j;
+  const lichun = terms.filter((t) => t.idx === 1);
+  const cur = lichun.filter((t) => t.day <= today).pop(), nxt = lichun.find((t) => t.day > today);
+  const t = terms[k], by = cur.year, ysi = ((by - 4) % 10 + 10) % 10;
+  return {
+    year: { year: by, start: cur.day, end: dayBefore(nxt.day), stem: HS[ysi], branch: EB[((by - 4) % 12 + 12) % 12] },
+    // 五虎遁 from the 立春 year's stem; the month's place counts from 寅 (小寒, the 丑 month, is +11)
+    month: { start: t.day, end: dayBefore(terms[k + 1].day), stem: HS[(((ysi % 5) * 2 + 2) % 10 + (t.idx + 11) % 12) % 10], branch: EB[(t.idx + 1) % 12] },
+  };
 }
 export function getTenGod(dmStem, targetStem) {
   const dmEl = STEM_ELEM[dmStem], tEl = STEM_ELEM[targetStem];
@@ -623,12 +653,10 @@ export function calculateBaziChart(input) {
   });
 
   const now=new Date();
-  const cy=now.getFullYear();
-  const fysi=((cy-4)%10+10)%10, fybi=((cy-4)%12+12)%12;
-  const fyStem=HS[fysi],fyBranch=EB[fybi];
-  const fmIdx=exact ? exactMonthAndYear(now, 120).idx : getSolarMonthIndex(now);
-  const fmBranch=EB[(fmIdx+1)%12];
-  const fmStem=HS[(((fysi%5)*2+2)%10+fmIdx-1+10)%10];
+  // ENG1: the year from 立春 and the month from its 节, on the reader's own day, as Your Almanac reads them
+  const flow=currentFlowAt(now);
+  const fyStem=flow.year.stem,fyBranch=flow.year.branch;
+  const fmStem=flow.month.stem,fmBranch=flow.month.branch;
   const fdEl=Math.floor((now-anchor)/86400000);
   const fdStem=HS[fdEl%10],fdBranch=EB[(fdEl+10)%12];
 
@@ -655,8 +683,8 @@ export function calculateBaziChart(input) {
     tension: tgPattern, tgPattern, catalyst, archetypeKey,
     tenGods:{yearStem:getTenGod(dayStem,yearStem),yearBranch:getTenGod(dayStem,yearBranch),monthStem:getTenGod(dayStem,monthStem),monthBranch:getTenGod(dayStem,monthBranch),dayStem:{zh:"日主",en:"Day Master",family:"self"},dayBranch:getTenGod(dayStem,dayBranch),hourStem:getTenGod(dayStem,hourStem),hourBranch:getTenGod(dayStem,hourBranch)},
     combinations,pattern:PATTERNS[patternKey],luckPillars,patterns:detectPatterns(pillarsObj),
-    currentFlowYear:{year:cy,stem:fyStem,branch:fyBranch,stemElement:STEM_ELEM[fyStem],branchElement:BRANCH_ELEM[fyBranch],stemTenGod:getTenGod(dayStem,fyStem),branchTenGod:getTenGod(dayStem,fyBranch)},
-    currentFlowMonth:{stem:fmStem,branch:fmBranch,stemElement:STEM_ELEM[fmStem],branchElement:BRANCH_ELEM[fmBranch],stemTenGod:getTenGod(dayStem,fmStem),branchTenGod:getTenGod(dayStem,fmBranch)},
+    currentFlowYear:{year:flow.year.year,start:flow.year.start,end:flow.year.end,stem:fyStem,branch:fyBranch,stemElement:STEM_ELEM[fyStem],branchElement:BRANCH_ELEM[fyBranch],stemTenGod:getTenGod(dayStem,fyStem),branchTenGod:getTenGod(dayStem,fyBranch)},
+    currentFlowMonth:{start:flow.month.start,end:flow.month.end,stem:fmStem,branch:fmBranch,stemElement:STEM_ELEM[fmStem],branchElement:BRANCH_ELEM[fmBranch],stemTenGod:getTenGod(dayStem,fmStem),branchTenGod:getTenGod(dayStem,fmBranch)},
     currentFlowDay:{stem:fdStem,branch:fdBranch,stemElement:STEM_ELEM[fdStem],branchElement:BRANCH_ELEM[fdBranch],stemTenGod:getTenGod(dayStem,fdStem),branchTenGod:getTenGod(dayStem,fdBranch)},
   };
 }
