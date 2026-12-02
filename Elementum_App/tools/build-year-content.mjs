@@ -27,7 +27,7 @@ const HEDGES = ['may', 'might', 'could', 'perhaps', 'maybe', 'likely', 'probably
 const NATURES = ['wood', 'earth', 'metal', 'water'];
 const words = (t) => t.replace(/\{[a-z]+\}/g, 'x').split(/\s+/).filter(Boolean);
 // [family, min words, max words]
-const BUDGET = { mantra: [3, 12], closing: [4, 14], tease: [15, 60], lunar: [8, 30], feel: [50, 85], makeup: [50, 85], animal: [50, 85], seasons: [50, 85], react: [50, 95], domain: [40, 90], turn: [10, 40], meet: [40, 90], world: [35, 90], hex: [35, 90], open: [25, 70] };
+const BUDGET = { title: [2, 7], mantra: [3, 12], closing: [4, 14], tease: [15, 60], lunar: [8, 30], feel: [50, 85], makeup: [50, 85], animal: [50, 85], seasons: [50, 85], react: [50, 95], domain: [40, 90], turn: [10, 40], meet: [40, 90], world: [35, 90], hex: [35, 90], open: [25, 70] };
 export function gateUnit(key, text) {
   const out = []; const fam = key.split('.')[0]; const b = BUDGET[fam];
   if (!b) out.push(`unknown family "${fam}"`);
@@ -62,7 +62,7 @@ if (arg[0] === '--gate') { process.exit(gateSet(JSON.parse(fs.readFileSync(arg[1
 
 const blank = () => ({
   $archetype: 'tpl_year', axis: 'TEMPLATED', key: 'tpl_year', canonical_name: null,
-  construct: 'The year reading (REA_20). Keys: mantra|feel|makeup|seasons.<pillar>.<function>.<state or sign> · animal.<pillar>.<kind>.<gate>|none · closing.<pillar>.<sign> · react.<name>.<strong|weak> · domain.… · turn.… · meet.… · world.<pillar>.<part> · hex.<number>[.<line>] · tease.<tier> · lunar. {dm} and {top} (makeup) and {name}, {start}, {lny} (lunar) are filled by the engine.',
+  construct: 'The year reading (REA_20). Keys: title.<family>[.<pillar or id>] (the subtitle of a paragraph) · mantra|feel|makeup|seasons.<pillar>.<function>.<state or sign> · animal.<pillar>.<kind>.<gate>|none · closing.<pillar>.<sign> · react.<name>.<strong|weak> · domain.… · turn.… · meet.… · world.<pillar>.<part> · hex.<number>[.<line>] · tease.<tier> · lunar. {dm} and {top} (makeup) and {name}, {start}, {lny} (lunar) are filled by the engine.',
   candidate_note: 'Station first: edit here, then transcribe (node tools/build-year-content.mjs). Replaced text goes to __ore.',
   sources: ['Reading/Documents/REA_20_The_Year_Reading.md', 'ComparativeAnalysis/Handoffs/2026-12-02-year-reading/ (the rulings in the owner\'s words, the approved sample, the batch files)'],
   status_note: 'DEV 2026-12-02 · the year reading, dev site only, behind the design pass switch (owner REL1)',

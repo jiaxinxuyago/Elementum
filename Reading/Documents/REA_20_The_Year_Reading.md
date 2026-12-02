@@ -131,6 +131,8 @@ This sets aside, for the year reading only, the earlier line that a reading says
 7. Show change across the year: the seasons, the turning points.
 8. End each tier on a permission or an instruction the reader can keep.
 
+**One topic, one titled paragraph (owner, 2026-12-02).** "Add subtitles on each topics you cover. Ie a new star covers a new topic such as a helper, mention it as a separate paragraph. Do not mingle all the content into one paragraph that the reader feels distracting to read." Every paragraph carries a subtitle in plain words and covers one topic. A reaction, a domain, a star, a meeting and a turning point are each a paragraph of their own. A star is never folded into a domain's paragraph. The subtitles are station units (`title.…`).
+
 **Do not**
 1. No stems, branches, ten gods, clashes or any mechanism in a sentence. The classical name of a reaction may stand beside a Seeker heading as a small mark, shown and never explained (YD2 A).
 2. No concrete event, date of an outcome, sum of money, illness or break-up. The turning points give dates of a mood, never of an event.
@@ -150,6 +152,7 @@ One station file, `TEMPLATED/tpl_year.json`, station first, with these key famil
 
 | Family | Key | Count |
 |---|---|---|
+| The subtitles | `title.<family>`, with the pillar or the star's id where the subtitle names it | about 40 |
 | The line to repeat | `mantra.<pillar>.<function>.<state>` | about 23 a year |
 | How the year feels | `feel.<pillar>.<function>.<state>` | about 23 a year |
 | The reader's makeup | `makeup.<pillar>.<function>.<state>.<band>` | about 35 a year |
@@ -178,3 +181,4 @@ Not built: the resolver that orders a tier's paragraphs, the rest of the words (
 | Date | Change | Ruling |
 |---|---|---|
 | 2026-12-02 | Born: the three tiers, the eight layers, the two 卦象, the voice, the key families | owner ENG2 A, YR2 A, YR3 A, YR4 A, YT1 A, YT2 A, YT3 A, YT4 B, YT5 A, YT6 A, YD1 A, YD2 A (2026-12-02) |
+| 2026-12-02 | One topic, one titled paragraph: every paragraph has a subtitle, and a star is a paragraph of its own | owner's feedback, 2026-12-02 (§6) |

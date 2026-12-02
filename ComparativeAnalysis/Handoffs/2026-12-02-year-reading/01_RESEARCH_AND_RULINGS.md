@@ -67,6 +67,10 @@ Advisor's world reading is ten short parts per year (the sign, the mood, what co
 
 What the research for the Advisor reading reached and did not: `Reading/Documents/REA_20_The_Year_Reading.md` §5.
 
+## 0e · The owner's feedback on structure (2026-12-02, after batch 1)
+
+Verbatim: "One feedback I have: Add subtitles on each topics you cover. Ie a new star covers a new topic such as a helper, mention it as a separate paragraph. Do not mingle all the content into one paragraph that the reader feels distracting to read". Applied: REA_20 §6 (one topic, one titled paragraph), four subtitle units for the Free tier in the station, and the sample page (version 6: subtitles on every Free paragraph, the two stars as paragraphs of their own).
+
 ## 1 · State
 
 - **Part A (ENG1) is not this session's.** It was built and merged by session_01YXTNNRuachg55GGbDKQYeC (KICKOFF section 0). This session had built the same fix in parallel before the correction arrived, reached the same pillars (15 Jan 2027 丙午 辛丑, 3 Feb 丙午 辛丑, 5 Feb 丁未 壬寅, clock UTC) and did not merge it. Leftover: the remote branch `claude/year-reading-calendar-fix` (one commit, deploys nowhere). The session was not permitted to delete it. It is safe to delete.

@@ -111,7 +111,11 @@
     "seasons.丙午.mind.release": "sealed writers, batch 1 (the Fire Horse year, Free tier), brief batch/BRIEF_free.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A and YD1 A (2026-12-02)",
     "seasons.丙午.order.even": "sealed writers, batch 1 (the Fire Horse year, Free tier), brief batch/BRIEF_free.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A and YD1 A (2026-12-02)",
     "seasons.丙午.order.grow": "sealed writers, batch 1 (the Fire Horse year, Free tier), brief batch/BRIEF_free.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A and YD1 A (2026-12-02)",
-    "seasons.丙午.order.release": "sealed writers, batch 1 (the Fire Horse year, Free tier), brief batch/BRIEF_free.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A and YD1 A (2026-12-02)"
+    "seasons.丙午.order.release": "sealed writers, batch 1 (the Fire Horse year, Free tier), brief batch/BRIEF_free.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A and YD1 A (2026-12-02)",
+    "title.animal.丙午": "the subtitles of the Free tier, written by the session on the owner's feedback of 2026-12-02 (\"Add subtitles on each topics you cover\")",
+    "title.feel": "the subtitles of the Free tier, written by the session on the owner's feedback of 2026-12-02 (\"Add subtitles on each topics you cover\")",
+    "title.makeup": "the subtitles of the Free tier, written by the session on the owner's feedback of 2026-12-02 (\"Add subtitles on each topics you cover\")",
+    "title.seasons": "the subtitles of the Free tier, written by the session on the owner's feedback of 2026-12-02 (\"Add subtitles on each topics you cover\")"
   },
   "candidates": {
     "units": {
@@ -214,7 +218,11 @@
       "seasons.丙午.mind.release": "Spring fills your head early, with advice and plans arriving faster than you can use them. Early summer is the thickest part, when the thinking is loudest and the comfort of staying in is strongest, and a daily walk past your own door is what keeps you moving. Late summer still feels close and slow. Autumn clears the air. You act on one thing, and midwinter breaks the long spell of waiting.",
       "seasons.丙午.order.even": "The year warms slowly through spring, and your duties grow at a pace you can follow. Early summer asks the most, a stretch of long days when people look to you and you have to answer, and it passes sooner than it feels. Late summer stays warm and a little heavy. Autumn brings cooler air and easier mornings. By midwinter the push is over. You rest knowing you did what you said.",
       "seasons.丙午.order.grow": "Spring loads the year, and each week someone trusts you with a little more. By early summer you stand in the hottest part of it, with the most eyes on you and the highest standard, and you meet it with your sleep carefully kept. Late summer keeps the weight on a while longer. Autumn cools things, and you get your evenings back. At midwinter the pace breaks. You set the duty down and see what it built.",
-      "seasons.丙午.order.release": "The pressure starts climbing in spring, so decide early what is truly yours to carry. Early summer is the peak, when every rule and every request lands in the same hot weeks, and that is the time to say no kindly and leave the phone in a drawer. The heat hangs on through late summer. Autumn loosens its grip. At midwinter the year lets go of you, and your shoulders finally drop."
+      "seasons.丙午.order.release": "The pressure starts climbing in spring, so decide early what is truly yours to carry. Early summer is the peak, when every rule and every request lands in the same hot weeks, and that is the time to say no kindly and leave the phone in a drawer. The heat hangs on through late summer. Autumn loosens its grip. At midwinter the year lets go of you, and your shoulders finally drop.",
+      "title.animal.丙午": "What the Horse brings",
+      "title.feel": "How this year feels",
+      "title.makeup": "What you are made of",
+      "title.seasons": "Your year, season by season"
     }
   },
   "__ore": {}

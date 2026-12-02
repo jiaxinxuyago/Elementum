@@ -101,4 +101,8 @@ export const YEAR_UNITS = {
   "seasons.丙午.order.even": "The year warms slowly through spring, and your duties grow at a pace you can follow. Early summer asks the most, a stretch of long days when people look to you and you have to answer, and it passes sooner than it feels. Late summer stays warm and a little heavy. Autumn brings cooler air and easier mornings. By midwinter the push is over. You rest knowing you did what you said.",
   "seasons.丙午.order.grow": "Spring loads the year, and each week someone trusts you with a little more. By early summer you stand in the hottest part of it, with the most eyes on you and the highest standard, and you meet it with your sleep carefully kept. Late summer keeps the weight on a while longer. Autumn cools things, and you get your evenings back. At midwinter the pace breaks. You set the duty down and see what it built.",
   "seasons.丙午.order.release": "The pressure starts climbing in spring, so decide early what is truly yours to carry. Early summer is the peak, when every rule and every request lands in the same hot weeks, and that is the time to say no kindly and leave the phone in a drawer. The heat hangs on through late summer. Autumn loosens its grip. At midwinter the year lets go of you, and your shoulders finally drop.",
+  "title.animal.丙午": "What the Horse brings",
+  "title.feel": "How this year feels",
+  "title.makeup": "What you are made of",
+  "title.seasons": "Your year, season by season",
 };
