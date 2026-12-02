@@ -272,3 +272,8 @@
 .cb-read{ font-size:15px; line-height:1.62; color:#4A433B; }
 .cb-go{ appearance:none; border:0; cursor:pointer; align-self:stretch; height:48px; border-radius:999px; background:#26221D; color:#F3EDDF; font-family:'Cinzel',serif; font-size:11px; letter-spacing:2.6px; text-transform:uppercase; display:flex; align-items:center; justify-content:center; gap:10px; box-shadow:0 6px 16px rgba(40,30,20,.22); }
 .cb-again{ appearance:none; background:none; border:0; cursor:pointer; align-self:center; display:inline-flex; align-items:center; gap:5px; font-family:'EB Garamond',Georgia,serif; font-size:13px; color:#857D72; }
+/* BETA 1 · the gender step carries the taichi symbol at its head (owner OB4 A, 2026-12-02) */
+.dp-stepsign{ position:absolute; left:50%; top:30px; transform:translateX(-50%); z-index:1; opacity:.9; filter:drop-shadow(0 4px 10px rgba(43,39,34,.16)); }
+@media (max-height: 700px){ .dp-stepsign{ top:18px; } .dp-stepsign svg{ width:44px; height:44px; } }
+/* the step counter keeps a soft halo of paper where it crosses a step painting */
+.dp-stepcount{ text-shadow:0 0 2px #F1E9D6, 0 0 7px #F1E9D6, 0 0 13px #F1E9D6, 0 0 20px #F1E9D6; color:#5a5048 !important; }

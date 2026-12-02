@@ -805,6 +805,7 @@ export function Step6_Polarity({ onBack, onContinue, onPreferNot }) {
 
   return (
     <OnboardingShell
+      sign="taichi"
       step={6}
       question="What is your gender?"
       subtitle={

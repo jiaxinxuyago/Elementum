@@ -927,11 +927,11 @@
         "tool_codex": "one very thick old thread-bound Chinese book lying closed on a low wooden desk, its many pages showing along the edge, a dark inkstone and an ink brush on a brush rest beside it, one bamboo spray reaching in from the upper corner",
         "tool_selfreport": "an ancient round bronze mirror standing upright on a small carved wooden stand on a low table, its polished face reflecting a single plum branch in blossom, the real plum branch reaching in from the upper corner"
       },
-      "beta1_birth_steps (T-STAGE, ochre; all six painted, owner OB1 A and OB2 A; the gender step uses the taichi sign)": {
-        "step_year": "an old weathered stone gateway standing beneath one great ancient pine tree on a low rise, the pine's roots gripping the ground, far pale hills behind",
-        "step_month": "a small open wooden garden gate beside a flowering plum tree in early spring, a low garden wall running off into the mist, a pale hill behind",
-        "step_day": "a single open wooden gate standing on a low rise at first light, a faint path leading up to it and through it, mist and one pale far hill behind",
-        "step_hour": "a roofed wooden gate at dusk with a single lit paper lantern hanging from its beam, a path leading through, pale reeds beside it",
+      "beta1_birth_steps (T-STAGE; owner OB3 2026-12-02: gates were used too often, so year, month, day and hour were repainted; the four gate masters are in DesignPass/retired/)": {
+        "step_year": "one great ancient pine tree alone on a low rise, its thick old roots spreading wide over the rocks, far pale hills behind",
+        "step_month": "a clear crescent moon hanging very low, just above the far hills and close to the horizon, drawn in a firm dark ink line so it is easy to see, above a quiet lake edged with reeds, the moon's reflection a short broken line of light on the still water. The crescent moon is the most distinct form in the painting and sits inside the bottom fifth of the paper. (Repainted once: the first crescent was too faint and too high, master in retired/step_month_faint.jpg)",
+        "step_day (vermilion on the sun only)": "the morning sun, a small soft red disc, rising directly behind a single mountain peak, layered misty ridges on either side, a still valley below",
+        "step_hour": "a small bronze incense burner standing on a flat garden rock with one stick of incense burning in it, a long thin thread of smoke rising and curling, a clump of bamboo beside the rock, far pale hills",
         "step_place": "a river crossing with a line of stepping stones and one small moored boat, a few rooftops of a far village on the other bank, low hills behind",
         "step_morning": "a small open pavilion on a low hilltop at sunrise with a temple bell hanging under its roof, the pale morning sun just above a far ridge, mist lying in the valley"
       }
