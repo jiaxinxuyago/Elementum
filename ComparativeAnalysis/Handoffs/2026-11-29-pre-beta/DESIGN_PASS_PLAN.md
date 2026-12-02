@@ -434,3 +434,8 @@ The owner's words: "The keywords and bars should be shown immediately when click
 - Built as described in that reply: the year switch, the portrait for Free with one teaser, the full year for Seeker with the classical marks and the dated turning points, the two 卦象 for Advisor, the month ribbon and decade with Advisor. Three keywords and the eight bars at every depth.
 - Ruling to ask the owner: **YP1**, does a Free reader see the year's eight bars: A yes (built, in line with MET5 A) · B from Seeker.
 - Not done: Fire Goat and Wood Snake paintings, the short phone, a chart with no birth hour, past-tense subtitles for the lived year (asked of the year-reading session).
+
+### Sent to the owner, 2026-12-02: the App Map, Version 3
+
+- Same link: https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS. 76 screens. A section added for the Year page by tier (Free, Seeker, Advisor, the year before, the year after). Build at main 74c5bd5.
+- Rulings open: GD11 to GD14, MET1 to MET7, RV4, YP1.
