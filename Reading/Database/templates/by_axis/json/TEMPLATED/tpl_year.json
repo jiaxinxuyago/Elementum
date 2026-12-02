@@ -634,7 +634,7 @@
     "hexname.51": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
     "hexname.52": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
     "hexname.53": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
-    "hexname.54": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
+    "hexname.54": "hexagram 54 renamed on the owner's word (\"Agreed on all five, go ahead\", 2026-12-02); the 64 names accepted as a set",
     "hexname.55": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
     "hexname.56": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
     "hexname.57": "sealed writers, batch 3 (the reader's own sign for the year: 64 names, 64 sign paragraphs, 384 line paragraphs), brief batch/BRIEF_hexagram.md, grounded in the 周易 judgment, image and line texts, gated by tools/build-year-content.mjs, sampled by the session; on the owner's rulings YT4 B and the words \"Go ahead with the advisor tier\" (2026-12-02)",
@@ -1827,7 +1827,7 @@
       "hexname.51": "Thunder",
       "hexname.52": "Keeping Still",
       "hexname.53": "Gradual Progress",
-      "hexname.54": "The Marrying Maiden",
+      "hexname.54": "The Younger Bride",
       "hexname.55": "Abundance",
       "hexname.56": "The Wanderer",
       "hexname.57": "Gentle Wind",
@@ -2403,6 +2403,9 @@
     },
     "replaced_2026-12-02_2026-12-02_hexagrams": {
       "hexname.49": "Revolution"
+    },
+    "replaced_2026-12-02_2026-12-02_rename_54": {
+      "hexname.54": "The Marrying Maiden"
     }
   }
 }

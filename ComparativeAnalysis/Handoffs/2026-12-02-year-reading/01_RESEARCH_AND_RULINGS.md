@@ -71,6 +71,15 @@ What the research for the Advisor reading reached and did not: `Reading/Document
 
 Verbatim: "One feedback I have: Add subtitles on each topics you cover. Ie a new star covers a new topic such as a helper, mention it as a separate paragraph. Do not mingle all the content into one paragraph that the reader feels distracting to read". Applied: REA_20 §6 (one topic, one titled paragraph), four subtitle units for the Free tier in the station, and the sample page (version 6: subtitles on every Free paragraph, the two stars as paragraphs of their own).
 
+## 0f · Five decisions (2026-12-02, late). The owner: "Agreed on all five, go ahead"
+
+The session proposed and the owner agreed:
+1. The reader's own sign is not shown for a year already lived.
+2. A Seeker reading shows at most four reactions (the first three and "where it costs"). The rest may sit behind a tap, as a layout choice for the design session.
+3. The 64 English hexagram names are accepted as a set, with 54 renamed from "The Marrying Maiden" to "The Younger Bride" (the old name is in the station's `__ore`).
+4. The Earth Monkey year (戊申, 2028) is written in May 2027, its Free tier and its world reading together, so the world reading can draw on what is published about 2028. It must be in the station before 1 July 2027, when it opens as the year after.
+5. The remote branch `claude/year-reading-calendar-fix` is to be deleted. This session tried three ways and the environment refuses branch deletion, so the owner deletes it on GitHub.
+
 ## 1 · State
 
 - **Part A (ENG1) is not this session's.** It was built and merged by session_01YXTNNRuachg55GGbDKQYeC (KICKOFF section 0). This session had built the same fix in parallel before the correction arrived, reached the same pillars (15 Jan 2027 丙午 辛丑, 3 Feb 丙午 辛丑, 5 Feb 丁未 壬寅, clock UTC) and did not merge it. Leftover: the remote branch `claude/year-reading-calendar-fix` (one commit, deploys nowhere). The session was not permitted to delete it. It is safe to delete.

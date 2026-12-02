@@ -50,6 +50,14 @@ Record: `Operations/Business/BIZ_05_Launch_Strategy.md`; report with the rulings
 | INFRA-4 | Open-model arm (Workers AI) in elementum-llm — NOT yet implemented | LLM spend nears $50/mo or 20% of revenue | `INF_01` §4.3 cost gates |
 | INFRA-5 | Subscriptions + tax/merchant-of-record — RULED S6 A, S7 A (2026-10-22); code in `main` | The owner's Stripe steps | `INF_02` §1.5, §1.6, §1.8 |
 
+## YEAR — the year reading, one year at a time (REA_20, owner 2026-12-02)
+
+| ID | Task | Trigger | Pointer |
+|---|---|---|---|
+| YEAR-1 | Write the Earth Monkey year (戊申, 4 Feb 2028 to 3 Feb 2029): its Free tier (about 100 units, as the Fire Horse batch) and its world reading (损, ten parts, from what is published about 2028), then add its date to `tools/qa-year-coverage.mjs`. Until then `resolveYear` returns null for it | **May 2027.** It must be in the station before 1 July 2027, when it opens as the year after (owner, "Agreed on all five", 2026-12-02) | `REA_20` §8, §9; `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/01_RESEARCH_AND_RULINGS.md` §0f; the briefs in that folder's `batch/` |
+| YEAR-2 | Write the Fire Horse year as a year already lived (its Free tier and world reading in the past tense, units under `lived.`), as the Wood Snake batch | **January 2027.** It becomes the year before on 4 February 2027 | the same; `batch/BRIEF_lived_wood-snake.md` |
+| YEAR-3 | The Year page: layout, the switch between the three years, the tier gates, behind `DP2` | The design director's session | `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/02_FOR_THE_DESIGN_DIRECTOR.md` |
+
 ## BAND — the band-tier content campaign (scoped 2026-08-05 · construct ratified, REA_16 §6 / REA_03 §3)
 
 Principle (law): *what you are* = band-invariant · *how it's running* = band-varying. All blocks author under REA_16 v2.0 (four-layer prompt), land station-first, and gate on both audits + the swap test + an open-band read-through (every line must be true for the underfueled reader). Owner rules each corpus per the variable-review law.

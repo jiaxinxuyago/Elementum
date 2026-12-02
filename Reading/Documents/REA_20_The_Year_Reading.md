@@ -186,3 +186,4 @@ Not built: the page and its tier gates (the design director's, handed over in `C
 |---|---|---|
 | 2026-12-02 | Born: the three tiers, the eight layers, the two 卦象, the voice, the key families | owner ENG2 A, YR2 A, YR3 A, YR4 A, YT1 A, YT2 A, YT3 A, YT4 B, YT5 A, YT6 A, YD1 A, YD2 A (2026-12-02) |
 | 2026-12-02 | One topic, one titled paragraph: every paragraph has a subtitle, and a star is a paragraph of its own | owner's feedback, 2026-12-02 (§6) |
+| 2026-12-02 | No own sign for a lived year. At most four reactions. The 64 hexagram names accepted, 54 renamed The Younger Bride. The Earth Monkey year (2028) to be written in May 2027, before it opens on 1 July 2027 | owner, "Agreed on all five, go ahead" (record §0f) |

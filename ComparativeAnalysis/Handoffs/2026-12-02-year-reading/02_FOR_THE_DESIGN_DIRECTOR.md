@@ -76,12 +76,12 @@ resolveYear(chart, { date, birthDate, hourUnknown, lived })
 - **Yours:** the layout of the Year page for the three depths, the switch between the year before, the year in progress and the year after, the tier gates on the page, the paintings (the Fire Goat before 4 February 2027, and a Wood Snake if the year before gets a painting), and everything behind the dev-only switch (`DP2` in `src/designPass.js`), because the owner ruled elementum.life stays the older version.
 - **Ours:** every word, the engine and `yearResolve.js`. A line that does not fit a layout comes back to this session and is changed in the station, not on the screen. If the shape above does not suit the layout, say what you need and this session changes the resolver.
 
-## 5 · Open points the owner has not ruled
+## 5 · Ruled since this handoff was first written (owner, 2026-12-02: "Agreed on all five, go ahead")
 
-1. The reader's own sign is not shown for a year already lived (it would need 448 more past-tense units). The owner was told and has not answered.
-2. A chart can raise up to six reactions. The resolver shows at most four (the first three and "where it costs"). The owner was told and has not answered.
-3. The 64 English hexagram names have not been ruled as a set. Hexagram 49 is "Revolution" to match the world's sign for 2025.
-4. A year whose words are not written returns `null`. The Earth Monkey year (2028) must be written before 1 July 2027, when it opens as the year after.
+1. The reader's own sign is not shown for a year already lived (`own` is `null`).
+2. A Seeker reading shows at most four reactions. Showing the rest behind a tap is open to you as a layout choice: say if you want the resolver to return them in a second list.
+3. The 64 hexagram names stand as a set. 54 is "The Younger Bride", 49 is "Revolution".
+4. The Earth Monkey year (2028) is written in May 2027. Until then `resolveYear` returns `null` for it, and it does not open before 1 July 2027.
 
 ## 6 · How to see it without a page
 

@@ -623,7 +623,7 @@ export const YEAR_UNITS = {
   "hexname.51": "Thunder",
   "hexname.52": "Keeping Still",
   "hexname.53": "Gradual Progress",
-  "hexname.54": "The Marrying Maiden",
+  "hexname.54": "The Younger Bride",
   "hexname.55": "Abundance",
   "hexname.56": "The Wanderer",
   "hexname.57": "Gentle Wind",
