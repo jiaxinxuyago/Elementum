@@ -35,7 +35,8 @@ export function gateUnit(key, text) {
   const n = words(text).length; if (b && (n < b[0] || n > b[1])) out.push(`${n} words, budget ${b[0]} to ${b[1]}`);
   if (/[—–;:()!?*_]/.test(text)) out.push('banned punctuation (dash, semicolon, colon, bracket, ! ? * _)');
   if (/[㐀-鿿]/.test(text)) out.push('Chinese in speech');
-  const low = ` ${text.toLowerCase().replace(/[^a-z{}' ]+/g, ' ')} `;
+  // the year's own name (Wood Snake, Fire Horse) is never a nature word
+  const low = ` ${text.replace(/(Fire|Wood|Earth|Metal|Water) (Rat|Ox|Tiger|Rabbit|Dragon|Snake|Horse|Goat|Monkey|Rooster|Dog|Pig)/g, 'Year').toLowerCase().replace(/[^a-z{}' ]+/g, ' ')} `;
   if (fam === 'hex') for (const w of ['hexagram', 'trigram', 'yin', 'yang', 'omen', 'misfortune']) if (low.includes(` ${w} `)) out.push(`banned word "${w}"`);
   if (fam === 'hex' && /\b(this|your|the (top|bottom|first|second|third|fourth|fifth|sixth)) line\b/i.test(text)) out.push('describes the figure');
   for (const w of BANNED) if (low.includes(` ${w} `)) out.push(`banned word "${w}"`);
