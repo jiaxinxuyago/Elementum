@@ -38,6 +38,10 @@ What this session takes from it (the owner has not yet confirmed these readings)
 
 Language research (one agent, web): The Pattern (second person, present tense, no astrology words, one tension per passage, ends on a permission. Sources: two Bustle articles only), CHANI and Co-Star (one-line vows and instructions), year-ahead writing for 2026, 2027 and Period 9 (speed, exposure, dissolving structures, gathering. The year asks, brings, reveals. No event is named). Not reached: any YouTube, TikTok or Instagram transcript.
 
+## 0c · The two sets of answers do not match (2026-12-02, 20:45 UTC)
+
+The owner answered YR1 to YR5 twice: to this session ("YR1 A · YR2 A · YR3 A · YR4 A · YR5 A") and in the design session (KICKOFF section 8: "YR1 C", and the years by tier). The order of the two is not known to this session. The owner's new direction (section 0b) came after this session's answers. Nothing is built on either reading of YR1 beyond the engine code, which serves both. The second sample page now asks: YT4 (the world's sign only, or both), YT5 (the table of years by tier) and YT6 ("after June": 1 July or the start of autumn). The year before is proposed in the past tense, in the Life Chapters "lived" register.
+
 ## 1 · State
 
 - **Part A (ENG1) is not this session's.** It was built and merged by session_01YXTNNRuachg55GGbDKQYeC (KICKOFF section 0). This session had built the same fix in parallel before the correction arrived, reached the same pillars (15 Jan 2027 丙午 辛丑, 3 Feb 丙午 辛丑, 5 Feb 丁未 壬寅, clock UTC) and did not merge it. Leftover: the remote branch `claude/year-reading-calendar-fix` (one commit, deploys nowhere). The session was not permitted to delete it. It is safe to delete.
