@@ -494,5 +494,5 @@ The owner's words: "DV0 A, and show me mockup/exemplar pages with all the measur
 
 ### Sent to the owner, 2026-12-02: the ink marks on real pages
 
-- **Page:** https://claude.ai/artifact/XgiQsfNiX8bRFMEYSMK1AU ("Elementum Measures Applied", Version 1). Real screens from the dev build at main 12166fb, each page whole with a close-up of its marks: an energy page, the revelation, the compatibility reveal, the Almanac day, the year and month, a domain page, the Blueprint's ties, the birth chart with no hour. Source: `build-applied.py` and the `dv` and `dvz` capture jobs in the session scratchpad.
+- **Page:** https://claude.ai/artifact/VXa5kbGRVag7PAEV3ECiKH ("Elementum Measures Applied", Version 1). Real screens from the dev build at main 12166fb, each page whole with a close-up of its marks: an energy page, the revelation, the compatibility reveal, the Almanac day, the year and month, a domain page, the Blueprint's ties, the birth chart with no hour. Source: `build-applied.py` and the `dv` and `dvz` capture jobs in the session scratchpad.
 - One small question left with the owner: the card counters at the top of each reading keep plain segments. Beads there too, or leave.
