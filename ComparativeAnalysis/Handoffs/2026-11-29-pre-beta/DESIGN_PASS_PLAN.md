@@ -439,3 +439,29 @@ The owner's words: "The keywords and bars should be shown immediately when click
 
 - Same link: https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS. 76 screens. A section added for the Year page by tier (Free, Seeker, Advisor, the year before, the year after). Build at main 74c5bd5.
 - Rulings open: GD11 to GD14, MET1 to MET7, RV4, YP1.
+
+### Owner's direction, 2026-12-02 (DV, the data visualizer iconography)
+
+The owner's words: "Dash line are widely used across the app and it does not look very neat and fit with our elegant ink wash Chinese traditional painting style. Can you do a full iconography check on the data visualizer elements and come up with variants of design components to better represent those? You can come up with a legend of data visualizer iconographies for us to pick from. The goal is to make sure the icon, especially metric visualizers such as charts and bars, have en elegant and coherent style fitting with our current asethetics".
+
+- Deliverable: an audit of every data visualizer in the app (bars, meters, dials, rings, ribbons, connector lines, progress marks, and every dashed line), then a legend page of variants for the owner to pick from, by code, recommended first.
+- Nothing is changed in the app until the owner picks. The five element signs, the stem signs, the dominance wheel and the paintings are not touched.
+
+### Sent to the owner, 2026-12-02: the visualizer legend (DV)
+
+- **Page:** https://claude.ai/artifact/3s874Nn5QCigNnkLNAka7k ("Elementum Visualizer Legend", Version 1). Drawings only. Nothing in the app changed. Source: `build-legend.py` in the session scratchpad (not in the repo).
+- **The audit.** About forty dashed lines in the app's code, doing four jobs a reader can see: a hard tie between two things (4: the Blueprint ties, Where it lands new and old, the wheel's Tames arrow), locked or for a higher tier (4), missing, unknown or still to come (12), a rule inside a card (5). About fifteen more are dev tags, painting placeholders and two line animations a reader never sees. The measures themselves are drawn in six block styles: `.el-metric-seg`, `.cb-mseg`, `.dp-mtrack`, `.al-btrack`, `.al-meter`, `.al-prog`, plus the signal bars `.al-loud`.
+- **The rule recommended:** one mark for each kind of number. How much: a brush stroke, longer is more. Where between two ends: a vermilion bead on a thread. How many of a set: beads on a thread. A tie: an unbroken line joins, a line broken once clashes. Locked or absent: a pale wash, never dashes. A share of the whole: the five ink dot signs, sized (unchanged).
+- **Rulings open (first option recommended):** DV0 A takes the whole recommended set. Otherwise by family:
+  - DV1 how much, five steps: A brush stroke · B ink beads · C bamboo.
+  - DV2 between two ends: A a bead on a thread · B a press of the brush · C five beads, one red.
+  - DV3 weight with a direction: A brush stroke in three lengths, washed by direction · B three beads.
+  - DV4 the lift: A a bead on a washed thread · B a press of the brush.
+  - DV5 loudness: A ripples · B growing beads.
+  - DV6 a tie: A one clean break · B light line, heavy line · C curve and angle.
+  - DV7 locked, missing, not known: A a pale wash · B a faint solid hairline.
+  - DV8 a rule inside a card: A a hairline that fades at both ends · B a plain hairline.
+  - DV9 a count of steps: A beads on a thread · B brush ticks.
+  - DV10 one headline number: A inside a brush ring · B no ring.
+  - DV11 the dashed Tames arrow inside the dominance wheel: A leave the wheel alone · B redraw that arrow with one clean break.
+- **Next, once picked:** one shared component file for the marks, then replace the six block styles and the dashes behind the dev switch, family by family, with screens at both heights.
