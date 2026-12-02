@@ -365,3 +365,17 @@ The owner's words: "Also while working on the guidance, compatibility and Almana
 
 - Scope: the compatibility reveal (metrics in place of the teaser paragraph), the Almanac day and year (and month), the Guidance readings, in the manner of the energy pages' bars.
 - A metric shown to a reader must come from a rule in the engine, with its rule written down. Research first, then rulings, then one test screen.
+
+### Owner's request, 2026-12-02 (MAP, the whole app on one page)
+
+The owner's words: "After addressing my feedback, give me an artifact of all the major pages in the app, including energy reading pages, almanac pages to year, month and day individually. Each hub reading pages, including domain, chapters and blueprints, plus consultant and codex. I want to see the mock up of each feature pages and their user journey sequence respectively to see a holistic picture of where our app is at currently. Then I can give individual feedbacks on each parts. This needs to be delivered after the metrics and consultant feedbacks are fully addressed."
+
+- One page, real screens from the dev build, grouped by feature, each feature in its journey order: onboarding and the reveal, Your reading and the energy pages, the Almanac (today, day, month, year), Guidance (hub, Domains, Life Chapters, Stars, Blueprint, the consultant, the Codex), compatibility, profile and the birth chart.
+- Order of work: the consultant (GD10, built), the metrics (MET), then this page.
+
+### Research note, 2026-12-02 (MET): what the engine measures today
+
+- **Energy pages:** three bars per energy, computed from the chart (REA_19, `engine/functionMetrics.js`). Body: Independence, Competitiveness. Mind: Intuition, Stability. Expression: Warmth, Creativity. Action: Ambition, Discipline. Order: Leadership, Responsibility. Each with one style bar.
+- **Almanac, any day, month or year:** eight life areas (Career, Wealth, Love, Family, Social, Health, Mind, Growth), each with a level 0 to 3 and a direction (open, tested, mixed, quiet), a lift (weighs on you to lifts you), a loudness 1 to 5, and what the period adds to each of the reader's five energies (`engine/almanac/index.js`). Shown today as rings and a meter.
+- **Year keywords:** the owner's example (a Fire year means leadership and motivation for a Geng Metal reader) is what the energy bars already say. Fire is that reader's Order, whose bars are Leadership (the year's stem, 丙) and Responsibility (the branch's main stem, 丁). Rule proposed: a period's keywords are the bar names of the two characters it brings, plus the function's name.
+- **Compatibility:** one table score per pair of elements (`engine/compatibility.js`, 15 numbers). The friend's whole chart is computed and then only its Day Master is used. Real measures need new rules that read both charts.

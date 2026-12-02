@@ -11,6 +11,7 @@
 export * from './calculator.js';       // chart calc, ten-gods, patterns, bands, constants
 export * from './buildEnergyChart.js';  // energy-chart assembly for the reading UI
 export * from './compatibility.js';     // pair compatibility scoring
+export * from './compatMetrics.js';     // the relationship measures (MET draft, dev build only)
 export * from './dominanceWheel.js';    // dominance-wheel geometry + rules
 export * from './energyRoles.js';       // energy-role classification
 export * from './temporal.js';          // day/month/year temporal projections

@@ -16,6 +16,7 @@
 // ===================================================================
 import { FUNCTION_METRICS, FUNCTION_METRIC_SCALE as SCALE } from '../content/metrics.js';
 import { GOD_FN, K2_FUNCTIONS } from '../content/k2.js';
+import { getTenGod, HIDDEN_STEMS } from './calculator.js';
 
 const FN_NAME = Object.fromEntries(K2_FUNCTIONS.map((f) => [f.key, f.label]));
 
@@ -68,4 +69,20 @@ export function functionMetrics(r, band) {
     return { key: b.key, label: b.label, kind: 'trait', god: b.god, persona: b.persona, share, level, band: key };
   });
   return { function: fnKey, functionLabel: fnName, pole, bars };
+}
+
+// the bar name each god carries on its energy page (Leadership for 七杀, Stability for 正印, and so on)
+const GOD_TRAIT = Object.fromEntries(Object.values(FUNCTION_METRICS).flatMap((f) => f.bars.filter((b) => b.god).map((b) => [b.god, b.label])));
+
+/**
+ * periodKeywords(dm, stem, branch): the words a day, month or year means to this reader (MET, owner 2026-12-02:
+ * the year "should also include 2-3 keywords that echos with what we have for each energy readings").
+ * Rule: the bar names of the two characters the period brings (its stem, and its branch's main stem), then the
+ * name of the function its stem belongs to. A Fire Horse year for a Geng Metal reader: Leadership, Responsibility, Order.
+ * Never authored: the same words the reader's energy pages already use.
+ */
+export function periodKeywords(dm, stem, branch) {
+  const g1 = getTenGod(dm, stem)?.zh; const main = HIDDEN_STEMS[branch]?.[0]?.s; const g2 = main ? getTenGod(dm, main)?.zh : null;
+  const words = [GOD_TRAIT[g1], GOD_TRAIT[g2], FN_NAME[GOD_FN[g1]]].filter(Boolean);
+  return [...new Set(words)].slice(0, 3);
 }

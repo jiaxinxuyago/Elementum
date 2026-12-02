@@ -17,7 +17,7 @@ import {
   resolveLongitudeForCalc,
   resolveLocationName,
 } from '../../store/chartContext.jsx';
-import { calculateBaziChart, computeCompatibility } from '../../engine/index.js';
+import { calculateBaziChart, computeCompatibility, compatMetrics } from '../../engine/index.js';
 import { STEM_CARD_DATA } from '../../content/index.js';
 import {
   FriendYear, FriendMonth, FriendDay, FriendHour, FriendHourWindow, FriendGender, FriendCurrent,
@@ -54,7 +54,9 @@ export default function CompatFriendFlow({ onExit, onDone }) {
         { stem: user.stem, element: user.element, polarity: user.polarity, archetype: archetypeOf(user.stem, user.element) },
         { stem: other.dayMaster.stem, element: other.dayMaster.element, polarity: other.dayMaster.polarity, archetype: archetypeOf(other.dayMaster.stem, other.dayMaster.element) },
       );
-      setCompatResult({ ...res, name: 'Them' });
+      // the relationship measures read both whole charts (MET draft, shown on the dev build only)
+      let metrics; try { metrics = compatMetrics(chart, other, { hourUnknownUser: !!chart?.meta?.hourUnknown, hourUnknownOther: resolveHourUnknownForCalc(f) }); } catch { metrics = null; }
+      setCompatResult({ ...res, metrics, name: 'Them' });
     }
     onDone();
   };

@@ -30,6 +30,25 @@ import {
 const FEEDS_B1 = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' };
 const CHECKS_B1 = { fire: 'metal', metal: 'wood', wood: 'earth', earth: 'water', water: 'fire' };
 const DOTB1 = (el) => `/concept-arts/dots/dotf-${String(el).toLowerCase()}.png`;
+// the relationship measures: the energy pages' bars (five steps), one plain fact under each, and one two-ended bar
+function CompatBars({ m }) {
+  return (
+    <div className="cb-metrics" role="list" aria-label="How the two of you measure">
+      {m.bars.map((b) => (
+        <div key={b.key} className={`cb-metric${b.kind === 'style' ? ' style' : ''}`} role="listitem">
+          <span className="cb-mrow">
+            <span className="cb-mlab">{b.label}</span>
+            <span className="cb-mtrack" aria-label={b.kind === 'style' ? `${b.label}: nearer ${b.level < 3 ? b.ends[0] : b.level > 3 ? b.ends[1] : 'neither'}` : `${b.label}: level ${b.level} of 5`}>
+              {[1, 2, 3, 4, 5].map((i) => <span key={i} className={`cb-mseg${b.kind === 'style' ? (i === b.level ? ' mark' : '') : (i <= b.level ? ' on' : '')}`} />)}
+            </span>
+          </span>
+          {b.kind === 'style' && b.ends ? <span className="cb-mends"><span>{b.ends[0]}</span><span>{b.ends[1]}</span></span> : null}
+          {b.facts?.[0] ? <span className="cb-mfact">{b.facts[0]}</span> : null}
+        </div>
+      ))}
+    </div>
+  );
+}
 function CompatResultB1({ r, isSeeker, onUnlock, onAgain }) {
   const [open, setOpen] = useState(false);
   const a = String(r.user.element).toLowerCase(); const b = String(r.other.element).toLowerCase();
@@ -46,7 +65,9 @@ function CompatResultB1({ r, isSeeker, onUnlock, onAgain }) {
       <div className="cb-rel" aria-label={rel.join(' ')}><span className="cb-dot" style={{ backgroundImage: `url('${DOTB1(rel[0])}')` }} /><b>{rel[0]}</b><em>{rel[1]}</em><b>{rel[2]}</b><span className="cb-dot" style={{ backgroundImage: `url('${DOTB1(rel[2])}')` }} /></div>
       <section className="cb-card">
         <div className="dp-open-art"><SectionArt src={compatArt(r.user.element, r.other.element)} shape="band" /></div>
-        {open && isSeeker ? <p className="cb-read">{r.reading}</p> : <p className="cb-tease">{short}</p>}
+        {/* MET (owner 2026-12-02): the reveal shows measures, "which reads better than a paragraph of teaser" */}
+        {r.metrics?.bars?.length ? <CompatBars m={r.metrics} /> : open && isSeeker ? null : <p className="cb-tease">{short}</p>}
+        {open && isSeeker ? <p className="cb-read">{r.reading}</p> : null}
         {open && isSeeker ? null : (
           <button type="button" className="cb-go" onClick={() => (isSeeker ? setOpen(true) : onUnlock())}>
             {isSeeker ? 'Read the bond' : <><Icon id="ico-lock" size={14} color="currentColor" /> Read the bond with Seeker</>}<span aria-hidden="true">→</span>

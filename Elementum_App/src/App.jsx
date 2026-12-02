@@ -8,7 +8,7 @@ import {
   resolveLocationName,
 } from './store/chartContext.jsx';
 import { AuthProvider, useAuth } from './store/authContext.jsx';
-import { calculateBaziChart, computeCompatibility } from './engine/index.js';
+import { calculateBaziChart, computeCompatibility, compatMetrics } from './engine/index.js';
 import { DP2, DRAW_ON } from './designPass.js';
 import { GUIDE } from './components/guidance/guideName.js';
 const GUIDE_SECTIONS = ['domains', 'chapters', 'stars', 'blueprint'];
@@ -779,9 +779,9 @@ function DevHelpers() {
     window.__seedCompat = async (b) => {
       const u = devChart?.dayMaster; if (!u) return;
       const { STEM_CARD_DATA } = await import('./content/index.js');
-      const o = calculateBaziChart({ year: b.year, month: b.month, day: b.day, hour: b.hour ?? 12, hourUnknown: false, gender: b.gender || 'female', longitude: 116.4074, location: 'Beijing' }).dayMaster;
+      const oc = calculateBaziChart({ year: b.year, month: b.month, day: b.day, hour: b.hour ?? 12, hourUnknown: false, gender: b.gender || 'female', longitude: 116.4074, location: 'Beijing' }); const o = oc.dayMaster;
       const nm = (d) => STEM_CARD_DATA[d.stem]?.identity?.archetypeName || `${d.element} Day Master`;
-      setCompatResult({ ...computeCompatibility({ stem: u.stem, element: u.element, polarity: u.polarity, archetype: nm(u) }, { stem: o.stem, element: o.element, polarity: o.polarity, archetype: nm(o) }), name: b.name || 'Them' });
+      setCompatResult({ ...computeCompatibility({ stem: u.stem, element: u.element, polarity: u.polarity, archetype: nm(u) }, { stem: o.stem, element: o.element, polarity: o.polarity, archetype: nm(o) }), metrics: compatMetrics(devChart, oc, { hourUnknownUser: !!devChart?.meta?.hourUnknown, hourUnknownOther: b.hour == null }), name: b.name || 'Them' });
     };
   }, [devChart, setCompatResult]);
   const { playWelcomeBack, openUpgrade } = useUpgrade();
