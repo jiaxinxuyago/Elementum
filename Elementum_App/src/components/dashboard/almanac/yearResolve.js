@@ -66,8 +66,15 @@ export function resolveYear(chart, opts = {}) {
     ? { zh: h.zh, number: h.number, lines: h.lines, line: h.line, title: u('title.hex'), name: u(`hexname.${h.number}`), text: u(`hex.${h.number}`), lineTitle: u('title.hexline'), lineText: u(`hex.${h.number}.${h.line}`) }
     : { none: true, title: u('title.hex'), text: u('hex.none') };
 
+  // the lunar year's line (owner YR3 A): the 立春 date the reading runs on, and the Lunar New Year beside it
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const longDate = (iso, withYear) => `${Number(iso.slice(8))} ${MONTHS[Number(iso.slice(5, 7)) - 1]}${withYear ? ` ${iso.slice(0, 4)}` : ''}`;
+  const yearName = `The ${sign.element} ${sign.animal} year`;
+  const lunarUnit = sign.lunarNewYear ? u(`lunar.${sign.lunarNewYear < sign.start ? 'before' : 'after'}`) : null;
+  const lunar = lunarUnit ? lunarUnit.replace('{name}', yearName).replace('{start}', longDate(sign.start, true)).replace('{lny}', longDate(sign.lunarNewYear, false)) : null;
+
   const out = {
-    sign, lived, name: `The ${sign.element} ${sign.animal} year`, mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
+    sign, lived, lunar, name: `The ${sign.element} ${sign.animal} year`, mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
     free: free.filter(Boolean), seeker: seeker.filter(Boolean), turns: turnTitle ? { title: turnTitle, items: turns } : null,
     world: world && world.name && world.parts.length ? world : null, own,
     teaseSeeker: lived ? null : u(`tease.seeker.${P}`), teaseAdvisor: lived ? null : u(`tease.advisor.${P}`), missing,

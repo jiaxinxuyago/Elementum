@@ -673,6 +673,8 @@
     "land.repeat.hour": "sealed writers, batch 2 (the Seeker tier, written once), brief batch/BRIEF_seeker.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A, YD1 A, YD2 A and the words \"Go ahead with the seeker tier\" (2026-12-02)",
     "land.repeat.month": "sealed writers, batch 2 (the Seeker tier, written once), brief batch/BRIEF_seeker.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A, YD1 A, YD2 A and the words \"Go ahead with the seeker tier\" (2026-12-02)",
     "land.repeat.year": "sealed writers, batch 2 (the Seeker tier, written once), brief batch/BRIEF_seeker.md, gated by tools/build-year-content.mjs, read by the session; on the owner's rulings YT1 A, YD1 A, YD2 A and the words \"Go ahead with the seeker tier\" (2026-12-02)",
+    "lived.lunar.after": "the lunar year line (owner YR3 A), written by the session; the engine fills the name and the two dates",
+    "lived.lunar.before": "the lunar year line (owner YR3 A), written by the session; the engine fills the name and the two dates",
     "lived.world.乙巳.asks": "the world reading of the Wood Snake year as a year already lived (past tense), written by the session from the text of 革 and the owner's own example (\"革卦 would represent reform and revolution\"); hexagram 49 renamed Revolution to match; on the owner's rulings YT5 A and the words \"Proceed with the Not Done items one by one\" (2026-12-02)",
     "lived.world.乙巳.body": "the world reading of the Wood Snake year as a year already lived (past tense), written by the session from the text of 革 and the owner's own example (\"革卦 would represent reform and revolution\"); hexagram 49 renamed Revolution to match; on the owner's rulings YT5 A and the words \"Proceed with the Not Done items one by one\" (2026-12-02)",
     "lived.world.乙巳.ends": "the world reading of the Wood Snake year as a year already lived (past tense), written by the session from the text of 革 and the owner's own example (\"革卦 would represent reform and revolution\"); hexagram 49 renamed Revolution to match; on the owner's rulings YT5 A and the words \"Proceed with the Not Done items one by one\" (2026-12-02)",
@@ -684,6 +686,8 @@
     "lived.world.乙巳.turns": "the world reading of the Wood Snake year as a year already lived (past tense), written by the session from the text of 革 and the owner's own example (\"革卦 would represent reform and revolution\"); hexagram 49 renamed Revolution to match; on the owner's rulings YT5 A and the words \"Proceed with the Not Done items one by one\" (2026-12-02)",
     "lived.world.乙巳.work": "the world reading of the Wood Snake year as a year already lived (past tense), written by the session from the text of 革 and the owner's own example (\"革卦 would represent reform and revolution\"); hexagram 49 renamed Revolution to match; on the owner's rulings YT5 A and the words \"Proceed with the Not Done items one by one\" (2026-12-02)",
     "lived.worldname.乙巳": "the world reading of the Wood Snake year as a year already lived (past tense), written by the session from the text of 革 and the owner's own example (\"革卦 would represent reform and revolution\"); hexagram 49 renamed Revolution to match; on the owner's rulings YT5 A and the words \"Proceed with the Not Done items one by one\" (2026-12-02)",
+    "lunar.after": "the lunar year line (owner YR3 A), written by the session; the engine fills the name and the two dates",
+    "lunar.before": "the lunar year line (owner YR3 A), written by the session; the engine fills the name and the two dates",
     "makeup.丁未.action.even": "sealed writers, batch 4 (the Fire Goat year, Free tier), brief batch/BRIEF_free_fire-goat.md, gated by tools/build-year-content.mjs, sampled by the session; on the owner's words \"Proceed with the Not Done items one by one\" (2026-12-02)",
     "makeup.丁未.action.grow": "sealed writers, batch 4 (the Fire Goat year, Free tier), brief batch/BRIEF_free_fire-goat.md, gated by tools/build-year-content.mjs, sampled by the session; on the owner's words \"Proceed with the Not Done items one by one\" (2026-12-02)",
     "makeup.丁未.action.heavy": "sealed writers, batch 4 (the Fire Goat year, Free tier), brief batch/BRIEF_free_fire-goat.md, gated by tools/build-year-content.mjs, sampled by the session; on the owner's words \"Proceed with the Not Done items one by one\" (2026-12-02)",
@@ -1632,6 +1636,8 @@
       "land.repeat.hour": "What you see in the ones who come after you this year is yourself. A child, a student or someone you are bringing along repeats your phrases, your gifts and your worst habit, and what you are leaving behind takes on your shape more plainly with each month. It is flattering and it is sobering. They copy what you do far more than what you say. Live the thing you most want them to keep.",
       "land.repeat.month": "Work gives you more of what it already gives you this year. If you are busy you get busier, if you are known for one thing you are asked for it again, and the months start to look alike until you wonder whether you have moved at all. Doing the same thing often makes you very good at it. It also makes you stale. Master the thing in front of you, and add one new task that nobody asked for.",
       "land.repeat.year": "The year strikes a note your family already knows. Whatever has always been true of the home you grew up in, its warmth, its worry or its stubborn pride, is turned up, and you see where you come from more clearly than you have in years. That is comforting on some days and heavy on others. Old roles slip back on like a coat. Take what still fits you, and leave the rest at the door when you go.",
+      "lived.lunar.after": "{name} began at the start of spring, {start}. Lunar New Year followed on {lny}.",
+      "lived.lunar.before": "{name} began at the start of spring, {start}. Lunar New Year came first, on {lny}.",
       "lived.world.乙巳.asks": "What that year asked of you, and of everyone, was to let the old skin go. Whatever you outgrew then is still behind you. Whatever you began quietly then is the thing you are living now.",
       "lived.world.乙巳.body": "The body of the world was shedding too. There was a tiredness that comes with growing, a soreness in the joints of things. Sleep was restless. What helped was patience with the awkward middle, when the old skin was off and the new one had not yet hardened.",
       "lived.world.乙巳.ends": "What ended was the belief that things would go back to how they were. Old agreements were dropped, old loyalties were renegotiated, and names that had stood for a generation lost their hold. Much of it was shed without a fight, the way a skin is left behind on a warm stone.",
@@ -1643,6 +1649,8 @@
       "lived.world.乙巳.turns": "The year began green and hopeful and reached its height in early summer, when the changes came fastest. Heat built quietly through the warm months. By early winter the pace broke, and the world went into the next year lighter, barer and ready for the fire.",
       "lived.world.乙巳.work": "Work changed its shape. New tools moved from curiosity to daily habit, and many people saw for the first time that their trade would have to be learned again. Money was wary and quick to move. Those who did well had started changing before they were forced to.",
       "lived.worldname.乙巳": "Revolution",
+      "lunar.after": "{name} begins at the start of spring, {start}. Lunar New Year follows on {lny}.",
+      "lunar.before": "{name} begins at the start of spring, {start}. Lunar New Year comes first, on {lny}.",
       "makeup.丁未.action.even": "Fire is neither short nor heavy in you, so your {dm} nature meets this year on level ground. The work is steady, the wanting is modest, and what you earn comes at the pace of a slow climb, one careful step and then the next, with a view that widens a little each season. Nothing rushes you. Some weeks feel flat and you grow bored. Mend one thing you own, and the interest returns.",
       "makeup.丁未.action.grow": "Your {dm} nature has a little fire to work with, and it wants more. This year hands it over in small steady amounts, so the effort you put in at the desk and the kitchen table comes back as something you hold, count and keep. The pace is slow and that frustrates you. Graze. Take what is in front of you each day, and the store fills before the cold comes.",
       "makeup.丁未.action.heavy": "You are {dm} with far too much fire already on your plate. There are more chances, more wants and more things to manage than two hands hold, and this year's low heat adds to the pile without any noise, so the list glows at you from the bedside late at night. It wears you thin. Choose two things to tend and let the others cool. What you finish feeds you better than what you chase.",
@@ -1932,6 +1940,9 @@
   "__ore": {
     "replaced_2026-12-02_2026-12-02_world_wood-snake_lived": {
       "hexname.49": "Shedding the Old"
+    },
+    "replaced_2026-12-02_2026-12-02_hexagrams": {
+      "hexname.49": "Revolution"
     }
   }
 }

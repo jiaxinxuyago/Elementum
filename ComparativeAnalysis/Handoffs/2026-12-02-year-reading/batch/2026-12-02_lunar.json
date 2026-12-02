@@ -1,0 +1,10 @@
+{
+ "date": "2026-12-02",
+ "provenance": "the lunar year line (owner YR3 A), written by the session; the engine fills the name and the two dates",
+ "units": {
+  "lunar.after": "{name} begins at the start of spring, {start}. Lunar New Year follows on {lny}.",
+  "lunar.before": "{name} begins at the start of spring, {start}. Lunar New Year comes first, on {lny}.",
+  "lived.lunar.after": "{name} began at the start of spring, {start}. Lunar New Year followed on {lny}.",
+  "lived.lunar.before": "{name} began at the start of spring, {start}. Lunar New Year came first, on {lny}."
+ }
+}
