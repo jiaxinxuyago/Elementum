@@ -755,3 +755,17 @@ The owner's words, sent with the Seeker year's measures page read as one long sc
 
 - **LS1.** No reading page scrolls down into a new section. Find every such page in the app.
 - **LS2.** Each section of a reading gets the same weight: its own page in a page by page run, or its own tile or bubble to tap into. A reader should not be able to skip one by not scrolling.
+
+### Owner's rulings, 2026-12-03 (eight at once)
+
+The owner's words: "Plus, apply the 8 rulings: WM1 A. EP5E A. UX-R1B A. AD4 Drive Mood Stamina Intimacy Instinct vs Intellect. AD5 A. YC4 A. DMR5 A. GD 15 A".
+
+- **WM1, ruled A.** The tie plays on the wheel while an energy is lit, as built.
+- **EP5e, ruled A.** The remedy words stay as written.
+- **UX-R1b, ruled A.** The three intro lines that explain the system (Life Chapters, Stars, Blueprint) leave the reading and sit behind a Codex door.
+- **AD4, ruled in the owner's words.** A day is measured by Drive, Mood, Stamina, Intimacy, and Instinct vs Intellect. "Closeness" becomes "Intimacy" for a day. The thread reads "Instinct vs Intellect".
+- **AD5, ruled A.** The month keeps the parts of life.
+- **YC4, ruled A.** The measure is named Wealth.
+- **DMR5, ruled A.** The Day Master reading is six pages as built (LS may split a page that runs past the screen).
+- **GD15, ruled A.** The consultant is "your Mentor".
+- Still open: FP1 (the function's page as guided pages or pills). The build stays on the guided pages.
