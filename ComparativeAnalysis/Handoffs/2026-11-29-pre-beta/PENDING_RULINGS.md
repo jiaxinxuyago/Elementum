@@ -1,5 +1,15 @@
 # Rulings waiting on the owner
 
+**As of 2026-12-03, evening: none.** The owner ruled all thirty-four on 2026-12-03. The ten of section 1 are A ("All As for Pages and Design rulings"). The rest are A, and UXC-1 and SEQ-1 are dropped ("Rulings are all As besides UXC-1 and SEQ-1, I don't think these are important since the audit is done"). The tables below are kept as the record of what A meant in each. What each ruling sets in motion is in `DESIGN_PASS_PLAN.md`, under the same date.
+
+Still needed from the owner: the name of the BaZi reader (MMR-2), and the word on release to elementum.life (REL2).
+
+New since the rulings, not yet a ruling: the icon redesign (ICR), which starts from a page of every icon in the app.
+
+---
+
+The list as it was shown to the owner:
+
 As of 2026-12-03. Thirty-four items. Option A is the recommended one in each, and it is what the dev build does today unless the row says otherwise. Answer by code, for example "FP1 A, CBR-2 B".
 
 Sources: `DESIGN_PASS_PLAN.md` (this folder), `Design/Documents/DES_13_Design_Audit_Backlog.md` section 5b, `ComparativeAnalysis/Handoffs/2026-12-03-content-coverage/` (the audit), `Operations` PM_04 section 3 (engine), `ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/RULINGS.md` (the content audit session).

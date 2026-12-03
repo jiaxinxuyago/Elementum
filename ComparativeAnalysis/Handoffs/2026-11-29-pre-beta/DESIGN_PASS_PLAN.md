@@ -1022,3 +1022,40 @@ Ruled, each A:
 Work that follows: IC4 is drawn now. The two deletions (FP1, LCV3) wait until the motion builder has finished with the shared files, then go in one gated commit. Twenty-four rulings remain open.
 
 IC4 built and gated (eslint 0 errors, regression, build, check exit 0, journey sweep 17 of 17, route sweep clean), dev only. Drive: a sail over its hull (was a boat with two sails and a drawn hull). Mood: the sun behind a cloud with no rays. Stamina: a candle, flame and body only. Intimacy: unchanged, it was already three strokes. Instinct vs Intellect: the signpost without its foot. In `dayMeasureIcons.js`, the sprite and the library page. The first pass is in the history at `4ac2cfb`.
+
+### Owner ruling, 2026-12-03: every remaining ruling is A, and two are dropped
+
+Owner, verbatim: "Rulings are all As besides UXC-1 and SEQ-1, I don't think these are important since the audit is done"
+
+The A options are the ones in `PENDING_RULINGS.md` as shown to the owner that day. Ruled A, twenty-two:
+- **Reading content.** CBR-1 A (a written line for each level of a measure: revive 75, write 75). CBR-2 A (the month's fuller line, 60 units). CBR-3 A (the 50 latent edge leads). CBR-4 A (the pair reading keeps its 15 element pairs). UX7 A (a Free portrait for a day and a month is written).
+- **Measures and methods.** MMR-1 A as worded in that list: the rules stay in code, each with a test that fixes its levels, and the database holds only the line for each outcome. This is the reverse of option A in the audit's own METHODS.md, and it is the wording the owner ruled on. MMR-2 A (a BaZi reader checks the day and pair rules, and those measures stay behind the switch until then). MMR-3 A (the ring number is computed from the five measures). D1 A (the Solo or Team bar and its test are fixed). MET4 A. MET5 A.
+- **Pictures.** ASR-1 A (the scroll strip stands for all fifty, the pair painting slot retires). ASR-2 A (the persona seal slot is hidden). ASR-3 A (one painting a year sign, three to paint). ASR-4 A (no icons for function and domain measures).
+- **Product words.** GD12 A, GD13 A, GD14 A. All as built.
+- **Engine.** ENG1-LIVE A (the new reckoning is turned on for elementum.life before 1 January, the one ruling that touches the live site). ENG3 A (the birth day is counted in calendar days). ENG4 A (the birth clock is read in the birthplace's own time zone, and the charts that change are listed first). ENG5 A (the current chapter turns at the birthday).
+
+Dropped by the owner, not to be raised again: UXC-1 and SEQ-1.
+
+Nothing is left open in the list of thirty-four. One thing only the owner can supply: MMR-2 needs the name of the BaZi reader.
+
+### Owner instruction, 2026-12-03: every icon in the app, on one page, then a redesign (ICR)
+
+Owner, verbatim: "show me an artifact of all iconographies from the app and let's redesign"
+
+Read as two steps.
+1. One page that shows every icon the app draws, grouped by family, each at size and at 16 px, with where it is used and where it is defined, and with the doubles and the mismatches marked.
+2. A redesign, worked out with the owner from that page. This lifts the earlier rule "do not change current iconographies" for the icons the owner then names. The painted signs (the five element signs, the stem signs, the seals) and the dominance wheel stay under the earlier rule unless the owner says otherwise. Nothing is redrawn in the build until the owner has seen the page and ruled.
+
+### What each ruling of today sets in motion, and who carries it
+
+- **In this pass, dev only.** FP1 and LCV3 deletions (after the motion builder is done with the shared files). ASR-1: every Day Master's energy page shows the scroll strip, and the pair painting slot is not read under the switch. The five 庚 paintings stay on disk until release, since the live site still reads them. ASR-2: the persona seal slot is hidden under the switch. ASR-3: three year sign paintings in the Fire Horse's manner (Wood Snake, Fire Goat, Earth Monkey), the Fire Goat first.
+- **Engine and methods, one builder, dev only.** D1 and its test. A test that fixes the levels of the function, day, pair and domain measures (MMR-1 A). The ring number from the five measures (MMR-3 A), under the switch. ENG5. A report of what ENG1-LIVE changes on the live site today, so the one-line flip can be reviewed before it is pushed as its own commit.
+- **Engine, second builder, after the first.** ENG3 and ENG4, each behind a dev flag, with the list of charts that change shown to the owner before either is released.
+- **Content, by note to the sessions that own the station files.** CBR-1 (revive the 75 function lines now. The day, pair and domain lines wait for the methods tests and the reader's check). CBR-2 (60 month lines). CBR-3 (50 latent edge leads). UX7 (Free portraits for a day and a month). The lived Fire Horse year before 2027-02-04 and the next year before 2027-07-01 go to the year session.
+- **Waits on the owner.** The name of the BaZi reader (MMR-2).
+
+### Owner approval, 2026-12-03: everything on the App Map (version 3)
+
+Owner, verbatim: "All the new changes from App Map Journey are approaved and I expect them to be implemented already"
+
+Recorded as: every page and change shown on App Map version 3 is approved as designed. They are implemented: the map was captured from the build, and all of it is on the dev link behind the design switch (commits through `12068e3`, the simpler day icons at `6f5fd28`). None of it is on elementum.life, under the owner's standing rule that nothing reaches the live site without the owner's word. This approval is taken as approval of the design, not as that word. The release is put to the owner as its own question (REL2).
