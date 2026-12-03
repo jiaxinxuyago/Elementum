@@ -813,3 +813,11 @@ The owner's words: "Let's do an important estimate and budgeting. For the newly 
 - **CB3.** The evaluation is a decision document. Every number is marked measured or assumed. The recommendation follows from stated rules that cite the owner's rulings. Each alternative carries the same four facts: units, cost in tokens and money, calendar time, the main risk. It ends on a next step someone can start without asking a question.
 - The owner added: "Make sure you are going through all the generated database files we have from the reading folder in our repo".
 - **CB4.** The audit inventories every generated file under `Reading/`, not only the axes the app reads today, and says for each what it holds, how many units, whether the app uses it, and whether it can fill a new field.
+
+### Owner's direction, 2026-12-03 (MM, the methods behind the measures)
+
+The owner's words: "Besides written reading content, we also have to include metric measurement methods ... These metric calculations need to be sorted out and documented as well. We need reading database for all the varying data calculation methods so we can calculate in real-time running by code but not LLMs".
+
+- **MM1.** Every measure the app shows has its calculation sorted out and written down: what it reads from the chart, the rule, the steps to a level.
+- **MM2.** The methods and the line for each level live in the reading database, so the app computes a measure in code and looks its words up. No model is called to read a measure.
+- The owner added: "Include this in the audit as well, go through code and documentation for this". The methods are part of the running audit, read from the code and the documents.
