@@ -6,6 +6,17 @@
 // D13 surface; components reference them with <use href="#el-metal"> etc.
 // ===================================================================
 
+import { DP2 } from '../../designPass.js';
+import { READING_ICONS } from '../../icons/readingIcons.js';
+import { ReadingSpriteV1 } from '../../icons/obsolete/readingIconsV1.jsx';
+
+// ICR-5 B, ICR-2 A (owner 2026-12-03): with the design switch on, the reading icons come from the one home,
+// icons/readingIcons.js. Their first drawings are in icons/obsolete/readingIconsV1.jsx for the older screens.
+const READING_IN_SPRITE = ["ar-up", "ar-down", "dom-wealth", "dom-career", "dom-health", "dm-drive", "dm-mood", "dm-stamina", "dm-closeness", "dm-mind", "cm-chemistry", "cm-comfort", "cm-trust", "cm-growth", "cm-lasting", "cm-gives", "cm-leads"];
+// The lock had drifted: the journey drew one lock, this sprite and /icons.svg another. With the switch on, every
+// copy draws the journey's lock, the one most screens of the new design show (collection two, kept as it is).
+const LOCK_DP2 = "<g stroke=\"currentColor\" stroke-width=\"1.7\" fill=\"none\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"5.5\" y=\"10.5\" width=\"13\" height=\"9.5\" rx=\"2\"></rect><path d=\"M8.5 10.5V7.8a3.5 3.5 0 0 1 7 0v2.7\"></path></g>";
+
 export default function ReadingSprite() {
   return (
     <svg width="0" height="0" style={{ position: 'absolute' }} aria-hidden="true"><defs>
@@ -22,34 +33,18 @@ export default function ReadingSprite() {
       <symbol id="ico-chev-l" viewBox="0 0 24 24"><path d="M15 6 L9 12 L15 18" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"></path></symbol>
       <symbol id="ico-chev-r" viewBox="0 0 24 24"><path d="M9 6 L15 12 L9 18" stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"></path></symbol>
       <symbol id="ico-arrow-r" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M5 12 H19"></path><path d="M14 7 L19 12 L14 17"></path></g></symbol>
-      <symbol id="ico-lock" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.5"></rect><path d="M8 11 V 8 a4 4 0 0 1 8 0 V 11"></path></g></symbol>
-      <symbol id="ar-up" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M12 19V6"></path><path d="M6 11l6-6 6 6"></path></g></symbol>
-      <symbol id="ar-down" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="2.4" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M12 5v13"></path><path d="M6 13l6 6 6-6"></path></g></symbol>
+      {DP2 ? <symbol id="ico-lock" viewBox="0 0 24 24" dangerouslySetInnerHTML={{ __html: LOCK_DP2 }} /> : <symbol id="ico-lock" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinejoin="round"><rect x="5" y="11" width="14" height="9" rx="1.5"></rect><path d="M8 11 V 8 a4 4 0 0 1 8 0 V 11"></path></g></symbol>}
       <symbol id="yy-yang" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10.4" fill="#f4eedf" stroke="#2B2722" strokeWidth="1.5"></circle><circle cx="12" cy="7.4" r="2.2" fill="#2B2722"></circle></symbol>
       <symbol id="yy-yin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#2B2722"></circle><circle cx="12" cy="16.6" r="2.2" fill="#f4eedf"></circle></symbol>
-      <symbol id="dom-wealth" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><ellipse cx="12" cy="6.5" rx="7" ry="2.6"></ellipse><path d="M5 6.5v5c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-5"></path><path d="M5 11.5v5c0 1.4 3.1 2.6 7 2.6s7-1.2 7-2.6v-5"></path></g></symbol>
       <symbol id="dom-rel" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M8.5 5.2c1.4 0 2.5 1.1 2.5 2.6 0 2.4-2.5 4-4.5 5.4C4.5 11.8 2 10.2 2 7.8c0-1.5 1.1-2.6 2.5-2.6 1 0 1.7.5 2 1.1.3-.6 1-1.1 2-1.1z" transform="translate(2 2)"></path><path d="M15.5 9.2c1.4 0 2.5 1.1 2.5 2.6 0 2.4-2.5 4-4.5 5.4-2-1.4-4.5-3-4.5-5.4 0-1.5 1.1-2.6 2.5-2.6 1 0 1.7.5 2 1.1.3-.6 1-1.1 2-1.1z"></path></g></symbol>
-      <symbol id="dom-career" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><rect x="3.5" y="7.5" width="17" height="12" rx="2"></rect><path d="M8.5 7.5V6a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v1.5"></path><path d="M3.5 12.5h17"></path></g></symbol>
-      <symbol id="dom-health" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M3.5 12.5h3l1.6-4 2.8 8 2.4-6 1.4 2h5.3"></path></g></symbol>
       {/* the day measures (IC1, owner 2026-12-03): Drive a sail, Mood the sun behind a cloud, Stamina a candle,
           Closeness two heads over one pair of shoulders, the Instinct to Intellect thread a two-way signpost.
           The Almanac mounts its own copies under jny- (dashboard/almanac/dayMeasureIcons.js). */}
-      <symbol id="dm-drive" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M11 3.5c5 2.5 7.8 6.6 8.3 12.5H11z"></path><path d="M3.5 19.5c2.5 1.3 5.3 2 8.5 2s6-.7 8.5-2"></path></g></symbol>
-      <symbol id="dm-mood" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M5.3 10.6a3.6 3.6 0 1 1 6.6-2.7"></path><path d="M8.3 20.5h9.1a3.4 3.4 0 0 0 .5-6.8 4.7 4.7 0 0 0-9-.6 3.8 3.8 0 0 0-.6 7.4z"></path></g></symbol>
-      <symbol id="dm-stamina" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2.8c1.6 1.7 2.4 3 2.4 4.2a2.4 2.4 0 0 1-4.8 0c0-1.2.8-2.5 2.4-4.2z"></path><path d="M10 11.5h4a1 1 0 0 1 1 1v8.5H9v-8.5a1 1 0 0 1 1-1z"></path></g></symbol>
-      <symbol id="dm-closeness" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><circle cx="9.1" cy="8" r="2.9"></circle><circle cx="14.9" cy="8" r="2.9"></circle><path d="M4 20c0-3.7 3.3-6.2 8-6.2s8 2.5 8 6.2"></path></g></symbol>
-      <symbol id="dm-mind" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M12 21V3.5"></path><path d="M12 5.5H6.6L4.4 7.7l2.2 2.2H12"></path><path d="M12 11.5h5.4l2.2 2.2-2.2 2.2H12"></path></g></symbol>
       {/* the compatibility measures (IC2, owner 2026-12-03): Chemistry a spark struck where two flints meet, Comfort a
           cup of tea, Trust two cords tied into one knot, Growth steps rising, Lasting an arched bridge, Who gives an
           open hand with one bead over it, Who leads a pennant on its pole. The compatibility screen draws its own
           copies inline (dashboard/tabs/compatMeasureIcons.jsx). */}
-      <symbol id="cm-chemistry" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M12 3C12.7 8.4 15.6 11.3 21 12C15.6 12.7 12.7 15.6 12 21C11.3 15.6 8.4 12.7 3 12C8.4 11.3 11.3 8.4 12 3Z"></path></g></symbol>
-      <symbol id="cm-comfort" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M4 7.5h12.5v4a6.25 6.25 0 0 1-12.5 0z"></path><path d="M16.5 9.2h1.3a2.7 2.7 0 0 1 0 5.4h-1.8"></path></g></symbol>
-      <symbol id="cm-trust" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M13.5 3.5c-.6 7.5-3.8 13-10 17"></path><path d="M10.6 11.2c2 4.4 5.2 7.4 9.9 9.3"></path></g></symbol>
-      <symbol id="cm-growth" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M12 21v-9.5"></path><path d="M12 14.5C7.6 14.5 5 12.2 5 8C9.4 8 12 10.3 12 14.5Z"></path><path d="M12 11.5C12 7.3 14.6 5 19 5C19 9.2 16.4 11.5 12 11.5Z"></path></g></symbol>
-      <symbol id="cm-lasting" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M12 12C10 9 8.5 7.5 6.5 7.5a4.5 4.5 0 0 0 0 9C8.5 16.5 10 15 12 12C14 9 15.5 7.5 17.5 7.5a4.5 4.5 0 0 1 0 9C15.5 16.5 14 15 12 12Z"></path></g></symbol>
-      <symbol id="cm-gives" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M3.5 12a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0"></path><path d="M12.5 12h8"></path><path d="M17 8.5l3.5 3.5-3.5 3.5"></path></g></symbol>
-      <symbol id="cm-leads" viewBox="0 0 24 24"><g stroke="currentColor" strokeWidth="1.6" fill="none" strokeLinecap="round" strokeLinejoin="round"><path d="M7.5 21V3.5"></path><path d="M7.5 4.5l11 3.6-11 3.6"></path></g></symbol>
+      {DP2 ? READING_IN_SPRITE.map((id) => <symbol key={id} id={id} viewBox="0 0 24 24" dangerouslySetInnerHTML={{ __html: READING_ICONS[id] }} />) : <ReadingSpriteV1 />}
     </defs></svg>
   );
 }

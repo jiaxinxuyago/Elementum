@@ -13,6 +13,8 @@ import React from 'react';
 import { useChart } from '../../../store/chartContext.jsx';
 import { useUpgrade } from '../UpgradeModal.jsx';
 import { JOURNEY_DEFS } from '../../journey/journeyDefs.js';
+import { READING_ICONS } from '../../../icons/readingIcons.js';
+import { SIGN_V1 } from '../../../icons/obsolete/readingIconsV1.jsx';
 import { GATES } from '../../../content/positions.js';
 import { resolveAlmanac, almanacPushCodes } from './almanacResolve.js';
 import { syncPushSchedule } from '../../../infra/push.js';
@@ -42,20 +44,15 @@ const WDL = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', '
 const atNoon = (iso) => { const [y, m, d] = iso.split('-').map(Number); return new Date(y, m - 1, d, 12); };
 const fmt = (iso) => { const t = atNoon(iso); return `${t.getDate()} ${MON[t.getMonth()]}`; };
 
-// the eight signs (G8 A), in the sprite's line weight
-const SIGN = {
-  clash: <path d="M13 3 6.5 13H12l-1 8 6.5-10H12l1-8Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />,
-  bind: <g fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><path d="M9.6 14.4l4.8-4.8" /><path d="M8.2 11.1l-1.9 1.9a3 3 0 0 0 4.24 4.24l1.9-1.9" /><path d="M15.8 12.9l1.9-1.9a3 3 0 0 0-4.24-4.24l-1.9 1.9" /></g>,
-  punish: <g fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><rect x="4.5" y="4.5" width="15" height="15" rx="2" /><path d="M9 9l6 6M15 9l-6 6" /></g>,
-  harm: <g fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round"><path d="M3.5 12h6M14.5 12h6" /><path d="M10.5 8.5l3 7" /></g>,
-  frame: <path d="M12 4.5 20 19H4L12 4.5Z" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />,
-  repeat: <g fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round"><path d="M19 12a7 7 0 1 1-2.1-5" /><path d="M17.5 3.5v3.8h-3.8" /></g>,
-  star: <path d="M12 3.5 13.9 10.1 20.5 12 13.9 13.9 12 20.5 10.1 13.9 3.5 12 10.1 10.1Z" fill="currentColor" />,
-  void: DP2 ? <path d="M17.6 6.8A7.5 7.5 0 1 0 19.4 11" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" /> : <circle cx="12" cy="12" r="7.5" fill="none" stroke="currentColor" strokeWidth="1.7" strokeDasharray="2.6 2.6" />,
-};
+// the eight signs (G8 A). With the design switch on they are the reading icons' relation signs (ICR-5 B, owner
+// 2026-12-03), from the one home. Their first drawings are in icons/obsolete/readingIconsV1.jsx for the older screens.
 const signOf = (kind) => (kind in KIND ? kind : kind === 'star' ? 'star' : kind === 'void' ? 'void' : kind === 'return' || kind === 'turned' || kind === 'mark' ? 'repeat' : null);
 const signColor = (k) => (k === 'star' ? '#b8962e' : k === 'void' ? 'var(--inkl)' : k in KIND ? (KIND[k][2] > 0 ? 'var(--grow)' : 'var(--rel)') : 'var(--inkl)');
-function Sign({ kind, size = 14 }) { const k = signOf(kind); if (!k) return null; return <svg viewBox="0 0 24 24" width={size} height={size} style={{ color: signColor(k) }} aria-hidden="true">{SIGN[k]}</svg>; }
+function Sign({ kind, size = 14 }) {
+  const k = signOf(kind); if (!k) return null; const style = { color: signColor(k) };
+  if (DP2) return <svg viewBox="0 0 24 24" width={size} height={size} style={style} aria-hidden="true" dangerouslySetInnerHTML={{ __html: READING_ICONS[`sign-${k}`] || '' }} />;
+  return <svg viewBox="0 0 24 24" width={size} height={size} style={style} aria-hidden="true">{SIGN_V1[k]}</svg>;
+}
 
 const Use = ({ id, style }) => <svg viewBox="0 0 24 24" style={style} aria-hidden="true"><use href={`#jny-${id}`} /></svg>;
 const Sprite = () => <span style={{ display: 'none' }} dangerouslySetInnerHTML={{ __html: `<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>${JOURNEY_DEFS}</defs></svg>` }} />;
@@ -149,7 +146,7 @@ function GateMap({ gel, bonds, gates, live, age, who }) {
         <g key={i}>
           <line x1="160" y1={ty + 16} x2={gx[b.gate]} y2={gy - 18} stroke={c} strokeWidth={k === 'clash' || k === 'punish' ? 2.4 : 1.6} strokeDasharray={k === 'harm' ? '4 4' : k === 'frame' || k === 'repeat' ? '1 4' : undefined} strokeLinecap="round" />
           <circle cx={mx} cy={my} r="10" fill="#fbf6ea" stroke={c} strokeWidth="1" />
-          <g transform={`translate(${mx - 7} ${my - 7}) scale(.583)`} style={{ color: c }}>{SIGN[k]}</g>
+          {DP2 ? <g transform={`translate(${mx - 7} ${my - 7}) scale(.583)`} style={{ color: c }} dangerouslySetInnerHTML={{ __html: READING_ICONS[`sign-${k}`] || '' }} /> : <g transform={`translate(${mx - 7} ${my - 7}) scale(.583)`} style={{ color: c }}>{SIGN_V1[k]}</g>}
         </g>); })}
       <circle cx="160" cy={ty} r="17" fill={`var(--w${gel})`} stroke={`var(--${gel})`} strokeWidth="1.6" />
       <g transform={`translate(151 ${ty - 9}) scale(.75)`} style={{ color: `var(--${gel})` }}><use href={`#jny-el-${gel.toLowerCase()}`} width="24" height="24" /></g>

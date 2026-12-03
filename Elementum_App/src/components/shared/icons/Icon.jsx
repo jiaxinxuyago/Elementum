@@ -32,6 +32,12 @@
 // Both honour the host `color` prop transparently.
 // ===================================================================
 
+// ICR-2 A (owner 2026-12-03): with the design switch on, an icon that had drifted between /icons.svg and the app
+// sprite is read from the app sprite (ReadingSprite, mounted once in App), so every copy on screen agrees.
+import { DP2 } from '../../../designPass.js';
+
+const LOCAL_UNDER_DP2 = new Set(['ico-lock']);
+
 export default function Icon({
   id,
   size = 24,
@@ -59,7 +65,7 @@ export default function Icon({
       focusable="false"
       {...rest}
     >
-      <use href={`/icons.svg#${id}`} />
+      <use href={DP2 && LOCAL_UNDER_DP2.has(id) ? `#${id}` : `/icons.svg#${id}`} />
     </svg>
   );
 }
