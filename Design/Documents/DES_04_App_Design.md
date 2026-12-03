@@ -403,6 +403,30 @@ type: spring, bounce: 0.5
 
 ---
 
+### Page kinds: tiles and paper (UI-A, owner ruling A, 2026-12-03)
+
+Every screen is one of two kinds, and each kind has one look. Built behind the dev-only design switch until the owner releases the pass. The live library page is `Elementum_App/public/Library/Library_Components.html` §11.
+
+| Kind | The rule, in the owner's words | On a screen |
+|---|---|---|
+| **A hub or catalogue** | "we use tiles and thumbnails to section out each reading or function taps, so that the user know when to tap in. Reading content should not be stacked together box by box with elongated content. We want to minimize scroll here." | Each tile is one thing to tap: cardstock, an eyebrow, a serif headline, its thumbnail or its marks, the dark round arrow. No reading text in boxes. The whole catalogue above the tab bar at 390 by 844 where it can be. |
+| **A reading page** | "we don't want to introduce tiles and boxes here, we should try let the text lay on the background and the illustrations blend into the background like texts writing on paper. We only introduce boxes for a group of visual information of data when necessary." | No card, no border, no shadow. Words on the ground. A painting opens the page or runs down one side and fades at straight edges, never cut round. One box only, around a group of data marks. |
+
+The paper vocabulary lives in `Elementum_App/src/components/shared/paperPage.css`: `.paper` (the page), `.paper-ey`, `.paper-h`, `.paper-h2`, `.paper-lead`, `.paper-p`, `.paper-rule`, `.paper-art` (a band that opens the page), `.paper-strip` (a painting down one side), `.paper-data` (the only box). A lock or a teaser is a line and one button. A door to another reading is a plain row with a hairline and a chevron. In a card reader every unit is a paper page, not a card.
+
+### The relation mark and its loops (EP3 A, MO1, owner 2026-12-03)
+
+The tie between an energy and the reader is drawn as a mark, not an equation: **the bleed and the cut**. What feeds (生) runs its colour into the one it feeds. What shapes (克) takes a clean crescent out of the one it shapes. It is built only from the five element signs and the reader's stem sign (`RelationMark` in `journey/EnergyJourney.jsx`, styles and motion in `journey/relationMark.css`).
+
+The mark moves in a small loop that never ends. Only transform, opacity and filter move, and a reader who asks for reduced motion sees the still mark. Each loop is told in the way of the element that acts:
+
+| | Wood | Fire | Earth | Metal | Water |
+|---|---|---|---|---|---|
+| **生 growing** | kindles: the fed sign catches in two flickers | settles: the colour sinks as it spreads | bears: the slowest, with a glint | beads: a drop crosses and the fed sign rings | soaks: two waves, the fed sign grows upward |
+| **克 the clash** | roots: two short thrusts | forges: no blow, a flare and a glow | dams: slides in and holds | cuts: the fastest, one stroke of ink across | quenches: washes over, the shaped sign dims |
+
+The reader's own energy breathes once, slowly. Loop lengths run from 3.2 to 6.2 seconds.
+
 ## §5 — Screen Flow Architecture
 
 ### Route map

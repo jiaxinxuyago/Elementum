@@ -672,3 +672,16 @@ The owner's words: "UI-A A, EP3 A, apply the paper rule to all remaining pages. 
 - **PR1.** The Almanac hub and month, the domains, the Life Chapters, the Stars, the Blueprint and compatibility move from cards and boxes to tiles and paper.
 - **MAP2.** Then a new App Map of journeys for every page.
 - The other rulings of this morning (DMR5, AD4, AD5, YC4, YC5, GD15) were not answered. They stay open and the builds stay on my pick.
+
+### Owner's question, 2026-12-03 (the parent session)
+
+The owner's words: "Can you notify the parent session: Elementum Design Director: app design pass to implement the approved pages from the new page and tile directions into the dev link or it is already implemented?"
+
+- Answer given: it is already implemented by this session. The first round is on the dev link (commit ecc3159, both deploys succeeded). The second round is being built here and is pushed from here. The parent session (session_01KJDZ1kMntpuhi1pR192vYL) has nothing to implement.
+- A note telling the parent so, with the ruled rule and where it is recorded, is scheduled for 06:30 UTC on 2026-12-03, after this round's push, so that what it says about the documents is true when it is read.
+
+### Built so far in the second round (not yet pushed)
+
+- **EP3 A.** The seal, the stroke and the stack are deleted. `RelationMark` draws the bleed and the cut only. Its styles moved out of `sectionArt.css` into `journey/relationMark.css`, unscoped, so the mark can stand outside the journey stage.
+- **MO1.** Eleven loops in `relationMark.css`: five for 生 (Wood kindles, Fire settles, Earth bears, Metal beads, Water soaks), five for 克 (Wood roots, Fire forges, Earth dams, Metal cuts, Water quenches), and one slow breath for the reader's own energy. 3.2 to 6.2 seconds each, transform, opacity and filter only, still under reduced motion.
+- **UI-A in the documents.** DES_04 §4 ("Page kinds: tiles and paper", "The relation mark and its loops"), DES_15 (the last follow-up), and the design library `Elementum_App/public/Library/Library_Components.html` §11 with live specimens of all ten ties.

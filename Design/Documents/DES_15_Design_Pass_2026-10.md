@@ -316,3 +316,14 @@ The planned path is the Capacitor wrap (PM_02 STORE-3), under which the React co
 - **The Capacitor scaffold** on branch `capacitor-shell` (not on main): config, the native adapter (status bar, Android back, the share sheet through the native plugins when running native, the web paths otherwise), npm scripts and the Mac steps in `ComparativeAnalysis/Handoffs/2026-10-22-capacitor-shell/STEPS.md`.
 
 Owner 2026-10-22: the store build is backlogged behind the design polish (PM_02 STORE-3 carries the done-condition and the reminder). Not possible from this container: a WebKit render pass (no WebKit build here; the owner's iPhone on dev.elementum.life is the check), the push transport move (APNs/FCM) and Sign in with Apple (STORE-3, owner accounts).
+
+## Follow-up · tiles and paper (UI-A, owner 2026-12-03, RULED A, BUILT ON DEV)
+
+The owner's rule of thumb, ruled A the same day: a hub is tiles and thumbnails with as little scroll as it can manage and no reading text stacked in boxes. A reading page is paper: the words lie on the ground, the painting melts into it at straight edges, and one box is kept only for a group of data marks. The owner's words and every ruling of the day are in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (sections dated 2026-12-03). The normative text is DES_04 §4 ("Page kinds: tiles and paper"). The live library page is `Elementum_App/public/Library/Library_Components.html` §11.
+
+- **Vocabulary:** `Elementum_App/src/components/shared/paperPage.css`.
+- **Applied, first round (commit ecc3159):** the five energy pages (two tiles, two paper pages each), the Day Master reading (six paper pages), the Almanac day (two tiles, two paper pages), the Almanac year (three tiles, three paper pages).
+- **Applied, second round:** the Almanac hub and month, the domains, the Life Chapters, the Stars, the Energy Blueprint and compatibility.
+- **The relation mark (EP3, ruled A):** the bleed and the cut, with a loop for each of the ten ties (MO1). The seal, the stroke and the stack were drawn beside it and deleted on the ruling.
+- **Open beside it:** DMR5, AD4, AD5, YC4, YC5, GD15 (see the plan).
+

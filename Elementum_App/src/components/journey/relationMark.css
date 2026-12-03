@@ -1,0 +1,128 @@
+/* ===================================================================
+   ELEMENTUM · the relation mark  (Beta 1 design pass · EP3 A · MO1 · dev only)
+   ===================================================================
+   THE BLEED AND THE CUT (owner ruling EP3 A, 2026-12-03). No line and no
+   arrow. What feeds runs its colour into the one it feeds. What shapes
+   takes a clean crescent out of the one it shapes.
+
+   MO1 (owner 2026-12-03): "Can we apply a little motion design to the 克
+   and 生 relation formula graphs? Such as 克 we can do a clash animation
+   and 生 we can do a grow animation. It loops indefinitely ... think
+   creatively for each relations and energies".
+
+   Two loops, each told in the way of the element that acts
+   (class by-{element} on the mark):
+
+   生 GROWING            the colour runs across, the one that is fed swells
+     by-wood   kindles   the fed one catches in two quick flickers
+     by-fire   settles   the colour sinks as it spreads, the fed one broadens
+     by-earth  bears     the slowest. The fed one swells and takes a glint
+     by-metal  beads     the colour gathers to a drop, crosses, and rings
+     by-water  soaks     two waves, and the fed one grows upward
+
+   克 CLASH              the shaper draws back and strikes, the shaped is knocked
+     by-wood   roots     two short thrusts, the shaped one trembles
+     by-fire   forges    no blow. The shaper flares, the shaped one glows and softens
+     by-earth  dams      the shaper slides in and holds, the shaped one is pressed
+     by-metal  cuts      the fastest. One stroke of ink flashes across
+     by-water  quenches  the shaper washes over, the shaped one dims and returns
+
+   The reader's own energy breathes once, slowly.
+   Only transform, opacity and filter move. A reader who asks for reduced
+   motion sees the still mark.
+   Unscoped on purpose, so the mark can stand outside the journey stage.
+   =================================================================== */
+.rm{ display:flex; align-items:flex-start; justify-content:flex-start; gap:6px; margin:4px 0 2px; }
+.rm.by-wood{ --rm-act:var(--woodDeep, #587A4D); } .rm.by-fire{ --rm-act:var(--fireDeep, #9E5540); } .rm.by-earth{ --rm-act:var(--earthDeep, #927750); }
+.rm.by-metal{ --rm-act:var(--metalDeep, #6A849A); } .rm.by-water{ --rm-act:var(--waterDeep, #3E5F85); }
+.rm-node{ display:flex; flex-direction:column; align-items:center; gap:3px; flex:none; }
+.rm-node > img{ display:block; object-fit:contain; margin:-4px; }
+.rm.core{ align-items:center; gap:10px; }
+.rm-own{ display:flex; flex-direction:column; gap:1px; }
+.rm-own > b{ font-family:'Noto Serif SC','Songti SC',serif; font-size:15px; font-weight:500; color:#a8402e; line-height:1; }
+.rm-own > em{ font-style:normal; font-family:'EB Garamond',Georgia,serif; font-size:10px; letter-spacing:1.4px; text-transform:uppercase; color:var(--inkSoft, #4A433B); }
+.rm-sign{ position:relative; display:inline-flex; align-items:center; justify-content:center; flex:none; }
+.rm-sign.you > img{ display:block; object-fit:contain; flex:none; }
+.rm-cap{ display:flex; align-items:baseline; gap:5px; }
+.rm-cap > b{ font-family:'Noto Serif SC','Songti SC',serif; font-size:12px; font-weight:500; line-height:1; color:#a8402e; }
+.rm-cap > em{ font-style:normal; font-family:'EB Garamond',Georgia,serif; font-size:10.5px; letter-spacing:1.4px; text-transform:uppercase; color:var(--inkSoft, #4A433B); white-space:nowrap; }
+.rm.rm-sm{ gap:4px; margin:0; } .rm.rm-sm .rm-cap > em{ font-size:8.5px; letter-spacing:1.1px; }
+.rm.rm-lg{ gap:10px; margin:8px 0 6px; } .rm.rm-lg .rm-cap > em{ font-size:12px; } .rm.rm-lg .rm-cap > b{ font-size:15px; }
+.rm.rmB{ flex-direction:column; align-items:flex-start; gap:5px; }
+.rmB-pair{ position:relative; display:flex; align-items:center; }
+.rmB-a{ position:relative; z-index:2; display:inline-flex; }
+.rmB-b{ position:relative; z-index:1; display:inline-flex; }
+.rmB-bi{ display:inline-flex; }
+.rmB-bleed{ position:absolute; top:50%; transform:translateY(-50%); transform-origin:0 50%; z-index:0; border-radius:50%; filter:blur(2.5px); opacity:.85; mix-blend-mode:multiply; pointer-events:none;
+  background:radial-gradient(ellipse 100% 60% at 0% 50%, var(--rm-act) 0%, color-mix(in srgb, var(--rm-act) 50%, transparent) 50%, transparent 100%); }
+.rmB-fx{ position:absolute; inset:-8%; z-index:3; pointer-events:none; opacity:0; border-radius:50%; }
+
+@media (prefers-reduced-motion: no-preference){
+  .rm-breath{ animation:rm-breath 5.4s ease-in-out infinite; }
+
+  /* ── 生 growing ── */
+  .rmB.feeds .rmB-bleed{ animation:rm-run 4.8s cubic-bezier(.4,0,.2,1) infinite; }
+  .rmB.feeds .rmB-a{ animation:rm-give 4.8s ease-in-out infinite; }
+  .rmB.feeds .rmB-b{ transform-origin:50% 100%; animation:rm-fed 4.8s cubic-bezier(.4,0,.2,1) infinite; }
+  .rmB.feeds.by-wood .rmB-b{ animation-name:rm-fed-kindle; }
+  .rmB.feeds.by-wood .rmB-bleed{ animation-name:rm-run-kindle; }
+  .rmB.feeds.by-fire .rmB-bleed{ animation-name:rm-run-settle; animation-duration:5.6s; }
+  .rmB.feeds.by-fire .rmB-a, .rmB.feeds.by-fire .rmB-b{ animation-duration:5.6s; }
+  .rmB.feeds.by-fire .rmB-b{ animation-name:rm-fed-settle; }
+  .rmB.feeds.by-earth .rmB-bleed, .rmB.feeds.by-earth .rmB-a, .rmB.feeds.by-earth .rmB-b{ animation-duration:6.2s; }
+  .rmB.feeds.by-earth .rmB-b{ animation-name:rm-fed-bear; }
+  .rmB.feeds.by-metal .rmB-bleed{ animation-name:rm-run-bead; }
+  .rmB.feeds.by-metal .rmB-b{ transform-origin:50% 50%; animation-name:rm-fed-bead; }
+  .rmB.feeds.by-water .rmB-bleed{ animation-name:rm-run-soak; }
+  .rmB.feeds.by-water .rmB-b{ animation-name:rm-fed-soak; }
+
+  /* ── 克 the clash ── */
+  .rmB.shapes .rmB-a{ animation:rm-strike 3.8s cubic-bezier(.5,0,.2,1) infinite; }
+  .rmB.shapes .rmB-bi{ transform-origin:70% 62%; animation:rm-struck 3.8s cubic-bezier(.3,0,.2,1) infinite; }
+  .rmB.shapes.by-wood .rmB-a{ animation-name:rm-strike-root; }
+  .rmB.shapes.by-wood .rmB-bi{ animation-name:rm-struck-root; }
+  .rmB.shapes.by-fire .rmB-a{ animation-name:rm-strike-forge; animation-duration:4.6s; }
+  .rmB.shapes.by-fire .rmB-bi{ animation-name:rm-struck-forge; animation-duration:4.6s; }
+  .rmB.shapes.by-fire .rmB-fx{ background:radial-gradient(circle at 30% 50%, color-mix(in srgb, var(--rm-act) 75%, #e9a25a) 0%, transparent 66%); mix-blend-mode:multiply; animation:rm-glow 4.6s ease-in-out infinite; }
+  .rmB.shapes.by-earth .rmB-a{ animation-name:rm-strike-dam; animation-duration:4.4s; }
+  .rmB.shapes.by-earth .rmB-bi{ transform-origin:100% 50%; animation-name:rm-struck-dam; animation-duration:4.4s; }
+  .rmB.shapes.by-metal .rmB-a{ animation-name:rm-strike-cut; animation-duration:3.2s; }
+  .rmB.shapes.by-metal .rmB-bi{ animation-duration:3.2s; animation-name:rm-struck-cut; }
+  .rmB.shapes.by-metal .rmB-fx{ border-radius:0; background:linear-gradient(118deg, transparent 47.5%, rgba(47,42,36,.9) 49.2%, rgba(47,42,36,.9) 50.8%, transparent 52.5%); animation:rm-slash 3.2s linear infinite; }
+  .rmB.shapes.by-water .rmB-a{ animation-name:rm-strike-quench; animation-duration:4.6s; }
+  .rmB.shapes.by-water .rmB-bi{ animation-name:rm-struck-quench; animation-duration:4.6s; }
+}
+
+@keyframes rm-breath{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.045); } }
+
+/* 生: the colour runs */
+@keyframes rm-run{ 0%{ transform:translateY(-50%) scaleX(.16); opacity:0; } 10%{ opacity:.9; } 52%{ transform:translateY(-50%) scaleX(1); opacity:.9; } 78%{ transform:translateY(-50%) scaleX(1.04); opacity:.45; } 100%{ transform:translateY(-50%) scaleX(1.06); opacity:0; } }
+@keyframes rm-run-kindle{ 0%{ transform:translateY(-50%) scaleX(.16); opacity:0; } 10%{ opacity:.9; } 46%{ transform:translateY(-50%) scaleX(1); opacity:.9; } 54%{ opacity:.5; } 60%{ opacity:.95; } 68%{ opacity:.4; } 74%{ transform:translateY(-56%) scaleX(1.03); opacity:.8; } 100%{ transform:translateY(-62%) scaleX(1.05); opacity:0; } }
+@keyframes rm-run-settle{ 0%{ transform:translateY(-58%) scaleX(.16); opacity:0; } 12%{ opacity:.85; } 55%{ transform:translateY(-44%) scaleX(1); opacity:.85; } 82%{ transform:translateY(-32%) scaleX(1.05); opacity:.4; } 100%{ transform:translateY(-26%) scaleX(1.06); opacity:0; } }
+@keyframes rm-run-bead{ 0%{ transform:translateY(-50%) translateX(0) scale(.34,.62); opacity:0; } 12%{ opacity:.95; } 30%{ transform:translateY(-50%) translateX(0) scale(.22,.5); opacity:.95; } 58%{ transform:translateY(-50%) translateX(46%) scale(.22,.5); opacity:.95; } 70%{ transform:translateY(-50%) translateX(52%) scale(.5,1.1); opacity:.5; } 84%,100%{ transform:translateY(-50%) translateX(52%) scale(.62,1.3); opacity:0; } }
+@keyframes rm-run-soak{ 0%{ transform:translateY(-50%) scaleX(.16); opacity:0; } 8%{ opacity:.85; } 30%{ transform:translateY(-50%) scaleX(.74); opacity:.85; } 42%{ transform:translateY(-50%) scaleX(.5); opacity:.55; } 66%{ transform:translateY(-50%) scaleX(1); opacity:.9; } 84%{ transform:translateY(-50%) scaleX(1.04); opacity:.4; } 100%{ transform:translateY(-50%) scaleX(1.06); opacity:0; } }
+@keyframes rm-give{ 0%,100%{ transform:scale(1); } 28%{ transform:scale(.965); } 62%{ transform:scale(1); } }
+/* 生: the one that is fed */
+@keyframes rm-fed{ 0%,46%{ transform:scale(1); } 72%{ transform:scale(1.09); } 100%{ transform:scale(1); } }
+@keyframes rm-fed-kindle{ 0%,44%{ transform:scale(1); } 54%{ transform:scale(1.07) translateY(-2%); } 60%{ transform:scale(1.03); } 68%{ transform:scale(1.11) translateY(-4%); } 76%{ transform:scale(1.06); } 100%{ transform:scale(1); } }
+@keyframes rm-fed-settle{ 0%,50%{ transform:scale(1); } 80%{ transform:scale(1.1,1.03); } 100%{ transform:scale(1); } }
+@keyframes rm-fed-bear{ 0%,46%{ transform:scale(1); filter:brightness(1); } 74%{ transform:scale(1.08); filter:brightness(1.16); } 86%{ transform:scale(1.07); filter:brightness(1.04); } 100%{ transform:scale(1); filter:brightness(1); } }
+@keyframes rm-fed-bead{ 0%,60%{ transform:scale(1); } 68%{ transform:scale(1.12); } 76%{ transform:scale(.98); } 84%{ transform:scale(1.05); } 92%,100%{ transform:scale(1); } }
+@keyframes rm-fed-soak{ 0%,36%{ transform:scale(1); } 48%{ transform:scale(1.02,1.05); } 58%{ transform:scale(1.01,1.03); } 80%{ transform:scale(1.04,1.13); } 100%{ transform:scale(1); } }
+
+/* 克: the one that shapes */
+@keyframes rm-strike{ 0%,38%{ transform:translateX(0); } 53%{ transform:translateX(-14%); } 60%{ transform:translateX(5%); } 74%,100%{ transform:translateX(0); } }
+@keyframes rm-strike-root{ 0%,34%{ transform:translateX(0); } 44%{ transform:translateX(-8%); } 50%{ transform:translateX(4%); } 56%{ transform:translateX(-3%); } 63%{ transform:translateX(7%); } 78%,100%{ transform:translateX(0); } }
+@keyframes rm-strike-forge{ 0%,30%{ transform:scale(1); } 44%{ transform:scale(1.1) translateX(3%); } 52%{ transform:scale(1.04) translateX(2%); } 62%{ transform:scale(1.12) translateX(4%); } 84%,100%{ transform:scale(1); } }
+@keyframes rm-strike-dam{ 0%,30%{ transform:translateX(0); } 46%{ transform:translateX(9%); } 72%{ transform:translateX(9%); } 88%,100%{ transform:translateX(0); } }
+@keyframes rm-strike-cut{ 0%,44%{ transform:translateX(0) rotate(0); } 56%{ transform:translateX(-16%) rotate(-5deg); } 61%{ transform:translateX(7%) rotate(2deg); } 72%,100%{ transform:translateX(0) rotate(0); } }
+@keyframes rm-strike-quench{ 0%,28%{ transform:translateX(0); } 50%{ transform:translateX(11%); } 66%{ transform:translateX(9%); } 90%,100%{ transform:translateX(0); } }
+/* 克: the one that is shaped */
+@keyframes rm-struck{ 0%,58%{ transform:translateX(0) rotate(0); } 64%{ transform:translateX(9%) rotate(5deg); } 78%{ transform:translateX(-1%) rotate(-1.5deg); } 90%,100%{ transform:translateX(0) rotate(0); } }
+@keyframes rm-struck-root{ 0%,48%{ transform:translateX(0) rotate(0); } 52%{ transform:translateX(3%) rotate(2deg); } 57%{ transform:translateX(1%) rotate(-1.5deg); } 65%{ transform:translateX(6%) rotate(3deg); } 72%{ transform:translateX(3%) rotate(-2deg); } 80%{ transform:translateX(1%) rotate(1deg); } 90%,100%{ transform:translateX(0) rotate(0); } }
+@keyframes rm-struck-forge{ 0%,36%{ transform:scale(1) rotate(0); filter:brightness(1) saturate(1); } 58%{ transform:scale(1.03,.98) rotate(1.5deg); filter:brightness(1.12) saturate(1.3); } 68%{ transform:scale(1.04,.97) rotate(-1.5deg); filter:brightness(1.16) saturate(1.4); } 88%,100%{ transform:scale(1) rotate(0); filter:brightness(1) saturate(1); } }
+@keyframes rm-glow{ 0%,34%{ opacity:0; } 60%{ opacity:.5; } 70%{ opacity:.62; } 90%,100%{ opacity:0; } }
+@keyframes rm-struck-dam{ 0%,36%{ transform:scaleX(1); } 48%{ transform:scaleX(.88); } 72%{ transform:scaleX(.88); } 88%,100%{ transform:scaleX(1); } }
+@keyframes rm-struck-cut{ 0%,59%{ transform:translate(0,0) rotate(0); } 63%{ transform:translate(8%,3%) rotate(7deg); } 74%{ transform:translate(-1%,0) rotate(-2deg); } 86%,100%{ transform:translate(0,0) rotate(0); } }
+@keyframes rm-slash{ 0%,57%{ opacity:0; transform:translate(-26%,-26%); } 60%{ opacity:.95; transform:translate(-8%,-8%); } 66%{ opacity:.5; transform:translate(14%,14%); } 70%,100%{ opacity:0; transform:translate(22%,22%); } }
+@keyframes rm-struck-quench{ 0%,34%{ opacity:1; filter:saturate(1) brightness(1); transform:scale(1); } 54%{ opacity:.5; filter:saturate(.25) brightness(1.05); transform:scale(.95); } 68%{ opacity:.5; filter:saturate(.25) brightness(1.05); transform:scale(.95); } 92%,100%{ opacity:1; filter:saturate(1) brightness(1); transform:scale(1); } }
