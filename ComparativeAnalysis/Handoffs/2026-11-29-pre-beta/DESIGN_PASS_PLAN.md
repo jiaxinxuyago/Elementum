@@ -909,3 +909,10 @@ Gates on the whole tree, no builder editing: eslint 0 errors, engine regression 
 The page "How your {function} measures" shows each measure's one-line definition (its ask line). On 2026-10-15 the owner ruled: "no level glosses, static bars, and 15 metric definitions in the glossary (backlog them for now and do not reveal them from our app)". On 2026-12-03 the owner asked that the function tile open to "each measure explained", and later that each level of a measure have its own line from the database. The two stand against each other on the dev build.
 - A (recommended): the December direction stands. The definitions show on the measures page, and the October ruling is closed.
 - B: hide the definitions again until the per-level lines are written.
+
+### Owner report, 2026-12-03: a severe flow break on the energy sheet (FLOW1), fixed first
+
+Owner, verbatim, with a screenshot of the reading tab: Fire lit on the wheel, the sheet up with "Read your Order energy":
+"Severe flow issue, you cannot tap the outside to tap out from the CTA reading, this blocks the flow from going backwards, prioritize fixing this first"
+
+Read as: with the energy sheet open, a tap outside it must close it and return the reader to the wheel at rest. It does not. Everything else waits behind this.
