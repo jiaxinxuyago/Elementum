@@ -1138,3 +1138,11 @@ App Map version 4, same link (https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J)
 Owner, verbatim: "Go through the iconography library and on the artifact, remove all the icons we no longer use and only show the icons that is currently in use for our newest designed version"
 
 Read as: the icon page (artifact) and the design library's iconography page (`public/Library/Library_Iconography.html`) both show only the icons a reader meets in the newest design, the build with the design switch on. "In use" is decided by a census of the running build, every screen and journey, not by a search of the code. The icon definitions in the code stay where they are for now: the live site still draws the older screens, and where icons live is ruling ICR-2, still open. What was removed from the two pages is listed, so nothing goes missing without a record.
+
+ICR-0 done, 2026-12-03. A census of the running build with the design switch on (Free, Seeker and Advisor, the reference chart, a balanced chart, a chart with no hour, and eight more charts for the date-dependent Almanac signs) decided what is in use.
+- In use: 73 line icons in 11 families, 7 data marks, 9 character chips, the 5 element signs, the 10 stem signs, 4 brand logos. Six drawings no icon file held were found and added (the first-run element signs and the taichi with the reader's side marked).
+- Taken off the icon page: 30. Interface 10, the ten Day Master line icons, Yin and Yang 2, the older reading screens' section icons 5, condition and remedy 2, Relationships 1. Listed at the page's end with the reason.
+- The library page (`public/Library/Library_Iconography.html`) pruned the same way: 19 display cells and 14 unused symbols removed, listed in its new §9 "Older screens only". In the same pass its prose lost 62 dashes, 7 semicolons and 37 italic elements, and its sideways scroll at 390 was fixed.
+- Section 1 before and after: line icons 93 to 73, families 12 to 11, files that draw them 15 to 11, drawn more than once 35 to 32, breaking the house rule 62 to 43. One double still differs (`ico-lock`).
+- Not reached: the birthplace field's chosen state needs the city lookup, which the sandbox network blocks. It is kept and marked.
+- No icon definition in the code was removed. ICR-2 decides where icons live.
