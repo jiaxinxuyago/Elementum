@@ -1081,3 +1081,20 @@ Gates in a clean checkout, both together: eslint 0 errors, regression matches go
 - Found, not fixed: the core's style bar can never read 4, since every Overfueled core is marked in excess and reads 5. The test lists it as a known dead level.
 
 **ENG1-LIVE is NOT flipped, and goes back to the owner.** The ruling's own text says that on elementum.life "only the Consultant's sense of the year, month and day changes". The builder found the flag turns the chart's current flow, which the Today, Guidance, Daily Draw, Month, Year and Energy Manual screens also read. Measured on the reference chart: on 3 December 2026 at noon nothing changes. On 15 January 2027 the year reads 丙午 2026 where it would read 丁未 2027. For a reader in Singapore at 00:30 the day turns at midnight. Cached charts recompute once. Because the change is wider than the ruling described, it waits for the owner's word with the true scope in front of them (ENG1-LIVE-2).
+
+### ICR step 1 delivered, 2026-12-03: every icon the app draws, on one page
+
+https://claude.ai/artifact/VkCBUuecUzuac96dwXZnDJ (Version 1). Built by script from the files that draw the icons.
+
+The count: 93 line icons in 12 families (4 more are other companies' logos), 7 data marks, the character chips, 15 painted signs. 15 files draw them: 5 icon files and 10 screens that draw their own. 35 are drawn more than once, 14 of them in three files, and one pair has drifted apart (`ico-lock`). 62 of 93 break the house rule: nine stroke weights are in use and 15 icons are filled. 22 are drawn on no screen.
+
+The worst problems: one picture carries several meanings (the sprout is Wood, the Growth part of life and Growth between two people. The candle is Stamina and the Day Master 丁. The book is the reading tab, the Codex and Mind). The prefix `dm-` names both the Day Masters and the day measures. Order has 9 strokes, Mind 6, Body 5. The Codex seal 典 is styled four ways.
+
+Six sample redraws are on the page, each marked as a proposal and not in the build: Order as a carpenter's square, Mind as a spiral, Body as a head over 人, the Growth part of life as steps, Balanced as a circle in two halves, Metal as a cut stone.
+
+Rulings put to the owner on the page, A first.
+- ICR-1, the scope. A: redraw the function, domain and element line icons in the second-pass language and keep the tab bar and interface icons. B: redraw every line icon. C: redraw only the ones the problems section marks.
+- ICR-2, one home for icons. A: one sprite file, every other definition removed. B: leave the five sources.
+- ICR-3, the painted signs. A: untouched. B: named ones reviewed.
+
+Correction to an earlier line in this session's notes to the owner: the commit carrying CMD1 and the engine package was first reported as pushed when the push had been refused, because another session had pushed in between. It was replayed on top and pushed as `0af9169`. Lesson: read the remote's head after every push before saying "pushed".
