@@ -257,17 +257,19 @@ export function FunctionTile({ s, m, MetricBars, Use, onOpen, pill = null, tease
 // what to do. Every line is the corpus's own, placed and not rewritten: the state's turn (the prescriptive diagnosis),
 // the remedy written for an energy to release (the energy to seek as a door, then its paragraph), the advice and the
 // edge written for an energy to grow (its three parts of life as doors), and the one thing to try this week.
-export function RemedyDeep({ s, pole, pill, tryLine, onEnergy, onDomain, Use, InkDot, DOM = {} }) {
+// `part`: 'what' is the turn and the remedy or advice. 'where' is the edge, its doors and the thing to try. Unset is all of it.
+export function RemedyDeep({ s, pole, pill, tryLine, onEnergy, onDomain, Use, InkDot, DOM = {}, part = null }) {
   const fr = s.fnReading; if (!fr) return null;
   const rem = fr.remedy; const edge = fr.edge; const turn = s.mech?.turn || '';
   if (!turn && !fr.advise && !tryLine && !edge) return null;
   const title = pole === 'friction' ? 'The remedy' : pole === 'balanced' ? 'How to keep it' : 'How to grow it';
+  const what = part !== 'where'; const where = part !== 'what';
   return (
     <div className="ej-remedy">
       <span className="paper-rule" aria-hidden="true" />
-      <span className="ej-remhead"><span className="paper-ey">{title}</span>{pill}</span>
-      {turn ? <p className="paper-lead">{turn}</p> : null}
-      {rem ? (
+      <span className="ej-remhead"><span className="paper-ey">{part === 'where' ? 'Where it runs in your life' : title}</span>{pill}</span>
+      {what && turn ? <p className="paper-lead">{turn}</p> : null}
+      {!what ? null : rem ? (
         <>
           <button type="button" className="ej-door" onClick={() => onEnergy(rem.el)} aria-label={`Open the ${rem.name} energy page`}>
             <InkDot el={rem.el} size={34} Use={Use} /><b>{rem.beat}</b><Use id="ico-chev-r" className="ej-doorgo" />
@@ -275,15 +277,15 @@ export function RemedyDeep({ s, pole, pill, tryLine, onEnergy, onDomain, Use, In
           <p className="paper-p">{rem.rest}</p>
         </>
       ) : fr.advise ? <p className="paper-p">{fr.advise}</p> : null}
-      {edge?.lead ? <p className="paper-p">{edge.lead}</p> : edge?.body ? <p className="paper-p">{edge.body}</p> : null}
-      {edge?.items?.length ? (
+      {!where ? null : edge?.lead ? <p className={part === 'where' ? 'paper-lead' : 'paper-p'}>{edge.lead}</p> : edge?.body ? <p className="paper-p">{edge.body}</p> : null}
+      {where && edge?.items?.length ? (
         <div className="ej-doors">{edge.items.map((it) => (
           <button key={it.domain} type="button" className="ej-door sm" onClick={() => onDomain(it.domain)} aria-label={`Open ${it.domain}`}>
             <span className="ej-dooric" aria-hidden="true"><Use id={DOM[it.domain] || DOM[String(it.domain).toLowerCase()] || 'dom-career'} /></span><b>{it.domain}</b><Use id="ico-chev-r" className="ej-doorgo" />
           </button>
         ))}</div>
       ) : null}
-      {tryLine ? <div className="ej-try"><span className="paper-ey">To try</span><p className="paper-p">{tryLine}</p></div> : null}
+      {where && tryLine ? <div className="ej-try"><span className="paper-ey">To try</span><p className="paper-p">{tryLine}</p></div> : null}
     </div>
   );
 }

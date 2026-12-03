@@ -44,3 +44,12 @@
 .jny .fnq-body .ej-mdeep{ margin-top:0; } .jny .fnq-body .ej-mdeep > .laylab{ display:none; }
 .jny .fnq-body .ej-remedy{ margin-top:0; } .jny .fnq-body .ej-remedy > .paper-rule{ display:none; }
 @media (max-height:700px){ .jny .fnp-strip{ width:42%; } .jny .fnp-close{ height:150px; } .jny .fnp-kw .paper-h2, .jny .fnp-h{ font-size:24px; } }
+/* LS1: the energy's own reading, page by page */
+.jny .enp{ display:flex; flex-direction:column; gap:30px; }
+.jny .enp-page{ gap:14px; padding:0; }
+.jny .enp-share{ display:flex; align-items:center; gap:14px; }
+.jny .enp-sharetxt{ flex:1; min-width:0; display:flex; flex-direction:column; gap:9px; }
+.jny .enp-sharetxt > b{ font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-size:23px; line-height:1; color:var(--ink); }
+.jny .enp-sharetxt .ink-level{ width:100%; }
+.jny .enp-why .el-classic{ margin:2px 0 0; }
+.jny .enp-why .v5-across{ margin-top:12px; }

@@ -769,3 +769,17 @@ The owner's words: "Plus, apply the 8 rulings: WM1 A. EP5E A. UX-R1B A. AD4 Driv
 - **DMR5, ruled A.** The Day Master reading is six pages as built (LS may split a page that runs past the screen).
 - **GD15, ruled A.** The consultant is "your Mentor".
 - Still open: FP1 (the function's page as guided pages or pills). The build stays on the guided pages.
+
+### Owner's direction, 2026-12-03 (LS3, the year's readings)
+
+The owner's words, sent with the year's zodiac and measures pages read as one long scroll: "Pay attention to the Year Almanac long scroll reading content, apply new design to them with sections or reading guidance mechanisms".
+
+- **LS3.** The year's three readings are the longest in the app. They get the page by page reading and a guidance mechanism of their own: the reader sees what sections a reading holds and where they are among them.
+
+### Built, 2026-12-03 (LS, the energy pages and the reader)
+
+- Under the switch a reading with more than one section is always read page by page and has no "read it all as one page" option (`journey/V5Reader.jsx`).
+- The energy's own page is three guided pages: the energy and you, how much you hold (the sign and one stroke as the data box), why it is this function with when it comes. 0 px of scroll at 390x844 for four energies and 12 px on Earth's last page.
+- The function's reading is five pages, or six where an energy to grow has its edge and doors (the remedy then reads as "how to grow it" and "where it runs in your life"). 0 px of scroll on every page for all five energies.
+- The Codex door for the Life Chapters, the Stars and the Blueprint is wired from the stage (UX-R1b A). The pages that show it are with the builder of those readings.
+- Compatibility's two readings are read page by page: how you two fit in 2 pages, how you two measure in 4. 0 px of scroll at 844 on every page.

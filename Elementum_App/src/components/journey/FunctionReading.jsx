@@ -28,6 +28,7 @@
 import { useState } from 'react';
 import { DP2 } from '../../designPass.js';
 import { MeasureDeep } from './MetricBars.jsx';
+import { BrushLevel } from '../shared/InkMarks.jsx';
 import { RemedyDeep } from './EnergyJourney.jsx';
 import '../shared/paperPage.css';
 import './functionReading.css';
@@ -88,9 +89,21 @@ export function FunctionPages({ s, r, pole, strip, pill, tryLine, onEnergy, onDo
         <h2 className="paper-h2 fnp-h">How your {s.fnLabel} measures</h2>
         <MeasureDeep mt={fr.metrics} fnLabel={s.fnLabel} />
       </section>
-      <section className="fnp-page paper fnp-remedy">
-        <RemedyDeep s={s} pole={pole} pill={pill} tryLine={tryLine} onEnergy={onEnergy} onDomain={onDomain} Use={Use} InkDot={InkDot} DOM={DOM} />
-      </section>
+      {/* LS1: where an energy to grow also has its edge and its three doors, the remedy is two pages, so neither runs past the screen */}
+      {fr.edge ? (
+        <>
+          <section className="fnp-page paper fnp-remedy">
+            <RemedyDeep part="what" s={s} pole={pole} pill={pill} tryLine={tryLine} onEnergy={onEnergy} onDomain={onDomain} Use={Use} InkDot={InkDot} DOM={DOM} />
+          </section>
+          <section className="fnp-page paper fnp-remedy">
+            <RemedyDeep part="where" s={s} pole={pole} pill={pill} tryLine={tryLine} onEnergy={onEnergy} onDomain={onDomain} Use={Use} InkDot={InkDot} DOM={DOM} />
+          </section>
+        </>
+      ) : (
+        <section className="fnp-page paper fnp-remedy">
+          <RemedyDeep s={s} pole={pole} pill={pill} tryLine={tryLine} onEnergy={onEnergy} onDomain={onDomain} Use={Use} InkDot={InkDot} DOM={DOM} />
+        </section>
+      )}
     </div>
   );
 }
@@ -127,6 +140,42 @@ export function FunctionPills({ s, r, pole, strip, pill, tryLine, onEnergy, onDo
       <OpenRow on={open === 'remedy'} onToggle={() => setOpen(open === 'remedy' ? null : 'remedy')} title={pole === 'friction' ? 'The remedy' : pole === 'balanced' ? 'How to keep it' : 'How to grow it'} Use={Use}>
         <RemedyDeep s={s} pole={pole} pill={pill} tryLine={tryLine} onEnergy={onEnergy} onDomain={onDomain} Use={Use} InkDot={InkDot} DOM={DOM} />
       </OpenRow>
+    </div>
+  );
+}
+
+// LS1 (owner 2026-12-03): the energy's own reading, page by page, so no section hides under a scroll.
+// The energy and you. How much you hold. Why it is this function for you, and when it comes.
+// The pieces are built by the stage and handed in, so this file stays a leaf.
+const VOL = { absent: 1, thin: 2, present: 3, abundant: 4, dominant: 5 };
+export function EnergyPages({ art, eyebrow, head, mark, nature, share, inYou, mechanism, across, InkDot, Use }) {
+  return (
+    <div className="enp">
+      <section className="enp-page paper">
+        <div className="ej-natcard">{art}<span className="paper-ey">{eyebrow}</span><h2 className="paper-h">{head}</h2>{mark}</div>
+        {nature}
+      </section>
+      <section className="enp-page paper enp-hold">
+        <span className="paper-ey">How much you hold</span>
+        <div className="enp-share paper-data" role="img" aria-label={`${share.presence} percent of you`}>
+          <InkDot el={share.el} size={44} Use={Use} />
+          <span className="enp-sharetxt"><b>{share.presence}% of you</b><BrushLevel level={VOL[share.volume] || 3} /></span>
+        </div>
+        {inYou}
+      </section>
+      {mechanism || across ? (
+        <section className="enp-page paper enp-why">
+          {mechanism ? (
+            <>
+              <span className="paper-ey">The mechanism</span>
+              <h2 className="paper-h2 fnp-h">{mechanism.title}</h2>
+              {mechanism.classic ? <p className="el-classic" aria-hidden="true">「{mechanism.classic}」</p> : null}
+              <p className="paper-p">{mechanism.base}</p>
+            </>
+          ) : null}
+          {across}
+        </section>
+      ) : null}
     </div>
   );
 }

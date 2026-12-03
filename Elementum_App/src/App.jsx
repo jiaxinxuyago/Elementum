@@ -632,7 +632,7 @@ export default function App() {
       );
       break;
     case 'app-guidance':
-      if (DP2) { rendered = <JourneyStage key={`guide-${sectionTarget || 'hub'}`} hub="guidance" openSection={sectionTarget} onOpenRoute={setScreen} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={goto('app-codex')} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />; break; }
+      if (DP2) { rendered = <JourneyStage key={`guide-${sectionTarget || 'hub'}`} hub="guidance" openSection={sectionTarget} onOpenRoute={setScreen} onOpenDayMaster={goto('app-daymaster')} onOpenCodex={(k) => openCodexAt(typeof k === 'string' ? k : null)} onDiscoverHour={goto('chart-resonance')} onBirthChart={goto('app-pillars')} onOpenToday={goto('app-today')} onOpenCompat={goto('app-compat')} />; break; }
       rendered = (
         <DashboardShell active="guidance" onTabChange={routeTab}>
           <GuidanceScreen onOpen={routeOpen} />

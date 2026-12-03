@@ -27,7 +27,7 @@ import { TIER_PRICES } from '../../infra/pricing.js';
 import { STEM_CARD_DATA } from '../../content/index.js';
 import { downloadCardPng, shareCard, copyText } from '../../lib/cardExport.js';
 import MetricBars, { MeasureDeep } from './MetricBars.jsx';
-import { FunctionPages, FunctionPills, FN_PICK } from './FunctionReading.jsx';
+import { FunctionPages, FunctionPills, EnergyPages, FN_PICK } from './FunctionReading.jsx';
 import RunSequence from './RunSequence.jsx';
 
 import { APP_URL, APP_HOST } from '../../infra/index.js';
@@ -1144,21 +1144,24 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 <span className="bl el-back">{elScreen.name} · {elSec === 'mech' ? (DP2 ? 'THE ENERGY' : 'THE MECHANISM') : elSec === 'fn' ? 'THE FUNCTION' : 'THE DOMAINS'}</span>
               </button>
               <div className="scrollwrap"><div className={`padv2${DP2 ? ' paper ej-paper' : ''}`}>
+                {/* UI-A2 and LS1 (owner 2026-12-03): the energy's own reading is paper, read page by page so no section
+                    hides under a scroll: the energy and you, how much you hold, why it is this function and when it comes. */}
                 {DP2 && elSec === 'mech' ? (
-                  <>
-                    {/* UI-A2 (owner 2026-12-03): a reading page is writing on paper. The painting opens the page and melts into the ground. */}
-                    <div className="ej-natcard">
-                      {!m.byEl[elScreen.el].isCore
+                  <LeafReader key={`en-${elScreen.el}`} id={`en-${elScreen.el}`} title={elScreen.elName} track={false} minChars={200} Use={Use} units=".enp-page">
+                    <EnergyPages InkDot={InkDot} Use={Use}
+                      art={!m.byEl[elScreen.el].isCore
                         ? <ArtSlot src={PAIR_ART(m.stemId, elScreen.el)} className="paper-art" alt={`${elScreen.mech?.eq || elScreen.elName}, painted`} fallback={stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null} />
                         : stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null}
-                      <span className="paper-ey">{elScreen.name} AND YOU</span>
-                      <h2 className="paper-h">{merged?.rows[elScreen.el]?.head || elScreen.elName}</h2>
-                      {m.byEl[elScreen.el].isCore || !elScreen.mech ? <RelationMark core el={elScreen.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} /> : <RelationMark a={elScreen.mech.a} b={elScreen.mech.b} verb={elScreen.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} />}
-                    </div>
-                    {merged ? <EnergyRungs pick={[0, 2, 3]} stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
-                  </>
+                      eyebrow={`${elScreen.name} AND YOU`} head={merged?.rows[elScreen.el]?.head || elScreen.elName}
+                      mark={m.byEl[elScreen.el].isCore || !elScreen.mech ? <RelationMark core el={elScreen.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} /> : <RelationMark a={elScreen.mech.a} b={elScreen.mech.b} verb={elScreen.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} />}
+                      nature={merged ? <EnergyRungs pick={[0]} stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
+                      share={{ el: elScreen.el, presence: m.byEl[elScreen.el].presence, volume: merged?.rows[elScreen.el]?.volume }}
+                      inYou={merged ? <EnergyRungs pick={[2, 3]} stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
+                      mechanism={elScreen.mech ? { title: elScreen.mechTitle, classic: elScreen.mech.classic, base: elScreen.mech.base } : null}
+                      across={V5_LIVE ? <AcrossChart name={elScreen.elName} L={depth?.chapters} today={v5Today} Use={Use} onChapters={() => openDepth('chapters', null, 'element')} onToday={onOpenToday} /> : null} />
+                  </LeafReader>
                 ) : null}
-                {elSec === 'mech' && elScreen.mech && (
+                {elSec === 'mech' && elScreen.mech && !DP2 && (
                   <div className="cardstock el-mech">
                     <span className="laylab">THE MECHANISM</span>
                     <span className="serifline el-teasetitle">{elScreen.mechTitle}</span>
@@ -1175,7 +1178,6 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     )}
                   </div>
                 )}
-                {DP2 && elSec === 'mech' && V5_LIVE ? <AcrossChart name={elScreen.elName} L={depth?.chapters} today={v5Today} Use={Use} onChapters={() => openDepth('chapters', null, 'element')} onToday={onOpenToday} /> : null}
                 {/* FP1 (owner 2026-12-03): the function's reading in two directions for the owner's ruling. The guided pages
                     are the default. localStorage 'elm.dev.fn' = 'pills' shows the other. */}
                 {DP2 && elSec === 'fn' && elScreen.fnReading && merged && FN_PICK === 'pills' ? (
@@ -1634,15 +1636,15 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     units={V5_UNITS[name]}
                     next={V5_ORDER[name] ? { label: V5_TITLE[V5_ORDER[name]], title: v5Next[V5_ORDER[name]], art: SECTION_ART[V5_ORDER[name]], onGo: () => openDepth(V5_ORDER[name], null, 'catalogue') } : null}>
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
-                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} />}
-                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} />}
-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
+                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles') : null} />}
+                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
                   </LeafReader>
                 ) : (<>
                 {name === 'domains' && <DomainsHubPage dm={depth.dm} Use={Use} DOM={DOM} onOpen={(d) => openDepth('domain', d, 'domains')} />}
-                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} />}
-                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} />}
-                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} />}
+                {name === 'chapters' && <ChaptersPage L={depth.chapters} positions={allPositions} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onOpenDomain={(d) => openDepth('domain', d, 'chapters')} onOpenStars={() => openDepth('stars', null, 'chapters')} onDiscoverHour={onDiscoverHour} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('luckcycles') : null} />}
+                {name === 'stars' && <StarsPage S={depth.stars} tier={tier} onUpgrade={openUpgrade} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
+                {name === 'blueprint' && <BlueprintPage art={DP2 ? dmArt(dmStem, 1) : null} cols={bpCols} shares={bpShares} B={depth.blueprint} tier={tier} onUpgrade={openUpgrade} seek={m.seek.map((x) => x.el)} ease={m.skip.map((x) => x.el)} Use={Use} onCodex={DP2 && onOpenCodex ? () => onOpenCodex('fourpillars') : null} />}
                 </>)}
               </div></div>
             </div>
