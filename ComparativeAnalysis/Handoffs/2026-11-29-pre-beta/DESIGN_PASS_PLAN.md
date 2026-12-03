@@ -1261,3 +1261,9 @@ Recorded as.
 - **The previous designs go to an obsolete folder, not deleted.** In the code they stay reachable only by the older screens the live site still shows, until release. In the design library they are kept as files for the record.
 - **Both collections approved.** Collection two (tab bar and interface) is approved as it is today. The sweep only makes its copies agree, with no new drawing.
 - **The sweep is full.** Every place in the app that draws one of these icons, sprite or inline, is found by a census of the running build and changed, and the census is run again to prove it. Dev only, behind the design switch: elementum.life keeps the older icons until the owner's word on release.
+
+### Owner request, 2026-12-03: the App Map again, fully up to date (MAP5)
+
+Owner, verbatim: "show the app map journey again once you are done, I need the most up-to-date version"
+
+Plan: when the icon sweep is gated and pushed, every journey of the App Map is captured again from that build (the new icons reach almost every screen), the map is rebuilt and published at its same link, and its top block says what changed since version 4.
