@@ -6,6 +6,7 @@ import { replay } from '../../lib/motion.js';
 import { useEffect, useLayoutEffect, useRef, useState, useCallback } from 'react';
 import { readMap, markRead, getLast, setLast, V5_SECTIONS, rj, wj, MK } from './v5State.js';
 import './v5.css';
+import { DP2 } from '../../designPass.js';
 
 export const minutesOf = (chars) => Math.max(1, Math.round(chars / 5.6 / 265));
 
@@ -24,8 +25,11 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
   const [idx, setIdx] = useState(() => { const l = track ? getLast() : null; return l && l.id === id ? Math.max(0, l.idx || 0) : 0; });
   const setMode = (v) => { setModeS(v); const m = rj(MK, {}); m[id] = v; wj(MK, m); };
   const unitEls = useCallback(() => (bodyRef.current ? [...bodyRef.current.querySelectorAll(units)] : []), [units]);
-  const on = n > 1 && chars >= minChars;
-  const cards = on && mode === 'cards';
+  // LS1, LS2 (owner 2026-12-03, behind the design switch): "avoid scroll down to new sections ... treat each reading
+  // section with the same significance so the user cannot omit them". Under the switch a reading with more than one
+  // section is always read page by page, however short, and it cannot be flattened into one scroll.
+  const on = n > 1 && (DP2 || chars >= minChars);
+  const cards = on && (DP2 || mode === 'cards');
   const cur = Math.min(idx, Math.max(0, n - 1));
 
   // hide everything but the active unit (and its ancestors, pinned rows and
@@ -109,7 +113,7 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
           {cards ? <div className="lf-prog" aria-hidden="true">{Array.from({ length: n }, (_, i) => <i key={i} className={i <= cur ? 'on' : ''} />)}</div> : null}
           <div className="lf-meta">
             <span>{cards ? `${cur + 1} of ${n} · ${min} min` : `${min} min`}</span>
-            <button type="button" className="lf-mode" onClick={() => { setMode(cards ? 'page' : 'cards'); const s = sw(); if (s) s.scrollTop = 0; }}>{cards ? 'Read it all as one page' : 'Read as cards'}</button>
+            {DP2 ? null : <button type="button" className="lf-mode" onClick={() => { setMode(cards ? 'page' : 'cards'); const s = sw(); if (s) s.scrollTop = 0; }}>{cards ? 'Read it all as one page' : 'Read as cards'}</button>}
           </div>
         </div>
       ) : null}

@@ -190,7 +190,7 @@ function Dot({ r, target, order, row, focus, dim, still, onTap, fnNoun, Use, Dis
   );
 }
 
-// WM1 (owner 2026-12-03, a proposal built for the owner's ruling, dev only): "This big wheel when highlighted to play
+// WM1 (owner 2026-12-03, ruled A the same day, dev only): "This big wheel when highlighted to play
 // the motion of the relations as well but in a much larger scale and obvious motion, looping until clicked into new
 // pages." When an energy is lit above its sheet, the lit sign and the seal at the centre play the tie between them
 // along the line that joins them, in the small mark's own vocabulary (relationMark.css) made large: what feeds runs

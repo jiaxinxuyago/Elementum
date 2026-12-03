@@ -326,7 +326,9 @@ The owner's rule of thumb, ruled A the same day: a hub is tiles and thumbnails w
 - **Applied, second round (commits aa6fd5b, 0129207, 4f61866):** the Almanac hub (four tiles, one picture collection from approved paintings: `almanac/periodArt.js`) and month, the domains, the Life Chapters, the Stars, the Energy Blueprint and compatibility. Every hub is tiles and every reading is paper.
 - **Icons for the day measures (IC1):** five symbols in the line of the domain icons, in `ReadingSprite.jsx`, `almanac/dayMeasureIcons.js` and the library's iconography page.
 - **The remedy on the energy pages (EP5):** the function tile closes on the Grow it or Release it pill and a remedy teaser. The function's page closes on a remedy section placed from the database readings, with no word changed.
-- **A proposal awaiting the owner (WM1):** the tie played on the wheel while an energy is lit (`journey/wheelRelation.css`). The resting wheel is untouched.
+- **The tie on the wheel (WM1, ruled A):** played while an energy is lit (`journey/wheelRelation.css`). The resting wheel is untouched.
+- **Ruled the same day:** EP5e A (the remedy words stay as written), UX-R1b A (the three intro lines of the Life Chapters, the Stars and the Blueprint sit behind a Codex door), AD4 (a day is measured by Drive, Mood, Stamina, Intimacy, and Instinct vs Intellect), AD5 A, YC4 A (Wealth), DMR5 A (six pages), GD15 A (your Mentor).
+- **Reading page by page (LS1, LS2):** no reading scrolls into a new section. The energy's own page is three guided pages, the function's page five or six, and the day, the month, compatibility and the over-long pages of the Guidance readings are split the same way.
 - **The relation mark (EP3, ruled A):** the bleed and the cut, with a loop for each of the ten ties (MO1). The seal, the stroke and the stack were drawn beside it and deleted on the ruling.
 - **Open beside it:** DMR5, AD4, AD5, YC4, YC5, GD15 (see the plan).
 

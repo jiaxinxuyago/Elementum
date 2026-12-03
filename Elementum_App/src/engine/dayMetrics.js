@@ -27,7 +27,7 @@
 //              Day Master or draws on it, read against the chart's
 //              band (a full chart is relieved by what spends it, a
 //              thin one by what feeds it). The Day Master's stage
-//   Closeness  the Day branch (日支, the partner's seat) against the
+//   Intimacy   the Day branch (日支, the partner's seat) against the
 //              day's branch, 天干五合 with the Day stem, the Peach
 //              Blossom and 红鸾 branches, and the gods that stand for
 //              a partner (财 and 官)
@@ -44,6 +44,8 @@
 // reading (UX-R1).
 // Pure: takes an engine chart and a date, returns plain data.
 // ===================================================================
+// AD4 (owner ruling 2026-12-03): the five are named Drive, Mood, Stamina, Intimacy, and Instinct vs Intellect.
+// The keys keep their first names (closeness, mind) so nothing that looks them up moves.
 import { STEM_ELEM, HIDDEN_STEMS, getTenGod } from './calculator.js';
 import { almanacContext, periodOf, readPeriod } from './almanac/index.js';
 import { branchTie } from './compatMetrics.js';
@@ -151,8 +153,8 @@ export function dayMetrics(chart, { date, hourUnknown = false, birthDate = null 
       bar('drive', 'Drive', drive, [-1.5, -0.6, 0.45, 1.5], driveFacts),
       bar('mood', 'Mood', mood, [-1.3, -0.45, 0.45, 1.4], moodFacts),
       bar('stamina', 'Stamina', stamina, [-1.3, -0.5, 0.35, 1.1], staminaFacts),
-      bar('closeness', 'Closeness', close, [-1.5, -0.3, 0.75, 1.5], closeFacts),
-      { key: 'mind', label: 'Instinct · Intellect', kind: 'style', level: mind, raw: Math.round(mindRaw * 100) / 100, ends: ['Instinct', 'Intellect'], facts: mindFacts.filter(Boolean) },
+      bar('closeness', 'Intimacy', close, [-1.5, -0.3, 0.75, 1.5], closeFacts),
+      { key: 'mind', label: 'Instinct vs Intellect', kind: 'style', level: mind, raw: Math.round(mindRaw * 100) / 100, ends: ['Instinct', 'Intellect'], facts: mindFacts.filter(Boolean) },
     ],
   };
 }

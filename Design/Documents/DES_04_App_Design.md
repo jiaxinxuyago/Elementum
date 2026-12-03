@@ -427,6 +427,12 @@ The mark moves in a small loop that never ends. Only transform, opacity and filt
 
 The reader's own energy breathes once, slowly. Loop lengths run from 3.2 to 6.2 seconds.
 
+**On the wheel (WM1, owner ruling A, 2026-12-03).** When an energy is lit above its sheet, the lit sign and the seal at the centre play the same tie along the line that joins them, larger than on the small mark, looping until the reader leaves (`journey/WheelMotion.jsx`, `journey/wheelRelation.css`). The wheel's resting drawing is not changed: only motion is added on the lit sign, the seal and one wash, and every loop returns to rest. With reduced motion nothing moves.
+
+### Reading page by page (LS1, LS2, owner 2026-12-03)
+
+"avoid scroll down to new sections ... treat each reading section with the same significance so the user cannot omit them". Under the switch every reading with more than one section is read page by page through the card reader (`journey/V5Reader.jsx`), however short, and cannot be flattened into one scroll. One section is one page, a paragraph is never cut by a page, and at 390 by 844 a page does not scroll wherever a break between sections exists. Hubs stay tiles.
+
 ## §5 — Screen Flow Architecture
 
 ### Route map
