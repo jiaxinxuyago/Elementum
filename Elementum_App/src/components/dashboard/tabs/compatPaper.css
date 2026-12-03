@@ -129,3 +129,38 @@
   .cmp-doorhead{ margin-top:-64px; }
   .cmp.cmp-door.has .cmp-doorhead{ margin-top:-52px; }
 }
+
+/* ── LS1, LS2 (owner 2026-12-03): the two readings are read page by page through the card reader ──
+   One section is one page (.cmp-leaf). No passage is cut by a page, and no page scrolls into another section. */
+.cmp.cmp-read{ gap:4px; }
+.cmp-read .lf{ gap:8px; flex:1; }
+.cmp-read .lf-bar{ padding:4px 2px 6px; background:none; position:static; }
+.cmp-read .lf-cards .lf-body{ min-height:0; flex:1; gap:0; }
+.cmp-read .cmp-leaf{ flex:1; }
+.cmp-read .lf-foot{ padding:6px 2px 2px; }
+.cmp-read .lf-next{ margin-top:2px; }
+.cmp-read .cmp-leaf > .paper-ey:first-child{ margin-top:2px; }
+/* a measure carries its own mark under its name */
+.cmp-mmark{ padding:2px 0 3px; }
+.cmp-mmark .ink-level, .cmp-mmark .ink-ends{ width:100%; }
+/* the reading's page closes on the pair's painting, melted in under the words */
+.cmp .paper .paper-art.cmp-footart{ height:190px; margin-top:10px; object-position:50% 62%; }
+.cmp-leaf-read .paper-lead{ text-wrap:balance; }
+@media (max-height:700px){ .cmp .paper .paper-art.cmp-footart{ height:82px; margin-top:4px; } }
+/* the opening of the fit reading: the painting stands taller, so the page is full */
+.cmp-read .cmp-leaf:first-child > .paper-art{ height:250px; }
+/* the six marks, given room on their own page */
+.cmp-read .cmp-leaf .paper-data{ padding:18px 18px 16px; margin-top:6px; }
+.cmp-read .cmp-leaf .paper-data .ink-row{ padding:7px 0; }
+/* three measures to a page, each with the same room */
+.cmp-read .cmp-m{ gap:7px; padding:20px 0 21px; }
+.cmp-read .cmp-m:first-child{ padding-top:10px; }
+.cmp-read .cmp-mhead > .paper-h2{ font-size:25px; }
+/* what each measure was read from (Advisor): two balanced columns, so the closing page does not scroll */
+.cmp-read .cmp-why{ display:block; columns:2; column-gap:18px; padding-top:10px; }
+.cmp-read .cmp-why > .paper-ey{ column-span:all; margin-bottom:8px; }
+.cmp-read .cmp-whyrow{ break-inside:avoid; margin:0 0 10px; }
+.cmp-read .cmp-whyrow > b{ font-size:17px; }
+.cmp-read .cmp-whyrow ul{ margin:2px 0 0; padding-left:14px; }
+.cmp-read .cmp-whyrow li{ font-size:14px; line-height:1.38; }
+@media (max-height:700px){ .cmp-read .cmp-leaf:first-child > .paper-art{ height:170px; } .cmp-read .cmp-m{ padding:13px 0 14px; } .cmp-read .cmp-mhead > .paper-h2{ font-size:22px; } .cmp-read .cmp-leaf .paper-data .ink-row{ padding:3px 0; } }

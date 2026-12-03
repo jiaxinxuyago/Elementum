@@ -30,6 +30,20 @@
 // signs side by side, each breathing.
 // UX-R1 holds: nothing on these pages explains the system. What a
 // measure was read from sits behind the Advisor door only.
+//
+// LS1, LS2 (owner 2026-12-03): "avoid scroll down to new sections ...
+// apply a different approach such as page by page reading journey ...
+// treat each reading section with the same significance so the user
+// cannot omit them". Both readings are read page by page through the
+// card reader (journey/V5Reader.jsx). One section is one page, and no
+// passage is cut by a page.
+//   how you two fit       the opening (painting, name, headline, the
+//                         tie) · the reading, or for Free the teaser
+//                         and its one button
+//   how you two measure   the six marks in the one box · the measures
+//                         three to a page, each with its own mark ·
+//                         behind these measures (the Advisor door and
+//                         the Codex row)
 // No reading words are written here.
 // ===================================================================
 import { useEffect, useRef, useState } from 'react';
@@ -37,9 +51,12 @@ import { Icon } from '../../shared/icons';
 import StemSeal, { stemSealSrc } from '../../shared/StemSeal.jsx';
 import { BrushLevel, ThreadEnds, BrushRing } from '../../shared/InkMarks.jsx';
 import { compatArt, useArtSrc } from '../../journey/inkArt.jsx';
+import { LeafReader } from '../../journey/V5Reader.jsx';
 import '../../journey/relationMark.css';
 
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
+// the card reader draws its two arrows through a sprite `Use`. Here they come from the shared icon set
+const Use = ({ id }) => <Icon id={id} size={15} color="currentColor" />;
 // where the two stand on a measure
 const stand = (b) => (b.kind === 'style' ? (b.level < 3 ? 'You give more' : b.level > 3 ? 'They give more' : 'Even') : `${b.level} of 5`);
 // a fact reads on the page only when it speaks of the two lives and not of the system (UX-R1). The rest is Advisor's.
@@ -135,6 +152,14 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
   const art = useArtSrc(r ? compatArt(r.user.element, r.other.element) : null, null);
   // a new page opens at its top
   useEffect(() => { let p = ref.current; while (p) { if (p.scrollTop) p.scrollTop = 0; p = p.parentElement; } }, [view]);
+  // a turned page opens at its top too. The card reader resets the journey's scroller, which is not the one this page sits in
+  useEffect(() => {
+    const body = ref.current?.querySelector('.lf-body'); if (!body) return undefined;
+    const toTop = () => { let p = ref.current; while (p) { if (p.scrollTop) p.scrollTop = 0; p = p.parentElement; } };
+    const mo = new MutationObserver(toTop);
+    mo.observe(body, { attributes: true, attributeFilter: ['data-lf-off'], subtree: true });
+    return () => mo.disconnect();
+  }, [view]);
   const open = (v) => { setWhy(false); setView(v); };
   const seeker = tier !== 'free'; const adv = tier === 'advisor';
 
@@ -180,86 +205,101 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
   const meets = `${r.user.element} meets ${r.other.element}`;
   const noHour = r.metrics && r.metrics.hourUsed === false;
 
-  // ── reading page 1: how you two fit (paper: the painting melts in, the words lie on the ground) ──
+  // ── reading 1: how you two fit, page by page (paper: the painting melts in, the words lie on the ground) ──
   if (view === 'fit') {
     const sents = String(r.reading || '').match(/[^.!?]+[.!?]+/g) || [];
     return (
-      <main className="cmp cmp-page" ref={ref}>
+      <main className="cmp cmp-page cmp-read" ref={ref}>
         <Back label={`${r.archetype} · How you fit`} onBack={() => open('reveal')} />
-        <div className="paper">
-          {art.painted ? <img className="paper-art" src={art.src} alt="" /> : null}
-          <span className="paper-ey">You and {String(r.name).toLowerCase()} · {meets}</span>
-          <h1 className="paper-h">{r.archetype}</h1>
-          {r.headline ? <p className="paper-lead">{r.headline}</p> : null}
-          <PairMark r={r} size="lg" />
-          <hr className="paper-rule" />
-          {seeker ? (
-            <>
-              {sents.length ? <p className="paper-lead">{sents[0].trim()}</p> : null}
-              {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}</p> : null}
-            </>
-          ) : (
-            <>
-              <p className="paper-p">{r.teaser}</p>
-              <Lock what="The full reading of the two of you opens with Seeker." cta="Read the bond with Seeker" onUnlock={onUnlock} />
-            </>
-          )}
-          {bars.length ? (
-            <>
-              <hr className="paper-rule" />
-              <button type="button" className="cmp-row" onClick={() => open('meas')}>
-                <span className="cmp-rowtxt"><small>Next</small><b>How you two measure</b></span><Go />
-              </button>
-            </>
-          ) : null}
-        </div>
+        <LeafReader id="compat-fit" title={r.archetype} track={false} units=".cmp-leaf" minChars={200} Use={Use}
+          next={bars.length ? { label: 'The measures', title: 'How you two measure', onGo: () => open('meas') } : null}>
+          {/* page 1, the opening: the pair's painting, the name of the bond, its headline and the tie */}
+          <section className="cmp-leaf paper">
+            {art.painted ? <img className="paper-art" src={art.src} alt="" /> : null}
+            <span className="paper-ey">You and {String(r.name).toLowerCase()} · {meets}</span>
+            <h1 className="paper-h">{r.archetype}</h1>
+            {r.headline ? <p className="paper-lead">{r.headline}</p> : null}
+            <PairMark r={r} size="lg" />
+          </section>
+          {/* page 2: the written reading. Free reads the teaser and its one button here */}
+          <section className="cmp-leaf paper cmp-leaf-read">
+            <span className="paper-ey">The reading</span>
+            {seeker ? (
+              <>
+                {sents.length ? <p className="paper-lead">{sents[0].trim()}</p> : null}
+                {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}</p> : null}
+              </>
+            ) : (
+              <>
+                <p className="paper-lead">{r.teaser}</p>
+                <Lock what="The full reading of the two of you opens with Seeker." cta="Read the bond with Seeker" onUnlock={onUnlock} />
+              </>
+            )}
+            {art.painted ? <img className="paper-art cmp-footart" src={art.src} alt="" /> : null}
+          </section>
+        </LeafReader>
       </main>
     );
   }
 
-  // ── reading page 2: the measures (paper: the six marks in one panel, then each measure in words) ──
+  // ── reading 2: the measures, page by page (the six marks in the one box, then three measures to a page, then the doors) ──
   if (view === 'meas') {
+    const groups = []; for (let k = 0; k < bars.length; k += 3) groups.push(bars.slice(k, k + 3));
     return (
-      <main className="cmp cmp-page" ref={ref}>
+      <main className="cmp cmp-page cmp-read" ref={ref}>
         <Back label={`${r.archetype} · The measures`} onBack={() => open('reveal')} />
-        <div className="paper">
-          <span className="paper-ey">You and {String(r.name).toLowerCase()} · {meets}</span>
-          <h1 className="paper-h">How you two measure</h1>
-          <div className="paper-data"><PairBars bars={bars} /></div>
-          {noHour ? <p className="cmp-note">Read without the Hour, since one birth hour is not known.</p> : null}
-          <div className="cmp-measures">
-            {bars.map((b) => (
-              <div key={b.key} className="cmp-m" role="group" aria-label={`${b.label}: ${stand(b)}`}>
-                <div className="cmp-mhead"><h2 className="paper-h2">{b.label}</h2><small>{stand(b)}</small></div>
-                {plainFact(b) ? <p className="paper-p">{plainFact(b)}.</p> : null}
+        <LeafReader id="compat-meas" title="How you two measure" track={false} units=".cmp-leaf" minChars={200} Use={Use}>
+          {/* page 1, the opening: the six marks together, the one box */}
+          <section className="cmp-leaf paper">
+            <span className="paper-ey">You and {String(r.name).toLowerCase()} · {meets}</span>
+            <h1 className="paper-h">How you two measure</h1>
+            {levels.length ? <p className="paper-lead">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</p> : null}
+            <div className="paper-data"><PairBars bars={bars} /></div>
+            {noHour ? <p className="cmp-note">Read without the Hour, since one birth hour is not known.</p> : null}
+          </section>
+          {/* the measures, three to a page, each with its own mark */}
+          {groups.map((g, n) => (
+            <section key={g[0].key} className="cmp-leaf paper">
+              <span className="paper-ey">Each measure{groups.length > 1 ? ` · ${n + 1} of ${groups.length}` : ''}</span>
+              <div className="cmp-measures">
+                {g.map((b) => (
+                  <div key={b.key} className="cmp-m" role="group" aria-label={`${b.label}: ${stand(b)}`}>
+                    <div className="cmp-mhead"><h2 className="paper-h2">{b.label}</h2><small>{stand(b)}</small></div>
+                    <div className="cmp-mmark" aria-hidden="true">{b.kind === 'style' ? <ThreadEnds at={b.level} ends={b.ends} /> : <BrushLevel level={b.level} />}</div>
+                    {plainFact(b) ? <p className="paper-p">{plainFact(b)}.</p> : null}
+                  </div>
+                ))}
               </div>
-            ))}
-          </div>
-          <hr className="paper-rule" />
-          <div className="cmp-behind">
-            <span className="paper-ey">Behind these measures</span>
-            <button type="button" className="cmp-row door" aria-expanded={adv ? why : undefined} onClick={() => (adv ? setWhy((v) => !v) : onUpgradeAdvisor())}>
-              <span className="cmp-seal" aria-hidden="true">解</span>
-              <span className="cmp-rowtxt"><b>How each measure was read from your two charts</b><small>The seats and the signs behind the six measures{adv ? '' : '. With Advisor'}</small></span>
-              <span className={`cmp-rowgo${adv && why ? ' open' : ''}`} aria-hidden="true"><Icon id={adv ? 'ico-chev-r' : 'ico-lock'} size={14} color="currentColor" /></span>
-            </button>
-            {onOpenCodex ? (
-              <button type="button" className="cmp-row door" onClick={() => onOpenCodex('clashescombos')}>
-                <span className="cmp-seal" aria-hidden="true">典</span>
-                <span className="cmp-rowtxt"><b>The terms, in the Codex</b><small>Clashes and combinations</small></span>
-                <span className="cmp-rowgo" aria-hidden="true"><Icon id="ico-arrow-r" size={14} color="currentColor" /></span>
+            </section>
+          ))}
+          {/* the closing page: what the measures were read from (Advisor), and the terms (the Codex) */}
+          <section className="cmp-leaf paper">
+            <div className="cmp-behind">
+              <span className="paper-ey">Behind these measures</span>
+              <button type="button" className="cmp-row door" aria-expanded={adv ? why : undefined} onClick={() => (adv ? setWhy((v) => !v) : onUpgradeAdvisor())}>
+                <span className="cmp-seal" aria-hidden="true">解</span>
+                <span className="cmp-rowtxt"><b>How each measure was read from your two charts</b><small>The seats and the signs behind the six measures{adv ? '' : '. With Advisor'}</small></span>
+                <span className={`cmp-rowgo${adv && why ? ' open' : ''}`} aria-hidden="true"><Icon id={adv ? 'ico-chev-r' : 'ico-lock'} size={14} color="currentColor" /></span>
               </button>
-            ) : null}
-          </div>
-          {adv && why ? (
-            <div className="cmp-why">
-              <span className="paper-ey">What each measure was read from · {r.user.stem} and {r.other.stem}</span>
-              {bars.map((b) => (
-                <div key={b.key} className="cmp-whyrow"><b>{b.label}</b><ul>{(b.facts || []).map((f) => <li key={f}>{f}</li>)}</ul></div>
-              ))}
+              {onOpenCodex ? (
+                <button type="button" className="cmp-row door" onClick={() => onOpenCodex('clashescombos')}>
+                  <span className="cmp-seal" aria-hidden="true">典</span>
+                  <span className="cmp-rowtxt"><b>The terms, in the Codex</b><small>Clashes and combinations</small></span>
+                  <span className="cmp-rowgo" aria-hidden="true"><Icon id="ico-arrow-r" size={14} color="currentColor" /></span>
+                </button>
+              ) : null}
             </div>
-          ) : null}
-        </div>
+            {!(adv && why) && art.painted ? <img className="paper-art cmp-footart" src={art.src} alt="" /> : null}
+            {adv && why ? (
+              <div className="cmp-why">
+                <span className="paper-ey">Read from {r.user.stem} and {r.other.stem}</span>
+                {bars.map((b) => (
+                  <div key={b.key} className="cmp-whyrow"><b>{b.label}</b><ul>{(b.facts || []).map((f) => <li key={f}>{f}</li>)}</ul></div>
+                ))}
+              </div>
+            ) : null}
+          </section>
+        </LeafReader>
       </main>
     );
   }
