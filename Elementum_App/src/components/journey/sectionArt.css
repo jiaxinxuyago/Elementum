@@ -591,3 +591,22 @@
 .jny .ej-paper .ej-natcard{ padding:0; margin:0; }
 .jny .ej-paper .ej-rungs .dmp-fd{ padding-left:0; padding-right:0; }
 .jny .ej-paper .ej-rungs .dmp-try{ background:none; border:0; box-shadow:none; padding:0; border-radius:0; }
+/* EP5 (owner 2026-12-03): grow or release and the remedy, on the function tile and the function's page */
+.jny .ej-ttease{ display:flex; align-items:baseline; gap:8px; padding-top:9px; margin-top:-1px; border-top:1px solid color-mix(in srgb, var(--inkLight) 22%, transparent); font-family:'EB Garamond',Georgia,serif; font-size:15.5px; line-height:1.34; color:var(--inkSoft); }
+.jny .ej-ttease > .role-pill{ flex:none; font-size:7.5px; position:relative; top:-2px; }
+.jny .ej-ttease > span:last-child{ min-width:0; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.jny .ej-tile-fn{ gap:9px; padding:13px 15px 12px; }
+.jny .ej-tile-fn .el-metrics{ padding-top:9px; padding-bottom:9px; }
+.jny .ej-remedy{ display:flex; flex-direction:column; gap:12px; margin-top:22px; }
+.jny .ej-remhead{ display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.jny .ej-remhead .role-pill{ font-size:8px; }
+.jny .ej-door{ display:flex; align-items:center; gap:12px; width:100%; padding:11px 2px; background:none; border:0; border-top:1px solid color-mix(in srgb, var(--inkLight) 26%, transparent); border-bottom:1px solid color-mix(in srgb, var(--inkLight) 26%, transparent); text-align:left; cursor:pointer; color:var(--ink); }
+.jny .ej-door > b{ flex:1; min-width:0; font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-size:21px; line-height:1.2; }
+.jny .ej-door .ej-doorgo{ flex:none; width:16px; height:16px; color:var(--inkLight); }
+.jny .ej-doors{ display:flex; flex-direction:column; }
+.jny .ej-door.sm{ padding:9px 2px; border-bottom:0; } .jny .ej-doors .ej-door.sm:last-child{ border-bottom:1px solid color-mix(in srgb, var(--inkLight) 26%, transparent); }
+.jny .ej-door.sm > b{ font-size:18.5px; }
+.jny .ej-dooric{ flex:none; width:22px; height:22px; display:grid; place-items:center; color:var(--bronzeDark, #6B5339); } .jny .ej-dooric svg{ width:20px; height:20px; }
+.jny .ej-try{ display:flex; flex-direction:column; gap:4px; padding-top:4px; }
+.jny .ej-remedy .paper-lead{ font-size:20px; }
+@media (max-height: 700px){ .jny .ej-ttease{ font-size:14.5px; padding-top:7px; } }

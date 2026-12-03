@@ -231,7 +231,13 @@ export function EnergyTile({ s, r, strip, nature, sealSrc, coreEl, Use, InkDot, 
     </div>
   );
 }
-export function FunctionTile({ s, m, MetricBars, Use, onOpen }) {
+// EP5 (owner 2026-12-03): "either the energy or the function tile should show this is the energy to grow or release,
+// and there should be a remedy teaser especially on the function tile on how to do with it." The tile closes on one
+// line: the Grow it or Release it pill, and the remedy's own first beat from the database ("Seek Wood, the Action
+// energy.") or, where no remedy is written for this energy, the one thing to try.
+const lastSentence = (t) => { const m = (t || '').match(/[^.!?]+[.!?]+/g); return m ? m[m.length - 1].trim() : (t || ''); };
+export function remedyTease(s, tryLine) { return s.fnReading?.remedy?.beat || lastSentence(tryLine) || ''; }
+export function FunctionTile({ s, m, MetricBars, Use, onOpen, pill = null, tease = '' }) {
   const r = m.byEl[s.el];
   const rows = s.fnReading?.ledger || [];
   const words = (rows.length ? rows.map((row) => row.word) : (r.adj || [])).slice(0, 3);
@@ -241,6 +247,43 @@ export function FunctionTile({ s, m, MetricBars, Use, onOpen }) {
       <b className="ej-tfn">{s.elName} is your {s.fnLabel}.</b>
       {words.length ? <span className="ej-twords">{words.map((w) => <i key={w}>{w}</i>)}</span> : null}
       {MetricBars && s.fnReading?.metrics ? <MetricBars m={s.fnReading.metrics} /> : null}
+      {tease ? <span className="ej-ttease">{pill}<span>{tease}</span></span> : null}
+    </div>
+  );
+}
+
+// EP5c (owner 2026-12-03): "Remedy lines and the prescriptive diagnosis should be added from the energy tile to the
+// function tile as detailed readings ... apply the remedy from our database readings". The function's page closes on
+// what to do. Every line is the corpus's own, placed and not rewritten: the state's turn (the prescriptive diagnosis),
+// the remedy written for an energy to release (the energy to seek as a door, then its paragraph), the advice and the
+// edge written for an energy to grow (its three parts of life as doors), and the one thing to try this week.
+export function RemedyDeep({ s, pole, pill, tryLine, onEnergy, onDomain, Use, InkDot, DOM = {} }) {
+  const fr = s.fnReading; if (!fr) return null;
+  const rem = fr.remedy; const edge = fr.edge; const turn = s.mech?.turn || '';
+  if (!turn && !fr.advise && !tryLine && !edge) return null;
+  const title = pole === 'friction' ? 'The remedy' : pole === 'balanced' ? 'How to keep it' : 'How to grow it';
+  return (
+    <div className="ej-remedy">
+      <span className="paper-rule" aria-hidden="true" />
+      <span className="ej-remhead"><span className="paper-ey">{title}</span>{pill}</span>
+      {turn ? <p className="paper-lead">{turn}</p> : null}
+      {rem ? (
+        <>
+          <button type="button" className="ej-door" onClick={() => onEnergy(rem.el)} aria-label={`Open the ${rem.name} energy page`}>
+            <InkDot el={rem.el} size={34} Use={Use} /><b>{rem.beat}</b><Use id="ico-chev-r" className="ej-doorgo" />
+          </button>
+          <p className="paper-p">{rem.rest}</p>
+        </>
+      ) : fr.advise ? <p className="paper-p">{fr.advise}</p> : null}
+      {edge?.lead ? <p className="paper-p">{edge.lead}</p> : edge?.body ? <p className="paper-p">{edge.body}</p> : null}
+      {edge?.items?.length ? (
+        <div className="ej-doors">{edge.items.map((it) => (
+          <button key={it.domain} type="button" className="ej-door sm" onClick={() => onDomain(it.domain)} aria-label={`Open ${it.domain}`}>
+            <span className="ej-dooric" aria-hidden="true"><Use id={DOM[it.domain] || DOM[String(it.domain).toLowerCase()] || 'dom-career'} /></span><b>{it.domain}</b><Use id="ico-chev-r" className="ej-doorgo" />
+          </button>
+        ))}</div>
+      ) : null}
+      {tryLine ? <div className="ej-try"><span className="paper-ey">To try</span><p className="paper-p">{tryLine}</p></div> : null}
     </div>
   );
 }

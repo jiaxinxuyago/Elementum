@@ -33,10 +33,10 @@ import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
 import { leaveThen } from '../../lib/motion.js';
-import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs, energyNature } from './MergedViews.jsx';
+import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs, energyNature, Pill } from './MergedViews.jsx';
 import { DP1, DP2, SectionArt, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
-import { LADDER, STEM_LADDER } from '../../content/ladder.js';
+import { LADDER, STEM_LADDER, ladderTry } from '../../content/ladder.js';
 import { MERGE_V1 } from './mergeFlag.js';
 import { resolveDayMasterReading } from '../reading/readingResolve.js';
 import { resolvePositions } from '../reading/positionsResolve.js';
@@ -53,7 +53,7 @@ import { K2_FUNCTIONS } from '../../content/k2.js';
 import { JOURNEY_DEFS } from './journeyDefs.js';
 import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
-import { EnergyLadder, EnergyMeasure, EnergyTile, FunctionTile, RelationMark, PAIR_ART, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
+import { EnergyLadder, EnergyMeasure, EnergyTile, FunctionTile, RemedyDeep, remedyTease, RelationMark, PAIR_ART, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
 import { WheelMotion, WheelFocus, wheelSeat } from './WheelMotion.jsx';
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
@@ -1030,7 +1030,9 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     {/* EP1 (owner 2026-12-03): "there should be only 2 tiles on one single page". The energy, then its function. */}
                     <EnergyTile s={elScreen} r={{ ...m.byEl[elScreen.el], head: merged?.rows[elScreen.el]?.head }} strip={stripPage.painted ? stripPage.src : null}
                       nature={merged ? energyNature(m.stem, m.core.name, merged.rows[elScreen.el]) : ''} sealSrc={sealSrc} coreEl={m.core.el} Use={Use} InkDot={InkDot} onOpen={() => openSec('mech')} />
-                    <FunctionTile s={elScreen} m={m} MetricBars={MetricBars} Use={Use} onOpen={() => openSec('fn')} />
+                    <FunctionTile s={elScreen} m={m} MetricBars={MetricBars} Use={Use} onOpen={() => openSec('fn')}
+                      pill={merged ? <Pill row={merged.rows[elScreen.el]} it Use={Use} /> : null}
+                      tease={merged ? remedyTease(elScreen, ladderTry(merged.rows[elScreen.el].fn, merged.rows[elScreen.el].pole, merged.rows[elScreen.el].volume)) : ''} />
                   </>
                 ) : EJ_LIVE ? (
                   <>
@@ -1152,7 +1154,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                       <h2 className="paper-h">{merged?.rows[elScreen.el]?.head || elScreen.elName}</h2>
                       {m.byEl[elScreen.el].isCore || !elScreen.mech ? <RelationMark core el={elScreen.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} /> : <RelationMark a={elScreen.mech.a} b={elScreen.mech.b} verb={elScreen.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} />}
                     </div>
-                    {merged ? <EnergyRungs pick={[0, 2, 3, 4]} stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
+                    {merged ? <EnergyRungs pick={[0, 2, 3]} stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
                   </>
                 ) : null}
                 {elSec === 'mech' && elScreen.mech && (
@@ -1164,7 +1166,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         (Thumbnail removed — it already covers rungs above.) */}
                     {elScreen.mech.classic && <p className="el-classic" aria-hidden="true">「{elScreen.mech.classic}」</p>}
                     <p className="body2 el-mechbase" style={{ margin: '8px 0 0' }}>{elScreen.mech.base}</p>
-                    {elScreen.mech.turn && (
+                    {elScreen.mech.turn && !DP2 && (
                       <div className="el-mechturn" style={{ borderLeft: `3px solid var(--${elScreen.el}Deep)` }}>
                         <span className="laylab el-verdlab" style={{ fontWeight: 600, color: `var(--${elScreen.el}Deep)` }}>{elScreen.mech.turnLab}</span>
                         <p className="body2" style={{ margin: 0 }}>{elScreen.mech.turn}</p>
@@ -1278,6 +1280,9 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                           {/* EP2 (owner 2026-12-03: "a deeper-dive explanation of the metrics"): each measure on its own, with the one
                               line that says what it measures (the station's ask line) and where the reader stands on it. */}
                           <MeasureDeep mt={elScreen.fnReading.metrics} fnLabel={elScreen.fnLabel} />
+                          {merged ? <RemedyDeep s={elScreen} pole={merged.rows[elScreen.el].pole} pill={<Pill row={merged.rows[elScreen.el]} it Use={Use} />}
+                            tryLine={ladderTry(merged.rows[elScreen.el].fn, merged.rows[elScreen.el].pole, merged.rows[elScreen.el].volume)}
+                            onEnergy={(el) => goElement(el)} onDomain={(d) => openDomain(d, 'elsec')} Use={Use} InkDot={InkDot} DOM={DOM} /> : null}
                         </>
                       );
                       return chips.length ? (
