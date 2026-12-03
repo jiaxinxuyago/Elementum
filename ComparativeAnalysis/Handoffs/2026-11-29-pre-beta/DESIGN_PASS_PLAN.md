@@ -1242,3 +1242,9 @@ The simpler variation, as briefed (the director's definition of "simpler", to be
 3. Open forms kept: they are the signature of the set.
 4. One wash plane kept, smaller and only under the main mass.
 5. No inner detail that does not carry the meaning.
+
+#### ICR-4, the page rebuilt on the owner's feedback
+
+https://claude.ai/artifact/HPU1UGBPPwsF8KzDAhkEh7 (Version 2). Collection one in two variations, side by side and on three real screens: A, the full brush (2.47 strokes an icon, dry-brush hairs), and B, the simpler brush (2.00 strokes an icon, gentler press and flick, no hairs, a lighter grain). Both share one optical size (median ink share 0.167 and 0.166 at 24 px). The frame icons are shown as kept. The generator is `icon2/brush3.py` in the scratchpad, with B as its second profile.
+Weak spots, said on the page: Stamina and Action in both (they read only from 24 px up), Intimacy at 16 px in both, and B's Who gives, which reads like a key.
+Rulings asked: ICR-5 (A, B, or single swaps between them) and ICR-2 (one sprite file for collection one).
