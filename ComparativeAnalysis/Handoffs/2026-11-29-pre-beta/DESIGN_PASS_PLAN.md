@@ -557,3 +557,30 @@ The owner's words: "From the first glace, I will give the onboarding, revelation
 - **EP1.** An energy page is two tiles and nothing else: the energy tile (painting, overview, the relation mark) and the function tile (the function, three keywords, the measures). Each opens its own page.
 - **EP2.** The energy tile opens the nature of the energy and its relation to the stem. The function tile opens what the function means, each keyword at length, and each measure explained.
 - **EP3.** The relation is drawn as a mark, not written as an equation. The same mark sits on the energy tile and on the call to action that opens the page.
+
+### Owner's follow-up, 2026-12-03 (EP4)
+
+The owner's words: "Think creatively from a graphic design perspective how can we show the relation formula, give me variants of the formula equation design along with your fixed five energy pages in one artifact."
+
+- One artifact: several drawn variants of the relation mark to pick from, and the five energy pages rebuilt as two tiles each, as real screens.
+
+### Owner's direction, 2026-12-03 (AD, the Almanac day page)
+
+The owner's words: "On the Almanac page, the day page needs some consolidation as well. I want to see one catalogue page showing weights/lifts conditions, and the metrics page. 2 tiles. We can get a page of text reading of both after tapping in to read those (The Pattern Reading Page) More importantly, the metrics measuring days should be very different from years. Please also fix the keyword chips on the top, the red chips doesn't red good and fit into our color scheme, consider another style Days: Energy (Motivation), Mood, Intellect/Instinct, Intimacy, etc, it should be granular analytical metrics that could picture a person's condition of a day."
+
+- **AD1.** The Day page is a catalogue of two tiles: how the day sits with you (weighs to lifts), and the day's measures. Each opens a page of reading.
+- **AD2.** A day is measured by the person's condition, not by life areas: Energy (motivation), Mood, Intellect or Instinct, Intimacy and the like. A year keeps the life areas. These need rules in the engine and a written line for each level.
+- **AD3.** The keyword chips under a headline lose the red. Another style that sits in the colour scheme.
+
+### Verified, 2026-12-03
+
+- Your Circle on the reading tab opens the compatibility page (`#/app-compat`). The door card for Domains, Life Chapters, Stars and the Blueprint opens the Guidance hub (`#/app-guidance`). Both tested by tapping on the dev build.
+
+### Owner's direction, 2026-12-03 (DMR, the Day Master reading sequence)
+
+The owner's words: "Now the day master reading journey has 7 pages and I'd like to see the whole sequence of pages. In my opinion, to avoid repeating the same reading pages, I'd take out the five energy reading from here but focus more on: 1. What is the Blade, what core energy it carrries and what's its characteristics 2. How am I running, what does it mean to me and how should I treat it 3. What are the energy that I need to grow vs to release? What do they represent in me? An overview of catalysts and frictions. Each page should extend to at least a full page of reading with both visual and text elements. I'd expect all three of those have 2 pages each, so the sequence should be 4-6 pages in total". Then: "In the new artifact, show this reading sequence as well".
+
+- **DMR1.** The five energy readings leave this sequence. They are read on the energy pages.
+- **DMR2.** Three topics, two pages each, four to six pages in all: what the Day Master is (its core energy and its character), how the reader is running (what it means and how to treat it), and what to grow against what to release (an overview of catalysts and frictions and what they stand for in the reader).
+- **DMR3.** Every page is at least a full phone page of reading, with a visual and text.
+- **DMR4.** The whole sequence is shown in the new artifact.
