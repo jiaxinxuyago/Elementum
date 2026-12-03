@@ -1,0 +1,131 @@
+/* ===================================================================
+   ELEMENTUM · compatibility, Beta 1 (PR1 · UI-A, owner 2026-12-03 · dev only)
+   The door as a hub of tiles, the reveal as a catalogue of two tiles, and
+   the two reading pages as paper pages (shared/paperPage.css).
+   Everything here is reached only under the dev-only switch: it styles
+   what CompatB1.jsx renders, and nothing else carries these names.
+   =================================================================== */
+.cmp{ --ink:#2B2722; --inkSoft:#4A433B; --inkLight:#857D72; --silkDeep:#ECE2C9; --hair:#CDBE9E; --card:rgba(248,241,225,.92); --bronze:#6b5339;
+  min-height:100%; padding:54px 18px 24px; display:flex; flex-direction:column; gap:12px; color:var(--ink); font-family:'EB Garamond',Georgia,serif; }
+
+/* the way back */
+.cmp-back{ appearance:none; border:0; background:none; padding:0; align-self:flex-start; display:flex; align-items:center; gap:6px; font-family:'EB Garamond',Georgia,serif; font-size:11px; letter-spacing:2.4px; text-transform:uppercase; color:var(--inkLight); cursor:pointer; }
+
+/* a tile: one thing to tap */
+.cmp-tile{ background:var(--card); border:1px solid var(--hair); border-radius:16px; padding:13px 15px 14px; display:flex; flex-direction:column; gap:10px; cursor:pointer; text-align:left; -webkit-tap-highlight-color:transparent; }
+.cmp-tile:focus-visible{ outline:2px solid var(--bronze); outline-offset:2px; }
+.cmp-tile:active{ background:rgba(244,236,218,.96); }
+.cmp-trow{ display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.cmp-ey{ font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--bronze); font-weight:600; }
+.cmp-go{ width:34px; height:34px; border-radius:50%; background:#26221D; color:#F3EDDF; display:flex; align-items:center; justify-content:center; flex:none; box-shadow:0 4px 12px rgba(40,30,20,.28); }
+.cmp-thead{ font-family:'Cormorant Garamond',Georgia,serif; font-size:26px; font-weight:500; line-height:1.08; color:var(--ink); margin-top:-8px; padding-right:44px; text-wrap:balance; }
+.cmp-thead.sm{ font-size:21px; line-height:1.14; }
+.cmp-tline{ font-size:15.5px; line-height:1.42; color:var(--inkSoft); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+
+/* ── the door ── */
+.cmp.cmp-door{ gap:14px; }
+.cmp-hero{ position:relative; margin:-54px -18px 0; height:292px; background:url('/art/compat-hero.png') 50% 32% / cover no-repeat; pointer-events:none;
+  -webkit-mask-image:linear-gradient(to bottom, #000 0, #000 46%, transparent 100%); mask-image:linear-gradient(to bottom, #000 0, #000 46%, transparent 100%); }
+.cmp.cmp-door.has .cmp-hero{ height:232px; }
+.cmp-doorhead{ margin-top:-92px; position:relative; display:flex; flex-direction:column; gap:7px; padding:0 4px; }
+.cmp-ey.line{ display:inline-flex; align-items:center; gap:7px; letter-spacing:2.6px; }
+.cmp-ey.line::before{ content:''; width:18px; height:1px; background:#a04030; }
+.cmp-doorhead h1{ margin:0; font-family:'Cormorant Garamond',Georgia,serif; font-size:33px; font-weight:500; line-height:1.04; color:var(--ink); }
+.cmp-lede{ margin:0; padding:0 4px; font-size:15.5px; line-height:1.55; color:var(--inkSoft); }
+.cmp-person{ flex-direction:row; align-items:center; gap:12px; padding:12px 14px; }
+.cmp-ptxt{ flex:1; min-width:0; display:flex; flex-direction:column; gap:2px; }
+.cmp-ptxt > b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:24px; font-weight:500; line-height:1.08; color:var(--ink); }
+.cmp-ptxt > small{ font-size:14px; line-height:1.3; color:var(--inkLight); }
+.cmp-num{ display:inline-flex; align-items:baseline; font-family:'Cormorant Garamond',Georgia,serif; }
+.cmp-num b{ font-size:24px; font-weight:500; } .cmp-num small{ font-size:11px; color:var(--inkLight); }
+.cmp-num.sm b{ font-size:19px; } .cmp-num.sm small{ font-size:9.5px; }
+.cmp-rite{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; padding:4px 0 2px; }
+.cmp-rite > span{ display:flex; flex-direction:column; align-items:center; gap:6px; text-align:center; min-width:0; }
+.cmp-rite .g{ width:38px; height:38px; border-radius:50%; border:1px solid rgba(107,83,57,.35); background:rgba(248,244,236,.6); display:flex; align-items:center; justify-content:center; font-family:'Noto Serif SC','Songti SC',serif; font-size:17px; line-height:1; color:var(--bronze); }
+.cmp-rite small{ font-family:'Cormorant Garamond',Georgia,serif; font-size:15px; font-weight:600; line-height:1.15; color:var(--ink); text-wrap:balance; }
+.cmp-tfoot{ font-size:12.5px; color:var(--inkLight); }
+.cmp-add.slim{ gap:6px; } .cmp-add.slim .cmp-thead{ font-size:21px; }
+
+/* ── the reveal: the two signs and the number, then two tiles ── */
+.cmp-pair{ display:grid; grid-template-columns:1fr auto 1fr; align-items:center; gap:6px; padding-top:2px; }
+.cmp-who{ display:flex; flex-direction:column; align-items:center; gap:2px; text-align:center; min-width:0; }
+.cmp-lab{ font-size:10px; letter-spacing:2.4px; text-transform:uppercase; color:var(--inkLight); margin-bottom:2px; }
+.cmp-who b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:20px; font-weight:500; line-height:1.05; margin-top:4px; }
+.cmp-who small{ font-size:9.5px; letter-spacing:2px; text-transform:uppercase; color:var(--inkLight); }
+.cmp-bond{ text-align:center; margin-top:-2px; }
+.cmp-bond span{ font-size:10px; letter-spacing:2.5px; text-transform:uppercase; color:var(--bronze); }
+.cmp-bond h1{ margin:1px 0 0; font-family:'Cormorant Garamond',Georgia,serif; font-size:30px; font-weight:500; line-height:1.05; }
+.cmp-tile-fit.painted{ flex-direction:row; padding:0; gap:0; overflow:hidden; }
+.cmp-thumb{ flex:none; width:96px; background-size:cover; background-position:38% 62%; border-right:1px solid color-mix(in srgb, var(--hair) 60%, transparent); }
+.cmp-tbody{ flex:1; min-width:0; display:flex; flex-direction:column; gap:9px; padding:13px 15px 14px; }
+.cmp-tile-fit:not(.painted) .cmp-tbody{ padding:0; }
+.cmp-tile-fit .cmp-thead{ font-size:23px; padding-right:0; }
+
+/* the six measures as one panel */
+.cmp-bars{ gap:10px; padding:11px 13px 9px; border:1px solid rgba(139,115,85,.22); border-radius:12px; background:rgba(107,83,57,.045); }
+.cmp-bars .ink-row{ grid-template-columns:40% 1fr; }
+.cmp-bars .ink-lab{ font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; font-weight:500; color:var(--ink); white-space:nowrap; }
+.cmp-bars .ink-row.style{ align-items:start; padding-top:11px; border-top:1px solid rgba(139,115,85,.2); }
+
+/* ── the tie between the two Day Masters is the shared relation mark (journey/relationMark.css). Layout only here ── */
+.cmp .rm.rm-lg{ align-self:flex-start; margin:4px 0 2px; }
+.cmp .cmp-tile .rm{ margin:0; }
+.cmp-pm-who{ display:flex; justify-content:space-between; padding:0 2px; box-sizing:border-box; }
+.cmp-pm-who > small{ font-family:Cinzel,Georgia,serif; font-size:8px; letter-spacing:1.6px; text-transform:uppercase; color:var(--inkLight); min-width:0; }
+.cmp-pm-who > small.you{ color:#a8402e; }
+
+/* ── the two reading pages are paper pages (UI-A2): words on the ground, no card ── */
+.cmp.cmp-page{ gap:6px; }
+.cmp .paper{ gap:11px; padding:6px 6px 12px; }
+.cmp .paper .paper-art{ margin-top:-14px; }
+.cmp .paper .paper-h{ margin-top:-4px; text-wrap:balance; }
+.cmp-lock{ display:flex; flex-direction:column; align-items:flex-start; gap:10px; margin-top:4px; }
+.cmp-lockgo{ appearance:none; border:0; cursor:pointer; height:40px; padding:0 18px; border-radius:999px; background:#6b5339; color:#F3EDDF; font-family:'EB Garamond',Georgia,serif; font-size:14.5px; display:inline-flex; align-items:center; gap:7px; }
+.cmp-note{ margin:0; font-size:13.5px; line-height:1.4; color:var(--inkLight); }
+/* a plain row with a hairline: a way on, or a door behind the reading */
+.cmp-row{ appearance:none; border:0; background:none; padding:6px 0; width:100%; display:flex; align-items:center; gap:12px; text-align:left; cursor:pointer; color:var(--ink); font-family:'EB Garamond',Georgia,serif; -webkit-tap-highlight-color:transparent; }
+.cmp-rowtxt{ flex:1; min-width:0; display:flex; flex-direction:column; gap:1px; }
+.cmp-rowtxt > small{ font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--bronze); font-weight:600; }
+.cmp-rowtxt > b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:500; line-height:1.15; }
+.cmp-row.door{ padding:11px 0; } .cmp-row.door + .cmp-row.door{ border-top:1px solid color-mix(in srgb, var(--inkLight) 30%, transparent); }
+.cmp-row.door .cmp-rowtxt > b{ font-size:19px; } .cmp-row.door .cmp-rowtxt > small{ font-size:13px; letter-spacing:0; text-transform:none; font-weight:400; color:var(--inkLight); order:2; }
+.cmp-seal{ flex:none; width:30px; height:30px; border-radius:7px; background:#a8402e; color:#f6eedd; display:flex; align-items:center; justify-content:center; font-family:'Noto Serif SC','Songti SC',serif; font-size:15px; line-height:1; }
+.cmp-rowgo{ flex:none; width:30px; height:30px; border-radius:50%; background:#26221D; color:#F3EDDF; display:flex; align-items:center; justify-content:center; transition:transform .2s ease; }
+.cmp-rowgo.open{ transform:rotate(90deg); }
+.cmp-behind{ display:flex; flex-direction:column; gap:2px; }
+/* each measure in words, a hairline between */
+.cmp-measures{ display:flex; flex-direction:column; }
+.cmp-m{ display:flex; flex-direction:column; gap:4px; padding:12px 0 13px; }
+.cmp-m + .cmp-m{ border-top:1px solid color-mix(in srgb, var(--inkLight) 30%, transparent); }
+.cmp-mhead{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+.cmp-mhead > .paper-h2{ margin:0; }
+.cmp-mhead > small{ font-family:Cinzel,Georgia,serif; font-size:9.5px; letter-spacing:1.6px; text-transform:uppercase; color:var(--inkLight); white-space:nowrap; }
+.cmp .paper-data > .cmp-bars{ border:0; background:none; padding:0; }
+.cmp-why{ display:flex; flex-direction:column; gap:12px; padding-top:6px; }
+.cmp-whyrow > b{ font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:18px; color:var(--ink); }
+.cmp-whyrow ul{ margin:3px 0 0; padding:0 0 0 16px; }
+.cmp-whyrow li{ font-size:14.5px; line-height:1.5; color:var(--inkSoft); }
+
+/* a short phone */
+@media (max-height: 700px){
+  .cmp{ gap:9px; }
+  .cmp-hero{ height:232px; } .cmp.cmp-door.has .cmp-hero{ height:180px; }
+  .cmp-doorhead h1{ font-size:29px; } .cmp-lede{ font-size:14.5px; line-height:1.48; }
+  .cmp-who b{ font-size:18px; } .cmp-bond h1{ font-size:26px; }
+  .cmp-tile{ padding:11px 13px 12px; gap:8px; } .cmp-tbody{ padding:11px 13px 12px; gap:7px; }
+  .cmp-tline, .cmp-thead.sm{ display:none; }
+  .cmp-bars{ gap:8px; padding:9px 12px 8px; } .cmp-bars .ink-lab{ font-size:16px; }
+}
+/* the reveal stands above the tab bar on a tall phone: two tiles, no reading text on either */
+.cmp.cmp-cat{ gap:10px; }
+.cmp-tile-meas{ gap:9px; }
+.cmp-tile-meas .cmp-thead.sm{ font-size:19px; line-height:1.15; padding-right:0; margin-top:-6px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.cmp-tile-meas .cmp-bars{ gap:9px; padding:10px 13px 8px; }
+.cmp-tile-meas .cmp-bars .ink-row.style{ padding-top:9px; }
+.cmp.cmp-cat{ gap:9px; } .cmp.cmp-cat .cmp-bond h1{ font-size:28px; }
+/* a short phone: the door's words stand below the dense part of the painting */
+@media (max-height: 700px){
+  .cmp-hero{ -webkit-mask-image:linear-gradient(to bottom, #000 0, #000 30%, transparent 92%); mask-image:linear-gradient(to bottom, #000 0, #000 30%, transparent 92%); }
+  .cmp-doorhead{ margin-top:-64px; }
+  .cmp.cmp-door.has .cmp-doorhead{ margin-top:-52px; }
+}

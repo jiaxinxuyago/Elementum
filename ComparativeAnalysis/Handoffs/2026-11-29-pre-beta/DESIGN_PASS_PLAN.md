@@ -685,3 +685,13 @@ The owner's words: "Can you notify the parent session: Elementum Design Director
 - **EP3 A.** The seal, the stroke and the stack are deleted. `RelationMark` draws the bleed and the cut only. Its styles moved out of `sectionArt.css` into `journey/relationMark.css`, unscoped, so the mark can stand outside the journey stage.
 - **MO1.** Eleven loops in `relationMark.css`: five for 生 (Wood kindles, Fire settles, Earth bears, Metal beads, Water soaks), five for 克 (Wood roots, Fire forges, Earth dams, Metal cuts, Water quenches), and one slow breath for the reader's own energy. 3.2 to 6.2 seconds each, transform, opacity and filter only, still under reduced motion.
 - **UI-A in the documents.** DES_04 §4 ("Page kinds: tiles and paper", "The relation mark and its loops"), DES_15 (the last follow-up), and the design library `Elementum_App/public/Library/Library_Components.html` §11 with live specimens of all ten ties.
+
+### Owner's question, 2026-12-03 (WM, motion on the dominance wheel)
+
+The owner's words, sent with the reading tab's wheel and the sheet for Fire open: "This big wheel when highlighted to play the motion of the relations as well but in a much larger scale and obvious motion, looping until clicked into new pages. What do you think".
+
+- **WM1.** The owner proposes that the wheel itself plays the relation between the highlighted energy and the seal at its centre, larger and plainer than on the small mark, looping until the reader goes to another page. The owner asked for a view, so this is a proposal to answer and to prototype behind the dev-only switch, not yet a ruling. The standing rule still holds: the wheel's drawing is not changed. Only motion is added, and the wheel comes back to its resting drawing.
+
+### Built in the second round, continued
+
+- **CMP, compatibility** (`dashboard/tabs/CompatB1.jsx`, `compatPaper.css`, a branch in `CompatScreen.jsx`, one prop in `App.jsx`). The door is a hub of tiles. The reveal is the two signs, the number in its brush ring and two tiles. Both readings are paper pages. The pair mark uses the shared relation mark classes, so the loops play here too. The reveal's last tile ends at 753 against a tab bar at 768.

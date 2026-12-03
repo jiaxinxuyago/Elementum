@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { ELEMENT_TO_PIGMENT } from '../../../styles/elementPigments.js';
 // ===================================================================
 // ELEMENTUM · CompatScreen  ("Your Circle" — Compatibility, screens-v2)
@@ -19,70 +18,27 @@ import { useUpgrade } from '../UpgradeModal.jsx';
 import { ElementMark, Icon } from '../../shared/icons';
 import { MoodboardArt } from '../VisualTile.jsx';
 import StemSeal, { stemSealSrc } from '../../shared/StemSeal.jsx';
-import { BrushLevel, ThreadEnds, BrushRing } from '../../shared/InkMarks.jsx';
 import { stemArt, elementArt } from '../../../styles/backgrounds.js';
 import { DP2, SectionArt, compatArt } from '../../journey/inkArt.jsx';
+import CompatB1 from './CompatB1.jsx';
+import '../../shared/paperPage.css';
+import './compatPaper.css';
 import {
   ink, inkSoft, inkLight, bronzeDark, gold, silk, cream,
   paperHair, cardstockBg, pigments, withAlpha,
 } from '../../../styles/tokens';
 
 
-const FEEDS_B1 = { water: 'wood', wood: 'fire', fire: 'earth', earth: 'metal', metal: 'water' };
-const CHECKS_B1 = { fire: 'metal', metal: 'wood', wood: 'earth', earth: 'water', water: 'fire' };
-const DOTB1 = (el) => `/concept-arts/dots/dotf-${String(el).toLowerCase()}.png`;
-// the relationship measures: the energy pages' bars (five steps), one plain fact under each, and one two-ended bar
-function CompatBars({ m }) {
-  return (
-    <div className="cb-metrics" role="list" aria-label="How the two of you measure">
-      {m.bars.map((b) => (
-        <div key={b.key} className={`cb-metric${b.kind === 'style' ? ' style' : ''}`} role="listitem">
-          <span className="ink-row cb-mrow" aria-label={b.kind === 'style' ? `${b.label}: nearer ${b.level < 3 ? b.ends[0] : b.level > 3 ? b.ends[1] : 'neither'}` : `${b.label}: level ${b.level} of 5`}>
-            <span className="ink-lab cb-mlab">{b.label}</span>
-            {b.kind === 'style' ? <ThreadEnds at={b.level} ends={b.ends} /> : <BrushLevel level={b.level} />}
-          </span>
-          {b.facts?.[0] ? <span className="cb-mfact">{b.facts[0]}</span> : null}
-        </div>
-      ))}
-    </div>
-  );
-}
-function CompatResultB1({ r, isSeeker, onUnlock, onAgain }) {
-  const [open, setOpen] = useState(false);
-  const a = String(r.user.element).toLowerCase(); const b = String(r.other.element).toLowerCase();
-  // the one line of logic, in the wheel's own words
-  const rel = a === b ? [r.user.element, 'matches', r.other.element] : FEEDS_B1[a] === b ? [r.user.element, 'feeds', r.other.element] : FEEDS_B1[b] === a ? [r.other.element, 'feeds', r.user.element] : CHECKS_B1[a] === b ? [r.user.element, 'shapes', r.other.element] : [r.other.element, 'shapes', r.user.element];
-  const short = (String(r.teaser || r.reading || '').match(/^[^.]*\./) || [''])[0];
-  const who = (label, p) => (
-    <div className="cb-who"><span className="cb-lab">{label}</span><StemSeal stem={p.stem} size={84} /><b>{p.archetype}</b><small>{p.label}</small></div>
-  );
-  return (
-    <main className="cb" style={{ minHeight: '100%', padding: '54px 18px 24px' }}>
-      <div className="cb-pair">{who('You', r.user)}<BrushRing size={66}><span className="cb-ringnum"><b>{r.score}</b><small>%</small></span></BrushRing>{who(r.name, r.other)}</div>
-      <div className="cb-bond"><span>{r.user.element} meets {r.other.element}</span><h1>{r.archetype}</h1>{r.headline ? <p>{r.headline}</p> : null}</div>
-      <div className="cb-rel" aria-label={rel.join(' ')}><span className="cb-dot" style={{ backgroundImage: `url('${DOTB1(rel[0])}')` }} /><b>{rel[0]}</b><em>{rel[1]}</em><b>{rel[2]}</b><span className="cb-dot" style={{ backgroundImage: `url('${DOTB1(rel[2])}')` }} /></div>
-      <section className="cb-card">
-        <div className="dp-open-art"><SectionArt src={compatArt(r.user.element, r.other.element)} shape="band" /></div>
-        {/* MET (owner 2026-12-02): the reveal shows measures, "which reads better than a paragraph of teaser" */}
-        {r.metrics?.bars?.length ? <CompatBars m={r.metrics} /> : open && isSeeker ? null : <p className="cb-tease">{short}</p>}
-        {open && isSeeker ? <p className="cb-read">{r.reading}</p> : null}
-        {open && isSeeker ? null : (
-          <button type="button" className="cb-go" onClick={() => (isSeeker ? setOpen(true) : onUnlock())}>
-            {isSeeker ? 'Read the bond' : <><Icon id="ico-lock" size={14} color="currentColor" /> Read the bond with Seeker</>}<span aria-hidden="true">→</span>
-          </button>
-        )}
-      </section>
-      <button type="button" className="cb-again" onClick={onAgain}>Compare someone else <Icon id="ico-arrow-r" size={15} color="currentColor" /></button>
-    </main>
-  );
-}
-
-export default function CompatScreen({ onStartCompare, onCompareAgain }) {
+export default function CompatScreen({ onStartCompare, onCompareAgain, onOpenCodex }) {
   const { tier, compatResult, setCompatResult } = useChart();
   const { openUpgrade } = useUpgrade();
   const isSeeker = tier !== 'free';
   const result = compatResult;
   const startFresh = (go) => { setCompatResult(null); go && go(); };
+
+  // PR1 · UI-A (owner 2026-12-03, dev only): the door is a hub of tiles, the reveal a catalogue of two tiles, the
+  // readings paper pages. Adding someone does not clear the one already joined: leaving the steps keeps them.
+  if (DP2) return <CompatB1 key={result ? `${result.other?.stem}-${result.score}-${result.metrics?.bars?.map((b) => b.level).join('')}` : 'door'} result={result} tier={tier} onAdd={() => (result ? onCompareAgain : onStartCompare)?.()} onUnlock={() => openUpgrade('the full relationship reading')} onUpgradeAdvisor={() => openUpgrade('Advisor')} onOpenCodex={onOpenCodex} />;
 
   // ── INTRO ─ ceremonial compat-hero invitation ──────────────────
   if (!result) {
@@ -136,10 +92,6 @@ export default function CompatScreen({ onStartCompare, onCompareAgain }) {
       </main>
     );
   }
-
-  // ── RESULT, Beta 1 (owner 2026-12-01, dev link only): the two Day Master signs with no background
-  // thumbnail, one teaser card that opens with the pair's painting and a button to read on, no black box.
-  if (DP2) return <CompatResultB1 r={result} isSeeker={isSeeker} onUnlock={() => openUpgrade('the full relationship reading')} onAgain={() => startFresh(onCompareAgain)} />;
 
   // ── RESULT ─ bridging medallion at the seam ────────────────────
   const r = result;

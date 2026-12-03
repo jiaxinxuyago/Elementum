@@ -698,7 +698,7 @@ export default function App() {
     case 'app-compat':
       rendered = (
         <DashboardShell active="compat" onTabChange={routeTab} bg={SCREEN_BG.compat}>
-          <CompatScreen onStartCompare={goto('compat-friends')} onCompareAgain={goto('compat-friends')} />
+          <CompatScreen onStartCompare={goto('compat-friends')} onCompareAgain={goto('compat-friends')} onOpenCodex={openCodexAt} />
         </DashboardShell>
       );
       break;
