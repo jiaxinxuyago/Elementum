@@ -1132,3 +1132,9 @@ Still open, said plainly.
 MO2 is commit `e6c58de`, replayed on top of the content audit session's pushes and confirmed as the remote's head before that session pushed again. The combined tree passed every gate: eslint 0 errors, regression, build, check exit 0, journey sweep 17 of 17, route sweep clean, and the switch off renders the older pages. Both deploys succeeded, and the dev bundle carries the view transitions.
 
 App Map version 4, same link (https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J). Changed from version 3: the compatibility door shows the reader's three matches (CMD1), and the reveal and measures are recaptured with the ring number computed from the five measures (MMR-3). The day icon figure is now the second pass (IC4). "What changed" adds the motion sweep, the door, the day icons and the measure fixes. The rulings block holds the four still open: ICR-1, ICR-2, ICR-3 and ENG1-LIVE. Every ruling of the list of thirty-four is shown as ruled.
+
+### Owner instruction, 2026-12-03: show only the icons in use (ICR-0)
+
+Owner, verbatim: "Go through the iconography library and on the artifact, remove all the icons we no longer use and only show the icons that is currently in use for our newest designed version"
+
+Read as: the icon page (artifact) and the design library's iconography page (`public/Library/Library_Iconography.html`) both show only the icons a reader meets in the newest design, the build with the design switch on. "In use" is decided by a census of the running build, every screen and journey, not by a search of the code. The icon definitions in the code stay where they are for now: the live site still draws the older screens, and where icons live is ruling ICR-2, still open. What was removed from the two pages is listed, so nothing goes missing without a record.
