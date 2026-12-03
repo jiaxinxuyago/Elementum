@@ -19,7 +19,7 @@
         "id": "bijian_month_stem",
         "key": "比肩在月干",
         "canonical_name": "The Twin at the Month Gate",
-        "value": "If equal footing becomes a rule you never bend, you refuse every lead but your own, even from people who know more."
+        "value": "You make equal footing a rule you never bend, and you refuse every lead but your own, even from people who know more."
       },
       {
         "id": "bijian_month_branch",
@@ -31,7 +31,7 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection."
+        "value": "You guard your independence so hard that closeness becomes a negotiation, with terms attached to your affection."
       },
       {
         "id": "bijian_hour_stem",
@@ -43,7 +43,7 @@
         "id": "bijian_hour_branch",
         "key": "比肩在时支",
         "canonical_name": "The Twin inside the Hour Gate",
-        "value": "If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company."
+        "value": "You pick your people so strictly that your chosen few shrink to none, and you keep your dignity at the cost of your company."
       },
       {
         "id": "jiecai_year_stem",
@@ -67,13 +67,13 @@
         "id": "jiecai_month_branch",
         "key": "劫财在月支",
         "canonical_name": "The Rival inside the Month Gate",
-        "value": "If taking risks becomes who you are, you start betting to feel real rather than to win."
+        "value": "You make risk into who you are, and you start betting to feel real rather than to win."
       },
       {
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love."
+        "value": "You turn passion into rivalry, win the argument and lose the evening with the person you love."
       },
       {
         "id": "jiecai_hour_stem",
@@ -91,7 +91,7 @@
         "id": "shishen_year_stem",
         "key": "食神在年干",
         "canonical_name": "The Artisan at the Year Gate",
-        "value": "If you let charm do all your work, people like you everywhere you go but few of them really know you."
+        "value": "Charm does all your work, and people like you everywhere you go while few of them really know you."
       },
       {
         "id": "shishen_year_branch",
@@ -103,7 +103,7 @@
         "id": "shishen_month_stem",
         "key": "食神在月干",
         "canonical_name": "The Artisan at the Month Gate",
-        "value": "If pleasantness becomes your whole method, you stop making progress and end up loved in every meeting but absent from every decision."
+        "value": "You make pleasantness your whole method and stop making progress, loved in every meeting but absent from every decision."
       },
       {
         "id": "shishen_month_branch",
@@ -121,151 +121,151 @@
         "id": "shishen_hour_stem",
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
-        "value": "When you overdo the giving, you hide behind it and hand people presents in place of your presence."
+        "value": "You overdo the giving and hide behind it, handing people presents in place of your presence."
       },
       {
         "id": "shishen_hour_branch",
         "key": "食神在时支",
         "canonical_name": "The Artisan inside the Hour Gate",
-        "value": "When you let ease pile up, it settles on you like sediment, and you sink slowly into a cosy stillness."
+        "value": "You let ease pile up until it settles on you like sediment, and you sink slowly into a cosy stillness."
       },
       {
         "id": "shangguan_year_stem",
         "key": "伤官在年干",
         "canonical_name": "The Virtuoso at the Year Gate",
-        "value": "When your brilliance runs too strong, you need an audience, and good work that goes unseen feels wasted to you."
+        "value": "You need an audience when your brilliance runs too strong, and good work that goes unseen feels wasted to you."
       },
       {
         "id": "shangguan_year_branch",
         "key": "伤官在年支",
         "canonical_name": "The Virtuoso inside the Year Gate",
-        "value": "If your rebel streak takes over, you need a cage to push against, and freedom feels empty without something to refuse."
+        "value": "You need a cage to push against once your rebel streak takes over, and freedom feels empty without something to refuse."
       },
       {
         "id": "shangguan_month_stem",
         "key": "伤官在月干",
         "canonical_name": "The Virtuoso at the Month Gate",
-        "value": "When performing takes over, you keep the show running all day and need applause even at breakfast."
+        "value": "You keep the show running all day once performing takes over, and you need applause even at breakfast."
       },
       {
         "id": "shangguan_month_branch",
         "key": "伤官在月支",
         "canonical_name": "The Virtuoso inside the Month Gate",
-        "value": "When your inner editor turns on you, you revise yourself endlessly and do not let yourself reach a final draft."
+        "value": "You turn your inner editor on yourself, revising endlessly and never letting yourself reach a final draft."
       },
       {
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "When your critical eye takes over, you start reviewing the person you love and turn your home into a stage with one harsh critic."
+        "value": "Your critical eye takes over, and you stop enjoying the person you love and start marking their work."
       },
       {
         "id": "shangguan_hour_stem",
         "key": "伤官在时干",
         "canonical_name": "The Virtuoso at the Hour Gate",
-        "value": "When having the last word becomes your only goal, you end up right, loud and alone."
+        "value": "You make the last word your only goal, and you end up right, loud and alone."
       },
       {
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "If your wit runs unchecked, you keep people at a distance with it and end up delivering brilliant commentary to empty chairs."
+        "value": "You keep people at a distance with unchecked wit, delivering brilliant commentary to empty chairs."
       },
       {
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "When your generosity turns into a show, being seen to give becomes the reason you give."
+        "value": "You turn your generosity into a show, and being seen to give becomes the reason you give."
       },
       {
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "When you mistake restlessness for purpose, you keep leaving and rarely let yourself arrive."
+        "value": "You mistake restlessness for purpose, and you keep leaving and rarely let yourself arrive."
       },
       {
         "id": "piancai_month_stem",
         "key": "偏财在月干",
         "canonical_name": "The Horizon at the Month Gate",
-        "value": "When the chase takes over, you keep hunting because no amount feels like enough, and the next opening sounds louder than what you hold."
+        "value": "You keep hunting once the chase takes over, because no amount feels like enough and the next opening sounds louder than what you hold."
       },
       {
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "When your nose for the next deal runs too hot, you gamble your own harvest, staking each win again until it is gone."
+        "value": "You gamble your own harvest once your nose for the next deal runs too hot, staking each win again until it is gone."
       },
       {
         "id": "piancai_day_branch",
         "key": "偏财在日支",
         "canonical_name": "The Horizon inside the Day Gate",
-        "value": "When your eye for openings comes home with you, your charm turns into a trade, and you price affection without either of you saying so."
+        "value": "You bring your eye for openings home with you, and your charm turns into a trade that prices affection without a word said."
       },
       {
         "id": "piancai_hour_stem",
         "key": "偏财在时干",
         "canonical_name": "The Horizon at the Hour Gate",
-        "value": "When you chase the next opening too hard, you keep moving and set no date for landing anywhere."
+        "value": "You chase the next opening so hard that you keep moving and set no date for landing anywhere."
       },
       {
         "id": "piancai_hour_branch",
         "key": "偏财在时支",
         "canonical_name": "The Horizon inside the Hour Gate",
-        "value": "When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people."
+        "value": "You keep making the rounds until the travel takes the place of real contact, paying many visits and truly sitting down with few people."
       },
       {
         "id": "zhengcai_year_stem",
         "key": "正财在年干",
         "canonical_name": "The Steward at the Year Gate",
-        "value": "If you let prudence turn miserly, you save your joy for a rainy day and then leave that day off the calendar."
+        "value": "You turn prudence miserly, saving your joy for a rainy day and then leaving that day off the calendar."
       },
       {
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "When thrift turns into the worry you absorbed at home, you save out of fear instead of for a plan, and the money stops feeling like safety."
+        "value": "You save out of fear instead of for a plan once thrift turns into the worry you absorbed at home, and the money stops feeling like safety."
       },
       {
         "id": "zhengcai_month_stem",
         "key": "正财在月干",
         "canonical_name": "The Steward at the Month Gate",
-        "value": "When you let being dependable become your whole identity, people need you in every corner and celebrate you in none."
+        "value": "You make being dependable your whole identity, needed in every corner and celebrated in none."
       },
       {
         "id": "zhengcai_month_branch",
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
-        "value": "Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself."
+        "value": "You turn earning into hoarding, keeping the value of your work from the people around you and even from yourself."
       },
       {
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "When your caring goes too far, it turns into plain upkeep, and you keep a perfect house that nobody feels at home in."
+        "value": "Your caring turns into plain upkeep, and you keep everything perfect while nobody near you feels at ease."
       },
       {
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "When you rank the balance above your evenings, you put off comfort in the very years you were saving for."
+        "value": "You rank the balance above your evenings and put off comfort you have already earned."
       },
       {
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "When providing goes too far, you let the arrangements have the last word and say your love only through what you have set up."
+        "value": "You let providing stand in for you, and you say your love only through what you pay for."
       },
       {
         "id": "qisha_year_stem",
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
-        "value": "When you demand respect above all, you make it the only currency you deal in and price warmth out of every exchange."
+        "value": "You demand respect above all, making it the only currency you deal in and pricing warmth out of every exchange."
       },
       {
         "id": "qisha_year_branch",
         "key": "七杀在年支",
         "canonical_name": "The General inside the Year Gate",
-        "value": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis, because crisis feels like home."
+        "value": "You go looking for new battles once your survival instinct runs too hot, turning calm into crisis because crisis feels like home."
       },
       {
         "id": "qisha_month_stem",
@@ -277,55 +277,55 @@
         "id": "qisha_month_branch",
         "key": "七杀在月支",
         "canonical_name": "The General inside the Month Gate",
-        "value": "If difficulty becomes your drug, you walk away from peace to get back the weight you know."
+        "value": "You make difficulty your drug, and you walk away from peace to get back the weight you know."
       },
       {
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "When your appetite for a fight goes too far, you turn home into a battlefield and fight to win arguments while your love loses ground."
+        "value": "You take your appetite for a fight too far and turn home into a battlefield, winning arguments while your love loses ground."
       },
       {
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "When your commanding side runs too strong, you cannot stand down, and you manage times of peace instead of enjoying them."
+        "value": "You cannot stand down once your commanding side runs too strong, and you manage times of peace instead of enjoying them."
       },
       {
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "When you protect your family too hard, you hem them in, and the people you love end up safe but short of air."
+        "value": "You protect your family so hard that you hem them in, and the people you love end up safe but short of air."
       },
       {
         "id": "zhengguan_year_stem",
         "key": "正官在年干",
         "canonical_name": "The Magistrate at the Year Gate",
-        "value": "When your family name starts wearing you, you arrange your whole life for an audience of ancestors."
+        "value": "You wear your family name so heavily that you arrange your whole life for an audience of ancestors."
       },
       {
         "id": "zhengguan_year_branch",
         "key": "正官在年支",
         "canonical_name": "The Magistrate inside the Year Gate",
-        "value": "When your conscience gets too strict, you guard yourself like a warden and punish each small mistake long after everyone else has forgotten it."
+        "value": "You guard yourself like a warden once your conscience gets too strict, punishing each small mistake long after everyone else has forgotten it."
       },
       {
         "id": "zhengguan_month_stem",
         "key": "正官在月干",
         "canonical_name": "The Magistrate at the Month Gate",
-        "value": "When you lean too hard on your job title, you let it stand in for who you are and stop tending the person behind it."
+        "value": "You lean so hard on your job title that it stands in for who you are, and you stop tending the person behind it."
       },
       {
         "id": "zhengguan_month_branch",
         "key": "正官在月支",
         "canonical_name": "The Magistrate inside the Month Gate",
-        "value": "If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement."
+        "value": "You cling to the safety of your workplace until you are held in more than held up, and security starts to feel like confinement."
       },
       {
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "When you let a promise outweigh the person you made it to, you see to every duty at home and take that person for granted."
+        "value": "You weigh a promise above the person you made it to, seeing to every duty and taking that person for granted."
       },
       {
         "id": "zhengguan_hour_stem",
@@ -337,13 +337,13 @@
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "If good repair becomes your whole later life, you keep it maintained and correct and leave it unlived."
+        "value": "You make good repair your whole later life, keeping it maintained and correct and leaving it unlived."
       },
       {
         "id": "pianyin_year_stem",
         "key": "偏印在年干",
         "canonical_name": "The Alchemist at the Year Gate",
-        "value": "When you make your difference into a fortress, few people understand you and even fewer try to come near."
+        "value": "You make your difference into a fortress, and few people understand you while even fewer try to come near."
       },
       {
         "id": "pianyin_year_branch",
@@ -361,67 +361,67 @@
         "id": "pianyin_month_branch",
         "key": "偏印在月支",
         "canonical_name": "The Alchemist inside the Month Gate",
-        "value": "If you trust your insight too far, it sours into suspicion and you see motives in what is only a passing mood."
+        "value": "You trust your insight too far, and it sours into suspicion until you see motives in what is only a passing mood."
       },
       {
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "When you let your moods take over, you set the weather for the whole house and everyone else has to live under it."
+        "value": "You let a mood set the weather at home, and the people around you have to live under it."
       },
       {
         "id": "pianyin_hour_stem",
         "key": "偏印在时干",
         "canonical_name": "The Alchemist at the Hour Gate",
-        "value": "If you lose yourself in your method, people consult you but almost none of them keep you company."
+        "value": "You lose yourself in your method, and people consult you while almost none of them keep you company."
       },
       {
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "When you go too deep into your own quiet, you become a well with no bucket, and in time people stop coming to draw from it."
+        "value": "You go so deep into your own quiet that you become a well with no bucket, and in time people stop coming to draw from it."
       },
       {
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "When your trust in being looked after runs too deep, you wait to be rescued and put your own ability on hold until someone arrives."
+        "value": "You trust in being looked after so deeply that you wait to be rescued, putting your own ability on hold until someone arrives."
       },
       {
         "id": "zhengyin_year_branch",
         "key": "正印在年支",
         "canonical_name": "The Sage inside the Year Gate",
-        "value": "When you cling to being held, it turns into being kept, and you give up growing in exchange for feeling safe."
+        "value": "You cling to being held until it turns into being kept, and you give up growing in exchange for feeling safe."
       },
       {
         "id": "zhengyin_month_stem",
         "key": "正印在月干",
         "canonical_name": "The Sage at the Month Gate",
-        "value": "When your credibility tips into caretaking, everyone trusts you with their troubles and you trust nobody with yours."
+        "value": "Your credibility tips into caretaking, and everyone trusts you with their troubles while you trust nobody with yours."
       },
       {
         "id": "zhengyin_month_branch",
         "key": "正印在月支",
         "canonical_name": "The Sage inside the Month Gate",
-        "value": "When preparation takes over, you make it your profession and stay forever nearly ready."
+        "value": "You make preparation your profession and stay forever nearly ready."
       },
       {
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "When being cared for gets too comfortable, you stop carrying your share, treat the love you are given as a service and assume it will keep coming."
+        "value": "You get so comfortable being cared for that you stop carrying your share, treating the love you are given as a service that will keep coming."
       },
       {
         "id": "zhengyin_hour_stem",
         "key": "正印在时干",
         "canonical_name": "The Sage at the Hour Gate",
-        "value": "If you let yourself become the family archive, every visit turns into a lesson and the hugs get fewer."
+        "value": "You become the family archive, and every visit turns into a lesson while the hugs get fewer."
       },
       {
         "id": "zhengyin_hour_branch",
         "key": "正印在时支",
         "canonical_name": "The Sage inside the Hour Gate",
-        "value": "When you let others shelter you too completely, you stop facing the weather and end up protected from life itself."
+        "value": "You let others shelter you so completely that you stop facing the weather and end up protected from life itself."
       }
     ]
   }

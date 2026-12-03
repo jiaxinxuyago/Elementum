@@ -20,28 +20,28 @@
       "Wealth"
     ],
     "defline": "The Steward lives inside your Month Gate. Your working years rest on steady effort and money you have plainly earned.",
-    "reading": "You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
+    "reading": "You want to build something that lasts, a skill kept up and savings that grow each year. You trust only what you have earned yourself, and you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
     "teaser": "You stand on earned ground at work, with income you could account for line by line.",
     "domain_readings": {
       "Career": "At work you put in the slow, honest hours, keeping your skills sharp and finishing what you take on. You grow in your career the way a farmer’s field grows, season by season and a little more each year. Your character is the business model, and you trust it over any shortcut.",
-      "Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess later on. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you."
+      "Wealth": "You grow your money slowly and on purpose, slower than you want at first and further than you would guess later on. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you."
     },
     "life_chapter": null,
     "relations": "Your people are the colleagues and classmates you keep for the long haul, the ones who speak warmly of you when it counts. You hold on to work friendships the way other people hold on to photographs. Your network does not dazzle or fail, because you keep in touch year after year.",
-    "turn_catalyst": "When you delay the slow work, your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient.",
+    "turn_catalyst": "You delay the slow work, and your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient.",
     "turn_friction": "When you keep building without a pause, you maintain things out of compulsion and treat rest as a risk. Put a fallow season with no new projects on your calendar.",
-    "shadow_line": "Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself.",
+    "shadow_line": "You turn earning into hoarding, keeping the value of your work from the people around you and even from yourself.",
     "health_line": "Your body runs on routine the way machinery runs on oil. You stay well through small daily habits that keep little strains from growing into big ones.",
     "domain_climb": {
       "Career": {
         "headline": "Every step you earn at work, you keep.",
-        "recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you.",
-        "lived": "Your working life has moved forward one step at a time since your late teens, with each job adding a skill you kept. Your pay has risen with every one of those skills, earned in full and owed to nobody.",
-        "lived_past": "From sixteen to your mid-thirties your working life moved forward one step at a time, with each job adding a skill you kept. Your pay rose with every one of those skills, earned in full and owed to nobody."
+        "recognition": "You do your best work in a job that lets you stay and get better, with clear tasks and fair pay. You value what you are able to explain and defend, and you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you.",
+        "lived": "Since your late teens you have moved forward one step at a time, keeping a skill from each class and each post you held. You have raised your earnings with every one of those skills, earned in full and owed to nobody.",
+        "lived_past": "From sixteen to your mid-thirties you moved forward one step at a time, keeping a skill from each post you held. You raised your earnings with every one of those skills, earned in full and owed to nobody."
       },
       "Wealth": {
         "headline": "Your savings grow quietly, year after year.",
-        "recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. You stay safe through caution, and a good year feels to you like relief more than joy.",
+        "recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Security is what you are working for, and you spend only after you have counted what will be left. You stay safe through caution, and a good year feels to you like relief more than joy.",
         "lived": "Even in lean months you have put money aside since your late teens, and your savings have grown more than people expected. You have turned down exciting offers that asked too much risk, and none of those refusals has cost you a night of sleep.",
         "lived_past": "You put money aside even in the lean months from your late teens to your mid-thirties, and your savings grew more than people expected. You turned down exciting offers that asked too much risk, and none of those refusals cost you a night of sleep."
       }
@@ -89,6 +89,16 @@
         "health_line": "Your body runs on routine the way machinery runs on oil. Keep up the small daily habits so little strains do not grow into big ones.",
         "domain_readings.Career": "At work you run on what you have earned, with income you could explain, skills you maintain and promises you keep. Your career rewards you the way soil rewards a farmer, season by season and more each year. Pass on ventures that would make you someone else, because your character is the business model.",
         "domain_readings.Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess by the end. Patience with compounding is what drives you, and it powers your middle years quietly. Keep that patience safe from exciting bets, because each boring year you have is secretly a very good one."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "You do your best work in a job you can stay in and get better at, with clear tasks and fair pay. Because you value what you can explain and defend, you distrust shortcuts and the people who take them. Underrated in the early years of any role, you outlast most of the people who doubted you.",
+        "domain_climb.Wealth.recognition": "You save a part of everything you earn, and a steady rise in your accounts pleases you more than any sudden gain. Because security is what you are working for, you spend only after you have counted what will be left. You stay safe through caution, and a good year feels to you like relief more than joy.",
+        "reading": "You want to build something that lasts, a skill kept up and savings that grow each year. Because you trust only what you have earned yourself, you turn down quick gains that would ask you to become someone else. Your progress at work looks slow at first and surprises people later. The cost is a tight grip, and you take less pleasure in what you have built than it could give you.",
+        "shadow_line": "Once earning turns into hoarding, you keep the value of your work from the people around you and even from yourself.",
+        "turn_catalyst": "When you delay the slow work, your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient.",
+        "domain_climb.Career.lived": "Your working life has moved forward one step at a time since your late teens, with each job adding a skill you kept. Your pay has risen with every one of those skills, earned in full and owed to nobody.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties your working life moved forward one step at a time, with each job adding a skill you kept. Your pay rose with every one of those skills, earned in full and owed to nobody.",
+        "domain_readings.Wealth": "You grow your money along an unfashionably smooth line, slower than you want at first and further than you would guess later on. Patience is what drives you, and you keep it safe from exciting bets. Each boring year you put in is secretly a very good one for you."
       }
     }
   },
@@ -303,6 +313,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-251); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-252); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-253); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-254); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-255); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-026 (DOM-473); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-026 (DOM-474); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-029 (DOM-498); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

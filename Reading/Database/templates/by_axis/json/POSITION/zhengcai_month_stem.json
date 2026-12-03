@@ -20,29 +20,29 @@
       "Wealth"
     ],
     "defline": "The Steward stands at your Month Gate, in plain view. At work you are known as the one trusted with the money.",
-    "reading": "In every place you work you are handed the budget, the accounts and the jobs that need careful hands. Because being relied on tells you that you matter, you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says, and you rarely ask for credit.",
+    "reading": "In every place you work or study you are handed the jobs that need careful hands, the rota, the shared money or the thing that must not go wrong. Being relied on tells you that you matter, and you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says, and you rarely ask for credit.",
     "teaser": "You choose steady roles with real budgets over flashier work, and you keep the value in your care safe.",
     "domain_readings": {
-      "Career": "At work you keep the books straight, because you check the figures nobody else bothers to check. In roles that look after money you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes.",
+      "Career": "At work you are the one who checks what nobody else bothers to check, and the things in your care stay straight. In roles that look after something of value you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes.",
       "Wealth": "You build wealth along a smooth line, banking your salary and saving from each raise, while other people spike and crash. Patience rewards you and borrowed excitement costs you, so you keep to steady work and steady saving. Your line keeps rising, because for you predictability is the thing that pays."
     },
     "life_chapter": null,
     "relations": "At work your people are the bosses who hand you the books and the colleagues who come to you when the numbers go wrong. Being trusted is your standing with them. Any trust you leave unpriced turns into furniture people stop noticing.",
     "turn_catalyst": "If you leave the trust you have earned unclaimed, your reliable work stays invisible. Ask for the raise this quarter, because the ledger of your work supports the request.",
-    "turn_friction": "When looking after the money swallows you, you balance other people’s books and leave your own evenings out. Give two hours back to yourself each night.",
-    "shadow_line": "When you let being dependable become your whole identity, people need you in every corner and celebrate you in none.",
+    "turn_friction": "You get swallowed by looking after other people’s affairs, and your own evenings go missing. Give two hours back to yourself each night.",
+    "shadow_line": "You make being dependable your whole identity, needed in every corner and celebrated in none.",
     "health_line": "You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Regular sleep keeps your energy solvent.",
     "domain_climb": {
       "Career": {
         "headline": "You are the one trusted with the books.",
-        "recognition": "You notice the figure that does not add up before anyone else opens the file, and things run better near your desk. Because steady work is what you offer, you take on extra tasks without asking for a raise. You carry more of the work than your pay shows, and the whole team runs on your numbers.",
-        "lived": "You have been given responsibility early in every job since your late teens, a budget or a set of keys or a team's accounts. Your promotions have come steadily, each one a little later than your work deserved.",
-        "lived_past": "From sixteen to your mid-thirties you were given responsibility early in every job, a budget or a set of keys or a team's accounts. Your promotions came steadily, each one a little later than your work deserved."
+        "recognition": "You notice the figure that does not add up before anyone else opens the file, and things run better near your desk. Steady work is what you offer, and you take on extra tasks without asking for a raise. You carry more of the work than your pay shows, and the whole team runs on your numbers.",
+        "lived": "Since your late teens you have been handed the money to mind in each place you studied or worked, a club’s budget or a shop till or a team’s accounts. Your pay has gone up in small steps, each one a little later than your work deserved.",
+        "lived_past": "From sixteen to your mid-thirties you were handed the money to mind in each place you studied or worked, a club’s budget or a shop till or a team’s accounts. Your pay went up in small steps, each one a little later than your work deserved."
       },
       "Wealth": {
         "headline": "Your money arrives on time and keeps arriving.",
-        "recognition": "You earn a regular income and build on it month by month, with raises won through steady work. Because predictability makes you feel safe, you distrust any money that comes too easily. You grow your money in a straight line, the shape you like best.",
-        "lived": "Since your late teens you have counted on a salary, raised a step at a time and known well in advance. You have built a habit of planning each year before it starts and keeping to the plan in lean months and good ones.",
+        "recognition": "You earn a regular income and build on it month by month, with raises won through steady work. You feel safe with what you are able to predict, and you distrust any money that comes too easily. You grow your money in a straight line, the shape you like best.",
+        "lived": "Since your late teens you have counted on regular money, an allowance or a wage raised a step at a time and known well in advance. You have built a habit of planning each year before it starts and keeping to the plan in lean months and good ones.",
         "lived_past": "Through your Rising Chapter you counted on a salary, raised a step at a time and known well in advance. You built a habit of planning each year before it started and kept to the plan in lean months and good ones."
       }
     },
@@ -90,6 +90,17 @@
         "health_line": "You run your energy on the same schedule as your money, with steady deposits and rare withdrawals. Keep your sleep regular and your energy stays solvent.",
         "domain_readings.Career": "At work people rightly trust you with the money, because budgets balance, chaos gets sorted and value stays put when you are near. Roles that look after money pay you in rank and in reputation, and the reputation keeps paying for longer. Charge properly for your reliability, because it is a premium service dressed in modest clothes.",
         "domain_readings.Wealth": "You build wealth on schedule, banking your salary and earning each raise, on a smooth line while other people spike and crash. The pattern rewards your patience and punishes borrowed excitement. Stay in your own lane, with steady work and steady saving. That lane keeps rising, because for you predictability is what pays."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "You notice the figure that does not add up before anyone else opens the file, and things run better near your desk. Because steady work is what you offer, you take on extra tasks without asking for a raise. You carry more of the work than your pay shows, and the whole team runs on your numbers.",
+        "domain_climb.Wealth.recognition": "You earn a regular income and build on it month by month, with raises won through steady work. Because predictability makes you feel safe, you distrust any money that comes too easily. You grow your money in a straight line, the shape you like best.",
+        "shadow_line": "When you let being dependable become your whole identity, people need you in every corner and celebrate you in none.",
+        "turn_friction": "When looking after the money swallows you, you balance other people’s books and leave your own evenings out. Give two hours back to yourself each night.",
+        "reading": "In every place you work you are handed the budget, the accounts and the jobs that need careful hands. Because being relied on tells you that you matter, you take on other people’s messes and sort them without fuss. Your pay rises a step at a time, and every step is one you clearly earned. The cost is that you do more than your job description says, and you rarely ask for credit.",
+        "domain_readings.Career": "At work you keep the books straight, because you check the figures nobody else bothers to check. In roles that look after money you earn steadily, and the trust you build keeps paying you for years. Your reliability is a premium service dressed in modest clothes.",
+        "domain_climb.Wealth.lived": "Since your late teens you have counted on a salary, raised a step at a time and known well in advance. You have built a habit of planning each year before it starts and keeping to the plan in lean months and good ones.",
+        "domain_climb.Career.lived": "You have been given responsibility early in every job since your late teens, a budget or a set of keys or a team's accounts. Your promotions have come steadily, each one a little later than your work deserved.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you were given responsibility early in every job, a budget or a set of keys or a team's accounts. Your promotions came steadily, each one a little later than your work deserved."
       }
     }
   },
@@ -310,6 +321,60 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-256); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-257); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-258); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-259); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-027 (DOM-496); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-028 (DOM-497); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-018 (DOM-534); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-019 (DOM-538); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-019 (DOM-539); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

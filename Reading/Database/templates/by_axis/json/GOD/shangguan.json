@@ -159,6 +159,9 @@
         "decade_lines.Social.heavy.lived": "Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence.",
         "decade_lines.Social.heavy.ahead": "Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point.",
         "decade_lines.Mind.heavy.lived": "Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "decade_lines.Mind.helping.lived": "Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument."
       }
     },
     "ruling_domains": [
@@ -180,7 +183,7 @@
       "Mind": {
         "helping": {
           "ahead": "You turn your thinking outward, and you say in public what you used to keep to yourself. You are quicker and bolder with ideas than at any time before.",
-          "lived": "Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument."
+          "lived": "You had ideas fast and spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument."
         },
         "heavy": {
           "lived": "You turned a restless mind on everything and argued with most ideas that came from above. You rarely felt settled until one project gave all that argument somewhere to go.",
@@ -375,6 +378,12 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Mind.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-435); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

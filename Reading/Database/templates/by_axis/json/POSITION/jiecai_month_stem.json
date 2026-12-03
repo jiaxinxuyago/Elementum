@@ -20,7 +20,7 @@
       "Social"
     ],
     "defline": "The Rival stands at your Month Gate, in plain view. At work people see your nerve before anything else.",
-    "reading": "You volunteer whenever there is a contest to enter, and the classmate or colleague who ranks first is the one you watch. Because winning in the open is how you prove your worth, a quiet success that nobody sees barely counts for you. You take your worst knocks on bets you share with someone else, because their half going wrong drags yours down too.",
+    "reading": "You volunteer whenever there is a contest to enter, and the classmate or colleague who ranks first is the one you watch. You prove your worth by winning in the open, and a quiet success that nobody sees barely counts for you. You take your worst knocks on bets you share with someone else, because their half going wrong drags yours down too.",
     "teaser": "At work and in study you compete the way other people breathe, and everyone around you feels it.",
     "domain_readings": {
       "Career": "You come alive in work and study run as an open contest, with rankings, targets and posted results. You go dull in vague group efforts and sharpen as soon as the stakes are clear. Your nerve unsettles quiet offices, and it is exactly what a scored field pays for.",
@@ -35,13 +35,13 @@
     "domain_climb": {
       "Career": {
         "headline": "You rise fastest where the score is public.",
-        "recognition": "You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. Because you need proof that you are winning, a vague team goal leaves you flat. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race.",
-        "lived": "Since your late teens your hardest rivals at work have also been your partners on joint bids and shared clients. After deals that soured over a loose split, you have learned to settle who gets what before a job begins.",
+        "recognition": "You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. A vague team goal leaves you flat, because you need proof that you are winning. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race.",
+        "lived": "Since your late teens your hardest rivals in class and at work have also been your partners on group projects and joint bids. After a few loose splits went sour, you have learned to settle who gets what before a job begins.",
         "lived_past": "From sixteen to your mid-thirties your hardest rivals at work were also your partners on joint bids and shared clients. After deals that soured over a loose split, you learned to settle who got what before a job began."
       },
       "Social": {
         "headline": "Your circle is full of rivals you respect.",
-        "recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you admire anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+        "recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. You admire anyone who can beat you, and a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
         "lived": "From your late teens you have made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You have built a habit of sharing the prize with whoever came second, and those rivals are the friends who have stayed.",
         "lived_past": "Across your Rising Chapter you made your firmest ties through competition, in teams and courses and workplaces where everyone was ranked. You built a habit of sharing the prize with whoever came second, and those rivals were the friends who stayed."
       }
@@ -90,6 +90,12 @@
         "health_line": "You run on adrenaline at work and pay for it after, because you feel each contest in your body. Cool down as deliberately as you compete.",
         "domain_readings.Career": "You come alive in work run as an open contest, with rankings, commissions and posted results. You go dull in vague group efforts and sharpen when the stakes are clear. Choose fields where your wins are measurable and your own. Your nerve unsettles quiet offices, and it is exactly what the podium pays for.",
         "domain_readings.Social": "You fill your social life through work, making allies fast and competitors faster, and you turn both over quickly. The respect you earn by competing outlasts the friendships it costs you. Keep one competitor close and honoured, because that person is the one colleague sure to tell you the truth."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "You come alive in work that ranks people openly, commissions and targets and anything with a clear winner. Because you need proof that you are winning, a vague team goal leaves you flat. You unsettle quieter colleagues without meaning to, and the teams that suit you are the ones that like a race.",
+        "domain_climb.Social.recognition": "You get close to people by competing with them, over a quiz night or a sales month or a race for the same client. Because you admire anyone who can beat you, a close loss to a friend brings you nearer to them. You keep the friends who win fairly and lose with grace.",
+        "reading": "You volunteer whenever there is a contest to enter, and the classmate or colleague who ranks first is the one you watch. Because winning in the open is how you prove your worth, a quiet success that nobody sees barely counts for you. You take your worst knocks on bets you share with someone else, because their half going wrong drags yours down too.",
+        "domain_climb.Career.lived": "Since your late teens your hardest rivals at work have also been your partners on joint bids and shared clients. After deals that soured over a loose split, you have learned to settle who gets what before a job begins."
       }
     }
   },
@@ -322,6 +328,30 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-072); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-073); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-074); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-018 (DOM-531); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

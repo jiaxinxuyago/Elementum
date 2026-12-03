@@ -30,26 +30,26 @@
     },
     "life_chapter": null,
     "relations": "At work you stand inside a scaffolding of people, with juniors who trust you and seniors who rely on you. Many of your friendships start among these colleagues. The ones you invite beyond the office grow over the years into something like brothers and sisters.",
-    "turn_catalyst": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
+    "turn_catalyst": "You keep clear of institutions and leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
     "turn_friction": "When your workplace becomes who you are, you let the badge outrank the person wearing it. Spend one weekend a month somewhere no one knows your title.",
-    "shadow_line": "If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement.",
+    "shadow_line": "You cling to the safety of your workplace until you are held in more than held up, and security starts to feel like confinement.",
     "health_line": "You stay well on a working rhythm, and regular hours suit your body. When your weekends stay free of the working week, you feel better in both.",
     "domain_climb": {
       "Career": {
         "headline": "Your career grows steadily inside an organisation.",
-        "recognition": "You are at home inside an organisation with fixed rules and a visible ladder, and you climb it by doing every step properly. Because you need to know where you stand, open-ended jobs leave you uneasy, and a clear title settles you. Your reward is lasting rank, and the price is the freedom to move quickly.",
-        "lived": "In each workplace since your late teens you have learned the rules faster than anyone hired with you, and you have kept your word in every post. Your seniors noticed your reliability early, and you were trusted with more than your age suggested.",
+        "recognition": "You are at home inside an organisation with fixed rules and a visible ladder, and you climb it by doing every step properly. You need to know where you stand, and open-ended jobs leave you uneasy until a clear title settles you. Your reward is lasting rank, and the price is the freedom to move quickly.",
+        "lived": "In each class and workplace since your late teens you have learned the rules faster than anyone who started with you, and you have kept your word in every one. Your seniors and tutors noticed your reliability early, and you were trusted with more than your age suggested.",
         "lived_past": "Through your Rising Chapter you learned the rules of each workplace faster than anyone hired with you, and you kept your word in every post. Your seniors noticed your reliability early, trusting you with more than your age suggested."
       },
       "Growth": {
         "headline": "You grow by moving from one framework to the next.",
-        "recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
-        "lived": "Since your late teens you have put one formal step after another behind you, each qualification finished and each rank reached. You have done best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure.",
+        "recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Loyalty runs deep in you, and leaving it for a bigger one feels like a betrayal, which keeps you waiting longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+        "lived": "Since your late teens you have put one formal step after another behind you, each course finished and each level reached. You have done best in the years a school or an employer trusted you with more, when it handed you a clear duty and a clear measure.",
         "lived_past": "From sixteen to your mid-thirties you put one formal step after another behind you, each qualification finished and each rank reached. You did best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
       },
       "Social": {
         "headline": "People rely on you to keep things steady.",
-        "recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
+        "recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Order calms you, and you take on the organising without being asked until people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
         "lived": "Your friendships have grown out of work and shared duties since your late teens, among the colleagues you trusted and the seniors who trusted you. Friends you had no shared task with drifted away, and you kept the ones bound to you by duty for years after the job ended.",
         "lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by duty for years after the job ended, while friends with no shared task drifted away."
       }
@@ -112,6 +112,15 @@
       },
       "retired_2026-12-01_beta1_audit": {
         "domain_climb.Social.lived_past": "You found your friends from sixteen to your mid-thirties through work and shared duties, among the colleagues you trusted and the seniors who trusted you. You kept the ones bound to you by a duty for years after the job ended, while friends with no shared task drifted away."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "You are at home inside an organisation with fixed rules and a visible ladder, and you climb it by doing every step properly. Because you need to know where you stand, open-ended jobs leave you uneasy, and a clear title settles you. Your reward is lasting rank, and the price is the freedom to move quickly.",
+        "domain_climb.Growth.recognition": "You grow inside a framework, a course or a firm or a discipline, until you have learned everything it can teach. Because loyalty runs deep in you, leaving it for a bigger one feels like a betrayal, and you wait longer than you need to. Your growth comes in clear stages, and each one starts when you finally move.",
+        "domain_climb.Social.recognition": "You are the one who keeps a group working, the colleague who remembers what was agreed and the friend who makes the plan happen. Because order calms you, you take on the organising without being asked, and people come to depend on it. Your place in a circle is quiet, though you decide more than anyone gives you credit for.",
+        "shadow_line": "If you cling to the safety of your workplace, you end up held in more than held up, and security starts to feel like confinement.",
+        "turn_catalyst": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building.",
+        "domain_climb.Career.lived": "In each workplace since your late teens you have learned the rules faster than anyone hired with you, and you have kept your word in every post. Your seniors noticed your reliability early, and you were trusted with more than your age suggested.",
+        "domain_climb.Growth.lived": "Since your late teens you have put one formal step after another behind you, each qualification finished and each rank reached. You have done best in the years an organisation trusted you with more, when it handed you a clear duty and a clear measure."
       }
     }
   },
@@ -421,6 +430,48 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
       "date": "2026-12-01",
       "ruling": "Beta 1 content audit 2026-11-30, TWEAK D-021"
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-278); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-279); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-280); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-281); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-282); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-018 (DOM-535); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-018 (DOM-536); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

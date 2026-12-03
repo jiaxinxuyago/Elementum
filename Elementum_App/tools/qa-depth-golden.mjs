@@ -14,7 +14,8 @@ import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
 import { ENERGY_CHAPTER_UNITS } from '../src/content/depthChaptersEnergy.js';
-import { resolveStars } from '../src/components/reading/depthResolve.js';
+import { resolveStars, resolveBlueprint } from '../src/components/reading/depthResolve.js';
+import { DEPTH_UNITS } from '../src/content/depth.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf } from '../src/engine/depth/index.js';
 
 const CHARTS = {
@@ -192,6 +193,21 @@ const reader = (birth, hu = false) => {
   const ld = { year: 1954, month: 5, day: 22, hour: 9, gender: 'male' };
   eq('LC batch 1954-05-22', 'landings', lands(page(ld)), 'frame.year.late bind.year.late clash.day frame.month.late frame.year.late.b clash.month.late');
   eq('LC batch 1954-05-22', 'landings, keys missing', without(/land\.year\..*\.b$/, () => lands(page(ld))), 'frame.year.late bind.year.late clash.day frame.month.late frame.year.late clash.month.late');
+}
+{ // The Domains rewrite batch (2026-12-03). DOM-6 A: a bond line reads its past version once the reader has left the bond's
+  // later gate (after 34 for a Month Gate bond, after 47 for a Day Gate bond), and the line read before when none is written.
+  const bonds = (birth) => { const { chart, opts } = reader(birth); return resolveBlueprint(chart, resolvePositions(chart, false), opts).pairs.bonds.map((b) => b.key.split('· bond.')[1]).join(' '); };
+  const old = { year: 1950, month: 11, day: 18, hour: 3, gender: 'female' }; // 庚寅 丁亥 丁巳 壬寅, aged 76: past the Month and Day Gates, inside the Hour Gate (whose bonds have no past version)
+  eq('DOM-6 1950-11-18', 'bond lines at 76', bonds(old), 'bind.year_month.lived_past punish.year_day.lived_past clash.month_day.lived_past bind.month_hour.lived punish.day_hour.lived');
+  // aged 46: past the Month Gate, still inside the Day Gate, so the Month and Day bond keeps its present-perfect line
+  eq('DOM-6 1980-12-12', 'bond lines at 46', bonds({ year: 1980, month: 12, day: 12, hour: 9, gender: 'female' }), 'punish.year_hour.coming harm.month_day.lived frame.year_month.lived_past');
+  // chart B, aged 36: the same for a self-punishment
+  eq('DOM-6 1990-09-17', 'bond lines at 36', bonds({ year: 1990, month: 9, day: 17, hour: 5, gender: 'male' }), 'selfpunish.month_day.lived clash.month_hour.coming clash.day_hour.coming');
+  // R4-16 A: 辛 born in 子 asks for 丙 first and 壬 second (it read 壬 then 丙, the text's order 壬丙两透); 壬戌 壬子 辛未 癸巳
+  { const { chart } = reader({ year: 1982, month: 12, day: 14, hour: 10, gender: 'male' }); const se = seasonOf(chart, {});
+    eq('R4-16 1982-12-14', 'season needs in order', `${chart.pillars.day.stem}${se.month} ${se.asks.map((a) => `${a.stem}:${a.rank}:${a.state}`).join(' ')}`, '辛子 丙:primary:rooted 壬:primary:shown 戊:secondary:rooted 甲:secondary:absent'); }
+  // every past version is a unit the resolver can reach: 15 for the dated lines that end at the Month or Day Gate, 4 for the undated Year and Month lines
+  eq('DOM-6', 'past versions written', String(Object.keys(DEPTH_UNITS).filter((k) => /· bond\.\w+\.(year_month|year_day|month_day|year_month_day)\.lived_past$/.test(k)).length), '19');
 }
 { // DM-1 A step 1: below the rungs the energy page follows the amount. R = THE REMEDY, E = THE EDGE, - = held back; * = a state line shows.
   const sheet = (birth, hu) => { const { chart, m } = reader(birth, hu); const g = buildMergedModel(m, chart);

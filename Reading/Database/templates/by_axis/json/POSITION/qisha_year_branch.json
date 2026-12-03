@@ -26,28 +26,28 @@
     "domain_readings": {
       "Family": "You grew strong early in a home that did not see how much you carried. As an adult you give the ones you love the protection you went without. That protection lands twice as deep on the days you let your softness show with it.",
       "Growth": "You have been restless in easy times since your first years, because the hidden pressure back then set that pattern. You grow most when you choose difficulty on purpose through training, hard projects and honest stakes, and that turns an old reflex into an engine instead of a weight.",
-      "Health": "Your body kept the records of every early campaign, and you took on the tension along with the strength. You stay strongest when you train under load on purpose and treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
+      "Health": "Your body kept the records of every early campaign, and you took on the tension along with the strength. You train under load on purpose, and you are still learning to treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
     },
     "life_chapter": null,
     "relations": "Your first household pressed on you, and you are tied to your family by the hard stretches you came through, together or on your own. Your ties to them are complicated and load-bearing. What held you and what pressed you both live in that tie, and your strength stays yours either way.",
     "turn_catalyst": "If you keep declining challenges, you leave the resilience you built unused. Volunteer for one hard thing this season, because you miss the heat of being tested.",
-    "turn_friction": "If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly.",
-    "shadow_line": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis, because crisis feels like home.",
+    "turn_friction": "Your guard stays up, and you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly.",
+    "shadow_line": "You go looking for new battles once your survival instinct runs too hot, turning calm into crisis because crisis feels like home.",
     "health_line": "You have deep reserves and spend them in private, so tiredness reaches you before any signal does. Your body stays well when you watch for your own early signs.",
     "domain_climb": {
       "Family": {
         "headline": "You carry more for your family than anyone knows.",
-        "recognition": "At home you fight your family's battles, and you take on their problems before they ask. Because you learned early to carry weight without help, you find it hard to let anyone see you struggle. You are the strength your family leans on, though you have told few of them what it took to build.",
+        "recognition": "At home you fight your family's battles, and you take on their problems before they ask. You learned early to carry weight without help, and you find it hard to let anyone see you struggle. You are the strength your family leans on, though you have told few of them what it took to build.",
         "lived": "In your first years you quietly took on burdens most children never meet, heavy demands and worries beyond your age. By your teens you were the person your household turned to in a bad week, holding firm when others gave way."
       },
       "Growth": {
         "headline": "Hard years are the ones that grow you.",
-        "recognition": "You grow when life is hard, and you lose direction when it gets too easy. Because difficulty was where you first found your strength, you sign up for the harder option by choice, and a year with nothing hard in it leaves you restless. You have done your best learning in stretches other people would call their worst.",
+        "recognition": "You grow when life is hard, and you lose direction when it gets too easy. Difficulty was where you first found your strength, which is why you sign up for the harder option by choice, and a year with nothing hard in it leaves you restless. You have done your best learning in stretches other people would call their worst.",
         "lived": "Each tough season of your childhood left you more capable than the last, at school or at home or in a sport. By your teens you trusted a challenge more than a smooth ride, and went looking for one."
       },
       "Health": {
         "headline": "Your body is strong and holds its strain.",
-        "recognition": "Your body keeps pushing under strain, long after most people would stop. Because you learned as a child to hide how tired you were, you notice you are worn out only when your sleep gets short and your temper with it. You recover well once you finally stop, and the stop comes late every time.",
+        "recognition": "Your body keeps pushing under strain, long after most people would stop. As a child you learned to hide how tired you were, and you notice you are worn out only when your sleep gets short and your temper with it. You recover well once you finally stop, and the stop comes late every time.",
         "lived": "In your first years you were hardy, slow to complain and the last to quit a tough game. Your grit carried you through hard weeks most children never faced, long before you were fifteen."
       }
     },
@@ -106,6 +106,14 @@
         "health_line": "You have deep reserves and spend them in private, so exhaustion reaches you before any signal does. Set up your own warning signs and then heed them.",
         "domain_readings.Family": "You were forged early and in private, under a weight that pressed on you where no one watched. As an adult you give your household the protection you went without. Let them see your softness now and then, because protection that comes with warmth lands twice as deep.",
         "domain_readings.Growth": "You move up in a crisis and grow restless in easy times, because the hidden pressure of your first years set that pattern. Choose difficulty on purpose now through training, hard projects and honest stakes, and you turn that old reflex into an engine instead of a weight."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "At home you fight your family's battles, and you take on their problems before they ask. Because you learned early to carry weight without help, you find it hard to let anyone see you struggle. You are the strength your family leans on, though you have told few of them what it took to build.",
+        "domain_climb.Growth.recognition": "You grow when life is hard, and you lose direction when it gets too easy. Because difficulty was where you first found your strength, you sign up for the harder option by choice, and a year with nothing hard in it leaves you restless. You have done your best learning in stretches other people would call their worst.",
+        "domain_climb.Health.recognition": "Your body keeps pushing under strain, long after most people would stop. Because you learned as a child to hide how tired you were, you notice you are worn out only when your sleep gets short and your temper with it. You recover well once you finally stop, and the stop comes late every time.",
+        "shadow_line": "When your survival instinct runs too hot, you go looking for new battles and turn calm into crisis, because crisis feels like home.",
+        "turn_friction": "If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly.",
+        "domain_readings.Health": "Your body kept the records of every early campaign, and you took on the tension along with the strength. You stay strongest when you train under load on purpose and treat rest as a discipline. When you hold to that, your stamina lasts, and when you let it slip the strain shows in your sleep."
       }
     }
   },
@@ -371,6 +379,42 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-172); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-173); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-174); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-175); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-176); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-402); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

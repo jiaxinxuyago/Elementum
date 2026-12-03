@@ -20,28 +20,28 @@
       "Mind"
     ],
     "defline": "The Alchemist stands at your Month Gate, in plain view. At work you are known as the specialist nobody quite understands.",
-    "reading": "From your first jobs and courses people bring you the problems that have beaten everyone else. Because your thinking catches what training does not teach, you are paid for insight more than for hours. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved, and you are left out of the meeting after it.",
+    "reading": "From your first jobs and courses people bring you the problems that have beaten everyone else. Your thinking catches what training does not teach, and you are paid for insight more than for hours. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved, and you are left out of the meeting after it.",
     "teaser": "You come across at work as the specialist with an odd angle, the one who reads between the lines. You build your work in a niche, not up a ladder.",
     "domain_readings": {
       "Career": "Your name at work grows one solved problem at a time, each one a puzzle others had given up on. Beyond your own field few people know you yet, and staying unknown is the only price you pay for working this way.",
-      "Mind": "Your insight is the tool of your trade, and it needs quiet, independence and a steady supply of unusual material. You notice the most when you are not in company all day, and your sharpest ideas come after a few hours alone."
+      "Mind": "Your insight is the tool of your trade, and it needs quiet, independence and a steady supply of unusual material. You step out of company for a few hours each day, and you come back with your sharpest ideas."
     },
     "life_chapter": null,
     "relations": "Your closest colleagues and classmates are the ones who come to you with a hard problem and stay to talk it through. You make your work friendships over puzzles rather than small talk, and those friendships fade between crises, because gratitude at work has a short memory.",
     "turn_catalyst": "If you play this side down, you have real expertise but no sign on your door saying so. Announce your niche publicly this quarter, by name.",
-    "turn_friction": "When this side takes over, you keep reading people even at dinner and picking apart their motives. Take everyone at face value for one evening this week.",
+    "turn_friction": "You keep reading people even at dinner once this side takes over, picking apart their motives. Take everyone at face value for one evening this week.",
     "shadow_line": "You isolate yourself when your insight goes too far, seeing through the people around you until none of them invite you anywhere.",
     "health_line": "At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Your stamina returns once you have quiet around you.",
     "domain_climb": {
       "Career": {
         "headline": "Your work starts where the standard method fails.",
-        "recognition": "Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. Because your value lies in unusual knowledge, you choose a narrow speciality over a broad ladder, and you lose interest in work anyone could do. You build a name that travels further than your rank, though it travels slowly.",
+        "recognition": "Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. You know that your value lies in unusual knowledge, and you choose a narrow speciality over a broad ladder and lose interest in work anyone could do. You build a name that travels further than your rank, though it travels slowly.",
         "lived": "Work with an odd corner to it has drawn you since your late teens, a niche most people around you ignored. You have watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed.",
         "lived_past": "Between sixteen and your mid-thirties, work with an odd corner to it drew you, a niche most people around you ignored. You watched people easier to explain win the early promotions, then found yourself sent for when their fixes failed."
       },
       "Mind": {
         "headline": "Your mind is your trade, and it needs quiet.",
-        "recognition": "Your mind goes straight to the corner of a subject everyone else skips, the exception or the case that breaks the pattern. Because your best insight comes in private, open offices and constant meetings scatter you within a day. You guard your quiet hours at work more closely than your free time.",
+        "recognition": "Your mind goes straight to the corner of a subject everyone else skips, the exception or the case that breaks the pattern. Your best insight comes in private, and open offices and constant meetings scatter you within a day. You guard your quiet hours at work more closely than your free time.",
         "lived": "Your thinking has set you apart at work since your late teens, quick to reach an odd answer and slow to explain it. You have handed project after project to a finisher once the puzzle was solved, because the finishing bores you.",
         "lived_past": "Through your Rising Chapter your thinking set you apart at work, quick to reach an odd answer and slow to explain it. You handed project after project to a finisher once the puzzle was solved, because the finishing bored you."
       }
@@ -93,6 +93,13 @@
         "health_line": "At work you run on clean fuel or none at all, and noise and interruptions drain you twice as fast. Set up quiet for yourself and your stamina follows.",
         "domain_readings.Career": "Colleagues spot your odd angle first and see you as the specialist who reads between the lines. Your niche pays better than the ladder, and your name grows with every unsolvable problem you crack. Name your speciality in public, because staying unknown is the only price you pay here.",
         "domain_readings.Mind": "Your insight is the tool of your trade, since you are paid for what you notice and you notice what training cannot teach. Protect what it needs, which is quiet, independence and strange new inputs. You read between the lines best when you are not in company all day."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "Colleagues come to you when a problem has stopped making sense, and you find the angle nobody else tried. Because your value lies in unusual knowledge, you choose a narrow speciality over a broad ladder, and you lose interest in work anyone could do. You build a name that travels further than your rank, though it travels slowly.",
+        "domain_climb.Mind.recognition": "Your mind goes straight to the corner of a subject everyone else skips, the exception or the case that breaks the pattern. Because your best insight comes in private, open offices and constant meetings scatter you within a day. You guard your quiet hours at work more closely than your free time.",
+        "reading": "From your first jobs and courses people bring you the problems that have beaten everyone else. Because your thinking catches what training does not teach, you are paid for insight more than for hours. The same oddness keeps you outside the circle that hands out promotions. You are remembered for the problem you solved, and you are left out of the meeting after it.",
+        "turn_friction": "When this side takes over, you keep reading people even at dinner and picking apart their motives. Take everyone at face value for one evening this week.",
+        "domain_readings.Mind": "Your insight is the tool of your trade, and it needs quiet, independence and a steady supply of unusual material. You notice the most when you are not in company all day, and your sharpest ideas come after a few hours alone."
       }
     }
   },
@@ -331,6 +338,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-136); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-137); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-138); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-139); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Mind",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-394); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

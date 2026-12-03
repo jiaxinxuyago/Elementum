@@ -1,0 +1,24 @@
+born 1950-11-18 3:00 female · 庚寅 丁亥 丁巳 壬寅 · read in 2026 at 76 · A Magistrate structure · 正官格
+
+STRUCTURE
+    Your chart is built around duty kept and a role held in public. You do best inside a clear order, with a title and terms written down. You keep your word long after others have bent theirs.   <STRUCTURE zhengguan_ge · reading>
+STATE · Formed.
+    Order runs in your favour, and the duties that land on you come with standing attached. You lean on your good name, because people take your word before they check it.   <STRUCTURE zhengguan_ge · status.formed.none>
+
+SEASON · 十月丁 asks 甲庚
+    You feel a slight chill on your flame in early winter, as the nights draw in. You honour Wood above all for keeping you burning, with Metal as its partner to split the logs, and bring in Earth or Water as the weather demands. You burn warmest through the cold when no soft Earth clings to the wood.   <SEASON ding.hai · reading>
+NEED · first need · 甲, the Sage · inside a branch, not on show
+    Underneath, you draw on a quiet source of learning and care, the steady nourishment your season leans on.   <GOD zhengyin · season_need.rooted>
+NEED · second need · 庚, the Steward · on show
+    You earn steadily and keep good order in plain view, and that careful habit gives the season something solid to hold.   <GOD zhengcai · season_need.shown>
+
+BOND · Month binds with Year · 寅亥合
+    In your Rising Chapter, you kept your first family tied to your working life, taking a trade or a contact or a loyalty from home into every job you held.   <bond.bind.year_month.lived_past>
+BOND · Day punishes Year · 寅巳刑
+    In your Home Chapter, you heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back.   <bond.punish.year_day.lived_past>
+BOND · Day clashes with Month · 巳亥冲
+    In your Home Chapter, you changed jobs or moved house whenever your work and your home pulled too hard on the same hours.   <bond.clash.month_day.lived_past>
+BOND · Hour binds with Month · 寅亥合
+    In your Late Chapter, you have kept the colleagues and skills of your rising years close to you.   <bond.bind.month_hour.lived>
+BOND · Hour punishes Day · 寅巳刑
+    In your Late Chapter, you have met the same argument again and again at home with those who followed you, and broken the loop by changing your own rule first.   <bond.punish.day_hour.lived>

@@ -20,29 +20,29 @@
       "Growth"
     ],
     "defline": "The Twin lives inside your Hour Gate. Your later years rest on a few people who treat you as their equal.",
-    "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Because dignity matters more to you than comfort, you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit.",
+    "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Dignity matters more to you than comfort, and you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit.",
     "teaser": "In later life you count on a few friends who turned into family. You treat that circle as a pension no market can touch, and you keep paying in.",
     "domain_readings": {
-      "Family": "You choose your later family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
+      "Family": "In later life you choose your family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
       "Growth": "You keep growing in your Late Chapter through two or three equals who argue with you and expect your best. They sharpen you more than any class. On your own you hold steady, and with them you keep improving."
     },
     "life_chapter": null,
     "relations": "You share your later years with the equals you chose. They are old friends with a key to your house, younger people who grew into your peers and newer companions who knock without ceremony. You keep them close and few, and your circle holds by depth rather than width.",
     "turn_catalyst": "When this side of you runs low, you settle for company that talks down to you. Spend one evening this month with an equal.",
     "turn_friction": "You seal your small circle so tightly that you vet newcomers until they give up. Leave one chair empty on purpose and see who sits down.",
-    "shadow_line": "If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company.",
+    "shadow_line": "You pick your people so strictly that your chosen few shrink to none, and you keep your dignity at the cost of your company.",
     "health_line": "You stay well in later life through company, and caring for your friendships is caring for your body. You look after both on a walk with a friend.",
     "domain_climb": {
       "Family": {
         "headline": "Your family in later life is chosen as much as born.",
-        "recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own.",
+        "recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. To you being fussed over feels like being looked down on, and you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own.",
         "lived": "In your Late Chapter you have made a family of your own choosing, old friends with a key and younger ones who meet you as a match. You have built that small circle yourself, and it has seen you through every bad patch without anyone taking charge of you.",
         "ahead": "Through your Late Chapter you raise the people after you into equals who stand side by side with you rather than behind you. You keep a small family of independent people, and their independence makes you prouder than anything you own."
       },
       "Growth": {
         "headline": "You keep growing through the few who match you.",
-        "recognition": "In later life you grow through two or three peers who expect as much of you as you expect of yourself. Because you learn only from someone who meets you on level ground, you let advice from anyone who talks down to you pass straight by. You notice within weeks whenever that small company drops away.",
-        "lived": "In your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class.",
+        "recognition": "In later life you grow through two or three peers who expect as much of you as you expect of yourself. You learn only from someone who meets you on level ground, and you let advice from anyone who talks down to you pass straight by. You notice within weeks whenever that small company drops away.",
+        "lived": "In your Late Chapter you have kept learning on your own terms, choosing what to study and when to stop. You have let a few friends and colleagues match you step for step, and you have grown further in that company than in any class.",
         "ahead": "Through your Late Chapter you look for your peers among younger people as well as old friends, and you ask to be met as one of them. Kept level by that company, you stay sharp long past the point where others slow down."
       }
     },
@@ -102,6 +102,14 @@
         "teaser": "You count on a few chosen equals in later life, friends who turned into family. Invest in that small circle now, because no market can touch that pension.",
         "turn_catalyst": "You let your circle thin out and spend your later years respected but alone. Find one new equal this year, because it is not too late.",
         "health_line": "You stay well in later life through company, and caring for your friendships is caring for your body. Walk with a friend, and you look after both."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "You treat the people after you as equals, and you want them standing on their own more than leaning on you. Because being fussed over feels like being looked down on, you keep a hard week to yourself and manage it alone. You keep your family close on level terms, each of you with a life of your own.",
+        "domain_climb.Growth.recognition": "In later life you grow through two or three peers who expect as much of you as you expect of yourself. Because you learn only from someone who meets you on level ground, you let advice from anyone who talks down to you pass straight by. You notice within weeks whenever that small company drops away.",
+        "reading": "In later life you keep company only where you are met as an equal, with old friends and with younger people in your family or at work who talk to you as a peer. Because dignity matters more to you than comfort, you turn down help that comes with pity. The cost is the help you go without, and you lean on the few people you trust more than you admit.",
+        "shadow_line": "If you pick your people too strictly, your chosen few shrink to none, and you keep your dignity at the cost of your company.",
+        "domain_readings.Family": "You choose your later family as much as you are given it, and anyone who meets you level becomes kin to you. At your table you put respect ahead of ceremony. You meet the younger ones in your family as peers, and you enjoy a household that debates you as an equal.",
+        "domain_climb.Growth.lived": "In your Late Chapter you have learned most from a few friends and colleagues who would not let you coast. Matched step for step by them, you have grown further in that company than in any class."
       }
     }
   },
@@ -340,6 +348,42 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-036); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-037); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-038); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-039); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-329); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-029 (DOM-477); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

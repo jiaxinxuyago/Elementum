@@ -174,6 +174,10 @@
         "decade_lines.Social.helping.ahead": "New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other.",
         "decade_lines.Social.helping.lived": "Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them.",
         "decade_lines.Social.heavy.ahead": "You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "decade_lines.Social.heavy.lived": "Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
+        "decade_lines.Family.helping.lived": "You opened your household outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face."
       }
     },
     "ruling_domains": [
@@ -195,7 +199,7 @@
       "Family": {
         "helping": {
           "ahead": "You widen your family through new relatives, friends who become kin and a door kept open to visitors. You spend more on the people around you than you used to and mind it less than you thought.",
-          "lived": "You opened your household outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face."
+          "lived": "You opened your family life outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face."
         },
         "heavy": {
           "lived": "You followed plans and people far from home, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared.",
@@ -208,7 +212,7 @@
           "lived": "You widened your circle through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them."
         },
         "heavy": {
-          "lived": "Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start.",
+          "lived": "You knew people everywhere and let few of them close, with more acquaintances than you had evenings. You kept your footing by moving on and starting fresh with each new circle.",
           "ahead": "You meet more people than you have time for, and old friends see less of you. You stay steady by giving your time to the few new contacts who open a real door and letting the busy evenings go."
         }
       }
@@ -455,6 +459,18 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Social.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-429); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Family.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch-coordinator-rows.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (CO-03); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

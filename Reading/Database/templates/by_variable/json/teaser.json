@@ -19,13 +19,13 @@
         "id": "bijian_month_stem",
         "key": "比肩在月干",
         "canonical_name": "The Twin at the Month Gate",
-        "value": "You do your best work as nobody’s junior. You stay independent by agreeing clear terms before you share money with friends."
+        "value": "At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you."
       },
       {
         "id": "bijian_month_branch",
         "key": "比肩在月支",
         "canonical_name": "The Twin inside the Month Gate",
-        "value": "You run on your own engine, and what you build without rescue holds. You settle who owns what in writing early, so the credit stays clean."
+        "value": "You run on your own engine, and what you build without rescue holds. You pick the work nobody else has a hand in, and the result is plainly yours."
       },
       {
         "id": "bijian_day_branch",
@@ -247,7 +247,7 @@
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "You trust slow saving over quick wins, and you go on paying in even when the middle years scatter your plans."
+        "value": "You trust slow saving over quick wins, and in later life you live on what you built. You keep paying in through the years when your plans change."
       },
       {
         "id": "zhengcai_hour_branch",
@@ -307,7 +307,7 @@
         "id": "zhengguan_year_branch",
         "key": "正官在年支",
         "canonical_name": "The Magistrate inside the Year Gate",
-        "value": "Discipline was the air of your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking."
+        "value": "You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking."
       },
       {
         "id": "zhengguan_month_stem",
@@ -337,7 +337,7 @@
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "You put your later years in order, seeing to your duties and keeping your name in good repair. You earn the trust of the people after you."
+        "value": "In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you."
       },
       {
         "id": "pianyin_year_stem",
@@ -367,7 +367,7 @@
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "You do best with a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door."
+        "value": "You look for a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door."
       },
       {
         "id": "pianyin_hour_stem",

@@ -1,0 +1,22 @@
+born 1982-12-14 10:00 male · 壬戌 壬子 辛未 癸巳 · read in 2026 at 44 · An Artisan structure · 食神格
+
+STRUCTURE
+    Your chart grows out of ease and appetite, the pleasure of making something well and sharing it. You thrive at your own pace on work you enjoy. You make things with a light hand, and that lightness is what people come back for.   <STRUCTURE shishen_ge · reading>
+STATE · Formed.
+    A careful, private streak guards your energy, and you make things at a pace that suits you. You rest before you run dry and keep making at your own speed.   <STRUCTURE shishen_ge · status.formed.none.shielded>
+
+SEASON · 十一月辛 asks 壬丙戊甲
+    Freezing rain frosts you over in midwinter and hides the sun. The month's first need is Water in full flow to keep you clean and moving, and its second the sun's Fire, with Earth and Wood steadying both. You glitter in the cold once those two are close beside you.   <SEASON xin.zi · reading>
+BRIDGE
+    Your chart is built on Water, and your birth season asks you not to take on more of it. You lean on it as your backbone and ease off in the years that pile more of it on you.   <bridge.season_structure>
+NEED · first need · 壬, the Virtuoso · on show
+    You speak up in front of everyone, letting your talent cut a channel for the force your season keeps pent up in you.   <GOD shangguan · season_need.shown>
+NEED · second need · 丙, the Magistrate · inside a branch, not on show
+    Without making a show of it, you keep your commitments and your role in order, the frame that steadies your season.   <GOD zhengguan · season_need.rooted>
+NEED · support · 戊, the Sage · inside a branch, not on show
+    Underneath, you draw on a quiet source of learning and care, the steady nourishment your season leans on.   <GOD zhengyin · season_need.rooted>
+
+BOND · Day punishes Year · 戌未刑
+    You have heard old house rules from your childhood in your own voice with a partner, and rewritten them one at a time as they came back.   <bond.punish.year_day.lived>
+BOND · Day harms Month · 子未害
+    In your Home Chapter, you have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work.   <bond.harm.month_day.lived>

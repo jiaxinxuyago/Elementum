@@ -7,7 +7,7 @@
         "id": "bijian_year_stem",
         "key": "比肩在年干",
         "canonical_name": "The Twin at the Year Gate",
-        "value": "On your father’s side you had a self-made elder whose example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold."
+        "value": "Someone older in your family made their own way, and their example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold."
       },
       {
         "id": "bijian_year_branch",
@@ -25,7 +25,7 @@
         "id": "bijian_month_branch",
         "key": "比肩在月支",
         "canonical_name": "The Twin inside the Month Gate",
-        "value": "Your best working partnerships are with colleagues and classmates who stand level with you, and they last because neither of you is junior. If your parents read your independence as distance, they misread it, because your drive is not a rejection of them."
+        "value": "The working partnerships you keep are with colleagues and classmates who stand level with you, and they last because neither of you is junior. If your parents read your independence as distance, they misread it, because your drive is not a rejection of them."
       },
       {
         "id": "bijian_day_branch",
@@ -37,7 +37,7 @@
         "id": "bijian_hour_stem",
         "key": "比肩在时干",
         "canonical_name": "The Twin at the Hour Gate",
-        "value": "The people who come up after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then. Asking them for something is the one gift your strength holds back."
+        "value": "Later in life the people after you, in your family and at work, see your strength far more than your need. You grow closer to them when you let yourself need them now and then. Asking them for something is the one gift your strength holds back."
       },
       {
         "id": "bijian_hour_branch",
@@ -49,7 +49,7 @@
         "id": "jiecai_year_stem",
         "key": "劫财在年干",
         "canonical_name": "The Rival at the Year Gate",
-        "value": "In your family an uncle or aunt set the pace with their daring, and your brothers and sisters were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."
+        "value": "In your family someone near your parents’ age set the pace with their daring, and the children you grew up with were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."
       },
       {
         "id": "jiecai_year_branch",
@@ -73,13 +73,13 @@
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you also answer to each other’s families and friends, who have their own claims. You keep the peace in a shared household by taking turns as the one who handles the money."
+        "value": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you each keep friends and plans of your own, and you argue about them openly. In a shared household you keep the peace by taking turns as the one who handles the money."
       },
       {
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "The young people near you are bold, whether they are children, nieces and nephews or juniors you mentor. They bring their plans to you before anyone else, and they want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them."
+        "value": "In later life the young people near you are bold, whether they are children, relatives or juniors you mentor. They bring their plans to you before anyone else, and they want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them."
       },
       {
         "id": "jiecai_hour_branch",
@@ -97,7 +97,7 @@
         "id": "shishen_year_branch",
         "key": "食神在年支",
         "canonical_name": "The Artisan inside the Year Gate",
-        "value": "You draw on your grandparents and the older cooks in your family, and their love reached you through whoever kept the family fed. You carry their recipes and their names into every meal you make for others. You pass it on, and it grows each time you host."
+        "value": "You draw on the older people who kept your family fed, and their love reached you through the table. You carry their way of cooking and their sayings into every meal you make for others. You pass that care on, and it grows each time you host."
       },
       {
         "id": "shishen_month_stem",
@@ -109,25 +109,25 @@
         "id": "shishen_month_branch",
         "key": "食神在月支",
         "canonical_name": "The Artisan inside the Month Gate",
-        "value": "You work best among fellow makers and colleagues who respect craft. Mentors teach you by hand, and in time younger people come to watch yours. Your family learns to look for you wherever the work is, and part of what you make has been for them all along."
+        "value": "You are drawn to fellow makers and colleagues who respect craft. Mentors teach you by hand, and in time younger people come to watch yours. Your family learns to look for you wherever the work is, and part of what you make has been for them all along."
       },
       {
         "id": "shishen_day_branch",
         "key": "食神在日支",
         "canonical_name": "The Artisan inside the Day Gate",
-        "value": "You do best with a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, because the house works best with two people looking after it."
+        "value": "You warm to a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, and you want a second pair of hands in any home you keep."
       },
       {
         "id": "shishen_hour_stem",
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
-        "value": "Students and younger relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them."
+        "value": "In later life students and younger relatives come to you for exactly what you have, a calm pace and hands that know the work. You give both freely, and you feel most yourself in the hours you spend with them."
       },
       {
         "id": "shishen_hour_branch",
         "key": "食神在时支",
         "canonical_name": "The Artisan inside the Hour Gate",
-        "value": "Your people in later life are old friends, neighbours who drop in and the younger ones you have taken under your wing. They are the support you lean on. You thrive on visits nobody planned, and you leave the door on the latch for them."
+        "value": "Your people in later life are old friends, neighbours who drop in and the younger ones you have taken under your wing. They are the support you lean on. You love a visit nobody planned, and you leave the door on the latch for them."
       },
       {
         "id": "shangguan_year_stem",
@@ -163,19 +163,19 @@
         "id": "shangguan_hour_stem",
         "key": "伤官在时干",
         "canonical_name": "The Virtuoso at the Hour Gate",
-        "value": "You are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too."
+        "value": "In later life you are drawn to gifted, headstrong young people, in your family or among the people you teach. They push back on you the way you pushed back on everyone, and you respect them more for it. They take exactly what they need from you, which is how you learned too."
       },
       {
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "Whether they are children in your family or people you train, they learn to argue like you and then turn it on you, which was the point. You take real pleasure in losing an argument to them. Each loss is the diploma you were handing out all along."
+        "value": "In later life the people you train and the children in your family learn to argue like you and then turn it on you, which was the point. You take real pleasure in losing an argument to them. Each loss is the diploma you were handing out all along."
       },
       {
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving with a clear plan, and you provide the way they meant to, on purpose."
+        "value": "You learned about giving from your father or an older patron, through their generosity or through what its absence cost you. You repay that lesson by giving the way they did, quickly and in person, and you are still learning to plan it."
       },
       {
         "id": "piancai_year_branch",
@@ -193,13 +193,13 @@
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "You do best beside colleagues of the opposite temper, people patient enough to hold what you catch. You pick them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth."
+        "value": "You pair up with colleagues of the opposite temper, people patient enough to hold what you catch. You pick them with the care you give to a good opening. You hunt and they keep, and that pairing is your whole formula for lasting wealth."
       },
       {
         "id": "piancai_day_branch",
         "key": "偏财在日支",
         "canonical_name": "The Horizon inside the Day Gate",
-        "value": "You meet this energy in a partner with reach and in your father’s side of the family, the relatives who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it."
+        "value": "A partner with reach suits you, and so do the relatives and family friends who send leads and introductions your way. You welcome the contacts a partner brings, and you check each one kindly before you rely on it."
       },
       {
         "id": "piancai_hour_stem",
@@ -211,7 +211,7 @@
         "id": "piancai_hour_branch",
         "key": "偏财在时支",
         "canonical_name": "The Horizon inside the Hour Gate",
-        "value": "The people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn."
+        "value": "In later life the people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn."
       },
       {
         "id": "zhengcai_year_stem",
@@ -247,13 +247,13 @@
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "The younger people you bring along, in the family or at work, learn about money by watching your hands. Providing for them is how you say the important things, and paying comes easier to you than talking."
+        "value": "In later life the younger people you bring along, in the family or at work, learn about money by watching your hands. Providing for them is how you say the important things, and paying comes easier to you than talking."
       },
       {
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "Later in life you provide for the younger relatives around you and for a household that rests on your quiet arrangements. They feel the warmth and miss the work behind it, because you keep the ledger to yourself."
+        "value": "Later in life you provide for the younger relatives around you and for whoever shares your table. They feel the warmth and miss the work behind it, because you keep the ledger to yourself."
       },
       {
         "id": "qisha_year_stem",
@@ -283,13 +283,13 @@
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "A partner who suits you brings force of their own, an authority that is unimpressed by yours. You work best as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole."
+        "value": "A partner who suits you brings force of their own, an authority that is unimpressed by yours. With a partner like that you act as joint commanders who share the lead. Any home you share runs smoothly once the work in it is split clearly and your loyalty to each other stays whole."
       },
       {
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "You shape the younger people you bring along by how much you ask of them, and your delivery leaves its mark. They carry your words into their own work and their own hard weeks. They remember your rare tender word long after your many instructions."
+        "value": "In later life you shape the younger people you bring along by how much you ask of them, and your delivery leaves its mark. They carry your words into their own work and their own hard weeks. They remember your rare tender word long after your many instructions."
       },
       {
         "id": "qisha_hour_branch",
@@ -325,13 +325,13 @@
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "You want a household where you and a partner each rely on the other. A partner’s family respects you early, because they see how seriously you take your word. You keep courting inside a commitment, since for you the promise puts up the walls and romance keeps the house warm."
+        "value": "You want a bond where you and a partner each rely on the other. The people close to a partner trust you early, because they see how seriously you take what you say. You keep courting once a bond is settled, since for you the promise is the frame and romance keeps it warm."
       },
       {
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "The younger people in your life, a child in the family or a junior you bring along, work quietly for your approval. It is the currency they value most from you, and its worth to them only rises with the years."
+        "value": "In later life the younger people in your life, a child in the family or a junior you bring along, work quietly for your approval. It is the currency they value most from you, and its worth to them only rises with the years."
       },
       {
         "id": "zhengguan_hour_branch",

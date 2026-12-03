@@ -21,37 +21,37 @@
       "Health"
     ],
     "defline": "The Artisan lives inside your Day Gate, the seat of your partner. Your private life is built around comfort shared at home.",
-    "reading": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Because ease makes you feel safe, you look after the people you live with through meals and small favours more than through words. You give so much to the household that your own rest comes last.",
+    "reading": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Ease makes you feel safe, and you look after the people you live with through meals and small favours more than through words. You give so much to the people around you that your own rest comes last.",
     "teaser": "You make a warm table the centre of your home, and a gentle partner who shares it with you feeds you in more ways than one.",
     "domain_readings": {
       "Love": "You show love through ease, the small daily comforts that make someone’s ordinary evening softer. A partner who suits you gives warmth back without keeping score. You wear yourself out on anyone who treats your care like a service they are owed.",
-      "Family": "You turn your home into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds the household together through busy years. You keep your house warm enough to outlast any argument held under its roof.",
-      "Health": "You stay healthiest when home life goes well and you feel loved in plain, everyday ways. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your household routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside."
+      "Family": "You turn wherever you live into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds your people together through busy years. You keep your table warm enough to outlast any argument held around it.",
+      "Health": "Your health follows how loved you feel in plain, everyday ways, and it dips in a tense season with someone close. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your daily routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside."
     },
     "life_chapter": null,
-    "relations": "You do best with a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, because the house works best with two people looking after it.",
+    "relations": "You warm to a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, and you want a second pair of hands in any home you keep.",
     "turn_catalyst": "When your hearth burns low, you keep giving care on schedule with little warmth behind it. Let someone cook for you this week, since receiving is hosting too.",
-    "turn_friction": "When comfort takes over, you heap on ease until home feels cosy but not quite alive. Take on one shared challenge that asks something of the whole household.",
+    "turn_friction": "You heap on ease once comfort takes over, until home feels cosy but not quite alive. Take on one hard thing this month with the people around you.",
     "shadow_line": "You disappear into feeding others when your care goes too far, and the whole table leaves full while you go hungry.",
-    "health_line": "You take in the mood at home along with the food, and tension there hits your appetite first. You stay steady when the people you eat with are at ease.",
+    "health_line": "You take in the mood at home along with the food, and tension there hits your appetite first. You eat well again once your table is at ease.",
     "domain_climb": {
       "Love": {
         "headline": "You show love by making life easy.",
-        "recognition": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
+        "recognition": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Giving comfort is how you feel close, and you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
         "lived": "So far in love you have been happiest beside someone who enjoys a slow night in as much as you do. You have learned that ease has to run both ways, and that cooking for someone who returns nothing wears thin.",
         "ahead": "From your mid-thirties you look for an easy rhythm in love, with a partner who makes ordinary days pleasant. In these years you let the ease come back to you, in a meal cooked for you or an evening planned around your rest.",
         "lived_past": "From your mid-thirties to your late forties you were happiest in love beside someone who enjoyed a slow night in as much as you did. You learned that ease had to run both ways, and that cooking for someone who returned nothing wore thin."
       },
       "Family": {
         "headline": "You become the host your family returns to.",
-        "recognition": "Your home is where your family ends up, for meals and holidays and the nights someone needs a bed. Because a full house makes you feel settled, you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end.",
+        "recognition": "Wherever you live is where your family ends up, for meals and holidays and the nights someone needs a bed. A full table makes you feel settled, and you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end.",
         "lived": "The people you have fed so far have turned into a kind of family, friends who arrive without asking and relatives who want your recipes. You have spent more on food than you could easily afford and counted it as time well spent.",
         "ahead": "Once you are past your mid-thirties, more of your family gathers at your house, and relatives and friends treat it as a second home. You become the relative everyone means when they say home, and quarrels in the family get settled over your meals.",
         "lived_past": "From your mid-thirties to your late forties the people you fed turned into a kind of family, friends who arrived without asking and relatives who wanted your recipes. You spent more on food than you could easily afford and counted it as time well spent."
       },
       "Health": {
         "headline": "Your body stays well on good food and rest.",
-        "recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when meals at home are long and evenings are slow. Because pleasure is how your body recovers, a tense month with a partner shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
+        "recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when your meals are long and your evenings are slow. Pleasure is how your body recovers, and a tense month with someone close shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
         "lived": "Up to now you have made home cooking the habit you return to whenever a week gets busy. You have leaned on that habit to stay well more than on any plan or programme.",
         "ahead": "From your mid-thirties you build your health around your own table, with food you make and evenings left unplanned. You stay well in the fullest of these years because you take the time to enjoy them.",
         "lived_past": "Between your mid-thirties and your late forties you made home cooking the habit you returned to whenever a week got busy. You leaned on that habit to stay well more than on any plan or programme."
@@ -118,6 +118,17 @@
         "domain_readings.Love": "You show love by feeding people in every sense, with meals, comfort and small daily ease. The partner who suits you accepts that care gently and gives warmth back without keeping score. Watch only for someone who treats your table like a service counter, and make sure the one you love cooks for you too.",
         "domain_readings.Family": "You turn your home into the family’s hearth, the good table where children and stray friends gather and the place they remember. Build that comfort on purpose, because it is what holds your household up. Tend it, and your house becomes the family’s fixed meeting point, warm enough to outlast any argument held under its roof.",
         "domain_readings.Health": "You stay healthiest when home life goes well, when you are fed properly and loved plainly. Your kitchen is your pharmacy, and the meals you share at your table keep you steady. Guard your household routines through busy months, because they carry more of your wellbeing than your calendar shows."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "Your home is where your family ends up, for meals and holidays and the nights someone needs a bed. Because a full house makes you feel settled, you take on more hosting than anyone asks of you. Relatives treat your door as always open, and you rarely show them how tired you are by the end.",
+        "domain_climb.Health.recognition": "Your health runs on appetite and ease, and you are at your best in the seasons when meals at home are long and evenings are slow. Because pleasure is how your body recovers, a tense month with a partner shows first in how little you enjoy your food. You recover through ordinary comfort, a shared meal and an early night.",
+        "domain_readings.Family": "You turn your home into the family’s meeting point, the place where relatives and stray friends gather and the one they remember. You build that comfort on purpose, and it holds the household together through busy years. You keep your house warm enough to outlast any argument held under its roof.",
+        "reading": "In your Home Chapter you are happiest when rest and easy company are part of every day, and you are drawn to a partner who enjoys them with you. Because ease makes you feel safe, you look after the people you live with through meals and small favours more than through words. You give so much to the household that your own rest comes last.",
+        "domain_climb.Love.recognition": "You love by doing, the meal made and the evening kept free and the worry taken off someone's hands. Since giving comfort is how you feel close, you feel most loved by a partner who receives it gladly and gives some back. You give without keeping count and are the last of your friends to notice a partner who only takes.",
+        "turn_friction": "When comfort takes over, you heap on ease until home feels cosy but not quite alive. Take on one shared challenge that asks something of the whole household.",
+        "domain_readings.Health": "You stay healthiest when home life goes well and you feel loved in plain, everyday ways. You recover through ease, a slow evening or an unhurried weekend more than any workout. Your household routines carry more of your wellbeing than your calendar shows, and you feel it when a busy month pushes them aside.",
+        "health_line": "You take in the mood at home along with the food, and tension there hits your appetite first. You stay steady when the people you eat with are at ease.",
+        "relations": "You do best with a partner who makes ordinary days a pleasure and accepts your care without auditing it. You enjoy the hosting most when it is shared, because the house works best with two people looking after it."
       }
     }
   },
@@ -443,6 +454,60 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shishen.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-019); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-020); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Family",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-021); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 + P-4 (DOM-022); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Love.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-214); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-215); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-407); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-408); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-409); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

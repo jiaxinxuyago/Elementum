@@ -39,7 +39,7 @@
 | `decade_lines.Family.helping.lived` | You filled a warm home with meals and unhurried evenings among the people you lived with. You were the comfort everyone in the house gathered around. |
 | `decade_lines.Family.helping.ahead` | At home you settle into shared meals and slow weekends. You make the house a comfortable place, and relatives drop by because it feels good to be there. |
 | `decade_lines.Family.heavy.lived` | You gave your family more comfort than they asked for, and some of them came to expect it. You got your own ease back once others began to cook for you in turn. |
-| `decade_lines.Family.heavy.ahead` | You run an indulgent household, with treats, late meals and little order. You draw on the warmth itself and tire less once the family learns to fend for itself. |
+| `decade_lines.Family.heavy.ahead` | You let the rules at home go slack, with treats, late meals and little order. You keep the warmth and tire less once the people around you learn to do their share. |
 | `decade_lines.Career.helping.lived` | You took to work easily, especially work that let you make things or please people. You did your best at a relaxed pace, and others valued what you made. |
 | `decade_lines.Career.helping.ahead` | You get paid for a craft you enjoy, and people come back for what you make. You do your finest work at an easy pace, with pleasure in the making. |
 | `decade_lines.Career.heavy.lived` | You lost your drive to comfort, and easy work held you longer than it served you. Well liked and under-stretched, you kept your hand in with a skill you practised for pleasure. |
@@ -123,3 +123,4 @@
 | `retired_2026-11-29_au.decade_lines.Health.heavy.lived` | Rich food, late nights and easy evenings piled up, and your energy dropped as the habits grew. You came back through a plain daily routine and felt the difference within weeks. |
 | `retired_2026-11-29_au.decade_lines.Health.heavy.ahead` | Good food and long evenings cost you energy, and the easy option wins more days than you mean it to. Your way back is a simple routine you actually enjoy, the only kind you ever keep. |
 | `retired_2026-12-01_beta1_audit.decade_lines.Health.helping.ahead` | You ease into your body, with a better appetite, deeper sleep and more pleasure in ordinary days. You will enjoy your health the way you enjoy a good meal, slowly and without guilt. |
+| `retired_2026-12-03_beta1_batch.decade_lines.Family.heavy.ahead` | You run an indulgent household, with treats, late meals and little order. You draw on the warmth itself and tire less once the family learns to fend for itself. |

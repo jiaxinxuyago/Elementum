@@ -5,7 +5,7 @@
 // (ComparativeAnalysis/Prompts/out/handoff/2026-11-14-domains-rulings/make-worklists.mjs):
 // the seat beats, the decade and year lines, the templated domain lines and pattern
 // lines, and the Blueprint's structures, missing, seen, season needs, bonds and pairing
-// lines. It then runs tools/domains-gate/gate.mjs (owner R1–R17, G1, MN all A, 2026-11-14:
+// lines (DOM-6: a bond's .lived_past version too; DOM-5: the season_job lines and the two riders). It then runs tools/domains-gate/gate.mjs (owner R1–R17, G1, MN all A, 2026-11-14:
 // budgets, punctuation and bans, the reader as subject, tense by key, R10–R16) over them.
 //   node tools/qa-domains-gate.mjs      exit 1 on any problem
 // Added 2026-11-29 (Domains open item 7), so a later edit to Domains content is gated.
@@ -69,11 +69,20 @@ for (const gid of GODS) {
   for (const k of ['seen.plain', 'seen.inside']) add({ key: `GOD ${gid} · ${k}`, kind: 'seen', page: `bp-${k}`, family: k.replace('.', '-'), text: depth[`GOD ${gid} · ${k}`] });
   for (const s of ['shown', 'rooted', 'hidden']) add({ key: `GOD ${gid} · season_need.${s}`, kind: 'season_need', page: 'bp-need', family: `need.${s}`, text: depth[`GOD ${gid} · season_need.${s}`] });
 }
+// DOM-5 (owner AD-ALL A, 2026-12-01): the need lines keyed by what the asked stem does in the season, six jobs by three
+// states. They are one family read across the three states (need.job, 18 lines), so the R16 close cap is counted over
+// all 18 and allows two: the owner's sample season_job.loosens.hidden keeps its ", and you" close (coordinator,
+// 2026-12-03). Counted state by state, a family of six would allow none. The character-keyed lines above keep their
+// own families and caps. The two riders (B-024, B-021) are single lines.
+const newKey = (k, t) => (/^TEMPLATED tpl_depth · season_job\.\w+\.(shown|rooted|hidden)$/.test(k) ? { key: k, kind: 'season_need', page: 'bp-need-job', family: 'need.job', text: t }
+  : k === 'TEMPLATED tpl_depth · season_need.none' ? { key: k, kind: 'season_need', page: 'bp-need-none', family: 'need.none', text: t }
+    : k === 'TEMPLATED tpl_depth · bridge.season_breaker' ? { key: k, kind: 'status', page: 'bp-bridge', family: 'bridge', text: t } : null);
+for (const [k, t] of Object.entries(depth)) { const u = newKey(k, t); if (u) add(u); }
 add({ key: 'TEMPLATED tpl_depth · seen.close', kind: 'seen_close', page: 'bp-seen.inside', family: 'close', text: depth['TEMPLATED tpl_depth · seen.close'] });
 // 6 · the Blueprint: the bonds and the pairing lines
 for (const [k, t] of Object.entries(depth)) {
   if (/^TEMPLATED tpl_depth · bond\.none_hard$/.test(k)) add({ key: k, kind: 'bond_none', page: 'bp-bonds', family: 'bond', text: t });
-  else if (/^TEMPLATED tpl_depth · bond\.\w+\.\w+(\.(lived|coming))?$/.test(k)) add({ key: k, kind: 'bond', page: 'bp-bonds', family: 'bond', text: t });
+  else if (/^TEMPLATED tpl_depth · bond\.\w+\.\w+(\.(lived|coming|lived_past))?$/.test(k)) add({ key: k, kind: 'bond', page: 'bp-bonds', family: 'bond', text: t });
   else if (/^TG_PATTERN \w+ · blueprint_line$/.test(k)) add({ key: k, kind: 'pattern_bp', page: 'bp-pairs', family: 'pattern_bp', text: t });
 }
 
@@ -84,6 +93,8 @@ if (wi > 0) for (const f of process.argv[wi + 1].split(',')) for (const o of JSO
   const st = o.key.match(/^STRUCTURE (\w+_ge|self) · (status\.[\w.]+)$/); const bd = /^TEMPLATED tpl_depth · bond\./.test(o.key);
   if (st) units.push({ key: o.key, kind: 'status', page: `structure:${st[1]}`, family: 'status', text: o.text });
   else if (bd) units.push({ key: o.key, kind: 'bond', page: 'bp-bonds', family: 'bond', text: o.text });
+  else if (newKey(o.key, o.text)) units.push(newKey(o.key, o.text));
+  else if (/^POSITION \w+ · (teaser|reading|relations|turn_catalyst|turn_friction|shadow_line|health_line|domain_readings\.\w+)$/.test(o.key)) continue; // a seat card field: qa-seat-gate.mjs
   else console.log(`${o.key}: not a Domains or Blueprint unit this gate knows`);
 }
 const tmp = path.join(os.tmpdir(), `qa-domains-gate-${process.pid}.json`);

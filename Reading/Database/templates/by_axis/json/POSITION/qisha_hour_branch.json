@@ -21,37 +21,37 @@
       "Growth"
     ],
     "defline": "The General lives inside your Hour Gate. Your later years keep a private discipline that never quite stops.",
-    "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Because being strong is how you feel safe, you push on past the point where others would ease off, and rest comes hard to you. The people coming up after you feel protected by you more than held.",
+    "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Being strong is how you feel safe, and you push on past the point where others would ease off, with rest coming hard to you. The people coming up after you feel protected by you more than held.",
     "teaser": "You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain.",
     "domain_readings": {
-      "Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You do best on a daily walk, a stretch every night and rest you take as if it were an order.",
+      "Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You keep to a daily walk and a stretch every night, and you take your rest as if it were an order.",
       "Family": "Through your Late Chapter you build walls around your family, and they feel safe inside them. Your warmth reaches them through the few doors you leave open, and on those days the household feels cherished as well as guarded.",
       "Growth": "You grow in later life by putting your discipline to work on something new, a craft, a sport or a demanding practice you take up from scratch. You stay strong at your core because you keep that discipline in use, and each hard thing you finish leaves you steadier."
     },
     "life_chapter": null,
     "relations": "Your family and the people who depend on you live inside your protection, and they seldom see how much of it is your work. You guard them the way you guard yourself, with plans for the worst and early warnings.",
-    "turn_catalyst": "If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine.",
+    "turn_catalyst": "Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine.",
     "turn_friction": "When your discipline takes over, you live like a fortress that lets in no weather, and anything spontaneous has to pass inspection first. Leave one day a week unplanned.",
-    "shadow_line": "When you protect your family too hard, you hem them in, and the people you love end up safe but short of air.",
-    "health_line": "You stay strongest in later life on a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together.",
+    "shadow_line": "You protect your family so hard that you hem them in, and the people you love end up safe but short of air.",
+    "health_line": "You hold a fixed routine in later life, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together.",
     "domain_climb": {
       "Health": {
         "headline": "Your body stays strong by being tested.",
-        "recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+        "recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. You count strength as part of who you are, and you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
         "lived": "In your Late Chapter you have passed every test you set yourself in training, and you have come back fitter from each new round. Once too proud to rest, you have learned to plan your easy weeks as carefully as your hardest ones.",
         "ahead": "Through your Late Chapter you keep finding new tests for your body, a longer distance or a harder season of training, and it rises to each one. You stay fitter than most people your age, and the weeks without a challenge are the ones that slow you."
       },
       "Family": {
         "headline": "Your family feels your protection first.",
-        "recognition": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Because pressure steadies you, you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
+        "recognition": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Pressure steadies you, and you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
         "lived": "In your Late Chapter the younger ones have leaned on your strength in hard moments, and you have carried the heaviest part of each one yourself. You have kept your own worries out of sight, and that calm has made you the person they reach for first.",
         "ahead": "Through your Late Chapter you are the one the people after you turn to first when things go wrong. You stand beside them through the hardest tests of their lives, and they come out braver for having you there."
       },
       "Growth": {
         "headline": "Hard tasks you set yourself keep you growing.",
-        "recognition": "You grow the way you always have, by taking on something difficult and holding yourself to it. Because an easy stretch makes you uneasy, you start a new practice or project long after others have stopped, and you finish it. You find unplanned days harder than hard work, and the quiet is what tests you most.",
+        "recognition": "You grow the way you always have, by taking on something difficult and holding yourself to it. An easy stretch makes you uneasy, which is why you start a new practice or project long after others have stopped, and you finish it. You find unplanned days harder than hard work, and the quiet is what tests you most.",
         "lived": "In your Late Chapter you have taken up one demanding discipline after another, a sport or a skill or a trade, and stayed with each longer than people expected. You are steadier for every one of them, with a courage that holds where it once shook.",
-        "ahead": "Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do."
+        "ahead": "Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. You count rest as part of the work at last, and you bring more to each challenge for it."
       }
     },
     "__ore": {
@@ -126,6 +126,17 @@
         "domain_readings.Health": "Your body answers training in later life like an old soldier, gratefully and fast. You get your strength back on demand, and you stiffen up when pride gets in the way. Walk every day, stretch every night and rest as if ordered to. Look after yourself this way and you stay stronger than anyone predicted.",
         "domain_readings.Family": "You keep your family inside your protection in later life, and they feel your walls more than your embrace, though both are love. Show them the doors in those walls, so they know how to reach you. You make your later years your best when your household knows it is both guarded and cherished.",
         "domain_readings.Growth": "Your discipline stays on duty in later life, and you grow by putting it to work through new practices, standards you keep and one campaign more than you planned. You stay strong at your core by keeping that discipline in use. Leave time open for rest and for visitors too, because a fortress ages best with a garden inside."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "You stand between your family and trouble, and you meet a threat before anyone else has seen it coming. Because pressure steadies you, you are calmest in their worst weeks and restless in their easy ones. You hold the line for them in a storm without being asked, and they know it.",
+        "domain_climb.Growth.recognition": "You grow the way you always have, by taking on something difficult and holding yourself to it. Because an easy stretch makes you uneasy, you start a new practice or project long after others have stopped, and you finish it. You find unplanned days harder than hard work, and the quiet is what tests you most.",
+        "domain_climb.Health.recognition": "You treat your body as something to challenge, with an early start and a tough workout most days. Because strength is part of how you see yourself, you ignore tiredness until it slows you down. Your energy is at its best when the week asks something hard of you.",
+        "reading": "In later life you keep up the habits others let slip, the early start and the daily training. Because being strong is how you feel safe, you push on past the point where others would ease off, and rest comes hard to you. The people coming up after you feel protected by you more than held.",
+        "shadow_line": "When you protect your family too hard, you hem them in, and the people you love end up safe but short of air.",
+        "turn_catalyst": "If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine.",
+        "domain_readings.Health": "Your body answers training in later life gratefully and fast. You get your strength back when you ask for it, and you stiffen up when pride gets in the way. You do best on a daily walk, a stretch every night and rest you take as if it were an order.",
+        "health_line": "You stay strongest in later life on a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together.",
+        "domain_climb.Growth.ahead": "Through your Late Chapter you grow by taking on challenges you choose yourself, and each one asks more of you than the last. Counting rest as part of the work at last, you keep your strength longer than most people do."
       }
     }
   },
@@ -456,6 +467,60 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-153); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-154); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Health.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-155); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-156); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-157); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-342); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-396); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-397); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-033 (DOM-481); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

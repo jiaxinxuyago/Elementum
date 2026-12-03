@@ -20,7 +20,7 @@
       "Growth"
     ],
     "defline": "The Horizon stands at your Hour Gate, in plain view. People see your later years as busy with new chances and new ventures.",
-    "reading": "In later life you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new venture while others your age are winding down. The cost is that the people coming up behind you get more of your time and money than you planned. You care more about what you start than about what you keep.",
+    "reading": "In later life you keep finding openings long after most people have settled. A fresh start keeps you sharp, and you take on a new venture while others your age are winding down. The cost is that the people coming up behind you get more of your time and money than you planned. You care more about what you start than about what you keep.",
     "teaser": "You keep a wide door open in later life, and you say yes to late ventures and late windfalls.",
     "domain_readings": {
       "Wealth": "You find money through side doors in your Late Chapter, in new ventures and chances nobody else took. You let it go almost as freely as it arrives, and you count the trying as part of the return. You keep a small share fixed and let the rest move, because money that sits still bores you.",
@@ -28,20 +28,20 @@
     },
     "life_chapter": null,
     "relations": "From your late forties on you gather young and venturesome people around you, the promising ones you mentor and friends a generation younger. They keep your outlook honest and your calendar full. When you back one of them, you put the amount in writing so the help lasts.",
-    "turn_catalyst": "When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy.",
+    "turn_catalyst": "You keep putting off new ventures, and your world narrows even though your reach has not. Start one this month, small enough to enjoy.",
     "turn_friction": "If you fund every prospect and take every trip, your openness starts to leak money. Settle your own accounts first, then wander as freely as you like.",
-    "shadow_line": "When you chase the next opening too hard, you keep moving and set no date for landing anywhere.",
+    "shadow_line": "You chase the next opening so hard that you keep moving and set no date for landing anywhere.",
     "health_line": "Your energy in later life feeds on new places, young voices and plans on the calendar. The one thing you need to dodge is a long spell of sitting still.",
     "domain_climb": {
       "Wealth": {
         "headline": "Your money comes in through side doors.",
-        "recognition": "You notice a chance to earn where others see an ending, a venture someone else gave up on or a deal nobody followed up. Because new money excites you more than kept money, you move it on to the next opening and write down too little of it. You carry your plans in your head far longer than you put them on paper.",
+        "recognition": "You notice a chance to earn where others see an ending, a venture someone else gave up on or a deal nobody followed up. New money excites you more than kept money, and you move it on to the next opening and write down too little of it. You carry your plans in your head far longer than you put them on paper.",
         "lived": "In your Late Chapter money has reached you through doors you had stopped watching, late ventures and deals brought by people a generation younger. You have built a wide spread of small ventures in place of one steady income, each one opened on a hunch.",
         "ahead": "Once your Late Chapter opens, you look for chances to earn far outside your usual circle, through new projects and through the people after you. You say yes to more of them than anyone your age, happiest when the offer comes from furthest away."
       },
       "Growth": {
         "headline": "Every fresh start widens your world.",
-        "recognition": "You widen your range whenever life allows, a new field or a new place or a crowd you know nothing about. Because being a beginner keeps you awake and curious, a life that only repeats itself bores you within months. You surprise the people around you with how many times you begin again.",
+        "recognition": "You widen your range whenever life allows, a new field or a new place or a crowd you know nothing about. Being a beginner keeps you awake and curious, and a life that only repeats itself bores you within months. You surprise the people around you with how many times you begin again.",
         "lived": "In your Late Chapter you have moved into fresh work and unfamiliar towns, and made friends much younger than you. You have gathered a skill from almost every move, and stayed less settled than anyone expected.",
         "ahead": "Once your Late Chapter opens, you widen your world through travel and through work in places that are new to you. You become the one in your family with the newest stories, and the most open to the next change."
       }
@@ -98,6 +98,13 @@
         "domain_readings.Wealth": "Your money stays lively to the end of your life, with late ventures, late windfalls and a door to new chances that stays ajar. Put your estate in writing early, because your giving runs years ahead of your paperwork. Do it while it is easy, then keep playing, since a wide finish suits you.",
         "domain_readings.Growth": "You keep growing in later life by moving into new fields, starting ventures when people your age are meant to settle and keeping younger friends who hold your range honest. Take up one unfamiliar field in each stage of your Late Chapter, since curiosity is the muscle that keeps you young, and yours stays strong with use.",
         "domain_climb.Growth.lived": "In your Late Chapter you have kept moving, into new work, new places and friendships with people much younger. You have come out of each move more curious than people your age, and less settled than anyone expected."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Growth.recognition": "You widen your range whenever life allows, a new field or a new place or a crowd you know nothing about. Because being a beginner keeps you awake and curious, a life that only repeats itself bores you within months. You surprise the people around you with how many times you begin again.",
+        "domain_climb.Wealth.recognition": "You notice a chance to earn where others see an ending, a venture someone else gave up on or a deal nobody followed up. Because new money excites you more than kept money, you move it on to the next opening and write down too little of it. You carry your plans in your head far longer than you put them on paper.",
+        "reading": "In later life you keep finding openings long after most people have settled. Since a fresh start keeps you sharp, you take on a new venture while others your age are winding down. The cost is that the people coming up behind you get more of your time and money than you planned. You care more about what you start than about what you keep.",
+        "shadow_line": "When you chase the next opening too hard, you keep moving and set no date for landing anywhere.",
+        "turn_catalyst": "When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy."
       }
     }
   },
@@ -336,6 +343,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-091); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-092); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-093); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-094); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-339); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

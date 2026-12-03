@@ -313,10 +313,12 @@ export function resolveBlueprint(chart, positions, opts = {}) {
     const k = BOND_KEY[b.type];
     // a bond that dates a change to a gate reads lived or coming by the reader's age (R3 A)
     const baseKey = `TEMPLATED tpl_depth · bond.${k}.${b.trio ? `${gs[0]}_${gs[gs.length - 1]}` : gs.join('_')}`; const tenseKey = `${baseKey}.${age >= GATE_START[gs[gs.length - 1]] ? 'lived' : 'coming'}`;
+    // DOM-6 A (owner 2026-12-01, R13 extended to the bonds): past the end of the bond's later gate, its past version when one is written
+    const pastKey = age > GATE_END[gs[gs.length - 1]] && UNITS[`${baseKey}.lived_past`] ? `${baseKey}.lived_past` : null;
     const label = b.type === '自刑' ? `${GATES[gs[0]].replace(' Gate', '')} and ${GATES[gs[gs.length - 1]].replace(' Gate', '')} share ${b.branches[0]} · 自刑` : `${GATES[gs[gs.length - 1]].replace(' Gate', '')} ${BOND_LABEL[k].toLowerCase()} ${GATES[gs[0]].replace(' Gate', '')} · ${canon(b.branches)}${b.type === '六合' ? '合' : b.type === '六冲' ? '冲' : b.type === '六害' ? '害' : b.type === '刑' || b.type === '自刑' ? '刑' : ''}`;
     const lab = b.trio ? `${GATES[gs[gs.length - 1]].replace(' Gate', '')}, ${gs.slice(1, -1).map((g) => GATES[g].replace(' Gate', '')).join(', ')} and ${GATES[gs[0]].replace(' Gate', '')} punish each other · ${b.branches}刑` : label;
     // kind and gates are for the page's figure (which gates a tie joins), not reading text
-    return { type: b.type, kind: k, gates: gs, label: lab.charAt(0).toUpperCase() + lab.slice(1), ...unit(UNITS[tenseKey] ? tenseKey : baseKey, `Your ${GATES[gs[gs.length - 1]]} ${BOND_LABEL[k].toLowerCase()} your ${GATES[gs[0]]}, and ${GATE_LIFE[gs[gs.length - 1]]} and ${GATE_LIFE[gs[0]]} move together.`) };
+    return { type: b.type, kind: k, gates: gs, label: lab.charAt(0).toUpperCase() + lab.slice(1), ...unit(pastKey || (UNITS[tenseKey] ? tenseKey : baseKey), `Your ${GATES[gs[gs.length - 1]]} ${BOND_LABEL[k].toLowerCase()} your ${GATES[gs[0]]}, and ${GATE_LIFE[gs[gs.length - 1]]} and ${GATE_LIFE[gs[0]]} move together.`) };
   });
   const hard = bonds.some((b) => ['六冲', '刑', '六害', '自刑'].includes(b.type));
   const noneHard = hard ? null : unit('TEMPLATED tpl_depth · bond.none_hard', 'No clashes, punishments or harms sit between your gates, and you argue with yourself less than most people do.');

@@ -31,13 +31,13 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "When you play down your need to stand level, you let a partner decide for you and resent it later. Make one decision together this week as equals."
+        "value": "When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal."
       },
       {
         "id": "bijian_hour_stem",
         "key": "比肩在时干",
         "canonical_name": "The Twin at the Hour Gate",
-        "value": "You start your later years cold, with your skills intact and your initiative on hold. Take up the project you postponed and give it one hour this week."
+        "value": "You have the skill and leave your initiative on hold. Take up the project you postponed and give it one hour this week."
       },
       {
         "id": "bijian_hour_branch",
@@ -79,13 +79,13 @@
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Put a small stake behind one young person’s plan this year."
+        "value": "You keep your nerve and stop backing anyone with it. Put a small stake behind one friend’s plan this month, a sum you could lose without minding."
       },
       {
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "When this side of you stays quiet, you go without bold young company. Back one bold plan by someone younger each year, with a set sum on it."
+        "value": "You go without bold company when this side of you stays quiet. Back one bold plan by a friend this month, with a set sum on it."
       },
       {
         "id": "shishen_year_stem",
@@ -121,7 +121,7 @@
         "id": "shishen_hour_stem",
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
-        "value": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year and give it to someone you love."
+        "value": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this month and give it to someone you love."
       },
       {
         "id": "shishen_hour_branch",
@@ -151,7 +151,7 @@
         "id": "shangguan_month_branch",
         "key": "伤官在月支",
         "canonical_name": "The Virtuoso inside the Month Gate",
-        "value": "When you see improvements and keep them to yourself, they compost into frustration. Make one fix public this month, however small."
+        "value": "You see improvements and keep them to yourself until they compost into frustration. Make one fix public this month, however small."
       },
       {
         "id": "shangguan_day_branch",
@@ -163,25 +163,25 @@
         "id": "shangguan_hour_stem",
         "key": "伤官在时干",
         "canonical_name": "The Virtuoso at the Hour Gate",
-        "value": "If you leave your late act in the wings, your material sits ready and unseen. Say the true thing at your next chance, because it is riper than you think."
+        "value": "You leave your best material in the wings, ready and unseen. Say the true thing at your next chance, because it is riper than you think."
       },
       {
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "If you stop making things too early, your workshop goes quiet while your wit is still sharp. Start your late project now, since making suits you at every age."
+        "value": "If you go quiet too early, your opinions stay sharp and nobody hears them. Start the argument you have been saving, since speaking up suits you at every age."
       },
       {
         "id": "piancai_year_stem",
         "key": "偏财在年干",
         "canonical_name": "The Horizon at the Year Gate",
-        "value": "When you sense an opening and stay put, you leave the door unknocked. Take a trip on a hunch this season, because your chances find you on the move."
+        "value": "You sense an opening and stay put, leaving the door unknocked. Take a trip on a hunch this season, because your chances find you on the move."
       },
       {
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "When you leave your itch to travel unscratched, you hear the call and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance."
+        "value": "When you ignore your pull toward elsewhere, you read about places and buy no tickets. Go somewhere new this quarter, because this part of you feeds on distance."
       },
       {
         "id": "piancai_month_stem",
@@ -193,7 +193,7 @@
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "When a steady salary lets your instincts idle, you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use."
+        "value": "A steady salary lets your instincts idle, and you stop reading which way your market moves. Paper-trade something this season, because your eye stays sharp only in use."
       },
       {
         "id": "piancai_day_branch",
@@ -205,7 +205,7 @@
         "id": "piancai_hour_stem",
         "key": "偏财在时干",
         "canonical_name": "The Horizon at the Hour Gate",
-        "value": "When you keep putting off new ventures, your world narrows even though your reach has not. Start one this year, small enough to enjoy."
+        "value": "You keep putting off new ventures, and your world narrows even though your reach has not. Start one this month, small enough to enjoy."
       },
       {
         "id": "piancai_hour_branch",
@@ -217,7 +217,7 @@
         "id": "zhengcai_year_stem",
         "key": "正财在年干",
         "canonical_name": "The Steward at the Year Gate",
-        "value": "When careful keeping comes hard to you, you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice."
+        "value": "Careful keeping comes hard to you, and you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice."
       },
       {
         "id": "zhengcai_year_branch",
@@ -235,7 +235,7 @@
         "id": "zhengcai_month_branch",
         "key": "正财在月支",
         "canonical_name": "The Steward inside the Month Gate",
-        "value": "When you delay the slow work, your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient."
+        "value": "You delay the slow work, and your savings and skills stay unbuilt despite your patience. Start the boring, valuable thing now, since time is the other ingredient."
       },
       {
         "id": "zhengcai_day_branch",
@@ -253,13 +253,13 @@
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "If you start your later-life saving late, you stand on a thinner floor than you planned. Set up a standing transfer today, since late savings still compound."
+        "value": "You put off saving and stand on a thinner floor than you planned. Set up a small standing transfer today, since a late start still compounds."
       },
       {
         "id": "qisha_year_stem",
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
-        "value": "When you have earned authority but dodge the arenas that need it, you leave your command idle. Take the demanding role this season and use your early training."
+        "value": "You have earned authority and dodge the arenas that need it, leaving your command idle. Take the demanding role this season and use your early training."
       },
       {
         "id": "qisha_year_branch",
@@ -271,31 +271,31 @@
         "id": "qisha_month_stem",
         "key": "七杀在月干",
         "canonical_name": "The General at the Month Gate",
-        "value": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter."
+        "value": "You hold this side of yourself back and let others make the hard calls at work that you could make. Take charge of one difficult job this quarter."
       },
       {
         "id": "qisha_month_branch",
         "key": "七杀在月支",
         "canonical_name": "The General inside the Month Gate",
-        "value": "If you fill your calendar with ease, you leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out."
+        "value": "You fill your calendar with ease and leave your appetite for pressure unused. Take on one fight worth having this year, because boredom is what truly burns you out."
       },
       {
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "If you hold your intensity in at home, you let passion with a partner fade into politeness. Start a shared project this season, because your love runs on missions."
+        "value": "You hold your intensity in with the people you love, and passion fades into politeness. Start a shared project this season, because your love runs on missions."
       },
       {
         "id": "qisha_hour_stem",
         "key": "七杀在时干",
         "canonical_name": "The General at the Hour Gate",
-        "value": "When you turn down the hard jobs your authority is ready for, you leave your post empty. Answer the next call for help, since steadying others is your best work."
+        "value": "You turn down the hard jobs your authority is ready for, and you leave your post empty. Answer the next call for help, since steadying others is your best work."
       },
       {
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "If your discipline sits idle, you have the will for a routine but have built none. Set a daily drill this month, because your later years grow on routine."
+        "value": "Your discipline sits idle, and you have the will for a routine but have built none. Set a daily drill this month, because you grow on routine."
       },
       {
         "id": "zhengguan_year_stem",
@@ -319,31 +319,31 @@
         "id": "zhengguan_month_branch",
         "key": "正官在月支",
         "canonical_name": "The Magistrate inside the Month Gate",
-        "value": "If you keep clear of institutions, you leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building."
+        "value": "You keep clear of institutions and leave your ability unused. Join one worth a decade of your work this year, because your drive needs a building."
       },
       {
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "When you hold back in love, you feel ready to commit and leave the promise unsaid. Make one thing official this year, since you love by building."
+        "value": "When you hold back in love, you feel ready to commit and leave the promise unsaid. Say one promise aloud this month, since you love by building."
       },
       {
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "You keep good counsel to yourself in later life and turn down chances to serve. Accept the next board invitation, because in your Late Chapter this work suits you."
+        "value": "You keep your good judgement to yourself and let chances to serve go by. Take on one small duty this month, the rota or the minutes, and do it properly."
       },
       {
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "You mean to put your affairs in order and keep putting it off, with papers still unfiled. File them this season, since order is how you show love."
+        "value": "You mean to keep a promise and let it slide while smaller jobs get done. Keep the oldest one this week, since a kept word is how you show love."
       },
       {
         "id": "pianyin_year_stem",
         "key": "偏印在年干",
         "canonical_name": "The Alchemist at the Year Gate",
-        "value": "Whenever you hide your oddness, you cap your own lens and ration what you notice. Show your strange skill openly this month, because it has been your asset all along."
+        "value": "You hide your oddness, capping your own lens and rationing what you notice. Show your strange skill openly this month, because it has been your asset all along."
       },
       {
         "id": "pianyin_year_branch",
@@ -373,19 +373,19 @@
         "id": "pianyin_hour_stem",
         "key": "偏印在时干",
         "canonical_name": "The Alchemist at the Hour Gate",
-        "value": "When this side of you runs low, you answer the easy questions and leave the odd ones to others. Take on one hard problem nobody else wants this year."
+        "value": "You answer the easy questions and leave the odd ones to others when this side of you runs low. Take on one hard problem nobody else wants this month."
       },
       {
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "When your depth runs low, you fill your days with errands and stop thinking anything through. Give one question a whole quiet morning this week."
+        "value": "You fill your days with errands when your depth runs low, and you stop thinking anything through. Give one question a whole quiet morning this week."
       },
       {
         "id": "zhengyin_year_stem",
         "key": "正印在年干",
         "canonical_name": "The Sage at the Year Gate",
-        "value": "Until you speak up, you leave the help close at hand unclaimed. Ask a mentor for one thing this month, since what you were given works once you ask."
+        "value": "You leave the help close at hand unclaimed while you say nothing. Ask a mentor for one thing this month, since what you were given works once you ask."
       },
       {
         "id": "zhengyin_year_branch",
@@ -409,19 +409,19 @@
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "If you rarely let anyone look after you, you forget how to accept care at home. Next time you are run down, let someone close to you take over."
+        "value": "You rarely let anyone look after you, and you forget how to accept care. Next time you are run down, let someone close to you take over."
       },
       {
         "id": "zhengyin_hour_stem",
         "key": "正印在时干",
         "canonical_name": "The Sage at the Hour Gate",
-        "value": "When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks."
+        "value": "You teach only out loud, and people hear what you know but have nothing to keep. Write one page of notes this month and give it to someone who asks."
       },
       {
         "id": "zhengyin_hour_branch",
         "key": "正印在时支",
         "canonical_name": "The Sage inside the Hour Gate",
-        "value": "When you refuse help, you leave years of goodwill sitting unused. Accept the next three offers outright, because you earned them."
+        "value": "You wave help away and leave goodwill sitting unused. Accept the next three offers outright, because you earned them."
       }
     ]
   }

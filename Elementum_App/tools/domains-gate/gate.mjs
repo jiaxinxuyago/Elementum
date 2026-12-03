@@ -16,6 +16,13 @@
 //        beat uses at least one of its own character's words
 //   R16  at most one in eight units of one family closes on ", and you" (so a page rarely shows two); decade lines never restate "these years";
 //        no opening shared by more than two units of a frame family (missing, need, seen)
+// Added 2026-12-03 with the Domains rewrite batch (Beta 1 content audit, owner AD-ALL A and CS-ALL A, 2026-12-01). Always on:
+//   P-4    no sentence of a How you are recognition opens on Because or Since
+//   P-1    a Day-seat beat outside Love that is read now or as lived (recognition, lived, lived_past), a Family decade
+//          line and a Family year line state no household, no "your home is" and no "with a partner" as fact
+//   DOM-2  an Hour-seat beat and an Hour gap row hold none of "affairs", "arrangement(s)", "set aside for", "learn only
+//          later", "go where you direct", "papers"
+//   DOM-6  a bond's .lived_past version is in the simple past (R13), and never prints beside its other versions
 import fs from 'node:fs'; import path from 'node:path';
 const HERE = path.dirname(new URL(import.meta.url).pathname) + '/';
 const files = process.argv.slice(2).filter((a) => a.endsWith('.json')); const C = { units: [], _approved: [] };
@@ -71,6 +78,15 @@ function check(u) {
   if (/\.(lived|lived_past)\b/.test(key) && /\bwill\b/i.test(tt)) F('"will" in a lived unit');
   if (/\.(ahead|coming)\b/.test(key) && /\bsince your\b/i.test(tt)) F('"since" in a coming unit');
   if (kind === 'lived_past' && /\b(since|so far|have been|has been|you have|you've|still)\b/i.test(tt)) F('a past version stays in the simple past (R13)');
+  if (/· bond\..*\.lived_past$/.test(key) && /\b(since|so far|have been|has been|you have|you've|still)\b/i.test(tt)) F('a past version of a bond stays in the simple past (R13, DOM-6)');
+  // the Beta 1 audit rulings (owner 2026-12-01)
+  if (kind === 'recognition' && s.some((x) => /^(Because|Since)\b/.test(x))) F('a sentence of How you are opens on Because or Since (P-4)');
+  if (/^POSITION \w+_day_\w+ · domain_climb\.(?!Love\.)\w+\.(recognition|lived|lived_past)$/.test(key) || /· decade_lines\.Family\./.test(key) || /· year_domain\.Family$/.test(key)) {
+    const P1 = /\bhouseholds?\b(?!'s|’s| (bill|bills|chore|chores|job|jobs|budget|accounts?)\b)|\bhousehold['’]s\b|\byour home is\b|\bwith a partner\b(?! who\b)/i;
+    const x = s.find((y) => P1.test(y) && !/^(If|In a shared|With a partner|When you (have|share|live with)|Any home you share|Wherever you live)\b/.test(y));
+    if (x) F(`states a household or a partner as fact, "${x.match(P1)[0]}" (P-1)`);
+  }
+  if (/^POSITION \w+_hour_\w+ · domain_climb\./.test(key) || /domain_gaps\.\w+\.hour$/.test(key)) { const m = tt.match(/\b(affairs|arrangements?|set(s|ting)? aside for|learn(s|ed)? only later|go(es)? where you direct|papers)\b/i); if (m) F(`settling for a time after, "${m[0]}" (DOM-2)`); }
   if (kind === 'gap' && /\b(less|fewer|lost|lose|missed|miss|neglect\w*|gave up|went without|cost|thinner|drifted)\b/i.test(tt)) F('a gap line claims no loss (R11)');
   if (/· domain_climb\.Love\.ahead$/.test(key) && /\b(a|your|the|one) (shared )?home\b|\bhome together\b|\bmove in\b|\blive together\b|\bset up house\b/i.test(tt)) F('a Love ahead beat states no shared home (R12)');
   if (kind === 'decade' && /\b(these|those) (ten )?years\b|\b(this|that) decade\b/i.test(tt)) F('a decade line never restates its period (R16)');
@@ -83,6 +99,8 @@ function check(u) {
   if (au(3) && /^POSITION \w+_day_\w+ · domain_climb\.Love\.(lived|lived_past)$/.test(key)) { const m = tt.match(/\b(relationships|homes|the others|afterwards|faded|broke|stayed longest|with each of them|each of them)\b/i); if (m) F(`a Day Gate past beat counts partners or ends a bond, "${m[0]}" (AU-3, DB-001)`); }
   // AU-4 on every Domains and Blueprint unit: no lifespan, legacy or ending framing
   if (au(4)) { const m = tt.match(/\b(descendants?|legacy|succession|inherit\w*|estate|outliv\w*|outlast people|keeps? you young|stays? young|the ones who remain|late companions?|after you are gone|when you are gone)\b/i); if (m) F(`frames the reader's end, "${m[0]}" (AU-4)`); }
+  // AU-5 (D-003, Beta 1 audit): the first clause of a decade line has the reader as its subject; ", and you" does not stand in for it there
+  if (au(5) && kind === 'decade' && !(/^(\S+ ){0,3}you\b/i.test(s[0] || '') || /^[^,]{0,45},\s+you\b/.test(s[0] || ''))) F('a decade line opens on something other than the reader (AU-5, D-003)');
   if (au(5) && kind === 'decade') s.forEach((x, i) => { if (!(/^(\S+ ){0,3}you\b/i.test(x) || /^[^,]{0,45},\s+you\b/.test(x) || /,\s+(and|but)\s+(\S+ ){0,2}you\b/i.test(x))) F(`decade sentence ${i + 1} without the reader as its subject (AU-5)`); });
   if (au(9) && /than you went in\b/i.test(tt)) F('the "come out of … than you went in" frame (AU-9)');
   if (au(6) && kind === 'season_need') { const m = tt.match(/\b(branch(es)?|stems?|main stem|minor stem)\b|\b(lacks?|runs short|short of it|with (almost )?none|hardly any|gives (you )?(little|nothing)|offers (it )?(little|nothing))\b/i); if (m) F(`season need: "${m[0]}" (AU-6)`); }
@@ -99,12 +117,18 @@ function check(u) {
 units.forEach(check);
 // no five-word run shared by two units of one page (R10: a seat's units in one domain are one page)
 const runs = (t) => { const ws = (t || '').toLowerCase().match(/[a-z']+/g) || []; const r = new Set(); for (let i = 0; i + 5 <= ws.length; i++) { const x = ws.slice(i, i + 5).join(' '); if (!/\b(teens|twenties|thirties|forties|fifties|sixteen|chapter)\b/.test(x)) r.add(x); } return r; };
+// DOM-6: a bond's past version prints once the reader has left its later gate, and a coming line prints before the reader
+// reaches its later gate, so the two share a page only when the past bond's later gate comes before the coming bond's
+const GATE_N = { year: 0, month: 1, day: 2, hour: 3 };
+const laterGate = (k, tense) => { const m = k.match(new RegExp(`· bond\\.\\w+\\.([a-z_]+)\\.${tense}$`)); return m ? GATE_N[m[1].split('_').pop()] : null; };
+const neverTogether = (a, b) => { const p = laterGate(a, 'lived_past'), c = laterGate(b, 'coming'); return p != null && c != null && c <= p; };
 const byPage = {}; for (const u of units) (byPage[u.page] ||= []).push(u);
 // a lived beat and its past version never print together, so they may tell the same pattern
 const pastPair = (a, b) => [a, b].sort().join('|').replace(/\.lived_past\|.*\.lived$|\.lived\|.*\.lived_past$/, '') !== [a, b].sort().join('|') && a.replace(/\.lived(_past)?$/, '') === b.replace(/\.lived(_past)?$/, '');
 for (const list of Object.values(byPage)) for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
   if (pastPair(list[i].key, list[j].key)) continue;
-  const base = (k) => k.replace(/\.(lived|coming)$/, ''); if (/· bond\./.test(list[i].key) && base(list[i].key) === base(list[j].key)) continue; // a bond's versions never print together
+  const base = (k) => k.replace(/\.(lived|coming|lived_past)$/, ''); if (/· bond\./.test(list[i].key) && base(list[i].key) === base(list[j].key)) continue; // a bond's versions never print together
+  if (neverTogether(list[i].key, list[j].key) || neverTogether(list[j].key, list[i].key)) continue;
   const a = runs(list[i].text); for (const x of runs(list[j].text)) if (a.has(x)) { fails.push(`${list[i].key} and ${list[j].key}: shared run "${x}"`); break; }
 }
 // AU-2 (R10 extended): a lived or past beat says what those years built, sharing at most two content words with How you are

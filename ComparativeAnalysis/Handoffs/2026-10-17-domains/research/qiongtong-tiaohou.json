@@ -1885,8 +1885,8 @@
       },
       "子": {
         "primary": [
-          "壬",
-          "丙"
+          "丙",
+          "壬"
         ],
         "secondary": [
           "戊",
@@ -1899,7 +1899,8 @@
         "disagreement": "[substantive] Summary table (and 王鸣) give 丙戊壬甲 with 丙 first (冬月辛金，不能缺丙火温暖); 徐乐吾's commentary also puts 丙 first (尤以丙火调候为先). The text says 壬丙两透 with no explicit 先/次, so primary keeps the text's order.",
         "month": "十一月",
         "conditional": [],
-        "summary_table": "丙戊壬甲"
+        "summary_table": "丙戊壬甲",
+        "owner_ruling": "R4-16 A (owner AD-ALL A, 2026-12-01): 丙 is the first need and 壬 the second, as the summary table and 徐乐吾's commentary read (尤以丙火调候为先) and the cell's own closing line says (冬月辛金，须丙温暖方妙); primary was 壬丙 in the text's order (壬丙两透)."
       },
       "丑": {
         "primary": [

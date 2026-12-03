@@ -20,28 +20,28 @@
       "Social"
     ],
     "defline": "The Twin stands at your Month Gate, in plain view. At work you are seen as the one who carries their own weight.",
-    "reading": "In study and at work you want tasks that are yours alone, and people see that in you early. Because doing it yourself keeps you sure of your worth, you take a job from start to finish and put your name to it. The cost is that you carry more alone than you need to. You get on best with classmates and colleagues who let you see a task through.",
-    "teaser": "You do your best work as nobody’s junior. You stay independent by agreeing clear terms before you share money with friends.",
+    "reading": "In study and at work you want tasks that are yours alone, and people see that in you early. Doing it yourself is what keeps you sure of your worth, and you take a job from start to finish and put your name to it. The cost is that you carry more alone than you need to. You stay friends with the classmates and colleagues who let you see a task through.",
+    "teaser": "At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you.",
     "domain_readings": {
-      "Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You move up fastest where your workmanship is on view, and you pick jobs that let it show.",
+      "Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You go flat on shared projects where nobody can tell whose work is whose, and you start looking for the exit.",
       "Social": "You move in a level circle, among peers rather than patrons, and you treat friendship as a pact between equals. People trust you quickly and lean on you rarely, because you show so little need. You let two or three of them all the way in, and you keep the wider crowd small on purpose."
     },
     "life_chapter": null,
     "relations": "You find your equals among brothers and sisters, peers who act like siblings and colleagues who become chosen family. They mirror you and sharpen you, and they expect from you the effort you expect from them. While things stay level between you, they stay your allies.",
     "turn_catalyst": "When you share every task at work, you lose the habit of standing on your own. Make one task wholly yours this season and turn down the co-pilot.",
     "turn_friction": "At work you wall yourself in with self-reliance until delegating feels like defeat. Hand one job over to someone on purpose.",
-    "shadow_line": "If equal footing becomes a rule you never bend, you refuse every lead but your own, even from people who know more.",
+    "shadow_line": "You make equal footing a rule you never bend, and you refuse every lead but your own, even from people who know more.",
     "health_line": "Your body works the way you do, alone and hard, thriving on training you set and wearing down quietly instead of complaining.",
     "domain_climb": {
       "Career": {
         "headline": "You do your best work as nobody's junior.",
-        "recognition": "You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Because your own effort is how you measure yourself, you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself.",
-        "lived": "Since your late teens you have been handed the tasks nobody else would see through on their own, and you have built a record of carrying them over the line. You have moved to a new team each time someone else took the credit for what you did.",
-        "lived_past": "From sixteen to your mid-thirties you were handed the tasks nobody else would see through on their own, and you built a record of carrying them over the line. You moved to a new team each time someone else took the credit for what you did."
+        "recognition": "You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Your own effort is the measure you use, and you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself.",
+        "lived": "Since your late teens you have been handed the tasks that need one person to see them through, and you have built a record of carrying them over the line. You have learned to put your name on your work early, because shared credit sits badly with you.",
+        "lived_past": "From sixteen to your mid-thirties you were handed the tasks that needed one person to see them through, and you built a record of carrying them over the line. You learned to put your name on your work early, because shared credit sat badly with you."
       },
       "Social": {
         "headline": "Your friends are your equals, or they drift.",
-        "recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you pull away from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
+        "recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. You hold everyone to your own standard and pull away from anyone who leans on you, rarely saying why. You keep a small circle, and you keep it for years.",
         "lived": "Since your late teens your closest friends have been people at your own stage, classmates and colleagues who grew up beside you like siblings. You have learned among them to settle your own trouble first and to mention it once it is solved.",
         "lived_past": "Through your Rising Chapter your closest friends were people at your own stage, classmates and colleagues who grew up beside you like siblings. Among them you learned to settle your own trouble first and to mention it once it was solved."
       }
@@ -87,6 +87,16 @@
       },
       "retired_2026-12-01_beta1_audit": {
         "turn_catalyst": "When you share every task at work, you lose the habit of standing on your own. Take one task wholly yours this season and turn down the co-pilot."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "You work as a peer of whoever runs the project, whatever your level, and you expect to be judged on what you finish. Because your own effort is how you measure yourself, you slow down the moment a manager hovers and speed up once you are left alone. What you want from a job is a standard you set and meet yourself.",
+        "domain_climb.Social.recognition": "You choose friends who match you, people who carry their own weight and expect you to carry yours. Because you measure everyone against your own standard, you pull away from anyone who leans on you, and you rarely say why. You keep a small circle, and you keep it for years.",
+        "reading": "In study and at work you want tasks that are yours alone, and people see that in you early. Because doing it yourself keeps you sure of your worth, you take a job from start to finish and put your name to it. The cost is that you carry more alone than you need to. You get on best with classmates and colleagues who let you see a task through.",
+        "shadow_line": "If equal footing becomes a rule you never bend, you refuse every lead but your own, even from people who know more.",
+        "domain_climb.Career.lived": "Since your late teens you have been handed the tasks nobody else would see through on their own, and you have built a record of carrying them over the line. You have moved to a new team each time someone else took the credit for what you did.",
+        "domain_climb.Career.lived_past": "From sixteen to your mid-thirties you were handed the tasks nobody else would see through on their own, and you built a record of carrying them over the line. You moved to a new team each time someone else took the credit for what you did.",
+        "domain_readings.Career": "You work like a soloist playing in public, and you rise when people can see your skill. You thrive in roles where everyone’s part is clear. You move up fastest where your workmanship is on view, and you pick jobs that let it show.",
+        "teaser": "You do your best work as nobody’s junior. You stay independent by agreeing clear terms before you share money with friends."
       }
     }
   },
@@ -308,6 +318,54 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
       "date": "2026-12-01",
       "ruling": "Beta 1 content audit 2026-11-30, TWEAK S-006"
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-046); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-047); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 + DOM-3 (DOM-048); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-049); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-008 (DOM-464); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived_past",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-008 (DOM-465); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-005 (DOM-485); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "teaser",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-009 (DOM-514); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

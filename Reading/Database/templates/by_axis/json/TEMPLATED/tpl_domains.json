@@ -13,7 +13,7 @@
       "Wealth": {
         "month": "Since sixteen you have put work, study and friends at the centre of your days, with money coming in from whatever jobs you take on.",
         "day": "From your mid-thirties you shape your money around the home you keep and a life of your own, and you decide how far it stretches.",
-        "hour": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in."
+        "hour": "In your Late Chapter, you measure money by what it lets you do this year, the bills met and a good week shared with the people after you."
       },
       "Family": {
         "month": "From sixteen you carry the family ways your first home taught you, while each decade sets the tone between you and your parents and siblings.",
@@ -37,17 +37,17 @@
       },
       "Mind": {
         "month": "Since sixteen you have learned from whatever fills your week, your studies and your work and the friends who bring you new questions.",
-        "day": "From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you.",
+        "day": "From your mid-thirties you put your mind to the work and the home in front of you, and you learn what those two ask you to learn.",
         "hour": "In your Late Chapter, you turn your curiosity to practical things and to the people after you, while each decade sets what holds your attention."
       },
       "Growth": {
-        "month": "Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you.",
+        "month": "Since sixteen you have grown through work and study and through friends and family, picking up what each one had to teach.",
         "day": "From your mid-thirties you grow through the life you already have, the work and the home, while each decade sets the pace of change.",
         "hour": "In your Late Chapter, you grow by settling into who you are and by teaching what you know to the people after you, as each decade turns."
       }
     },
     "domain_unruled": {
-      "Health": "Each decade moves your health more than any single habit of yours. You feel well for some stretches of years and worn for others, with each turn arriving as one decade gives way to the next.",
+      "Health": "Your health has no single character of its own, and you feel each decade in your body sooner than most do. You feel well for some stretches and worn for others, noticing the change as one decade gives way to the next.",
       "Wealth": "Your money answers to each decade, and you trust one good year less than most people do. You read the turn before anyone around you does, because some decades bring it in and others draw it out.",
       "Mind": "Your thinking takes its colour from each decade, studious in one and restless or practical in another. You notice the change in what you read before you notice it in yourself.",
       "Growth": "Your growth moves at the speed of the decade you are in. You change fast in some decades and stand still in others, and only once one ends do you see which kind it was.",
@@ -136,6 +136,12 @@
         "domain_gaps.Social.month": "Since sixteen you have kept friends around the edges of a full week of study, work and family, with each decade deciding who stays close.",
         "domain_gaps.Mind.month": "Since sixteen you have learned by doing more than by study, with each decade choosing the questions your work and friendships bring you.",
         "domain_gaps.Growth.month": "Since sixteen you have grown through work, friends and family more than through any plan to improve yourself, as each decade brings its own change."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_gaps.Wealth.hour": "In your Late Chapter, you measure money by what it lets you give the people after you, with each decade setting how much comes in.",
+        "domain_gaps.Growth.month": "Since sixteen you have grown through work and study and through friends and family, changing as each one asks something new of you.",
+        "domain_gaps.Mind.day": "From your mid-thirties you put your mind to the work and the home in front of you, and each decade sets the subjects that hold you.",
+        "domain_unruled.Health": "Each decade moves your health more than any single habit of yours. You feel well for some stretches of years and worn for others, with each turn arriving as one decade gives way to the next."
       }
     },
     "domain_waiting": {
@@ -527,6 +533,30 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-beats-c.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_gaps.Wealth.hour",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-2 (DOM-378); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_gaps.Growth.month",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-009 (DOM-466); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_gaps.Mind.day",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-010 (DOM-467); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_unruled.Health",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-011 (DOM-468); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

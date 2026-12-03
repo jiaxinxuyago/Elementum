@@ -31,7 +31,7 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "When equal footing turns into a contest, you and a partner argue over every choice. Give way on one of them this week, on purpose."
+        "value": "You turn equal footing into a contest and argue over every choice with the person closest to you. Give way on one of them this week, on purpose."
       },
       {
         "id": "bijian_hour_stem",
@@ -49,7 +49,7 @@
         "id": "jiecai_year_stem",
         "key": "劫财在年干",
         "canonical_name": "The Rival at the Year Gate",
-        "value": "When your boldness gets loud, you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it."
+        "value": "Your boldness gets loud and you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it."
       },
       {
         "id": "jiecai_year_branch",
@@ -67,61 +67,61 @@
         "id": "jiecai_month_branch",
         "key": "劫财在月支",
         "canonical_name": "The Rival inside the Month Gate",
-        "value": "When risk takes over, you raise every stake to stay ahead of the people beside you. Name your limit before the next bet and stop when you reach it."
+        "value": "You raise every stake to stay ahead of the people beside you once risk takes over. Name your limit before the next bet and stop when you reach it."
       },
       {
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "When competing runs your home life, you keep score with a partner over love and money. Let one disagreement end this week without deciding who won."
+        "value": "You run your closest bond as a contest and keep score over love and money. Let one disagreement end this week without deciding who won."
       },
       {
         "id": "jiecai_hour_stem",
         "key": "劫财在时干",
         "canonical_name": "The Rival at the Hour Gate",
-        "value": "Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door."
+        "value": "Your yes outruns your budget, and you answer every request with money. Set a sum for this month and let that number answer the next one."
       },
       {
         "id": "jiecai_hour_branch",
         "key": "劫财在时支",
         "canonical_name": "The Rival inside the Hour Gate",
-        "value": "When sharing takes over in later life, your purse leaks because you treat each request as family. Sleep on each request for a night before you answer it."
+        "value": "Your purse leaks once sharing takes over, because you treat each request as family. Sleep on each request for a night before you answer it."
       },
       {
         "id": "shishen_year_stem",
         "key": "食神在年干",
         "canonical_name": "The Artisan at the Year Gate",
-        "value": "When sweetness overflows, you please all comers and fade into the furniture. Save your real warmth for those who deserve it, and lukewarm is fine for the rest."
+        "value": "You please the whole table once your charm takes over, and nobody remembers what you think. Save your real warmth for the people who have earned it."
       },
       {
         "id": "shishen_year_branch",
         "key": "食神在年支",
         "canonical_name": "The Artisan inside the Year Gate",
-        "value": "When ease takes over, you slide into indulgence and reach for comfort past what does you good. Keep your pleasures, and spend the quiet days between them making something."
+        "value": "You slide into indulgence once ease takes over, reaching for comfort past what does you good. Keep your pleasures, and spend the quiet days between them making something."
       },
       {
         "id": "shishen_month_stem",
         "key": "食神在月干",
         "canonical_name": "The Artisan at the Month Gate",
-        "value": "When work comes too easily, you drift between pleasant projects and finish few. Pick one project this month and see it through to the end."
+        "value": "You drift between pleasant projects and finish few, because the work comes too easily. Pick one project this month and see it through to the end."
       },
       {
         "id": "shishen_month_branch",
         "key": "食神在月支",
         "canonical_name": "The Artisan inside the Month Gate",
-        "value": "When craft takes over, you make the workshop your whole world and perfect the work while your life outside it goes untended. Close the bench at a fixed hour."
+        "value": "You make the workshop your whole world once craft takes over, perfecting the work while your life outside it goes untended. Close the bench at a fixed hour."
       },
       {
         "id": "shishen_day_branch",
         "key": "食神在日支",
         "canonical_name": "The Artisan inside the Day Gate",
-        "value": "When comfort takes over, you heap on ease until home feels cosy but not quite alive. Take on one shared challenge that asks something of the whole household."
+        "value": "You heap on ease once comfort takes over, until home feels cosy but not quite alive. Take on one hard thing this month with the people around you."
       },
       {
         "id": "shishen_hour_stem",
         "key": "食神在时干",
         "canonical_name": "The Artisan at the Hour Gate",
-        "value": "If hosting takes over, you keep the kitchen open until you are worn out. Let your visitors wash up, because they have been waiting to help."
+        "value": "You keep the kitchen open until you are worn out once hosting takes over. Let your visitors wash up, because they have been waiting to help."
       },
       {
         "id": "shishen_hour_branch",
@@ -133,19 +133,19 @@
         "id": "shangguan_year_stem",
         "key": "伤官在年干",
         "canonical_name": "The Virtuoso at the Year Gate",
-        "value": "When your sparkle starts to cut, you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept."
+        "value": "Your sparkle starts to cut, and you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept."
       },
       {
         "id": "shangguan_year_branch",
         "key": "伤官在年支",
         "canonical_name": "The Virtuoso inside the Year Gate",
-        "value": "When every exchange feels like the old house rule, you treat bosses as parents and hear feedback as control. Sort the past from the present before you reply."
+        "value": "You hear the old house rule in every exchange, treating bosses as parents and feedback as control. Sort the past from the present before you reply."
       },
       {
         "id": "shangguan_month_stem",
         "key": "伤官在月干",
         "canonical_name": "The Virtuoso at the Month Gate",
-        "value": "When you turn every gathering into a stage, your colleagues become an audience and your meetings become reviews. Do one thing anonymously this month."
+        "value": "You turn every gathering into a stage, with your colleagues as the audience and your meetings as reviews. Do one thing anonymously this month."
       },
       {
         "id": "shangguan_month_branch",
@@ -157,7 +157,7 @@
         "id": "shangguan_day_branch",
         "key": "伤官在日支",
         "canonical_name": "The Virtuoso inside the Day Gate",
-        "value": "Once your wit takes over at home, you cross-examine the one you love every night. Call off the questioning, because your affection needs no proof."
+        "value": "You cross-examine the one you love every night once your wit takes over at home. Call off the questioning, because your affection needs no proof."
       },
       {
         "id": "shangguan_hour_stem",
@@ -169,7 +169,7 @@
         "id": "shangguan_hour_branch",
         "key": "伤官在时支",
         "canonical_name": "The Virtuoso inside the Hour Gate",
-        "value": "When correcting gets ahead of connecting, you edit your family more than you embrace them. Give the hug first and save your revisions for later."
+        "value": "You put correcting before connecting and edit your family more than you embrace them. Give the hug first and save your revisions for later."
       },
       {
         "id": "piancai_year_stem",
@@ -181,13 +181,13 @@
         "id": "piancai_year_branch",
         "key": "偏财在年支",
         "canonical_name": "The Horizon inside the Year Gate",
-        "value": "When you wander too long, you lose the map home and keep moving to avoid what you would rather not face. Return on purpose, and bring the stories with you."
+        "value": "You wander so long that you lose the map home, moving on to avoid what you would rather not face. Return on purpose, and bring the stories with you."
       },
       {
         "id": "piancai_month_stem",
         "key": "偏财在月干",
         "canonical_name": "The Horizon at the Month Gate",
-        "value": "When you work every angle, you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain."
+        "value": "You work every angle until you put a price on friendships and scan each party for prospects. Go to one gathering where you have no advantage to gain."
       },
       {
         "id": "piancai_month_branch",
@@ -199,7 +199,7 @@
         "id": "piancai_day_branch",
         "key": "偏财在日支",
         "canonical_name": "The Horizon inside the Day Gate",
-        "value": "When you keep open house, every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans."
+        "value": "You keep open house until every visitor turns into a project and your own evenings disappear. Keep one night a week with no guests and no plans."
       },
       {
         "id": "piancai_hour_stem",
@@ -223,13 +223,13 @@
         "id": "zhengcai_year_branch",
         "key": "正财在年支",
         "canonical_name": "The Steward inside the Year Gate",
-        "value": "When your counting gets too tight, you treat each joy as a bill against your future. Spend one planned sum on pure delight."
+        "value": "Your counting gets too tight, and you treat each joy as a bill against your future. Spend one planned sum on pure delight."
       },
       {
         "id": "zhengcai_month_stem",
         "key": "正财在月干",
         "canonical_name": "The Steward at the Month Gate",
-        "value": "When looking after the money swallows you, you balance other people’s books and leave your own evenings out. Give two hours back to yourself each night."
+        "value": "You get swallowed by looking after other people’s affairs, and your own evenings go missing. Give two hours back to yourself each night."
       },
       {
         "id": "zhengcai_month_branch",
@@ -241,31 +241,31 @@
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "When upkeep takes over at home, you run the household like a list of jobs and the spark goes out. Break one routine this week for something unplanned."
+        "value": "You run your days like a list of jobs once upkeep takes over, and the spark goes out. Break one routine this week for something unplanned."
       },
       {
         "id": "zhengcai_hour_stem",
         "key": "正财在时干",
         "canonical_name": "The Steward at the Hour Gate",
-        "value": "When providing turns into control in your later years, you use the purse to keep your family close. Give one gift this year with no conditions attached."
+        "value": "You turn providing into control and use the purse to keep people close. Give one gift this month with no conditions attached."
       },
       {
         "id": "zhengcai_hour_branch",
         "key": "正财在时支",
         "canonical_name": "The Steward inside the Hour Gate",
-        "value": "When saving runs your later years, you put reserves ahead of living and postpone comfort through the decade meant for it. Book the trip, since your savings can spare it."
+        "value": "You put reserves before living once saving runs you, and you postpone every comfort. Book the trip, since your savings can spare it."
       },
       {
         "id": "qisha_year_stem",
         "key": "七杀在年干",
         "canonical_name": "The General at the Year Gate",
-        "value": "When your armour stays on at home, you turn every family dinner into a debriefing. Leave it at the front door each night, on purpose."
+        "value": "When you treat home like a posting, you turn every family dinner into a debriefing. Ask one question at the table tonight and take the answer without ranking it."
       },
       {
         "id": "qisha_year_branch",
         "key": "七杀在年支",
         "canonical_name": "The General inside the Year Gate",
-        "value": "If your guard stays up, you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly."
+        "value": "Your guard stays up, and you read each calm stretch as the lull before a fight. Tell yourself the war is over, and say it again nightly."
       },
       {
         "id": "qisha_month_stem",
@@ -283,7 +283,7 @@
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "When your intensity turns inward, you put a partner you love under siege. Give way on one small thing each day, because that is your strongest move."
+        "value": "When your intensity turns inward, you put someone you love under siege. Give way on one small thing each day, because that is your strongest move."
       },
       {
         "id": "qisha_hour_stem",
@@ -325,19 +325,19 @@
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "When duty takes over your love life, you run it like an office and file everything correctly. Leave one evening a week unplanned and see what happens."
+        "value": "You run your love life like an office once duty takes over, with everything filed correctly. Leave one evening a week unplanned and see what happens."
       },
       {
         "id": "zhengguan_hour_stem",
         "key": "正官在时干",
         "canonical_name": "The Magistrate at the Hour Gate",
-        "value": "If your standards run too high, you check even the youngest in the family for correctness. Retire the inspector in you and keep the elder they like to visit."
+        "value": "Your standards run high, and you check even the youngest in the family for correctness. Let one small mistake pass this week without a word."
       },
       {
         "id": "zhengguan_hour_branch",
         "key": "正官在时支",
         "canonical_name": "The Magistrate inside the Hour Gate",
-        "value": "When the need to finish takes over, you keep polishing affairs that are already in order. Call the ledger closed and go outside."
+        "value": "When the need to finish takes over, you keep polishing work that is already done. Call it finished today and go outside."
       },
       {
         "id": "pianyin_year_stem",
@@ -349,25 +349,25 @@
         "id": "pianyin_year_branch",
         "key": "偏印在年支",
         "canonical_name": "The Alchemist inside the Year Gate",
-        "value": "If you lean on this side too hard, you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week."
+        "value": "You lean on this side so hard that you take only side roads and refuse help unless it is unusual. Accept one ordinary kindness plainly this week."
       },
       {
         "id": "pianyin_month_stem",
         "key": "偏印在月干",
         "canonical_name": "The Alchemist at the Month Gate",
-        "value": "When this side takes over, you keep reading people even at dinner and picking apart their motives. Take everyone at face value for one evening this week."
+        "value": "You keep reading people even at dinner once this side takes over, picking apart their motives. Take everyone at face value for one evening this week."
       },
       {
         "id": "pianyin_month_branch",
         "key": "偏印在月支",
         "canonical_name": "The Alchemist inside the Month Gate",
-        "value": "When thinking takes over, you keep researching instead of acting, and the errand has no end. Finish one thing and hand it over before you open the next book."
+        "value": "You keep researching instead of acting once thinking takes over, and the errand has no end. Finish one thing and hand it over before you open the next book."
       },
       {
         "id": "pianyin_day_branch",
         "key": "偏印在日支",
         "canonical_name": "The Alchemist inside the Day Gate",
-        "value": "Once privacy takes over, you shut yourself away and the people at home live beside you, not with you. Come out first this week with one thing to share."
+        "value": "You shut yourself away once privacy takes over, and the people at home live beside you, not with you. Come out first this week with one thing to share."
       },
       {
         "id": "pianyin_hour_stem",
@@ -391,19 +391,19 @@
         "id": "zhengyin_year_branch",
         "key": "正印在年支",
         "canonical_name": "The Sage inside the Year Gate",
-        "value": "When the comfort you grew up with holds you too tight, you struggle to step away from it. Leave the nest once a month by choice, and come back proud."
+        "value": "You struggle to step away from the comfort you grew up with once it holds you too tight. Leave the nest once a month by choice, and come back proud."
       },
       {
         "id": "zhengyin_month_stem",
         "key": "正印在月干",
         "canonical_name": "The Sage at the Month Gate",
-        "value": "When you counsel around the clock, you are the calm for your whole circle and lose your own evenings. Post your hours and keep to them."
+        "value": "You counsel around the clock, the calm for your whole circle, and lose your own evenings. Post your hours and keep to them."
       },
       {
         "id": "zhengyin_month_branch",
         "key": "正印在月支",
         "canonical_name": "The Sage inside the Month Gate",
-        "value": "When study turns into shelter, you use learning as a way to put off the leap. Book that leap with a date on it."
+        "value": "You turn study into shelter and use learning as a way to put off the leap. Book that leap with a date on it."
       },
       {
         "id": "zhengyin_day_branch",

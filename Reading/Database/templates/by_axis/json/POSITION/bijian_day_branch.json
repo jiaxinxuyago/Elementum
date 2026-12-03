@@ -20,29 +20,29 @@
       "Social"
     ],
     "defline": "The Twin lives inside your Day Gate, the seat of your partner. You love as an equal, and only as an equal.",
-    "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you notice at once when a partner starts deciding for you, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
+    "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Equality is how you feel respected, and you notice at once when someone close starts deciding for you, though you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
     "teaser": "In love you need an equal, someone with a spine that matches yours. With a partner you work as one of two captains, and you take turns to steer.",
     "domain_readings": {
-      "Love": "You want a partner whose will matches yours, because a love built on leaning does not hold you. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest.",
+      "Love": "A love built on leaning does not hold you, and you step back from anyone who needs you to decide for two. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest.",
       "Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. When you have a partner, you treat other couples as allies rather than an audience. You keep your circle small and let people see your standards. Some rise to them and others drift away, and both suit you."
     },
     "life_chapter": null,
     "relations": "The partner who suits you is your match, strong-willed, capable and unmoved by any show you put on. When you are with someone like that, your close friends come to see you as a pair. You are most at ease with people who expect nothing from you except a straight answer.",
-    "turn_catalyst": "When you play down your need to stand level, you let a partner decide for you and resent it later. Make one decision together this week as equals.",
-    "turn_friction": "When equal footing turns into a contest, you and a partner argue over every choice. Give way on one of them this week, on purpose.",
-    "shadow_line": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection.",
-    "health_line": "Your body settles when home is calm and knots with stress when home becomes a contest. Keeping the peace at your table is how you look after your body.",
+    "turn_catalyst": "When you play down your need to stand level, you let someone close decide for you and resent it later. Make one shared decision this week as an equal.",
+    "turn_friction": "You turn equal footing into a contest and argue over every choice with the person closest to you. Give way on one of them this week, on purpose.",
+    "shadow_line": "You guard your independence so hard that closeness becomes a negotiation, with terms attached to your affection.",
+    "health_line": "You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. You mend within days in the weeks you say it early.",
     "domain_climb": {
       "Love": {
         "headline": "You love best as an equal, or not at all.",
-        "recognition": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself.",
+        "recognition": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. You feel respected only when you stand level, and you keep your own friends, money and plans inside the relationship to stay that way. You find it harder to be carried, even for a day, than to carry yourself.",
         "lived": "In love so far you have looked for an equal, someone who needs no rescuing and does not try to rescue you. You have built a way of loving side by side, with neither of you walking behind.",
         "ahead": "From your mid-thirties you look for love between two people who each run their own lives and still choose each other. In these years you learn to lean on someone you love without feeling smaller, because you already stand on your own feet.",
         "lived_past": "From your mid-thirties to your late forties you loved as an equal, rescuing no one and asking no one to rescue you. From those years you built a way of loving side by side, with neither of you walking behind."
       },
       "Social": {
         "headline": "Your friends are few, level and loyal.",
-        "recognition": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
+        "recognition": "Your closest friends are the few you would let into your home, people who meet you on equal terms. That even footing is what keeps you close to anyone, and you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
         "lived": "Your closest friendships so far have been between equals, people who never needed you to rescue them. You have kept every friendship level, with nothing owed in either direction.",
         "ahead": "From your mid-thirties you narrow your circle to a few equals, people who run lives of their own and respect the life you have built. By your forties you see fewer people than ever and trust each of them more.",
         "lived_past": "In your late thirties and forties you kept each friendship between equals, with nothing owed in either direction. You left those years with a handful of friends who stood on their own."
@@ -102,6 +102,16 @@
         "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you track who conceded the last argument, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
         "turn_catalyst": "If you play down your equal footing at home, you keep love at arm’s length to feel safe. Close the distance first this season, on purpose.",
         "domain_readings.Social": "You earn friends through respect, as equals, and keep them like family instead of collecting them. You get on with other couples as allies of your household rather than an audience for it. Keep your circle small and let people see your standards. Some people rise to them and others drift away, and both suit you."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "turn_catalyst": "When you play down your need to stand level, you let a partner decide for you and resent it later. Make one decision together this week as equals.",
+        "turn_friction": "When equal footing turns into a contest, you and a partner argue over every choice. Give way on one of them this week, on purpose.",
+        "domain_climb.Love.recognition": "You want a partner with a full life of their own, and you go cold on anyone who needs you to lead. Because standing level is how you feel respected, you keep your own friends, money and plans inside the relationship. You find it harder to be carried, even for a day, than to carry yourself.",
+        "domain_climb.Social.recognition": "Your closest friends are the few you would let into your home, people who meet you on equal terms. Because that even footing is what keeps you close to anyone, you let wider acquaintances fade without a word. You keep a small circle and know why each person in it is there.",
+        "reading": "At home you want two people deciding and neither one in charge, and you lose patience with a partner who leans on you for every choice. Because equality is how you feel respected, you notice at once when a partner starts deciding for you, and you rarely say so. Your friendships run on the same level terms, and you keep the friends a partner also respects. You grow easier about being looked after once someone has proved they stand level with you.",
+        "shadow_line": "When you guard your independence too hard, you turn closeness into a negotiation and attach terms to your affection.",
+        "domain_readings.Love": "You want a partner whose will matches yours, because a love built on leaning does not hold you. Letting a partner carry you now and then is the hardest move you make, and the one that brings you closest.",
+        "health_line": "Your body settles when home is calm and knots with stress when home becomes a contest. Keeping the peace at your table is how you look after your body."
       }
     }
   },
@@ -378,6 +388,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-006); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-007); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Love.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-032); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-033); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-034); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-035); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-007 (DOM-486); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-016 (DOM-527); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

@@ -13,6 +13,18 @@
 // range not printed as one fixed list); AU-4 (no death, estate, inheritance, grief or lifespan framing); AU-12 (advice
 // only in the turn lines, mid-sentence included; one claim per field: no five-word run shared by two fields of one seat;
 // Month seats for a reader of 18 to 34); AU-3 at the Day Gate (no partner asserted, counted or ended); Q10 gender-neutral.
+// Added 2026-12-03 with the Domains rewrite batch (Beta 1 content audit, owner AD-ALL A and CS-ALL A, 2026-12-01):
+//   DOM-1  an Hour-seat field opens on the era with the reader as its subject (an era phrase and "you" in its first
+//          sentence) or is true at any age (no era word, no younger people, juniors, elders or retiring, nothing addressed to
+//          a reader who is not there yet); an Hour turn line names nothing longer than a month
+//   DOM-2  no Hour-seat field holds "affairs", "arrangement(s)", "set aside for", "learn only later", "go where you
+//          direct" or "papers" (AU-4 covers the idea of settling for a time after, not only its words)
+//   DOM-3  the best-when shape ("you do best / stay well / last longest when …") at most once per card, and never as
+//          the last sentence of a domain paragraph
+//   P-1    a Day-seat field outside Love states no household, no "your home is" and no "with a partner" as fact (a
+//          sentence that opens on the condition, "If you share …", "In a shared …", "With a partner …", may)
+//   P-4    no sentence of a seat reading opens on Because or Since; of the shadow and the two turn lines of one card,
+//          at most one opens on When, If or Once
 // ===================================================================
 import fs from 'node:fs';
 import path from 'node:path';
@@ -55,6 +67,24 @@ const OPEN_ORDER = /^(Balance|State|Settle|Serve) (it|them|that|this|your|the)\b
 const DAY_PARTNER = /\b(your partner|partners|relationships|the two of you|you both|both of you)\b/i;
 // AU-12: Month seats speak to a reader of 18 to 34, never a finished career
 const FINISHED = /\b(you built your working life|your working life (was|has been)|over your career|you have (built|spent|led) (a|your) (career|working life)|your career (was|has been))\b/i;
+// DOM-1 (Hour seats). The era phrases a first sentence may open the field on, and the words that date a claim.
+// "The people after you" is not one of them: the owner's sample for zhengcai_hour_stem · domain_readings.Family uses it with no era.
+const ERA = /\b(later (life|years|working years|working life|decades)|late chapter|later in (your )?(working )?life|later on|from your late forties|as you age|with age|as you grow older)\b/i;
+const AGE_BOUND = /\b(later (life|years|working years|working life|decades)|later-life|late chapter|late act|later in (your )?(working )?life|from your late forties|as you age|with age|as you grow older|old age|people your age|at your age|young(er)? (people|ones|relatives|company|members|person)|the young( ones)?|juniors?|elders?|retir\w*|grandchild\w*)\b/i;
+const NOT_THERE_YET = /\b(once you get there|when you get there|by then)\b/i;
+const LONG_HORIZON = /\b(this year|each year|every year|next year|yearly|this decade)\b/i;
+// DOM-2 (Hour seats)
+const AFFAIRS = /\b(affairs|arrangements?|set(s|ting)? aside for|learn(s|ed)? only later|go(es)? where you direct|papers)\b/i;
+// DOM-3: a sentence that prescribes the condition the reader does best in. A past fact ("you did your best work with")
+// and a worst-when ("you wear down fastest when") are not the shape.
+const BEST_WHEN = /\byou (\w+ ){0,3}?(best|longest|strongest|sharpest|healthiest|steadiest|fastest|at your best|your best work|well) (when|with|where|in|on|once|if|after|under|by|while|beside|among|around|as|through|whenever|at|from|for|inside)\b/i;
+const bestWhen = (x) => { const m = x.match(BEST_WHEN); return !!m && !/\b(have|had|did|wear|wears|tire|tires)\b/i.test(m[0]); };
+// P-1 (Day seats, outside Love): a household or a partner stated as fact. A sentence that opens on the condition may name them.
+const CONDITIONAL = /^(If|In a shared|With a partner|When you (have|share|live with)|Any home you share|Wherever you live)\b/;
+const P1 = /\bhouseholds?\b(?!’s| (bill|bills|chore|chores|job|jobs|budget|accounts?)\b)|\bhousehold’s\b|\byour home is\b|\bwith a partner\b(?! who\b)/i;
+// P-4
+const BECAUSE_OPEN = /^(Because|Since)\b/;
+const WHEN_OPEN = /^(When|Whenever|If|Once)\b/;
 const runs = (t) => { const ws = t.toLowerCase().match(/[a-z’']+/g) || []; const r = new Set(); for (let i = 0; i + 5 <= ws.length; i++) r.add(ws.slice(i, i + 5).join(' ')); return r; };
 
 const fails = []; let n = 0;
@@ -76,10 +106,26 @@ for (const f of fs.readdirSync(ST).filter((x) => x.endsWith('.json')).sort()) {
     if (/\b(Your|The) (Early|Rising|Home|Late) Chapter (is|was|brings|carries|holds|gives|makes|turns|opens|asks)\b/.test(t)) F('a chapter as the subject');
     if (!['turn_catalyst', 'turn_friction'].includes(u.kind) && s.some((x) => IMPERATIVE.test(x) || OPEN_ORDER.test(x) || MID_ADVICE.test(x) || /\bshould\b/i.test(x))) F('advice outside the turn lines (AU-12)');
     if (seat.includes('_day_')) { const m = t.match(DAY_PARTNER); if (m) F(`a partner asserted, counted or ended at the Day Gate (AU-3) "${m[0]}"`); }
+    if (seat.includes('_day_') && u.key !== `POSITION ${seat} · domain_readings.Love`) { const x = s.find((y) => P1.test(y) && !CONDITIONAL.test(y)); if (x) F(`a household or a partner stated as fact at the Day Gate outside Love (P-1) "${x.match(P1)[0]}"`); }
+    if (seat.includes('_hour_')) {
+      const first = s[0] || ''; const era = ERA.test(first) && /\b(you|your)\b/i.test(first);
+      const nt = t.match(NOT_THERE_YET); if (nt) F(`speaks only to a reader who is not there yet (DOM-1) "${nt[0]}"`);
+      const ab = t.match(AGE_BOUND); if (ab && !era) F(`an Hour-seat field with "${ab[0]}" and no era in its first sentence (DOM-1)`);
+      const lh = ['turn_catalyst', 'turn_friction'].includes(u.kind) && t.match(LONG_HORIZON); if (lh) F(`an Hour turn line asks for more than this month (DOM-1) "${lh[0]}"`);
+      const af = t.match(AFFAIRS); if (af) F(`settling for a time after, "${af[0]}" (DOM-2)`);
+    }
+    if (u.kind === 'reading' && s.some((x) => BECAUSE_OPEN.test(x))) F('a sentence of a seat reading opens on Because or Since (P-4)');
+    if (u.kind === 'domain_readings' && bestWhen(s[s.length - 1] || '')) F('a domain paragraph closes on a best-when sentence (DOM-3)');
     if (seat.includes('_month_')) { const m = t.match(FINISHED); if (m) F(`a finished career on a Month seat (AU-12) "${m[0]}"`); }
     const you = s.filter((x) => /\b(you|your)\b/i.test(x.split(/\s+/).slice(0, 8).join(' ')) || IMPERATIVE.test(x)).length;
     if (you * 2 < s.length) F('the reader is the subject of under half the sentences');
   }
+  // DOM-3 and P-4, by card
+  const card = (m) => { if (!ONLY || units.some((u) => u.mine)) fails.push(`POSITION ${seat}: ${m}`); };
+  const bw = units.flatMap((u) => sents(u.text || '').filter(bestWhen).map(() => u.key.split(' · ')[1]));
+  if (bw.length > 1) card(`${bw.length} best-when sentences on one card (${bw.join(', ')}; at most one, DOM-3)`);
+  const wo = units.filter((u) => ['shadow_line', 'turn_catalyst', 'turn_friction'].includes(u.kind) && WHEN_OPEN.test((u.text || '').trim())).map((u) => u.kind);
+  if (wo.length > 1) card(`${wo.length} of the shadow and the two turn lines open on When, If or Once (${wo.join(', ')}; at most one, P-4)`);
   for (let i = 0; i < units.length; i++) for (let j = i + 1; j < units.length; j++) {
     if (ONLY && !units[i].mine && !units[j].mine) continue;
     const a = runs(units[i].text || ''); for (const x of runs(units[j].text || '')) if (a.has(x)) { fails.push(`${units[i].key} and ${units[j].key}: one claim twice, shared run "${x}" (AU-12)`); break; }

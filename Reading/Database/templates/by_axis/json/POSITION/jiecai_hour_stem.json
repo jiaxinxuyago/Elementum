@@ -20,28 +20,28 @@
       "Growth"
     ],
     "defline": "The Rival stands at your Hour Gate, in plain view. In later life people see your nerve and ask you to back them.",
-    "reading": "You keep taking risks long after people your age have stopped, and you like to do it in public. Because being in the contest keeps you feeling alive, you say yes to the young people you back more than you planned, and their plans keep you learning. You lose part of what you give, because you agree before you know what the money is for.",
+    "reading": "Through your Late Chapter you keep taking risks after most people your age have stopped, and you like to do it in public. Being in the contest is what keeps you feeling alive, and you say yes to the young people you back more than you planned. Their plans keep you learning. You lose part of what you give, because you agree before you know what the money is for.",
     "teaser": "In later life you treat the young people around you as your favourite rivals, and they copy your daring before your caution.",
     "domain_readings": {
       "Wealth": "In later life you keep your old money habits, backing bold people, matching what your friends put in and sharing out what you win. Your giving brings you real joy, and it also draws people who only come for it. You learn to tell the two apart by who stays when the money stops.",
       "Growth": "In your Late Chapter you grow through young and daring people, putting your judgement to work on their bets. When you mentor bold people, you keep your own boldness fed. You pick the people you coach the way you once picked your risks, carefully at first and then completely."
     },
     "life_chapter": null,
-    "relations": "The young people near you are bold, whether they are children, nieces and nephews or juniors you mentor. They bring their plans to you before anyone else, and they want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them.",
-    "turn_catalyst": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Put a small stake behind one young person’s plan this year.",
-    "turn_friction": "Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door.",
+    "relations": "In later life the young people near you are bold, whether they are children, relatives or juniors you mentor. They bring their plans to you before anyone else, and they want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them.",
+    "turn_catalyst": "You keep your nerve and stop backing anyone with it. Put a small stake behind one friend’s plan this month, a sum you could lose without minding.",
+    "turn_friction": "Your yes outruns your budget, and you answer every request with money. Set a sum for this month and let that number answer the next one.",
     "shadow_line": "When your generosity runs too strong, you turn it into a contest, giving to outgive everyone else and keeping count of the amounts.",
     "health_line": "You stay lively in later life by choosing the arena over the armchair, since idle days wear you down. You feel keenest playing any sport or game with a winner.",
     "domain_climb": {
       "Wealth": {
         "headline": "Your money moves through the people you back.",
-        "recognition": "You back the people you believe in, a friend's new start or a bold plan you wish were yours, and you give with an open hand. Because a confident request feels like a dare, you match it before you have thought it through. You know which of your gifts were really losses, though you never claim them back.",
+        "recognition": "You back the people you believe in, a friend's new start or a bold plan you wish were yours, and you give with an open hand. A confident request feels like a dare to you, and you match it before you have thought it through. You know which of your gifts were really losses, though you never claim them back.",
         "lived": "In your Late Chapter money has moved between you and the people after you in both directions, your share going into their plans and their help coming back when you needed it. You have kept a quiet score of who backed whom, without losing anyone over it.",
         "ahead": "Once your Late Chapter opens, you back the boldest plans of the people after you as if the race were your own. You divide more of what you have among them than you keep for yourself, glad to see them win."
       },
       "Growth": {
         "headline": "Someone to beat keeps you growing.",
-        "recognition": "You grow fastest with a rival in view, a friend one step further on or a colleague who just did what you meant to do. Because a contest wakes you up, you match every move you admire and then try to beat it. Cautious company bores you, but you come alive around anyone daring enough to race you.",
+        "recognition": "You grow fastest with a rival in view, a friend one step further on or a colleague who just did what you meant to do. A contest wakes you up, and you match every move you admire and then try to beat it. Cautious company bores you, but you come alive around anyone daring enough to race you.",
         "lived": "In your Late Chapter you have raced people half your age at whatever they tried, and learned their skills along the way. You have won more of those races than anyone expected, and lost the rest with good grace.",
         "ahead": "Once your Late Chapter opens, you pick younger rivals and grow by keeping up with them. You share what you know freely, because a race you win too easily teaches you nothing."
       }
@@ -103,6 +103,14 @@
         "shadow_line": "You turn your support for others into a final contest when it runs too strong, giving to outgive others and to be remembered for the amounts.",
         "health_line": "You stay lively in your Late Chapter by choosing the arena over the armchair, because idle days wear you down. Keep a physical practice with stakes, however small.",
         "domain_readings.Growth": "In your Late Chapter you grow through young and daring people, their ventures and their nerve, with your experienced judgement on their bets. When you mentor bold people, you keep your own boldness fed. Choose your proteges the way you once chose your risks, carefully at first and then completely."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Growth.recognition": "You grow fastest with a rival in view, a friend one step further on or a colleague who just did what you meant to do. Because a contest wakes you up, you match every move you admire and then try to beat it. Cautious company bores you, but you come alive around anyone daring enough to race you.",
+        "domain_climb.Wealth.recognition": "You back the people you believe in, a friend's new start or a bold plan you wish were yours, and you give with an open hand. Because a confident request feels like a dare, you match it before you have thought it through. You know which of your gifts were really losses, though you never claim them back.",
+        "reading": "You keep taking risks long after people your age have stopped, and you like to do it in public. Because being in the contest keeps you feeling alive, you say yes to the young people you back more than you planned, and their plans keep you learning. You lose part of what you give, because you agree before you know what the money is for.",
+        "relations": "The young people near you are bold, whether they are children, nieces and nephews or juniors you mentor. They bring their plans to you before anyone else, and they want your backing and your honest view in equal measure. You teach them the bookkeeping alongside the daring, and that part stays with them.",
+        "turn_catalyst": "When you retire from backing people, you keep your nerve but leave your chequebook closed. Put a small stake behind one young person’s plan this year.",
+        "turn_friction": "Once your yes outruns your budget, you answer every knock at the door with money. Tell people your yearly giving limit and let that number answer the door."
       }
     }
   },
@@ -359,6 +367,42 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-064); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-065); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-334); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-335); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-336); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-337); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

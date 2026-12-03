@@ -20,7 +20,7 @@
       "Mind"
     ],
     "defline": "The Virtuoso stands at your Year Gate, in plain view. You were known early as the bright child who answered back.",
-    "reading": "In class you spotted the flaws in lessons and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, back when you were still too young to soften what you said.",
+    "reading": "In class you spotted the flaws in lessons and said so before the teacher had finished. Your mind moves faster than others expect, and the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, back when you were still too young to soften what you said.",
     "teaser": "You outgrew the script early, and you and authority started rough. You do better every year you pick your own stage.",
     "domain_readings": {
       "Social": "You arrived brightly at every gathering as a child, and people remembered you as the quick one with the sharp tongue that adults quoted. The friends you keep today are the ones who were delighted by that tongue from the start, and you spend little time on anyone it offends.",
@@ -29,18 +29,18 @@
     "life_chapter": null,
     "relations": "Your teachers shaped you, the ones who saw your gift and the ones who fought it alike. Your family learned early that you would not be told what to think. Those who tried to give you direction were showing love in their own way, even when it missed.",
     "turn_catalyst": "If you dim your brightness, you ration your wit and turn down stages. Say the clever, true thing out loud this week, because people were waiting.",
-    "turn_friction": "When your sparkle starts to cut, you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept.",
-    "shadow_line": "When your brilliance runs too strong, you need an audience, and good work that goes unseen feels wasted to you.",
+    "turn_friction": "Your sparkle starts to cut, and you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept.",
+    "shadow_line": "You need an audience when your brilliance runs too strong, and good work that goes unseen feels wasted to you.",
     "health_line": "Your nerves run close to the surface, and stimulation lifts you until it starts to drain you. You stay level when some silence is part of every day.",
     "domain_climb": {
       "Social": {
         "headline": "People quote you after one meeting.",
-        "recognition": "You get noticed in any group, for a quick remark or an opinion nobody else would voice. Because being seen as bright has been part of you since childhood, you feel flat in company that only wants small talk. You keep the friends who enjoy your sharpness for years and lose interest in the ones who only tolerate it.",
+        "recognition": "You get noticed in any group, for a quick remark or an opinion nobody else would voice. You have been seen as bright since childhood, and you feel flat in company that only wants small talk. You keep the friends who enjoy your sharpness for years and lose interest in the ones who only tolerate it.",
         "lived": "When you were a child, your remarks were the ones other people repeated, at home and at school. By your teens you had a few friends who loved your wit and one or two adults who had given up on correcting you."
       },
       "Mind": {
         "headline": "Your mind gets there first and gets bored first.",
-        "recognition": "You spot the weak step in an argument at once, and you say so before the speaker has finished. Since your thinking was praised early for speed, you are careless with the slower parts of a problem. Your mind does its best work on hard problems with someone watching, and it drifts when it has neither.",
+        "recognition": "You spot the weak step in an argument at once, and you say so before the speaker has finished. Your thinking was praised early for speed, and you are still careless with the slower parts of a problem. Your mind does its best work on hard problems with someone watching, and it drifts when it has neither.",
         "lived": "At school you were done with the set tasks before anyone else, and you went looking for something harder or for trouble when nothing harder came. By your teens you were teaching yourself subjects well beyond your class and hiding how bored you were."
       }
     },
@@ -89,6 +89,13 @@
         "health_line": "Your nerves run close to the surface, and stimulation feeds you until it starts to drain you. Learn your dose and take silence like a daily vitamin.",
         "domain_readings.Social": "You arrived brightly at every gathering as a child and people remembered you, the quick one with the sharp tongue that adults quoted. Around you, people still split into the delighted and the offended, and both camps stay full. Spend your time on the delighted, since they were your real audience from the start.",
         "domain_readings.Mind": "Your mind has run ahead of the crowd since childhood. You spotted patterns early, outgrew scripts fast and got bored before anyone gave you permission. Feed it stages and hard problems in equal measure. When you starve it, it critiques, and when you feed it well, it creates, so the whole difference is diet."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Mind.recognition": "You spot the weak step in an argument at once, and you say so before the speaker has finished. Since your thinking was praised early for speed, you are careless with the slower parts of a problem. Your mind does its best work on hard problems with someone watching, and it drifts when it has neither.",
+        "domain_climb.Social.recognition": "You get noticed in any group, for a quick remark or an opinion nobody else would voice. Because being seen as bright has been part of you since childhood, you feel flat in company that only wants small talk. You keep the friends who enjoy your sharpness for years and lose interest in the ones who only tolerate it.",
+        "reading": "In class you spotted the flaws in lessons and said so before the teacher had finished. Because your mind moves faster than others expect, the company you keep sorts quickly into those who enjoy you and those who resent you. Teachers and older relatives were the first to feel both reactions, back when you were still too young to soften what you said.",
+        "shadow_line": "When your brilliance runs too strong, you need an audience, and good work that goes unseen feels wasted to you.",
+        "turn_friction": "When your sparkle starts to cut, you treat every audience as a jury and every silence as a review. Perform one night purely for joy, with no score kept."
       }
     }
   },
@@ -292,6 +299,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-shangguan.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-209); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-210); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-211); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-212); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-213); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

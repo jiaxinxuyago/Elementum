@@ -37,7 +37,7 @@
 | `decade_lines.Social.heavy.lived` | You lost friends over things you said aloud, and groups closed ranks after you spoke your mind. You found your people among the ones who wanted the sharp voice, who laughed where others took offence. |
 | `decade_lines.Social.heavy.ahead` | You speak bluntly and strain friendships, because some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
 | `decade_lines.Mind.helping.ahead` | You turn your thinking outward, and you say in public what you used to keep to yourself. You are quicker and bolder with ideas than at any time before. |
-| `decade_lines.Mind.helping.lived` | Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument. |
+| `decade_lines.Mind.helping.lived` | You had ideas fast and spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument. |
 | `decade_lines.Mind.heavy.lived` | You turned a restless mind on everything and argued with most ideas that came from above. You rarely felt settled until one project gave all that argument somewhere to go. |
 | `decade_lines.Mind.heavy.ahead` | You argue with more of what you are told, and every rule you meet reads like a dare. You are calmest on the days you finish something sharp enough to show. |
 | `decade_lines.Career.helping.lived` | You made your name on talent, through work that broke with how things had always been done. You stood out for being different, and the people who chose you wanted exactly that. |
@@ -111,3 +111,4 @@
 | `retired_2026-11-29_au.decade_lines.Social.heavy.lived` | Things you said aloud cost you friends, and groups closed ranks after you spoke your mind. Your people turned out to be the ones who wanted the sharp voice, who laughed where others took offence. |
 | `retired_2026-11-29_au.decade_lines.Social.heavy.ahead` | Bluntness strains your friendships, and some people hear an attack where you meant wit. You steady yourself by giving that edge a stage, a talk or a page where sharpness is the point. |
 | `retired_2026-11-29_au.decade_lines.Mind.heavy.lived` | Restless thinking ran through everything, and you argued with most ideas that came from above. Your mind rarely settled until one project gave all that argument somewhere to go. |
+| `retired_2026-12-03_beta1_batch.decade_lines.Mind.helping.lived` | Ideas came fast, and you spoke them aloud with confidence. Quicker than most people in the conversation, you enjoyed proving it in argument. |

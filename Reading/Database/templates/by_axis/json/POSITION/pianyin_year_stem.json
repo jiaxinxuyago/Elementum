@@ -20,7 +20,7 @@
       "Social"
     ],
     "defline": "The Alchemist stands at your Year Gate, in plain view. As a child you were seen as watchful, deep and a little apart.",
-    "reading": "Adults noticed your difference early, and some of them were unsure what to make of it. Because you took in the world on your own terms, teachers found you older than your years and other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance.",
+    "reading": "Adults noticed your difference early, and some of them were unsure what to make of it. You took in the world on your own terms, and teachers found you older than your years while other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance.",
     "teaser": "You were the watchful child who learned differently, and your path stays unusual. You make your way with the strange skills you gathered early.",
     "domain_readings": {
       "Mind": "Your mind stood out from the start, reading sideways, learning at odd angles and reaching answers by unmarked roads. People still know you by that way of thinking. Ordinary input starves your mind, and you go looking for something unusual to feed it every week.",
@@ -28,19 +28,19 @@
     },
     "life_chapter": null,
     "relations": "Your family loved you without quite figuring you out, and your teachers sensed more in you than they could grade. A few of these adults saw you clearly, and you remember each of them, along with what being seen did for you.",
-    "turn_catalyst": "Whenever you hide your oddness, you cap your own lens and ration what you notice. Show your strange skill openly this month, because it has been your asset all along.",
+    "turn_catalyst": "You hide your oddness, capping your own lens and rationing what you notice. Show your strange skill openly this month, because it has been your asset all along.",
     "turn_friction": "When watching takes over, you hang back in the doorway and observe life instead of joining in. Walk into one gathering fully this month and take your coat off.",
-    "shadow_line": "When you make your difference into a fortress, few people understand you and even fewer try to come near.",
+    "shadow_line": "You make your difference into a fortress, and few people understand you while even fewer try to come near.",
     "health_line": "You run sensitive and private, picking up what others miss and tiring from what others enjoy. You come back to yourself with an early night after a busy day.",
     "domain_climb": {
       "Mind": {
         "headline": "Your mind works at an angle.",
-        "recognition": "You come at problems from an unexpected direction, and the strange angle is the one you take. Because your mind took its own path from the start, a private hunch carries more weight with you than the method everyone else was taught. You trust your mind most when nobody else agrees with it.",
+        "recognition": "You come at problems from an unexpected direction, and the strange angle is the one you take. Your mind took its own path from the start, which is why a private hunch carries more weight with you than the method everyone else was taught. You trust your mind most when nobody else agrees with it.",
         "lived": "As a child you reached the right answer by routes nobody had shown you, working things out alone with a book or a puzzle. By your teens you were known as the clever one or the odd one, and both were true."
       },
       "Social": {
         "headline": "You keep your friends few and your inner life private.",
-        "recognition": "You prefer a handful of people who really know you to a wide circle who only recognise you. Because you open up slowly, the friends you keep have earned it, and they tell you secrets they tell nobody else. You choose friends for how they think, and one shared odd interest outweighs years of small talk.",
+        "recognition": "You prefer a handful of people who really know you to a wide circle who only recognise you. You open up slowly, and the friends you keep have earned it and tell you secrets they tell nobody else. You choose friends for how they think, and one shared odd interest outweighs years of small talk.",
         "lived": "Other children took a while to warm to you, because you stood at the edge of each group for a long time before you joined it. By your teens you had one or two close friends who understood you, and they were enough for you."
       }
     },
@@ -82,6 +82,13 @@
         "health_line": "You run sensitive and private, picking up what others miss and tiring from what others enjoy. Leave gatherings early without guilt, because that is how you look after yourself.",
         "domain_readings.Mind": "Your mind stood out from the start, reading sideways, learning at strange angles and reaching answers by unmarked roads. People still know you by that odd lens, and it is what they end up paying you for. Feed your mind something strange on a schedule, because ordinary input starves it.",
         "domain_readings.Social": "You have been selective since childhood, choosing three real friends over thirty acquaintances and depth over a busy social calendar. You were a watchful child, and you grew into the adult people confide in, precisely because you are not everywhere. Keep that ratio, and treat your friendships as savings you hold rather than cash you spend."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Mind.recognition": "You come at problems from an unexpected direction, and the strange angle is the one you take. Because your mind took its own path from the start, a private hunch carries more weight with you than the method everyone else was taught. You trust your mind most when nobody else agrees with it.",
+        "domain_climb.Social.recognition": "You prefer a handful of people who really know you to a wide circle who only recognise you. Because you open up slowly, the friends you keep have earned it, and they tell you secrets they tell nobody else. You choose friends for how they think, and one shared odd interest outweighs years of small talk.",
+        "reading": "Adults noticed your difference early, and some of them were unsure what to make of it. Because you took in the world on your own terms, teachers found you older than your years and other children found you hard to read. That early difference still shapes how people see you, as thoughtful and selective, and new people take your quiet for distance.",
+        "shadow_line": "When you make your difference into a fortress, few people understand you and even fewer try to come near.",
+        "turn_catalyst": "Whenever you hide your oddness, you cap your own lens and ration what you notice. Show your strange skill openly this month, because it has been your asset all along."
       }
     }
   },
@@ -267,6 +274,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-144); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-145); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-146); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-147); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-148); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

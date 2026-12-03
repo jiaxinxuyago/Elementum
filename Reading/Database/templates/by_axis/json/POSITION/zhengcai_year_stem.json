@@ -20,7 +20,7 @@
       "Family"
     ],
     "defline": "The Steward stands at your Year Gate, in plain view. Your first home ran on care, counting and things kept.",
-    "reading": "You grew up where money was spoken about plainly and spent with a plan, and that good sense was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall.",
+    "reading": "You grew up where money was spoken about plainly and spent with a plan, and that good sense was the first thing people saw in your family. Care with money reached you as safety, and you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall.",
     "teaser": "You learned early what things cost, and it shows in how carefully you build. You grow your money the slow way, and it starts close to home.",
     "domain_readings": {
       "Wealth": "Money came to you with limits attached when you were small, and the limits stuck. You started saving younger than most, you spend from a list, and your savings grow quietly while louder people show off. You keep rising on boring progress, one careful choice at a time.",
@@ -28,19 +28,19 @@
     },
     "life_chapter": null,
     "relations": "Growing up, you had a provident parent or grandparent whose carefulness made you feel safe. They looked after you in practical ways, and you return that care. Your relatives trust you with family arrangements, and you carry that trust best as a role you hold rather than a debt you owe.",
-    "turn_catalyst": "When careful keeping comes hard to you, you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice.",
+    "turn_catalyst": "Careful keeping comes hard to you, and you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice.",
     "turn_friction": "When you count too closely, you make your generosity wait on a spreadsheet. Loosen one ledger and let someone treat you.",
-    "shadow_line": "If you let prudence turn miserly, you save your joy for a rainy day and then leave that day off the calendar.",
+    "shadow_line": "You turn prudence miserly, saving your joy for a rainy day and then leaving that day off the calendar.",
     "health_line": "You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Honest routines keep your energy even.",
     "domain_climb": {
       "Wealth": {
         "headline": "You know the value of money, and always have.",
-        "recognition": "You spend with a list and save before anyone asks you to, and money that sits unplanned makes you uneasy. Because order around money felt like safety from your first years, you lose more sleep over a careless purchase than it ever cost you. You are slower to enjoy what you have than to keep it.",
+        "recognition": "You spend with a list and save before anyone asks you to, and money that sits unplanned makes you uneasy. Order around money has felt like safety since your first years, and you lose more sleep over a careless purchase than it ever cost you. You are slower to enjoy what you have than to keep it.",
         "lived": "At home every coin was counted and spent with care, and you learned what things cost before most children do. By your teens you would wait weeks for something you wanted while your friends spent on the spot."
       },
       "Family": {
         "headline": "A careful, orderly home is your idea of love.",
-        "recognition": "You show love in your family by keeping things in order, the bills paid and the arrangements made. Because care at home looked like provision when you were small, you trust a relative who plans more readily than one who says warm things. You are the one your family calls when something needs organising, and you rarely say no.",
+        "recognition": "You show love in your family by keeping things in order, the bills paid and the arrangements made. Care at home looked like provision when you were small, and you trust a relative who plans more readily than one who says warm things. You are the one your family calls when something needs organising, and you rarely say no.",
         "lived": "Someone in your first home kept the household running on plans and a careful budget, and you watched closely. By your teens you were the child trusted with the money, the keys or the younger ones."
       }
     },
@@ -87,6 +87,13 @@
         "turn_catalyst": "When order comes hard to you, you build it the way you build savings, one deposit at a time. Pick one small thing to budget each month as practice.",
         "health_line": "You budget your energy the way you budget money, thriving on regular hours and straining under sudden splurges of effort. Keep your routines honest and your energy stays even.",
         "domain_readings.Wealth": "Money came into your life with rules attached, and the rules stuck. You save younger than most, spend from a list and quietly compound while louder people show off their wealth. Your progress stays boring and keeps rising. Trust it, because you build your wealth like a wall, one considered brick at a time."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "You show love in your family by keeping things in order, the bills paid and the arrangements made. Because care at home looked like provision when you were small, you trust a relative who plans more readily than one who says warm things. You are the one your family calls when something needs organising, and you rarely say no.",
+        "domain_climb.Wealth.recognition": "You spend with a list and save before anyone asks you to, and money that sits unplanned makes you uneasy. Because order around money felt like safety from your first years, you lose more sleep over a careless purchase than it ever cost you. You are slower to enjoy what you have than to keep it.",
+        "reading": "You grew up where money was spoken about plainly and spent with a plan, and that good sense was the first thing people saw in your family. Because care with money reached you as safety, you still feel calm when the accounts are in order and uneasy when they are not. The habits you formed before sixteen come back to you whenever money gets tight, and they steady you when others stall.",
+        "shadow_line": "If you let prudence turn miserly, you save your joy for a rainy day and then leave that day off the calendar.",
+        "turn_catalyst": "When careful keeping comes hard to you, you build it the way you build savings, one deposit at a time. Budget one small thing each month as practice."
       }
     }
   },
@@ -294,6 +301,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengcai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-265); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-266); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-267); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-268); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-269); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

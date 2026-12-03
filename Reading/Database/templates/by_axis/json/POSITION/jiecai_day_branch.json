@@ -20,30 +20,30 @@
       "Wealth"
     ],
     "defline": "The Rival lives inside your Day Gate, the seat of your partner. Your love life carries real stakes, in money and in pride.",
-    "reading": "In your Home Chapter you want closeness with some contest in it, where every opinion gets argued out. Because you feel most alive when someone pushes back, you keep a lively and loud home, full of debate and shared plans. The cost is that a calm week makes you uneasy, and you pick a fight just to feel close again.",
+    "reading": "In your Home Chapter you want closeness with some contest in it, where every opinion gets argued out. You feel most alive when someone pushes back, and wherever you live you fill the place with debate and shared plans. The cost is that a calm week makes you uneasy, and you pick a fight just to feel close again.",
     "teaser": "In love you are drawn to fire, a bold partner who matches you instead of giving way.",
     "domain_readings": {
-      "Love": "You get restless when the stakes go out of a relationship, and you know it. You last longest with someone who stays vivid and fully alive, and who still chooses you at the end of a loud evening.",
-      "Wealth": "If you share a household with a partner, money is where your two strong wills meet head on. You let shared accounts blur out of fondness, and later it costs you. You stay easy about money in love when each of you keeps an account of your own and shared costs are agreed calmly."
+      "Love": "You get restless when the stakes go out of a relationship, and you know it. You stay for someone who is vivid and fully alive, and you want to be chosen again at the end of a loud evening.",
+      "Wealth": "If you share a household with a partner, money is where your two strong wills meet head on. You let shared accounts blur out of fondness, and later it costs you. You see the muddle clearly each time, and you argue about the money before you sort it out."
     },
     "life_chapter": null,
-    "relations": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you also answer to each other’s families and friends, who have their own claims. You keep the peace in a shared household by taking turns as the one who handles the money.",
+    "relations": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you each keep friends and plans of your own, and you argue about them openly. In a shared household you keep the peace by taking turns as the one who handles the money.",
     "turn_catalyst": "When the arguing stops at home, you let love cool from passion into politeness. Have one honest argument this week with someone you love.",
-    "turn_friction": "When competing runs your home life, you keep score with a partner over love and money. Let one disagreement end this week without deciding who won.",
-    "shadow_line": "Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love.",
-    "health_line": "Your energy follows the mood at home, rising in lively spells and wearing down in tense ones. You get it back through walks, unhurried meals and early nights.",
+    "turn_friction": "You run your closest bond as a contest and keep score over love and money. Let one disagreement end this week without deciding who won.",
+    "shadow_line": "You turn passion into rivalry, win the argument and lose the evening with the person you love.",
+    "health_line": "You burn energy in every contest and notice the tiredness only when it is over. You get it back through walks, unhurried meals and early nights.",
     "domain_climb": {
       "Love": {
         "headline": "Your love runs on sharing, and on keeping count.",
-        "recognition": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
+        "recognition": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. You measure yourself against the person you love, and small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
         "lived": "So far you have loved by pooling what you have and then racing over who puts in more. You have sharpened your eye for an uneven split, and grown a soft spot for anyone who gives as good as they get.",
         "ahead": "From your mid-thirties you want love to work as a team of two, with money and plans divided fairly and every win counted as joint. In these years you would rather race beside a partner than against one.",
         "lived_past": "From your mid-thirties to your late forties you loved by pooling everything and then racing over who put in more. You sharpened your eye for an uneven split in those years, and grew a soft spot for anyone who gave as good as they got."
       },
       "Wealth": {
         "headline": "Your money at home is shared, and contested.",
-        "recognition": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
-        "lived": "Up to now you have treated money at home as a quiet contest over who earns more and who spends faster. You have won most of those contests by giving more than you take, which is why your spending has swung between generous seasons and tight ones.",
+        "recognition": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Sharing and competing feel like one thing to you, which is why you match every gift and every bill and argue about it later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
+        "lived": "Up to now you have treated money with the people closest to you as a quiet contest over who earns more and who gives more. You have tried to win it by giving, which is why your spending has swung between generous seasons and tight ones.",
         "ahead": "From your mid-thirties, whenever money and love share a pot, you keep count of who brings more in and who takes more out. You argue hardest over the split and grow calmer once each side holds a share of its own.",
         "lived_past": "Between your mid-thirties and your late forties you treated money at home as a quiet contest over who earned more and who spent faster. You won most of those contests by giving more than you took, which is why your spending swung between generous seasons and tight ones."
       }
@@ -103,6 +103,18 @@
         "domain_climb.Wealth.lived": "Each home you have shared so far has run a quiet contest over money, over who earned more and who spent it faster. Your money has swung between generous seasons and tight ones, because you won those contests by giving more than your share.",
         "domain_climb.Wealth.lived_past": "From your mid-thirties to your late forties each home you shared ran a quiet contest over money, over who earned more and who spent it faster. Your money swung between generous seasons and tight ones, because you won those contests by giving more than your share.",
         "health_line": "Your energy follows the weather at home, rising in lively spells and wearing down in tense ones. Make peace through walks, meals and sleep, and it comes back."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Wealth.lived": "Up to now you have treated money at home as a quiet contest over who earns more and who spends faster. You have won most of those contests by giving more than you take, which is why your spending has swung between generous seasons and tight ones.",
+        "reading": "In your Home Chapter you want closeness with some contest in it, where every opinion gets argued out. Because you feel most alive when someone pushes back, you keep a lively and loud home, full of debate and shared plans. The cost is that a calm week makes you uneasy, and you pick a fight just to feel close again.",
+        "domain_climb.Love.recognition": "You love by sharing, the money and the plans and the friends, and you notice who gets the bigger part. Because a partner is also the person you measure yourself against, small questions of turn and share become contests. You give generously in love and keep a quiet tally of what comes back.",
+        "domain_climb.Wealth.recognition": "You treat money in a relationship as a shared pot, and you give freely when a partner wants something. Because sharing and competing feel like one thing to you, you match every gift and every bill, and the arguments arrive later. You are calmest about money when your share and theirs are kept apart, a split you seldom manage.",
+        "shadow_line": "Once your passion turns into rivalry at home, you win the argument and lose the evening with the person you love.",
+        "turn_friction": "When competing runs your home life, you keep score with a partner over love and money. Let one disagreement end this week without deciding who won.",
+        "domain_readings.Love": "You get restless when the stakes go out of a relationship, and you know it. You last longest with someone who stays vivid and fully alive, and who still chooses you at the end of a loud evening.",
+        "domain_readings.Wealth": "If you share a household with a partner, money is where your two strong wills meet head on. You let shared accounts blur out of fondness, and later it costs you. You stay easy about money in love when each of you keeps an account of your own and shared costs are agreed calmly.",
+        "relations": "The partner who suits you runs their own money and life, and you want it that way. In a bond like that you also answer to each other’s families and friends, who have their own claims. You keep the peace in a shared household by taking turns as the one who handles the money.",
+        "health_line": "Your energy follows the mood at home, rising in lively spells and wearing down in tense ones. You get it back through walks, unhurried meals and early nights."
       }
     }
   },
@@ -379,6 +391,66 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Wealth.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-008); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-1 (DOM-009); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Love.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-056); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-057); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-058); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-059); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Love",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-381); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-382); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-011 (DOM-488); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "health_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-016 (DOM-528); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

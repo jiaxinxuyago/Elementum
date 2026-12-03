@@ -45,7 +45,7 @@ Not reachable from this environment: ctext.org (403/anti-scrape), zhihu (403), d
 | 己戌 | 九月 | Summary table gives 甲丙癸 (九月土盛，宜甲木疏之，次用丙癸); text agrees 甲 comes first but its 三秋 rule is 先癸后丙 (徐乐吾本 closing line 先丙后癸). |
 | 庚寅 | 正月 | Summary table orders 戊甲壬丙丁 (王鸣 戊甲丙壬丁), putting 戊 first; the text says 先用丙…须甲 (丙甲为上，丁火次之), with 戊 only when 火多 and 壬 only for 支成火局. 徐乐吾本 has 先用丙…次甲 but its summary line reads '用甲为上，丁火次之'. |
 | 庚子 | 十一月 | 徐乐吾本 reads '十一月天气严寒，仍先取丙照' and comments 丙之为用，重於丁甲 (丙 first); Wikisource/古文岛 and the summary table give 丁甲 then 丙. |
-| 辛子 | 十一月 | Summary table (and 王鸣) give 丙戊壬甲 with 丙 first (冬月辛金，不能缺丙火温暖); 徐乐吾's commentary also puts 丙 first (尤以丙火调候为先). The text says 壬丙两透 with no explicit 先/次, so primary keeps the text's order. |
+| 辛子 | 十一月 | Summary table (and 王鸣) give 丙戊壬甲 with 丙 first (冬月辛金，不能缺丙火温暖); 徐乐吾's commentary also puts 丙 first (尤以丙火调候为先). The text says 壬丙两透 with no explicit 先/次, so primary kept the text's order until the owner ruled R4-16 A (2026-12-01): 丙 first, then 壬 (the JSON's `owner_ruling`). |
 | 壬午 | 五月 | 徐乐吾本 reads '取庚为君，癸为臣' (庚 first); Wikisource/古文岛 read '取癸为用，取庚为佐'; the summary table lists 癸庚辛 but its note says 取庚为源，取癸为佐. |
 
 ### Minor

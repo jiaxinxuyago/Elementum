@@ -20,29 +20,29 @@
       "Social"
     ],
     "defline": "The General stands at your Month Gate, in plain view. At work people see someone who can handle pressure.",
-    "reading": "In study and at work you meet pressure head on, and you step forward when a task turns hard. Because you stay level when things go wrong, people trust you with serious work sooner than your age suggests. The cost is that you take on more than your share, and teachers and managers get used to handing it to you.",
+    "reading": "In study and at work you meet pressure head on, and you step forward when a task turns hard. You stay level when things go wrong, and people trust you with serious work sooner than your age suggests. The cost is that you take on more than your share, and teachers and managers get used to handing it to you.",
     "teaser": "You give off command at work before you speak, and you choose jobs with real stakes. You rise fastest in the places where others crack.",
     "domain_readings": {
-      "Career": "You are at your best in high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Your strength goes furthest on the battles worth it, with the skirmishes left to others. You build real authority one finished crisis at a time.",
-      "Social": "You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws in the serious ones. You lead best with one irreverent friend close by, a court jester you trust to laugh at you."
+      "Career": "You are drawn to high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Your strength goes furthest on the battles worth it, with the skirmishes left to others. You build real authority one finished crisis at a time.",
+      "Social": "You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws in the serious ones. You keep one irreverent friend close by, a court jester you trust to laugh at you."
     },
     "life_chapter": null,
     "relations": "You trust the colleagues and classmates who shared hard projects with you, and they stay loyal because that loyalty was earned under fire. If your parents worry about your workload in these years, your results reassure them more than your schedule does.",
-    "turn_catalyst": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter.",
+    "turn_catalyst": "You hold this side of yourself back and let others make the hard calls at work that you could make. Take charge of one difficult job this quarter.",
     "turn_friction": "When command takes over, you run your days like an operation and manage meetings, people and even your evenings. Stand down fully one day a week.",
     "shadow_line": "At your most driven you cannot switch off, and resting feels to you like deserting your post.",
     "health_line": "You run on adrenaline at work, and it taxes you as it fuels you. When you wind down as professionally as you perform, your body repays the discipline.",
     "domain_climb": {
       "Career": {
         "headline": "Pressure is where your career is made.",
-        "recognition": "You are given the urgent problem, the team in trouble or the deadline that cannot slip. Because you stay steady when others panic, your managers hand you more than your position covers, and the load keeps growing. You are at your calmest when the stakes are highest, and a quiet week makes you restless.",
-        "lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the deal rescued. You have been promoted after the worst weeks, each time for the cool head you kept when the work was close to collapse.",
+        "recognition": "You are given the urgent problem, the team in trouble or the deadline that cannot slip. You stay steady when others panic, and your managers answer by handing you more than your position covers, a load that keeps growing. You are at your calmest when the stakes are highest, and a quiet week makes you restless.",
+        "lived": "Since your late teens you have been the one who kept a cool head in the hard moments, the exam week or the emergency at a first job. You have been trusted with more after the worst weeks, each time for staying level when the work was close to collapse.",
         "lived_past": "Through your Rising Chapter your reputation at work grew out of hard moments, the emergency handled or the deal rescued. You were promoted after the worst weeks, each time for the cool head you kept when the work was close to collapse."
       },
       "Social": {
         "headline": "Your friendships are tested before they are trusted.",
-        "recognition": "You size up new people by how they act when something goes wrong, and you warm to anyone who stays steady. Because you rely only on what has held under pressure, you find light talk at a party a waste of your evening. You keep a few serious friends, and loyalty under strain is all you ask of them.",
-        "lived": "Your closest friends since your late teens have been the people you worked hardest beside, in a tough job or a demanding team. You have come out of each hard stretch with an ally who answers your call at any hour.",
+        "recognition": "You size up new people by how they act when something goes wrong, and you warm to anyone who stays steady. You rely only on what has held under pressure, and you find light talk at a party a waste of your evening. You keep a few serious friends, and loyalty under strain is all you ask of them.",
+        "lived": "Since your late teens you have made your firmest friends in a tough job or a demanding team, among the people you worked beside. You have come out of each hard stretch with an ally who answers your call at any hour.",
         "lived_past": "In your Rising Chapter your closest friends were the people you worked hardest beside, in a tough job or a demanding team. You came out of each hard stretch with an ally who answered your call at any hour."
       }
     },
@@ -91,6 +91,16 @@
         "health_line": "You run on adrenaline at work, and it taxes you as it fuels you. Wind down as professionally as you perform, and your body repays the discipline you show it.",
         "domain_readings.Career": "You look like the one in charge before you say anything, and you are at your best in high-stakes work like operations, crises and leading under strain. You climb fastest exactly where other people crack. Pick the battles worth your strength and hand the skirmishes to others. Either way, you grow into real authority in your Home Chapter.",
         "domain_readings.Social": "You earn respect from colleagues first and warmth second, in that order, and you build your working circle from proven people. You scare off casual people with your intensity and draw in the serious ones. Keep one irreverent friend on your team, because when you lead you need a court jester you trust."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "You are given the urgent problem, the team in trouble or the deadline that cannot slip. Because you stay steady when others panic, your managers hand you more than your position covers, and the load keeps growing. You are at your calmest when the stakes are highest, and a quiet week makes you restless.",
+        "domain_climb.Social.recognition": "You size up new people by how they act when something goes wrong, and you warm to anyone who stays steady. Because you rely only on what has held under pressure, you find light talk at a party a waste of your evening. You keep a few serious friends, and loyalty under strain is all you ask of them.",
+        "reading": "In study and at work you meet pressure head on, and you step forward when a task turns hard. Because you stay level when things go wrong, people trust you with serious work sooner than your age suggests. The cost is that you take on more than your share, and teachers and managers get used to handing it to you.",
+        "turn_catalyst": "When you hold this side of yourself back, you let others make the hard calls at work that you could make. Take charge of one difficult job this quarter.",
+        "domain_readings.Career": "You are at your best in high-stakes work like operations, crises and leading under strain. You take the task nobody wants and finish it, and that is how your name spreads. Your strength goes furthest on the battles worth it, with the skirmishes left to others. You build real authority one finished crisis at a time.",
+        "domain_readings.Social": "You earn respect from colleagues first and warmth second, and you build your working circle from proven people. Your intensity scares off casual people and draws in the serious ones. You lead best with one irreverent friend close by, a court jester you trust to laugh at you.",
+        "domain_climb.Social.lived": "Your closest friends since your late teens have been the people you worked hardest beside, in a tough job or a demanding team. You have come out of each hard stretch with an ally who answers your call at any hour.",
+        "domain_climb.Career.lived": "Your reputation at work has grown out of hard moments since your late teens, the emergency handled or the deal rescued. You have been promoted after the worst weeks, each time for the cool head you kept when the work was close to collapse."
       }
     }
   },
@@ -323,6 +333,54 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-qisha.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-168); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-169); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-170); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-171); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Career",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-400); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Social",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-401); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-031 (DOM-479); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Career.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-018 (DOM-533); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

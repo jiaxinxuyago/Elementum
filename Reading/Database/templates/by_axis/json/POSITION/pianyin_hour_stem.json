@@ -21,35 +21,35 @@
       "Career"
     ],
     "defline": "The Alchemist stands at your Hour Gate, in plain view. In later life people come to you for what few others know.",
-    "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. Because you built your method alone, the young people who seek you out learn from you what no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
+    "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. You built your method alone, and the young people who seek you out learn from you what no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
     "teaser": "You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects.",
     "domain_readings": {
       "Mind": "You see the odd connection first and work out the explanation afterwards, which leaves people a step behind you for a while. Ordinary puzzles bore you, and one unusual problem a season keeps your mind wide awake.",
-      "Growth": "Year by year you grow towards the arcane, studying deeper and gathering knowledge few people pursue. Your appetite for what others overlook serves you best in these later decades, and you follow a subject well past the point where most people turn back.",
+      "Growth": "Through your Late Chapter you grow towards the arcane, studying deeper and gathering knowledge few people pursue. You follow a subject well past the point where most people turn back, and your appetite for what others overlook only sharpens.",
       "Career": "In later life you move into advisory work, as the mind people consult and the expert still called in on hard cases. You are paid for judgement more than effort, and a single conversation with you saves others months of guessing."
     },
     "life_chapter": null,
     "relations": "Later in life you keep a few young people close, the ones who find you late and stay for the whole of what you know. You teach them slowly and in person, because one true apprentice means more to you than a hundred readers.",
-    "turn_catalyst": "When this side of you runs low, you answer the easy questions and leave the odd ones to others. Take on one hard problem nobody else wants this year.",
+    "turn_catalyst": "You answer the easy questions and leave the odd ones to others when this side of you runs low. Take on one hard problem nobody else wants this month.",
     "turn_friction": "When you sink too far into the arcane, you crowd out ordinary life and live in depth without daylight. Come up once a week, among people, on purpose.",
-    "shadow_line": "If you lose yourself in your method, people consult you but almost none of them keep you company.",
+    "shadow_line": "You lose yourself in your method, and people consult you while almost none of them keep you company.",
     "health_line": "Your energy in later years burns like a candle, steady and quiet, and strain makes it flicker. You stay bright on calm, regular days and deep sleep.",
     "domain_climb": {
       "Mind": {
         "headline": "You see further than you can explain.",
-        "recognition": "You see the shape of a problem before anyone has finished describing it to you. Because your judgement rests on patterns gathered from odd corners, you can name the answer long before you can show the working, and people find that hard to follow. You rarely explain how you got there, and some people stop asking.",
+        "recognition": "You see the shape of a problem before anyone has finished describing it to you. Your judgement rests on patterns gathered from odd corners, and you name the answer long before you are able to show the working, which people find hard to follow. You rarely explain how you got there, and some people stop asking.",
         "lived": "By your Late Chapter you have turned your intuitions into a private method, quick, accurate and hard to pass on. You have been right about what everyone else missed so many times that people now bring you the puzzles they cannot crack.",
         "ahead": "Once your Late Chapter opens, you return to the obscure subjects you once put aside and keep your mind sharp on them. You do some of your best thinking in these years, and it reaches further once someone younger helps you put it into words."
       },
       "Growth": {
         "headline": "You become more yourself the further you go from the crowd.",
-        "recognition": "With each decade you become more of the odd one, and you stop apologising for it. Because the unusual is where you feel most yourself, you drop the roles and habits that were only for show. You buy the out-of-print book and write to the one person still working on the question.",
+        "recognition": "With each decade you become more of the odd one, and you stop apologising for it. You feel most yourself in the unusual, and you drop the roles and habits that were only for show. You buy the out-of-print book and write to the one person still working on the question.",
         "lived": "In your Late Chapter you have made a subject your own that most people your age would never touch. You have grown harder to place and more at ease with it, the strange one by choice now.",
         "ahead": "Once your Late Chapter opens, you grow by mastering one rare subject completely. You go further into it than anyone around you, keeping your method in your head long after others ask you to write it down."
       },
       "Career": {
         "headline": "Your work begins where the usual answers run out.",
-        "recognition": "You are at your best as the specialist, called in for the problem with no known method. Because people value what you alone can see, your name opens doors without a post attached, and you prefer it that way. You turn down steady jobs and say yes to strange problems.",
+        "recognition": "You are at your best as the specialist, called in for the problem with no known method. People value what you alone are able to see, and your name opens doors without a post attached, which is how you prefer it. You turn down steady jobs and say yes to strange problems.",
         "lived": "In your Late Chapter more of your work has come by word of mouth, from people who heard you could solve what others could not. You have built a niche out of the problems nobody else would touch, and it has kept you in demand on your own terms.",
         "ahead": "Once your Late Chapter opens, you take on the puzzles the people after you bring, the ones their own training could not solve. You become the one they consult in private, watching your methods carried into work you will never do yourself."
       }
@@ -125,6 +125,15 @@
         "health_line": "Your energy in later years burns like a candle, steady and quiet, and it needs shelter from strain. Keep your routines gentle and your sleep deep.",
         "domain_readings.Mind": "Age makes your insight sharper rather than duller, and your mind grows stranger and more precise together. Your best ideas arrive later than people expect. Put your mind to work every day, because a mind like yours is a library, and libraries exist to lend.",
         "domain_readings.Growth": "As you get older you grow toward the arcane, studying deeper, gathering rarer knowledge and mastering subjects few people pursue. Your appetite for what others overlook serves you best in these later decades. Publish your method in any form, because what you refined alone deserves witnesses in the end."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Career.recognition": "You are at your best as the specialist, called in for the problem with no known method. Because people value what you alone can see, your name opens doors without a post attached, and you prefer it that way. You turn down steady jobs and say yes to strange problems.",
+        "domain_climb.Growth.recognition": "With each decade you become more of the odd one, and you stop apologising for it. Because the unusual is where you feel most yourself, you drop the roles and habits that were only for show. You buy the out-of-print book and write to the one person still working on the question.",
+        "domain_climb.Mind.recognition": "You see the shape of a problem before anyone has finished describing it to you. Because your judgement rests on patterns gathered from odd corners, you can name the answer long before you can show the working, and people find that hard to follow. You rarely explain how you got there, and some people stop asking.",
+        "reading": "In your Late Chapter you become known for a rare kind of knowledge, and people with odd problems come looking for you. Because you built your method alone, the young people who seek you out learn from you what no course offered them. That method stays unwritten for years, and you carry more of it in your head than anyone else knows.",
+        "shadow_line": "If you lose yourself in your method, people consult you but almost none of them keep you company.",
+        "domain_readings.Growth": "Year by year you grow towards the arcane, studying deeper and gathering knowledge few people pursue. Your appetite for what others overlook serves you best in these later decades, and you follow a subject well past the point where most people turn back.",
+        "turn_catalyst": "When this side of you runs low, you answer the easy questions and leave the odd ones to others. Take on one hard problem nobody else wants this year."
       }
     }
   },
@@ -444,6 +453,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-pianyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Career.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-125); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-126); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-127); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-128); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-129); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Growth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-340); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-341); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

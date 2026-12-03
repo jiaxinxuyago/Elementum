@@ -31,7 +31,7 @@
         "id": "bijian_day_branch",
         "key": "比肩在日支",
         "canonical_name": "The Twin inside the Day Gate",
-        "value": "Your body settles when home is calm and knots with stress when home becomes a contest. Keeping the peace at your table is how you look after your body."
+        "value": "You hold your tiredness in until you have dealt with it alone, and your body pays for the delay. You mend within days in the weeks you say it early."
       },
       {
         "id": "bijian_hour_stem",
@@ -73,7 +73,7 @@
         "id": "jiecai_day_branch",
         "key": "劫财在日支",
         "canonical_name": "The Rival inside the Day Gate",
-        "value": "Your energy follows the mood at home, rising in lively spells and wearing down in tense ones. You get it back through walks, unhurried meals and early nights."
+        "value": "You burn energy in every contest and notice the tiredness only when it is over. You get it back through walks, unhurried meals and early nights."
       },
       {
         "id": "jiecai_hour_stem",
@@ -97,7 +97,7 @@
         "id": "shishen_year_branch",
         "key": "食神在年支",
         "canonical_name": "The Artisan inside the Year Gate",
-        "value": "You stay well on comfort honestly taken and real rest. A full night’s sleep puts you right faster than anything else does."
+        "value": "You carry strain in your appetite, eating too little or too much when a week goes wrong. A full night’s sleep puts you right faster than anything else does."
       },
       {
         "id": "shishen_month_stem",
@@ -115,7 +115,7 @@
         "id": "shishen_day_branch",
         "key": "食神在日支",
         "canonical_name": "The Artisan inside the Day Gate",
-        "value": "You take in the mood at home along with the food, and tension there hits your appetite first. You stay steady when the people you eat with are at ease."
+        "value": "You take in the mood at home along with the food, and tension there hits your appetite first. You eat well again once your table is at ease."
       },
       {
         "id": "shishen_hour_stem",
@@ -193,7 +193,7 @@
         "id": "piancai_month_branch",
         "key": "偏财在月支",
         "canonical_name": "The Horizon inside the Month Gate",
-        "value": "Your energy runs in bright sprints and flat spells. You come back strongest when you treat the fallow weeks as part of the harvest and rest through them."
+        "value": "Your energy runs in bright sprints and flat spells. You find the fallow weeks harder than the busy ones, and you rest through them poorly."
       },
       {
         "id": "piancai_day_branch",
@@ -241,7 +241,7 @@
         "id": "zhengcai_day_branch",
         "key": "正财在日支",
         "canonical_name": "The Steward inside the Day Gate",
-        "value": "Your energy settles when your household settles. You rest best in a well-stocked, unhurried home, with meals at the usual time."
+        "value": "You run on regular meals and early nights, and you tire fast in a week when the routine goes. You rest easily once the day’s jobs are done."
       },
       {
         "id": "zhengcai_hour_stem",
@@ -283,7 +283,7 @@
         "id": "qisha_day_branch",
         "key": "七杀在日支",
         "canonical_name": "The General inside the Day Gate",
-        "value": "Your energy rises and falls with whether your home is at war or at peace. A calm week at home restores you as surely as a full night’s sleep."
+        "value": "You hold tension in your body long after a fight is over, and it shortens your sleep. A week with nothing to brace against restores you fully."
       },
       {
         "id": "qisha_hour_stem",
@@ -295,7 +295,7 @@
         "id": "qisha_hour_branch",
         "key": "七杀在时支",
         "canonical_name": "The General inside the Hour Gate",
-        "value": "You stay strongest in later life on a fixed routine, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together."
+        "value": "You hold a fixed routine in later life, and shapeless days wear you down. Your morning habit, whatever it is, holds the rest of your day together."
       },
       {
         "id": "zhengguan_year_stem",
@@ -325,7 +325,7 @@
         "id": "zhengguan_day_branch",
         "key": "正官在日支",
         "canonical_name": "The Magistrate inside the Day Gate",
-        "value": "You stay well when home runs to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first."
+        "value": "You keep your body to a timetable, with meals at set hours and a fixed bedtime. On the weeks it slips, you feel it in your energy first."
       },
       {
         "id": "zhengguan_hour_stem",
@@ -379,7 +379,7 @@
         "id": "pianyin_hour_branch",
         "key": "偏印在时支",
         "canonical_name": "The Alchemist inside the Hour Gate",
-        "value": "As you age, your energy follows your stillness. You keep steady on long quiet hours and a daily walk, and a crowded calendar wears you thin."
+        "value": "As you age, your energy follows your stillness. You spend long quiet hours and take a daily walk, and a crowded calendar wears you thin."
       },
       {
         "id": "zhengyin_year_stem",
@@ -409,7 +409,7 @@
         "id": "zhengyin_day_branch",
         "key": "正印在日支",
         "canonical_name": "The Sage inside the Day Gate",
-        "value": "Your body runs on home cooking and familiar routines. You get your energy back fastest under your own roof, with someone close making the tea."
+        "value": "Your body runs on home cooking and familiar routines. You get your energy back under your own roof, with a pot of tea and nothing asked of you."
       },
       {
         "id": "zhengyin_hour_stem",

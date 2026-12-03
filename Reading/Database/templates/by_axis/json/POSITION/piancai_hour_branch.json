@@ -20,28 +20,28 @@
       "Wealth"
     ],
     "defline": "The Horizon lives inside your Hour Gate. Underneath your later years runs a wish to keep moving and keep meeting people.",
-    "reading": "From your late forties on you want plans on the calendar and younger people arriving from far away to see you. Because new places and new company keep you lively, you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one.",
+    "reading": "From your late forties on you want plans on the calendar and younger people arriving from far away to see you. New places and new company keep you lively, and you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one.",
     "teaser": "You keep your later years wide open, with travel, new ventures and younger company. You find money more easily while part of your life stays on the move.",
     "domain_readings": {
       "Family": "In your Late Chapter you gather your family in bursts rather than every week, with trips and a full table. You pay for those gatherings without apologising, and you are the natural one to sponsor them. To you they are the best thing your money buys.",
-      "Wealth": "In later life you keep your money moving into ventures, trips and your family’s plans. You do best with one discipline, a floor of savings that stays put while you travel. Once that floor is set you leave it alone, and the rest circulates the way your money likes to."
+      "Wealth": "In later life you keep your money moving into ventures, trips and your family’s plans. You keep one discipline, a floor of savings that stays put while you travel. Once that floor is set you leave it alone, and the rest circulates the way your money likes to."
     },
     "life_chapter": null,
-    "relations": "The people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn.",
+    "relations": "In later life the people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn.",
     "turn_catalyst": "When you stop pulling people together, the gatherings thin out and distance wins by default. Book the next reunion yourself, because a close family is something you keep up.",
     "turn_friction": "With too much travel, you spread yourself so thin that no place feels like home. Pick one home base and protect the days you spend there.",
-    "shadow_line": "When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people.",
+    "shadow_line": "You keep making the rounds until the travel takes the place of real contact, paying many visits and truly sitting down with few people.",
     "health_line": "You feel loose and easy while you keep moving, and you stiffen when you park yourself at home. Long walks and the odd flight keep your energy up.",
     "domain_climb": {
       "Family": {
         "headline": "Your family spreads wide and gathers in bursts.",
-        "recognition": "You love it best when your whole family gathers for a few full days, and you plan those days months early. Because distance has never felt like loss to you, long gaps between visits pass without worry. You travel far for a short visit, and the people you miss get many arrivals and few long stays.",
+        "recognition": "You love it best when your whole family gathers for a few full days, and you plan those days months early. You have never felt distance as loss, and you let long gaps between visits pass without worry. You travel far for a short visit, and the people you miss get many arrivals and few long stays.",
         "lived": "In your Late Chapter you have watched the people after you settle in new places, each in a different city from you and the others. You have travelled more for them than for any holiday, and their streets have grown nearly as familiar to you as your own.",
         "ahead": "Through your Late Chapter you travel to the new places the people after you have settled in, a spare bed in a far city and a reason to stay a month. Your visits become the link between them, and those trips matter more to you than anything you could buy them."
       },
       "Wealth": {
         "headline": "Your later money keeps moving, and so do you.",
-        "recognition": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you spend on the next offer before you think of reserves. You always have money on its way somewhere, and it comes back to you by routes nobody planned.",
+        "recognition": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. An untouched account feels wasted to you, and you spend on the next offer before you think of reserves. You always have money on its way somewhere, and it comes back to you by routes nobody planned.",
         "lived": "In your Late Chapter you have earned much of your income sideways, from projects and offers picked up while travelling. You have spent most of it as fast as it arrived, and that pace has kept fresh chances reaching you from far off.",
         "ahead": "Through your Late Chapter you do best when your money is on the move, and you say yes to offers from far away. You keep most of it working and one part untouched, and that untouched part is what lets you sleep."
       }
@@ -111,6 +111,14 @@
         "teaser": "You keep your later years wide open, with travel, new ventures and younger company. Money reaches you more easily while part of your life stays on the move.",
         "health_line": "You stay supple into later life while you keep moving, and you stiffen when you park yourself at home. Walk far, fly now and then, and sit less.",
         "domain_readings.Wealth": "In later life your money keeps moving into ventures, trips and your family’s growth, and all of it draws on your reach. You need one discipline, a floor of savings that stays put while you travel. Set that floor, then leave it alone, and let the rest circulate the way your money likes to."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "You love it best when your whole family gathers for a few full days, and you plan those days months early. Because distance has never felt like loss to you, long gaps between visits pass without worry. You travel far for a short visit, and the people you miss get many arrivals and few long stays.",
+        "domain_climb.Wealth.recognition": "You keep money in motion, in a late venture, a trip or a deal that came through a side door. Because an untouched account feels wasted to you, you spend on the next offer before you think of reserves. You always have money on its way somewhere, and it comes back to you by routes nobody planned.",
+        "reading": "From your late forties on you want plans on the calendar and younger people arriving from far away to see you. Because new places and new company keep you lively, you say yes to almost every trip and every visit. The cost is that you spend on travel without much counting, and a quiet year weighs on you more than a busy one.",
+        "shadow_line": "When you keep making the rounds, the travel takes the place of real contact, and you pay many visits but truly sit down with few people.",
+        "relations": "The people after you, whether family or the young ones you mentor, take after your wide range and your itch to move. You hold them together by travelling to each of them in turn.",
+        "domain_readings.Wealth": "In later life you keep your money moving into ventures, trips and your family’s plans. You do best with one discipline, a floor of savings that stays put while you travel. Once that floor is set you leave it alone, and the rest circulates the way your money likes to."
       }
     }
   },
@@ -399,6 +407,42 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-piancai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-087); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-088); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-089); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-090); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-338); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_readings.Wealth",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-3 (DOM-387); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

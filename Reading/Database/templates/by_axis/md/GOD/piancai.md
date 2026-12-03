@@ -37,12 +37,12 @@
 | `decade_lines.Wealth.heavy.lived` | You saw easy money come and go, and each windfall left as fast as it arrived. You chased too many openings at once and held on through the one steady source you kept. |
 | `decade_lines.Wealth.heavy.ahead` | You meet more chances than you have time to follow, and the offers and requests spread you thin. You keep your balance by letting most of them pass and backing the few that already pay. |
 | `decade_lines.Family.helping.ahead` | You widen your family through new relatives, friends who become kin and a door kept open to visitors. You spend more on the people around you than you used to and mind it less than you thought. |
-| `decade_lines.Family.helping.lived` | You opened your household outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face. |
+| `decade_lines.Family.helping.lived` | You opened your family life outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face. |
 | `decade_lines.Family.heavy.lived` | You followed plans and people far from home, and your family saw less of you than they wanted. You made up for it in bursts of generosity, and relatives forgave more readily than you feared. |
 | `decade_lines.Family.heavy.ahead` | You let distant plans crowd out home life, and the people nearest to you feel the gap. When relatives ask plainly for your time, you give it and find your way back home. |
 | `decade_lines.Social.helping.ahead` | You keep meeting people through new places and new groups, and each one leads to more. You make friends faster than you get round to introducing them to each other. |
 | `decade_lines.Social.helping.lived` | You widened your circle through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them. |
-| `decade_lines.Social.heavy.lived` | Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
+| `decade_lines.Social.heavy.lived` | You knew people everywhere and let few of them close, with more acquaintances than you had evenings. You kept your footing by moving on and starting fresh with each new circle. |
 | `decade_lines.Social.heavy.ahead` | You meet more people than you have time for, and old friends see less of you. You stay steady by giving your time to the few new contacts who open a real door and letting the busy evenings go. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
@@ -124,3 +124,5 @@
 | `retired_2026-11-29_au.decade_lines.Social.helping.ahead` | New places and new groups keep bringing people into your life, and each one leads to more. You make friends faster than you can introduce them to each other. |
 | `retired_2026-11-29_au.decade_lines.Social.helping.lived` | Your circle spread wide, through moves, trips and friends of friends. Wherever you went, you met people easily, and doors kept opening through them. |
 | `retired_2026-11-29_au.decade_lines.Social.heavy.ahead` | You meet more people than you can keep up with, and old friends see less of you. In the end you are carried by one chance meeting that opens a real door, worth more than all the busy evenings. |
+| `retired_2026-12-03_beta1_batch.decade_lines.Social.heavy.lived` | Acquaintances crowded your life, and you knew people everywhere without letting many of them close. You kept your footing by moving on, with every new place a fresh start. |
+| `retired_2026-12-03_beta1_batch.decade_lines.Family.helping.lived` | You opened your household outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face. |

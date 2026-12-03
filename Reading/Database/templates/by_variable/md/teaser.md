@@ -10,8 +10,8 @@
 |---|---|---|
 | **The Twin at the Year Gate** | 比肩在年干 | Independence was the family lesson, and you took it early. You still manage on your own before you ask, even when help is right beside you. |
 | **The Twin inside the Year Gate** | 比肩在年支 | Some part of you grew up fast and private, learning to need very little. That toughness still holds, and you let people in only when you decide to. |
-| **The Twin at the Month Gate** | 比肩在月干 | You do your best work as nobody’s junior. You stay independent by agreeing clear terms before you share money with friends. |
-| **The Twin inside the Month Gate** | 比肩在月支 | You run on your own engine, and what you build without rescue holds. You settle who owns what in writing early, so the credit stays clean. |
+| **The Twin at the Month Gate** | 比肩在月干 | At work you want one task that is fully yours and no one checking it. You stay independent by taking the jobs that leave the method to you. |
+| **The Twin inside the Month Gate** | 比肩在月支 | You run on your own engine, and what you build without rescue holds. You pick the work nobody else has a hand in, and the result is plainly yours. |
 | **The Twin inside the Day Gate** | 比肩在日支 | In love you need an equal, someone with a spine that matches yours. With a partner you work as one of two captains, and you take turns to steer. |
 | **The Twin at the Hour Gate** | 比肩在时干 | You make independence look easy in later life. You teach the younger people around you to stand on their own just by letting them watch. |
 | **The Twin inside the Hour Gate** | 比肩在时支 | In later life you count on a few friends who turned into family. You treat that circle as a pension no market can touch, and you keep paying in. |
@@ -48,7 +48,7 @@
 | **The Steward at the Month Gate** | 正财在月干 | You choose steady roles with real budgets over flashier work, and you keep the value in your care safe. |
 | **The Steward inside the Month Gate** | 正财在月支 | You stand on earned ground at work, with income you could account for line by line. |
 | **The Steward inside the Day Gate** | 正财在日支 | You want a steady partner who keeps what you build and builds what you keep. You tend love the way you tend your savings, a little every week. |
-| **The Steward at the Hour Gate** | 正财在时干 | You trust slow saving over quick wins, and you go on paying in even when the middle years scatter your plans. |
+| **The Steward at the Hour Gate** | 正财在时干 | You trust slow saving over quick wins, and in later life you live on what you built. You keep paying in through the years when your plans change. |
 | **The Steward inside the Hour Gate** | 正财在时支 | You feel safer with age because you plan ahead for everyone, yourself last. You teach thrift to those who come after you by how you live. |
 | **The General at the Year Gate** | 七杀在年干 | You carried real pressure from the start, and it forged you early. You still draw on it in every hard test you take on. |
 | **The General inside the Year Gate** | 七杀在年支 | You turned the strain you lived with as a child into spine. You rise in a crisis, because hard times are what you know best. |
@@ -58,17 +58,17 @@
 | **The General at the Hour Gate** | 七杀在时干 | You keep command in later life, and younger people both fear you and follow you. You win their deepest loyalty on the days you give your orders gently. |
 | **The General inside the Hour Gate** | 七杀在时支 | You carry your discipline into later life and keep reaching for one more campaign. You earn real respect for how well you hold up under strain. |
 | **The Magistrate at the Year Gate** | 正官在年干 | You grew up under a respected name, with standards met in public. Your reputation keeps paying as long as you keep it clean. |
-| **The Magistrate inside the Year Gate** | 正官在年支 | Discipline was the air of your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking. |
+| **The Magistrate inside the Year Gate** | 正官在年支 | You breathed in discipline in your early home, and it gave you a straight spine. You keep to a rule even when nobody is checking. |
 | **The Magistrate at the Month Gate** | 正官在月干 | You climb by rank and record at work and in your studies, and you keep that record clean. Your reputation is worth more than your salary. |
 | **The Magistrate inside the Month Gate** | 正官在月支 | You take on responsibility early, at work and in your studies, and you carry it well. You keep each title you earn by doing the next task properly. |
 | **The Magistrate inside the Day Gate** | 正官在日支 | You are made for committed love, with a principled partner and promises kept. You steady once a bond is clear and settled, and you want romance with weight that stays. |
 | **The Magistrate at the Hour Gate** | 正官在时干 | You gain standing as you age, and you collect most of your honours late. You become the measure the younger people around you hold themselves to. |
-| **The Magistrate inside the Hour Gate** | 正官在时支 | You put your later years in order, seeing to your duties and keeping your name in good repair. You earn the trust of the people after you. |
+| **The Magistrate inside the Hour Gate** | 正官在时支 | In your later years you see to your duties as they come and keep your name in good repair. You earn the trust of the people after you. |
 | **The Alchemist at the Year Gate** | 偏印在年干 | You were the watchful child who learned differently, and your path stays unusual. You make your way with the strange skills you gathered early. |
 | **The Alchemist inside the Year Gate** | 偏印在年支 | You grew up on care that reached you sideways, through books, silence or an unconventional guardian. Solitude restores you, today as much as when you were small. |
 | **The Alchemist at the Month Gate** | 偏印在月干 | You come across at work as the specialist with an odd angle, the one who reads between the lines. You build your work in a niche, not up a ladder. |
 | **The Alchemist inside the Month Gate** | 偏印在月支 | You think best in private, on subjects few people care about. You build your study and work around that niche, and it repays you better than the mainstream would. |
-| **The Alchemist inside the Day Gate** | 偏印在日支 | You do best with a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door. |
+| **The Alchemist inside the Day Gate** | 偏印在日支 | You look for a partner who respects your moods and keeps breathing space inside the closeness. You want love to work like two studies joined by a single door. |
 | **The Alchemist at the Hour Gate** | 偏印在时干 | You grow sharper with age instead of duller. You mentor the unusual and the gifted, and you do your best thinking later than anyone expects. |
 | **The Alchemist inside the Hour Gate** | 偏印在时支 | You spend your later years in an inner library of study, intuition and chosen quiet. Age suits you, because depth is the one thing you own that only grows. |
 | **The Sage at the Year Gate** | 正印在年干 | You were sheltered by a principled person, and it shows in how you hold yourself. You learn best beside a teacher, and you seek one out. |

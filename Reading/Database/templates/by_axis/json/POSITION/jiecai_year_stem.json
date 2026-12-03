@@ -20,27 +20,27 @@
       "Social"
     ],
     "defline": "The Rival stands at your Year Gate, in plain view. You grew up in a bold family where money moved fast.",
-    "reading": "You measure yourself against the boldest person around you, and you want to be the one who dares first. Because daring won the most praise in the house you grew up in, you came to see each dare as a test. The cost is that you hate being outdone, so you say yes to risks you would never have chosen alone.",
+    "reading": "You measure yourself against the boldest person around you, and you want to be the one who dares first. Daring won the most praise in the house you grew up in, and you came to see each dare as a test. The cost is that you hate being outdone, and you say yes to risks you would never have chosen alone.",
     "teaser": "You learned your nerve at a loud family table where everyone competed to be heard, and you still enjoy holding your own in a crowd.",
     "domain_readings": {
       "Wealth": "When you were young, money at home was divided quickly, and whoever spoke first got their share. You learned to match your friends round for round, and to back their plans before your own. You hold on to more whenever the split is clear before the money arrives.",
       "Social": "You draw people quickly, warmly and in numbers. You win a crowd of allies with only a handful who hold steady when times turn hard. When trouble comes, you find out which is which, because the crowd just watches."
     },
     "life_chapter": null,
-    "relations": "In your family an uncle or aunt set the pace with their daring, and your brothers and sisters were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.",
+    "relations": "In your family someone near your parents’ age set the pace with their daring, and the children you grew up with were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty.",
     "turn_catalyst": "When your nerve sits idle, you let friends take the dares you once took first. Enter one friendly contest this month, and your daring wakes with use.",
-    "turn_friction": "When your boldness gets loud, you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it.",
+    "turn_friction": "Your boldness gets loud and you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it.",
     "shadow_line": "You start performing your daring when it goes too far, taking risks for the audience and paying for them alone.",
     "health_line": "You burn energy in bursts and borrow from tomorrow, so brilliant days come before flat weeks. You feel sharpest when meals and sleep keep an even pace.",
     "domain_climb": {
       "Wealth": {
         "headline": "You spend at the pace your friends set.",
-        "recognition": "You spend quickly and in company, and money that comes in through friends goes out keeping up with them. Because a free hand with money was admired at home when you were young, saving feels cautious to you in a way you dislike. Your bank balance swings more than most people's, yet you stay calm about it until a lean month arrives.",
+        "recognition": "You spend quickly and in company, and money that comes in through friends goes out keeping up with them. You grew up where a free hand with money was admired, and saving still feels cautious to you in a way you dislike. Your bank balance swings more than most people's, yet you stay calm about it until a lean month arrives.",
         "lived": "Money in your family moved fast while you were growing up, won boldly and shared out among whoever was close. By your teens you matched your family's daring, spending what you had almost as soon as you had it."
       },
       "Social": {
         "headline": "You win people over quickly, and in numbers.",
-        "recognition": "You make friends fast, and within an evening a new group counts you in. Because generosity and rivalry sit together in you, you give to friends freely and race them just as hard. You think more of a friend who beats you at something, and less of one who lets you win.",
+        "recognition": "You make friends fast, and within an evening a new group counts you in. Generosity and rivalry sit together in you, and you give to friends freely and race them just as hard. You think more of a friend who beats you at something, and less of one who lets you win.",
         "lived": "As a child you shared what you had and competed for what you wanted, and other children gathered round you. By your teens you had a wide circle, and the friends closest to you were the ones you had raced hardest."
       }
     },
@@ -93,6 +93,13 @@
         "turn_friction": "When your boldness gets loud, you spend faster than your charm earns. Open one boring account that your charm cannot touch.",
         "health_line": "You burn energy in bursts and borrow from tomorrow, with brilliant days followed by flat weeks. Eat and sleep at an even pace, and your nerve stays sharp.",
         "domain_readings.Social": "You draw people quickly, warmly and in numbers. Your charm has real value, and it wins you a crowd of allies with only a handful of anchors, the friends who hold steady when times turn hard. Learn to tell the two apart, because the crowd just watches when trouble comes."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Social.recognition": "You make friends fast, and within an evening a new group counts you in. Because generosity and rivalry sit together in you, you give to friends freely and race them just as hard. You think more of a friend who beats you at something, and less of one who lets you win.",
+        "domain_climb.Wealth.recognition": "You spend quickly and in company, and money that comes in through friends goes out keeping up with them. Because a free hand with money was admired at home when you were young, saving feels cautious to you in a way you dislike. Your bank balance swings more than most people's, yet you stay calm about it until a lean month arrives.",
+        "reading": "You measure yourself against the boldest person around you, and you want to be the one who dares first. Because daring won the most praise in the house you grew up in, you came to see each dare as a test. The cost is that you hate being outdone, so you say yes to risks you would never have chosen alone.",
+        "turn_friction": "When your boldness gets loud, you spend to keep pace with the people around you. Agree who pays what before the next night out, and keep to it.",
+        "relations": "In your family an uncle or aunt set the pace with their daring, and your brothers and sisters were close enough to share with you and to make claims on you. You love them by matching their nerve and protect yourself by writing things down anyway, and both of those are loyalty."
       }
     }
   },
@@ -320,6 +327,36 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-jiecai.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-078); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Wealth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-079); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-080); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_friction",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-081); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR S-010 (DOM-487); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

@@ -168,6 +168,14 @@
         "decade_lines.Career.heavy.ahead": "Rivalry over shared work drains your energy, and a joint effort takes more from you than it pays. You get through on work that is plainly yours, done where the people who matter can see it.",
         "decade_lines.Social.helping.lived": "Lively company filled your life, friends who competed with you and pushed you on. Among rivals you were at your best, and won their respect fair and square.",
         "decade_lines.Social.helping.ahead": "Rivalry turns friendly, and the people who compete with you end up on your side. Your friendships stay busy and fair, with every win shared and every loss taken well."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "decade_lines.Career.helping.ahead": "Joint efforts carry your work, and you do best inside a group with something to win. You compete hard, share credit fairly and keep the backing of the people beside you.",
+        "decade_lines.Career.helping.lived": "Work was a contest, and you did best when someone else wanted the same result. You were sharpest racing a rival, and that drive carried you further than skill alone.",
+        "decade_lines.Social.heavy.ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize.",
+        "decade_lines.Social.heavy.lived": "Friendship and contest mixed, and credit you had earned kept going to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival.",
+        "decade_lines.Wealth.heavy.ahead": "You have people reaching for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself.",
+        "decade_lines.Wealth.helping.lived": "Contest sharpened the way you handled money, and you went after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth."
       }
     },
     "ruling_domains": [
@@ -178,12 +186,12 @@
     "decade_lines": {
       "Wealth": {
         "helping": {
-          "lived": "Contest sharpened the way you handled money, and you went after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth.",
+          "lived": "You handled money more sharply in a contest, going after the same prizes others wanted. With a rival close by, you learned exactly what your effort was worth.",
           "ahead": "You do well with shared money, because the contest with others keeps you sharp. You earn more with people at your side than alone and keep a fair cut of what you win together."
         },
         "heavy": {
           "lived": "You spent money on friends, through loans to them or the cost of keeping up with them. You learned what generosity costs and stayed afloat on work you could do on your own.",
-          "ahead": "You have people reaching for your money through loans, shared costs and favours that do not all come back. You keep enough by setting your own share aside first and spending less on proving yourself."
+          "ahead": "You lend, cover shared costs and do favours with your money, and not all of it comes back. You keep enough by setting your own share aside first and spending less on proving yourself."
         }
       },
       "Social": {
@@ -192,14 +200,14 @@
           "ahead": "You turn rivalry into friendship, and the people who compete with you end up on your side. You keep your friendships busy and fair, sharing every win and taking every loss well."
         },
         "heavy": {
-          "lived": "Friendship and contest mixed, and credit you had earned kept going to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival.",
-          "ahead": "Comparison creeps into your friendships, and you notice who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize."
+          "lived": "You mixed friendship with contest, and you watched credit you had earned go to friends who claimed it first. You answered by competing in the open, and learned to tell an ally from a rival.",
+          "ahead": "You start comparing yourself with your friends, noticing who earns more and who wins more. You bring friends back by giving a share freely, and you come to value a fair split over the prize."
         }
       },
       "Career": {
         "helping": {
-          "lived": "Work was a contest, and you did best when someone else wanted the same result. You were sharpest racing a rival, and that drive carried you further than skill alone.",
-          "ahead": "Joint efforts carry your work, and you do best inside a group with something to win. You compete hard, share credit fairly and keep the backing of the people beside you."
+          "lived": "You treated work as a contest and did best when someone else wanted the same result. You were sharpest racing a rival, and that drive carried you further than skill alone.",
+          "ahead": "You do your strongest work in joint efforts, inside a group with something to win. You compete hard, share credit fairly and keep the backing of the people beside you."
         },
         "heavy": {
           "lived": "You saw others claim credit for your work, and the reward kept going to people who pushed harder. What you kept from the contest was a skill nobody else could claim, built on your own effort.",
@@ -398,6 +406,42 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.helping.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-423); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Career.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-424); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Social.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-425); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Social.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-426); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Wealth.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-427); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Wealth.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-428); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

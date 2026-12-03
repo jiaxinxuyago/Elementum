@@ -21,7 +21,7 @@
       "Mind"
     ],
     "defline": "The Sage stands at your Hour Gate, in plain view. In later life you are seen as the one who teaches and protects.",
-    "reading": "Because care and knowledge are what you have to give, you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
+    "reading": "In later life care and knowledge are what you have to give, and you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
     "teaser": "Later on you become the elder people consult, and you keep your knowledge warm by giving it away.",
     "domain_readings": {
       "Family": "By your Late Chapter you are the one who keeps the family’s stories, recipes and rules. You hand them on without being asked, at the table and in the kitchen, and the youngest pick them up from you first.",
@@ -30,28 +30,28 @@
     },
     "life_chapter": null,
     "relations": "In later life you shelter the young, from your own relatives to the people you have trained and the strays who found warmth at your door. They carry your teaching past the reach of your name, which is the better way for it to travel. Sheltering them keeps your own learning alive.",
-    "turn_catalyst": "When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks.",
+    "turn_catalyst": "You teach only out loud, and people hear what you know but have nothing to keep. Write one page of notes this month and give it to someone who asks.",
     "turn_friction": "When giving takes over, you shelter all the people around you and leave yourself out. Let the people you protect look after you, since they have been offering.",
-    "shadow_line": "If you let yourself become the family archive, every visit turns into a lesson and the hugs get fewer.",
+    "shadow_line": "You become the family archive, and every visit turns into a lesson while the hugs get fewer.",
     "health_line": "Your energy in later life comes from being useful and from rest in equal parts. You feel best after a morning of helping and an afternoon nap.",
     "domain_climb": {
       "Family": {
         "headline": "Your family takes shelter with you.",
-        "recognition": "When your family needs advice or a calm word in a bad week, you are the one they call. Because protecting the young matters to you deeply, you step in early when someone younger is struggling, and you give more than you are asked for. You are respected at family gatherings more than you are relaxed at them.",
+        "recognition": "When your family needs advice or a calm word in a bad week, you are the one they call. Protecting the young matters to you deeply, and you step in early when someone younger is struggling, giving more than you are asked for. You are respected at family gatherings more than you are relaxed at them.",
         "lived": "Through your Late Chapter your door has stood open to the people after you, and they have brought their troubles through it sure of a patient hearing. You have become their home base, the place they return to first when something gives way.",
         "ahead": "Once your Late Chapter opens, you offer the people after you guidance, and shelter when things fall apart. You give both with patience in these years, watching what you taught them carry on in their own lives."
       },
       "Growth": {
         "headline": "Teaching is how you grow.",
-        "recognition": "You grow each time you pass on what you know, through lessons, letters or the patient answer to a question. Because teaching makes you put your knowledge in order, you understand your own life better each time you explain it. You find purpose in being useful to people who are just starting.",
+        "recognition": "You grow each time you pass on what you know, through lessons, letters or the patient answer to a question. Teaching makes you put your knowledge in order, which is why you understand your own life better each time you explain it. You find purpose in being useful to people who are just starting.",
         "lived": "In your Late Chapter you have found yourself putting into words things you once took for granted, and learned as much from it as those you helped. You have gained patience and certainty along the way, and become the guide others seek out by choice.",
         "ahead": "Once your Late Chapter opens, you give your knowledge a lasting form, a course or a set of notes or a body of advice. You take quiet pride in seeing others put it to use without needing you there."
       },
       "Mind": {
         "headline": "Your thinking stays quick because people keep asking.",
-        "recognition": "You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Because being consulted keeps you alert, you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends.",
+        "recognition": "You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Being consulted keeps you alert, and you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends.",
         "lived": "In your Late Chapter you have read and studied more than at any time since school, and you have kept most of it. You have built a store of learning wide enough that few questions catch you out.",
-        "ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and you feel most yourself when someone leaves understanding more than they came with."
+        "ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You give more of your time to explaining than ever before, and you feel most yourself when someone leaves understanding more than they came with."
       }
     },
     "__ore": {
@@ -128,6 +128,15 @@
         "shadow_line": "If you let yourself become the family archive, people come to you for answers and rarely for a hug.",
         "health_line": "In later life your energy comes from being useful and from rest in equal parts. Teach or help in the mornings and nap in the afternoons.",
         "domain_readings.Mind": "Your mind ages like a well-kept library, warm, in order and visited more each year. You stay clear because you keep lending what you know. Stay in circulation by answering questions and returning letters promptly, because a mind people keep consulting stays well preserved."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "When your family needs advice or a calm word in a bad week, you are the one they call. Because protecting the young matters to you deeply, you step in early when someone younger is struggling, and you give more than you are asked for. You are respected at family gatherings more than you are relaxed at them.",
+        "domain_climb.Growth.recognition": "You grow each time you pass on what you know, through lessons, letters or the patient answer to a question. Because teaching makes you put your knowledge in order, you understand your own life better each time you explain it. You find purpose in being useful to people who are just starting.",
+        "domain_climb.Mind.recognition": "You keep your mind in use by answering questions, studying widely and staying in touch with people who want your advice. Because being consulted keeps you alert, you are sharpest in the weeks you are busiest with others. You feel slower in a quiet week, but you pick up the phone yourself before it ends.",
+        "shadow_line": "If you let yourself become the family archive, every visit turns into a lesson and the hugs get fewer.",
+        "reading": "Because care and knowledge are what you have to give, you pass them on freely to anyone younger who will listen, in the family or out of it. Your family treats you as the person to call when something goes wrong. You hear other people’s troubles far more than anyone asks after you, and you feel that on quiet evenings.",
+        "turn_catalyst": "When you teach only out loud, people hear what you know but have nothing to keep. Write your notes down this year and give them to someone who asks.",
+        "domain_climb.Mind.ahead": "Once your Late Chapter opens, you take the questions the people after you bring and teach the answers properly. You are quoted and asked for more than ever, and you feel most yourself when someone leaves understanding more than they came with."
       }
     }
   },
@@ -465,6 +474,48 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-zhengyin.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-303); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Growth.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-304); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Mind.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-305); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "shadow_line",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-306); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-360); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "turn_catalyst",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling DOM-1 (DOM-361); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Mind.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR D-032 (DOM-480); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

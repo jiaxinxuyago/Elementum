@@ -164,6 +164,10 @@
         "decade_lines.Growth.heavy.ahead": "Solitary searching slows you, with many interests started and few carried through. Your progress stays hidden until one obscure project is finished, and on that day you will see how far you have come.",
         "decade_lines.Growth.helping.lived": "Unconventional paths taught you most, a strange course, a self-taught skill or an expert nobody else had heard of. You developed in your own direction, and the difference became your strength.",
         "decade_lines.Growth.helping.ahead": "Private study pays, and the things you taught yourself start to count. Your growth runs in directions nobody planned for you, toward work only you could do."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "decade_lines.Career.helping.lived": "Unusual work suited you, the kind that needs odd knowledge and long hours alone. You became good at something few others understood, earning respect before it earned you anything else.",
+        "decade_lines.Growth.heavy.lived": "You grew by going your own way, away from what was expected of you. The progress stayed nearly invisible, but you kept faith in a private conviction while you felt behind."
       }
     },
     "ruling_domains": [
@@ -178,7 +182,7 @@
           "ahead": "You wander between private study and side projects, and steady output is hard to keep up. Each time a side path stalls, you return to the one method people pay you for."
         },
         "helping": {
-          "lived": "Unusual work suited you, the kind that needs odd knowledge and long hours alone. You became good at something few others understood, earning respect before it earned you anything else.",
+          "lived": "You were suited to unusual subjects and jobs, the kind that need odd knowledge and long hours alone. You became good at something few others understood, earning respect before it earned you anything else.",
           "ahead": "You find work through unusual knowledge, in research, consulting or technical skill. You become known inside a small field as the one people ask about what others do not know."
         }
       },
@@ -194,7 +198,7 @@
       },
       "Growth": {
         "heavy": {
-          "lived": "You grew by going your own way, away from what was expected of you. The progress stayed nearly invisible, but you kept faith in a private conviction while you felt behind.",
+          "lived": "You grew by going your own way, through long private searches with more begun than finished. You felt behind while you did it, and you kept faith with the one study you carried through.",
           "ahead": "You slow down in long solitary searches, with many interests started and few carried through. You see how far you have come only when you finish one obscure project."
         },
         "helping": {
@@ -407,6 +411,18 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-decades-b.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "decade_lines.Career.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-430); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Growth.heavy.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-431); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

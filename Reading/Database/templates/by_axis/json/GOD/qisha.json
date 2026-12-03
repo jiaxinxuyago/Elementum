@@ -170,6 +170,11 @@
       "retired_2026-12-01_beta1_audit": {
         "decade_lines.Growth.helping.ahead": "You grow fastest through pressure, a hard role or a challenge you choose on purpose. You will come out stronger in the places that used to hold you back.",
         "decade_lines.Health.helping.ahead": "You carry more pressure, and it suits your body. You will be fitter and sharper in demanding years than in easy ones, as long as you keep sleeping."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "decade_lines.Career.heavy.ahead": "You have demands piling up at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go.",
+        "decade_lines.Career.helping.lived": "Hard tasks found you, and you met pressure that would have stopped most people. You rose by handling it and learned your strength in the worst weeks.",
+        "decade_lines.Health.heavy.ahead": "Pressure costs you sleep and energy, and short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts."
       }
     },
     "ruling_domains": [
@@ -181,11 +186,11 @@
       "Career": {
         "helping": {
           "ahead": "You take on hard assignments and real pressure, and you rise because of them. You gain authority with every one you see through.",
-          "lived": "Hard tasks found you, and you met pressure that would have stopped most people. You rose by handling it and learned your strength in the worst weeks."
+          "lived": "You were handed the hard tasks, and you met pressure that would have stopped most people. You rose by handling it and learned your strength in the worst weeks."
         },
         "heavy": {
           "lived": "You worked under constant pressure, from hard demands, tight deadlines and fights you had not chosen. You kept going on sheer grit, and the few people who stood by you made the difference.",
-          "ahead": "You have demands piling up at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go."
+          "ahead": "You take on demands at work faster than you clear them, and a calm week feels like falling behind. You hold your ground by choosing which fights matter and letting the rest go."
         }
       },
       "Growth": {
@@ -205,7 +210,7 @@
         },
         "heavy": {
           "lived": "You felt strain gather in your body, and you ran on less rest than you needed. You pushed through on grit, and learned in the end that stopping takes courage too.",
-          "ahead": "Pressure costs you sleep and energy, and short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts."
+          "ahead": "You pay for pressure in sleep and energy, and your short nights add up faster than you notice. Once rest has a fixed place in your week, you recover fast whenever the pressure lifts."
         }
       }
     }
@@ -431,6 +436,24 @@
       "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/tweaks.json",
       "date": "2026-12-01",
       "ruling": "Beta 1 content audit 2026-11-30, TWEAK X-028"
+    },
+    {
+      "field": "decade_lines.Career.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-432); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Career.helping.lived",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-433); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "decade_lines.Health.heavy.ahead",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling AU-5 (D-003) (DOM-434); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

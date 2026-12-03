@@ -20,14 +20,14 @@
       "Family"
     ],
     "defline": "The Twin stands at your Year Gate, in plain view. Your family raised you to stand on your own.",
-    "reading": "As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. The cost is that you go without more than the people around you guess, at home and everywhere else.",
+    "reading": "As a child you were noticed for being capable, and help at home was something you earned. Managing alone won you approval early, and people still meet that capable face first and trust you to carry your share. The cost is that you go without more than the people around you guess, at home and everywhere else.",
     "teaser": "Independence was the family lesson, and you took it early. You still manage on your own before you ask, even when help is right beside you.",
     "domain_readings": {
       "Social": "You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly puts off the needy. Your circle is small by design, and you give each place in it real weight.",
       "Family": "Your family taught you to stand, and you honour that by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Your family reads that silence as distance, when to you it is only managing on your own."
     },
     "life_chapter": null,
-    "relations": "On your father’s side you had a self-made elder whose example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold.",
+    "relations": "Someone older in your family made their own way, and their example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold.",
     "turn_catalyst": "You underplay the standing you have, so it comes across quieter than it really is. Take one visible stand this season and let your early training show.",
     "turn_friction": "You lean so hard on self-sufficiency that it turns into a wall with your family on the other side. Open one door you keep guarded.",
     "shadow_line": "If the pride you learned early sets too hard, you refuse help on principle, even the help you wanted.",
@@ -35,12 +35,12 @@
     "domain_climb": {
       "Social": {
         "headline": "Your friends are equals, or they are not friends.",
-        "recognition": "You keep a few equals close and everyone else at a friendly distance. Because you seem to need nothing, you attract people as capable as you are, and the ones who want support look elsewhere. Your circle is small and sturdy, and you feel its gaps more than you admit.",
+        "recognition": "You keep a few equals close and everyone else at a friendly distance. You seem to need nothing, which draws people as capable as you are and sends the ones who want support elsewhere. Your circle is small and sturdy, and you feel its gaps more than you admit.",
         "lived": "The friends you made as a child were your equals, children who kept pace with you and stood up for you in turn. By your teens you had kept only the level friendships, letting the rest go without a fuss."
       },
       "Family": {
         "headline": "You are the relative who never needs rescuing.",
-        "recognition": "You do your part in the family before anyone thinks to ask, and you expect nothing back. Because your first home rewarded self-reliance, you call your relatives when there is something to offer, rarely when there is something to ask. You stay quieter with them than they want, though you mean the quiet as a kindness.",
+        "recognition": "You do your part in the family before anyone thinks to ask, and you expect nothing back. Your first home rewarded self-reliance, and you still call your relatives when there is something to offer, rarely when there is something to ask. You stay quieter with them than they want, though you mean the quiet as a kindness.",
         "lived": "Someone you looked up to at home made a point of standing on their own, and you copied it before you understood it. You asked for less with each year you grew, and the adults around you praised you for it."
       }
     },
@@ -89,6 +89,12 @@
         "health_line": "You carry your loads without mentioning them, and your strong frame hides a quiet strain. Check what you are carrying before it catches up with you.",
         "domain_readings.Social": "You sort your friends early and keep them sorted, a few equals held close and a wide ring kept at handshake distance. People see you as complete, which draws the strong and quietly deters the needy. Choose friends on purpose, since your circle is small by design and each place in it counts.",
         "domain_readings.Family": "Your family taught you to stand, and you honour it by standing, meeting duties unasked and giving help you do not owe. You are the relative who never calls in need. Call anyway now and then, because your family reads your silence as distance when it is only self-sufficiency."
+      },
+      "retired_2026-12-03_beta1_batch": {
+        "domain_climb.Family.recognition": "You do your part in the family before anyone thinks to ask, and you expect nothing back. Because your first home rewarded self-reliance, you call your relatives when there is something to offer, rarely when there is something to ask. You stay quieter with them than they want, though you mean the quiet as a kindness.",
+        "domain_climb.Social.recognition": "You keep a few equals close and everyone else at a friendly distance. Because you seem to need nothing, you attract people as capable as you are, and the ones who want support look elsewhere. Your circle is small and sturdy, and you feel its gaps more than you admit.",
+        "reading": "As a child you were noticed for being capable, and help at home was something you earned. Because managing alone won you approval early, people still meet that capable face first, and friends trust you to carry your share. The cost is that you go without more than the people around you guess, at home and everywhere else.",
+        "relations": "On your father’s side you had a self-made elder whose example said more than their words. The friends you grew up with met you as equals. Those level friendships from your childhood are the ones that lasted, and they still hold."
       }
     }
   },
@@ -286,6 +292,30 @@
       "adopted_from": "ComparativeAnalysis/Prompts/out/handoff/2026-11-29-domains-au/out-seat-bijian.json",
       "date": "2026-11-29",
       "ruling": "owner AU-1 to AU-16 A (2026-11-29, the re-audit's rulings; the MINOR findings ride with each family); owner 2026-11-30 \"All sixteen now\""
+    },
+    {
+      "field": "domain_climb.Family.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-053); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "domain_climb.Social.recognition",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-054); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "reading",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling P-4 (DOM-055); owner AD-ALL A and CS-ALL A, 2026-12-01"
+    },
+    {
+      "field": "relations",
+      "adopted_from": "ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/domains/batch.json",
+      "date": "2026-12-03",
+      "ruling": "Beta 1 content audit 2026-11-30, the Domains rewrite batch, ruling MINOR X-024 (DOM-544); owner AD-ALL A and CS-ALL A, 2026-12-01"
     }
   ]
 }

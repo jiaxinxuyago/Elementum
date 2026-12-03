@@ -1,0 +1,72 @@
+[
+ {
+  "id": "CO-01",
+  "ruling": "P-1",
+  "key": "POSITION zhengguan_day_branch · domain_climb.Family.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengguan_day_branch.json",
+  "batch_row": null,
+  "old": "Between your mid-thirties and your late forties you built a life at home on set routines and arrangements that held. When others forgot, you kept the household's promises, and relatives came to rely on you for it.",
+  "new": "Between your mid-thirties and your late forties you built your days on set routines and arrangements that held. When others forgot, you kept the promises made at home, and relatives came to rely on you for it.",
+  "note": "The past version of DOM-026 still said “the household’s promises” and “a life at home”; it now mirrors DOM-026. Caught by the gate’s P-1 rule."
+ },
+ {
+  "id": "CO-02",
+  "ruling": "P-1",
+  "key": "GOD bijian · decade_lines.Family.helping.ahead",
+  "file": "Reading/Database/templates/by_axis/json/GOD/bijian.json",
+  "batch_row": null,
+  "old": "You live in a household that runs on shared effort, with each person carrying a fair part of the load. You pull your weight as a matter of course and meet every relative as one equal meets another.",
+  "new": "You share the effort with your family, and each person carries a fair part of the load. You pull your weight as a matter of course and meet every relative as one equal meets another.",
+  "note": "A Family decade line that stated a household as fact (“You live in a household that runs on shared effort”). Caught by the gate’s P-1 rule; not in the audit’s list."
+ },
+ {
+  "id": "CO-03",
+  "ruling": "P-1",
+  "key": "GOD piancai · decade_lines.Family.helping.lived",
+  "file": "Reading/Database/templates/by_axis/json/GOD/piancai.json",
+  "batch_row": null,
+  "old": "You opened your household outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face.",
+  "new": "You opened your family life outward through travel, new relatives and friends who became family. You gave generously and set a place at your table for every new face.",
+  "note": "A Family decade line that stated a household as fact (“your household”). Caught by the gate’s P-1 rule; not in the audit’s list."
+ },
+ {
+  "id": "CO-04",
+  "ruling": "P-1",
+  "key": "GOD zhengcai · decade_lines.Family.helping.lived",
+  "file": "Reading/Database/templates/by_axis/json/GOD/zhengcai.json",
+  "batch_row": null,
+  "old": "You saw to chores, bills and repairs, and the household ran smoothly because of it. You became the steady one the family counted on.",
+  "new": "You saw to chores, bills and repairs, and things at home ran smoothly because of it. You became the steady one the family counted on.",
+  "note": "A Family decade line that stated a household as fact (“the household ran smoothly”). Caught by the gate’s P-1 rule; not in the audit’s list."
+ },
+ {
+  "id": "CO-05",
+  "ruling": "DOM-1",
+  "key": "POSITION shishen_hour_stem · turn_catalyst",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_hour_stem.json",
+  "batch_row": null,
+  "old": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this year and give it to someone you love.",
+  "new": "When you sit on your gifts, you keep putting your projects off until someday. Finish one beautiful thing this month and give it to someone you love.",
+  "note": "The sixth Hour turn line that asked for “this year”; the writer moved five to “this month”. Caught by the gate’s DOM-1 rule."
+ },
+ {
+  "id": "CO-06",
+  "ruling": "DOM-3",
+  "key": "POSITION shishen_month_stem · domain_readings.Career",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/shishen_month_stem.json",
+  "batch_row": null,
+  "old": "At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You do well where you make something whole, a design, a lesson or an event people enjoy.",
+  "new": "At work you make your best things when you care about them, and colleagues see the difference in what you hand in. Your strongest roles grow out of side projects and favours you took on out of curiosity. You pick the jobs where you make something whole, a design, a lesson or an event people enjoy.",
+  "note": "The paragraph closed on a best-when sentence (“You do well where you make something whole”); the close now says what the reader does. Caught by the gate’s DOM-3 rule."
+ },
+ {
+  "id": "CO-07",
+  "ruling": "DOM-1",
+  "key": "POSITION zhengyin_hour_branch · domain_readings.Mind",
+  "file": "Reading/Database/templates/by_axis/json/POSITION/zhengyin_hour_branch.json",
+  "batch_row": "DOM-506",
+  "old": "You keep your mind clear the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking in later years comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table.",
+  "new": "You keep your mind clear into later life the way a gardener keeps a garden green, with daily reading and weekly conversation. Your clear thinking comes from that upkeep. You notice the weeks you skip it, because you have less to say at the table.",
+  "note": "The writer’s S-039 rewrite kept “in later years” in its second sentence with no era in the first; the era moves into the first sentence. Caught by the gate’s DOM-1 rule."
+ }
+]
