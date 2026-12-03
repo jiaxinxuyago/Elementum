@@ -790,3 +790,9 @@ The owner's words, sent with the "How you two measure" panel: "Who gives more is
 
 - **CM1.** "Who gives" is the best of the six. More measures of that kind: a place between the two people, not a score.
 - **CM2.** Variants of the whole collection, named and grouped so they read better for the audience, for the owner to pick from.
+
+### Owner's ruling, 2026-12-03 (CM3, the compatibility measures)
+
+The owner's words: "Chemistry, Comfort, Trust, Growth, Lasting, plus who gives and who leads".
+
+- **CM3, ruled.** Compatibility is measured by five levels, Chemistry, Comfort, Trust, Growth and Lasting, and two places between the two people, Who gives and Who leads. The other threads and the other collections are not built further.
