@@ -1248,3 +1248,16 @@ The simpler variation, as briefed (the director's definition of "simpler", to be
 https://claude.ai/artifact/HPU1UGBPPwsF8KzDAhkEh7 (Version 2). Collection one in two variations, side by side and on three real screens: A, the full brush (2.47 strokes an icon, dry-brush hairs), and B, the simpler brush (2.00 strokes an icon, gentler press and flick, no hairs, a lighter grain). Both share one optical size (median ink share 0.167 and 0.166 at 24 px). The frame icons are shown as kept. The generator is `icon2/brush3.py` in the scratchpad, with B as its second profile.
 Weak spots, said on the page: Stamina and Action in both (they read only from 24 px up), Intimacy at 16 px in both, and B's Who gives, which reads like a key.
 Rulings asked: ICR-5 (A, B, or single swaps between them) and ICR-2 (one sprite file for collection one).
+
+### Owner ruling, 2026-12-03: the icon collections approved, and a full sweep (ICR-5 B, ICR-2 A)
+
+Owner, verbatim:
+"ICR B ICR A (Move the previous design to an obsolete folder)
+Approved for both collection, do a full iconography sweep across all iconography in the app and thoroughly implement them everywhere"
+
+Recorded as.
+- **ICR-5 B.** Collection one (the reading icons: functions, parts of life, day and compatibility measures, conditions, Grow and Release, the day's relation signs) takes the simpler brush, variation B. Who gives takes A's arrow head, as said on the page.
+- **ICR-2 A.** One home for the icons. Every copy of an icon drawn in more than one place is made to come from that one home.
+- **The previous designs go to an obsolete folder, not deleted.** In the code they stay reachable only by the older screens the live site still shows, until release. In the design library they are kept as files for the record.
+- **Both collections approved.** Collection two (tab bar and interface) is approved as it is today. The sweep only makes its copies agree, with no new drawing.
+- **The sweep is full.** Every place in the app that draws one of these icons, sprite or inline, is found by a census of the running build and changed, and the census is run again to prove it. Dev only, behind the design switch: elementum.life keeps the older icons until the owner's word on release.
