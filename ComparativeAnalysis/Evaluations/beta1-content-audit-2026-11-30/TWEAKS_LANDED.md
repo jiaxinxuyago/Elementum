@@ -244,3 +244,55 @@ Reverse by: restore a unit from `__ore.retired_2026-12-01_beta1_audit` (the TWEA
 | Your Almanac | ALM-T19 | `TEMPLATED tpl_almanac · land.month.harm.day` | You and a partner or the people you live with misread each other in small ways this month. Each one is small, though together they wear down your evenings. | You and a partner or the people you live with misread each other in small ways this month. Each slip is slight, though together they wear down your evenings. | landed |
 | Your Almanac | ALM-T20 | `TEMPLATED tpl_almanac · land.month.bind.day` | You tie yourself more firmly to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care. | You tie yourself more closely to a partner or the people you live with this month, around a shared plan. Each evening takes a little more of your time and care. | landed |
 | Your Almanac | ALM-T21 | `ENERGY action · month.need.b` | {el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each wants a quick decision. | {el} brings Action this month, a drive your chart wants. You spot chances to earn in unfamiliar places, though each needs a quick decision. | landed |
+
+## Stars batch
+
+Landed 2026-12-03 by the coordinator's landing session, under the owner's rulings of 2026-12-01 (CS-ALL A: P-1, P-2, P-4, ST-1 to ST-7; `RULINGS.md`) after the audit closed on 2026-12-03. This is the rewrite batch for the MAJOR and MINOR findings, not a TWEAK set. The rows are not listed here: `stars/batch.json` holds the writer's 227 rows, `stars/batch-coordinator-rows.json` the 10 rows added at landing, `stars/batch-new-keys.json` the 2 new keys, and `stars/batch-landed.json` the set exactly as it stands in the station (232 replaced units and 2 new keys, each with old, new and note). `stars/BATCH_REPORT.md` is the writer's report.
+
+| | Rows |
+|---|---|
+| `batch.json`, landed | 227 of 227 |
+| `batch.json`, dropped | 0 |
+| Year units reworded for a label of several years (BATCH_REPORT open point 1) | 7: five change the new text of a batch row, two are new rows (`guchen`, `huagai`, owner-approved lines) |
+| Units reworded because the updated gate bans "often" and "you can" outright (N45) | 3 new rows (`guchen · reading.hour.lived`, `tianxi · reading.day.coming`, `wenchang · reading.hour.coming`) |
+| Units replaced in the station | 232 of 283 |
+| New keys | 2 (`star_void.help.lived`, `star_void.test.lived`); the station holds 285 units |
+
+Rows per ruling (a row often carries several, so the counts overlap):
+
+| Ruling | Finding | Rows |
+|---|---|---|
+| P-1 | STAR-A1 | 35 |
+| P-2 | STAR-A5 | 41 |
+| P-4 | STAR-A4 | 156 |
+| ST-1 | STAR-A2 | 13 |
+| ST-2 | STAR-A3 | 58 |
+| ST-3 | STAR-A6 | 2, and the 2 new keys |
+| ST-4 | STAR-A8 | 18 |
+| ST-5 | STAR-A9 | 21 |
+| ST-6 | STAR-A10 (the year units under a label of several years) | 7 |
+| ST-7 | STAR-A7 wording | 17 |
+| T16 | TWEAK dropped on 2026-12-01 | 1 |
+| MINOR | REPORT part 4 | 32 (29 in the batch, 3 for N45 at landing) |
+
+How: `stars/batch_land.py --write` asserted that every row's old text was the live text at its key, replaced each unit in place (the file's indent and key order kept; a re-dump reproduced the station byte for byte before the change), moved every old text to `candidates.__ore.retired` with `replaced_by` "Beta 1 content audit, ruling <codes> (<row id>)", and added one `$provenance` row. Then `build-stars-content.mjs` and `build-template-twins.mjs`.
+
+The seven year units: `tianyi`, `wenchang`, `lu` and `guchen` now open "In a year it visits, you"; `guasu` opens "Over those months"; `huagai` opens "During that time"; `tianxi` drops the time word and opens "You are quick to" (with a time phrase it ran past the 45-word budget). Nothing else in the seven lines changed. The year units now open: "During that time" 5, "In a year it visits" 4, "In a year like this" 4, "Over those months" 4, "You" 1.
+
+The gate (`Prompts/out/handoff/2026-11-29-stars-humanized/gate.mjs`) now holds what the owner ruled, as BATCH_REPORT part 4 lists: "working years" and "later years" no longer name a gate and are banned with "working life" (ST-2), and "your twenties" alone fails in a Month reading; a decade unit opens "In your next decade you", or "In this decade you" or "This decade you" (P-2); "brings", "reaches you", "finds you" and a decade or year as the subject of a verb fail in decade and year units and chips (P-2); no "decade", "year" or "next" in a decade chip (ST-4); no partner, partnership or couple in a now or lived Day reading (P-1); with `--all`, per gate and tense and among the year units no opener leads more than a third, "You still" closes at most a third of a lived group, and the year units have four openers or more (P-4; not applied to decade units); the ST-1, ST-7 and ST-3 word lists; "often", "at times" and "you can" (N45; "the people around you can" passes, as in `batch_build.py`). Added for the seven year units: a year unit says no "that year" or "the year" and opens on the reader or on a short time phrase and then "you". No rule was loosened. On the texts as they stood before the batch the updated gate reports 237 problems.
+
+Code (ST-3, resolver half): `resolveStars` in `Elementum_App/src/components/reading/depthResolve.js` reads the `.lived` key of the Empty Seat note under a lived reading (the present form if the key is missing), prints the note once per card under the last reading that carries it, and, when three or more cards carry it, prints it once only, on the Empty Seat's own card. Regression case in `tools/qa-depth-golden.mjs` (four charts). Before and after for one chart (born 1967-09-07 16:00, eight notes before, one after): `stars/st3-T001.before.txt`, `stars/st3-T001.after.txt` (script `stars/st3_dump.mjs`).
+
+Gates, all run with the landed set in place: Stars gate `--all` PASS, 285 units (`stars/station_units.py` writes the station in the gate's shape). `export-reading-templates.mjs --check` in sync. `voice-audit.mjs` clean. `npm run check` exit 0. `qa-reading-coverage.mjs --n 1200` PASS, 0 failing lines on every section (Stars 0 of 29,415). `npm run build` exit 0.
+
+Re-score pages: `stars/rescore/` (`pages.json`, `pages/`, `groups/`, built by `pages.mjs --surface stars` and `rescore/build.mjs`). All 285 units appear and every section equals the station. The first audit's `stars/pages`, `stars/groups` and `stars/audit` are untouched. The assembler picks its 121 births by a greedy cover of the units, so with two new keys the set changed: 97 of the 121 births are the same as in the first audit and the page ids do not map across.
+
+Open, for the owner or the content side:
+- **The note on the Empty Seat's own card has no text of its own.** When three or more cards carry the note, the resolver prints the test form on the Empty Seat's card ("This cost weighs less on you than it reads, since the Empty Seat shares its place."), which was written to sit under another guest. 16 of the 121 re-score pages show it. The resolver reads `TEMPLATED tpl_stars · star_void.own` (and `.own.lived`) first, so one written line fixes it with no code change.
+- **`tianxi · reading.day.coming` is an owner-approved line** and its close changed by two words ("small and come often" to "small and frequent") because the gate now bans "often" outright. The other choice is an exemption for "often" as a count.
+- **`huagai · arriving.year`** (approved line) still closes on how the time comes out ("you come out of it with something only you could have made"); only its opener changed.
+- BATCH_REPORT open points 2 (the Empty Seat's decade card under a two-decade label) and 4 (the writer's brief) stand. MINOR N16, N20 and N22 still wait for a decision.
+
+Not verified: no re-score yet and no independent reading of the landed pages; the screens were not opened in a browser (the note still renders through the unchanged `DepthViews.jsx`).
+
+Reverse by: restore a unit from `__ore.retired` (search "Beta 1 content audit, ruling"), remove the two `.lived` keys, then rerun the generator and the twins. The resolver falls back to the present note when a `.lived` key is missing.

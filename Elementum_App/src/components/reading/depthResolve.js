@@ -105,6 +105,8 @@ function starMeta(id, natalRow) {
 }
 const gateWhere = (g, age, birthYear) => { const t = gateTense(g, age); return `${GATES[g]} · ${CHAPTER[g]}${t === 'now' ? ' · now' : t === 'coming' && birthYear != null ? ` · from ${birthYear + GATE_START[g]}` : ''}`; };
 const bare = (en) => en.replace(/^the /, '');
+/** The Empty Seat note, by form (help, test) and the reading's tense: the `.lived` key under a lived reading, else (or if it is unwritten) the present form. */
+const voidNote = (form, tense) => { const k = `TEMPLATED tpl_stars · star_void.${form}`; return unit(tense === 'lived' && UNITS[`${k}.lived`] ? `${k}.lived` : k, 'This guest shares a place with your Empty Seat, and you meet it more lightly.'); };
 /**
  * The guests who help, the guests who test, and the guests on their way with the
  * decades (Seeker) and the years (Advisor). Owner round 9 v5, all A (2026-11-14):
@@ -127,10 +129,16 @@ export function resolveStars(chart, opts = {}) {
       const onEmpty = s.id !== 'kongwang' && s.parts[i] === 'branch' && empty.includes(chart.pillars[g].branch);
       return { gate: g, tense: t, label: s.gates.length > 1 ? gateWhere(g, age, birthYear) : null,
         ...unit(`STAR ${s.id} · reading.${g}.${t}`, `${bare(s.en).replace(/^./, (x) => x.toUpperCase())} visits your ${GATES[g]}, in your ${CHAPTER[g]}. ${STAR_GLOSS[s.id]}`),
-        emptyNote: onEmpty ? { ...unit(`TEMPLATED tpl_stars · star_void.${s.kind === 'help' ? 'help' : 'test'}`, 'This guest sits on your Empty Seat, and you meet it late and light.') } : null };
+        emptyNote: onEmpty ? voidNote(s.kind === 'help' ? 'help' : 'test', t) : null };
     }),
   });
   const cards = [...byId.values()].map(card);
+  // the Empty Seat note (owner ST-3 A, 2026-12-01): once per card, under the last reading that carries it; when three or
+  // more cards carry it, once only, on the Empty Seat's own card (a `star_void.own` unit if one is written, else the test form)
+  const noted = cards.filter((s) => s.readings.some((r) => r.emptyNote));
+  const own = noted.length >= 3 ? cards.find((s) => s.id === 'kongwang') : null;
+  for (const s of noted) { const keep = own ? -1 : s.readings.map((r) => !!r.emptyNote).lastIndexOf(true); s.readings.forEach((r, i) => { if (i !== keep) r.emptyNote = null; }); }
+  if (own) { const r = own.readings[own.readings.length - 1]; r.emptyNote = voidNote(UNITS['TEMPLATED tpl_stars · star_void.own'] ? 'own' : 'test', r.tense); }
   const help = cards.filter((s) => s.kind === 'help'); const test = cards.filter((s) => s.kind !== 'help');
   // on their way: the current decade and the next (Seeker), this year and the next four (Advisor, S6)
   const next = cur ? luck[luck.indexOf(cur) + 1] : luck.find((l) => l.startAge > age);

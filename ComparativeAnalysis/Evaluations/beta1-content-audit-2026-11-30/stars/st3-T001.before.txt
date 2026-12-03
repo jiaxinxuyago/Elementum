@@ -1,0 +1,36 @@
+GUESTS WHO HELP
+  the Noble Helper · Year Gate · Early Chapter
+    Help from people of standing reaches you before you have proved yourself.
+    (year, lived) As a child you had an older relative or a kind adult at school who took your side. Their backing gave you a start before you had done anything to earn it, and it left you slow to ask on your own. You still know how much one person's faith can do.
+  the Moon Mender · Hour Gate · Late Chapter · now
+    You make something useful out of a bad turn, quietly.
+    (hour, now) In your later years you see the use in a setback before others finish counting the cost. Younger people come to you to fix what they broke, and you carry it. You give the people after you the most by showing them the good hidden in a loss.
+  the Red Matchmaker · Month Gate · Hour Gate
+    You draw romance and feel attraction strongly.
+    [Month Gate · Rising Chapter] (month, lived) Through your twenties romance pulled at you strongly, and attraction shaped much of how you spent your time. You hid feelings you wanted to show and drew attention you never chose. You came out of those years knowing whose closeness you value.
+      NOTE: Its gift reaches you late and light, because it shares a place with the Empty Seat.   <star_void.help>
+    [Hour Gate · Late Chapter · now] (hour, now) In your later years attraction still runs warm in you, and people respond to it. The people after you see devotion in the way you love. You are open to being loved here, and you still decide who comes near.
+      NOTE: Its gift reaches you late and light, because it shares a place with the Empty Seat.   <star_void.help>
+  the Post Rider · Month Gate · Hour Gate
+    You carry a restless gift for new ground and movement.
+    [Month Gate · Rising Chapter] (month, lived) Through your twenties you moved for study, for work or just for new ground. The settled life you pictured kept sliding a little further off. You came out of those years having lived in more places than most people your age.
+      NOTE: Its gift reaches you late and light, because it shares a place with the Empty Seat.   <star_void.help>
+    [Hour Gate · Late Chapter · now] (hour, now) In these later years you keep moving into new places or new kinds of work, while others your age stay put. The people after you catch you between moves. You pass on a readiness for new ground at any stage of life.
+      NOTE: Its gift reaches you late and light, because it shares a place with the Empty Seat.   <star_void.help>
+GUESTS WHO TEST
+  the Swift Hunter · Month Gate · Hour Gate
+    You take the chance before anyone else has decided.
+    [Month Gate · Rising Chapter] (month, lived) Through your twenties you took chances at work while friends and colleagues were still making up their minds. Some of your best early work went out without your name and came back as someone else's. You still carry that fast nerve, and you mark what you make now.
+      NOTE: With the Empty Seat beside it, its cost lands on you later and lighter.   <star_void.test>
+    [Hour Gate · Late Chapter · now] (hour, now) At this stage of your working life you still see a chance first and act before anyone else has thought it through. You hand much of what you start to the people after you, and your part in it goes unnamed unless you name it yourself. You care more about being the first to move than about seeing a thing through.
+      NOTE: With the Empty Seat beside it, its cost lands on you later and lighter.   <star_void.test>
+  the Lone Watcher · Month Gate · Hour Gate
+    You keep an observer's eye and need quiet even inside closeness.
+    [Month Gate · Rising Chapter] (month, lived) Through your twenties you watched your circles more closely than you joined them, and you needed time apart even from good friends. Colleagues took that for coolness, and some ties thinned. You still carry the sharp eye those years trained in you.
+      NOTE: With the Empty Seat beside it, its cost lands on you later and lighter.   <star_void.test>
+    [Hour Gate · Late Chapter · now] (hour, now) In your later years you watch the people after you more than you steer them, and you need long hours alone. Those you train think you are keeping away, and they hold back their questions. You pass on the most to the few who are at ease with your silence.
+      NOTE: With the Empty Seat beside it, its cost lands on you later and lighter.   <star_void.test>
+  the Empty Seat · Month Gate · Hour Gate
+    What you push for here arrives late, or lighter than you hope.
+    [Month Gate · Rising Chapter] (month, lived) Through your twenties the results you pushed for in study and first jobs arrived late or smaller than you hoped. The hard knocks of those years landed lightly too. You came away with a habit of building on what you already had, instead of waiting on what others said was coming.
+    [Hour Gate · Late Chapter · now] (hour, now) In your later years an empty seat sits beside your plans for the people after you. What you push hardest to give them reaches them late or light. Hard weights ease in these years too, and you give the most through what you already have to hand.

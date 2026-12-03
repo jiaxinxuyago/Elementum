@@ -1,0 +1,92 @@
+[
+ {
+  "id": "SB-Y1",
+  "ruling": "ST-6",
+  "key": "STAR tianyi · arriving.year",
+  "batch_row": "SB-160",
+  "old": "That year you find it easier to ask for backing, and you ask the people who have the standing to give it. You gain the most when you remember each name and return the favour later.",
+  "new": "In a year it visits, you find it easier to ask for backing, and you ask the people who have the standing to give it. You gain the most when you remember each name and return the favour later.",
+  "note": "Sample line the owner saw; only the opening words changed, so it reads true under a label of one year or several."
+ },
+ {
+  "id": "SB-Y2",
+  "ruling": "ST-6",
+  "key": "STAR tianxi · arriving.year",
+  "batch_row": "SB-147",
+  "old": "That year you are quick to mark good news, your own or a friend's, and to set the tone at a get-together. You find the ordinary weeks between flatter than they are, and you do best when you plan something small for them too.",
+  "new": "You are quick to mark good news, your own or a friend's, and to set the tone at a get-together. You find the ordinary weeks between flatter than they are, and you do best when you plan something small for them too.",
+  "note": "Sample line the owner saw; the time word is dropped and the line opens on the reader (\"In a year like this\" took it past the 45-word budget and a third comma). The rest is as written."
+ },
+ {
+  "id": "SB-Y3",
+  "ruling": "ST-6",
+  "key": "STAR wenchang · arriving.year",
+  "batch_row": "SB-185",
+  "old": "That year you read closely and write with ease, whatever the page is for. You do your clearest thinking with a pen in your hand.",
+  "new": "In a year it visits, you read closely and write with ease, whatever the page is for. You do your clearest thinking with a pen in your hand.",
+  "note": "Sample line the owner saw; only the opening words changed."
+ },
+ {
+  "id": "SB-Y4",
+  "ruling": "ST-6",
+  "key": "STAR lu · arriving.year",
+  "batch_row": "SB-109",
+  "old": "That year you rely on a skill you already have, and you ask for less help than usual. You feel steadier each time you finish a piece of work alone.",
+  "new": "In a year it visits, you rely on a skill you already have, and you ask for less help than usual. You feel steadier each time you finish a piece of work alone.",
+  "note": "Sample line the owner saw; only the opening words changed."
+ },
+ {
+  "id": "SB-Y5",
+  "ruling": "ST-6",
+  "key": "STAR guasu · arriving.year",
+  "batch_row": "SB-009",
+  "old": "All through that year you keep more to yourself than usual, and the calm suits you. You let some invitations go unanswered, and you are content to hear the house stay still in the evenings.",
+  "new": "Over those months you keep more to yourself than usual, and the calm suits you. You let some invitations go unanswered, and you are content to hear the house stay still in the evenings.",
+  "note": "Sample line the owner saw; only the opening words changed."
+ },
+ {
+  "id": "SB-Y6",
+  "ruling": "ST-6",
+  "key": "STAR guchen · arriving.year",
+  "batch_row": null,
+  "old": "That year you turn inward and watch the people around you more than you join them. People close to you take the silence as a step away, and what you want is time alone that leaves the closeness intact.",
+  "new": "In a year it visits, you turn inward and watch the people around you more than you join them. People close to you take the silence as a step away, and what you want is time alone that leaves the closeness intact.",
+  "note": "Owner-approved line (2026-11-29), not in batch.json; only the opening words changed. Old is the live station text."
+ },
+ {
+  "id": "SB-Y7",
+  "ruling": "ST-6",
+  "key": "STAR huagai · arriving.year",
+  "batch_row": null,
+  "old": "That year you are drawn toward art, belief or a long piece of thinking, and the crowd matters less than the work. Fewer people follow what you make, and you come out of it with something only you could have made.",
+  "new": "During that time you are drawn toward art, belief or a long piece of thinking, and the crowd matters less than the work. Fewer people follow what you make, and you come out of it with something only you could have made.",
+  "note": "Owner-approved line (2026-11-29), not in batch.json; only the opening words changed. Old is the live station text. Its close still says how the time comes out (\"you come out of it with…\"), left as written."
+ },
+ {
+  "id": "SB-G1",
+  "ruling": "MINOR N45",
+  "key": "STAR guchen · reading.hour.lived",
+  "batch_row": null,
+  "old": "From your late forties you watched the people after you from a little way off, close enough to see them and quiet enough to leave them be. Some of them took your distance for not caring, and they came to you less often than you wanted. You kept that clear eye, and the ones who learned to sit with your silence know you best.",
+  "new": "From your late forties you watched the people after you from a little way off, close enough to see them and quiet enough to leave them be. Some of them took your distance for not caring, and they came to you less than you wanted. You kept that clear eye, and the ones who learned to sit with your silence know you best.",
+  "note": "Not in batch.json. The updated gate bans \"often\" outright (BATCH_REPORT part 4, rule 10); this \"often\" counted visits and was no hedge, so one word goes and the sense stays."
+ },
+ {
+  "id": "SB-G2",
+  "ruling": "MINOR N45",
+  "key": "STAR tianxi · reading.day.coming",
+  "batch_row": null,
+  "old": "From your mid-thirties you turn your home into the place where birthdays and good news get marked, and a partner joins in. You look forward to the next celebration more than to the plain weeks between them. You are happiest at home when the celebrations are small and come often.",
+  "new": "From your mid-thirties you turn your home into the place where birthdays and good news get marked, and a partner joins in. You look forward to the next celebration more than to the plain weeks between them. You are happiest at home when the celebrations are small and frequent.",
+  "note": "Owner-approved line (2026-11-29), not in batch.json. The updated gate bans \"often\" outright (rule 10); this \"often\" counted celebrations and was no hedge. Two words of the close changed, nothing else. For the owner to confirm or to rule an exemption instead."
+ },
+ {
+  "id": "SB-G3",
+  "ruling": "MINOR N45",
+  "key": "STAR wenchang · reading.hour.coming",
+  "batch_row": null,
+  "old": "From your late forties you start handing on your gift for words. Letters, notes and lessons carry your thinking further than you do in person, and some days you vanish into them. What you write in these years counts most when the people after you can read and use it.",
+  "new": "From your late forties you start handing on your gift for words. Letters, notes and lessons carry your thinking further than you do in person, and some days you vanish into them. What you write in these years counts most when the people after you read and use it.",
+  "note": "Not in batch.json. The updated gate bans \"you can\" (rule 10); here it was \"the people after you can\", not the reader. One word goes."
+ }
+]

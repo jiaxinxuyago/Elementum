@@ -132,6 +132,19 @@ const reader = (birth, hu = false) => {
   eq('ST-6 1977-05-09', 'decade cards', T.arriving.map((x) => `${x.id}:${x.decade.startYear}-${x.decade.endYear}`).join(' '), 'kongwang:2026-2045 yuede:2026-2035 hongluan:2026-2035 huagai:2026-2035 tianyi:2036-2045 tiande:2036-2045 yima:2036-2045');
   eq('ST-6 1977-05-09', 'Empty Seat card', `${T.arriving[0].where} · ${T.arriving[0].reading.key}`, 'With your Horizon and Steward decades, 2026 to 2045 · STAR kongwang · arriving.decade.now');
 }
+{ // ST-3 A: the Empty Seat note. Its lived form under a lived reading; once per card, under the last reading that carries it;
+  // when three or more cards carry it, once only, on the Empty Seat's own card.
+  const notes = (birth) => { const g = reader(birth); const S = resolveStars(g.chart, g.opts);
+    return [...S.help, ...S.test].flatMap((s) => s.readings.filter((r) => r.emptyNote).map((r) => `${s.id}.${r.gate}.${r.tense}:${r.emptyNote.key.split('star_void.')[1]}${r.emptyNote.draft ? ' DRAFT' : ''}`)).join(' | '); };
+  // T108 (庚戌 丙戌 丙寅 庚寅, void 戌亥): the Temple Poet visits two void gates, both lived. One note, in the lived form (it printed twice, in the present).
+  eq('ST-3 1970-10-13', 'one note on a card of two void gates', notes({ year: 1970, month: 10, day: 13, hour: 3, gender: 'female' }), 'huagai.year.lived:help.lived');
+  // T025: two cards carry it, each under a lived reading: each keeps its own note.
+  eq('ST-3 1980-03-08', 'two cards, each its own lived note', notes({ year: 1980, month: 3, day: 8, hour: 7, gender: 'female' }), 'tiande.year.lived:help.lived | lu.year.lived:help.lived');
+  // T001 (丁未 戊申 甲戌 壬申, void 申酉): four guests on two void gates carried eight notes. One note, on the Empty Seat's own card.
+  eq('ST-3 1967-09-07', 'three or more cards: the Empty Seat card only', notes({ year: 1967, month: 9, day: 7, hour: 16, gender: 'male' }), 'kongwang.hour.now:test');
+  // a note under a reading that is now or still ahead keeps the present form (the golden chart C, 劫煞 on the void month)
+  eq('ST-3 1992-05-25', 'present form under a now reading', notes({ year: 1992, month: 5, day: 25, hour: 12, gender: 'female' }), 'jiesha.month.now:test');
+}
 { // P-3 A: a reader under sixteen. Life Chapters: no Career, Wealth or Love line or chip, no year landing in a year lived under
   // sixteen. Stars: neither romance guest (红鸾, 桃花) with a decade or under a year lived under sixteen.
   const adult = /Career|Wealth|Love/;

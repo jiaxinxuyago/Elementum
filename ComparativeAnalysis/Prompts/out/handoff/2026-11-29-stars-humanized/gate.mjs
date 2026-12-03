@@ -1,3 +1,10 @@
+// The Beta 1 content audit (owner CS-ALL A, 2026-12-01; rules as listed in
+// ComparativeAnalysis/Evaluations/beta1-content-audit-2026-11-30/stars/BATCH_REPORT.md part 4) adds: ST-2 (no "later years",
+// "working years" or "working life", and they no longer name a gate; no "your twenties" alone in a Month reading), P-2 (the reader
+// is the subject of a decade or year unit: nothing is brought, and no decade or year acts), ST-4 (no time word in a decade chip),
+// P-1 (no partner in a now or lived Day reading), P-4 (with --all: per gate and tense no opener on more than a third, "You still"
+// closes at most a third of a lived group, four openers or more among the year units), ST-1, ST-7, ST-3 and N45 word lists,
+// and ST-6 (a year unit reads true under a label of one year or several: no "that year").
 // The humanized-language pass (owner H1 A, H2 A, 2026-11-29; ComparativeAnalysis/Handoffs/2026-11-29-humanized-language/CHECKLIST.md)
 // adds: no chapter name or other system word inside a sentence (test 5), the gate said by ages and the part of life,
 // no colon or short fragment (test 3).
@@ -12,7 +19,7 @@
 // own), and no five-word run shared with another unit on the same page or with the same seat's domain units.
 import fs from 'node:fs'; import path from 'node:path';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../../../..') + '/';
-const files = process.argv.slice(2).filter((a) => !a.startsWith('--')); const C = { units: [], _approved: [] };
+const files = process.argv.slice(2).filter((a) => !a.startsWith('--')); const ALL = process.argv.includes('--all'); const C = { units: [], _approved: [] };
 for (const f of files) { const d = JSON.parse(fs.readFileSync(path.resolve(f), 'utf8')); C.units.push(...(d.units || [])); C._approved.push(...(d._approved || [])); }
 const words = (t) => (t.match(/[A-Za-z']+/g) || []).length;
 const sents = (t) => (t.match(/[^.!?]+[.!?]+/g) || []).map((s) => s.trim());
@@ -82,8 +89,28 @@ function starChecks({ key, kind, text: t }, F) {
   if (id === 'kongwang' && (t.match(/\bempty seat\b/gi) || []).length > 1) F('H2: the Empty Seat image at most once');
   for (const n of GUEST_NAMES) if (new RegExp(`\\b${n}\\b`, 'i').test(t)) F(`names a guest ("${n}"); the card shows the name`);
   if (/^arriving\.year$/.test(tail) && /\b(this|next|last) year\b/i.test(t)) F('a year unit reads true for any of five years: no this/next/last year');
-  if (tail === 'arriving.decade.now' && !/^(In this decade|This decade)\b/.test(t)) F('a decade-now unit opens "In this decade" or "This decade"');
-  if (tail === 'arriving.decade.coming' && !/^(In your next decade|Your next decade)\b/.test(t)) F('a decade-coming unit opens "In your next decade" or "Your next decade"');
+  // P-2 A: the reader is the subject of the first clause ("Your next decade puts…" made the decade the subject)
+  if (tail === 'arriving.decade.now' && !/^(In this decade|This decade),? you\b/.test(t)) F('P-2: a decade-now unit opens "In this decade you" or "This decade you"');
+  if (tail === 'arriving.decade.coming' && !/^In your next decade,? you\b/.test(t)) F('P-2: a decade-coming unit opens "In your next decade you"');
+  if (tail === 'arriving.year') {
+    // ST-6 A: one row per guest under a label that holds every year it visits, so the unit reads true for one year or several
+    if (/\b(that|the|this|each|every) year\b/i.test(t)) F('ST-6: a year unit reads true under one year or several: no "that year" or "the year"');
+    if (!/^(You\b|(In|Over|During|Through|Across|All through) (\S+ ){1,4}?you\b)/.test(t)) F('P-2: a year unit opens on the reader, or on a short time phrase and then "you"');
+  }
+  { let m; // ST-2 A: a span phrase is true at both ends of its span
+    if ((m = t.match(/\b(later years|working years|working life)\b/i))) F(`ST-2 "${m[0]}"`);
+    if (/^reading\.month\./.test(tail) && /\byour twenties\b/i.test(t) && !/\b(teens|thirties)\b/i.test(t)) F('ST-2: "your twenties" alone in a Month reading; say the teens or the thirties with it');
+    // MINOR N45: hedges the ban list did not hold ("the people around you can follow" is not the reader's "you can")
+    if ((m = t.match(/\b(often|at times)\b/i) || t.match(/(?<!around )\byou (both )?can\b/i))) F(`N45 "${m[0]}"`);
+    if (/^arriving\./.test(tail) || tail === 'line.arriving') {
+      if ((m = t.match(P2))) F(`P-2 "${m[0]}": nothing is brought to the reader, and no decade or year acts`);
+      if ((m = t.match(/\b(paid|pay|exams?|applications?|line of work|seniors?|older hands|admirers?)\b/i))) F(`ST-7 "${m[0]}": a decade or year unit holds at any age`);
+    }
+    if (tail === 'line.arriving' && (m = t.match(/\b(decade|years?|next)\b/i))) F(`ST-4 time word "${m[0]}" in a decade chip; the label gives the decade`);
+    if (/^reading\.day\.(now|lived)$/.test(tail) && (m = t.match(/\b(partner|partnership|couples?)\b/i))) F(`P-1 "${m[0]}" in a now or lived Day reading`);
+    if (id === 'hongluan' && tail !== 'line' && (m = t.match(/\b(admirers?|attention|who gets close|who comes near)\b/i))) F(`ST-1 "${m[0]}"`);
+    if (/star_void/.test(key) && (m = t.match(/\b(late|later|early)\b/i))) F(`ST-3 time word "${m[0]}": the note speaks of size, not time`);
+  }
   const m = tail.match(/^reading\.(year|month|day|hour)\.(lived|now|coming)$/);
   if (m) {
     if (!GATE_WORDS[m[1]].test(t)) F(`the ${m[1]} gate is not named in words (${GATE_WORDS[m[1]].source})`);
@@ -94,11 +121,12 @@ function starChecks({ key, kind, text: t }, F) {
   if (kind === 'star_reading' && !/^STAR [a-z]+ · reading\./.test(key)) F('star_reading kind on a non-reading key');
 }
 const GUEST_NAMES = ['Noble Helper', 'Bright Scholar', 'Heavenly Guardian', 'Moon Mender', 'Rice Planter', 'Golden Courtier', 'Banner Captain', 'Red Matchmaker', 'Joyful Herald', 'Temple Poet', 'Post Rider', 'Blossom Charmer', 'Ram Warrior', 'Swift Hunter', 'Masked Actor', 'Lone Watcher', 'Quiet Hermit', 'Thunder Champion'];
+const P2 = /\b(brings|reach(es)? you|finds? you|(decade|year) (is|was|has|carries|gives|puts|turns|makes|keeps|ties|warms|sharpens|softens|hardens|helps|sets|draws|quickens|takes|asks|lets|leaves|opens|holds|tests|teaches|shows|pulls|pushes|lifts|moves))\b/i;
 const GATE_WORDS = {
   year: /\b(first home|as a child|childhood|growing up|school|younger than|young|early years)\b/i,
-  month: /\b(teens|twenties|early thirties|working years|first jobs?|study|at work|colleagues)\b/i,
+  month: /\b(teens|twenties|early thirties|first jobs?|study|at work|colleagues)\b/i,
   day: /\b(mid-thirties|thirties|partner|home|household)\b/i,
-  hour: /\b(late forties|forties|fifties|later years|people after you|younger people)\b/i,
+  hour: /\b(late forties|forties|fifties|people after you|younger people)\b/i,
 };
 units.forEach(check);
 // R16 across every file given: no one closing opener (the last sentence's first four words) more than six times among the readings,
@@ -107,6 +135,32 @@ units.forEach(check);
   for (const u of units) { if (u.kind !== 'star_reading' && u.kind !== 'star_arriving') continue; const s = sents(u.text); const last = (s[s.length - 1] || '').toLowerCase(); const k = (last.match(/[a-z']+/g) || []).slice(0, 4).join(' '); (op[k] ||= []).push(u.key); if (/^you get the most from/.test(last)) most++; }
   for (const [k, v] of Object.entries(op)) if (v.length > 6) fails.push(`R16: ${v.length} closes open "${k}" (max 6): ${v.slice(0, 4).join(', ')}…`);
   if (most > 12) fails.push(`R16: "You get the most from" closes ${most} units (max 12)`); }
+// P-4 A (owner 2026-12-01), on the whole corpus (--all): per gate and tense, and among the year units, no opener leads more than a
+// third of the group; "You still" closes at most a third of a lived group; the year units have four openers or more. Not applied
+// to the decade units, which have one ruled opener (next decade) or two (this decade). An opener is the longest phrase of the bank
+// that leads the text (mirrored phrases count as one), else the text's first four words; the bank is batch_build.py's.
+const OPENER_BANK = ['as a child', 'growing up', 'in class and in your first home', 'in your first home', 'in your early years', 'in these early years', 'right now',
+  'at school and at home|at home and at school', 'at school',
+  'from your late teens into your early thirties', 'between your late teens and your early thirties', 'from your late teens', 'once you reach your late teens',
+  'when study and first jobs begin', 'as study and first jobs begin', 'in study and in your first jobs', 'through your twenties and early thirties',
+  'in your years of study and first jobs', 'as a student and in your first jobs', 'through study and your first jobs', 'in study and at work|at work and in study',
+  'in study, at work and among friends', 'in class or at work', 'where you study or work', 'with colleagues and friends', 'with classmates, colleagues and friends',
+  'these days at home', 'these days', 'from your mid-thirties into your forties', 'from your mid-thirties', 'in your late thirties and forties',
+  'once you reach your mid-thirties', 'in the home you build after your mid-thirties', 'since your mid-thirties', 'at home (in )?these years', 'under your own roof',
+  'across your mid-thirties and forties', 'through your mid-thirties and forties', 'at home in your late thirties and forties',
+  'from your late forties on', 'from your late forties', 'once you reach your late forties', 'in your late forties and after', 'when you come to your late forties',
+  'since your late forties', 'at this stage( of life)?', 'with the people after you', 'in the years after your late forties', 'once you were past your late forties',
+  'through your twenties', 'in a year it visits', 'in a year like this', 'over those months', 'during that time'];
+const opener = (t) => { let best = null;
+  for (const b of OPENER_BANK) { const m = t.match(new RegExp(`^(${b})\\b`, 'i')); if (m && (!best || m[1].length > best[1].length)) best = [b, m[1]]; }
+  return best ? best[0] : (t.toLowerCase().match(/[a-z']+/g) || []).slice(0, 4).join(' '); };
+if (ALL) { const groups = {};
+  for (const u of units) { const tl = (u.key.match(/^STAR [a-z]+ · (reading\.\w+\.\w+|arriving\.year)$/) || [])[1]; if (tl) (groups[tl] ||= []).push(u); }
+  for (const [tl, list] of Object.entries(groups)) { const lim = Math.floor(list.length / 3); const by = {};
+    for (const u of list) (by[opener(u.text)] ||= []).push(u.key);
+    for (const [o, v] of Object.entries(by)) if (v.length > lim) fails.push(`P-4 ${tl}: "${o}" opens ${v.length} of ${list.length} (max ${lim}): ${v.slice(0, 4).join(', ')}…`);
+    if (tl === 'arriving.year' && Object.keys(by).length < 4) fails.push(`P-4 arriving.year: ${Object.keys(by).length} openers among the year units (four or more)`);
+    if (/\.lived$/.test(tl)) { const ys = list.filter((u) => /^You still\b/.test(sents(u.text).pop() || '')); if (ys.length > lim) fails.push(`P-4 ${tl}: "You still" closes ${ys.length} of ${list.length} (max ${lim})`); } } }
 // no five-word run shared by two units of one page, or by a chapter unit and its seat's domain units
 const runs = (t) => { const ws = (t || '').toLowerCase().match(/[a-z']+/g) || []; const r = new Set(); for (let i = 0; i + 5 <= ws.length; i++) { const x = ws.slice(i, i + 5).join(' '); if (!/\b(teens|twenties|thirties|forties|fifties|sixteen)\b/.test(x)) r.add(x); } return r; };
 const byPage = {}; for (const u of units) (byPage[u.page] ||= []).push(u);
