@@ -1208,3 +1208,13 @@ Recorded as.
 **Where they live.** One sprite file a collection (ICR-2 A, put to the owner with the drawings).
 
 **What is shown before anything changes in the build.** Both collections at 48, 24 and 16, beside today's drawings, and in place on real screens of the dev build, with the new sprite swapped in for the capture only: a measures panel with its bars, the function page's title, a part-of-life row, a wheel node, the tab bar at rest and active.
+
+#### ICR-4, first drawings reviewed and sent back (the director's review, not shown to the owner)
+
+The first drawings of both collections did not meet the owner's bar ("high-fileity and more stylish").
+- Collection one is consistent but reads as a heavy marker, not a brush: the swell and taper hardly show, and closed outlines (briefcase, house, heart) look generic. Meaning failures: Social and Intimacy read as faces or a paw print, Stamina as a stick, Action as two blobs, Order as a bracket, Trust and Growth between two people as letters. The two that work, Mind as a moon and Growth as steps, both pair an ink stroke with a wash plane.
+- Collection two is today's icons again. The brief said "quieter" and the drawing read it as "unchanged". That was the brief's fault.
+
+The brief is amended.
+- **Collection one, the brush, made real.** The stroke presses in (a heavy entry, 顿笔), thins through its body, and leaves with a flick (出锋). Contrast from the press to the flick is about four to one. Long strokes leave a dry-brush split at the tail (飞白), two or three hair lines, visible at 32 px and above. Every enclosure is left open where the brush lifts, as the brush ring is open: no closed outline in the collection. Every icon has one wash plane that gives its volume, set a little down and right of the ink, as on the moon. These four, press, flick, the open form and the wash plane, are the signature.
+- **Collection two, the pen, from the typeface.** The frame takes the broad-nib pen that Cormorant Garamond is written with: a fixed nib angle of about 30 degrees gives thick and thin by direction, as the letters do. Clean ends, no grain, no wash at rest. Active: full ink and the wash filling the shape. Inactive: ink at about 55%. So the frame matches the words around it, and the readings match the marks inside them.
