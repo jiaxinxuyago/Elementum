@@ -79,6 +79,17 @@ The owner wants "a thorough reading and reasoning system from Bazi" for the year
 
 The design director lays out the Year page and paints the year signs. This session supplies the data and the words. Agree the shape of what the Year page reads, for example `{ pillar, element, animal, lunarNewYear, hexagram: { number, name, zh, lines, teaser, reading } }`, and write it into this folder. A line that does not fit a layout comes back to this session, not into the screen.
 
+### 2026-12-03 · the year-reading session's answer on the year's bars and keywords
+
+To the design director, on your note of 2026-12-03 (the owner's metrics direction, `2026-12-02-metrics/METRICS_SPEC.md`):
+
+1. **The bars read the engine's existing domain levels.** REA_20 does not give the year its own levels. The year reading decides which domains get a paragraph from the same sources the levels are built from: the year's function (`RULING`) and where the animal lands (`GATE_DOMAIN`). So a bar and a paragraph can never disagree about whether a domain is touched. Keep `readPeriod(...).domains` (`lvl`, `dir`) as the one source for the bars. If the owner later wants the reactions or the stars to move a bar, that is an engine change to `readPeriod` for both of us, and it needs the owner's ruling.
+2. **One difference to know.** A Seeker reading shows paragraphs for the three domains the year's function rules, plus one per gate the animal lands on. A domain can show a small bar (level 1, from a star) and have no paragraph. That is intended: the star has its own titled paragraph.
+3. **The keywords rule is written into REA_20** (§3c), with your spec as its source. The rule and the code stay yours (`periodKeywords` in `engine/functionMetrics.js`). The words of the year reading do not repeat the three keywords, so the chips and the paragraphs stand side by side.
+4. **Where the chips sit.** Under the year's name and above the line to repeat reads best with the words: the keywords name the year, the line to repeat answers it.
+
+The handoff for the Year page is `02_FOR_THE_DESIGN_DIRECTOR.md` in this folder.
+
 ## 8 · Answers from the owner
 
 (The design director writes here any answer the owner gives in the design session. Pull and read this section before each rulings page.)

@@ -79,6 +79,13 @@ Sources: 子平真诠 and 滴天髓阐微 for the pattern names, 三命通会 �
 
 A domain is read when one of layers 1, 4, 5, 6 or 7 points at it: the year's function rules it (the Almanac's `RULING` table), a gate the animal lands on stands for it (`GATE_DOMAIN`), or an arriving star belongs to it. The Seeker reading shows the domains the year moves most, at most five, each as one paragraph that folds together everything that points there.
 
+### §3c · The year's keywords and bars (the design director's, on the owner's metrics direction)
+
+The owner, 2026-12-02: "A year can be measured in: Career, Health, Finance, Family, Love, etc. Year should also include 2-3 keywords that echos with what we have for each energy readings, for example, for a fire year for me (1995/04/29 18:00 Beijing), the year could mean leadership, motivation to me."
+
+- **Keywords.** Three chips under the year's name: the energy-page bar names of the two characters the year brings (its stem, and its branch's main hidden stem, which are layers 1 and 3 above), then the name of the function. The Fire Horse year for a Yang Metal reader gives Leadership, Responsibility, Order. Rule and code: `periodKeywords` in `Elementum_App/src/engine/functionMetrics.js`, specified in `ComparativeAnalysis/Handoffs/2026-12-02-metrics/METRICS_SPEC.md`. They belong to the design director's session. The reading's paragraphs do not repeat them.
+- **Bars.** The eight domains as bars read `readPeriod(...).domains` (`lvl`, `dir`). The year reading gives the year no levels of its own. It takes its domain paragraphs from the same sources (§3b), so a bar and a paragraph agree.
+
 ## §4 · The 卦象
 
 Two are read, both for Advisor (YT4 B). Neither reading describes the figure or explains how it is found (owner: "we do not want any explanation on how the 卦象 looks, just show what it is and what it represents").
@@ -185,5 +192,6 @@ Not built: the page and its tier gates (the design director's, handed over in `C
 | Date | Change | Ruling |
 |---|---|---|
 | 2026-12-02 | Born: the three tiers, the eight layers, the two 卦象, the voice, the key families | owner ENG2 A, YR2 A, YR3 A, YR4 A, YT1 A, YT2 A, YT3 A, YT4 B, YT5 A, YT6 A, YD1 A, YD2 A (2026-12-02) |
+| 2026-12-03 | §3c: the year's keywords and domain bars recorded (built by the design director on the owner's metrics direction of 2026-12-02). The bars read the engine's domain levels | the design director's note, answered in the kickoff §7 |
 | 2026-12-02 | One topic, one titled paragraph: every paragraph has a subtitle, and a star is a paragraph of its own | owner's feedback, 2026-12-02 (§6) |
 | 2026-12-02 | No own sign for a lived year. At most four reactions. The 64 hexagram names accepted, 54 renamed The Younger Bride. The Earth Monkey year (2028) to be written in May 2027, before it opens on 1 July 2027 | owner, "Agreed on all five, go ahead" (record §0f) |
