@@ -962,3 +962,23 @@ What goes into the database: the line for each outcome of each measure (CBR-1), 
 ### FLOW1 pushed and confirmed, 2026-12-03
 
 Commit `969eca9`. Full gates in a clean checkout: eslint 0 errors, regression, build, check exit 0, journey sweep 17 of 17, route sweep clean. The dev site's stylesheet serves the fix. With the design switch off the build renders the older pages (tiles 0, the old run head 1, no new Almanac or year tiles), so elementum.life is unchanged in what it shows.
+
+### Owner instruction, 2026-12-03: the pending rulings, and a motion sweep (MO2)
+
+Owner, verbatim:
+"2 tasks:
+
+1. Show me all the pending rulings waiting for me
+2. Do a sweep pass on all the motion, transition, fades and animations of the app, make sure all the interactions and transitions are as smooth as possible from the web app, no glitches and blinks are allowed. Budget the token to make sure this can be completed
+
+Show me the app map once you are done"
+
+Read as.
+1. One list of every ruling that waits on the owner, by code, A first, nothing left out.
+2. MO2: every transition in the web app is measured, not judged by eye. A blink is a frame that shows blank or unlaid content between two laid frames. A glitch is a jump in position or size that no animation asked for. Each is found by a script, fixed at its cause, and measured again. Fixes stay behind the design switch.
+3. The token budget: the sweep runs as one builder with a fixed list of interactions, a detector written to disk first, a ledger kept as it goes, and fixes taken worst first, so it finishes inside one run.
+4. The App Map is shown when both are done.
+
+Task 1 delivered: `PENDING_RULINGS.md` beside this file holds all thirty-four, grouped, A first. New codes minted there so nothing is nameless: IC4 (the day icons take the same simpler pass), LCV3 (arrows and beads as built, or a ring for weight), CC1 (the card counter, was "Card counters"). MET6 is carried as MMR-2 and MET2 as MMR-3. UX5 is closed by LS3. GD11 is closed by GD15.
+
+Task 2 started: MO2 runs as one builder with a detector on disk, a ledger at the scratch path `mo2/MOTION_SWEEP.md`, a fixed list of interactions, and a cap of fourteen fixes taken worst first.
