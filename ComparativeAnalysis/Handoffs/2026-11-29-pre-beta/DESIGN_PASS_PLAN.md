@@ -1267,3 +1267,12 @@ Recorded as.
 Owner, verbatim: "show the app map journey again once you are done, I need the most up-to-date version"
 
 Plan: when the icon sweep is gated and pushed, every journey of the App Map is captured again from that build (the new icons reach almost every screen), the map is rebuilt and published at its same link, and its top block says what changed since version 4.
+
+### ICR sweep built, gated and pushed, 2026-12-03, dev only
+
+The 38 reading icons, variation B, are in the app everywhere behind the design switch, from one home.
+- One home: `Elementum_App/src/icons/readingIcons.js` (52.8 KB). Every copy of these icons (the journey sprite, the reading sprite, the day measures, the compatibility measures, the Almanac's sign table) takes its drawing from it when the switch is on. Who gives takes A's arrow head. Grow and Release are the lift arrows' own drawing.
+- The previous designs: in code, `Elementum_App/src/icons/obsolete/readingIconsV1.js` and `.jsx`, read only when the switch is off, deleted on release. In design, `Design/Library/obsolete-icons/` holds the 38 old drawings as SVG files with a README. `Design/Source/icons.svg` and the library page show the new drawings. `public/icons.svg`, which the live site downloads, is untouched.
+- The frame icons are kept. The one drift is fixed under the switch: all three copies of the lock draw the journey's lock.
+- Proof. Switch off: byte-identical icons on all five snapshot screens, 0 symbols changed. Switch on: only the reading icons, the lock and the compatibility icons changed. Census of the running build over 5 runs (three tiers, three charts, eight Almanac dates): 509 sightings of a reading icon, all the new drawing, 0 old drawings still rendering, all 38 seen, 0 page errors.
+- Gates on the whole tree, run by the director after the builder: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean, the switch-off view shows the older pages, the tap-out still closes.
