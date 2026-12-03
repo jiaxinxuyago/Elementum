@@ -10,8 +10,10 @@
 //   Drive      a boat with wind in its sail: how much push the day gives
 //   Mood       the sun behind a cloud: the weather inside
 //   Stamina    a candle: how much there is left to burn
-//   Closeness  two heads over one pair of shoulders
-//   Instinct or Intellect   a signpost with two arms: one way or the other
+//   Intimacy   two heads over one pair of shoulders
+//   Instinct vs Intellect   a signpost with two arms: one way or the other
+// (AD4, owner ruling 2026-12-03: a day is measured by "Drive Mood Stamina Intimacy Instinct vs Intellect". The
+// names are printed from the engine's labels. The keys and the icon ids stay `closeness` and `mind`.)
 //
 // The Almanac draws its icons from the journey sprite (ids prefixed jny-),
 // so the five are defined here under that prefix and mounted by the day

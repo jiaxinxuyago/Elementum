@@ -40,3 +40,8 @@
   .al.amb .amb-tile-lands .adb-thead.sm{ display:none; }
   .al.amb .paper > .amb-art{ height:140px; }
 }
+
+/* LS1 (owner 2026-12-03): the month's readings page by page. The pieces now sit in sections, not straight on the paper */
+.al.amb .alp-sec > .amb-art{ height:178px; object-position:50% 46%; margin-bottom:-8px; }
+.al.amb .alp-sec > .amb-part{ padding:0; border:0; }
+@media (max-height:700px){ .al.amb .alp-sec > .amb-art{ height:120px; } }

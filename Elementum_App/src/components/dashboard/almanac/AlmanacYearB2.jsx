@@ -36,7 +36,7 @@ import { STEM_ELEM } from '../../../engine/index.js';
 import { yearPlan, resolveYear } from './yearResolve.js';
 import { SectionArt, sectionArt, stripArt, useArtSrc } from '../../journey/inkArt.jsx';
 import { BrushLevel, BeadCount } from '../../shared/InkMarks.jsx';
-import { LeafReader } from '../../journey/V5Reader.jsx';
+import { PagedReading } from './AlmanacDayB1.jsx';
 import '../../shared/paperPage.css';
 import './almanacYearB2.css';
 
@@ -54,18 +54,23 @@ function PartBar({ r, kit }) {
     </span>
   );
 }
-// six strokes in one panel: the parts the year touches in ink at their weight, the quiet ones as the pale wash
-function SixBars({ rows, kit, lived }) {
+// six strokes in one panel: the parts the year touches in ink at their weight, the quiet ones as the pale wash.
+// LS3: with `onPick` the panel is the contents of the measures. A part that has its own page is a row to tap.
+function SixBars({ rows, kit, lived, onPick = null, has = null }) {
   const { Use, DOMI, CUE } = kit;
   return (
-    <div className="yc-bars" role="list" aria-label={lived ? 'Six parts of your life that year' : 'Six parts of your life this year'}>
-      {rows.map((r) => (
-        <div key={r.domain} className={`yc-bar d-${lit(r) ? r.dir : 'quiet'}`} role="listitem" aria-label={`${r.domain}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : 'Quiet'}`}>
-          <span className="yc-barlab"><Use id={DOMI[r.domain]} />{r.domain}</span>
-          <BrushLevel level={lit(r) ? r.lvl : 0} max={3} tone={lit(r) ? r.dir : 'ink'} ticks={false} />
-          <em>{lit(r) ? CUE[r.dir] : 'Quiet'}</em>
-        </div>
-      ))}
+    <div className={`yc-bars${onPick ? ' pick' : ''}`} role="list" aria-label={lived ? 'Six parts of your life that year' : 'Six parts of your life this year'}>
+      {rows.map((r) => {
+        const go = !!onPick && !!has && has.has(r.domain); const Row = go ? 'button' : 'div';
+        return (
+          <Row key={r.domain} {...(go ? { type: 'button', onClick: (e) => onPick(r.domain, e.currentTarget) } : {})} className={`yc-bar d-${lit(r) ? r.dir : 'quiet'}${go ? ' go' : ''}`} role="listitem" aria-label={`${r.domain}: ${lit(r) ? `${CUE[r.dir]}, weight ${r.lvl} of 3` : 'Quiet'}${go ? '. Read it' : ''}`}>
+            <span className="yc-barlab"><Use id={DOMI[r.domain]} />{r.domain}</span>
+            <BrushLevel level={lit(r) ? r.lvl : 0} max={3} tone={lit(r) ? r.dir : 'ink'} ticks={false} />
+            <em>{lit(r) ? CUE[r.dir] : 'Quiet'}</em>
+            {onPick ? <span className="yc-bargo" aria-hidden="true">{go ? <Use id="ico-chev-r" /> : null}</span> : null}
+          </Row>
+        );
+      })}
     </div>
   );
 }
@@ -120,13 +125,8 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
       <p className="paper-p">{x.text}</p>
     </>
   );
-  // each unit of the reader is a paper page. A hair of ink parts two of them when the page is read whole. `tail` closes the last one.
-  const leaves = (list, tail = null) => list.filter(Boolean).map((c, i, all) => (
-    <React.Fragment key={i}>
-      {i ? <hr className="paper-rule" /> : null}
-      <section className="paper yc-leaf">{c}{i === all.length - 1 ? tail : null}</section>
-    </React.Fragment>
-  ));
+  // LS1 (owner 2026-12-03): each reading is a list of sections laid on pages (PagedReading). A section is never cut by a page.
+  const sec = (key, node, more = {}) => (node ? { key, node, ...more } : null);
   // a lock is a line and one button, never a box
   const lockLine = (to, text, title = null) => (
     <div className="yc-lock">
@@ -146,8 +146,11 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
       <Use id="ico-arrow-r" />
     </button>
   ) : null;
-  const reader = (name, title, next, children) => (
-    <LeafReader id={`almanac-year-${item.which}-${name}`} title={title} track={false} units=".yc-leaf" minChars={200} Use={Use} next={next}>{children}</LeafReader>
+  // LS3 (owner 2026-12-03): "Pay attention to the Year Almanac long scroll reading content, apply new design to them
+  // with sections or reading guidance mechanisms". Each of the three readings opens on a contents page, is grouped
+  // into named parts, gives every section its own page, and says on every page where the reader is.
+  const reader = (name, title, next, sections) => (
+    <PagedReading id={`almanac-year-${item.which}-${name}`} title={title} sections={sections} next={next} Use={Use} packKey={`${item.which}|${depth}|${tier}`} solo guide />
   );
   const go = (p) => () => setPage(p);
   const goMark = <span className="yc-go" aria-hidden="true"><Use id="ico-arrow-r" /></span>;
@@ -187,92 +190,135 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
   // ── the three reading pages: paper, no boxes ──────────────────────
   const back = <Back label={`${short} · ${page === 'energy' ? 'The energy' : page === 'zodiac' ? 'The zodiac' : 'The measures'}`} onBack={() => setPage(null)} />;
   if (page === 'energy') {
-    const reading = [
-      <>
-        {y.mantra ? <div className="yc-mantra"><span className="paper-ey">{y.mantraTitle || (lived ? 'The line of that year' : 'A line to keep this year')}</span><p className="paper-lead">{y.mantra}</p></div> : null}
-        <Meter lift={m.lift} />
-        {free.feel ? <div className="yc-flow">{strip ? <img className="paper-strip" src={strip} alt="" /> : null}<h2 className="paper-h2 yc-h2">{free.feel.title}</h2><p className="paper-p">{free.feel.text}</p><span className="paper-clear" /></div> : null}
-      </>,
-      free.makeup ? topic(free.makeup) : null,
-      ...freeRest.map((x) => topic(x)),
-      ...(full ? [...reacts, ...other].map((x) => topic(x)) : []),
-    ].filter(Boolean);
-    // the closing line ends the last page of the reading itself
-    if (y.closing) reading[reading.length - 1] = <>{reading[reading.length - 1]}<hr className="paper-rule" /><p className="paper-lead yc-close">{y.closing}</p></>;
     const ownFig = y.own && !y.own.none ? signBox(y.own.lines, y.own.line, y.own.title, y.own.name, y.own.zh) : null;
-    const ends = [];
+    const P1 = 'The portrait'; const P2 = 'The reactions'; const P3 = 'The close'; const P4 = lived ? 'The sign of that year' : 'The two signs';
+    const mantraTitle = y.mantraTitle || (lived ? 'The line of that year' : 'A line to keep this year');
+    const signs = [];
     if (adv) {
-      if (y.world) { ends.push(<>{signBox(y.world.lines || HEX_LINES[y.world.number], null, y.world.parts[0]?.title || 'The world’s sign', y.world.name, y.world.zh)}{y.world.parts[0] ? <p className="paper-p">{y.world.parts[0].text}</p> : null}</>); y.world.parts.slice(1).forEach((x) => ends.push(topic(x))); }
-      if (ownFig) ends.push(<>{ownFig}<p className="paper-p">{y.own.text}</p><h2 className="paper-h2 yc-h2">{y.own.lineTitle}</h2><p className="paper-p">{y.own.lineText}</p></>);
-      if (y.own?.none) ends.push(topic(y.own));
+      if (y.world) { signs.push(sec('world', <>{signBox(y.world.lines || HEX_LINES[y.world.number], null, y.world.parts[0]?.title || 'The world’s sign', y.world.name, y.world.zh)}{y.world.parts[0] ? <p className="paper-p">{y.world.parts[0].text}</p> : null}</>, { part: P4, label: y.world.name })); y.world.parts.slice(1).forEach((x) => signs.push(sec(x.id || x.title, topic(x), { part: P4, share: 'world' }))); }
+      if (ownFig) { signs.push(sec('own', <>{ownFig}<p className="paper-p">{y.own.text}</p></>, { part: P4, label: y.own.name })); signs.push(sec('own-line', <><h2 className="paper-h2 yc-h2">{y.own.lineTitle}</h2><p className="paper-p">{y.own.lineText}</p></>, { part: P4 })); }
+      if (y.own?.none) signs.push(sec('own-none', topic(y.own), { part: P4, label: y.own.title }));
     } else if (full) {
       // Seeker: one line for the year's two signs, the reader's own figure and name, one button
-      if (y.teaseAdvisor || ownFig) ends.push(<>{y.teaseAdvisor ? <><h2 className="paper-h2">The year’s two signs</h2><p className="paper-p">{y.teaseAdvisor}</p></> : null}{ownFig}<button type="button" className="yc-lockbtn" onClick={() => openUpgrade?.('Advisor')}><Use id="ico-lock" />Open with Advisor</button></>);
-    } else {
-      ends.push(<>{tier === 'free' ? lockLine('Seeker', 'What this year sets off in you opens with Seeker.') : tease}{ownFig}{ownFig ? <button type="button" className="yc-lockbtn line" onClick={() => openUpgrade?.('Advisor')}><Use id="ico-lock" />Read your sign with Advisor</button> : null}</>);
+      if (y.teaseAdvisor || ownFig) signs.push(sec('two-signs', <>{y.teaseAdvisor ? <><h2 className="paper-h2 yc-h2">The year’s two signs</h2><p className="paper-p">{y.teaseAdvisor}</p></> : null}{ownFig}<button type="button" className="yc-lockbtn" onClick={() => openUpgrade?.('Advisor')}><Use id="ico-lock" />Open with Advisor</button></>, { part: P4, locked: true, label: y.own && !y.own.none ? y.own.name : null }));
+    } else if (ownFig) {
+      signs.push(sec('own-locked', <>{ownFig}<button type="button" className="yc-lockbtn line" onClick={() => openUpgrade?.('Advisor')}><Use id="ico-lock" />Read your sign with Advisor</button></>, { part: P4, locked: true, label: y.own.name }));
     }
-    return (
-      <main className="al yc" ref={top}><Sprite />
-        {back}
-        <header className="paper yc-phead">
+    const sections = [
+      // the contents: the year, what its energy is to the reader, and the parts of this reading
+      sec('open', ({ toc }) => <>
+        <div className="yc-openrow">
+          {strip ? <img className="paper-strip" src={strip} alt="" /> : null}
           <span className="paper-ey">{span}</span>
           <h1 className="paper-h">{y.name}</h1>
           <span className="yc-pfn"><Dot el={S.element} size={30} />{e.el} is your {e.fn}</span>
           <Words m={m} />
-        </header>
-        {reader('energy', y.name, { label: 'The zodiac', title: free.animal?.title || `The ${S.animal}`, onGo: () => setPage('zodiac') }, leaves([...reading, ...ends], codex))}
+          <span className="paper-clear" />
+        </div>
+        {toc}
+      </>),
+      y.mantra ? sec('mantra', <>
+        <h2 className="paper-h2 yc-h2">{mantraTitle}</h2>
+        <div className="yc-mantra"><p className="paper-lead">{y.mantra}</p></div>
+        <Meter lift={m.lift} />
+      </>, { part: P1, label: mantraTitle }) : null,
+      free.feel ? sec('feel', topic(free.feel), { part: P1, label: free.feel.title }) : null,
+      free.makeup ? sec('makeup', topic(free.makeup), { part: P1, label: free.makeup.title }) : null,
+      ...freeRest.map((x) => sec(x.id, topic(x), { part: P1, label: x.title })),
+      ...(full ? [...reacts, ...other].map((x) => sec(x.id, topic(x), { part: P2, label: x.title })) : []),
+      !full ? sec('lock-reactions', tier === 'free' ? lockLine('Seeker', 'What this year sets off in you opens with Seeker.', 'The reactions') : tease, { part: P2, locked: true }) : null,
+      y.closing || codex ? sec('closing', <>{y.closing ? <p className="paper-lead yc-close">{y.closing}</p> : null}{codex}</>, { part: P3 }) : null,
+      ...signs,
+    ];
+    return (
+      <main className="al yc" ref={top}><Sprite />
+        {back}
+        {reader('energy', y.name, { label: 'The zodiac', title: free.animal?.title || `The ${S.animal}`, onGo: () => setPage('zodiac') }, sections)}
       </main>
     );
   }
   if (page === 'zodiac') {
-    const list = [free.animal ? topic(free.animal) : null, free.seasons ? topic(free.seasons) : null, ...(full ? [...stars, ...meets].map((x) => topic(x)) : [])];
-    if (full && y.turns?.items?.length) list.push(<>
-      <h2 className="paper-h2 yc-h2">{y.turns.title}</h2>
-      <div className="yr-turns">{y.turns.items.map((t) => <div key={t.start} className="yr-turn"><span className="d">{fmt(t.start)}<i>to {fmt(t.end)}</i></span><p className="paper-p">{t.text}</p></div>)}</div>
-    </>);
-    if (adv && item.which === 'now') list.push(<>
-      <span className="paper-ey">The year, month by month</span>
-      <div className="paper-data"><Ribbon items={m.months} note="Bars: lift or weight. Signs: each month's lead." /></div>
-      {m.decade ? <><span className="paper-ey">Your decade · year {m.decade.yearOf} of 10</span>
+    const Z1 = 'The animal and the seasons'; const Z2 = 'The stars'; const Z3 = 'The meetings'; const Z4 = 'The turning points'; const Z5 = 'Month by month';
+    const sections = [
+      // the contents: the year's painting, its name, and the parts of this reading
+      sec('open', ({ toc }) => <>
+        {art.src ? <img className="paper-art yc-art" src={art.src} alt="" /> : null}
+        <span className="paper-ey">{span}</span>
+        <h1 className="paper-h">{y.name}</h1>
+        <p className="paper-p yc-lunar">{y.lunar}</p>
+        {toc}
+      </>),
+      free.animal ? sec('animal', topic(free.animal), { part: Z1, label: free.animal.title }) : null,
+      free.seasons ? sec('seasons', topic(free.seasons), { part: Z1, label: free.seasons.title }) : null,
+      ...(full ? stars.map((x) => sec(x.id, topic(x), { part: Z2, label: x.title, share: 'star' })) : []),
+      ...(full ? meets.map((x) => sec(x.id, topic(x), { part: Z3, label: x.title, share: 'meet' })) : []),
+      full && y.turns?.items?.length ? sec('turns', <>
+        <h2 className="paper-h2 yc-h2">{y.turns.title}</h2>
+        <div className="yr-turns">{y.turns.items.map((t) => <div key={t.start} className="yr-turn"><span className="d">{fmt(t.start)}<i>to {fmt(t.end)}</i></span><p className="paper-p">{t.text}</p></div>)}</div>
+      </>, { part: Z4 }) : null,
+      adv && item.which === 'now' ? sec('months', <>
+        <h2 className="paper-h2 yc-h2">The year, month by month</h2>
+        <div className="paper-data"><Ribbon items={m.months} note="Bars: lift or weight. Signs: each month's lead." /></div>
+      </>, { part: Z5, label: 'The year, month by month' }) : null,
+      adv && item.which === 'now' && m.decade ? sec('decade', <>
+        <h2 className="paper-h2 yc-h2">Your decade, year {m.decade.yearOf} of 10</h2>
         <div className="paper-data yc-decade"><BeadCount k={m.decade.yearOf} n={10} />
-          <div className="al-list">{m.ahead.map((a) => <div key={a.when} className="al-li"><span className="d">{a.when.length > 4 ? fmt(a.when) : a.when}</span>{a.el ? <Dot el={a.el} size={22} /> : <Use id="dom-love" />}<span>{a.text}</span></div>)}</div></div></> : null}
-    </>);
-    const tail = !full ? <><hr className="paper-rule" />{tier === 'free' ? lockLine('Seeker', lived ? 'The stars of that year and its turning points open with Seeker.' : 'The stars this year sends you and its turning points, with their dates, open with Seeker.') : tease}</> : null;
+          <div className="al-list">{m.ahead.map((a) => <div key={a.when} className="al-li"><span className="d">{a.when.length > 4 ? fmt(a.when) : a.when}</span>{a.el ? <Dot el={a.el} size={22} /> : <Use id="dom-love" />}<span>{a.text}</span></div>)}</div></div>
+      </>, { part: Z5, label: 'Your decade' }) : null,
+      !full ? sec('lock', tier === 'free' ? lockLine('Seeker', lived ? 'The stars of that year and its turning points open with Seeker.' : 'The stars this year sends you and its turning points, with their dates, open with Seeker.', 'The stars and the turning points') : tease, { part: 'The stars and the turning points', locked: true }) : null,
+    ];
     return (
       <main className="al yc" ref={top}><Sprite />
         {back}
-        <header className="paper yc-phead">
-          {art.src ? <img className="paper-art" src={art.src} alt="" /> : null}
-          <span className="paper-ey">{span}</span>
-          <h1 className="paper-h">{y.name}</h1>
-          <p className="paper-p yc-lunar">{y.lunar}</p>
-        </header>
-        {reader('zodiac', y.name, { label: 'The measures', title: landTitle, onGo: () => setPage('measures') }, leaves(list, tail))}
+        {reader('zodiac', y.name, { label: 'The measures', title: landTitle, onGo: () => setPage('measures') }, sections)}
       </main>
     );
   }
-  const rest = full && (also.length || quiet.length) ? <><hr className="paper-rule" /><p className="paper-p yc-rest">{also.length ? `Also touched: ${also.join(', ')}. ` : ''}{quiet.length ? `Quiet: ${quiet.join(', ')}.` : ''}</p></> : null;
-  // the six strokes open the page, with the part that carries the most weight read under them
-  const blocks = full ? [...parts.map((x) => topic(x, x.r ? <PartBar r={x.r} kit={kit} /> : null)), ...lands.map((x) => <>{x.domain ? <span className="paper-ey">{x.domain}</span> : null}{topic(x)}</>)] : [];
-  const mList = [
-    <>
+  // the six strokes are the contents. Each part the year touches and has words for is a row that opens its own
+  // page: its stroke large, its reading, then its landing where the year gives one. The quiet parts close in one line.
+  const landOf = (d) => lands.filter((x) => String(x.domain || '').toLowerCase() === String(d).toLowerCase());
+  const partDoms = new Set(parts.map((x) => x.id.slice(7).toLowerCase()));
+  const strayLands = lands.filter((x) => !partDoms.has(String(x.domain || '').toLowerCase()));
+  const nameOf = (d) => { const t = String(d || ''); return t ? t.charAt(0).toUpperCase() + t.slice(1).toLowerCase() : 'A landing'; };
+  const pageKey = (d) => `part-${String(d).toLowerCase()}`;
+  const extra = full ? [...parts.filter((x) => !SIX.includes(x.id.slice(7))).map((x) => x.id.slice(7)), ...strayLands.map((x) => nameOf(x.domain)).filter((d, i, all) => all.indexOf(d) === i && !SIX.some((q) => q.toLowerCase() === d.toLowerCase()))] : [];
+  const hasPage = new Set(full ? [...parts.map((x) => x.id.slice(7)), ...strayLands.map((x) => nameOf(x.domain))] : []);
+  const alsoLeft = also.filter((d) => !hasPage.has(d));   // touched, with no words of its own this year
+  // the pages run in the order the contents lists them: the six strokes from the heaviest down, then the parts beside them
+  const order = [...six.map((r) => r.domain), ...extra].map((d) => d.toLowerCase());
+  const rank = (x) => { const i = order.indexOf(String(x.part || '').toLowerCase()); return i < 0 ? order.length : i; };
+  const partPages = (full ? [
+    ...parts.flatMap((x) => { const d = x.id.slice(7); return [
+      sec(pageKey(d), <>
+        {x.r ? <PartBar r={x.r} kit={kit} /> : null}
+        <h2 className="paper-h2 yc-h2">{x.title}{x.mark ? <span className="yc-mark">{x.mark}</span> : null}</h2>
+        <p className="paper-p">{x.text}</p>
+      </>, { part: d, label: x.title }),
+      ...landOf(d).map((l) => sec(l.id, topic(l), { part: d, label: l.title })),
+    ]; }),
+    // a landing whose part has no reading of its own this year still opens under that part's stroke
+    ...strayLands.map((l, i, all) => { const d = nameOf(l.domain); const head = all.findIndex((q) => nameOf(q.domain) === d) === i; return sec(head ? pageKey(d) : l.id, <>{head && row[d] ? <PartBar r={row[d]} kit={kit} /> : null}{topic(l)}</>, { part: d, label: l.title }); }),
+  ] : []).filter(Boolean).sort((a, b) => rank(a) - rank(b));
+  const mSections = [
+    sec('open', ({ jump }) => <>
+      <span className="paper-ey">{span}</span>
+      <h1 className="paper-h">{landTitle}</h1>
       <div className="paper-data yc-sixbox">
-        <div className="al-l"><span>Six parts of your life</span></div>
-        <SixBars rows={six} kit={kit} lived={lived} />
+        <div className="al-l"><span>Six parts of your life{full ? ' · tap to read' : ''}</span></div>
+        <SixBars rows={six} kit={kit} lived={lived} onPick={full ? (d, el) => jump(pageKey(d), el) : null} has={hasPage} />
       </div>
+      {extra.length ? <ol className="alp-toc yc-extra">{extra.map((d) => (
+        <li key={d}><button type="button" className="alp-tocrow" onClick={(ev) => jump(pageKey(d), ev.currentTarget)}><span className="n" aria-hidden="true"><Use id={kit.DOMI[d] || 'dom-growth'} /></span><span className="t"><b>{d}</b></span><Use id="ico-chev-r" /></button></li>
+      ))}</ol> : null}
+      {full && (quiet.length || alsoLeft.length) ? <p className="paper-p yc-rest">{quiet.length ? `Quiet: ${quiet.join(', ')}.` : ''}{alsoLeft.length ? ` Also touched: ${alsoLeft.join(', ')}.` : ''}</p> : null}
       {tease}
-      {blocks.length ? <><hr className="paper-rule" />{blocks[0]}</> : null}
-    </>,
-    ...blocks.slice(1),
+    </>),
+    ...partPages,
   ];
   return (
     <main className="al yc" ref={top}><Sprite />
       {back}
-      <header className="paper yc-phead">
-        <span className="paper-ey">{span}</span>
-        <h1 className="paper-h">{landTitle}</h1>
-      </header>
-      {reader('measures', landTitle, null, leaves(mList, rest))}
+      {reader('measures', landTitle, null, mSections)}
     </main>
   );
 }

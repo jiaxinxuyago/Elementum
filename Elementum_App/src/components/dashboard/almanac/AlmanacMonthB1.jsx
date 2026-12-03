@@ -29,6 +29,7 @@ import { useChart } from '../../../store/chartContext.jsx';
 import { isoDay } from '../../../engine/almanac/index.js';
 import { BrushLevel, ThreadEnds } from '../../shared/InkMarks.jsx';
 import { periodArt } from './periodArt.js';
+import { PagedReading } from './AlmanacDayB1.jsx';
 import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 import './almanacMonthB1.css';
@@ -84,60 +85,64 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
   const landHead = lead.length ? `${listJoin(lead)} ${lead.length > 1 ? 'carry' : 'carries'} the most weight` : 'A quiet month in every part';
   const art = periodArt('month', m.energy.el);
 
-  // ── reading page 1: how the month sits with you ──
+  // ── reading 1: how the month sits with you, page by page (LS1) ──
+  // the reading and its advice · the days to plan around · behind the reading
   if (view === 'sits') {
     const sents = String(L.body?.text || '').match(/[^.!?]+[.!?]+/g) || []; const tag = L.body?.draft ? <span className="al-draft">draft</span> : null;
     const ahead = (m.marked || []).filter((a) => a.date >= today).slice(0, 5);
+    const sections = [
+      { key: 'read', node: <>
+        <img className="paper-art amb-art" src={art} alt="" />
+        <span className="paper-ey">{eyebrow}</span>
+        <h1 className="paper-h">How this month sits with you</h1>
+        <Meter lift={m.lift} />
+        {seeker ? <>
+          {sents.length ? <p className="paper-lead">{sents[0].trim()}{sents.length === 1 ? tag : null}</p> : null}
+          {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}{tag}</p> : null}
+          {L.echo?.text ? <p className="paper-p">{L.echo.text}{L.echo.draft ? <span className="al-draft">draft</span> : null}</p> : null}
+        </> : null}
+      </> },
+      m.rule?.text ? { key: 'advice', glue: true, node: <Advice m={m} /> } : null,
+      seeker ? null : { key: 'lock-seeker', node: <Lock tier="Seeker" what="What this month brings you, and the parts of your life it touches most, open with Seeker." /> },
+      seeker && ahead.length ? { key: 'ahead', start: true, node: <>
+        <span className="paper-ey">{eyebrow}</span>
+        <h2 className="paper-h alp-h">Days to plan around this month</h2>
+        <div className="al-list">{ahead.map((a) => <div key={a.date} className="al-li"><span className="d">{fmt(a.date)}</span><Dot el={a.el} size={22} /><span>{a.head.text}</span></div>)}</div>
+      </> } : null,
+      { key: 'behind', node: <Behind hor="month" tier={tier} open={work} onToggle={() => setWork((v) => !v)} onOpenCodex={onOpenCodex} codexKey={m.bonds.length ? 'clashescombos' : 'fiveelements'} /> },
+      // the Advisor's workings open as pages of their own, one box a page (the birth season's line closes the last), and the reader turns to the first
+      ...(adv && work ? [1, 2, 3].map((n) => ({ key: `work-${n}`, start: true, node: <div className={`alp-work w${n}`}><span className="paper-ey">Behind this reading</span><Workings m={m} who="the month" what="this month" season /></div> })) : []),
+    ];
     return (
       <main className="al adb amb adb-page" ref={ref}><Sprite />
         <Back label="Month · How it sits with you" onBack={() => open('cat')} />
-        <div className="paper">
-          <img className="paper-art amb-art" src={art} alt="" />
-          <span className="paper-ey">{eyebrow}</span>
-          <h1 className="paper-h">How this month sits with you</h1>
-          <Meter lift={m.lift} />
-          {seeker ? <>
-            {sents.length ? <p className="paper-lead">{sents[0].trim()}{sents.length === 1 ? tag : null}</p> : null}
-            {sents.length > 1 ? <p className="paper-p">{sents.slice(1).join(' ').trim()}{tag}</p> : null}
-            {L.echo?.text ? <p className="paper-p">{L.echo.text}{L.echo.draft ? <span className="al-draft">draft</span> : null}</p> : null}
-          </> : null}
-          <Advice m={m} />
-          {seeker ? null : <><hr className="paper-rule" /><Lock tier="Seeker" what="What this month brings you, and the parts of your life it touches most, open with Seeker." /></>}
-          {seeker && ahead.length ? <>
-            <hr className="paper-rule" />
-            <span className="paper-ey">Days to plan around this month</span>
-            <div className="al-list">{ahead.map((a) => <div key={a.date} className="al-li"><span className="d">{fmt(a.date)}</span><Dot el={a.el} size={22} /><span>{a.head.text}</span></div>)}</div>
-          </> : null}
-          <hr className="paper-rule" />
-          <Behind hor="month" tier={tier} open={work} onToggle={() => setWork((v) => !v)} onOpenCodex={onOpenCodex} codexKey={m.bonds.length ? 'clashescombos' : 'fiveelements'} />
-          {adv && work ? <Workings m={m} who="the month" what="this month" season /> : null}
-        </div>
+        <PagedReading id={`almanac-month-sits-${p.start}`} title="How this month sits with you" sections={sections} Use={Use} packKey={`${p.start}|${tier}`} goKey={adv && work ? 'work-1' : ''} />
       </main>
     );
   }
 
-  // ── reading page 2: where the month lands ──
+  // ── reading 2: where the month lands, page by page (LS1): the six strokes together, then each part it touches ──
   if (view === 'lands') {
+    const sections = [
+      { key: 'panel', node: <>
+        <span className="paper-ey">{eyebrow}</span>
+        <h1 className="paper-h">Where this month lands in your life</h1>
+        <p className="paper-lead">{landHead}</p>
+        <div className="paper-data"><SixBars rows={six} Use={Use} DOMI={DOMI} CUE={CUE} /></div>
+      </> },
+      ...(seeker ? parts.map((r, i) => ({ key: `part-${r.domain}`, start: i === 0, node: (
+        <div className={`amb-part d-${r.dir}`} role="group" aria-label={`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
+          <div className="amb-parthead"><h2 className="paper-h2"><Use id={DOMI[r.domain]} />{r.domain}</h2><small>{CUE[r.dir]}</small></div>
+          <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
+          {r.line?.text ? <T u={r.line} className="paper-p" /> : <p className="paper-p amb-pair"><b>{r.fav.lean}</b> over {r.fav.over}</p>}
+        </div>
+      ) })) : [{ key: 'lock-seeker', node: <Lock tier="Seeker" what="What the month asks of each part it touches opens with Seeker." /> }]),
+      seeker && (also.length || quiet.length) ? { key: 'rest', glue: true, node: <p className="paper-p amb-rest">{also.length ? `Also touched: ${also.join(', ')}. ` : ''}{quiet.length ? `Quiet: ${quiet.join(', ')}.` : ''}</p> } : null,
+    ];
     return (
       <main className="al adb amb adb-page" ref={ref}><Sprite />
         <Back label="Month · Where it lands" onBack={() => open('cat')} />
-        <div className="paper">
-          <span className="paper-ey">{eyebrow}</span>
-          <h1 className="paper-h">Where this month lands in your life</h1>
-          <div className="paper-data"><SixBars rows={six} Use={Use} DOMI={DOMI} CUE={CUE} /></div>
-          {seeker ? <>
-            <div className="amb-parts">
-              {parts.map((r) => (
-                <div key={r.domain} className={`amb-part d-${r.dir}`} role="group" aria-label={`${r.domain}: ${CUE[r.dir]}, weight ${r.lvl} of 3`}>
-                  <div className="amb-parthead"><h2 className="paper-h2"><Use id={DOMI[r.domain]} />{r.domain}</h2><small>{CUE[r.dir]}</small></div>
-                  <BrushLevel level={r.lvl} max={3} tone={r.dir} ticks={false} />
-                  {r.line?.text ? <T u={r.line} className="paper-p" /> : <p className="paper-p amb-pair"><b>{r.fav.lean}</b> over {r.fav.over}</p>}
-                </div>
-              ))}
-            </div>
-            {also.length || quiet.length ? <><hr className="paper-rule" /><p className="paper-p amb-rest">{also.length ? `Also touched: ${also.join(', ')}. ` : ''}{quiet.length ? `Quiet: ${quiet.join(', ')}.` : ''}</p></> : null}
-          </> : <><hr className="paper-rule" /><Lock tier="Seeker" what="What the month asks of each part it touches opens with Seeker." /></>}
-        </div>
+        <PagedReading id={`almanac-month-lands-${p.start}`} title="Where this month lands in your life" sections={sections} Use={Use} packKey={`${p.start}|${tier}`} />
       </main>
     );
   }

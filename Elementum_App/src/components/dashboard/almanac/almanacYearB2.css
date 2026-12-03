@@ -85,3 +85,35 @@
   .al.yc .yc-thumb{ width:84px; min-height:76px; }
   .al .yc-bars{ gap:7px; padding:10px 11px; } .al .yc-barlab{ font-size:16px; }
 }
+
+/* LS1 (owner 2026-12-03): the year's three readings page by page (PagedReading). The title is part of the first
+   page, so nothing but the back row is held above the reader, and no page carries a height it did not write. */
+.al.yc .alp-sec{ gap:10px; }
+.al.yc .alp-sec > .yc-art{ height:190px; margin-bottom:-6px; }
+.al.yc .alp-sec > .paper-rule{ margin:2px 0 4px; }
+.al.yc .alp-sec.glue > .yc-codex{ margin-top:0; }
+@media (max-height:700px){ .al.yc .alp-sec > .yc-art{ height:130px; } }
+
+/* LS3 (owner 2026-12-03): the year's readings with guidance. A contents page, named parts, one section a page */
+.al.yc .alp-sec .yc-h2{ font-size:26px; line-height:1.14; text-wrap:balance; }
+.al.yc .yc-openrow{ display:block; }
+.al.yc .yc-openrow > * + *{ margin-top:8px; }
+.al.yc .yc-openrow > .paper-strip{ width:31%; margin:0 -10px 4px 12px; }
+.al.yc .yc-openrow > .paper-h{ margin-top:4px; }
+.al.yc .yc-openrow > .paper-clear{ display:block; margin:0; }
+.al.yc .alp-sec > .yc-art{ height:150px; margin-bottom:-10px; }
+.al.yc .alp-sec > .yc-mantra .paper-lead{ font-size:27px; line-height:1.18; }
+.al.yc .alp-sec > .yc-close{ font-size:25px; line-height:1.25; padding:26px 8px 22px; }
+.al.yc .alp-sec > .yc-partbar{ margin:0 0 2px; }
+.al.yc .alp-sec > .yc-partbar .ink-level{ height:9px; }
+/* the six strokes as the contents of the measures: a part with its own page is a row to tap */
+.al .yc-bars.pick .yc-bar{ grid-template-columns:92px 1fr 46px 14px; }
+.al .yc-bars.pick button.yc-bar{ appearance:none; font:inherit; color:inherit; text-align:left; background:none; border:0; padding:4px 0; margin:-4px 0; cursor:pointer; width:100%; }
+.al .yc-bargo{ display:grid; place-items:center; width:14px; height:14px; } .al .yc-bargo > svg{ width:12px; height:12px; color:var(--inks); }
+.al.yc .yc-extra{ margin-top:0; } .al.yc .yc-extra .alp-tocrow{ padding:8px 2px; } .al.yc .yc-extra .alp-tocrow > .t > b{ font-size:18px; }
+/* a turning point's dates stand in a small box of their own */
+.al.yc .alp-sec .yr-turn > .d{ border-radius:10px; padding:7px 8px; background:color-mix(in srgb, var(--silkDeep) 34%, transparent); border:1px solid color-mix(in srgb, var(--inkLight) 18%, transparent); align-self:start; }
+@media (max-height:700px){ .al.yc .alp-sec .yc-h2{ font-size:23px; } .al.yc .alp-sec > .yc-art{ height:110px; } .al.yc .alp-sec > .yc-mantra .paper-lead{ font-size:23px; } .al.yc .yc-openrow > .paper-strip{ width:26%; } }
+.al.yc .alp-sec .yr-turns{ gap:0; }
+.al.yc .alp-sec .yr-turn{ padding:9px 0; }
+.al.yc .alp-sec .yr-turn .paper-p{ font-size:15px; line-height:1.45; }

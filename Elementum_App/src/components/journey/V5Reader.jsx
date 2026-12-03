@@ -90,6 +90,19 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
     if (track) { setLast({ id, idx: to, n, title, route }); if (to === n - 1) markRead(id); }
     const s = sw(); if (s) s.scrollTop = 0;
   };
+  // LS3: a page can ask for another by its index ('lf-goto' on the reader's root), so a contents row can jump straight to its part
+  useEffect(() => {
+    const el = bodyRef.current?.parentElement; if (!el) return undefined;
+    const f = (e) => {
+      const to = Math.max(0, Math.min(n - 1, Number(e.detail) || 0));
+      if (to === cur) return;
+      turn.current = to > cur ? 1 : -1;
+      setIdx(to);
+      if (track) { setLast({ id, idx: to, n, title, route }); if (to === n - 1) markRead(id); }
+    };
+    el.addEventListener('lf-goto', f);
+    return () => el.removeEventListener('lf-goto', f);
+  }, [n, cur, track, id, title, route]);
   const onTap = (e) => {
     if (!cards) return;
     if (e.target.closest('button, a, input, select, textarea, summary, label, [role="button"], .lf-bar, .lf-foot')) return;
