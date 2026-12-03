@@ -1,0 +1,46 @@
+/* ===================================================================
+   ELEMENTUM · the function's reading, two directions  (FP1 · dev only)
+   See FunctionReading.jsx. Paper pages throughout (UI-A A).
+   =================================================================== */
+.jny .fnp{ display:flex; flex-direction:column; gap:30px; }
+.jny .fnp-page{ gap:13px; padding:0; }
+.jny .fnp-title{ display:flex; align-items:center; gap:10px; margin-top:2px; }
+.jny .fnp-ico{ width:26px; height:26px; flex:none; } .jny .fnp-ico.catalyst{ color:var(--up); } .jny .fnp-ico.friction{ color:var(--down); }
+/* the painting large: it runs down the side of the opening and melts into the ground */
+.jny .fnp-open{ margin-top:4px; } .jny .fnp-open::after{ content:''; display:block; clear:both; }
+.jny .fnp-strip{ width:47%; margin:0 -18px 6px 16px; }
+.jny .fnp-open .paper-lead{ margin-bottom:10px; font-size:22px; }
+.jny .fnp-toc{ display:flex; flex-direction:column; gap:9px; margin-top:4px; clear:both; }
+.jny .fnp-chips{ display:flex; flex-wrap:wrap; gap:7px; }
+.jny .fnp-chips > i{ font-style:normal; font-family:'Cormorant Garamond',Georgia,serif; font-size:18px; font-weight:500; line-height:1; color:var(--ink); background:rgba(107,83,57,.09); border-radius:8px; padding:8px 12px; }
+/* the keywords, two to a page */
+.jny .fnp-kwrow{ display:flex; flex-wrap:wrap; gap:6px 16px; margin:-2px 0 4px; }
+.jny .fnp-kwrow > i{ font-style:normal; font-family:Cinzel,Georgia,serif; font-size:9px; letter-spacing:1.8px; text-transform:uppercase; color:var(--inkLight); padding-bottom:3px; border-bottom:1px solid transparent; }
+.jny .fnp-kwrow > i.on{ color:var(--ink); border-bottom-color:#a8402e; }
+.jny .fnp-kw{ display:flex; flex-direction:column; gap:7px; margin-top:10px; }
+.jny .fnp-kw .paper-h2{ font-size:27px; margin:0; }
+.jny .fnp-kw .paper-p{ font-size:17.5px; }
+.jny .fnp-close{ height:210px; margin-top:14px; object-position:50% 42%; }
+/* the measures and the remedy, each on its own page */
+.jny .fnp-h{ margin:0; font-size:27px; }
+.jny .fnp-measures .ej-mdeep{ margin-top:4px; }
+.jny .fnp-measures .ej-mdeep > .laylab{ display:none; }
+.jny .fnp-remedy .ej-remedy{ margin-top:0; }
+.jny .fnp-remedy .ej-remedy > .paper-rule{ display:none; }
+/* DIRECTION 2: pills that open their reading, and two rows that open in place */
+.jny .fnq{ gap:16px; padding:0; }
+.jny .fnq-kws{ display:flex; flex-direction:column; gap:10px; clear:both; }
+.jny .fnq-pills{ display:flex; flex-wrap:wrap; gap:8px; }
+.jny .fnq-pill{ display:inline-flex; align-items:center; gap:9px; font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:500; line-height:1; color:var(--ink); background:rgba(107,83,57,.09); border:0; border-radius:10px; padding:10px 13px; cursor:pointer; }
+.jny .fnq-pill > span{ font-family:'EB Garamond',Georgia,serif; font-size:16px; color:var(--inkLight); }
+.jny .fnq-hint{ font-family:Cinzel,Georgia,serif; font-size:9px; letter-spacing:1.8px; text-transform:uppercase; color:var(--inkLight); }
+.jny .fnq-row{ border-top:1px solid color-mix(in srgb, var(--inkLight) 28%, transparent); }
+.jny .fnq-row:last-child{ border-bottom:1px solid color-mix(in srgb, var(--inkLight) 28%, transparent); }
+.jny .fnq-row + .fnq-row{ margin-top:-16px; }
+.jny .fnq-head{ display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; padding:15px 2px; background:none; border:0; text-align:left; cursor:pointer; color:var(--ink); }
+.jny .fnq-head > b{ font-family:'Cormorant Garamond',Georgia,serif; font-weight:500; font-size:22px; line-height:1.2; }
+.jny .fnq-go{ flex:none; width:16px; height:16px; color:var(--inkLight); transition:rotate .25s ease; } .jny .fnq-row.open .fnq-go{ rotate:90deg; }
+.jny .fnq-body{ padding:0 0 18px; }
+.jny .fnq-body .ej-mdeep{ margin-top:0; } .jny .fnq-body .ej-mdeep > .laylab{ display:none; }
+.jny .fnq-body .ej-remedy{ margin-top:0; } .jny .fnq-body .ej-remedy > .paper-rule{ display:none; }
+@media (max-height:700px){ .jny .fnp-strip{ width:42%; } .jny .fnp-close{ height:150px; } .jny .fnp-kw .paper-h2, .jny .fnp-h{ font-size:24px; } }

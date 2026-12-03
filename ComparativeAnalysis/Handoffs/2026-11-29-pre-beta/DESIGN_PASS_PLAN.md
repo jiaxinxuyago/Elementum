@@ -736,3 +736,22 @@ The owner's words, sent with the Earth page (the two tiles marked) and the Earth
 6. **Month parts, a full line each.** Most parts of a month have only the "X over Y" pair.
 7. **The pair readings in compatibility** still carry dashes and the phrase "five-element system" (existing corpus).
 8. **EP5e, if the owner rules B:** trim where the turn, the advice and the try line of one function page each name an action.
+
+### Owner's question, 2026-12-03 (FP, the function's reading page)
+
+The owner's words, sent with the two screens of Wood's function page: "This series of texts on 2 pages feels too congested with shrunk illustrations. Can we try a few directions? 1. Map them out to longer reading journey into multiple pages guided, like the day master reading page, so that keywords could occupy 1-2 pages without being separated into 2 pages from one paragraph. 2. Or we could do expandable tabs or pills for each keywords that shows a pop-up or a CTA for the readings. Hence we can have keywords, metric analysis and remedy in separated pages not mingled together. Which one would you like or what is your approach?"
+
+- **FP1.** The function's page is too dense and its painting too small. Two directions to try: a guided run of pages like the Day Master reading, or keyword pills that open their reading. Either way the keywords, the measures and the remedy stand apart. The owner asks for the design director's pick.
+
+### Built for the owner's question FP1, 2026-12-03 (two directions, both on the dev build)
+
+- **Direction 1, the guided pages (the design director's pick, the default).** The function's reading is five paper pages through the card reader, like the Day Master reading: what it is with the painting large, the keywords two to a page so no passage is cut, the third keyword with the painting melted under it, the measures alone, the remedy alone. For the reference chart every page fits a 390x844 phone except the remedy page, which runs 60 to 120 px over on three energies.
+- **Direction 2, the pills.** One page: the keywords are pills that open their passage in the sheet the live app already has, and the measures and the remedy are two rows that open in place. `localStorage 'elm.dev.fn' = 'pills'` shows it.
+- Files: `journey/FunctionReading.jsx`, `functionReading.css`, two branches in `JourneyStage.jsx`. The one not chosen is deleted on the ruling.
+
+### Owner's direction, 2026-12-03 (LS, no long scroll in a reading)
+
+The owner's words, sent with the Seeker year's measures page read as one long scroll: "same as seeker's year or other almanac pages, identity the long scroll reading pages in our app and avoid scroll down to new sections. Find out all cases from our app like such and apply a different approach such as page by page reading journey or tap-in tiles or bubbles for each individual session. Therefore, we can treat each reading section with the same significance so the user cannot omit them".
+
+- **LS1.** No reading page scrolls down into a new section. Find every such page in the app.
+- **LS2.** Each section of a reading gets the same weight: its own page in a page by page run, or its own tile or bubble to tap into. A reader should not be able to skip one by not scrolling.

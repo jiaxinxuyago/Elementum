@@ -27,6 +27,7 @@ import { TIER_PRICES } from '../../infra/pricing.js';
 import { STEM_CARD_DATA } from '../../content/index.js';
 import { downloadCardPng, shareCard, copyText } from '../../lib/cardExport.js';
 import MetricBars, { MeasureDeep } from './MetricBars.jsx';
+import { FunctionPages, FunctionPills, FN_PICK } from './FunctionReading.jsx';
 import RunSequence from './RunSequence.jsx';
 
 import { APP_URL, APP_HOST } from '../../infra/index.js';
@@ -1175,7 +1176,22 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   </div>
                 )}
                 {DP2 && elSec === 'mech' && V5_LIVE ? <AcrossChart name={elScreen.elName} L={depth?.chapters} today={v5Today} Use={Use} onChapters={() => openDepth('chapters', null, 'element')} onToday={onOpenToday} /> : null}
-                {elSec === 'fn' && elScreen.fnReading && (
+                {/* FP1 (owner 2026-12-03): the function's reading in two directions for the owner's ruling. The guided pages
+                    are the default. localStorage 'elm.dev.fn' = 'pills' shows the other. */}
+                {DP2 && elSec === 'fn' && elScreen.fnReading && merged && FN_PICK === 'pills' ? (
+                  <FunctionPills s={elScreen} r={m.byEl[elScreen.el]} pole={merged.rows[elScreen.el].pole} strip={stripArt(dmStem, elScreen.el)} pill={<Pill row={merged.rows[elScreen.el]} it Use={Use} />}
+                    tryLine={ladderTry(merged.rows[elScreen.el].fn, merged.rows[elScreen.el].pole, merged.rows[elScreen.el].volume)}
+                    onEnergy={(el) => goElement(el)} onDomain={(d) => openDomain(d, 'elsec')} Use={Use} InkDot={InkDot} DOM={DOM}
+                    onKeyword={(c) => setKwOpen({ word: c.word, text: c.text, pole: merged.rows[elScreen.el].pole === 'friction' ? 'friction' : 'catalyst', fnLabel: elScreen.fnLabel, fnKey: elScreen.fnKey, elName: elScreen.elName })} />
+                ) : null}
+                {DP2 && elSec === 'fn' && elScreen.fnReading && merged && FN_PICK !== 'pills' ? (
+                  <LeafReader key={elScreen.el} id={`fn-${elScreen.el}`} title={`${elScreen.elName} is your ${elScreen.fnLabel}`} track={false} minChars={200} Use={Use} units=".fnp-page">
+                    <FunctionPages s={elScreen} r={m.byEl[elScreen.el]} pole={merged.rows[elScreen.el].pole} strip={stripArt(dmStem, elScreen.el)} pill={<Pill row={merged.rows[elScreen.el]} it Use={Use} />}
+                      tryLine={ladderTry(merged.rows[elScreen.el].fn, merged.rows[elScreen.el].pole, merged.rows[elScreen.el].volume)}
+                      onEnergy={(el) => goElement(el)} onDomain={(d) => openDomain(d, 'elsec')} Use={Use} InkDot={InkDot} DOM={DOM} />
+                  </LeafReader>
+                ) : null}
+                {elSec === 'fn' && elScreen.fnReading && !DP2 && (
                   <div className="cardstock el-fncard">
                     <span className="laylab">THE FUNCTION</span>
                     {/* THE FUNCTION GLYPH (owner 2026-10-14, step 4 of the
