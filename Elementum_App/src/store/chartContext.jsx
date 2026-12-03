@@ -7,8 +7,8 @@
 // ===================================================================
 
 import { createContext, useContext, useState, useEffect, useMemo, useCallback } from 'react';
-import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow } from '../engine/index.js';
-import { ENG1 } from '../designPass.js';
+import { calculateBaziChart, ENGINE_VERSION, setLegacyCurrentFlow, setLegacyChapterTurn } from '../engine/index.js';
+import { ENG1, ENG5 } from '../designPass.js';
 import { supabase } from '../infra/supabase.js';
 import { effectiveTier } from '../infra/entitlement.js';
 import { useAuth } from './authContext.jsx';
@@ -98,7 +98,10 @@ function computeChart(b) {
 // before any chart is computed. The cache remembers which reckoning made it, so the dev bar's switch (and the
 // release) recompute the chart the same day.
 setLegacyCurrentFlow(!ENG1);
-const FLOW_MODE = ENG1 ? 'terms' : 'older';
+// ENG5 (owner 2026-12-03): the current chapter turns at the birthday on the dev link's new version. Where it is
+// off the cache key is unchanged, so elementum.life keeps its cached chart.
+setLegacyChapterTurn(!ENG5);
+const FLOW_MODE = `${ENG1 ? 'terms' : 'older'}${ENG5 ? '+birthday' : ''}`;
 
 // Returns the chart to seed state with: the cached chart if its engine version
 // matches AND it was computed today; otherwise a fresh recompute from birthData

@@ -228,22 +228,23 @@ for (const f of FIXTURES) {
 // no gloss line (owner 2026-10-15, static bars); the core's style bar reads
 // its band (Overfueled 4, with the excess override 5; Underfueled 2; Balanced 3).
 {
-  const f = { name: 'M1 function metrics' }; let pages = 0;
+  const f = { name: 'M1 function metrics' }; let pages = 0; let coreChecked = 0;
   for (const fx of FIXTURES) {
     const chart = { dayMaster: { stem: fx.stem, element: fx.element, strength: fx.strength }, elements: Object.fromEntries(Object.entries(fx.p).map(([k, score]) => [k, { score }])) };
     const ec = buildEnergyChart(chart); const m = buildJourneyModel({ chart, ec, identity: {}, card: STEM_CARD_DATA[fx.stem] });
     for (const el of Object.keys(m.byEl)) {
-      const r = m.byEl[el]; const fm = functionMetrics(r, m.band); pages++;
+      const r = m.byEl[el]; const fm = functionMetrics(r, m.condition); pages++;   // D1: by the condition's name, the key the scale holds
       if (!fm) { fail(f, `${fx.name} · ${el}: no metrics`); continue; }
       if (fm.bars.length !== 3) fail(f, `${fx.name} · ${el}: ${fm.bars.length} bars`);
       const gods = fm.bars.filter((b) => b.kind === 'trait').map((b) => b.god);
       if (gods.length !== 2 || gods.some((g) => GOD_FN[g] !== fm.function)) fail(f, `${fx.name} · ${el}: trait gods ${gods.join('/')} are not the ${fm.function} family`);
       for (const b of fm.bars) { if (!(b.level >= 1 && b.level <= 5)) fail(f, `${fx.name} · ${el} · ${b.key}: level ${b.level}`); if (b.kind === 'style' && (!b.ends || b.ends.length !== 2)) fail(f, `${fx.name} · ${el} · ${b.key}: no ends`); }
       const wantPole = (r.role === 'friction' || r.coreExcess) ? 'friction' : 'catalyst'; if (fm.pole !== wantPole) fail(f, `${fx.name} · ${el}: pole ${fm.pole}, expected ${wantPole}`);
-      if (r.isCore) { const st = fm.bars.find((b) => b.kind === 'style'); const want = r.coreExcess ? 5 : ({ Overfueled: 4, Underfueled: 2, Balanced: 3 })[m.band]; if (want && st.level !== want) fail(f, `${fx.name} · ${el}: core style level ${st.level}, expected ${want} for ${m.band}`); }
+      if (r.isCore) { const st = fm.bars.find((b) => b.kind === 'style'); const want = r.coreExcess ? 5 : ({ Overfueled: 4, Underfueled: 2, Balanced: 3 })[m.condition]; if (!want) fail(f, `${fx.name} · ${el}: no expected core style level for the condition ${m.condition}`); else if (st.level !== want) fail(f, `${fx.name} · ${el}: core style level ${st.level}, expected ${want} for ${m.condition}`); coreChecked++; }
     }
   }
-  console.log(`  ${f.name}: ${pages} energy pages across ${FIXTURES.length} fixtures`);
+  if (coreChecked !== FIXTURES.length) fail(f, `the core's style level was checked on ${coreChecked} of ${FIXTURES.length} fixtures`);
+  console.log(`  ${f.name}: ${pages} energy pages across ${FIXTURES.length} fixtures, the core's style level checked on ${coreChecked}`);
 }
 
 console.log(fails ? `\n✗ ${fails} selection fixture failure(s)` : '\n✓ selection fixtures: every contract holds');

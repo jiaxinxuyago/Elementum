@@ -91,3 +91,10 @@ export const DRAW_LIVE = true;
 // keeps the older reckoning, which takes the Western year from 1 January to 立春. Flip to true only on the
 // owner's word, then delete the older reckoning (setLegacyCurrentFlow in engine/calculator.js).
 export const ENG1_LIVE = false;
+
+// ENG5_LIVE — the chart's current chapter turns at the birthday (owner ENG5 A, 2026-12-03), as the Life Chapters
+// pages do (R17 A). The older reckoning turns it on 1 January, so between 1 January and the birthday the
+// Consultant and the Codex line "Your current chapter" name the next chapter. Off here means the dev link's new
+// version only (ENG5 in designPass.js). Flip to true only on the owner's word, then delete the older reckoning
+// (setLegacyChapterTurn in engine/calculator.js).
+export const ENG5_LIVE = false;

@@ -557,6 +557,10 @@ export const TG_PATTERN_LABELS = {
 // the reader's clock, the day in elapsed milliseconds. Delete with ENG1_LIVE.
 let legacyCurrentFlow = false;
 export function setLegacyCurrentFlow(on) { legacyCurrentFlow = !!on; }
+// ENG5: the older turn of the current chapter, on 1 January. The app's store sets it wherever the older version
+// shows (elementum.life until ENG5_LIVE, and the dev bar's "before" view). Delete with ENG5_LIVE.
+let legacyChapterTurn = false;
+export function setLegacyChapterTurn(on) { legacyChapterTurn = !!on; }
 function legacyCurrentFlowAt(now, anchor, exact) {
   const cy=now.getFullYear();
   const fysi=((cy-4)%10+10)%10, fybi=((cy-4)%12+12)%12;
@@ -671,7 +675,11 @@ export function calculateBaziChart(input) {
     termDays=Math.round((birthDate-prev)/86400000);
   }
   const startAge=Math.max(1,Math.round(termDays/3));
-  const currentAge=new Date().getFullYear()-year;
+  // ENG5 (owner A, 2026-12-03): the age counts the birthday, as the Life Chapters pages do (R17 A), so a chapter
+  // turns at the birthday. The older version (setLegacyChapterTurn) turns it on 1 January.
+  const today0=new Date();
+  const hadBirthday=today0.getMonth()+1>month||(today0.getMonth()+1===month&&today0.getDate()>=day);
+  const currentAge=today0.getFullYear()-year-(legacyChapterTurn||hadBirthday?0:1);
   const luckPillars=Array.from({length:9},(_,i)=>{
     const ns=HS[(forward?(msi+i+1)%10:((msi-i-1+10)%10))];
     const nb=EB[(forward?(monthBranchIdx+i+1)%12:((monthBranchIdx-i-1+12)%12))];

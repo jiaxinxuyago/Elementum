@@ -22,6 +22,7 @@ import { PAIR_CELLS } from '../../content/pairs.js';
 import { DM_POOLS } from '../../content/dmPools.js';
 import { FACE_CARD, ENERGY_TILE } from '../../content/reading/index.js';
 import { functionMetrics } from '../../engine/functionMetrics.js';
+import { DP2 } from '../../designPass.js';
 
 // ── element basics ─────────────────────────────────────────────────
 export const EL_NAME = { metal: 'Metal', earth: 'Earth', wood: 'Wood', water: 'Water', fire: 'Fire' };
@@ -704,11 +705,14 @@ export function buildElementScreen(model, el) {
         // energy in excess, so it is held back when the energy to release is thin or absent, and THE EDGE states gifts
         // the reader has, so it is held back on an absent energy. `held` says which; the advice paragraph goes with it,
         // or the screens would print it in the block's place. (A thin energy's edge still shows: its "latent" lead is unwritten.)
+        // D1 (owner A, 2026-12-03): the core's style bar is read by the chart's condition, the key its scale is written
+        // in (Underfueled 2, Balanced 3, Overfueled 4, in excess 5). The older version hands in the band key, which the
+        // scale does not hold, so its core reads 3 unless in excess. That stays where the design switch is off.
         fnReading: fn ? (() => {
           const vol = r.volume || volumeOf(r.presence);
           const held = pole === 'friction' ? ((vol === 'thin' || vol === 'absent') ? 'remedy' : null) : (vol === 'absent' ? 'edge' : null);
           const advise = held ? '' : (fn[`advise_${pole}`] || '');
-          return { define: stripped, characterLine: characterLine(r, model.condition), metrics: functionMetrics(r, model.band), ledger: r.fnRows, advise, held, remedy: pole === 'friction' && !held ? remedyOf(advise) : null, edge: pole === 'catalyst' && !held ? edgeOf(r) : null };
+          return { define: stripped, characterLine: characterLine(r, model.condition), metrics: functionMetrics(r, DP2 ? model.condition : model.band), ledger: r.fnRows, advise, held, remedy: pole === 'friction' && !held ? remedyOf(advise) : null, edge: pole === 'catalyst' && !held ? edgeOf(r) : null };
         })() : null,
       };
     })()),

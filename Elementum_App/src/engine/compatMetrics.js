@@ -33,6 +33,15 @@
 //               the Day Master's own element and in the element that
 //               feeds it), and yang over yin (a light weight)
 //
+// THE NUMBER IN THE RING (MMR-3 A, owner 2026-12-03: "the ring number is computed
+// from the five measures", so the number and the measures never disagree). One
+// rule, a draft like the rest of this file: the number starts at 50 and adds 2
+// for every level above the first on each of the five level measures. All five
+// at level 1 is 50. All five at level 5 is 90. One level up on any one measure is
+// always 2 more. The two threads do not move it: who gives and who leads have no
+// better end. Shown behind the dev-only design switch (CompatB1). The older
+// version keeps the table of 15 element pairs (engine/compatibility.js SCORES).
+//
 // A level runs 1 to 5. A thread runs from You (1, clearly you) through
 // even (3) to Them (5, clearly them), with no better end. Each measure
 // returns the facts it was read from, so the Advisor door can show why.
@@ -83,7 +92,7 @@ const spread = (p) => { const v = Object.values(p); return Math.max(...v) - Math
 
 /**
  * compatMetrics(userChart, otherChart, { hourUnknownUser, hourUnknownOther })
- * → { bars: [{ key, label, kind: 'trait' | 'style', level, facts: [string], ends? }], hourUsed }
+ * → { bars: [{ key, label, kind: 'trait' | 'style', level, facts: [string], ends? }], hourUsed, number }
  */
 export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknownOther = false } = {}) {
   if (!user?.pillars || !other?.pillars) return null;
@@ -144,9 +153,7 @@ export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknow
     `Your own element and the one that feeds it are ${fuelU} percent of your chart and ${fuelO} percent of theirs`,
     yangU === yangO ? null : yangU ? 'You are the yang sign, they are the yin' : 'They are the yang sign, you are the yin'];
 
-  return {
-    hourUsed,
-    bars: [
+  const bars = [
       bar('chemistry', 'Chemistry', spark, [0.5, 1.5, 2.5, 3.5], sparkFacts),
       bar('comfort', 'Comfort', ease, [0, 1, 2, 3], easeFacts),
       bar('trust', 'Trust', close, [0.5, 1.5, 3, 4], closeFacts),
@@ -154,8 +161,18 @@ export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknow
       bar('lasting', 'Lasting', stay, [0.5, 1.5, 3, 4], stayFacts),
       { key: 'gives', label: 'Who gives', kind: 'style', level: gives, ends: ['You', 'Them'], facts: [gives === 3 ? 'Each chart carries about as much for the other' : gives < 3 ? 'Your chart carries more of what theirs grows on' : 'Their chart carries more of what yours grows on'] },
       { key: 'leads', label: 'Who leads', kind: 'style', level: leads, ends: ['You', 'Them'], facts: leadFacts.filter(Boolean) },
-    ],
-  };
+  ];
+  return { hourUsed, bars, number: ringNumber(bars) };
+}
+
+// the ring's rule (MMR-3 A), in the file header: 50, and 2 for every level above the first on the five level measures
+export const RING_BASE = 50;
+export const RING_STEP = 2;
+/** The pair's number in the ring, from the five level measures alone. Null unless all five are there. */
+export function ringNumber(bars) {
+  const levels = (bars || []).filter((b) => b.kind === 'trait').map((b) => b.level);
+  if (levels.length !== 5 || levels.some((l) => !(l >= 1 && l <= 5))) return null;
+  return RING_BASE + RING_STEP * levels.reduce((a, l) => a + (l - 1), 0);
 }
 
 // how far the two must stand apart before Who leads leans a little, and before it leans clearly. Set from the spread

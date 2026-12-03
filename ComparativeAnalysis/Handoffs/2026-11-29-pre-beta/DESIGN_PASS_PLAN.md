@@ -1059,3 +1059,25 @@ Read as two steps.
 Owner, verbatim: "All the new changes from App Map Journey are approaved and I expect them to be implemented already"
 
 Recorded as: every page and change shown on App Map version 3 is approved as designed. They are implemented: the map was captured from the build, and all of it is on the dev link behind the design switch (commits through `12068e3`, the simpler day icons at `6f5fd28`). None of it is on elementum.life, under the owner's standing rule that nothing reaches the live site without the owner's word. This approval is taken as approval of the design, not as that word. The release is put to the owner as its own question (REL2).
+
+### Owner feedback, 2026-12-03: the compatibility door's three circles (CMD1)
+
+Owner, verbatim, with two screenshots. The first is the compatibility door, with the tile "Add someone · Begin the joining" and its three circles (我 Your eight characters, 彼 Their birth, offered, 缘 The reading of two) boxed in red. The second is the Your Circle tile from the reading tab ("Suns and Candles carry the Fire you need", Fuel: Suns & Candles, Bond: The Vine, Mirror: Blades, "Who completes your chart?"):
+"This section with 3 circles has no meaning, we need to show the potential matches from the circle tile that use as a hook to lure the user to discover who they are in their real life as a teaser'"
+
+Read as: the three step circles go. In their place the door shows the reader's own three matches, as the Your Circle tile does (who fuels you, who you bond with, who mirrors you, each with its sign). They are the hook: the reader is asked who these people are in their own life, and adding someone is how they find out.
+
+### Built and gated, 2026-12-03: CMD1 the door's three seats, and the engine and methods package, dev only
+
+Gates in a clean checkout, both together: eslint 0 errors, regression matches golden with no re-bless, build, check exit 0 (now with the measures test in it), journey sweep 17 of 17, route sweep clean. With the switch off the build renders the older pages and computes as before (0 of 200 seeded charts and 0 of 200 pairs differ).
+
+**CMD1.** The three step circles are gone from the compatibility door. The tile now carries the reader's own three matches, read from the same model as the Your Circle tile: Fuel (the stems of the energy the chart needs), Bond, Mirror, each with its seal, its name and a three-word gloss. Head: the reader's own circle line ("Suns and Candles carry the Fire you need"). Hook: "Is one of them already in your life? Add someone and see which seat they take." When the person added takes a seat, their tile says so ("your Bond"). An even chart shows two seats. Fits 844, 740 and 667 with no scroll (the lede is left out on short phones). Files: `dashboard/tabs/CompatCircle.jsx` (new), `CompatB1.jsx`, `compatPaper.css`.
+
+**Engine and methods (rulings D1, MMR-1, MMR-3, ENG5).**
+- D1 A done: the core's Solo or Team bar is read by the condition's name. 321 of 600 seeded charts move from 3 to 2. Fixture M1 now checks the core on all 8 fixtures.
+- MMR-1 A done: `tools/qa-measures-spread.mjs` covers 17 measure families over 600 charts, 3,600 days and 1,800 pairs, with a golden set of 40 charts and 80 pairs. It is in `npm run check`. The rules stay in code.
+- MMR-3 A done as a draft rule, under the switch: the ring number is 50 plus 2 for every level above the first on the five level measures, so it runs 50 to 90. It differs from the table of 15 on 96.2% of pairs, by 9.6 on average and 29 at most. The owner should see this number move before release.
+- ENG5 A done behind `ENG5_LIVE` (false): 5 of 600 charts change their current chapter on today's clock.
+- Found, not fixed: the core's style bar can never read 4, since every Overfueled core is marked in excess and reads 5. The test lists it as a known dead level.
+
+**ENG1-LIVE is NOT flipped, and goes back to the owner.** The ruling's own text says that on elementum.life "only the Consultant's sense of the year, month and day changes". The builder found the flag turns the chart's current flow, which the Today, Guidance, Daily Draw, Month, Year and Energy Manual screens also read. Measured on the reference chart: on 3 December 2026 at noon nothing changes. On 15 January 2027 the year reads 丙午 2026 where it would read 丁未 2027. For a reader in Singapore at 00:30 the day turns at midnight. Cached charts recompute once. Because the change is wider than the ruling described, it waits for the owner's word with the true scope in front of them (ENG1-LIVE-2).

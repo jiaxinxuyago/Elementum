@@ -44,6 +44,19 @@
 .cmp-rite .g{ width:38px; height:38px; border-radius:50%; border:1px solid rgba(107,83,57,.35); background:rgba(248,244,236,.6); display:flex; align-items:center; justify-content:center; font-family:'Noto Serif SC','Songti SC',serif; font-size:17px; line-height:1; color:var(--bronze); }
 .cmp-rite small{ font-family:'Cormorant Garamond',Georgia,serif; font-size:15px; font-weight:600; line-height:1.15; color:var(--ink); text-wrap:balance; }
 .cmp-tfoot{ font-size:12.5px; color:var(--inkLight); }
+/* CMD1 (owner 2026-12-03): the door's hook is the reader's own three matches, not three step circles */
+.cmp-add.seats .cmp-thead{ font-size:22px; line-height:1.12; margin-top:-6px; }
+.cmp-seats{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; padding:8px 0 2px; border-top:1px solid var(--paperHair, rgba(107,83,57,.18)); }
+.cmp-seats.n2{ grid-template-columns:repeat(2,minmax(0,1fr)); }
+.cmp-seat{ display:flex; flex-direction:column; align-items:center; gap:2px; text-align:center; min-width:0; }
+.cmp-seat .lab{ font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:2.2px; text-transform:uppercase; color:var(--inkLight); }
+.cmp-seat .seals{ display:flex; justify-content:center; align-items:center; height:48px; }
+.cmp-seat .seals > * + *{ margin-left:-14px; }
+.cmp-seat b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:16px; font-weight:600; line-height:1.1; color:var(--ink); text-wrap:balance; }
+.cmp-seat small{ font-size:12px; line-height:1.22; color:var(--inkLight); text-wrap:balance; }
+.cmp-hook{ font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; line-height:1.28; color:var(--ink); text-wrap:pretty; }
+@media (max-height:780px){ .cmp-lede.seats{ display:none; } }
+@media (max-height:700px){ .cmp-add.seats .cmp-thead{ font-size:20px; } .cmp-seat .seals{ height:42px; } .cmp-hook{ font-size:16px; } }
 .cmp-add.slim{ gap:6px; } .cmp-add.slim .cmp-thead{ font-size:21px; }
 
 /* ── the reveal: the two signs and the number, then two tiles ── */

@@ -54,9 +54,13 @@ import { BrushLevel, ThreadEnds, ThreadBead, BrushRing } from '../../shared/InkM
 import { compatArt, useArtSrc } from '../../journey/inkArt.jsx';
 import { LeafReader } from '../../journey/V5Reader.jsx';
 import { CmIcon } from './compatMeasureIcons.jsx';
+import { useCircle, seatOf, CircleSeats } from './CompatCircle.jsx';
 import '../../journey/relationMark.css';
 
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
+// MMR-3 A (owner 2026-12-03): the ring's number is computed from the five measures (engine/compatMetrics.js ringNumber),
+// so the number and the measures never disagree. A result with no measures keeps the older table's number.
+const ringOf = (r) => r?.metrics?.number ?? r?.score;
 // the card reader draws its two arrows through a sprite `Use`. Here they come from the shared icon set
 const Use = ({ id }) => <Icon id={id} size={15} color="currentColor" />;
 // where the two stand on a measure
@@ -173,6 +177,7 @@ const Go = () => <span className="cmp-go" aria-hidden="true"><Icon id="ico-arrow
 
 export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvisor, onOpenCodex }) {
   const r = result;
+  const circle = useCircle();   // CMD1: the reader's own three matches, the door's hook
   const [view, setView] = useState(r ? 'reveal' : 'door');   // 'door' the hub · 'reveal' the catalogue · 'fit' the reading · 'meas' the measures
   const [why, setWhy] = useState(false);
   const ref = useRef(null);
@@ -200,26 +205,32 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
           <h1>Who completes<br />your chart?</h1>
         </div>
         {r ? (
-          <div role="button" tabIndex={0} className="cmp-tile cmp-person" onClick={() => open('reveal')} onKeyDown={tileKey(() => open('reveal'))} aria-label={`${r.name}, ${r.other.archetype}. ${r.score} percent. Open the reading of the two of you`}>
+          <div role="button" tabIndex={0} className="cmp-tile cmp-person" onClick={() => open('reveal')} onKeyDown={tileKey(() => open('reveal'))} aria-label={`${r.name}, ${r.other.archetype}. ${ringOf(r)} percent. Open the reading of the two of you`}>
             <StemSeal stem={r.other.stem} size={62} style={{ flex: 'none', margin: '-2px 0 -2px -4px' }} />
-            <span className="cmp-ptxt"><span className="cmp-ey">{r.name} · {r.other.label}</span><b>{r.other.archetype}</b><small>{r.archetype}</small></span>
-            <BrushRing size={50}><span className="cmp-num sm"><b>{r.score}</b><small>%</small></span></BrushRing>
+            <span className="cmp-ptxt"><span className="cmp-ey">{r.name} · {r.other.label}{seatOf(circle, r.other.stem) ? ` · your ${seatOf(circle, r.other.stem)}` : ''}</span><b>{r.other.archetype}</b><small>{r.archetype}</small></span>
+            <BrushRing size={50}><span className="cmp-num sm"><b>{ringOf(r)}</b><small>%</small></span></BrushRing>
             <Go />
           </div>
         ) : (
-          <p className="cmp-lede">In the old rite of hé hūn, two birth charts are laid side by side to see where their energies nourish, where they clash, and what the bond asks of each of you.</p>
+          <p className={`cmp-lede${circle ? ' seats' : ''}`}>In the old rite of hé hūn, two birth charts are laid side by side to see where their energies nourish, where they clash, and what the bond asks of each of you.</p>
         )}
-        <div role="button" tabIndex={0} className={`cmp-tile cmp-add${r ? ' slim' : ''}`} onClick={onAdd} onKeyDown={tileKey(onAdd)} aria-label={r ? 'Add someone else' : 'Begin the joining'}>
-          <span className="cmp-trow"><span className="cmp-ey">{r ? 'Add someone else' : 'Add someone'}</span><Go /></span>
-          <b className="cmp-thead">{r ? 'Begin another joining' : 'Begin the joining'}</b>
-          {r ? null : (
+        <div role="button" tabIndex={0} className={`cmp-tile cmp-add${r ? ' slim' : circle ? ' seats' : ''}`} onClick={onAdd} onKeyDown={tileKey(onAdd)} aria-label={r ? 'Add someone else' : circle ? `${circle.head}. Add someone and see which seat they take` : 'Begin the joining'}>
+          <span className="cmp-trow"><span className="cmp-ey">{r ? 'Add someone else' : circle ? 'Who your chart looks for' : 'Add someone'}</span><Go /></span>
+          <b className="cmp-thead">{r ? 'Begin another joining' : circle ? circle.head : 'Begin the joining'}</b>
+          {/* CMD1 (owner 2026-12-03): the three step circles are gone. The reader's own three matches are the hook. */}
+          {r ? null : circle ? (
+            <>
+              <CircleSeats circle={circle} />
+              <span className="cmp-hook">Is one of them already in your life? Add someone and see which seat they take.</span>
+            </>
+          ) : (
             <span className="cmp-rite">
               <span><span className="g">我</span><small>Your eight characters</small></span>
               <span><span className="g">彼</span><small>Their birth, offered</small></span>
               <span><span className="g">缘</span><small>The reading of two</small></span>
             </span>
           )}
-          <span className="cmp-tfoot">A two-minute rite · your chart stays private</span>
+          <span className="cmp-tfoot">{!r && circle ? 'Two minutes · your chart stays private' : 'A two-minute rite · your chart stays private'}</span>
         </div>
       </main>
     );
@@ -354,7 +365,7 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
   return (
     <main className="cmp cmp-cat" ref={ref}>
       <Back label="Your Circle" onBack={() => open('door')} />
-      <div className="cmp-pair">{who('You', r.user)}<BrushRing size={58}><span className="cmp-num"><b>{r.score}</b><small>%</small></span></BrushRing>{who(r.name, r.other)}</div>
+      <div className="cmp-pair">{who('You', r.user)}<BrushRing size={58}><span className="cmp-num"><b>{ringOf(r)}</b><small>%</small></span></BrushRing>{who(r.name, r.other)}</div>
       <div className="cmp-bond"><span>{meets}</span><h1>{r.archetype}</h1></div>
       <div role="button" tabIndex={0} className={`cmp-tile cmp-tile-fit${art.painted ? ' painted' : ''}`} onClick={() => open('fit')} onKeyDown={tileKey(() => open('fit'))} aria-label={`How you two fit: ${r.headline || r.archetype}. Read the bond`}>
         {art.painted ? <span className="cmp-thumb" style={{ backgroundImage: `url('${art.src}')` }} aria-hidden="true" /> : null}

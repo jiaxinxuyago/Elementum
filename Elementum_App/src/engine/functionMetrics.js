@@ -7,7 +7,7 @@
 //     share, 0 to 100) on the ruled steps; a god with no face on the chart
 //     reads level 1 (shown, not hidden: a missing god is a fact of the chart)
 //   bar 3 · the style bar · the level from the energy's volume, or for the
-//     core from its band; two plain ends, no better end
+//     core from the chart's condition; two plain ends, no better end
 // No gloss line (owner 2026-10-15: static bars; the level glosses retired in
 // the station). The words come from the station's FUNCTION_METRICS axis (transcribed
 // in src/content/metrics.js), read by pole (catalyst · friction) and level
@@ -31,11 +31,13 @@ export function traitLevel(share) {
   return 5;
 }
 
-/** The style bar's level: the energy's volume, or the core's band. */
-export function styleLevel(r, band) {
+/** The style bar's level: the energy's volume, or for the core the chart's condition.
+ *  `condition` is the condition's name, the key the scale is written in: Underfueled, Balanced, Overfueled.
+ *  A key the scale does not hold reads as Balanced (D1: the older version hands in the band key, which is not held). */
+export function styleLevel(r, condition) {
   if (r.isCore) {
     if (r.coreExcess) return SCALE.style_core_band.OverfueledExcess;
-    return SCALE.style_core_band[band] ?? SCALE.style_core_band.Balanced;
+    return SCALE.style_core_band[condition] ?? SCALE.style_core_band.Balanced;
   }
   return SCALE.style_volume[r.volume] ?? 3;
 }
@@ -43,13 +45,14 @@ export function styleLevel(r, band) {
 export const bandOf = (level) => (level <= 2 ? 'low' : level === 3 ? 'mid' : 'high');
 
 /**
- * functionMetrics(r, band): r is a journey-model energy row (el, presence,
- * isCore, coreExcess, role, volume, faces [{god, share}]); band is the core's
- * reading band. Returns { function, pole, bars: [{key, label, kind, level,
+ * functionMetrics(r, condition): r is a journey-model energy row (el, presence,
+ * isCore, coreExcess, role, volume, faces [{god, share}]); condition is the
+ * chart's condition by name (Underfueled, Balanced, Overfueled), read by the
+ * core's style bar only. Returns { function, pole, bars: [{key, label, kind, level,
  * band, god?, persona?, share?, ends?}] } or null when the function
  * is unknown.
  */
-export function functionMetrics(r, band) {
+export function functionMetrics(r, condition) {
   if (!r) return null;
   const fnKey = GOD_FN[r.god];
   const fnName = FN_NAME[fnKey];
@@ -59,7 +62,7 @@ export function functionMetrics(r, band) {
   const faceShare = (god) => { const f = (r.faces || []).find((x) => x.god === god); return f ? f.share : 0; };
   const bars = spec.bars.map((b) => {
     if (b.style) {
-      const level = styleLevel(r, band);
+      const level = styleLevel(r, condition);
       const key = bandOf(level);
       return { key: b.key, label: b.label, kind: 'style', ends: b.ends, level, band: key };
     }
