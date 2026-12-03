@@ -24,3 +24,10 @@ age half; P-4 = LC-B7 + STAR-A4).
 
 ## WM8 (owner, 2026-12-01, given to the design director and relayed)
 "we do not say Catalysts/Friction to the user but Grow/Release, catalysts and frictions are nouns that we use to communicate". The reader sees the verbs Grow and Release (Keep when Balanced), never the nouns Catalyst or Friction (REA_02 §5c). Applied to the labels, pills and chips in the screens the same day. Still to come with the DM-1 batch: the "in your chart" line on the energy pages, which is built in `journeyData.js` and still says "catalyst" and "friction" in its sentences.
+
+## The owner's reading-page direction of 2026-12-02, and what it does to the queued batches
+Given to the Beta 1 design session and quoted in full in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` ("Owner's direction, 2026-12-02 (UX …)", "Owner's follow-up, 2026-12-02 (UX-R5 …)"). In short: the reading about the person comes first; nothing on a reading page explains the BaZi system or gives the reasoning; technical readings move to the Codex (general) or the Advisor layer (specific); Free reads a personal portrait of two paragraphs and a teaser.
+
+It is later than the audit rulings of 2026-12-01 and changes how some of them are carried out:
+- **Your Almanac:** the energy lines open by decoding ("{el} brings more Body, the energy you are made of …"). The v1 samples kept that ruled opener. The samples are being rewritten person first, with the decoding as a separate Advisor line (`almanac/samples-v1.json` keeps the first version).
+- **Asked of the owner (UXC-1), not yet answered:** whether the same rule moves these queued rewrites into the Advisor or Codex layer instead of rewriting them for every reader: Life Chapters' "Underneath" lines (LC-2), the Day Master "in your chart" line (DM-1) and the reasons on "How am I running?" (DM-3).
