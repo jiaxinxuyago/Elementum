@@ -9,7 +9,7 @@
 
 The words and the code that joins them to a chart are on main. No screen reads them. Nothing a reader sees has changed.
 
-- **Words:** the station `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json`, 1,190 units, transcribed to `Elementum_App/src/content/year.js`. Edit the station, never the code file (`node tools/build-year-content.mjs`).
+- **Words:** the station `Reading/Database/templates/by_axis/json/TEMPLATED/tpl_year.json`, 1,225 units, transcribed to `Elementum_App/src/content/year.js`. Edit the station, never the code file (`node tools/build-year-content.mjs`).
 - **Three years are written:** the Fire Horse year (丙午, the year in progress), the Fire Goat year (丁未, the year after) and the Wood Snake year (乙巳, the year before, in the past tense).
 - **Code:** `Elementum_App/src/components/dashboard/almanac/yearResolve.js`.
 - **Checks in `npm run check`:** `tools/build-year-content.mjs --check` (the station's voice gate and the transcription), `tools/qa-year-coverage.mjs` (4,860 charts across the three years, every unit found), `tools/qa-heluo.mjs` (the engine).
@@ -41,6 +41,7 @@ resolveYear(chart, { date, birthDate, hourUnknown, lived })
   lunar: 'The Fire Horse year begins at the start of spring, 4 February 2026. Lunar New Year follows on 17 February.',
 
   // depth 'portrait' and up
+  mantraTitle: 'A line to keep this year',   // 'The line of that year' for a lived year
   mantra:  'Someone is counting on you now. Stand where they can see you.',
   free:    [{ id, title, text, key }],        // 4 sections: feel, makeup, animal, seasons
   closing: 'You are allowed to take all the warmth this year offers you.',
@@ -52,7 +53,7 @@ resolveYear(chart, { date, birthDate, hourUnknown, lived })
   teaseAdvisor: '…',                          // shown to Seeker under the turning points. null for a lived year
 
   // depth 'advisor'
-  world:   { zh: '同人', number: 13, name: 'Fellowship', parts: [{ id, title, text, key }] },   // 10 parts
+  world:   { zh: '同人', number: 13, lines: [1,0,1,1,1,1], name: 'Fellowship', parts: [{ id, title, text, key }] },   // 10 parts
   own:     { zh: '大过', number: 28, lines: [0,1,1,1,1,0], line: 5, title: 'Your own sign this year',
              name: 'The Sagging Beam', text, lineTitle: 'Where you stand in it', lineText }
            // or { none: true, title, text } when the birth hour is not known

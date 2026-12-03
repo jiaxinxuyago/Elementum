@@ -9,6 +9,7 @@
 import { HS, EB, STEM_ELEM, HIDDEN_STEMS, getTenGod } from '../calculator.js';
 import { buildEnergyChart } from '../buildEnergyChart.js';
 import { periodOf, readPeriod } from './index.js';
+import { linesOf } from './heluo.js';
 
 const nextDay = (iso) => { const [y, m, d] = iso.split('-').map(Number); const t = new Date(y, m - 1, d + 1, 12); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, '0')}-${String(t.getDate()).padStart(2, '0')}`; };
 /** The twelve 节 months of the 立春 year holding a local date, from the 寅 month. */
@@ -92,4 +93,4 @@ export function turningPoints(ctx, date) {
 // 皇极经世 值年卦, entered for the years in scope (REA_20 §4a): [King Wen number, name]
 const WORLD = { 2024: [55, '丰'], 2025: [49, '革'], 2026: [13, '同人'], 2027: [19, '临'], 2028: [41, '损'], 2029: [60, '节'], 2030: [61, '中孚'], 2031: [54, '归妹'], 2032: [38, '睽'] };
 /** The world's sign for a 立春 year, or null outside the entered years. */
-export function worldSign(baziYear) { const w = WORLD[baziYear]; return w ? { number: w[0], zh: w[1], pillar: HS[(((baziYear - 4) % 10) + 10) % 10] + EB[(((baziYear - 4) % 12) + 12) % 12] } : null; }
+export function worldSign(baziYear) { const w = WORLD[baziYear]; return w ? { number: w[0], zh: w[1], lines: linesOf(w[0]), pillar: HS[(((baziYear - 4) % 10) + 10) % 10] + EB[(((baziYear - 4) % 12) + 12) % 12] } : null; }

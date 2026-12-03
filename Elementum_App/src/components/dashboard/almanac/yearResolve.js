@@ -7,7 +7,7 @@
 // A unit that is not written leaves its section out and is listed in
 // `missing`, so a year whose words are not written yet returns null.
 //   resolveYear(chart, { date, birthDate, hourUnknown }) →
-//     { sign, name, mantra, closing, free: [section], seeker: [section], turns, world: { zh, name, parts: [section] },
+//     { sign, name, lunar, mantraTitle, mantra, closing, free: [section], seeker: [section], turns, world: { zh, name, lines, parts: [section] },
 //       own: { zh, name, text, lineTitle, lineText } | { none, text }, teaseSeeker, teaseAdvisor, missing }
 // ===================================================================
 import { YEAR_UNITS } from '../../../content/year.js';
@@ -27,8 +27,9 @@ export function resolveYear(chart, opts = {}) {
   const period = periodOf('year', date); const r = readPeriod(ctx, period, { asOf: typeof date === 'string' ? date : undefined });
   const sign = yearSign(chart, date); const P = sign.pillar; const e = r.energy; const fn = lc(e.fn); const sg = SIGN(e.sign);
   // a year already lived is read in the past tense: its own units carry the prefix "lived." and nothing else is shown
-  // for it (owner YT5 A). Subtitles are shared.
-  const lived = !!opts.lived; const L = (key) => (lived && !key.startsWith('title.') ? `lived.${key}` : key);
+  // for it (owner YT5 A).
+  // A subtitle is shared with the present year unless it has a past-tense form of its own (lived.title.…).
+  const lived = !!opts.lived; const L = (key) => (!lived ? key : key.startsWith('title.') ? (YEAR_UNITS[`lived.${key}`] != null ? `lived.${key}` : key) : `lived.${key}`);
   const missing = []; const u = (key0) => { const key = L(key0); const t = YEAR_UNITS[key]; if (t == null) missing.push(key); return t ?? null; };
   const sec = (id, titleKey, textKey, extra = {}) => { const text = u(textKey); const title = u(titleKey); return text && title ? { id, title, text, key: textKey, ...extra } : null; };
 
@@ -59,7 +60,7 @@ export function resolveYear(chart, opts = {}) {
 
   // ── Advisor: the world's sign, then the reader's own (owner YT4 B). Neither describes the figure. ──
   const WORLD_PARTS = ['sign', 'mood', 'light', 'ends', 'work', 'gathers', 'heard', 'body', 'turns', 'asks'];
-  const world = sign.world ? { zh: sign.world.zh, number: sign.world.number, name: u(`worldname.${P}`), parts: WORLD_PARTS.map((k) => sec(`world.${k}`, `title.world.${k}`, `world.${P}.${k}`)).filter(Boolean) } : null;
+  const world = sign.world ? { zh: sign.world.zh, number: sign.world.number, lines: sign.world.lines, name: u(`worldname.${P}`), parts: WORLD_PARTS.map((k) => sec(`world.${k}`, `title.world.${k}`, `world.${P}.${k}`)).filter(Boolean) } : null;
   const h = sign.hexagram;
   // the reader's own sign is read for the year in progress and the year after, never for a year already lived
   const own = lived ? null : h
@@ -74,7 +75,7 @@ export function resolveYear(chart, opts = {}) {
   const lunar = lunarUnit ? lunarUnit.replace('{name}', yearName).replace('{start}', longDate(sign.start, true)).replace('{lny}', longDate(sign.lunarNewYear, false)) : null;
 
   const out = {
-    sign, lived, lunar, name: `The ${sign.element} ${sign.animal} year`, mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
+    sign, lived, lunar, name: `The ${sign.element} ${sign.animal} year`, mantraTitle: u('title.mantra'), mantra: u(`mantra.${P}.${fn}.${e.state}`), closing: u(`closing.${P}.${sg}`),
     free: free.filter(Boolean), seeker: seeker.filter(Boolean), turns: turnTitle ? { title: turnTitle, items: turns } : null,
     world: world && world.name && world.parts.length ? world : null, own,
     teaseSeeker: lived ? null : u(`tease.seeker.${P}`), teaseAdvisor: lived ? null : u(`tease.advisor.${P}`), missing,

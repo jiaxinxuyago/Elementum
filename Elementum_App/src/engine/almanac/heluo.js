@@ -54,6 +54,12 @@ export function hexOf(lines) {
   return { number, zh, upper, lower, lines: [...lines] };
 }
 
+/** The six lines (bottom to top, 1 = yang) of a hexagram by its King Wen number, or null. */
+export function linesOf(number) {
+  for (const upper of ORDER) { const i = GRID[upper].findIndex(([n]) => n === number); if (i >= 0) return [...TRI[ORDER[i]], ...TRI[upper]]; }
+  return null;
+}
+
 // 元堂 for hexagrams with one to five yang lines: [which kind, the nth of that kind from the bottom], by hour 子 to 亥
 const Y = (n) => [1, n]; const N = (n) => [0, n];
 const YUANTANG = {

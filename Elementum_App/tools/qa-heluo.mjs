@@ -39,6 +39,7 @@ eq('同人 六二', seq(TONGREN, 2, 1984, 6), ['乾', '履', '中孚', '损', '�
 // shape: sixty-four hexagrams numbered once each, the three 元, and every chart gives a line 1 to 6 for every year of 110
 const seen = new Set(); for (let i = 0; i < 64; i++) seen.add(hexOf([0, 1, 2, 3, 4, 5].map((b) => (i >> b) & 1)).number);
 eq('sixty-four numbers', seen.size, 64);
+{ const { linesOf } = await import('../src/engine/almanac/heluo.js'); let ok = 0; for (let n = 1; n <= 64; n++) if (hexOf(linesOf(n)).number === n) ok++; eq('linesOf round trip', ok, 64); eq('同人 lines', linesOf(13), [1, 0, 1, 1, 1, 1]); }
 eq('三元', [1864, 1923, 1924, 1983, 1984, 2043, 2044].map(yuanOf), [0, 0, 1, 1, 2, 2, 0]);
 const HS = '甲乙丙丁戊己庚辛壬癸'; const EB = '子丑寅卯辰巳午未申酉戌亥'; let charts = 0;
 for (let y = 0; y < 60; y += 7) for (let m = 0; m < 60; m += 11) for (let d = 0; d < 60; d += 13) for (let h = 0; h < 12; h++) for (const sex of ['male', 'female']) for (const risingHalf of [true, false]) {
