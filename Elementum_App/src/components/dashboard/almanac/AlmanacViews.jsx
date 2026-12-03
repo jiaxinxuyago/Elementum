@@ -534,7 +534,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
       </div>
       <Leaves id={`almanac-year-${item.which}`} title={y.name}>
         <div className="al-card yr-sec yr-first">
-          {y.mantra ? <p className="yr-mantra"><small>{item.lived ? 'The line of that year' : 'A line to keep this year'}</small>{y.mantra}</p> : null}
+          {y.mantra ? <p className="yr-mantra"><small>{y.mantraTitle || (item.lived ? 'The line of that year' : 'A line to keep this year')}</small>{y.mantra}</p> : null}
           <Meter lift={m.lift} />
           {y.free[0] ? <><h3>{y.free[0].title}</h3><p className="al-t">{y.free[0].text}</p></> : null}
         </div>
@@ -547,7 +547,7 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
         {full && y.turns?.items?.length ? <div className="al-card yr-sec"><h3>{y.turns.title}</h3>
           <div className="yr-turns">{y.turns.items.map((t) => <div key={t.start} className="yr-turn"><span className="d">{fmt(t.start)}<i>to {fmt(t.end)}</i></span><p className="al-t">{t.text}</p></div>)}</div></div> : null}
         {full && !adv && y.teaseAdvisor ? <div className="al-card al-lock yr-tease"><h3>The year’s two signs</h3><p className="al-t">{y.teaseAdvisor}</p><button type="button" onClick={() => openUpgrade?.('Advisor')}>Open with Advisor</button></div> : null}
-        {adv && y.world ? <div className="al-card yr-sec yr-sign"><div className="yr-signrow"><Hexagram lines={HEX_LINES[y.world.number]} /><div><small>{y.world.parts[0]?.title || 'The world’s sign'}</small><b>{y.world.name}<span>{y.world.zh}</span></b></div></div>{y.world.parts[0] ? <p className="al-t">{y.world.parts[0].text}</p> : null}</div> : null}
+        {adv && y.world ? <div className="al-card yr-sec yr-sign"><div className="yr-signrow"><Hexagram lines={y.world.lines || HEX_LINES[y.world.number]} /><div><small>{y.world.parts[0]?.title || 'The world’s sign'}</small><b>{y.world.name}<span>{y.world.zh}</span></b></div></div>{y.world.parts[0] ? <p className="al-t">{y.world.parts[0].text}</p> : null}</div> : null}
         {adv && y.world ? y.world.parts.slice(1).map(sec) : null}
         {y.own && !y.own.none ? <div className="al-card yr-sec yr-sign"><div className="yr-signrow"><Hexagram lines={y.own.lines} mark={y.own.line} /><div><small>{y.own.title}</small><b>{y.own.name}<span>{y.own.zh}</span></b></div></div>
           {adv ? <><p className="al-t">{y.own.text}</p><h3>{y.own.lineTitle}</h3><p className="al-t">{y.own.lineText}</p></> : <button type="button" className="yr-signlock" onClick={() => openUpgrade?.('Advisor')}><Use id="ico-lock" />Read your sign with Advisor</button>}</div> : null}

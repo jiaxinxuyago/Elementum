@@ -542,3 +542,8 @@ The owner's words: "After addressing the feedbacks from above. Deliver to me a f
 - Same link: https://claude.ai/artifact/MjSF18ArTXyDNGygSThVmS. 79 screens, all captured again from the dev build at main 77bb1c1 (golden chart, 390x844). Twelve sections in journey order: first run, the revelation, Your reading, the five energy pages, the Almanac hub and a day card by card, a month, the Year page by tier, Guidance and its readings, the Blueprint, the Guide and the Codex, compatibility, profile and the birth chart.
 - Open rulings carried on the page: UX1 to UX7 (this round), GD11 to GD14, MET1, MET2, MET4, MET5 with YP1, MET6, RV4. MET3 and MET7 are overtaken by the owner's two-marks rule and by UX4.
 - Rebuild: capture jobs `map`, `rv`, `en`, `yp`, `yp2`, `ux` into `map2`, then `build-map2.py`, in the session scratchpad (not in the repo).
+
+### Build note, 2026-12-03: the Year page reads the station's label and the sent lines
+
+- The year-reading session answered the four points of `03_FROM_THE_DESIGN_DIRECTOR.md` (its commit 0d8a553, reply in `04_REPLY_TO_THE_DESIGN_DIRECTOR.md`). The Year page now reads `mantraTitle` for the label over the line to keep, and `world.lines` for the world's figure. Both fall back to what the screen did before. Past-tense subtitles for a lived year arrive in the section titles with no change on this side.
+- From that reply, for a later pass: a Seeker reading shows at most four reactions, and the rest can sit behind a tap if the layout asks for a second list. Not asked for yet.
