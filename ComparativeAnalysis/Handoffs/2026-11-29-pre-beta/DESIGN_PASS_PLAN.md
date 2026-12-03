@@ -796,3 +796,9 @@ The owner's words, sent with the "How you two measure" panel: "Who gives more is
 The owner's words: "Chemistry, Comfort, Trust, Growth, Lasting, plus who gives and who leads".
 
 - **CM3, ruled.** Compatibility is measured by five levels, Chemistry, Comfort, Trust, Growth and Lasting, and two places between the two people, Who gives and Who leads. The other threads and the other collections are not built further.
+
+### Owner's direction, 2026-12-03 (IC2, icons for the compatibility measures)
+
+The owner's words: "Can we give iconography for these metrics as well?"
+
+- **IC2.** The seven compatibility measures (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) each get an icon, in the line of the domain icons and the day measure icons, added to the library's iconography page.
