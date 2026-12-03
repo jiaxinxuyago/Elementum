@@ -268,8 +268,12 @@ export function AcrossChart({ name, L, today, Use, onChapters, onToday }) {
       {dec.length ? (
         <button type="button" className="v5-arow" onClick={onChapters}>
           <span className="v5-alab">When it comes</span>
-          <span className="v5-aval">{L.strip.map((s) => <span key={s.startAge} className={cap(s.el) === name ? 'on' : ''}><InkDot el={s.el.toLowerCase()} size={cap(s.el) === name ? 26 : 18} Use={Use} /><small>{s.startAge}</small></span>)}</span>
-          <span className="v5-anote">{dec.length === 1 ? `Your decade from ${dec[0].startAge} carries ${name}.` : `Your decades from ${dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1')} carry ${name}.`}</span>
+          {/* LCV2 (owner 2026-12-03): "the user won't be able to understand these represent age". Under the switch the row says AGE,
+              and the line under it says "from age". The live wording is unchanged. */}
+          <span className={`v5-aval${DP2 ? ' aged' : ''}`}>{DP2 ? <em className="v5-aage">Age</em> : null}{L.strip.map((s) => <span key={s.startAge} className={cap(s.el) === name ? 'on' : ''}><InkDot el={s.el.toLowerCase()} size={cap(s.el) === name ? 26 : 18} Use={Use} /><small>{s.startAge}</small></span>)}</span>
+          <span className="v5-anote">{DP2
+            ? (dec.length === 1 ? `Your ten years from age ${dec[0].startAge} carry ${name}.` : `Your decades from ages ${dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1')} carry ${name}.`)
+            : (dec.length === 1 ? `Your decade from ${dec[0].startAge} carries ${name}.` : `Your decades from ${dec.map((d) => d.startAge).join(', ').replace(/, ([^,]*)$/, ' and $1')} carry ${name}.`)}</span>
         </button>
       ) : null}
       {hits.length ? (

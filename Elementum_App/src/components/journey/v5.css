@@ -158,3 +158,6 @@
    type chips sit under it as the doors. Order only: the same parts and the same words. */
 .dp1 .jny .v5-hub > .v5-id{ order:0; } .dp1 .jny .v5-hub > .v5-mani{ order:1; } .dp1 .jny .v5-hub > .mg-wtile{ order:2; } .dp1 .jny .v5-hub > .ty-chips{ order:3; } .dp1 .jny .v5-hub > *{ order:4; }
 .dp1 .jny .v5-hub > .v5-id{ order:0; } .dp1 .jny .v5-hub > .v5-mani{ order:1; } .dp1 .jny .v5-hub > .mg-wtile{ order:2; } .dp1 .jny .v5-hub > .ty-chips{ order:3; }
+/* LCV2 (owner 2026-12-03, behind the design switch): the decades read as ages */
+.jny .v5-aval.aged{ align-items:flex-end; }
+.jny .v5-aage{ font-style:normal; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:1.6px; text-transform:uppercase; color:var(--inkLight); margin-right:4px; padding-bottom:1px; }

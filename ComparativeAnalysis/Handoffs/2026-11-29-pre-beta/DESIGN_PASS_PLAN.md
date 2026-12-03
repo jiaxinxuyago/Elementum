@@ -847,3 +847,5 @@ The owner's words, sent with the chapter pages (the three-segment lift meter and
 
 - **LCV1.** The dashes go. How much a chapter lifts or weighs, and how much weight each part of life carries in it, get marks a reader understands at a glance.
 - **LCV2.** The decades read plainly as ages.
+- The owner added: "For the generated scripts audit, we also need to include image and icon assets as varaints as well that take into accounts for the massive template generation".
+- **CB5.** The audit inventories every painting and icon as a variant set too: what each field's picture varies by, how many exist against how many that needs, what a reader sees where one is missing, and what the missing sets take to make.
