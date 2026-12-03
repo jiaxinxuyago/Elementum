@@ -994,3 +994,11 @@ Gates in a clean checkout: eslint 0 errors, regression, build, check exit 0, jou
 - Nothing scrolls at 667, 740 or 844.
 - Files: `dashboard/CompatFriendB1.jsx`, `dashboard/compatFriendB1.css` (new), `dashboard/CompatFriendFlow.jsx` (the switch only).
 - Not done: the day wheel still offers 31 days in every month, as before. "Them" still stands on the measure thread ends and the tie lines. The circle still holds one person.
+
+### MAP3 delivered, 2026-12-03 evening: App Map, version 3, same link
+
+https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J (Version 3). 230 real screens from the dev build at 390 by 844, 18 journeys plus the motion section, 7.5 MB. Every reading is shown page by page as it is read. Captured from a clean checkout at `0d5b354`, with the add-a-person pages added from the build of `12068e3`.
+
+Holds: first run and the revelation (reused, unchanged), the reading tab, the energy sheet and the way out, all five energies (tiles, three own pages, five or six function pages, and the pills direction), the Day Master reading, the Guidance hub, the domains, Life Chapters, Stars, the Blueprint, the Mentor and the Codex, the Almanac hub, day, month and year, compatibility with the new add-a-person steps, and the profile. Top block: what changed since the last map. Then fourteen rulings of this round, the ruled list, and what is not done.
+
+Known limits of the page: the decade tile opens Life Chapters and has no page of its own. Earth's sheet was opened directly for the capture. The motion sweep (MO2) was still running when it was published, so its fixes are not described on it yet.
