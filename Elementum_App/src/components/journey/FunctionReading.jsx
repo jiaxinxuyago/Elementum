@@ -10,30 +10,17 @@
 // shows a pop-up or a CTA for the readings. Hence we can have keywords,
 // metric analysis and remedy in separated pages not mingled together."
 //
-//   FunctionPages   DIRECTION 1, the design director's pick: a guided
-//                   run of paper pages read through the card reader,
-//                   as the Day Master reading is. What it is (with the
-//                   painting large), how it shows (the keywords, never
-//                   a paragraph cut by a page), how it measures, what
-//                   to do. One job a page.
-//   FunctionPills   DIRECTION 2: one page. The keywords are pills that
-//                   open their reading in the sheet the live app
-//                   already has. The measures and the remedy are two
-//                   rows that open in place.
-//
-// The dev build picks one with localStorage 'elm.dev.fn' = 'pills'.
-// The one not chosen is deleted once the owner rules. Every word is the
-// corpus's own. Nothing is rewritten.
+// FP1 A (owner 2026-12-03): the guided pages. A run of paper pages read
+// through the card reader, as the Day Master reading is: what it is (with
+// the painting large), how it shows (the keywords, never a paragraph cut by
+// a page), how it measures, what to do. One job a page. The pills direction
+// that was shown beside it is deleted. Every word is the corpus's own.
 // ===================================================================
-import { useState } from 'react';
-import { DP2 } from '../../designPass.js';
 import { MeasureDeep } from './MetricBars.jsx';
 import { BrushLevel } from '../shared/InkMarks.jsx';
 import { RemedyDeep } from './EnergyJourney.jsx';
 import '../shared/paperPage.css';
 import './functionReading.css';
-
-export const FN_PICK = (() => { try { return (DP2 && typeof localStorage !== 'undefined' && localStorage.getItem('elm.dev.fn')) || 'pages'; } catch { return 'pages'; } })();
 
 const sentences = (t) => ((t || '').match(/[^.!?]+[.!?]+/g) || [t || '']).map((x) => x.trim());
 const kwRows = (s, r) => { const rows = s.fnReading?.ledger || []; return rows.length ? rows.map((row) => ({ word: row.word, text: row.text })) : (r?.adj || []).map((a) => ({ word: a, text: '' })); };
@@ -104,42 +91,6 @@ export function FunctionPages({ s, r, pole, strip, pill, tryLine, onEnergy, onDo
           <RemedyDeep s={s} pole={pole} pill={pill} tryLine={tryLine} onEnergy={onEnergy} onDomain={onDomain} Use={Use} InkDot={InkDot} DOM={DOM} />
         </section>
       )}
-    </div>
-  );
-}
-
-function OpenRow({ on, onToggle, title, Use, children }) {
-  return (
-    <div className={`fnq-row${on ? ' open' : ''}`}>
-      <button type="button" className="fnq-head" aria-expanded={on} onClick={onToggle}>
-        <b>{title}</b><Use id="ico-chev-r" className="fnq-go" />
-      </button>
-      {on ? <div className="fnq-body">{children}</div> : null}
-    </div>
-  );
-}
-
-export function FunctionPills({ s, r, pole, strip, pill, tryLine, onEnergy, onDomain, onKeyword, Use, InkDot, DOM }) {
-  const [open, setOpen] = useState(null);   // 'measures' | 'remedy'
-  const fr = s.fnReading; if (!fr) return null;
-  const down = pole === 'friction';
-  const rows = kwRows(s, r);
-  return (
-    <div className="fnp fnq paper">
-      <Opening s={s} down={down} strip={strip} Use={Use} />
-      {rows.length ? (
-        <div className="fnq-kws">
-          <span className="paper-ey">In you it shows as</span>
-          <span className="fnq-pills">{rows.map((c) => (
-            <button key={c.word} type="button" className="fnq-pill" aria-haspopup="dialog" disabled={!c.text} onClick={() => onKeyword(c)}>{c.word}<span aria-hidden="true">+</span></button>
-          ))}</span>
-          <span className="fnq-hint">Tap a keyword to read it.</span>
-        </div>
-      ) : null}
-      <OpenRow on={open === 'measures'} onToggle={() => setOpen(open === 'measures' ? null : 'measures')} title={`How your ${s.fnLabel} measures`} Use={Use}><MeasureDeep mt={fr.metrics} fnLabel={s.fnLabel} /></OpenRow>
-      <OpenRow on={open === 'remedy'} onToggle={() => setOpen(open === 'remedy' ? null : 'remedy')} title={pole === 'friction' ? 'The remedy' : pole === 'balanced' ? 'How to keep it' : 'How to grow it'} Use={Use}>
-        <RemedyDeep s={s} pole={pole} pill={pill} tryLine={tryLine} onEnergy={onEnergy} onDomain={onDomain} Use={Use} InkDot={InkDot} DOM={DOM} />
-      </OpenRow>
     </div>
   );
 }

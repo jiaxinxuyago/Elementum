@@ -28,7 +28,7 @@ import { TIER_PRICES } from '../../infra/pricing.js';
 import { STEM_CARD_DATA } from '../../content/index.js';
 import { downloadCardPng, shareCard, copyText } from '../../lib/cardExport.js';
 import MetricBars, { MeasureDeep } from './MetricBars.jsx';
-import { FunctionPages, FunctionPills, EnergyPages, FN_PICK } from './FunctionReading.jsx';
+import { FunctionPages, EnergyPages } from './FunctionReading.jsx';
 import RunSequence from './RunSequence.jsx';
 
 import { APP_URL, APP_HOST } from '../../infra/index.js';
@@ -55,7 +55,7 @@ import { K2_FUNCTIONS } from '../../content/k2.js';
 import { JOURNEY_DEFS } from './journeyDefs.js';
 import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
-import { EnergyLadder, EnergyMeasure, EnergyTile, FunctionTile, RemedyDeep, remedyTease, RelationMark, PAIR_ART, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
+import { EnergyLadder, EnergyMeasure, EnergyTile, FunctionTile, RemedyDeep, remedyTease, RelationMark, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
 import { WheelMotion, WheelFocus, wheelSeat } from './WheelMotion.jsx';
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
@@ -1165,9 +1165,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                 {DP2 && elSec === 'mech' ? (
                   <LeafReader key={`en-${elScreen.el}`} id={`en-${elScreen.el}`} title={elScreen.elName} track={false} minChars={200} Use={Use} units=".enp-page">
                     <EnergyPages InkDot={InkDot} Use={Use}
-                      art={!m.byEl[elScreen.el].isCore
-                        ? <ArtSlot src={PAIR_ART(m.stemId, elScreen.el)} className="paper-art" alt={`${elScreen.mech?.eq || elScreen.elName}, painted`} fallback={stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null} />
-                        : stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null}
+                      art={/* ASR-1 A (owner 2026-12-03): the scroll strip stands for all fifty cells, so every Day Master's page looks alike */
+                        stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null}
                       eyebrow={`${elScreen.name} AND YOU`} head={merged?.rows[elScreen.el]?.head || elScreen.elName}
                       mark={m.byEl[elScreen.el].isCore || !elScreen.mech ? <RelationMark core el={elScreen.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} /> : <RelationMark a={elScreen.mech.a} b={elScreen.mech.b} verb={elScreen.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} />}
                       nature={merged ? <EnergyRungs pick={[0]} stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
@@ -1194,15 +1193,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     )}
                   </div>
                 )}
-                {/* FP1 (owner 2026-12-03): the function's reading in two directions for the owner's ruling. The guided pages
-                    are the default. localStorage 'elm.dev.fn' = 'pills' shows the other. */}
-                {DP2 && elSec === 'fn' && elScreen.fnReading && merged && FN_PICK === 'pills' ? (
-                  <FunctionPills s={elScreen} r={m.byEl[elScreen.el]} pole={merged.rows[elScreen.el].pole} strip={stripArt(dmStem, elScreen.el)} pill={<Pill row={merged.rows[elScreen.el]} it Use={Use} />}
-                    tryLine={ladderTry(merged.rows[elScreen.el].fn, merged.rows[elScreen.el].pole, merged.rows[elScreen.el].volume)}
-                    onEnergy={(el) => goElement(el)} onDomain={(d) => openDomain(d, 'elsec')} Use={Use} InkDot={InkDot} DOM={DOM}
-                    onKeyword={(c) => setKwOpen({ word: c.word, text: c.text, pole: merged.rows[elScreen.el].pole === 'friction' ? 'friction' : 'catalyst', fnLabel: elScreen.fnLabel, fnKey: elScreen.fnKey, elName: elScreen.elName })} />
-                ) : null}
-                {DP2 && elSec === 'fn' && elScreen.fnReading && merged && FN_PICK !== 'pills' ? (
+                {/* FP1 A (owner 2026-12-03): the function's reading is a guided run of pages. */}
+                {DP2 && elSec === 'fn' && elScreen.fnReading && merged ? (
                   <LeafReader key={elScreen.el} id={`fn-${elScreen.el}`} title={`${elScreen.elName} is your ${elScreen.fnLabel}`} track={false} minChars={200} Use={Use} units=".fnp-page">
                     <FunctionPages s={elScreen} r={m.byEl[elScreen.el]} pole={merged.rows[elScreen.el].pole} strip={stripArt(dmStem, elScreen.el)} pill={<Pill row={merged.rows[elScreen.el]} it Use={Use} />}
                       tryLine={ladderTry(merged.rows[elScreen.el].fn, merged.rows[elScreen.el].pole, merged.rows[elScreen.el].volume)}
@@ -1483,7 +1475,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         {elPositions.map((p) => (
                           <div className={`elpos-row acc${posOpen === p.id ? ' open' : ''}`} key={p.id}>
                             <button className="elpos-head" aria-expanded={posOpen === p.id} onClick={() => { setDeepOpen(false); setPosOpen((v) => (v === p.id ? null : p.id)); }}>
-                              {EJ_LIVE ? <ArtSlot src={PERSONA_ART(p.god || '')} className="ej-seal" alt={p.term} /> : null}
+                              {EJ_LIVE && !DP2 ? <ArtSlot src={PERSONA_ART(p.god || '')} className="ej-seal" alt={p.term} /> : null}{/* ASR-2 A: hidden until a set exists */}
                               <span className="elpos-slot">{p.slotZh}</span>
                               <span className="elpos-term">{p.term}<span className="elpos-zh">{p.termZh}</span></span>
                               <Use id="ico-chev-r" className="elpos-chev" />

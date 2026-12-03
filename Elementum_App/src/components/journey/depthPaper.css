@@ -231,9 +231,6 @@
 .jny .dpp-chapters .lc-beads .ink-count > i.on, .jny .dpp-chapters .lc-beads .ink-count > i.now{ width:7px; height:7px; background:#2f2a24; box-shadow:none; }
 .jny .dpp-chapters .lc-boardcap{ margin:2px 2px 0; font-family:'EB Garamond',Georgia,serif; font-size:14px; line-height:1.4; color:var(--inkLight); }
 /* the other mark tried: the sign's own ring, brushed round as far as the weight goes */
-.jny .dpp-chapters .lc-boardv.arc .lc-dom.lit .lc-ring{ border-color:transparent; background:none; color:var(--ink); }
-.jny .dpp-chapters .lc-boardv.arc .lc-ring .lc-arc{ position:absolute; inset:-3px; width:calc(100% + 6px); height:calc(100% + 6px); overflow:visible; color:#2f2a24; }
-.jny .dpp-chapters .lc-boardv.arc .lc-dom.lit .lc-ring::before{ content:""; position:absolute; inset:-1px; border-radius:50%; border:1px solid rgba(47,42,36,.14); }
 /* the decades as an age line */
 .jny .dpp-chapters .lc-ages{ display:flex; align-items:stretch; gap:0; margin:2px 0 20px; }
 .jny .dpp-chapters .lc-agelab, .jny .dpp-chapters .lc-age{ display:grid; grid-template-rows:24px 13px 16px 12px; row-gap:2px; justify-items:center; align-items:center; }

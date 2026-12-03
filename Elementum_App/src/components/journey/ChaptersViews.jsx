@@ -55,27 +55,23 @@ function Lift({ lift, label = true }) {
 }
 // LCV1: how much of a chapter each part of life carries. The weight runs 0 to 4 (the energy's own domains 2, the
 // ground's 1, the gate's 1), so four beads, none lost. A part that carries something stands in full ink with its beads
-// under it. A part that carries nothing is pale and has none. `elm.dev.lcw = 'ring'` shows the other mark tried:
-// the sign's own ring, brushed round as far as the weight goes.
+// under it. A part that carries nothing is pale and has none. Beads, not the ring that was tried (LCV3 A, owner 2026-12-03).
 const BOARD_MAX = 4;
-const LCW = (() => { try { return (DP2 && typeof localStorage !== 'undefined' && localStorage.getItem('elm.dev.lcw')) || 'beads'; } catch { return 'beads'; } })();
 function BoardPaper({ board, picks, onOpenDomain, Use }) {
-  const ring = LCW === 'ring'; const C = 2 * Math.PI * 16;
   return (
     <>
-      <div className={`lc-board lc-boardv${ring ? ' arc' : ''}`}>
+      <div className="lc-board lc-boardv">
         {board.map(({ domain, w }) => (
           <button type="button" key={domain} className={`lc-dom${w ? ' lit' : ' off'}${picks.includes(domain) ? ' pick' : ''}`} aria-label={`${domain}: ${w} of ${BOARD_MAX}`} onClick={() => onOpenDomain(domain)}>
             <span className="lc-ring">
-              {ring && w ? <svg className="lc-arc" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeDasharray={`${(C * Math.min(w, BOARD_MAX)) / BOARD_MAX - (w >= BOARD_MAX ? 0 : 3)} ${C}`} transform="rotate(-90 18 18)" filter="url(#ink-rough2)" /></svg> : null}
               <Use id={DOMI[domain]} />
             </span>
             <span className="lc-dn">{domain}</span>
-            {ring ? null : <span className="lc-beads">{w ? <BeadCount k={Math.min(w, BOARD_MAX)} n={BOARD_MAX} /> : null}</span>}
+            <span className="lc-beads">{w ? <BeadCount k={Math.min(w, BOARD_MAX)} n={BOARD_MAX} /> : null}</span>
           </button>
         ))}
       </div>
-      <p className="lc-boardcap">{ring ? 'The fuller the ring, the more of this chapter lands there.' : 'The beads count how much of this chapter lands in each part of your life.'}</p>
+      <p className="lc-boardcap">The beads count how much of this chapter lands in each part of your life.</p>
     </>
   );
 }

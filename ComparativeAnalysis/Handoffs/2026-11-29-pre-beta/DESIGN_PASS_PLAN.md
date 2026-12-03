@@ -1276,3 +1276,11 @@ The 38 reading icons, variation B, are in the app everywhere behind the design s
 - The frame icons are kept. The one drift is fixed under the switch: all three copies of the lock draw the journey's lock.
 - Proof. Switch off: byte-identical icons on all five snapshot screens, 0 symbols changed. Switch on: only the reading icons, the lock and the compatibility icons changed. Census of the running build over 5 runs (three tiers, three charts, eight Almanac dates): 509 sightings of a reading icon, all the new drawing, 0 old drawings still rendering, all 38 seen, 0 page errors.
 - Gates on the whole tree, run by the director after the builder: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean, the switch-off view shows the older pages, the tap-out still closes.
+
+### Ruled clean-up built, gated and pushed, 2026-12-03, dev only
+
+- **FP1 A.** The function's reading is the guided pages only. The pills direction (`FunctionPills`, `FN_PICK`, `elm.dev.fn`) and its styles are deleted.
+- **LCV3 A.** Life Chapters keeps the beads. The ring alternative (`elm.dev.lcw`) and its styles are deleted.
+- **ASR-1 A.** Under the switch, every Day Master's energy page shows its scroll strip. The wide pair painting is no longer read there, so the Blade's pages now look like every other Day Master's. The pair paintings stay on disk: the live site's older page still reads them.
+- **ASR-2 A.** Under the switch, the persona seal slot is hidden until a set exists. The live site is unchanged.
+- Gates in a clean checkout: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean, the switch-off view shows the older pages. The Blade's Fire and Earth pages were checked on the build: the strip shows, three pages each, no page error.
