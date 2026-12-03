@@ -296,3 +296,72 @@ Open, for the owner or the content side:
 Not verified: no re-score yet and no independent reading of the landed pages; the screens were not opened in a browser (the note still renders through the unchanged `DepthViews.jsx`).
 
 Reverse by: restore a unit from `__ore.retired` (search "Beta 1 content audit, ruling"), remove the two `.lived` keys, then rerun the generator and the twins. The resolver falls back to the present note when a `.lived` key is missing.
+
+## Life Chapters batch
+
+Landed 2026-12-03 by the coordinator's landing session, under the owner's rulings of 2026-12-01 (CS-ALL A: P-1 to P-4, LC-1 to LC-6; `RULINGS.md`) after the audit closed on 2026-12-03. This is the rewrite batch for the MAJOR and MINOR findings, not a TWEAK set. The rows are not listed here: `life-chapters/batch.json` holds the writer's 313 rows on existing keys, `life-chapters/batch-new-keys.json` the 70 new lines, `life-chapters/batch-coordinator-rows.json` the 2 lines changed at landing, and `life-chapters/batch-landed.json` the set exactly as it stands in the station (383 rows, each with old, new and note). `life-chapters/BATCH_REPORT.md` is the writer's report. Every row is in `TEMPLATED/tpl_chapters.json`: the year landings named `TEMPLATED tpl_almanac · land.year.*` are stored there too.
+
+| | Rows |
+|---|---|
+| `batch.json`, landed | 313 of 313 |
+| `batch.json`, dropped | 0 |
+| `batch-new-keys.json`, landed | 70 of 70, two of them with a changed text (below) |
+| Units replaced in the station | 313 of 484 |
+| New keys | 70; the station holds 554 units |
+
+Rows per ruling (a row often carries several, so the counts overlap):
+
+| Ruling | Finding | Rows on existing keys | New keys |
+|---|---|---|---|
+| P-1 | LC-B3 | 15 | |
+| P-2 | LC-B2 (landings), LC-B4 (welcome lines) | 34 | |
+| P-3 | LC-B1 | | 28 (10 `decade.<dir>.early.now`, 18 `land.year.<kind>.<gate>.early`) |
+| P-4 | LC-B7 | 167 | |
+| LC-1 | LC-B5 | 9 | |
+| LC-2 | LC-B6 | 20 | 32 (20 ground `.b`, 12 landing `.b`) |
+| LC-3 | LC-B8 | 3 | 10 (`decade.<dir>.teen.a`) |
+| LC-4 | LC-B9 | 39 | |
+| LC-5 | LC-B10 | 16 | |
+| LC-6 | LC-B11 | 65 | |
+| MINOR | REPORT part 4 | 74 | |
+| Gate fix | the Almanac gate's H1 check | 2 (`land.year.bind.hour`, `land.year.punish.month`) | |
+
+The coordinator's decisions on BATCH_REPORT part 5:
+- **5.1** `land.year.clash.month.early`: the writer's passing version landed, not the owner's sample, which fails the Almanac gate's H1 check on "around you". Sample: "You find school changing sharply around you this year, in a class or among friends, and take it one week at a time." Landed: "You find school changing sharply this year, in a class or among friends, and take it one week at a time."
+- **5.2** "pace" stays as written in the five sample lines.
+- **5.3** the Body amount phrase stays varied as written.
+- One more line changed at landing: `action · decade.grow.teen.a` said "a first Saturday job", and the gate's child-word check, now applied to the teen lines, refuses "job". It reads "weekend work that paid". Not an owner sample.
+The other 31 sample lines stand in the station word for word.
+
+How: `life-chapters/batch_land.py --write` asserted that every row's old text was the live text at its key, replaced each unit in place (the file's indent and key order kept; a re-dump reproduced the station byte for byte before the change), appended the 70 new keys, moved the 313 old texts to `candidates.__ore.retired` with `replaced_by` "Beta 1 content audit, ruling <codes> (<row id>)", and added one `$provenance` row. Then `build-chapters-content.mjs` and `build-template-twins.mjs`. `build-almanac-content.mjs` and `build-push-copy.mjs` do not read these keys (Your Almanac reads the year lines and landings from the Life Chapters module), so they were not rerun; `build-almanac-content.mjs --check` is current.
+
+The section gate (`Evaluations/humanized-2026-11-29/life-chapters/batch/gate.mjs`) now holds the rules of BATCH_REPORT 5.4:
+- **LC-4:** no `on {el}` unless the word before it is a form of draw or lean, and no `under {el}`, `bring {el}` (also "brought you {el}"), `shaped by {el}` or `the whole of the {el}`. Checked on every unit.
+- **P-2:** the last sentence of a year line opens on "You".
+- **teen** is a tense: a `.teen.a` line is held to the lived rules (no present-tense opening, no "will") and to the child-word check.
+- The child-word check also reads a key that ends on `.early`, so the child landings are held to it.
+- **The one exemption:** a landing whose key ends on `.early` is this year's line for a reader under sixteen, so it is no longer read as a lived line.
+The live station before the batch fails the new rules on 46 units; the landed station passes. The per-page check (`life-chapters/batch-tools/page-check.mjs`) stays a script and is not in the gate: it reads pages composed by the app's resolver (`pages.mjs`), not station units, and it would fail today on the "pace" pages that decision 5.2 leaves.
+
+Code, the four reads the new keys need (`Elementum_App/src/components/reading/chaptersResolve.js`; one line in `src/components/dashboard/almanac/almanacResolve.js`). Each falls back to the line read before when its key is missing. Regression cases in `tools/qa-depth-golden.mjs` ("LC batch", each with a missing-key case) and `tools/qa-almanac-golden.mjs`. Before and after as text, one chart each, in `life-chapters/resolver/` (script `lc_dump.mjs`):
+1. **A reader under sixteen reads `decade.<dir>.early.now` for the decade they are in.** Born 2012-04-12, aged 14 (`early-2012-04-12.*.txt`). Before: "You live this decade with Water, your own energy, and your chart is glad of it. You stand straighter among peers and hold ground you once gave away. …" After: "This decade gives you more of Water, your own energy, which your chart wants. You hold your own in class and on a team and say what you think when friends disagree. …"
+2. **A year lived under sixteen shows its landing in the child form, `land.year.<kind>.<gate>.early`,** where one is written (the Year, Month and Day Gates), and still none at the Hour Gate. Same chart, 2027 at 15. Before: no landing. After: "Joins your Day Gate · You see more people coming and going through your home this year, and find where your own corner fits among them." Your Almanac's Year page reads the same key for a reader under sixteen (born 2011-05-16, `early-2011-05-16.*.txt`): before "You draw a partner or the household closer this year, and the life you share at home takes a firmer shape.", after "You grow closer to the people you live with this year, and take a bigger part in how the days at home go."
+3. **A lived decade that began at 11 to 15 reads `decade.<dir>.teen.a`.** Born 1990-05-04, the decade from 11 (`teen-1990-05-04.*.txt`). Before: "You met Water in these years through a job that paid for effort. You learned to handle money, and it stayed handled." After: "In those years you met Water in weekend work that paid, a team to help run or money you saved yourself. You liked earning your own way and kept at it." The teen decade takes no a or b from the lived lines, so the decade from 21 now reads `lived.a` where it read `lived.b`.
+4. **The second use of one key on a page reads `.b`.** Ground lines, counted over the four chapters in order and then the current decade: born 1951-08-04 (`ground-b-1951-08-04.*.txt`), the Rising Chapter read the Early Chapter's line again ("You worked a little harder for that help in those years, because the Wood spent some of its strength holding down the Earth underneath.") and now reads "You topped up that help with work of your own then, since holding down the Earth underneath took some of the Wood." Year landings: born 1954-05-22 (`land-b-1954-05-22.*.txt`), 2030 repeated 2026's "You help shape a plan this year that draws your wider family together, with old ties gathering around it." and now reads "You are asked into a plan that gathers your wider family this year, and give it the time you choose." A third use reads the base line again (no `.c` is written).
+
+Gates, all run with the landed set and the code in place: section gate `--all` PASS, 554 units (`life-chapters/batch-landed-units.json` is the station in the gate's shape). Almanac gate over the 66 year landings PASS (`batch-landed-land.json`). `export-reading-templates.mjs --check` in sync. `voice-audit.mjs` clean. `npm run check` exit 0. `qa-reading-coverage.mjs --n 1200` PASS, 0 failing lines on every section (Life Chapters 0 of 42,122), and `--n 600 --from 2010 --to 2026` PASS (Life Chapters 0 of 22,437). `npm run build` exit 0.
+
+Re-score pages: `life-chapters/rescore/` (`pages.json`, `pages/`, `groups/`, `mechanical.json`, built by `pages.mjs --surface chapters` and `rescore/build.mjs`): 120 pages and the unreached page, 19 of them readers under sixteen; every section equals the station. The first audit's `life-chapters/pages`, `groups` and `audit` are untouched. The assembler picks its births by a greedy cover of the units, so with 70 new keys the set grew from 111 to 120 pages and the page ids do not map across. Your Almanac's Year pages are rebuilt in `almanac/rescore/` (20 pages, no groups; none of them shows a child landing).
+
+Open, for the owner or the content side:
+- **The per-page check on the rebuilt pages: 109 of 120 clean, 11 with a third use.** Ten are "pace" (decision 5.2). Two more come from sample lines that no page showed before the resolver read them: L054 (aged 67) opens three decade lines "In these years", one of them the sample `order · decade.release.teen.a`; L104 (aged 12) says "your chart does better without" three times, one of them the sample `action · decade.release.early.now`. Both samples stand as written.
+- **A ground key still shows three times on 6 of the 120 pages** (`presses.grow` twice, `matches.release` twice, `resists.grow`, `feeds.release`): the third use repeats the first line. A `.c` line for those four keys would clear it; the resolver would need one more step to read it.
+- **58 units are reached by no re-score page**, 20 of them new keys: 9 of the 12 landing `.b` lines, 7 ground `.b` lines, 2 child landings (`clash.year.early`, `repeat.month.early`) and 2 child decade lines. These lines passed the gates but are on no page an auditor will read.
+- **Your Almanac holds back the Month Gate for a reader under sixteen** (engine, P-3 A), so the six `land.year.<kind>.month.early` lines show on Life Chapters only. On Life Chapters such a year now reads, for example, "Joins your Month Gate" with the school line. If the Month Gate should stay hidden there too, it is one condition in the resolver.
+- **Life Chapters shows a child landing only for the year's strongest bond.** When that bond is at the Hour Gate the year shows no landing, even if a weaker bond at another gate has a child line.
+- **Your Almanac does not read the `.late` landings** (BATCH_REPORT part 7 says it does). A reader of 55 or over reads the base landing on the Year page and the late one on Life Chapters. Not changed here.
+- BATCH_REPORT part 6 stands (six MINOR rows, the late forms of the year lines and the favours chips, the six "even" year lines).
+
+Not verified: no re-score yet and no independent reading of the landed pages; no screen was opened in a browser (the pages render through the unchanged `ChaptersViews.jsx` and the Almanac screens, which print whatever unit the resolver returns).
+
+Reverse by: restore a unit from `__ore.retired` (search "the Life Chapters rewrite batch"), remove the 70 new keys (listed in `batch-new-keys.json`), then rerun the generator and the twins. With the new keys gone the resolver reads the lines it read before, and the two P-3 golden cases for 2012-04-12 go back to "no landing".
