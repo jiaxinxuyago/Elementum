@@ -584,3 +584,19 @@ The owner's words: "Now the day master reading journey has 7 pages and I'd like 
 - **DMR2.** Three topics, two pages each, four to six pages in all: what the Day Master is (its core energy and its character), how the reader is running (what it means and how to treat it), and what to grow against what to release (an overview of catalysts and frictions and what they stand for in the reader).
 - **DMR3.** Every page is at least a full phone page of reading, with a visual and text.
 - **DMR4.** The whole sequence is shown in the new artifact.
+
+### Owner's direction, 2026-12-03 (YC, the Year page)
+
+The owner's words: "The Year reading page needs a lot more consolidation as well similar to the energy reading page. How the year works on you (energy) + The Zodiac + The Metrics (Family, Career, Finance, Health, Mind (6 metrics) ) should all be shown as bars but focus on the ones that needs explanation when tap in for readings".
+
+- **YC1.** The Year page becomes a catalogue like the energy page: the year's energy and how it works on the reader, the zodiac, and the measures. Each opens its own reading.
+- **YC2.** The measures are six parts of life, all shown as bars: Family, Career, Finance, Health, Mind and one more (Love, from the owner's list of 2026-12-02). The reading behind the tile keeps to the ones that need explaining this year.
+- **YC3.** This supersedes UX-R2 for this one tile: six bars may stand together here, on the owner's word.
+
+### How this round is built (design director, 2026-12-03)
+
+Four streams, all behind the dev-only switch, each in its own files so they can be built side by side.
+- **EP** the energy pages: two tiles, the energy's own page, the function's page with its measures one at a time, and four drawn variants of the relation mark (`localStorage 'elm.dev.rm'` = A, B, C or D on the dev build).
+- **DMR** the Day Master sequence: six pages in three pairs. The Day Master and its core. How the reader runs and how to treat it. What to grow and what to release.
+- **AD** the Almanac day: a catalogue of two tiles, each opening a reading page, with day measures that picture a person's condition and are not the year's parts of life.
+- **YC** the Year page: a catalogue of three tiles (the energy, the zodiac, the six measures), each opening a reading.
