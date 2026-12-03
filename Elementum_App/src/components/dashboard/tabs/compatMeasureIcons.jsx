@@ -3,18 +3,24 @@
 // ===================================================================
 // Owner: "Can we give iconography for these metrics as well?"
 //
-// Seven line glyphs in the family of the domain icons and the day
-// measures' icons: the 24 grid, a 1.6 stroke, round caps and joins, no
-// fill, currentColor. One everyday thing each, readable at 16 px:
-//   Chemistry   a spark struck where two flints meet
-//   Comfort     a cup of tea with two threads of steam
-//   Trust       two cords tied into one knot
-//   Growth      steps rising
-//   Lasting     an arched bridge over water
-//   Who gives   an open hand with one bead over it
-//   Who leads   a pennant on its pole
-// None repeats an element sign, a domain icon, a function icon or a day
-// measure's icon. No hearts, no rings, no zodiac or fate symbols.
+// Seven line glyphs on the 24 grid, a 1.6 stroke, round caps and joins,
+// no fill, currentColor.
+//
+// Second pass (IC3 · owner 2026-12-03): "Can we do another pass of those
+// icons that are more simplistic and elegant?" Each is now one idea in
+// three strokes at most, with no detail that does not carry the idea:
+//   Chemistry   a spark
+//   Comfort     a cup
+//   Trust       two strokes that lean on each other, as 人 is written
+//   Growth      a sprout
+//   Lasting     one line that never ends
+//   Who gives   a bead sent on
+//   Who leads   a pennant
+// The first pass (flints, steam and saucer, a knot, steps, a bridge over
+// water, a drawn hand, a pennant on a foot) is in the git history at b06c1b9.
+// None repeats an element sign, a domain icon, a function icon, a day
+// measure's icon or an archetype's own thing (no mountain, no sun). No
+// hearts, no rings, no zodiac or fate symbols.
 //
 // The compatibility screen draws its other icons from the shared
 // library file, which this pass does not edit, so the seven are drawn
@@ -22,13 +28,13 @@
 // library (public/Library/Library_Iconography.html) under cm-*.
 // ===================================================================
 const CM_PATHS = {
-  chemistry: ['M12 2.8l1.35 3.45 3.45 1.35-3.45 1.35L12 12.4l-1.35-3.45L7.2 7.6l3.45-1.35z', 'M4.5 20.8l4.4-5.4', 'M19.5 20.8l-4.4-5.4'],
-  comfort: ['M5 11h11v3a5.5 5.5 0 0 1-11 0z', 'M16 12.2h1.2a2.1 2.1 0 0 1 0 4.2h-1.6', 'M4 21h13', 'M8.6 3c1.3 1.3-1.3 2.9 0 4.4', 'M12.4 3c1.3 1.3-1.3 2.9 0 4.4'],
-  trust: ['M2.5 7.5h8.5a3.8 3.8 0 0 1 0 7.6H2.5', 'M21.5 9.2H13a3.8 3.8 0 0 0 0 7.6h8.5'],
-  growth: ['M3 20.5h5.5v-5h5v-5h5v-5H21'],
-  lasting: ['M2.5 15.5c3-5.4 6.2-8.1 9.5-8.1s6.5 2.7 9.5 8.1', 'M7.2 15.5a4.8 4.8 0 0 1 9.6 0', 'M2.5 15.5h4.7', 'M16.8 15.5h4.7', 'M4.5 19.6h15'],
-  gives: ['M9.9 6.6a2.6 2.6 0 1 0 5.2 0a2.6 2.6 0 1 0-5.2 0', 'M2.5 15.2v5.6', 'M2.5 16.6h3c1.7 0 2.5-1.1 4.1-1.1h4.3c.9 0 1.6.6 1.6 1.4s-.7 1.4-1.6 1.4h-3.1', 'M2.5 20.6h9c1.4 0 2.6-.4 3.7-1.2l5-3.5c.7-.5.8-1.4.3-2s-1.4-.7-2-.2l-3 2.1'],
-  leads: ['M6.5 21V3.2', 'M6.5 4.2l11.5 3.7-11.5 3.7', 'M3.8 21h5.4'],
+  chemistry: ['M12 3C12.7 8.4 15.6 11.3 21 12C15.6 12.7 12.7 15.6 12 21C11.3 15.6 8.4 12.7 3 12C8.4 11.3 11.3 8.4 12 3Z'],
+  comfort: ['M4 7.5h12.5v4a6.25 6.25 0 0 1-12.5 0z', 'M16.5 9.2h1.3a2.7 2.7 0 0 1 0 5.4h-1.8'],
+  trust: ['M13.5 3.5c-.6 7.5-3.8 13-10 17', 'M10.6 11.2c2 4.4 5.2 7.4 9.9 9.3'],
+  growth: ['M12 21v-9.5', 'M12 14.5C7.6 14.5 5 12.2 5 8C9.4 8 12 10.3 12 14.5Z', 'M12 11.5C12 7.3 14.6 5 19 5C19 9.2 16.4 11.5 12 11.5Z'],
+  lasting: ['M12 12C10 9 8.5 7.5 6.5 7.5a4.5 4.5 0 0 0 0 9C8.5 16.5 10 15 12 12C14 9 15.5 7.5 17.5 7.5a4.5 4.5 0 0 1 0 9C15.5 16.5 14 15 12 12Z'],
+  gives: ['M3.5 12a2.8 2.8 0 1 0 5.6 0a2.8 2.8 0 1 0-5.6 0', 'M12.5 12h8', 'M17 8.5l3.5 3.5-3.5 3.5'],
+  leads: ['M7.5 21V3.5', 'M7.5 4.5l11 3.6-11 3.6'],
 };
 
 /** One measure's icon, by its engine key (compatMetrics.js). Its sprite id is cm- and the key.
