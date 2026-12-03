@@ -1,0 +1,60 @@
+born 2011-5-16 9:00 male · age 15 · You are in your Early Chapter, carrying Metal, in a Metal decade.
+
+The Early Chapter · now · Metal, Body, grow
+  UNDERNEATH · Wood
+    You put in some effort of your own to use that help, because the Metal is busy holding down the Wood underneath.   <ground.presses.grow>
+  DECADE · A Water decade · ages 3 to 12 · from 2014 · lived
+    Water rushed into your school years as a quick tongue that got you into trouble in class. You learned to ask before you argued, and the trouble grew rarer.   <expression · decade.release.early.a>
+  DECADE · Now · a Metal decade · ages 13 to 22 · from 2024 · now
+    You live this decade with Metal, your own energy, and your chart is glad of it. You stand straighter among peers and hold ground you once gave away. You share the credit with equals and lose nothing by it.   <body · decade.grow.now>
+  DECADE · UNDERNEATH · Wood
+    You put in some effort of your own to use that help, because the Metal is busy holding down the Wood underneath.   <ground.presses.grow>
+
+The Rising Chapter · coming · Water, Expression, release
+  UNDERNEATH · Fire
+    You carry a lighter strain than you would otherwise, because the Water uses up force holding down the Fire underneath.   <ground.presses.release>
+  DECADE · A Metal decade · ages 23 to 32 · from 2034 · coming
+    Over that decade Metal lends you a sturdier sense of yourself. You stand by your own judgement at work and at home, and approval matters less to you.   <body · decade.grow.coming.a>
+  DECADE · An Earth decade · ages 33 to 42 · from 2044 · coming
+    That decade's Earth gives you the chance to study something for its own sake. You read, ask and turn things over, and your own life starts to make sense to you.   <mind · decade.grow.coming.a>
+
+The Home Chapter · coming · Earth, Mind, grow
+  DECADE · An Earth decade · ages 43 to 52 · from 2054 · coming
+    Earth arrives in that decade as help you are free to take, from people further along than you. You accept support without keeping score and rest when you are tired.   <mind · decade.grow.coming.b>
+
+The Late Chapter · coming · Water, Expression, release
+  UNDERNEATH · Fire
+    You carry a lighter strain than you would otherwise, because the Water uses up force holding down the Fire underneath.   <ground.presses.release>
+  DECADE · A Fire decade · ages 53 to 62 · from 2064 · coming
+    In that decade you face Fire in deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and go back to the pressure fresher than those around you.   <order · decade.release.coming.a>
+  DECADE · A Fire decade · ages 63 to 72 · from 2074 · coming
+    You hold Fire in that decade in the form of a role, keeping everyone else's plans in order. You meet it in your own time and turn down whatever belongs to someone else.   <order · decade.release.late.coming.a>
+  DECADE · A Wood decade · ages 73 to 82 · from 2084 · coming
+    Wood comes at you in that decade as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want.   <action · decade.release.late.coming.a>
+
+YEAR 2026 · age 15 · Fire, Order, heavy
+    All year you answer to Fire, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then set your own pace for an evening or talk with someone close.   <order · year.heavy>
+  LANDS · (no landing shown)
+YEAR 2027 · age 16 · Fire, Order, heavy
+    You carry Fire, the energy of Order, into a second year and the weight does not lift. You meet the same demands again and guard a few unhurried hours each week on purpose.   <order · year.heavy.b>
+  LANDS · Joins your Year Gate
+    You are drawn into a shared family plan this year among your older relatives, and choose the part you are willing to play in it.   <land.year.frame.year>
+YEAR 2028 · age 17 · Earth, Mind, grow
+    You have a whole year of Earth, the energy of Mind, a shelter your chart welcomes. You slow your thinking to a useful pace and say yes to help when someone offers it.   <mind · year.grow>
+  LANDS · Grinds against your Month Gate
+    You come under closer scrutiny at work this year, with every slip noticed and each rule applied strictly, and take it task by task.   <land.year.punish.month>
+YEAR 2029 · age 18 · Earth, Mind, grow
+    For a second year running you lean on Earth, the energy of Mind, and the help holds. You keep someone you trust close by, while a question you opened last year gets the time it deserves.   <mind · year.grow.b>
+  LANDS · Strikes your Year Gate
+    You come up against a sudden shift in an old family arrangement this year, and work through it one conversation after another.   <land.year.clash.year>
+YEAR 2030 · age 19 · Metal, Body, core_under
+    Over a whole year you meet Metal, the energy of Body, a strength your chart welcomes. You stand your ground in more conversations and take your place among equals without waiting to be asked.   <body · year.core_under>
+  LANDS · Grinds against your Day Gate
+    You face small irritations at home this year that grind on, and keep your patience by taking time that is yours.   <land.year.punish.day>
+YEAR 2031 · age 20 · Metal, Body, core_under
+    For a second year running Metal gives you more of the energy of Body, which your chart wants. You hold your place among equals and speak for yourself where you held back last year.   <body · year.core_under.b>
+  LANDS · Strikes your Month Gate
+    You meet a sharp strain between yourself and your role or team this year, and work out what you have outgrown before you act on it.   <land.year.clash.month>
+
+YOUR ALMANAC · Year page 2026 · age 15 · lead bind.day
+    You draw a partner or the household closer this year, and the life you share at home takes a firmer shape.   <land.year.bind.day> at landing.body

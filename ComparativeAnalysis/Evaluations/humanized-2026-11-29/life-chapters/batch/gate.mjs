@@ -52,6 +52,10 @@ const LATE_BAN = /\b(boss|bosses|managers?|deadlines?|exams?|careers?|promotions
 const EARLY_BAN = /\b(jobs?|boss|bosses|career|partners?|salary|wages?|office|colleagues?)\b/i;
 const LOVE_PAIR = /partner (who|with)[^.]* over (one|a partner|someone)\b/i;                         // M7
 const sentencesOf = (t) => (t.match(/[^.!?]+[.!?]+/g) || []);
+// ── the Beta 1 content audit rules (owner CS-ALL A, 2026-12-01; added with the rewrite batch of 2026-12-03, BATCH_REPORT 5.4) ──
+// LC-4: an element name fills the slot, so a phrase that reads as a place or a thing with Water or Earth in it fails:
+// "on {el}" (draw on and lean on excepted, the ruling's own fix), "under {el}", "bring {el}", "shaped by {el}", "the whole of the {el}"
+const LC4 = /(?<!\b(draw|draws|drew|drawn|drawing|lean|leans|leaned|leaning) )\bon \{(el|e)\}|\bunder \{(el|e)\}|\b(bring|brings|bringing|brought)( you| me| us)? \{(el|e)\}|\bshaped by \{(el|e)\}|\bwhole of the \{(el|e)\}/i;
 function polish(u, F) {
   const t = u.text; const k = u.key; const fnm = (k.match(/^ENERGY (\w+)/) || [])[1];
   const rel = /\.(release|heavy|core_over)\b/.test(k);
@@ -62,7 +66,7 @@ function polish(u, F) {
   if (rel) for (const s of sentencesOf(t)) if (CARRY.test(s) && CARRIER_BAN.test(s)) F(`the carrier is an energy's own image (M4): "${s.match(CARRIER_BAN)[0]}" — use a neutral act`);
   if (PEOPLE_BAN.test(t)) F(`names kin the chart cannot know (M5): "${t.match(PEOPLE_BAN)[0]}"`);
   if (/\.late\b/.test(k) && LATE_BAN.test(t)) F(`a late line with working-age life (M5): "${t.match(LATE_BAN)[0]}"`);
-  if (/\.early\./.test(k) && EARLY_BAN.test(t)) F(`a child line with adult life (M9): "${t.match(EARLY_BAN)[0]}"`);
+  if (/\.(early|teen)(\.|$)/.test(k) && EARLY_BAN.test(t)) F(`a child line with adult life (M9): "${t.match(EARLY_BAN)[0]}"`);
   if (u.kind === 'chapter_domain' && /\b(first job|learn the trade|school|exams?|graduat\w*)\b/i.test(t)) F('a domain line that does not fit every age from 16 to 75 (M5)');
   if (/chapter_domain\.Love\./.test(k) && LOVE_PAIR.test(t)) F('compares two kinds of partner (M7): favour a way of being with a partner');
   if (/land\.year\.\w+\.day/.test(k) && /\byour partner\b/i.test(t)) F('"your partner" assumes a partner (M5): say "a partner" or the home');
@@ -90,9 +94,15 @@ for (const u of units) {
   const readerLast = /^(\S+ ){0,3}you\b/i.test(last) || /^[^,]{0,60},\s+you\b/.test(last) || /^(Your|What you)\b/.test(last) || /,\s+(and|but)\s+(\S+ ){0,3}you\b/i.test(last);
   if (!readerLast) F('the reader is not the subject of the last sentence');
   if (words(last) < 5) F('last sentence under five words');
-  const tense = (u.key.match(/\.(lived|early|now|coming)(\.[ab])?$/) || [])[1];
-  if ((tense === 'lived' || tense === 'early') && /\b(will|is|are|has|have|carries|brings)\b/.test(u.text.split('.')[0]) && u.kind !== 'ground') F('a lived unit opens in the past tense');
-  if ((tense === 'lived' || tense === 'early') && /\bwill\b/i.test(u.text)) F('"will" in a lived unit');
+  // teen: a lived decade that began at 11 to 15 (LC-3). A landing that ends on .early is this year's line for a reader
+  // under sixteen, in the present, so it is not read as a lived line (the one exemption of 2026-12-03).
+  const tense0 = (u.key.match(/\.(lived|early|teen|now|coming)(\.[ab])?$/) || [])[1];
+  const tense = u.kind === 'land' && tense0 === 'early' ? undefined : tense0;
+  const past = tense === 'lived' || tense === 'early' || tense === 'teen';
+  if (past && /\b(will|is|are|has|have|carries|brings)\b/.test(u.text.split('.')[0]) && u.kind !== 'ground') F('a lived unit opens in the past tense');
+  if (past && /\bwill\b/i.test(u.text)) F('"will" in a lived unit');
+  { const m = u.text.match(LC4); if (m) F(`LC-4: "${m[0]}" reads as a place or a thing once an element name fills the slot`); }
+  if (u.kind === 'year_energy' && !/^You\b/.test(last.trim())) F('P-2: the last sentence of a year line opens on "You"');
   if (tense === 'coming' && /\bsince your\b/i.test(u.text)) F('"since your" in a coming unit');
   if (tense === 'now' && u.kind === 'chapter_energy' && !/\bSince your\b/.test(u.text)) F('a chapter now says since when ("Since your late teens", "Since your mid-thirties", "Since your late forties")');
   if (tense === 'coming' && u.kind === 'chapter_energy' && !/\bFrom your\b/.test(u.text)) F('a coming chapter says from when ("From your mid-thirties", "From your late forties")');

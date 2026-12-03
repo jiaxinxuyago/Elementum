@@ -84,8 +84,10 @@ function landing(ctx, r, hor) {
   if (L.gate) {
     const seat = ctx.gates[L.gate];
     const clause = `${who} ${r.energy.gel} ${VERB[L.kind]} the ${seat.el} in your ${GATES[L.gate]}, which stands for ${GATE_LIFE[L.gate]}.`;
+    // a reader under sixteen reads the year landing's child line (.early) where one is written (P-3 A, 2026-12-03)
+    const yk = `TEMPLATED tpl_almanac · land.year.${L.kind}.${L.gate}`; const yearBody = () => chapterUnit(yk, depthUnit(`TEMPLATED tpl_depth · year_bond.${BOND_KEY_DEPTH[L.kind]}.${L.gate}`, `This year ${GATE_LIFE[L.gate]} ${LAND_PHRASE[L.kind]}.`));
     const body = hor === 'year'
-      ? chapterUnit(`TEMPLATED tpl_almanac · land.year.${L.kind}.${L.gate}`, depthUnit(`TEMPLATED tpl_depth · year_bond.${BOND_KEY_DEPTH[L.kind]}.${L.gate}`, `This year ${GATE_LIFE[L.gate]} ${LAND_PHRASE[L.kind]}.`))
+      ? (r.age != null && r.age < MINOR_AGE ? chapterUnit(`${yk}.early`, yearBody()) : yearBody())
       : unit(`TEMPLATED tpl_almanac · land.${hor}.${L.kind}.${L.gate}`, null);
     const echo = L.echo ? unit(`TEMPLATED tpl_almanac · echo.${L.gate}`, 'The month presses on the same gate, and today it comes to a head.') : null;
     return { clause, body, echo };

@@ -1,0 +1,20 @@
+[
+ {
+  "id": "LC-C01",
+  "batch_row": "LC-N025",
+  "key": "TEMPLATED tpl_almanac · land.year.clash.month.early",
+  "ruling": "COORDINATOR 5.1",
+  "old": "You find school changing sharply around you this year, in a class or among friends, and take it one week at a time.",
+  "new": "You find school changing sharply this year, in a class or among friends, and take it one week at a time.",
+  "note": "Coordinator decision on BATCH_REPORT 5.1: the owner's sample fails the Almanac gate's H1 check on \"around you\", so the writer's passing alt version lands (it drops \"around you\"). The sample text is kept in batch-new-keys.json."
+ },
+ {
+  "id": "LC-C02",
+  "batch_row": "LC-N003",
+  "key": "ENERGY action · decade.grow.teen.a",
+  "ruling": "GATE child-word check (teen)",
+  "old": "In those years you met {el} in a first Saturday job, a team to help run or money you saved yourself. You liked earning your own way and kept at it.",
+  "new": "In those years you met {el} in weekend work that paid, a team to help run or money you saved yourself. You liked earning your own way and kept at it.",
+  "note": "The section gate's child-word check now covers the teen lines (BATCH_REPORT 5.4, rule 4) and refuses \"job\". Three words changed; not an owner sample."
+ }
+]

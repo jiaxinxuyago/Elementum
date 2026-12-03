@@ -123,7 +123,13 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
       const k0 = `ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.${early ? 'early' : dt}`;
       const k0late = `ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.late.${dt}`;
       let keys = late ? [k0late, k0] : [k0];
-      if (dt !== 'now') { const vk = keys[0]; variants[vk] = (variants[vk] || 0) + 1; const v = variants[vk] === 1 ? 'a' : 'b'; keys = keys.map((k) => `${k}.${v}`); }
+      // a lived decade that began at 11 to 15 reads its own teen line where one is written (LC-3 A, 2026-12-03); it then
+      // takes no a or b from the lived lines. A reader under sixteen reads the child line for the decade they are in (P-3 A).
+      const teenK = dt === 'lived' && !early && l.startAge >= 11 && l.startAge < MINOR_AGE ? `ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.teen.a` : null;
+      const teen = teenK && CHAPTER_UNITS[teenK] != null;
+      if (dt !== 'now' && !teen) { const vk = keys[0]; variants[vk] = (variants[vk] || 0) + 1; const v = variants[vk] === 1 ? 'a' : 'b'; keys = keys.map((k) => `${k}.${v}`); }
+      if (teen) keys = [teenK];
+      if (dt === 'now' && minor) keys = [`ENERGY ${l.fn.toLowerCase()} · decade.${l.dir}.early.now`, ...keys];
       const d = { el: l.el, fn: l.fn, dir: l.dir, lift: l.lift, startAge: l.startAge, startYear: l.startYear, endYear: l.endYear, tense: dt,
         // ages, not calendar years: the decade turns near a birthday, so a year span would end before the reader leaves it (re-audit)
         label: `${dt === 'now' ? 'Now · ' : ''}${an(l.el).replace(/^a/, dt === 'now' ? 'a' : 'A')} ${l.el} decade · ages ${l.startAge} to ${l.endAge} · from ${l.startYear}`,
@@ -152,25 +158,35 @@ export function resolveEnergyChapters(chart, positions, opts = {}) {
     }
     return out;
   });
+  // LC-2 A (2026-12-03): a ground key read a second time on the page (the chapters in order, then the current decade)
+  // reads its .b line where one is written; a third use reads the base line again
+  { const seen = {}; const second = (u, fill) => { if (!u || u.draft) return u; seen[u.key] = (seen[u.key] || 0) + 1; return seen[u.key] === 2 && CHAPTER_UNITS[`${u.key}.b`] != null ? unit(`${u.key}.b`, '', fill) : u; };
+    for (const c of chapters) if (c.groundU) c.groundU = second(c.groundU, { el: c.energy.el, g: c.energy.ground.el });
+    for (const c of chapters) for (const d of c.decades) if (d.ground) d.ground = second(d.ground, { el: d.el, g: d.groundEl }); }
 
   // the years: this year and the next five, across the decade's end (R1 A); lived years of the decade as chips
   const nextDec = cur ? luck.find((l) => l.startYear === cur.endYear + 1) : null;
   // a year runs from 立春 (about 4 February): before it, the year still running is the one before (section audit 2026-10-21)
   const yearNow = opts.year ?? periodOf('year', new Date()).baziYear ?? nowYear;
-  let prevKey = null;
+  let prevKey = null; const landSeen = {};
   const years = flowYears(chart, yearNow, yearNow + 5, { hourUnknown: ctx.hourUnknown }).map((y) => {
     const e = readEnergy(ctx, y.stem, y.branch, null);
     // years come in pairs of one element: the second of a pair reads the .b line
     const yk = `ENERGY ${e.fn.toLowerCase()} · year.${stateOf(e)}`; const ykey = yk === prevKey ? `${yk}.b` : yk; prevKey = yk;
     const b0 = y.bonds.map((x) => ({ ...x, g: x.gates.find((gg) => GATE_ORDER.includes(gg)) })).filter((x) => x.g)
       .sort((a, c) => (BOND_PRI[c.type] - BOND_PRI[a.type]) || (GATE_RANK[c.g] - GATE_RANK[a.g]))[0] || null;
-    const under = age + (y.year - yearNow) < MINOR_AGE; const b = under ? null : b0; // P-3 A: no landing in a year lived under sixteen
+    // P-3 A: a year lived under sixteen shows its landing only where the child line (.early) is written (2026-12-03), else none
+    const under = age + (y.year - yearNow) < MINOR_AGE; const earlyK = under && b0 ? `TEMPLATED tpl_almanac · land.year.${BOND_KIND[b0.type]}.${b0.g}.early` : null;
+    const b = under ? (earlyK && CHAPTER_UNITS[earlyK] != null ? b0 : null) : b0;
     const kind = b ? BOND_KIND[b.type] : null;
+    let landU = !b ? null : under ? unit(earlyK, '') : unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`);
+    // LC-2 A (2026-12-03): the second year card that reads one landing key reads its .b line where one is written
+    if (landU && !landU.draft) { landSeen[landU.key] = (landSeen[landU.key] || 0) + 1; if (landSeen[landU.key] === 2 && CHAPTER_UNITS[`${landU.key}.b`] != null) landU = unit(`${landU.key}.b`, ''); }
     return {
       year: y.year, el: e.el, fn: e.fn, dir: e.dir, state: stateOf(e), lift: e.lift, status: y.year === yearNow ? 'now' : 'coming',
       newDecade: nextDec && y.year === nextDec.startYear ? nextDec.el : null,
       ...unit(ykey, `{el} brings ${e.fn} for a whole year, and you feel it ${e.dir === 'grow' ? 'lift you' : 'weigh on you'}.`, { el: e.el }),
-      land: b ? { kind, gate: b.g, label: `${LAND_VERB[kind]} your ${GATE_NAME[b.g]}`, ...unit([...(age + (y.year - yearNow) >= LATE_AGE && (b.g === 'year' || b.g === 'month') ? [`TEMPLATED tpl_almanac · land.year.${kind}.${b.g}.late`] : []), `TEMPLATED tpl_almanac · land.year.${kind}.${b.g}`], `This year reaches your ${GATE_NAME[b.g]}, and you feel it there.`) } : null,
+      land: b ? { kind, gate: b.g, label: `${LAND_VERB[kind]} your ${GATE_NAME[b.g]}`, ...landU } : null,
       stars: arrivingStars(chart, { stem: y.stem, branch: y.branch }, { hourUnknown: ctx.hourUnknown }).filter((s) => !s.natal && s.en && !(under && ROMANCE_GUESTS.has(s.id))).map((s) => ({ id: s.id, en: s.en })),
     };
   });

@@ -13,6 +13,7 @@ import { buildJourneyModel, buildMergedModel, buildElementScreen } from '../src/
 import { STEM_CARD_DATA } from '../src/content/index.js';
 import { resolvePositions } from '../src/components/reading/positionsResolve.js';
 import { resolveEnergyChapters } from '../src/components/reading/chaptersResolve.js';
+import { ENERGY_CHAPTER_UNITS } from '../src/content/depthChaptersEnergy.js';
 import { resolveStars } from '../src/components/reading/depthResolve.js';
 import { structureOf, branchBonds, godProfile, flowYears, starsOf, arrivingStars, voidOf, seasonOf } from '../src/engine/depth/index.js';
 
@@ -145,22 +146,52 @@ const reader = (birth, hu = false) => {
   // a note under a reading that is now or still ahead keeps the present form (the golden chart C, 劫煞 on the void month)
   eq('ST-3 1992-05-25', 'present form under a now reading', notes({ year: 1992, month: 5, day: 25, hour: 12, gender: 'female' }), 'jiesha.month.now:test');
 }
-{ // P-3 A: a reader under sixteen. Life Chapters: no Career, Wealth or Love line or chip, no year landing in a year lived under
-  // sixteen. Stars: neither romance guest (红鸾, 桃花) with a decade or under a year lived under sixteen.
+{ // P-3 A: a reader under sixteen. Life Chapters: no Career, Wealth or Love line or chip; a year lived under sixteen shows a
+  // landing only in its child form (.early, the rewrite batch of 2026-12-03), and none where no child line is written.
+  // Stars: neither romance guest (红鸾, 桃花) with a decade or under a year lived under sixteen.
   const adult = /Career|Wealth|Love/;
   for (const [birth, yearsWant, guestsWant] of [
-    [{ year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }, '2026:14:- 2027:15:- 2028:16:punish.hour 2029:17:clash.day 2030:18:clash.month 2031:19:clash.hour', '2029 · the Blossom Charmer'], // 桃花 comes at 17, so it stays
+    [{ year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }, '2026:14:- 2027:15:frame.day.early 2028:16:punish.hour 2029:17:clash.day 2030:18:clash.month 2031:19:clash.hour', '2029 · the Blossom Charmer'], // 桃花 comes at 17, so it stays
     [{ year: 2015, month: 8, day: 20, hour: 15, gender: 'male' }, null, '2026 · the Ram Warrior | 2027 · the Temple Poet | 2030 · the Empty Seat'], // 桃花 at 14 (2029) is held back
   ]) {
     const { chart, opts } = reader(birth); const L = resolveEnergyChapters(chart, resolvePositions(chart, false), opts); const S = resolveStars(chart, opts); const k = `P-3 ${birth.year}-${birth.month}-${birth.day}`;
     eq(k, 'adult chips, lines or favours', String(L.chapters.some((c) => c.board?.some((b) => adult.test(b.domain)) || c.lines?.some((x) => adult.test(x.domain)) || c.decades.some((d) => d.favours?.some((f) => adult.test(f.domain))))), 'false');
-    eq(k, 'landings and romance guests under 16', String(L.years.some((y) => L.age + y.year - L.years[0].year < 16 && (y.land || y.stars.some((x) => /hongluan|taohua/.test(x.id))))), 'false');
-    if (yearsWant) eq(k, 'year landings', L.years.map((y) => `${y.year}:${L.age + y.year - L.years[0].year}:${y.land ? `${y.land.kind}.${y.land.gate}` : '-'}`).join(' '), yearsWant);
+    eq(k, 'landings and romance guests under 16', String(L.years.some((y) => L.age + y.year - L.years[0].year < 16 && ((y.land && !/\.early$/.test(y.land.key)) || y.stars.some((x) => /hongluan|taohua/.test(x.id))))), 'false');
+    if (yearsWant) eq(k, 'year landings', L.years.map((y) => `${y.year}:${L.age + y.year - L.years[0].year}:${y.land ? y.land.key.split('land.year.')[1] : '-'}`).join(' '), yearsWant);
     eq(k, 'year guests', S.yearStars.map((x) => x.label).join(' | '), guestsWant);
     eq(k, 'romance decade guests under 16', String(S.arriving.some((a) => /hongluan|taohua/.test(a.id) && a.decade.startAge < 16)), 'false');
   }
   const g = reader({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }); const LG = resolveEnergyChapters(g.chart, resolvePositions(g.chart, false), g.opts);
   eq('P-3 golden, aged 31', 'board keeps eight domains', String(LG.chapters.every((c) => c.closed || c.board.length === 8)), 'true');
+}
+{ // The Life Chapters rewrite batch (2026-12-03), the four reads its new keys need. Each falls back to the line read before
+  // when its key is not written, which the last case of each block checks by taking the keys out of the content for one call.
+  const page = (birth) => { const { chart, opts } = reader(birth); return resolveEnergyChapters(chart, resolvePositions(chart, false), opts); };
+  const sk = (u) => (u ? u.key.replace(/^(ENERGY |TEMPLATED tpl_\w+ · )/, '') : '-');
+  const decs = (L, f = () => true) => L.chapters.flatMap((c) => c.decades || []).filter(f).map((d) => `${d.startAge}:${sk(d)}`).join(' ');
+  const grounds = (L) => [...L.chapters.map((c) => (c.groundU ? `${c.key}:${sk(c.groundU).replace('ground.', '')}` : null)), ...L.chapters.flatMap((c) => (c.decades || []).map((d) => (d.ground ? `decade:${sk(d.ground).replace('ground.', '')}` : null)))].filter(Boolean).join(' ');
+  const lands = (L) => L.years.map((y) => (y.land ? sk(y.land).replace('land.year.', '') : '-')).join(' ');
+  const without = (re, fn) => { const held = Object.entries(ENERGY_CHAPTER_UNITS).filter(([k]) => re.test(k)); for (const [k] of held) delete ENERGY_CHAPTER_UNITS[k]; try { return fn(); } finally { for (const [k, v] of held) ENERGY_CHAPTER_UNITS[k] = v; } };
+  const kid = { year: 2012, month: 4, day: 12, hour: 9, gender: 'female' }; // aged 14, in the decade from 13
+  // P-3: a reader under sixteen reads the child line for the decade they are in
+  eq('LC batch 2012-04-12', 'now decade, under 16', decs(page(kid), (d) => d.tense === 'now'), '13:body · decade.grow.early.now');
+  eq('LC batch 2012-04-12', 'now decade, key missing', without(/early\.now$/, () => decs(page(kid), (d) => d.tense === 'now')), '13:body · decade.grow.now');
+  eq('LC batch golden, aged 31', 'now decade, adult', decs(page({ year: 1995, month: 4, day: 29, hour: 18, gender: 'male' }), (d) => d.tense === 'now').replace(/^\d+:/, '').includes('early'), false);
+  // P-3: a year lived under sixteen reads the landing's child line, and none where no child line is written (the Hour Gate)
+  eq('LC batch 2012-04-12', 'landings', lands(page(kid)), '- frame.day.early punish.hour clash.day clash.month clash.hour');
+  eq('LC batch 2012-04-12', 'landings, keys missing', without(/land\.year\..*\.early$/, () => lands(page(kid))), '- - punish.hour clash.day clash.month clash.hour');
+  // LC-3: a lived decade that began at 11 to 15 reads its teen line, and the next lived decade of that energy reads .a
+  const teen = { year: 1990, month: 5, day: 4, hour: 9, gender: 'male' };
+  eq('LC batch 1990-05-04', 'lived decades', decs(page(teen), (d) => d.tense === 'lived'), '1:expression · decade.grow.early.a 11:action · decade.grow.teen.a 21:action · decade.grow.lived.a');
+  eq('LC batch 1990-05-04', 'lived decades, key missing', without(/\.teen\.a$/, () => decs(page(teen), (d) => d.tense === 'lived')), '1:expression · decade.grow.early.a 11:action · decade.grow.lived.a 21:action · decade.grow.lived.b');
+  // LC-2: a ground key read a second time on the page reads .b (the chapters in order, then the current decade)
+  const gr = { year: 1951, month: 8, day: 4, hour: 15, gender: 'male' };
+  eq('LC batch 1951-08-04', 'ground lines', grounds(page(gr)), 'year:presses.grow.lived month:presses.grow.lived.b hour:presses.grow decade:presses.grow.b');
+  eq('LC batch 1951-08-04', 'ground lines, keys missing', without(/ground\..*\.b$/, () => grounds(page(gr))), 'year:presses.grow.lived month:presses.grow.lived hour:presses.grow decade:presses.grow');
+  // LC-2: the second year card that reads one landing key reads .b
+  const ld = { year: 1954, month: 5, day: 22, hour: 9, gender: 'male' };
+  eq('LC batch 1954-05-22', 'landings', lands(page(ld)), 'frame.year.late bind.year.late clash.day frame.month.late frame.year.late.b clash.month.late');
+  eq('LC batch 1954-05-22', 'landings, keys missing', without(/land\.year\..*\.b$/, () => lands(page(ld))), 'frame.year.late bind.year.late clash.day frame.month.late frame.year.late clash.month.late');
 }
 { // DM-1 A step 1: below the rungs the energy page follows the amount. R = THE REMEDY, E = THE EDGE, - = held back; * = a state line shows.
   const sheet = (birth, hu) => { const { chart, m } = reader(birth, hu); const g = buildMergedModel(m, chart);
