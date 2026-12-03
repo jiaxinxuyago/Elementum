@@ -834,3 +834,16 @@ The owner's words: "Deploy another agent to update and sync the design/reading d
 
 - **DOC1.** One agent brings the design documents, the reading documents and the design library into step with what is built now.
 - **DOC2.** A full documentation pass follows once every new design is in.
+
+### Built, 2026-12-03 (LS, the Guidance readings and the Day Master reading)
+
+- Every page of the Day Master reading, a domain, the Life Chapters, the Stars and the Energy Blueprint is 0 px of scroll at 390x844 (reference chart, chart B, a Balanced chart, Free, hour unknown). Page counts: Day Master 6 (DMR5 A kept), Wealth 4, Career 3, Life Chapters 12, Stars 13, Blueprint 9.
+- `journey/paperFit.jsx` and `paperFit.css`: `FitPages` measures a reading's blocks and lays them into pages that fit.
+- UX-R1b A: the three intro lines are not rendered under the switch. Each of the three readings closes on a Codex door row.
+
+### Owner's direction, 2026-12-03 (LCV, the marks on the Life Chapters)
+
+The owner's words, sent with the chapter pages (the three-segment lift meter and the dashes under each domain marked): "I notice life chapters are still using dash lines for metrics, can we find better design to tell it more abvious? such as star ratings for domains, and arrows for lift and weights? Again, these are just inspirations, think creatively about how you can have better iconography language here". And, with the decade chips marked ("8 Earth", "18 Earth", "28 Fire"): "And the user won't be able to undertand these represent age, make these more comprehendible as ages for the user".
+
+- **LCV1.** The dashes go. How much a chapter lifts or weighs, and how much weight each part of life carries in it, get marks a reader understands at a glance.
+- **LCV2.** The decades read plainly as ages.

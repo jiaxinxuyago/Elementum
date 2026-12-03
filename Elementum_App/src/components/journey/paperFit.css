@@ -1,0 +1,9 @@
+/* ===================================================================
+   ELEMENTUM · pages that fit  (LS1, LS2 · dev only) · see paperFit.jsx
+   =================================================================== */
+/* the hidden copy FitPages measures in. It lies over the pages at their own width and takes no room */
+.fit-probe{ position:absolute; left:0; right:0; top:0; height:0; overflow:hidden; visibility:hidden; pointer-events:none; }
+/* the card reader hides every sibling of the page being read. The probe must stay laid out to be measured */
+.fit-probe[data-lf-off]{ display:block !important; }
+/* one natural block of a reading. It carries the page's own gap between its parts */
+.fit-b{ display:flex; flex-direction:column; gap:inherit; min-width:0; }

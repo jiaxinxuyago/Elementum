@@ -18,6 +18,7 @@ import { useState } from 'react';
 
 import './chapters.css';
 import { DP1, DP2, SectionArt } from './inkArt.jsx';
+import { FitPages } from './paperFit.jsx';
 
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const FNI = { Body: 'fn-body', Mind: 'fn-mind', Expression: 'fn-expression', Action: 'fn-action', Order: 'fn-order' };
@@ -150,3 +151,112 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
     </>
   );
 }
+
+// ── LIFE CHAPTERS ON PAPER, PAGE BY PAGE (UI-A A, LS1 and LS2, owner 2026-12-03, dev only) ──────────────
+// "avoid scroll down to new sections ... treat each reading section with the same significance so the user
+// cannot omit them". The same reading and the same marks, laid into pages that fit the screen (paperFit.jsx).
+// A chapter opens under its painting. Its natural blocks follow in order: the energy, what lies underneath,
+// where it lands (the board, then each part of life), working with it, each decade, each year. A chapter that
+// runs on keeps its name over the pages that follow. Nothing is reworded.
+// UX-R1b A: the line that explained the gates and decades is not shown here. The reading closes on the door to
+// the Codex (`codex`, handed over by DepthViews).
+const CHAP_ART = (c) => (String(c.name).match(/Early|Rising|Home|Late/) || [''])[0];
+export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOpenDomain, onDiscoverHour, onOpenStars, Use, U, Lock, LifeLine, codex = null }) {
+  const seeker = isSeeker(tier); const adv = tier === 'advisor';
+  const nowYear = L.years[0];
+  const [full, setFull] = useState(false);
+  const allDec = L.chapters.flatMap((c) => c.decades).sort((x, y) => x.startYear - y.startYear);
+  const nowIdx = allDec.findIndex((d) => d.tense === 'now');
+  const nextStart = nowIdx >= 0 && allDec[nowIdx + 1] ? allDec[nowIdx + 1].startYear : null;
+  const blocks = L.chapters.flatMap((c) => {
+    const g = c.key; const k = (x) => `${g}:${x}:${full ? 'f' : 's'}${tier}`;
+    const open = full || c.status === 'now';
+    const out = [{ key: k('intro'), group: g, art: true, c, node: (
+      <>
+        <div className="dp-chh"><span className="dp-cn">{c.name}</span><span className={`dp-cs${c.status === 'now' ? ' now' : ''}`}>{c.span} · {c.status === 'coming' ? `from ${c.fromYear ?? ''}` : c.status}</span></div>
+        {c.closed ? (
+          <div className="dp-gaprow">Your Hour Gate is closed. Add your birth hour to read your Late Chapter. <button type="button" className="dp-inline" onClick={onDiscoverHour}>Add your hour ›</button></div>
+        ) : (
+          <>
+            <div className="lc-ehead">
+              <El el={c.energy.el} dir={c.energy.dir} size="l" Use={Use} />
+              <div className="lc-eh">
+                <span className="lc-en">{c.energy.el}{c.energy.ground ? <small> over {c.energy.ground.el}</small> : null}</span>
+                <span className="lc-ef"><Use id={FNI[c.energy.fn]} />{c.energy.fn} · {L.fnWord[c.energy.fn]} · you {c.energy.dir} it</span>
+              </div>
+            </div>
+            <Lift lift={c.energy.lift} />
+            {seeker ? null : <p className="dp-locked">This chapter’s reading opens with Seeker.</p>}
+          </>
+        )}
+      </>
+    ) }];
+    // the chapter's name and its reading are two blocks: when the chapter needs a second page the break falls between them, not after them
+    if (!c.closed && seeker && (full || c.status !== 'coming')) out.push({ key: k('energy'), group: g, c, node: <><Sec>The energy</Sec><U u={c.energyU} /></> });
+    if (!c.closed) {
+      if (seeker && open && c.groundU) out.push({ key: k('ground'), group: g, c, node: <><Sec>Underneath · {c.energy.ground.el}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> });
+      if (open) {
+        out.push({ key: k('land'), group: g, c, node: <><Sec>Where it lands</Sec><Board board={c.board} picks={c.lines.map((x) => x.domain)} onOpenDomain={onOpenDomain} Use={Use} /></> });
+        if (seeker) c.lines.forEach((x) => out.push({ key: k(`line${x.domain}`), group: g, c, node: <div className="lc-line"><span className="lc-ring sm"><Use id={DOMI[x.domain]} /></span><U u={x} /></div> }));
+        if (seeker && c.manual) out.push({ key: k('manual'), group: g, c, node: (
+          <>
+            <Sec>Working with it</Sec><U u={c.manual} />
+            {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((x) => <span key={x.el} className="lc-seekel"><El el={x.el} size="s" Use={Use} />{x.el}, {x.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
+          </>
+        ) });
+      }
+    }
+    c.decades.forEach((d) => {
+      const now = d.tense === 'now';
+      out.push({ key: k(`dec${d.startYear}`), group: g, c, keep: true, node: (
+        <div className={`dp-dec lc-dec${now ? ' now' : ''}`}>
+          <div className="lc-dh"><El el={d.el} dir={d.dir} size="s" Use={Use} /><span className="dp-when">{d.label} · {d.fn}</span><Lift lift={d.lift} label={false} /></div>
+          {seeker && (full || now || d.startYear === nextStart) ? <U u={d} /> : null}
+          {now && seeker && d.ground ? <><Sec>Underneath · {d.groundEl}</Sec><U u={d.ground} /></> : null}
+        </div>
+      ) });
+      if (now && seeker && d.favours?.length) out.push({ key: k(`fav${d.startYear}`), group: g, c, node: (
+        <>
+          <Sec>This decade favours</Sec>
+          <div className="lc-favs">{d.favours.map((f) => <div key={f.domain} className="lc-fav"><span className="lc-ring sm"><Use id={DOMI[f.domain]} /></span><b>{f.lean}</b><em>over</em><span>{f.over}</span>{f.draft ? <span className="dp-draft">draft</span> : null}</div>)}</div>
+        </>
+      ) });
+      if (now) {
+        out.push({ key: k(`lived${d.startYear}`), group: g, c, node: (
+          <>
+            <Sec>The years of this decade</Sec>
+            <div className="lc-lived">{L.lived.map((y) => <span key={y.year} className={`lc-yc s${y.step}`}><El el={y.el} size="xs" Use={Use} />{y.year}</span>)}</div>
+            {!adv && nowYear ? <Lock tier="Advisor" what={`${nowYear.year}, ${an(nowYear.el)} ${nowYear.el} year: what it brings you, and each year to ${L.years[L.years.length - 1].year}.`} onUpgrade={onUpgrade} /> : null}
+          </>
+        ) });
+        if (adv) L.years.forEach((y) => out.push({ key: k(`yr${y.year}`), group: g, c, node: <div className="lc-years"><YearCard y={y} U={U} Use={Use} onOpenStars={onOpenStars} /></div> }));
+      }
+    });
+    return out;
+  });
+  const closing = (
+    <>
+      {!seeker ? <Lock what="Your chapter and decade readings open with Seeker." onUpgrade={onUpgrade} /> : null}
+      {codex}
+    </>
+  );
+  return (
+    <>
+      <div className="paper dpp-page dpp-open lc-open">
+        <span className="paper-ey"><Use id="tab-today" className="dpp-eyic" />Your life chapters</span>
+        <h2 className="paper-h">{L.claim.text}</h2>
+        <LifeLine positions={positions} age={L.age} hourUnknown={hourUnknown} large />
+        <div className="lc-strip">{L.strip.map((x) => <span key={x.startAge} className={`lc-dc s${x.step}${x.now ? ' now' : ''}`}><El el={x.el} size="xs" Use={Use} /><b>{x.startAge}</b>{x.el}</span>)}</div>
+        <p className="paper-p dpp-note">Each decade is an energy. Green ones lift your chart, rust ones weigh on it.</p>
+        {/* LS1: read page by page, the choice of how much to read comes before the reading, not after it */}
+        {seeker ? <button type="button" className="lc-full" onClick={() => setFull((v) => !v)}>{full ? 'Show the short page' : 'Show every chapter in full'}</button> : null}
+      </div>
+      <FitPages blocks={blocks} tail={closing} nextCard fallback={2}
+        pageClass={(b0) => `paper dpp-page lc-pg${b0 && b0.c.status === 'coming' ? ' fut' : ''}`}
+        top={(b, cont, art, measuring) => (cont
+          ? <span className="paper-ey lc-cont">{b.c.name} · {b.c.span}</span>
+          : art ? (measuring ? <div className="sec-art band" /> : <SectionArt kind="chapter" name={CHAP_ART(b.c)} shape="band" />) : null)} />
+    </>
+  );
+}
+

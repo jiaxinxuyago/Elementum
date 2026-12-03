@@ -134,7 +134,7 @@ const DEPTH_SCREENS = ['domains', 'chapters', 'stars', 'blueprint'];
 // elementum.life from 2026-10-21 (the switch is in mergeFlag.js).
 // V5 (DES_15 R2): where each section page splits into cards, and what follows it
 // under the design switch the Stars and the Blueprint turn paper pages (`.dpp-page`, UI-A A, DepthViews.jsx)
-const V5_UNITS = { domains: '.dp-head, .dp-domgrid', chapters: '.dp-head, .lc-chap, .lc-landpg, .lc-dec.now, .lc-years', stars: DP2 ? '.dpp-page' : '.dp-head, .dp-starcard, .dp-seats > .dp-seat', blueprint: DP2 ? '.dpp-page' : '.dp-head, .dp-bp' };
+const V5_UNITS = { domains: '.dp-head, .dp-domgrid', chapters: DP2 ? '.dpp-page' : '.dp-head, .lc-chap, .lc-landpg, .lc-dec.now, .lc-years', stars: DP2 ? '.dpp-page' : '.dp-head, .dp-starcard, .dp-seats > .dp-seat', blueprint: DP2 ? '.dpp-page' : '.dp-head, .dp-bp' };
 const V5_TITLE = { domains: 'Your domains', chapters: 'Your life chapters', stars: 'Your stars', blueprint: 'Your energy blueprint' };
 const V5_ORDER = { domains: 'chapters', chapters: 'stars', stars: 'blueprint', blueprint: null };
 const WHEEL_VIEW_KEY = 'elm.wheelView';

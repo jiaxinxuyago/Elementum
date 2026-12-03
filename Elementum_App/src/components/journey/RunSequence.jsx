@@ -17,8 +17,8 @@
 //
 //   1  the Day Master         what it is            its painting, its sign
 //   2  the Day Master         its core, its nature  the core's strip, one stroke
-//   3  how the reader runs    the condition         the seal over the dial
-//   4  how the reader runs    what it means         two strokes: in against out
+//   3  how the reader runs    the condition, and how it shows   the seal over the dial, two strokes
+//   4  how the reader runs    what it means, and what helps     the stem's country under the foot
 //   5  grow and release       what to grow          one row per catalyst
 //   6  grow and release       what to release       one row per friction
 //
@@ -28,6 +28,11 @@
 // when necessary." Each page is a paper page (shared/paperPage.css): no card,
 // a painting that melts into the ground, a hairline between topics, and one
 // box at most, round a group of data marks.
+//
+// LS1 and DMR5 A (owner 2026-12-03): six pages, and no page runs past the screen into more reading. The three
+// scenes read on page 3 beside the condition they show. Page 4 carries what the condition means and what
+// helps. The Blueprint link stands with the Codex link on page 3. The one line that names both sides stands
+// on whichever of pages 5 and 6 has fewer energies to list. No word is changed.
 //
 // The balance that listed all five energies with their shares is gone
 // (DMR1). A Balanced chart has nothing to grow or release, so pages 5 and
@@ -105,7 +110,9 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
   // a page of one or two rows has room for the line that says what each energy does to the core as it runs now
   const whyGrow = grow.length <= 2;
   const whyRelease = g.balanced ? release.length <= 2 : release.length <= 1;
-  const closeLine = g.rx && !g.balanced ? <><i className="paper-rule" /><p className="paper-lead dmr-close">{g.rx}</p></> : null;
+  // the line that names both sides: on the page with fewer rows, so neither page runs past the screen
+  const bothLine = g.rx && !g.balanced ? <p className="paper-p dmr-both">{g.rx}</p> : null;
+  const bothOnGrow = !release.length || release.length > grow.length;
   const bpLink = onBlueprint ? (
     <button type="button" className="dmr-bplink" onClick={onBlueprint}>
       <Use id="ico-lock" /><span>Your structure, in full: the Energy Blueprint</span><small>Advisor</small><Use id="ico-chev-r" />
@@ -159,7 +166,12 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
           </span>
         </div>
         <h2 className="paper-h2 dmr-runh">{g.runHeadline}</h2>
-        {nature ? <p className="paper-p">{nature}</p> : null}
+        {R ? (
+          <>
+            <span className="paper-ey dmr-sceney">You will recognise it</span>
+            <dl className="dmr-scenes">{R.scenes.map(([k, t]) => <div key={k}><dt>{k}</dt><dd>{t}</dd></div>)}</dl>
+          </>
+        ) : nature ? <p className="paper-p">{nature}</p> : null}
         {/* UX-R1 and UX-R5 (owner 2026-12-02): how the reading is worked out waits behind the Codex link */}
         {R ? (
           <div className="dmr-you">
@@ -181,23 +193,20 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
             ) : null}
           </div>
         ) : null}
+        {bpLink}
       </section>
 
       {/* 4 · what it means, and how to treat it: the words lie on the stem's own country, which rises faintly from the foot of the page */}
       {R ? (
         <section className="paper dmr-page dmr-p4">
           <PaperImg src={dmStage(stem)} className="dmr-ground" />
-          <span className="paper-ey">How you run · what it means</span>
           <h2 className="paper-h2 dmr-runh">What {g.condition} means</h2>
+          {nature ? <p className="paper-p">{nature}</p> : null}
           <div className="dmr-traits">
             <div><span className="role-pill cat">Gifts</span><ul>{R.gifts.map((x) => <li key={x}>{x}</li>)}</ul></div>
             <div><span className="role-pill fric">Costs</span><ul>{R.costs.map((x) => <li key={x}>{x}</li>)}</ul></div>
           </div>
-          <i className="paper-rule" />
-          <span className="paper-ey">You will recognise it</span>
-          <dl className="dmr-scenes">{R.scenes.map(([k, t]) => <div key={k}><dt>{k}</dt><dd>{t}</dd></div>)}</dl>
-          <i className="paper-rule" />
-          <span className="paper-ey">What helps · {R.verb}</span>
+          <span className="paper-ey dmr-helpey">What helps · {R.verb}</span>
           <p className="paper-lead">{R.helps}</p>
         </section>
       ) : null}
@@ -210,9 +219,8 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
             ? <h2 className="paper-h2">{g.rx}</h2>
             : <div className="dmr-pillrow"><span className="role-pill cat"><Use id="ar-up" />Grow</span><h2 className="paper-h2">{R?.grow || grow.map((r) => r.fn).join(', ')}</h2></div>}
           {!g.balanced && g.start ? <p className="paper-p dmr-start">{g.start}</p> : null}
-          <i className="paper-rule" />
+          {bothOnGrow ? bothLine : null}
           <Rows rows={grow} face={face} InkDot={InkDot} Use={Use} onOpen={onEnergy} why={whyGrow} />
-          {!release.length ? <>{closeLine}{bpLink}</> : null}
         </section>
       ) : null}
 
@@ -221,9 +229,8 @@ export default function RunSequence({ m, g, nature, sealSrc, condIcon, fnNoun, U
         <section className="paper dmr-page dmr-p6">
           <span className="paper-ey">{g.balanced ? 'Your five energies · what you hold least' : 'Grow and release · what to release'}</span>
           {g.balanced ? null : <div className="dmr-pillrow"><span className="role-pill fric"><Use id="ar-down" />Release</span><h2 className="paper-h2">{R?.release || release.map((r) => r.fn).join(', ')}</h2></div>}
-          <i className="paper-rule" />
+          {bothOnGrow ? null : bothLine}
           <Rows rows={release} face={face} InkDot={InkDot} Use={Use} onOpen={onEnergy} down={!g.balanced} why={whyRelease} />
-          {closeLine}{bpLink}
         </section>
       ) : null}
     </div>
