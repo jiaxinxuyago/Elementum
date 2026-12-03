@@ -1126,3 +1126,9 @@ Still open, said plainly.
 - Left as designed: the Guidance hub's nudge, the Mentor's streaming greeting, the revelation's white.
 - Not measured: Blueprint page turns (Seeker has one page) and the new add-a-person steps.
 - `.alp-jump` in `almanacDayB1.css` is dead and goes in the clean-up commit.
+
+### MO2 pushed and confirmed, and the App Map at version 4, 2026-12-03
+
+MO2 is commit `e6c58de`, replayed on top of the content audit session's pushes and confirmed as the remote's head before that session pushed again. The combined tree passed every gate: eslint 0 errors, regression, build, check exit 0, journey sweep 17 of 17, route sweep clean, and the switch off renders the older pages. Both deploys succeeded, and the dev bundle carries the view transitions.
+
+App Map version 4, same link (https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J). Changed from version 3: the compatibility door shows the reader's three matches (CMD1), and the reveal and measures are recaptured with the ring number computed from the five measures (MMR-3). The day icon figure is now the second pass (IC4). "What changed" adds the motion sweep, the door, the day icons and the measure fixes. The rulings block holds the four still open: ICR-1, ICR-2, ICR-3 and ENG1-LIVE. Every ruling of the list of thirty-four is shown as ruled.
