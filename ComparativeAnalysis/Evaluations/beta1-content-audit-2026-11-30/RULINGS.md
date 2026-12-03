@@ -31,3 +31,13 @@ Given to the Beta 1 design session and quoted in full in `ComparativeAnalysis/Ha
 It is later than the audit rulings of 2026-12-01 and changes how some of them are carried out:
 - **Your Almanac:** the energy lines open by decoding ("{el} brings more Body, the energy you are made of …"). The v1 samples kept that ruled opener. The samples are being rewritten person first, with the decoding as a separate Advisor line (`almanac/samples-v1.json` keeps the first version).
 - **Asked of the owner (UXC-1), not yet answered:** whether the same rule moves these queued rewrites into the Advisor or Codex layer instead of rewriting them for every reader: Life Chapters' "Underneath" lines (LC-2), the Day Master "in your chart" line (DM-1) and the reasons on "How am I running?" (DM-3).
+
+## The owner's design direction of 2026-12-03, and the content queue
+Given to the Beta 1 design session (`DESIGN_PASS_PLAN.md`, sections dated 2026-12-03). It reshapes pages the audit's rewrites were written for:
+- **Energy pages (EP1 to EP5):** two tiles only (the energy, the function); the remedy and the diagnosis move to the function's page; the function page is being rebuilt as guided pages (FP1 open).
+- **Day Master reading (DMR1 to DMR5):** the five energy readings leave it; six pages on three topics (what the Day Master is, how the reader runs, what to grow against release).
+- **Almanac (AD4, AD5, YC4, LS):** a day is measured by Drive, Mood, Stamina, Intimacy, and Instinct vs Intellect; no long scroll; the year page consolidated.
+- **UX-R1b A:** the three intro lines that explain the system (Life Chapters, Stars, Blueprint) leave the reading for a Codex door.
+- **Content asks from that round** (the design session's list): a line per level for the fifteen function measures; a line per band for the five day measures; `energy_faces` for the stems (empty for 庚); a line for an energy to grow that the chart does not hold.
+
+Effect on the audit batches: Stars, Domains and the seat readings, and most of Life Chapters, are unaffected in their words. The Day Master batch (DM-1, DM-5 in part) and the Almanac batch were written for slots that are moving. Put to the owner as SEQ-1.
