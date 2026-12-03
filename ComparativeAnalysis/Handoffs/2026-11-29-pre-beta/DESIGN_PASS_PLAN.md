@@ -802,3 +802,12 @@ The owner's words: "Chemistry, Comfort, Trust, Growth, Lasting, plus who gives a
 The owner's words: "Can we give iconography for these metrics as well?"
 
 - **IC2.** The seven compatibility measures (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) each get an icon, in the line of the domain icons and the day measure icons, added to the library's iconography page.
+
+### Owner's question, 2026-12-03 (CB, content coverage and budget)
+
+The owner's words: "Let's do an important estimate and budgeting. For the newly designed reading fields, we need all of them to be pre-generated templates from our content station database, do we have them all the variable reading content generated for each data fields for each archetypes variants?"
+
+- **CB1.** For every reading field the new designs show: is it filled from the station for every variant of every archetype, or does it fall back, borrow or stay empty?
+- **CB2.** An estimate and a budget for what is missing: how many units, how many words, and what it takes to generate them.
+- The owner added: "If not how much do we need and what is the token cost? what is the risk and expense? What do we need if doing alternatives? Report to me a evaluation on this concisely and conlusively". And: "I need non-ambiguous and no arbitrary decisions here to drive the next step".
+- **CB3.** The evaluation is a decision document. Every number is marked measured or assumed. The recommendation follows from stated rules that cite the owner's rulings. Each alternative carries the same four facts: units, cost in tokens and money, calendar time, the main risk. It ends on a next step someone can start without asking a question.
