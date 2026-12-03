@@ -1,0 +1,353 @@
+[
+ {
+  "id": "NK-001",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.warms.shown",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In the open you bring warmth to a cold start, getting a slow group or a stalled plan moving before anyone asks.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.shown when the engine’s season table gives the asked stem the job “warms” in that season cell."
+ },
+ {
+  "id": "NK-002",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.cools.shown",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In plain view you cool things down, taking the heat out of a rushed plan or a raised voice before it spreads.",
+  "note": "The owner’s sample line, as written. New key. The resolver reads it in place of GOD <god> · season_need.shown when the engine’s season table gives the asked stem the job “cools” in that season cell."
+ },
+ {
+  "id": "NK-003",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.moistens.shown",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Where people can see it, you soften what has gone dry, adding the kind word or the small help that lets work begin again.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.shown when the engine’s season table gives the asked stem the job “moistens” in that season cell."
+ },
+ {
+  "id": "NK-004",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.loosens.shown",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Openly you break up what has set too hard, a fixed routine or a crowded plan, to make space for something to grow.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.shown when the engine’s season table gives the asked stem the job “loosens” in that season cell."
+ },
+ {
+  "id": "NK-005",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.cuts.shown",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In public you cut back what has overgrown, trimming a sprawling plan to the part worth keeping.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.shown when the engine’s season table gives the asked stem the job “cuts” in that season cell."
+ },
+ {
+  "id": "NK-006",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.banks.shown",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "People watch you hold a line when things start to flood, putting a limit on a busy week before it runs over.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.shown when the engine’s season table gives the asked stem the job “banks” in that season cell."
+ },
+ {
+  "id": "NK-007",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.warms.rooted",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "You keep a steady warmth in private and spend it where things have gone cold, on a stalled task or a person who has gone quiet.",
+  "note": "The owner’s sample line, as written. New key. The resolver reads it in place of GOD <god> · season_need.rooted when the engine’s season table gives the asked stem the job “warms” in that season cell."
+ },
+ {
+  "id": "NK-008",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.cools.rooted",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Out of sight you carry a steady calm and draw on it to slow yourself down when a hot season pushes you to rush.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.rooted when the engine’s season table gives the asked stem the job “cools” in that season cell."
+ },
+ {
+  "id": "NK-009",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.moistens.rooted",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "You hold a quiet store of gentleness and use it on the days that have gone dry, easing a slow task or a tired friend.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.rooted when the engine’s season table gives the asked stem the job “moistens” in that season cell."
+ },
+ {
+  "id": "NK-010",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.loosens.rooted",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In private you keep a dependable way of breaking up heavy ground, turning over a stuck plan until something new is able to start.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.rooted when the engine’s season table gives the asked stem the job “loosens” in that season cell."
+ },
+ {
+  "id": "NK-011",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.cuts.rooted",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Behind the scenes you keep a sharp sense of what to drop, pruning your own plans before they grow past what you are able to carry.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.rooted when the engine’s season table gives the asked stem the job “cuts” in that season cell."
+ },
+ {
+  "id": "NK-012",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.banks.rooted",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "You carry a firm limit inside you and set it where things run over, holding a full week to what it is able to hold.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.rooted when the engine’s season table gives the asked stem the job “banks” in that season cell."
+ },
+ {
+  "id": "NK-013",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.warms.hidden",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Deep down you keep a small flame going and reach for it on cold days to start the one thing that has to be started.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.hidden when the engine’s season table gives the asked stem the job “warms” in that season cell."
+ },
+ {
+  "id": "NK-014",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.cools.hidden",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Far inside you hold a little coolness in reserve, enough to steady your own temper when the heat of a season gets into you.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.hidden when the engine’s season table gives the asked stem the job “cools” in that season cell."
+ },
+ {
+  "id": "NK-015",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.moistens.hidden",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Tucked away you keep a trace of softness and spend it carefully when a dry spell leaves you or your work brittle.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.hidden when the engine’s season table gives the asked stem the job “moistens” in that season cell."
+ },
+ {
+  "id": "NK-016",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.loosens.hidden",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Somewhere deep you hold a knack for loosening what has set hard, and you use it when a heavy season packs your days too tight.",
+  "note": "The owner’s sample line, as written. New key. The resolver reads it in place of GOD <god> · season_need.hidden when the engine’s season table gives the asked stem the job “loosens” in that season cell."
+ },
+ {
+  "id": "NK-017",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.cuts.hidden",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Buried in you is a fine edge you seldom show, kept for cutting one tangled thing free when a season grows too thick.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.hidden when the engine’s season table gives the asked stem the job “cuts” in that season cell."
+ },
+ {
+  "id": "NK-018",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_job.banks.hidden",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Far back you keep a thin wall of restraint and lean on it to stop a flood of demands from carrying you off.",
+  "note": "New key. The resolver reads it in place of GOD <god> · season_need.hidden when the engine’s season table gives the asked stem the job “banks” in that season cell."
+ },
+ {
+  "id": "NK-019",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.bind.month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you let your job and your home draw on one circle of people and kept only a thin line between the two.",
+  "note": "The owner’s sample line, as written. New key. Read in place of bond.bind.month_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have let your job and your home draw on one circle of people and kept only a thin line between the two.”"
+ },
+ {
+  "id": "NK-020",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.clash.month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you changed jobs or moved house whenever your work and your home pulled too hard on the same hours.",
+  "note": "New key. Read in place of bond.clash.month_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have changed jobs or moved house whenever your work and your home pulled too hard on the same hours.”"
+ },
+ {
+  "id": "NK-021",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.frame.month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you fed your work straight into your home life, with those closest to you backing the same plan or running something with you.",
+  "note": "New key. Read in place of bond.frame.month_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have fed your work straight into your household, with a partner backing the same plan or running something with you.”"
+ },
+ {
+  "id": "NK-022",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.harm.month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work.",
+  "note": "New key. Read in place of bond.harm.month_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have felt late evenings and calls on days off wear quietly at your home life and guarded one part of every week from your work.”"
+ },
+ {
+  "id": "NK-023",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.punish.month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you brought your work standards home and held the people closest to you to them, until you drew a line where the job stopped.",
+  "note": "The owner’s sample line, as written. New key. Read in place of bond.punish.month_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have brought your work standards home and held a partner to what you asked of colleagues until you drew a line where the job stopped.”"
+ },
+ {
+  "id": "NK-024",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you took on too much at work and at home and resented it later, catching the mistake sooner each time it returned.",
+  "note": "New key. Read in place of bond.selfpunish.month_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “You have made the same mistake at work and at home, taking on too much and resenting it later, and caught it sooner each time it returned.”"
+ },
+ {
+  "id": "NK-025",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.bind.year_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you built your own home close to the habits of the one you grew up in and returned to them more than you expected.",
+  "note": "New key. Read in place of bond.bind.year_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “You have built your own home close to the habits of the one you grew up in and returned to them more than you expected.”"
+ },
+ {
+  "id": "NK-026",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.clash.year_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you made a home that broke sharply from your childhood home and kept your closest bond and your first family carefully apart.",
+  "note": "New key. Read in place of bond.clash.year_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have made a household that breaks sharply from the home of your childhood and kept a partner and your first family carefully apart.”"
+ },
+ {
+  "id": "NK-027",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you built a home of your own with your first family standing behind you and help close at hand.",
+  "note": "New key. Read in place of bond.frame.year_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have built a household with a partner and had your first family standing behind you with help close at hand.”"
+ },
+ {
+  "id": "NK-028",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you settled an old irritation from your first home one small argument at a time, after it followed you into your closest bond.",
+  "note": "New key. Read in place of bond.harm.year_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have settled an old irritation from your first home one small argument at a time, after it followed you into your life with a partner.”"
+ },
+ {
+  "id": "NK-029",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.punish.year_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back.",
+  "note": "New key. Read in place of bond.punish.year_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “You have heard old house rules from your childhood in your own voice with a partner, and rewritten them one at a time as they came back.”"
+ },
+ {
+  "id": "NK-030",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.year_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you met the quarrel you grew up around again in your own home and ended it by changing your part in it.",
+  "note": "New key. Read in place of bond.selfpunish.year_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have met the quarrel you grew up around again in your own home with a partner and ended it by changing your part in it.”"
+ },
+ {
+  "id": "NK-031",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month_day.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Home Chapter, you lined up your first family, your work and your own home behind one aim and carried it with more force at each stage.",
+  "note": "New key. Read in place of bond.frame.year_month_day.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Home Chapter, you have lined up your first family, your work and your own home behind one aim and carried it with more force at each stage.”"
+ },
+ {
+  "id": "NK-032",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.clash.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Rising Chapter, you made your own way early and away from home, in a trade nobody in your family had chosen.",
+  "note": "New key. Read in place of bond.clash.year_month.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Rising Chapter, you have made your own way early and away from home, in a trade nobody in your family had chosen.”"
+ },
+ {
+  "id": "NK-033",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.frame.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Rising Chapter, you started your working life at a run, through openings your parents or siblings made for you.",
+  "note": "New key. Read in place of bond.frame.year_month.lived once the reader has left the chapter the bond ends in (after 34 for a Month Gate bond, after 47 for a Day Gate bond). What prints there today: “In your Rising Chapter, you have started your working life at a run, through openings your parents or siblings made for you.”"
+ },
+ {
+  "id": "NK-034",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.bind.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Rising Chapter, you kept your first family tied to your working life, taking a trade or a contact or a loyalty from home into every job you held.",
+  "note": "New key. Read from 35 on in place of the undated base line bond.bind.year_month (no .lived version exists for it). What prints there today: “Your first family stays tied to your working life, with a trade or a contact or a loyalty from home going into every job you hold.”"
+ },
+ {
+  "id": "NK-035",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.harm.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Rising Chapter, you answered your family's quiet doubt about the work you chose with results more than with arguments.",
+  "note": "The owner’s sample line, as written. New key. Read from 35 on in place of the undated base line bond.harm.year_month (no .lived version exists for it). What prints there today: “Your family never quite approves of the work you choose, a quiet doubt you answer with results more than with arguments.”"
+ },
+ {
+  "id": "NK-036",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.punish.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Rising Chapter, you carried your family's expectations into every job and drove yourself harder than any boss asked, until you settled on your own measure.",
+  "note": "New key. Read from 35 on in place of the undated base line bond.punish.year_month (no .lived version exists for it). What prints there today: “Your family's expectations follow you into every job, driving you harder than any boss asks until you settle on your own measure.”"
+ },
+ {
+  "id": "NK-037",
+  "ruling": "DOM-6",
+  "key": "TEMPLATED tpl_depth · bond.selfpunish.year_month.lived_past",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "In your Rising Chapter, you played your old family role again at work as the peacemaker or the one who carried everything, and changed it once you saw it twice.",
+  "note": "New key. Read from 35 on in place of the undated base line bond.selfpunish.year_month (no .lived version exists for it). What prints there today: “You play the role you had in your family again at work, the peacemaker or the one who carries everything, and change it once you see it twice.”"
+ },
+ {
+  "id": "NK-038",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · season_need.none",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Your chart holds none of what your season asks for, and you borrow it from the people around you and the years that bring it.",
+  "note": "New key. Rider (MINOR B-024): a closing line for the page where every stem the season asks for is absent, so no need line prints. The resolver prints it when season.asks has no entry with a state other than absent. “, so” in the auditor’s draft replaced (banned joint)."
+ },
+ {
+  "id": "NK-039",
+  "ruling": "DOM-5",
+  "key": "TEMPLATED tpl_depth · bridge.season_breaker",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_depth.json",
+  "old": "",
+  "new": "Your season leans on the same force that strains what your chart is built on. You use it for balance and watch what it takes from your work.",
+  "note": "New key. Rider (MINOR B-021): a second bridge, for the page where the season asks for the character that breaks or strains the structure. The resolver prints it after the need lines when an asked stem’s god is the state’s breaker. Gated under the status budget (12 to 36 words, one or two sentences), since no bridge kind exists in the gate."
+ }
+]

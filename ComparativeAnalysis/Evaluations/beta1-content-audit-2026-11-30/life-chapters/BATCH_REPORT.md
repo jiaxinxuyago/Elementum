@@ -25,9 +25,9 @@ Of the 313 units, 16 are year landings and 36 are year lines. Both kinds also sh
 | Per-page check, 109 composed pages | **101 clean, 8 with a third use**, all eight on the word "pace" and all from sample lines (see 5.2). Before the batch: 0 clean |
 | `law-check.mjs` | every line clean |
 
-The live station failed the Almanac gate before this batch on four landings (`bind.hour`, `clash.month`, `punish.month`, `punish.year`). Three of them are the landing tweaks of 2026-12-01. The batch rewrites all four.
+The live station failed the Almanac gate before this batch on four landings (`bind.hour`, `clash.month`, `punish.month`, `punish.year`; `punish.year` is tweak LC-T16 of 2026-12-01). The batch rewrites all four.
 
-**How the per-page check was run.** The pages were built from live content with `ComparativeAnalysis/Prompts/audit/pages.mjs --surface chapters` (109 pages and the unreached page; the audit had 111, and the two-page difference is the code that landed on 2026-12-01). The batch text was then laid over each section by script, with the element names recovered from the live text. So the pages are real compositions and the overlay is exact, but the pages were not rebuilt through the app with the batch landed. The check refuses a third use on one page of a listed frame, of a three-word unit opener, or of a carry word (hands, hour, walk, alone, quiet, pace, evening, "someone close"). The new keys are not on these pages, because no resolver reads them yet.
+**How the per-page check was run.** The pages were built from live content with `ComparativeAnalysis/Prompts/audit/pages.mjs --surface chapters` (109 pages and the unreached page; the audit had 111, and I did not trace why the builder now keeps two fewer). The batch text was then laid over each section by script, with the element names recovered from the live text. So the pages are real compositions and the overlay is exact, but the pages were not rebuilt through the app with the batch landed. The check refuses a third use on one page of a listed frame, of a three-word unit opener, or of a carry word (hands, hour, walk, alone, quiet, pace, evening, "someone close"). The new keys are not on these pages, because no resolver reads them yet.
 
 ## 3 · Units per ruling
 
@@ -38,7 +38,7 @@ A unit that serves two rulings is written once and counted under each, so the co
 | **P-1** (LC-B3) | 15 | 15 | No lived or now Home Chapter line holds "partner". Coming lines and Love lines keep it. |
 | **P-2** landings (LC-B2) | 9 | 9 | Each names a pressure and the reader's stance. Shared with Your Almanac. |
 | **P-2** welcome lines (LC-B4) | about 16 (18 keys listed) | 18, plus 7 more of the same kind | The 7 extra are welcome lines with a stated return that the finding did not list (for example `action · decade.grow.now`, `mind · decade.grow.coming.b`). |
-| **P-4** (LC-B7) | about 120 | 167 | 66 domain lines lose "this chapter"; all 40 coming decade lines lose "This decade"; 30 of the 38 year lines change opener. See 4. |
+| **P-4** (LC-B7) | about 120 | 167 | 66 domain lines lose "this chapter"; all 40 coming decade lines lose "This decade"; 36 of the 38 year lines are rewritten, 22 of them with a new opener. See 4. |
 | **LC-1** (LC-B5) | 9 | 9 | Reader as subject, energy named. The tenth line is the model and is untouched. |
 | **LC-2** (LC-B6) | 20 base, plus `.b` | 20 base in the landing set; 32 `.b` in new keys | 20 ground `.b` and 12 landing `.b` (frame and punish), as option A sizes it. |
 | **LC-3** (LC-B8) | 3 openers, 10 new | 3 in the landing set; 10 in new keys | The third "small" line was `action · chapter.year.release.lived` ("As a small child"). |
