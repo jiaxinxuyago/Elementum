@@ -600,3 +600,18 @@ Four streams, all behind the dev-only switch, each in its own files so they can 
 - **DMR** the Day Master sequence: six pages in three pairs. The Day Master and its core. How the reader runs and how to treat it. What to grow and what to release.
 - **AD** the Almanac day: a catalogue of two tiles, each opening a reading page, with day measures that picture a person's condition and are not the year's parts of life.
 - **YC** the Year page: a catalogue of three tiles (the energy, the zodiac, the six measures), each opening a reading.
+
+### Owner's direction, 2026-12-03 (GD15, the consultant's name)
+
+The owner's words: "the AI consuktant's name 'The Guide' is similar to our Guidance Hub, change either one so they don't conflict".
+
+- **GD15.** The consultant is renamed, since its name lives only behind the dev-only switch and the hub's name is on the live site. Built as **A, the Sage** ("Ask the Sage"). Other options for the owner: B, Your Reader. C, keep the Guide and rename the hub.
+
+### Owner's direction, 2026-12-03 (UI-A, the rule of thumb for hubs and reading pages)
+
+The owner's words: "Here is an overall feedback on the UI design aesthetics: 1. For a hub/catalogue page, we use tiles and thumbnails to section out each reading or function taps, so that the user know when to tap in. Reading content should not be stacked together box by box with elongated content. We want to minimize scroll here. 2. For reading pages that have one page goes to the next, we don't want to introduce tiles and boxes here, we should try let the text lay on the background and the illustrations blend into the background like texts writing on paper. We only introduce boxes for a group of visual information of data when necessary. Try some mock up first for this UI asethetics, if it looks good, update our design library and document this and we apply this as the rule of thumb to all reading and catalogue/hub pages". Shown with the Year page (boxes of reading stacked down a long scroll) and the Energy Blueprint cards (a box on every page of a sequence).
+
+- **UI-A1, hubs and catalogues.** Tiles and thumbnails mark each thing to tap. No reading text stacked in boxes. As little scroll as the page can manage.
+- **UI-A2, reading pages.** A page that leads to the next carries no tiles and no boxes. The words lie on the background like writing on paper and the painting blends into it. A box is kept only for a group of data marks.
+- **UI-A3, the order of work.** Mock it first. If the owner likes it, it goes into the design library and the documents and becomes the rule for every reading page and every hub.
+- Built as the mock: the Day Master sequence, the two day reading pages, the three year reading pages and the two energy reading pages take the paper treatment in this round. The Blueprint, the domains, the chapters, the stars and compatibility wait for the owner's yes.
