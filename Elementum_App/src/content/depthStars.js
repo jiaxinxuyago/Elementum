@@ -285,5 +285,7 @@ export const STAR_UNITS = {
  "TEMPLATED tpl_stars · star_void.help": "You get a lighter share of this gift, because the Empty Seat stands beside it.",
  "TEMPLATED tpl_stars · star_void.test": "This cost weighs less on you than it reads, since the Empty Seat shares its place.",
  "TEMPLATED tpl_stars · star_void.help.lived": "This gift ran lighter for you in those years, with the Empty Seat beside it.",
- "TEMPLATED tpl_stars · star_void.test.lived": "You carried this cost more lightly then, with the Empty Seat alongside it."
+ "TEMPLATED tpl_stars · star_void.test.lived": "You carried this cost more lightly then, with the Empty Seat alongside it.",
+ "TEMPLATED tpl_stars · star_void.own": "You feel what sits beside this seat more lightly, the good and the hard alike.",
+ "TEMPLATED tpl_stars · star_void.own.lived": "You took in less of what stood beside this seat then, helpful or heavy."
 };

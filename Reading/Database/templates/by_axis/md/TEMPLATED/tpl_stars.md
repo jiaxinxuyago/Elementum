@@ -301,6 +301,8 @@
 | `units.TEMPLATED tpl_stars · star_void.test` | This cost weighs less on you than it reads, since the Empty Seat shares its place. |
 | `units.TEMPLATED tpl_stars · star_void.help.lived` | This gift ran lighter for you in those years, with the Empty Seat beside it. |
 | `units.TEMPLATED tpl_stars · star_void.test.lived` | You carried this cost more lightly then, with the Empty Seat alongside it. |
+| `units.TEMPLATED tpl_stars · star_void.own` | You feel what sits beside this seat more lightly, the good and the hard alike. |
+| `units.TEMPLATED tpl_stars · star_void.own.lived` | You took in less of what stood beside this seat then, helpful or heavy. |
 
 ## Ore (legacy corpus — mining material, fate pending rulings)
 

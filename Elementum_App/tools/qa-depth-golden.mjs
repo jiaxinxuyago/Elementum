@@ -141,7 +141,7 @@ const reader = (birth, hu = false) => {
   // T025: two cards carry it, each under a lived reading: each keeps its own note.
   eq('ST-3 1980-03-08', 'two cards, each its own lived note', notes({ year: 1980, month: 3, day: 8, hour: 7, gender: 'female' }), 'tiande.year.lived:help.lived | lu.year.lived:help.lived');
   // T001 (丁未 戊申 甲戌 壬申, void 申酉): four guests on two void gates carried eight notes. One note, on the Empty Seat's own card.
-  eq('ST-3 1967-09-07', 'three or more cards: the Empty Seat card only', notes({ year: 1967, month: 9, day: 7, hour: 16, gender: 'male' }), 'kongwang.hour.now:test');
+  eq('ST-3 1967-09-07', 'three or more cards: the Empty Seat card only', notes({ year: 1967, month: 9, day: 7, hour: 16, gender: 'male' }), 'kongwang.hour.now:own');
   // a note under a reading that is now or still ahead keeps the present form (the golden chart C, 劫煞 on the void month)
   eq('ST-3 1992-05-25', 'present form under a now reading', notes({ year: 1992, month: 5, day: 25, hour: 12, gender: 'female' }), 'jiesha.month.now:test');
 }
