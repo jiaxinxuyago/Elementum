@@ -783,3 +783,10 @@ The owner's words, sent with the year's zodiac and measures pages read as one lo
 - The function's reading is five pages, or six where an energy to grow has its edge and doors (the remedy then reads as "how to grow it" and "where it runs in your life"). 0 px of scroll on every page for all five energies.
 - The Codex door for the Life Chapters, the Stars and the Blueprint is wired from the stage (UX-R1b A). The pages that show it are with the builder of those readings.
 - Compatibility's two readings are read page by page: how you two fit in 2 pages, how you two measure in 4. 0 px of scroll at 844 on every page.
+
+### Owner's direction, 2026-12-03 (CM, the compatibility measures)
+
+The owner's words, sent with the "How you two measure" panel: "Who gives more is the best metric here and we can have more metrics like this between the 2 parties. Plus can you do another variants of collections of these metrics to make them read better resonating to our target audience?"
+
+- **CM1.** "Who gives" is the best of the six. More measures of that kind: a place between the two people, not a score.
+- **CM2.** Variants of the whole collection, named and grouped so they read better for the audience, for the owner to pick from.
