@@ -821,3 +821,16 @@ The owner's words: "Besides written reading content, we also have to include met
 - **MM1.** Every measure the app shows has its calculation sorted out and written down: what it reads from the chart, the rule, the steps to a level.
 - **MM2.** The methods and the line for each level live in the reading database, so the app computes a measure in code and looks its words up. No model is called to read a measure.
 - The owner added: "Include this in the audit as well, go through code and documentation for this". The methods are part of the running audit, read from the code and the documents.
+
+### Built, 2026-12-03 (CM3 and IC2, compatibility)
+
+- The ruled seven: Chemistry, Comfort, Trust, Growth, Lasting as levels, Who gives and Who leads as places between You and Them (`engine/compatMetrics.js`, still a draft with no check by a BaZi reader). Who leads reads whose element checks the other's, who is more fuelled, and yang over yin lightly. Over 400 random pairs no measure sits on one level more than 49 percent of the time.
+- Seven icons (`tabs/compatMeasureIcons.jsx`, added to `ReadingSprite.jsx`): a spark struck between two flints, a cup of tea, two cords in one knot, steps rising, an arched bridge, an open hand with one bead, a pennant on its pole.
+- The reveal's measures tile ends at 759 against a tab bar at 768. The measures reading is five pages with 0 px of scroll at 844 and at 667.
+
+### Owner's direction, 2026-12-03 (DOC, the documents and the library)
+
+The owner's words: "Deploy another agent to update and sync the design/reading documents and design library files according to this new design. Document all the updates we have now, and then do a full documentation pass after all the new design are implemented".
+
+- **DOC1.** One agent brings the design documents, the reading documents and the design library into step with what is built now.
+- **DOC2.** A full documentation pass follows once every new design is in.

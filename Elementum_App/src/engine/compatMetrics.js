@@ -1,35 +1,42 @@
 // ===================================================================
 // ELEMENTUM · engine/compatMetrics.js · the relationship measures
 // ===================================================================
-// DRAFT for the owner's ruling (MET, owner 2026-12-02: "metrics on the
-// reveal page which reads better than a paragraph of teaser"). Shown
-// only behind the dev-only design switch until ruled.
+// THE NAMES ARE RULED (CM3, owner 2026-12-03): "Chemistry, Comfort,
+// Trust, Growth, Lasting, plus who gives and who leads". Five levels
+// and two threads between the two people.
+// THE RULES ARE STILL A DRAFT. No BaZi reader has checked them. They are
+// shown only behind the dev-only design switch.
 //
-// Five bars and one two-ended bar, computed from BOTH whole charts,
-// never authored (the same law as the energy pages' bars, REA_19).
-// Each bar reads the part of the chart the classical pairing texts
-// (合婚) read for that question:
+// Computed from BOTH whole charts, never authored (the same law as the
+// energy pages' bars, REA_19). Each measure reads the part of the chart
+// the classical pairing texts (合婚) read for that question:
 //
-//   Ease          the two Day Master elements (same, feeding, checking),
-//                 the two Year branches (the outer, social self) and
-//                 whether the two signs share a polarity
-//   Teamwork      how much of each chart is made of the energies the
-//                 other chart grows on (喜用互补), and the two Month
-//                 branches (the working seat)
-//   Spark         the Day stems' five pairings (天干五合), a checking
-//                 pair (each is the other's 财 or 官), opposite polarity,
-//                 and the Peach Blossom branch (桃花) found in the other
-//   Closeness     the two Day branches (日支, the seat of the partner):
-//                 六合 and 三合 join, 冲 刑 害 pull
-//   Staying power every same-seat pair of branches (year with year, month
-//                 with month, day with day, hour with hour) and whether
-//                 the two charts together are more even than each alone
-//   Who gives     two plain ends, no better end: whose chart carries
-//                 more of what the other grows on
+//   Chemistry   (level) the Day stems' five pairings (天干五合), a checking
+//               pair (each is the other's 财 or 官), opposite polarity,
+//               and the Peach Blossom branch (桃花) found in the other
+//   Comfort     (level) the two Day Master elements (same, feeding,
+//               checking), the two Year branches (the outer, social
+//               self) and whether the two signs share a polarity
+//   Trust       (level) the two Day branches (日支, the seat of the
+//               partner): 六合 and 三合 join, 冲 刑 害 pull
+//   Growth      (level) how much of each chart is made of the energies
+//               the other chart grows on (喜用互补), and the two Month
+//               branches (the working seat)
+//   Lasting     (level) every same-seat pair of branches (year with year,
+//               month with month, day with day, hour with hour) and
+//               whether the two charts together are more even than each
+//               alone
+//   Who gives   (thread) whose chart carries more of what the other
+//               grows on
+//   Who leads   (thread) whose element checks the other's (the strong
+//               weight), who is more fuelled (the share of the chart in
+//               the Day Master's own element and in the element that
+//               feeds it), and yang over yin (a light weight)
 //
-// Each bar returns its level (1 to 5) and the facts it was read from,
-// so a screen can show why. A birth hour that is unknown on either side
-// leaves the Hour seat out.
+// A level runs 1 to 5. A thread runs from You (1, clearly you) through
+// even (3) to Them (5, clearly them), with no better end. Each measure
+// returns the facts it was read from, so the Advisor door can show why.
+// A birth hour that is unknown on either side leaves the Hour seat out.
 // Pure: takes two engine charts, returns plain data.
 // ===================================================================
 import { buildEnergyChart } from './buildEnergyChart.js';
@@ -92,26 +99,26 @@ export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknow
   const toU = supply(ecU, ecO); const toO = supply(ecO, ecU);
   const mutual = (toU.feeds + toO.feeds) / 2;
 
-  // 1 · Ease
+  // Comfort (drafted as Ease)
   const easeFacts = [same ? 'You are the same element' : feeds ? 'One element feeds the other' : 'One element checks the other', tieFact('year', tie.year), samePol ? 'You share a polarity' : null];
   const ease = (same ? 1.5 : feeds ? 2 : 0) + tie.year.v * 0.75 + (samePol ? 0.5 : 0);
 
-  // 2 · Teamwork
+  // Growth (drafted as Teamwork)
   const supplyPts = mutual >= 55 ? 3 : mutual >= 45 ? 2.5 : mutual >= 35 ? 2 : mutual >= 25 ? 1 : mutual >= 15 ? 0.5 : 0;
   const teamFacts = [mutual >= 35 ? 'Each chart carries what the other grows on' : mutual >= 25 ? 'Each chart carries some of what the other grows on' : 'Neither chart carries much of what the other grows on', tieFact('month', tie.month), feeds ? 'One element feeds the other' : null];
   const team = supplyPts + tie.month.v * 0.75 + (feeds ? 0.5 : 0);
 
-  // 3 · Spark
+  // Chemistry (drafted as Spark)
   const peachU = [PEACH[U.day.branch], PEACH[U.year.branch]]; const peachO = [PEACH[O.day.branch], PEACH[O.year.branch]];
   const peach = (peachU.includes(O.day.branch) || peachU.includes(O.year.branch) ? 1 : 0) + (peachO.includes(U.day.branch) || peachO.includes(U.year.branch) ? 1 : 0);
   const sparkFacts = [combine ? `Your Day stems pair (${U.day.stem}${O.day.stem})` : checks ? 'One element checks the other' : null, samePol ? null : 'Your polarities are opposite', peach ? 'A Peach Blossom branch sits between you' : null, same && samePol ? 'You are the same sign' : null];
   const spark = (combine ? 3 : checks ? 1.5 : 0) + (samePol ? 0 : 1) + Math.min(1.5, peach) - (same && samePol ? 0.5 : 0);
 
-  // 4 · Closeness
+  // Trust (drafted as Closeness)
   const closeFacts = [tieFact('day', tie.day) || 'Your Day branches leave each other alone', combine ? 'Your Day stems pair' : null, mutual >= 45 ? 'Each chart carries what the other grows on' : null];
   const close = 1.5 + (tie.day.v > 0 ? tie.day.v + 1 : tie.day.v) + (combine ? 1 : 0) + (mutual >= 45 ? 0.5 : 0);
 
-  // 5 · Staying power
+  // Lasting (drafted as Staying power)
   const sum = seats.reduce((a, s) => a + tie[s].v, 0); const clashes = seats.filter((s) => tie[s].kinds.includes('clash')).length; const joins = seats.filter((s) => tie[s].v > 0).length;
   const pU = Object.fromEntries(ecU.energies.map((e) => [e.el, e.presence])); const pO = Object.fromEntries(ecO.energies.map((e) => [e.el, e.presence]));
   const both = Object.fromEntries(Object.keys(pU).map((k) => [k, (pU[k] + (pO[k] || 0)) / 2]));
@@ -120,20 +127,43 @@ export function compatMetrics(user, other, { hourUnknownUser = false, hourUnknow
   const stayFacts = [joins && !clashes ? `${NUM[joins]} of your ${nSeats} seats ${joins === 1 ? 'joins' : 'join'}` : clashes ? `${NUM[clashes]} of your ${nSeats} seats ${clashes === 1 ? 'clashes' : 'clash'}` : 'Your seats leave each other alone', evener === 2 ? 'Together your charts are more even than either alone' : evener === 1 ? 'Together your charts are more even than one of them alone' : 'Together your charts lean the same way'];
   const stay = 1.5 + sum * 0.5 + evener * 0.75 - (clashes >= 2 ? 1 : 0);
 
-  // 6 · Who gives (two plain ends)
+  // Who gives (a thread between the two, no better end)
   const diff = toO.feeds - toU.feeds;   // what you carry for them, less what they carry for you
   const gives = diff >= 20 ? 1 : diff >= 8 ? 2 : diff > -8 ? 3 : diff > -20 ? 4 : 5;
 
   const bar = (key, label, raw, steps, facts) => ({ key, label, kind: 'trait', level: level(raw, steps), facts: facts.filter(Boolean) });
+
+  // Who leads (a thread between the two, no better end)
+  const capKeys = (p) => Object.fromEntries(Object.entries(p).map(([k, v]) => [k.charAt(0).toUpperCase() + k.slice(1), v]));   // the energy chart spells its elements in lower case
+  const fuelU = fuelShare(capKeys(pU), ue); const fuelO = fuelShare(capKeys(pO), oe);
+  const youCheck = CTL[ue] === oe; const theyCheck = CTL[oe] === ue;
+  const yangU = /yang/i.test(String(user.dayMaster.polarity)); const yangO = /yang/i.test(String(other.dayMaster.polarity));
+  const lead = (youCheck ? 14 : theyCheck ? -14 : 0) + (fuelU - fuelO) * 0.5 + (yangU === yangO ? 0 : yangU ? 3 : -3);   // yours less theirs
+  const leads = lead >= LEAD_STEPS[1] ? 1 : lead >= LEAD_STEPS[0] ? 2 : lead > -LEAD_STEPS[0] ? 3 : lead > -LEAD_STEPS[1] ? 4 : 5;
+  const leadFacts = [youCheck ? 'Your element checks theirs' : theyCheck ? 'Their element checks yours' : null,
+    `Your own element and the one that feeds it are ${fuelU} percent of your chart and ${fuelO} percent of theirs`,
+    yangU === yangO ? null : yangU ? 'You are the yang sign, they are the yin' : 'They are the yang sign, you are the yin'];
+
   return {
     hourUsed,
     bars: [
-      bar('ease', 'Ease', ease, [0, 1, 2, 3], easeFacts),
-      bar('teamwork', 'Teamwork', team, [0.5, 1.5, 2.5, 3.5], teamFacts),
-      bar('spark', 'Spark', spark, [0.5, 1.5, 2.5, 3.5], sparkFacts),
-      bar('closeness', 'Closeness', close, [0.5, 1.5, 3, 4], closeFacts),
-      bar('staying', 'Staying power', stay, [0.5, 1.5, 3, 4], stayFacts),
+      bar('chemistry', 'Chemistry', spark, [0.5, 1.5, 2.5, 3.5], sparkFacts),
+      bar('comfort', 'Comfort', ease, [0, 1, 2, 3], easeFacts),
+      bar('trust', 'Trust', close, [0.5, 1.5, 3, 4], closeFacts),
+      bar('growth', 'Growth', team, [0.5, 1.5, 2.5, 3.5], teamFacts),
+      bar('lasting', 'Lasting', stay, [0.5, 1.5, 3, 4], stayFacts),
       { key: 'gives', label: 'Who gives', kind: 'style', level: gives, ends: ['You', 'Them'], facts: [gives === 3 ? 'Each chart carries about as much for the other' : gives < 3 ? 'Your chart carries more of what theirs grows on' : 'Their chart carries more of what yours grows on'] },
+      { key: 'leads', label: 'Who leads', kind: 'style', level: leads, ends: ['You', 'Them'], facts: leadFacts.filter(Boolean) },
     ],
   };
+}
+
+// how far the two must stand apart before Who leads leans a little, and before it leans clearly. Set from the spread
+// over random pairs, so that the thread reads "even" well under half the time.
+const LEAD_STEPS = [6, 15];
+
+/** How fuelled a chart is: the share (0 to 100) of the Day Master's own element and of the element that feeds it. `p` is presence by element, capitalised. */
+function fuelShare(p, d) {
+  const feeder = Object.keys(GEN).find((k) => GEN[k] === d);
+  return (p[d] || 0) + (p[feeder] || 0);
 }

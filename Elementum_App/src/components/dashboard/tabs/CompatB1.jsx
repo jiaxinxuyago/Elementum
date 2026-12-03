@@ -19,7 +19,7 @@
 //                   the headline, the tie between the two Day Masters
 //                   drawn as the bleed and the cut. It opens the written
 //                   reading on paper
-//   tile 2          the six measures in one ink panel. It opens each
+//   tile 2          the seven measures in one ink panel. It opens each
 //                   measure in words
 //
 // The tie between two Day Masters is the relation mark itself (EP3 A:
@@ -40,25 +40,46 @@
 //   how you two fit       the opening (painting, name, headline, the
 //                         tie) · the reading, or for Free the teaser
 //                         and its one button
-//   how you two measure   the six marks in the one box · the measures
-//                         three to a page, each with its own mark ·
-//                         behind these measures (the Advisor door and
-//                         the Codex row)
+//   how you two measure   the seven marks in the one box · the five
+//                         levels, three and two to a page, each with
+//                         its stroke · the two threads on a page of
+//                         their own · behind these measures (the
+//                         Advisor door and the Codex row)
 // No reading words are written here.
 // ===================================================================
 import { useEffect, useRef, useState } from 'react';
 import { Icon } from '../../shared/icons';
 import StemSeal, { stemSealSrc } from '../../shared/StemSeal.jsx';
-import { BrushLevel, ThreadEnds, BrushRing } from '../../shared/InkMarks.jsx';
+import { BrushLevel, ThreadEnds, ThreadBead, BrushRing } from '../../shared/InkMarks.jsx';
 import { compatArt, useArtSrc } from '../../journey/inkArt.jsx';
 import { LeafReader } from '../../journey/V5Reader.jsx';
+import { CmIcon } from './compatMeasureIcons.jsx';
 import '../../journey/relationMark.css';
 
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
 // the card reader draws its two arrows through a sprite `Use`. Here they come from the shared icon set
 const Use = ({ id }) => <Icon id={id} size={15} color="currentColor" />;
 // where the two stand on a measure
-const stand = (b) => (b.kind === 'style' ? (b.level < 3 ? 'You give more' : b.level > 3 ? 'They give more' : 'Even') : `${b.level} of 5`);
+// CM3 (owner 2026-12-03, ruled): "Chemistry, Comfort, Trust, Growth, Lasting, plus who gives and who leads". Five
+// levels and two threads between the two people, all from engine/compatMetrics.js `bars`. The same seven drive the
+// reveal's tile and the reading.
+const WHERE = ['', 'You, clearly', 'You, a little', 'Even', 'Them, a little', 'Them, clearly'];
+const stand = (b) => (b.kind === 'style' ? (WHERE[b.level] || 'Even') : `${b.level} of 5`);
+// a thread said in plain words, for the headline: "You give more." "They lead."
+const FORM = { gives: 'give more', leads: 'lead' };
+const say = (b) => `${b.level < 3 ? 'You' : 'They'} ${FORM[b.key]}.`;
+// the headline of the measures, from the data and in plain words. The two threads when they lean ("You give more.
+// They lead."), one thread and the highest level when only one leans, and the highest and lowest level when neither does.
+function measuresHead(bars) {
+  const levels = bars.filter((b) => b.kind !== 'style');
+  const lean = bars.filter((b) => b.kind === 'style' && FORM[b.key] && b.level !== 3);
+  if (!levels.length) return lean.length ? lean.map(say).join(' ') : 'Even between you';
+  const top = levels.reduce((x, b) => (b.level > x.level ? b : x), levels[0]);
+  const low = levels.reduce((x, b) => (b.level < x.level ? b : x), levels[0]);
+  if (lean.length >= 2) return lean.slice(0, 2).map(say).join(' ');
+  if (lean.length === 1) return `${say(lean[0])} ${top.label} runs highest.`;
+  return top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`;
+}
 // a fact reads on the page only when it speaks of the two lives and not of the system (UX-R1). The rest is Advisor's.
 const SYSTEM = /branch|stem|element|polarit|seats?\b|peach|sign\b/i;
 const plainFact = (b) => (b.facts || []).find((f) => !SYSTEM.test(f)) || null;
@@ -113,17 +134,23 @@ export function PairMark({ r, size = 'md', labels = true }) {
   );
 }
 
-// ── the six measures as one ink panel: a stroke for how much, a bead on a thread for who gives ──
+// ── the seven measures as one ink panel: a stroke for how much, a bead on a thread between You and Them ──
+// The two threads are set off from the five levels by a hairline, and their two ends are named once, over the first.
 function PairBars({ bars }) {
+  const firstThread = bars.findIndex((b) => b.kind === 'style');
   return (
     <div className="cmp-bars ink-rows" role="list" aria-label="How the two of you measure">
-      {bars.map((b) => (b.kind === 'style' ? (
-        <div key={b.key} className="ink-row style" role="listitem" aria-label={`${b.label}: ${stand(b)}`}>
-          <span className="ink-lab">{b.label}</span><ThreadEnds at={b.level} ends={b.ends} />
+      {bars.map((b, i) => (b.kind === 'style' ? (
+        <div key={b.key} className={`ink-row style${i === firstThread ? ' first' : ''}`} role="listitem" aria-label={`${b.label}: ${stand(b)}`}>
+          <span className="ink-lab"><CmIcon k={b.key} />{b.label}</span>
+          <span className="cmp-thread">
+            {i === firstThread ? <span className="ink-ends cmp-endsrow" aria-hidden="true"><span>{b.ends[0]}</span><span>{b.ends[1]}</span></span> : null}
+            <ThreadBead at={b.level} />
+          </span>
         </div>
       ) : (
         <div key={b.key} className="ink-row" role="listitem" aria-label={`${b.label}: level ${b.level} of 5`}>
-          <span className="ink-lab">{b.label}</span><BrushLevel level={b.level} />
+          <span className="ink-lab"><CmIcon k={b.key} />{b.label}</span><BrushLevel level={b.level} />
         </div>
       )))}
     </div>
@@ -200,8 +227,8 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
 
   const bars = r.metrics?.bars || [];
   const levels = bars.filter((b) => b.kind !== 'style');
-  const top = levels.reduce((x, b) => (b.level > x.level ? b : x), levels[0]);
-  const low = levels.reduce((x, b) => (b.level < x.level ? b : x), levels[0]);
+  const threads = bars.filter((b) => b.kind === 'style');
+  const head = bars.length ? measuresHead(bars) : '';
   const meets = `${r.user.element} meets ${r.other.element}`;
   const noHour = r.metrics && r.metrics.hourUsed === false;
 
@@ -242,43 +269,59 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
     );
   }
 
-  // ── reading 2: the measures, page by page (the six marks in the one box, then three measures to a page, then the doors) ──
+  // ── reading 2: the measures, page by page (the seven marks in the one box, the five levels, the two threads, the doors) ──
   if (view === 'meas') {
-    const groups = []; for (let k = 0; k < bars.length; k += 3) groups.push(bars.slice(k, k + 3));
+    // the five levels three and two to a page, then the two threads on a page of their own
+    const levelPages = []; for (let k = 0; k < levels.length; k += 3) levelPages.push(levels.slice(k, k + 3));
     return (
       <main className="cmp cmp-page cmp-read" ref={ref}>
         <Back label={`${r.archetype} · The measures`} onBack={() => open('reveal')} />
         <LeafReader id="compat-meas" title="How you two measure" track={false} units=".cmp-leaf" minChars={200} Use={Use}>
-          {/* page 1, the opening: the six marks together, the one box */}
+          {/* page 1, the opening: the seven marks together, the one box */}
           <section className="cmp-leaf paper">
             <span className="paper-ey">You and {String(r.name).toLowerCase()} · {meets}</span>
             <h1 className="paper-h">How you two measure</h1>
-            {levels.length ? <p className="paper-lead">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</p> : null}
+            {head ? <p className="paper-lead">{head}</p> : null}
             <div className="paper-data"><PairBars bars={bars} /></div>
             {noHour ? <p className="cmp-note">Read without the Hour, since one birth hour is not known.</p> : null}
           </section>
-          {/* the measures, three to a page, each with its own mark */}
-          {groups.map((g, n) => (
+          {/* the five levels, three and two to a page: its name, where the two stand, its stroke, and the one plain line it has */}
+          {levelPages.map((g, n) => (
             <section key={g[0].key} className="cmp-leaf paper">
-              <span className="paper-ey">Each measure{groups.length > 1 ? ` · ${n + 1} of ${groups.length}` : ''}</span>
+              <span className="paper-ey">Each measure{levelPages.length > 1 ? ` · ${n + 1} of ${levelPages.length}` : ''}</span>
               <div className="cmp-measures">
                 {g.map((b) => (
                   <div key={b.key} className="cmp-m" role="group" aria-label={`${b.label}: ${stand(b)}`}>
-                    <div className="cmp-mhead"><h2 className="paper-h2">{b.label}</h2><small>{stand(b)}</small></div>
-                    <div className="cmp-mmark" aria-hidden="true">{b.kind === 'style' ? <ThreadEnds at={b.level} ends={b.ends} /> : <BrushLevel level={b.level} />}</div>
+                    <div className="cmp-mhead"><h2 className="paper-h2"><CmIcon k={b.key} size={20} />{b.label}</h2><small>{stand(b)}</small></div>
+                    <div className="cmp-mmark" aria-hidden="true"><BrushLevel level={b.level} /></div>
                     {plainFact(b) ? <p className="paper-p">{plainFact(b)}.</p> : null}
                   </div>
                 ))}
               </div>
             </section>
           ))}
+          {/* the two threads on a page of their own: the question, where the two stand in words, the thread drawn large.
+              No sentence is written for a thread yet, so none is shown */}
+          {threads.length ? (
+            <section className="cmp-leaf paper">
+              <span className="paper-ey">Between the two of you</span>
+              <div className="cmp-measures">
+                {threads.map((b) => (
+                  <div key={b.key} className="cmp-m thread" role="group" aria-label={`${b.label}: ${stand(b)}`}>
+                    <div className="cmp-mhead"><h2 className="paper-h2"><CmIcon k={b.key} size={20} />{b.label}</h2><small>{stand(b)}</small></div>
+                    <div className="cmp-mmark thread" aria-hidden="true"><ThreadEnds at={b.level} ends={b.ends} /></div>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ) : null}
           {/* the closing page: what the measures were read from (Advisor), and the terms (the Codex) */}
           <section className="cmp-leaf paper">
             <div className="cmp-behind">
               <span className="paper-ey">Behind these measures</span>
               <button type="button" className="cmp-row door" aria-expanded={adv ? why : undefined} onClick={() => (adv ? setWhy((v) => !v) : onUpgradeAdvisor())}>
                 <span className="cmp-seal" aria-hidden="true">解</span>
-                <span className="cmp-rowtxt"><b>How each measure was read from your two charts</b><small>The seats and the signs behind the six measures{adv ? '' : '. With Advisor'}</small></span>
+                <span className="cmp-rowtxt"><b>How each measure was read from your two charts</b><small>The seats and the signs behind the seven measures{adv ? '' : '. With Advisor'}</small></span>
                 <span className={`cmp-rowgo${adv && why ? ' open' : ''}`} aria-hidden="true"><Icon id={adv ? 'ico-chev-r' : 'ico-lock'} size={14} color="currentColor" /></span>
               </button>
               {onOpenCodex ? (
@@ -294,7 +337,7 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
               <div className="cmp-why">
                 <span className="paper-ey">Read from {r.user.stem} and {r.other.stem}</span>
                 {bars.map((b) => (
-                  <div key={b.key} className="cmp-whyrow"><b>{b.label}</b><ul>{(b.facts || []).map((f) => <li key={f}>{f}</li>)}</ul></div>
+                  <div key={b.key} className="cmp-whyrow"><b><CmIcon k={b.key} size={15} />{b.label}</b><ul>{(b.facts || []).map((f) => <li key={f}>{f}</li>)}</ul></div>
                 ))}
               </div>
             ) : null}
@@ -324,7 +367,7 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
       {bars.length ? (
         <div role="button" tabIndex={0} className="cmp-tile cmp-tile-meas" onClick={() => open('meas')} onKeyDown={tileKey(() => open('meas'))} aria-label="How you two measure. Read each measure">
           <span className="cmp-trow"><span className="cmp-ey">How you two measure</span><Go /></span>
-          <b className="cmp-thead sm">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</b>
+          <b className="cmp-thead sm">{head}</b>
           <PairBars bars={bars} />
         </div>
       ) : null}

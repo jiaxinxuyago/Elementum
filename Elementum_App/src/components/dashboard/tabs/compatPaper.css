@@ -164,3 +164,35 @@
 .cmp-read .cmp-whyrow ul{ margin:2px 0 0; padding-left:14px; }
 .cmp-read .cmp-whyrow li{ font-size:14px; line-height:1.38; }
 @media (max-height:700px){ .cmp-read .cmp-leaf:first-child > .paper-art{ height:170px; } .cmp-read .cmp-m{ padding:13px 0 14px; } .cmp-read .cmp-mhead > .paper-h2{ font-size:22px; } .cmp-read .cmp-leaf .paper-data .ink-row{ padding:3px 0; } }
+
+/* ── CM3 (owner 2026-12-03, ruled): five levels and two threads. IC2: an icon beside each measure's name ──
+   In the panel the two threads are set off from the five levels by a hairline, and You and Them are named once,
+   over the first thread. */
+.cmp .cmp-bars .ink-row{ grid-template-columns:44% 1fr; }
+.cmp .cmp-bars .ink-row.style{ align-items:center; padding-top:0; border-top:0; }
+.cmp .cmp-bars .ink-row.style > .ink-lab{ line-height:1.15; padding:0; }
+.cmp .cmp-bars .ink-lab{ display:flex; align-items:center; gap:7px; }
+.cmp-thread{ position:relative; display:block; min-width:0; }
+.cmp-endsrow{ position:absolute; left:0; right:0; bottom:100%; margin-bottom:4px; }
+.cmp .cmp-bars .ink-row.style.first{ margin-top:3px; padding-top:24px; border-top:1px solid rgba(139,115,85,.2); }
+/* the icons: the line of the domain icons, in bronze, beside the name */
+.cmp .cm-ico{ flex:none; color:var(--bronze); }
+.cmp .paper-h2 > .cm-ico{ margin-right:9px; vertical-align:-2px; }
+.cmp-whyrow > b > .cm-ico{ margin-right:6px; vertical-align:-2px; }
+/* the tile: seven rows, kept tight so the tile ends above the tab bar */
+.cmp-tile-meas{ gap:8px; }
+.cmp-tile-meas .cmp-thead.sm{ margin-top:-7px; }
+.cmp-tile-meas .cmp-bars{ gap:6px; padding:9px 13px 8px; }
+.cmp-tile-meas .cmp-bars .ink-lab{ font-size:16px; }
+.cmp-tile-meas .cmp-bars .ink-row.style.first{ margin-top:2px; padding-top:20px; }
+/* on the reading a thread is drawn large under its question */
+.cmp-read .cmp-m.thread{ padding:26px 0 27px; }
+.cmp-read .cmp-m.thread:first-child{ padding-top:12px; }
+.cmp-read .cmp-mmark.thread{ padding:12px 0 3px; }
+.cmp-read .cmp-mmark.thread .ink-thread{ height:20px; }
+.cmp-read .cmp-mmark.thread .ink-bead{ width:20px; height:20px; margin-left:-10px; }
+.cmp-read .cmp-mmark.thread .ink-ends{ font-size:10.5px; letter-spacing:1.6px; margin-top:3px; }
+.cmp-read .cmp-leaf .paper-data .cmp-bars .ink-row.style.first{ margin-top:5px; padding-top:28px; }
+@media (max-height:700px){ .cmp-read .cmp-m.thread{ padding:16px 0 17px; } .cmp-tile-meas .cmp-bars{ gap:5px; } .cmp-tile-meas .cmp-bars .ink-row.style.first{ padding-top:19px; } }
+/* a short phone: the opening panel of the measures reading stands on one page */
+@media (max-height:700px){ .cmp-read .cmp-leaf .paper-data{ padding:11px 16px 9px; margin-top:2px; } .cmp-read .cmp-leaf .paper-data .cmp-bars{ gap:5px; } .cmp-read .cmp-leaf .paper-data .ink-row{ padding:2px 0; } .cmp-read .cmp-leaf .paper-data .cmp-bars .ink-row.style.first{ margin-top:2px; padding-top:21px; } }
