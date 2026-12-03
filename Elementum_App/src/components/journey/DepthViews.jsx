@@ -25,6 +25,8 @@ import { FitPages } from './paperFit.jsx';
 
 const GATE_NAME = { year: 'Early', month: 'Rising', day: 'Home', hour: 'Late' };
 const GATE_AGES = { year: 'birth–15', month: '16–34', day: '35–47', hour: '48 on' };
+// LCV2 (owner 2026-12-03, dev only): on paper a bare number that stands for an age reads as an age
+const GATE_AGES_WORDED = { year: 'birth to 15', month: 'ages 16 to 34', day: 'ages 35 to 47', hour: 'from age 48' };
 const GATE_ORDER = ['year', 'month', 'day', 'hour'];
 const NUMW = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten'];
 const isSeeker = (t) => t === 'seeker' || t === 'advisor';
@@ -77,7 +79,7 @@ function Lock({ tier = 'Seeker', what, onUpgrade }) {
 }
 
 /** The four gates as a life line, the reader's age marked; `lit` dims the seats not listed. */
-export function LifeLine({ positions, age, lit = null, hourUnknown = false, large = false }) {
+export function LifeLine({ positions, age, lit = null, hourUnknown = false, large = false, worded = false }) {
   const gi = age < 16 ? 0 : age < 35 ? 1 : age < 48 ? 2 : 3;
   const bounds = [[0, 16], [16, 35], [35, 48], [48, 80]][gi];
   const frac = Math.max(0, Math.min(1, (age - bounds[0]) / (bounds[1] - bounds[0])));
@@ -92,10 +94,10 @@ export function LifeLine({ positions, age, lit = null, hourUnknown = false, larg
                 <span key={p.id} title={p.term} className={`node n-${p.el} dp-mini${lit && !lit.includes(p.id) ? ' dim' : ''}`} />
               ))}
           </span>
-          <span className="dp-gage">{GATE_AGES[g]}</span>
+          <span className="dp-gage">{(worded ? GATE_AGES_WORDED : GATE_AGES)[g]}</span>
         </span>
       ))}
-      <span className="dp-you" style={{ left: `${(gi + frac) * 25}%` }}><span>you · {age}</span></span>
+      <span className="dp-you" style={{ left: `${(gi + frac) * 25}%` }}><span>{worded ? `you · age ${age}` : `you · ${age}`}</span></span>
     </div>
   );
 }
@@ -241,7 +243,7 @@ function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapte
   // LS1 (owner 2026-12-03): the reading is laid into pages that fit the screen. Its natural blocks: how the reader
   // is, the life line as the seats' own box, then each seat. No page runs past the screen into the next block.
   const how = v.how || v.pattern ? [{ key: 'how', group: 'pos', node: <>{v.how ? <p className="paper-p">{v.how}</p> : null}{v.pattern ? <p className="paper-p">{v.pattern.text}</p> : null}</> }] : [];
-  const life = { key: 'life', group: 'pos', own: true, node: <><span className="paper-ey dpp-ownhead">{seatHead}</span><div className="paper-data dpp-lifebox"><LifeLine positions={positions} age={age} lit={v.lit} hourUnknown={hourUnknown} large /></div></> };
+  const life = { key: 'life', group: 'pos', own: true, node: <><span className="paper-ey dpp-ownhead">{seatHead}</span><div className="paper-data dpp-lifebox"><LifeLine positions={positions} age={age} lit={v.lit} hourUnknown={hourUnknown} large worded /></div></> };
   const seats = seeker
     ? shownBlocks.map((b, i) => ({ key: b.kind === 'gap' ? `gap${i}` : `seat${b.seat.id}`, group: 'pos', node: b.kind === 'gap'
       ? <p className="paper-p dpp-gap"><b>{b.label}</b> {b.text}</p>
@@ -336,7 +338,7 @@ function DomainReadingCards({ v, positions, age, hourUnknown, tier, onUpgrade, o
 }
 
 // ── Life Chapters ────────────────────────────────────────────────────
-const BoxedLifeLine = (props) => <div className="paper-data dpp-lifebox"><LifeLine {...props} /></div>;
+const BoxedLifeLine = (props) => <div className="paper-data dpp-lifebox"><LifeLine {...props} worded /></div>;
 export function ChaptersPage({ L, positions, hourUnknown, tier, onUpgrade, onOpenDomain, onDiscoverHour, onOpenStars, Use, onCodex = null }) {
   // on paper, page by page (UI-A A, LS1): ChaptersPaper lays the same reading into pages that fit the screen
   if (DP2) return (

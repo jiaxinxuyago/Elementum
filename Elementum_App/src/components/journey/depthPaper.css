@@ -207,3 +207,58 @@
 .dp2 .jny .dpp-chapters .lc-open .lc-full{ margin:0; }
 .jny .dpp-chapters .fit-tail .dpp-lock{ margin-top:0; }
 
+
+/* ── LCV1, LCV2 (owner 2026-12-03, dev only): the chapters' marks ─────────────────────────────────────
+   "life chapters are still using dash lines for metrics ... star ratings for domains, and arrows for lift and weights".
+   "the user won't be able to understand these represent age". */
+/* the lift: the arrow the reader knows from Grow and Release, with its words in the same ink */
+.jny .dpp-chapters .lc-liftv{ gap:6px; }
+.jny .dpp-chapters .lc-liftv.up .lc-liftw{ color:var(--up, #4a7a52); }
+.jny .dpp-chapters .lc-liftv.down .lc-liftw{ color:var(--down, #a85c48); }
+.jny .dpp-chapters .lc-liftv .lc-liftw{ font-size:9.5px; font-weight:600; }
+/* where it lands: a part that carries something in full ink, its beads under it. A part that carries nothing, pale */
+.jny .dpp-chapters .lc-boardv .lc-dom{ gap:3px; opacity:1; }
+.jny .dpp-chapters .lc-boardv .lc-ring{ position:relative; width:34px; height:34px; border:1px solid color-mix(in srgb, var(--inkLight) 40%, transparent); background:none; color:var(--inkLight); }
+.jny .dpp-chapters .lc-boardv .lc-ring svg{ width:16px; height:16px; }
+.jny .dpp-chapters .lc-boardv .lc-dom.lit .lc-ring{ border:1.4px solid #2f2a24; background:#2f2a24; color:#f6eedd; }
+.jny .dpp-chapters .lc-boardv .lc-dom.lit .lc-dn{ color:var(--ink); }
+.jny .dpp-chapters .lc-boardv .lc-dom.off .lc-ring{ opacity:.45; border-style:dashed; }
+.jny .dpp-chapters .lc-boardv .lc-dom.off .lc-dn{ color:var(--inkLight); opacity:.7; }
+.jny .dpp-chapters .lc-boardv .lc-dom.pick .lc-ring{ box-shadow:0 0 0 2.5px color-mix(in srgb, var(--silkDeep, #e3d6b8) 60%, transparent), 0 0 0 3.6px var(--bronzeDark, #6b5339); }
+.jny .dpp-chapters .lc-beads{ display:block; width:42px; height:12px; }
+.jny .dpp-chapters .lc-beads .ink-count::before{ left:3px; right:3px; background:rgba(47,42,36,.3); }
+.jny .dpp-chapters .lc-beads .ink-count > i{ width:7px; height:7px; background:#f3ead6; box-shadow:inset 0 0 0 1px rgba(47,42,36,.3); }
+.jny .dpp-chapters .lc-beads .ink-count > i.on, .jny .dpp-chapters .lc-beads .ink-count > i.now{ width:7px; height:7px; background:#2f2a24; box-shadow:none; }
+.jny .dpp-chapters .lc-boardcap{ margin:2px 2px 0; font-family:'EB Garamond',Georgia,serif; font-size:14px; line-height:1.4; color:var(--inkLight); }
+/* the other mark tried: the sign's own ring, brushed round as far as the weight goes */
+.jny .dpp-chapters .lc-boardv.arc .lc-dom.lit .lc-ring{ border-color:transparent; background:none; color:var(--ink); }
+.jny .dpp-chapters .lc-boardv.arc .lc-ring .lc-arc{ position:absolute; inset:-3px; width:calc(100% + 6px); height:calc(100% + 6px); overflow:visible; color:#2f2a24; }
+.jny .dpp-chapters .lc-boardv.arc .lc-dom.lit .lc-ring::before{ content:""; position:absolute; inset:-1px; border-radius:50%; border:1px solid rgba(47,42,36,.14); }
+/* the decades as an age line */
+.jny .dpp-chapters .lc-ages{ display:flex; align-items:stretch; gap:0; margin:2px 0 20px; }
+.jny .dpp-chapters .lc-agelab, .jny .dpp-chapters .lc-age{ display:grid; grid-template-rows:24px 13px 16px 12px; row-gap:2px; justify-items:center; align-items:center; }
+.jny .dpp-chapters .lc-agelab{ flex:none; padding-right:6px; font-family:Cinzel,Georgia,serif; font-size:9px; letter-spacing:1.8px; text-transform:uppercase; color:var(--inkLight); justify-items:start; }
+.jny .dpp-chapters .lc-agelab::before, .jny .dpp-chapters .lc-agelab::after{ content:""; }
+.jny .dpp-chapters .lc-agelab::before{ grid-row:1 / span 2; }
+.jny .dpp-chapters .lc-age{ position:relative; flex:1 1 0; min-width:0; padding:5px 0 4px; border-radius:10px; }
+.jny .dpp-chapters .lc-age > b{ font-family:'EB Garamond',Georgia,serif; font-size:11.5px; font-weight:500; line-height:1; color:var(--ink); white-space:nowrap; font-variant-numeric:tabular-nums; letter-spacing:-.1px; }
+.jny .dpp-chapters .lc-age > small{ font-family:'EB Garamond',Georgia,serif; font-size:10px; line-height:1; letter-spacing:.4px; color:var(--inkLight); }
+.jny .dpp-chapters .lc-age.now{ box-shadow:inset 0 0 0 1.5px var(--sealRed, #a8402e); background:color-mix(in srgb, var(--sealRed, #a8402e) 5%, transparent); }
+.jny .dpp-chapters .lc-age.now > b{ color:var(--sealRed, #a8402e); font-weight:600; }
+.jny .dpp-chapters .lc-agenow{ position:absolute; top:calc(100% + 3px); left:50%; transform:translateX(-50%); white-space:nowrap; font-family:Cinzel,Georgia,serif; font-size:8.5px; letter-spacing:1.4px; text-transform:uppercase; color:var(--sealRed, #a8402e); }
+.jny .dpp-chapters .lc-age.l > .lc-agenow{ left:0; transform:none; }
+.jny .dpp-chapters .lc-age.r > .lc-agenow{ left:auto; right:0; transform:none; }
+/* the life line's ages, in words */
+.jny .dpp .dpp-lifebox .dp-gage{ font-family:'EB Garamond',Georgia,serif; font-size:11px; letter-spacing:.2px; white-space:nowrap; }
+/* the chapter's ages stand under its name, on their own line */
+.jny .dpp-chapters .lc-pg .dp-chh{ flex-direction:column; align-items:flex-start; justify-content:flex-start; gap:3px; flex-wrap:nowrap; }
+.jny .dpp-chapters .lc-pg .dp-cs{ line-height:1.25; }
+.jny .dpp-chapters .lc-pg .fit-top > .sec-art.band{ margin-bottom:-28px; }
+.jny .dpp-chapters .fit-tail{ padding-top:0; }
+.jny .dpp-chapters .fit-tail > .dpp-codex:first-child{ margin-top:0; padding-top:10px; }
+/* the reader's own line stops above the ages, so it never crosses their words */
+.jny .dpp .dpp-lifebox .dp-you{ bottom:20px; }
+.jny .dpp-chapters .lc-agelab{ color:var(--inkSoft); }
+.jny .dpp-chapters .lc-yc > .ink-lift{ margin-left:2px; }
+.jny .dpp-chapters .lc-ages.many .lc-age > b{ font-size:10.5px; letter-spacing:-.2px; }
+.jny .dpp-chapters .lc-ages.many .lc-age > small{ font-size:9.5px; }

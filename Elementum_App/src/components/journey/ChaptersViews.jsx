@@ -19,6 +19,7 @@ import { useState } from 'react';
 import './chapters.css';
 import { DP1, DP2, SectionArt } from './inkArt.jsx';
 import { FitPages } from './paperFit.jsx';
+import { LiftArrows, BeadCount } from '../shared/InkMarks.jsx';
 
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const FNI = { Body: 'fn-body', Mind: 'fn-mind', Expression: 'fn-expression', Action: 'fn-action', Order: 'fn-order' };
@@ -34,8 +35,17 @@ function El({ el, dir, size = 'm', Use }) {
     </span>
   );
 }
+// LCV1 (owner 2026-12-03, dev only): "life chapters are still using dash lines for metrics ... arrows for lift and weights".
+// On paper the lift is the arrow the reader knows from Grow and Release, one or two, with its words beside it.
+const LIFT_DIR = ['down', 'down', 'even', 'up', 'up'];
 function Lift({ lift, label = true }) {
   const s = lift.step;
+  if (DP2) return (
+    <span className={`lc-lift lc-liftv ${LIFT_DIR[s] || 'even'}`}>
+      <LiftArrows step={s} size={label ? 16 : 14} label={lift.word} />
+      {label ? <span className="lc-liftw">{lift.word}</span> : null}
+    </span>
+  );
   return (
     <span className="lc-lift">
       <span className="lc-meter" role="img" aria-label={lift.word}>{LIFT_COL.map((c, i) => <i key={i} className={i === s ? 'on' : ''} style={{ background: (s >= 2 ? i >= 2 && i <= s : i >= s && i <= 2) ? c : undefined }} />)}</span>
@@ -43,7 +53,34 @@ function Lift({ lift, label = true }) {
     </span>
   );
 }
+// LCV1: how much of a chapter each part of life carries. The weight runs 0 to 4 (the energy's own domains 2, the
+// ground's 1, the gate's 1), so four beads, none lost. A part that carries something stands in full ink with its beads
+// under it. A part that carries nothing is pale and has none. `elm.dev.lcw = 'ring'` shows the other mark tried:
+// the sign's own ring, brushed round as far as the weight goes.
+const BOARD_MAX = 4;
+const LCW = (() => { try { return (DP2 && typeof localStorage !== 'undefined' && localStorage.getItem('elm.dev.lcw')) || 'beads'; } catch { return 'beads'; } })();
+function BoardPaper({ board, picks, onOpenDomain, Use }) {
+  const ring = LCW === 'ring'; const C = 2 * Math.PI * 16;
+  return (
+    <>
+      <div className={`lc-board lc-boardv${ring ? ' arc' : ''}`}>
+        {board.map(({ domain, w }) => (
+          <button type="button" key={domain} className={`lc-dom${w ? ' lit' : ' off'}${picks.includes(domain) ? ' pick' : ''}`} aria-label={`${domain}: ${w} of ${BOARD_MAX}`} onClick={() => onOpenDomain(domain)}>
+            <span className="lc-ring">
+              {ring && w ? <svg className="lc-arc" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeDasharray={`${(C * Math.min(w, BOARD_MAX)) / BOARD_MAX - (w >= BOARD_MAX ? 0 : 3)} ${C}`} transform="rotate(-90 18 18)" filter="url(#ink-rough2)" /></svg> : null}
+              <Use id={DOMI[domain]} />
+            </span>
+            <span className="lc-dn">{domain}</span>
+            {ring ? null : <span className="lc-beads">{w ? <BeadCount k={Math.min(w, BOARD_MAX)} n={BOARD_MAX} /> : null}</span>}
+          </button>
+        ))}
+      </div>
+      <p className="lc-boardcap">{ring ? 'The fuller the ring, the more of this chapter lands there.' : 'The beads count how much of this chapter lands in each part of your life.'}</p>
+    </>
+  );
+}
 function Board({ board, picks, onOpenDomain, Use }) {
+  if (DP2) return <BoardPaper board={board} picks={picks} onOpenDomain={onOpenDomain} Use={Use} />;
   return (
     <div className="lc-board">
       {board.map(({ domain, w }) => (
@@ -161,6 +198,10 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
 // UX-R1b A: the line that explained the gates and decades is not shown here. The reading closes on the door to
 // the Codex (`codex`, handed over by DepthViews).
 const CHAP_ART = (c) => (String(c.name).match(/Early|Rising|Home|Late/) || [''])[0];
+// LCV2 (owner 2026-12-03, dev only): "the user won't be able to understand these represent age". Every bare number that
+// stands for an age gets its word: the chapter's span here, the decades' age line on the opening page.
+const AGE_SPAN = { year: 'Birth to age 15', month: 'Ages 16 to 34', day: 'Ages 35 to 47', hour: 'From age 48' };
+const spanOf = (c) => AGE_SPAN[c.key] || c.span;
 export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOpenDomain, onDiscoverHour, onOpenStars, Use, U, Lock, LifeLine, codex = null }) {
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const nowYear = L.years[0];
@@ -173,7 +214,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
     const open = full || c.status === 'now';
     const out = [{ key: k('intro'), group: g, art: true, c, node: (
       <>
-        <div className="dp-chh"><span className="dp-cn">{c.name}</span><span className={`dp-cs${c.status === 'now' ? ' now' : ''}`}>{c.span} · {c.status === 'coming' ? `from ${c.fromYear ?? ''}` : c.status}</span></div>
+        <div className="dp-chh"><span className="dp-cn">{c.name}</span><span className={`dp-cs${c.status === 'now' ? ' now' : ''}`}>{spanOf(c)} · {c.status === 'coming' ? `from ${c.fromYear ?? ''}` : c.status}</span></div>
         {c.closed ? (
           <div className="dp-gaprow">Your Hour Gate is closed. Add your birth hour to read your Late Chapter. <button type="button" className="dp-inline" onClick={onDiscoverHour}>Add your hour ›</button></div>
         ) : (
@@ -225,7 +266,7 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
         out.push({ key: k(`lived${d.startYear}`), group: g, c, node: (
           <>
             <Sec>The years of this decade</Sec>
-            <div className="lc-lived">{L.lived.map((y) => <span key={y.year} className={`lc-yc s${y.step}`}><El el={y.el} size="xs" Use={Use} />{y.year}</span>)}</div>
+            <div className="lc-lived">{L.lived.map((y) => <span key={y.year} className={`lc-yc s${y.step}`}><El el={y.el} size="xs" Use={Use} />{y.year}{y.step === 2 ? null : <LiftArrows step={y.step} size={10} />}</span>)}</div>
             {!adv && nowYear ? <Lock tier="Advisor" what={`${nowYear.year}, ${an(nowYear.el)} ${nowYear.el} year: what it brings you, and each year to ${L.years[L.years.length - 1].year}.`} onUpgrade={onUpgrade} /> : null}
           </>
         ) });
@@ -246,15 +287,27 @@ export function ChaptersPaper({ L, positions, hourUnknown, tier, onUpgrade, onOp
         <span className="paper-ey"><Use id="tab-today" className="dpp-eyic" />Your life chapters</span>
         <h2 className="paper-h">{L.claim.text}</h2>
         <LifeLine positions={positions} age={L.age} hourUnknown={hourUnknown} large />
-        <div className="lc-strip">{L.strip.map((x) => <span key={x.startAge} className={`lc-dc s${x.step}${x.now ? ' now' : ''}`}><El el={x.el} size="xs" Use={Use} /><b>{x.startAge}</b>{x.el}</span>)}</div>
-        <p className="paper-p dpp-note">Each decade is an energy. Green ones lift your chart, rust ones weigh on it.</p>
+        {/* LCV2: the decades as an age line. The row says AGE, each decade is its sign over its ages, and the one the reader is in is ringed */}
+        <div className={`lc-ages${L.strip.length > 7 ? ' many' : ''}`} role="list" aria-label="Your decades, by age">
+          <span className="lc-agelab" aria-hidden="true">Age</span>
+          {L.strip.map((x, i) => (
+            <span key={x.startAge} role="listitem" className={`lc-age${x.now ? ' now' : ''}${i < 2 ? ' l' : i > L.strip.length - 3 ? ' r' : ''}`}>
+              <El el={x.el} size="s" Use={Use} />
+              {x.step === 2 ? <i aria-hidden="true" /> : <LiftArrows step={x.step} size={11} label={allDec.find((d) => d.startAge === x.startAge)?.lift.word} />}
+              <b>{x.startAge} to {x.startAge + 9}</b>
+              <small>{x.el}</small>
+              {x.now ? <span className="lc-agenow">now, you are {L.age}</span> : null}
+            </span>
+          ))}
+        </div>
+        <p className="paper-p dpp-note">Each decade carries an energy. Arrows up lift your chart, arrows down weigh on it.</p>
         {/* LS1: read page by page, the choice of how much to read comes before the reading, not after it */}
         {seeker ? <button type="button" className="lc-full" onClick={() => setFull((v) => !v)}>{full ? 'Show the short page' : 'Show every chapter in full'}</button> : null}
       </div>
       <FitPages blocks={blocks} tail={closing} nextCard fallback={2}
         pageClass={(b0) => `paper dpp-page lc-pg${b0 && b0.c.status === 'coming' ? ' fut' : ''}`}
         top={(b, cont, art, measuring) => (cont
-          ? <span className="paper-ey lc-cont">{b.c.name} · {b.c.span}</span>
+          ? <span className="paper-ey lc-cont">{b.c.name} · {spanOf(b.c)}</span>
           : art ? (measuring ? <div className="sec-art band" /> : <SectionArt kind="chapter" name={CHAP_ART(b.c)} shape="band" />) : null)} />
     </>
   );

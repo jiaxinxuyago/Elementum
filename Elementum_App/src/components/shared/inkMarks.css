@@ -27,3 +27,11 @@
 .ink-row > .ink-lab{ min-width:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .ink-row.style{ align-items:start; }
 .ink-row.style > .ink-lab{ padding-top:0; line-height:12px; }
+/* which way a time leans and how far: brushed arrows, one or two, or a level stroke */
+.ink-lift{ display:inline-flex; align-items:center; flex:none; line-height:0; vertical-align:middle; }
+.ink-lift > svg{ display:block; overflow:visible; flex:none; }
+.ink-lift > svg + svg{ margin-left:-2px; }
+.ink-lift > svg.off{ opacity:.2; }
+.ink-lift.up{ color:var(--up, #4a7a52); }
+.ink-lift.down{ color:var(--down, #a85c48); }
+.ink-lift.even{ color:#8a8073; }

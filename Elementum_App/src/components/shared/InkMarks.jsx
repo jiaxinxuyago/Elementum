@@ -10,6 +10,8 @@
 //   BeadCount    how many of a set: beads on a thread, counted
 //   Ripples      how loudly a time lands: rings on water, 1 to 5
 //   BrushRing    one headline number inside an open brush ring
+//   LiftArrows   which way a time leans and how far: brushed arrows up
+//                (lifts) or down (weighs), one or two, a level stroke for even
 //
 // A tie between two things (one line, broken once for a clash) is drawn
 // where it lives (BlueprintFigures, the Almanac's landing map). Locked,
@@ -84,6 +86,29 @@ export function BeadCount({ k = 0, n = 10 }) {
   return (
     <span className="ink-count" aria-hidden="true">
       {Array.from({ length: n }, (_, i) => <i key={i} className={i === k - 1 ? 'now' : i < k ? 'on' : ''} />)}
+    </span>
+  );
+}
+
+/** Which way a time leans, and how far (LCV1, owner 2026-12-03: "arrows for lift and weights"). The reader already knows
+ *  the arrow from Grow and Release: up lifts, down weighs. `step` is the lift's five levels, none lost:
+ *  0 weighs (two down) · 1 leans against (one down) · 2 even (a level stroke) · 3 leans with (one up) · 4 lifts (two up).
+ *  One arrow keeps the pale trace of the second, so it reads as one of two. */
+export function LiftArrows({ step = 2, size = 13, label }) {
+  useInk();
+  const s = Math.max(0, Math.min(4, Math.round(step))); const n = s === 2 ? 0 : s === 0 || s === 4 ? 2 : 1; const up = s > 2;
+  const arrow = (on, i) => (
+    <svg key={i} viewBox="0 0 24 24" width={size} height={size} className={on ? '' : 'off'}>
+      <g fill="none" stroke="currentColor" strokeWidth="3.2" strokeLinecap="round" strokeLinejoin="round" filter={on ? 'url(#ink-rough)' : undefined}>
+        {up ? <><path d="M12 20.5V5.5" /><path d="M5.5 11.5 12 5l6.5 6.5" /></> : <><path d="M12 3.5v15" /><path d="M5.5 12.5 12 19l6.5-6.5" /></>}
+      </g>
+    </svg>
+  );
+  return (
+    <span className={`ink-lift ${n === 0 ? 'even' : up ? 'up' : 'down'}`} role="img" aria-label={label}>
+      {n === 0
+        ? <svg viewBox="0 0 22 6" width={size * 1.5} height={size * 0.42} preserveAspectRatio="none"><path d={strokePath(22, 6)} fill="currentColor" filter="url(#ink-soft)" /></svg>
+        : [arrow(true, 0), arrow(n > 1, 1)]}
     </span>
   );
 }
