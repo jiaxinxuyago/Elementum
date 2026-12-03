@@ -153,6 +153,31 @@ The approved exemplar is version 5 of the sample page, kept in the record: https
 
 The design director lays out the Year page and paints the year signs. This document and its engine supply the data and the words. The data one year hands the page (`yearSign`, to be extended as the layers are built): the dates, the pillar, the element, the animal, the Lunar New Year, what the animal carries, the meetings, the reader's hexagram, and for each tier the resolved paragraphs in order. A line that does not fit a layout comes back to the words, not into the screen.
 
+### §7a · Where each unit shows under the Beta 1 design (dev only, 2026-12-03)
+
+This note says where the page shows each unit of this document. It changes no unit, no key and no rule. The page is built behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`) and is not on elementum.life until the owner releases the pass. The owner's rulings behind the layout are YC1 to YC4 and UI-A (DES_13 §5). The screen is described in DES_04 §10.
+
+The Year page is a catalogue: the year switch (the year before, this year, the year after) and three tiles. Each tile opens its own reading, read page by page through the card reader, one topic to a page. The code is `Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx`, which places what `resolveYear` returns and writes no word. Every unit has exactly one home.
+
+| Reading | Units, in the order they are read | Tier |
+|---|---|---|
+| **The energy** (tile: the year's name, "{Element} is your {Function}", the lift) | The head of the page carries the dates, the year's name, the function line and the three keywords of §3c. Then `mantra` with the lift and `feel` on one page. `makeup`. Any other Free unit the page does not know by name. | Free and up |
+| | `react.*`, at most four. Any other Seeker unit that is not a star, a meeting, a domain or a landing. | Seeker and up |
+| | `closing`, as the last line of the last of those pages. | Free and up |
+| | `world` (the world's sign with its figure, then its parts, one to a page) and `own` (the reader's hexagram, its text and its line). | Advisor |
+| | `teaseAdvisor` with the reader's own figure and name, and one button. | Seeker |
+| | One lock line for what the year sets off, and the reader's own figure with one button. | Free |
+| **The zodiac** (tile: the year's painting, "The zodiac · the {Animal}") | The head of the page carries the painting, the dates, the year's name and `lunar`. Then `animal`. `seasons`. | Free and up |
+| | `star.*`, one to a page. `meet.*`. `turns`, the dated turning points. | Seeker and up |
+| | The month ribbon and the decade (ten beads and what lies ahead). These are engine marks with no unit in this document. This year only. | Advisor |
+| | One lock line for the stars and the turning points. | Free |
+| **The measures** (tile: the six bars) | Six parts of life as six strokes in one box: Career, Wealth, Love, Family, Health, Mind (YC2, YC4 A). Then `teaseSeeker` for Free. | Free and up |
+| | `domain.*`, strongest first, each under its own stroke. `land.*`. A closing line that names the parts also touched and the quiet ones. | Seeker and up |
+
+**What changed from the page §3c describes.** The eight domain bars are six on the tile. Growth and Social are off the bars and are still read on the measures page when the year has a `domain.` unit for them. Whether that stays is open (YC5). The money part is named Wealth on the page (YC4 A). This document's own block titles are not changed by that ruling.
+
+**In build, not on main.** A contents page for each of the three readings and a row that says where the reader is among its sections (LS3, owner 2026-12-03). This note is to be extended when it lands.
+
 ## §8 · Where the words will live
 
 One station file, `TEMPLATED/tpl_year.json`, station first, with these key families. A unit that is written for one year carries the pillar in its key.
@@ -187,6 +212,8 @@ Also built: `yearPlan(today, tier)` gives the years a tier reads and how deep (Y
 
 Not built: the page and its tier gates (the design director's, handed over in `ComparativeAnalysis/Handoffs/2026-12-02-year-reading/02_FOR_THE_DESIGN_DIRECTOR.md`), the own sign for a lived year, any year after 丁未. Nothing a reader sees has changed.
 
+> **Since built on the dev build (2026-12-02 and 2026-12-03):** the page and its tier gates, behind the dev-only design switch. §7a says where each unit shows. Nothing a reader on elementum.life sees has changed.
+
 ## §10 · Log
 
 | Date | Change | Ruling |
@@ -195,3 +222,4 @@ Not built: the page and its tier gates (the design director's, handed over in `C
 | 2026-12-03 | §3c: the year's keywords and domain bars recorded (built by the design director on the owner's metrics direction of 2026-12-02). The bars read the engine's domain levels | the design director's note, answered in the kickoff §7 |
 | 2026-12-02 | One topic, one titled paragraph: every paragraph has a subtitle, and a star is a paragraph of its own | owner's feedback, 2026-12-02 (§6) |
 | 2026-12-02 | No own sign for a lived year. At most four reactions. The 64 hexagram names accepted, 54 renamed The Younger Bride. The Earth Monkey year (2028) to be written in May 2027, before it opens on 1 July 2027 | owner, "Agreed on all five, go ahead" (record §0f) |
+| 2026-12-03 | §7a: where each unit shows under the Beta 1 design (the year catalogue of three tiles and three readings, dev only). A note on §9. No unit, key or rule changed | owner YC1 to YC3, YC4 A, UI-A A (2026-12-03), recorded in DES_13 §5 |

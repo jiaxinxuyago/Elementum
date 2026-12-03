@@ -22,9 +22,9 @@
 | ID | Title | Purpose | Formerly |
 |---|---|---|---|
 | DES_04 | App_Design | App design + §AM locked design rules | DOC5 |
-| DES_13 | Design_Audit_Backlog | THE DECISION LEDGER (D-series / S-series rulings) | — |
+| DES_13 | Design_Audit_Backlog | THE DECISION LEDGER (D-series / S-series rulings, and in §5 the Beta 1 design pass rulings of 2 and 3 December 2026, ruled and open) | — |
 | DES_14 | Asset_Map_Concept_Arts | Concept-art asset map | — |
-| DES_15 | Design_Pass_2026-10 | October 2026 design pass: research, four variants, V5 shipped; the Naming re-ruled and shipped; the revelation sequence directions (RS, RV, EJ, SC, FN ruled and shipped 2026-10-21/22/25; DM1/DM2 the Day Master line awaiting owner; N1/N3 and P1–P3 art pending) | — |
+| DES_15 | Design_Pass_2026-10 | October 2026 design pass: research, four variants, V5 shipped; the Naming re-ruled and shipped; the revelation sequence directions (RS, RV, EJ, SC, FN ruled and shipped 2026-10-21/22/25; DM1/DM2 the Day Master line awaiting owner; N1/N3 and P1–P3 art pending). Also the Beta 1 follow-ups: tiles and paper (UI-A), and the log of every ruling and build of 2 and 3 December 2026, all behind the dev-only switch | — |
 | — | _ARCHIVE_Manual_RETIRED | Retired Manual (archive, exempt) | — |
 
 ### Reading docs — at `Reading/Documents/` (moved 2026-07-27; formerly `DevLog_Docs/Reading/`)

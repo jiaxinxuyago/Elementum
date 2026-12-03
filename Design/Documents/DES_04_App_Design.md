@@ -433,6 +433,22 @@ The reader's own energy breathes once, slowly. Loop lengths run from 3.2 to 6.2 
 
 "avoid scroll down to new sections ... treat each reading section with the same significance so the user cannot omit them". Under the switch every reading with more than one section is read page by page through the card reader (`journey/V5Reader.jsx`), however short, and cannot be flattened into one scroll. One section is one page, a paragraph is never cut by a page, and at 390 by 844 a page does not scroll wherever a break between sections exists. Hubs stay tiles.
 
+**On main and in build (2026-12-03).** On main: the reader always pages under the switch and offers no "Read it all as one page", and the energy's own reading (three pages), the function's reading (five or six), compatibility's two readings (two and five) and the year's three readings are read through it. The Day Master reading, a domain, the Life Chapters, the Stars and the Energy Blueprint are laid into pages that fit the screen by `FitPages` (`Elementum_App/src/components/journey/paperFit.jsx`, commit 68e0173), and none of their pages scrolls on 390 by 844. In build and not on main: the day's and the month's readings page by page, and a contents page and a where-you-are row for the year's readings (LS3).
+
+### Where each screen of the Beta 1 design is described
+
+Each of these is a block titled "Under the Beta 1 design (dev only)" at the top of its section. Each row there gives what the screen holds, in order, its component file and its ruling. The older text under each block is kept as history.
+
+| Screen | Section |
+|---|---|
+| The Almanac hub, the day, the month, the year | §10 |
+| The energy pages with their two readings, the Day Master reading | §11 |
+| The Guidance hub, its four readings, your Mentor, the Codex door | §12 |
+| Compatibility | §13 |
+| The tile, the paper page, the card reader, the ink marks, the measure icons | §15 |
+
+The rulings by code are in DES_13 §5. The log of what was built, with files and commits, is DES_15. The paintings are in DES_14 §7. The live specimens are in `Elementum_App/public/Library/Library_Components.html` §11 to §14.
+
 ## §5 — Screen Flow Architecture
 
 ### Route map
@@ -1054,6 +1070,23 @@ The prescription card (`bg-[#EBE5D6] border border-[#DCD3C0] rounded-xl p-6`):
 
 > **[AUDIT 2026-06 · D4 — CANONICAL] Today is a Readings Hub, not an inline daily screen.** The shipped app rebuilt Today as a tile **mosaic** that navigates to dedicated Day / Month / Year / Decade pages; the daily-utility content (element, message, Do/Avoid/Best Hours) now lives in the **Day drill-down** (`DayPage`), not inline. The "0 taps to value" goal is relaxed to "1 tap." The inline Today/Month/Year sub-tab layout described below is **historical** — retained for reference but superseded by the hub. (Decision: keep the hub.)
 
+### Under the Beta 1 design (dev only): the Almanac hub, the day, the month and the year
+
+Built behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`). It is not on elementum.life, which stays the older version until the owner releases the pass. On the dev build this block supersedes the layouts below (UI-A A, PR1, AD1, YC1). The text below is kept as history. All four screens are in `Elementum_App/src/components/dashboard/almanac/`. `AlmanacViews.jsx` chooses between the older page and these, and hands each its shared pieces as a kit.
+
+| Screen | What it holds, in order | Component | Ruling |
+|---|---|---|---|
+| **The hub** (`app-today`) | The header "Your Almanac". Then four tiles and no reading text. The day, the large one: its painting as a band, the element sign, "Today" with the date, the headline, three keywords, the round arrow. The month and the year: a thumbnail painting with the sign on it, the dates, the headline, three keywords, the arrow. The life chapter: its years, "Year k of 10" and ten beads on a thread. It opens the Life Chapters. The paintings come from one collection (DES_14 §7b). On 390 by 844 the last tile ends at 703 against a tab bar at 768. On 390 by 667 the hub scrolls 96 px. | `AlmanacHubB1.jsx`, `almanacHubB1.css`, `periodArt.js` | UI-A A, PR1, AH1, DV9 A |
+| **The day** (`app-day`) | A catalogue: the day's header and two tiles. Tile 1, how the day sits with you: the thread from weighs to lifts. Tile 2, your condition: the five day measures, each with its icon. Drive, Mood, Stamina and Intimacy are strokes. Instinct vs Intellect is a bead on a thread. The keyword chips are a pale wash, with no red. The second tile ends at 734 of 768 for the reference chart. | `AlmanacDayB1.jsx`, `almanacDayB1.css`, `dayMeasureIcons.js`, `Elementum_App/src/engine/dayMetrics.js` (a draft) | AD1, AD2, AD3, AD4, IC1 |
+| The day's reading: how it sits with you | Paper: the lift thread, the day's strip painting down one side, the day's reading, the advice, where the day lands in two parts of life, this week, the days to plan around over the next five weeks, then the Codex door and the Advisor door. | `AlmanacDayB1.jsx` | UI-A A, UX-R1 to UX-R5 |
+| The day's reading: your condition | Paper: each measure on its own, with its mark and the nearest line the day already has. What each measure was read from sits behind the Advisor door only. | `AlmanacDayB1.jsx` | AD2, UX-R1 |
+| **The month** (`app-month`) | A catalogue in the shape of the day: the header and two tiles. Tile 1, how the month sits with you. Tile 2, where the month lands: six parts of life as six strokes. | `AlmanacMonthB1.jsx`, `almanacMonthB1.css` | PR1, AD5 A |
+| The month's two readings | Paper. How it sits: the words for the tier, the advice, the days to plan around this month, the two doors. Where it lands: each part the month touches, strongest first, with its stroke and its line. Free sees the six strokes with the written parts locked. | `AlmanacMonthB1.jsx` | UI-A A, AD5 A |
+| **The year** (`app-year`) | A catalogue: the year switch (the year before, this year, the year after, each named by its own element and animal) and three tiles. The energy: the strip painting, the year's name, "{Element} is your {Function}", the lift. The zodiac: the year's painting as a thumbnail, "The zodiac · the {Animal}", the dates. The measures: six parts of life as six strokes (Career, Wealth, Love, Family, Health, Mind). | `AlmanacYearB2.jsx`, `almanacYearB2.css`, `yearResolve.js` | YC1, YC2, YC3, YC4 A |
+| The year's three readings | Paper, read page by page, one topic to a page. Which unit of the year reading lands on which page is in REA_20 §7a. The only boxes are a sign with its name, the six strokes, the months and the decade. A lock is one line and one button. | `AlmanacYearB2.jsx`, through `LeafReader` | UI-A A, LS1, LS2 |
+
+**Open or in build.** On main the day's and the month's readings are one paper page each. Reading them page by page is in build (LS1). The year's contents page and where-you-are row are in build (LS3). Growth and Social on the year's measures are open (YC5). A Free portrait for a day and a month is not written (UX7).
+
 ### Layout
 
 ```
@@ -1163,6 +1196,20 @@ Three stacked cards:
 **Purpose:** The heart of the product. The user's elemental identity expressed as a reading dashboard — not a card menu, but a layered scroll where the highest-value content (identity ribbon, energy blueprint with dominant forces, catalyst/resistance pair) reads inline, while deeper sections (seasonal calibration, life chapters, chart patterns) live as compact secondary cards that drill into detail pages.
 
 **Design principle:** The traditional 八字 birth chart (Four Pillars grid) is intentionally absent from this screen. Western users don't need to decode Chinese characters to feel the depth of their chart — they need the meaning, in language they already speak. The Energy Map surfaces that meaning directly: archetypes, elemental forces, dynamic patterns. The raw chart data is accessible via a separate opt-in view (see Birth Chart Raw Data Page below) for users who want it.
+
+### Under the Beta 1 design (dev only): the energy pages and the Day Master reading
+
+Built behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`). It is not on elementum.life, which stays the older version until the owner releases the pass. On the dev build this block supersedes the energy page and Day Master page layouts below (EP1, DMR1, UI-A A). The text below is kept as history. All components are in `Elementum_App/src/components/journey/`.
+
+| Screen | What it holds, in order | Component | Ruling |
+|---|---|---|---|
+| **An energy page** | Two tiles and nothing under them. The energy tile: the strip painting, "{share}% of you", the ink dot sign with the element's name and its character, the pair's headline, the nature line, the relation mark, the round arrow. The function tile: "The function" with its icon, "{Element} is your {Function}.", three keywords, the three measures as ink marks, then one closing line with the Grow it or Release it pill and a remedy teaser. On 390 by 844 the tiles end at 408 and 759 against a tab bar at 768. On 390 by 667 the page scrolls 104 px. | `EnergyTile`, `FunctionTile`, `RelationMark`, `remedyTease` in `EnergyJourney.jsx`. `MetricBars.jsx` | EP1, EP3 A, EP5a, EP5b, RV2 |
+| The energy's own reading | Three pages. 1, the energy and you: the painting as the band that opens the page (the pair painting where one exists), the eyebrow, the headline, the relation mark, the nature. 2, how much you hold: the sign, "{share}% of you" and one stroke in the one data box, then "In you" and "You might notice". 3, the mechanism: its title, its classical line, its text, and when the energy comes. | `EnergyPages` in `FunctionReading.jsx` | EP2, LS1, LS2 |
+| The function's reading | Five pages, or six. 1, what it is: "{Element} is your {Function}.", the strip large, the definition, and the three keywords named in a row. 2 and 3, how it shows in you: the keywords two to a page, so no passage is cut, and a lone third keyword with the painting melted in under it. 4, how it measures: the three measures one at a time, each with its ask line and where the reader stands (REA_19 §5a). 5, the remedy: the state's turn, then for an energy to release the energy to seek as a door and the remedy's paragraph, and for an energy to grow the advice, the edge with its three parts of life as doors, and one thing to try. Where an energy to grow has its edge, the remedy is two pages: "How to grow it" and "Where it runs in your life". Every line is placed from the database with no word changed. | `FunctionPages` in `FunctionReading.jsx`, `MeasureDeep` in `MetricBars.jsx`, `RemedyDeep` in `EnergyJourney.jsx` | EP2, EP5c, EP5e A, LS1, LS2. **FP1 is open** |
+| The focused wheel above an energy's sheet | The lit sign and the seal at the centre play their tie in a loop until the reader leaves. The wheel's drawing is unchanged. | `WheelMotion.jsx`, `wheelRelation.css` | WM1 A (§4, DOMINANCE_WHEEL_RULES §5) |
+| **The Day Master reading** | Six paper pages in three pairs, read through the reader. 1, the Day Master: its painting, "Your Day Master", its name. 2, its core energy and its character: the core's strip, its share as one stroke. 3, how you are running: the condition pill, the one data box with the seal over the dial and two strokes (takes in, spends), the headline, the scenes under "You will recognise it", and the link "How is this worked out?" that opens the note from the Codex. 4, what the condition means and what helps. 5, what to grow, one row for each catalyst. 6, what to release, one row for each friction. The balance that listed all five energies is gone. A Balanced chart reads what it holds most on page 5 and least on page 6. | `RunSequence.jsx`, `runSequence.css` | DMR1 to DMR4, DMR5 A, UI-A A |
+
+**Open or in build.** FP1 is not ruled: the function's reading is built as the guided pages above and also as keyword pills (`localStorage 'elm.dev.fn' = 'pills'`), and the one not chosen is deleted on the ruling. Every page of the Day Master reading fits a 390 by 844 phone since commit 68e0173, still six pages (LS1, DMR5 A). The revelation sequence and the reading tab's catalogue page were passed by the owner on 2026-12-03 as they stand and are not redescribed here.
 
 > **v1.8 update (2026-04-29) — Architecture shift: card menu → reading dashboard.**
 >
@@ -1770,6 +1817,20 @@ If moderate/approximate → chart updates with `~` indicator on hour stem.
 
 ---
 
+### Under the Beta 1 design (dev only): the Guidance hub, its four readings, your Mentor and the Codex door
+
+Built behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`). It is not on elementum.life, which stays the older version until the owner releases the pass. On the dev build this block supersedes the vertical card stack below (GD5 A, GD10, UI-A A). The text below is kept as history.
+
+| Screen | What it holds, in order | Component | Ruling |
+|---|---|---|---|
+| **The hub** (`app-guidance`) | One handscroll unrolled sideways between its two rollers. It opens on the reader's sign, then four scenes: Domains (seal 宫, where), Life Chapters (运, when), Stars (星, who), the Energy Blueprint (局, why). Each scene is a painting from the reader's own chart with their data over it, its seal, and the black arrow button on its title row. Under the scroll, the four seals with a chevron either side. Under those, two cards side by side: Ask your Mentor at about two thirds of the width, and the Codex. Self-Report has no door here. The Daily Draw is retired on the dev build. Both cards end above the tab bar on 390 by 844 (760 of 768) and on 390 by 667 (584 of 591). | `Elementum_App/src/components/journey/GuidanceHub.jsx` | GD1 A, GD5 A, GD7 A, GD9 A, GD10, REL1 A |
+| **Domains** | A hub of eight painted tiles, kept as tiles. A domain's reading is paper: the domain's painting as the band that opens the page, the words on the ground, one data box. | `DomainsHubPage`, `DomainReadingPage` in `Elementum_App/src/components/journey/DepthViews.jsx`, `Elementum_App/src/components/journey/depthPaper.css` | IL5 A, UI-A A, PR1 |
+| **Life Chapters, Stars, the Energy Blueprint** | Paper pages with one data box each, read through the reader and laid into pages that fit the screen. A block is never cut. For the reference chart the Life Chapters are 12 pages, the Stars 13 and the Blueprint 9, and a domain is 3 or 4. The Blueprint's figures are built only from signs the app already has. | `Elementum_App/src/components/journey/ChaptersViews.jsx`, `DepthViews.jsx`, `BlueprintFigures.jsx`, `depthPaper.css`, `paperFit.jsx` in the same folder | UI-A A, PR1, LS1, LS2, BP1 A, ST1 A |
+| **The Codex door** | The three lines that explained the system at the head of the Life Chapters, the Stars and the Blueprint leave the reading. Each of the three closes on a plain row that opens the Codex at its own entry: the Life Chapters at `luckcycles`, the Stars and the Blueprint at `fourpillars`. | `onCodex` in `Elementum_App/src/components/journey/JourneyStage.jsx`, `onOpenCodex` in `Elementum_App/src/App.jsx`, `Elementum_App/src/components/dashboard/CodexScreen.jsx` | UX-R1b A, UX-R5 |
+| **Your Mentor** | The consultant's name for the reader under the switch: "Your Mentor", "Ask your Mentor". One file holds every string. With the switch off the strings stay "AI Consultant". The name is not "the Sage", which is the persona of 正印 in the reading. | `Elementum_App/src/components/guidance/guideName.js` | GD10, GD15 A |
+
+**Open or in build.** The Codex door row and the fitted pages are on main since commit 68e0173. Their pages are not described one by one here yet. That is for the full pass (DOC2). New marks for the Life Chapters are in build (LCV1). The decades read as ages on the energy page's decade strip (LCV2, commit 2979320), and on the Life Chapters that is in build. GD12 (the privacy notice names the provider), GD13 (a line on the upgrade sheet) and GD14 (Self-Report with no door) are open.
+
 ### Hub layout overview
 
 ```
@@ -1818,6 +1879,8 @@ margin-bottom: 16px
 ---
 
 ### Card 1 — Elemental Draw (Free)
+
+> **Superseded on the dev build (REL1 A, owner 2026-12-02).** The Daily Draw is retired on the dev build and stays on elementum.life. See "Under the Beta 1 design" at the top of §12.
 
 **Concept:** A daily question ritual. The deck you draw from is determined by the day's element energy — the same energy governing the Today tab. Free users draw from today's featured deck. Seeker and Advisor users choose any deck, any day.
 
@@ -1942,6 +2005,8 @@ Opens AI Consultant pre-seeded with the domain chapter as context.
 
 ### Card 3 — Self-Report (Seeker)
 
+> **Superseded on the dev build (GD10, owner 2026-12-02).** Self-Report has no door on the Guidance hub. Its screen, route and purchase stay in the code. Its place at release is open (GD14). See "Under the Beta 1 design" at the top of §12.
+
 **Concept:** The user's life context — a structured intake that enriches all readings and AI responses. Updated over time as life evolves.
 
 **Icon circle:** `bg-[#EEF0F5]`, `ClipboardList` icon, `text-[#6B7C8D]`
@@ -1969,6 +2034,8 @@ Opens AI Consultant pre-seeded with the domain chapter as context.
 ---
 
 ### Card 4 — AI Consultant (Advisor)
+
+> **Renamed on the dev build (GD15 A, owner 2026-12-03).** The reader sees "Your Mentor" and "Ask your Mentor". See "Under the Beta 1 design" at the top of §12.
 
 **Concept:** An interactive AI conversation interface with the user's full chart, Energy Manual, and Self-Report context pre-loaded. The consultant doesn't need to be introduced — it already knows who the user is.
 
@@ -2077,6 +2144,19 @@ Background: `linear-gradient(135deg, #D4AF3715, #D4AF3705)`, border `1px solid #
 
 ---
 
+### Under the Beta 1 design (dev only): compatibility on tiles and paper
+
+Built behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`). It is not on elementum.life, which stays the older version until the owner releases the pass. On the dev build this block supersedes the result layouts below (PR1, CM3, UI-A A). The text below is kept as history. The screens are in `Elementum_App/src/components/dashboard/tabs/`.
+
+| Screen | What it holds, in order | Component | Ruling |
+|---|---|---|---|
+| **The door** (`app-compat`) | A hub of tiles: each person already joined as a tile (their sign, their name, the number), and one tile to add someone. | `CompatB1.jsx`, a branch in `CompatScreen.jsx` | UI-A A, PR1 |
+| **The reveal** | A catalogue: the two Day Master signs with the number between them in a brush ring, then two tiles. Tile 1, how you two fit: the pair's painting as a thumbnail, the headline, and the tie between the two Day Masters drawn as the relation mark, so its loop plays here too. Tile 2, how you two measure: the seven measures in one ink panel, each with its icon. Chemistry, Comfort, Trust, Growth and Lasting are strokes. Who gives and Who leads are a bead on a thread between You and Them. The measures tile ends at 759 of 768. | `CompatB1.jsx`, `compatPaper.css`, `compatMeasureIcons.jsx`, `Elementum_App/src/engine/compatMetrics.js` (a draft) | CM3, IC2, EP3 A, MO1, DV10 A |
+| The reading: how you two fit | Two pages: the opening (the painting, the name, the headline, the tie), then the reading, or for Free the teaser and its one button. | `CompatB1.jsx`, through `LeafReader` | LS1, LS2 |
+| The reading: how you two measure | Five pages: the seven marks in the one box, the five levels three and two to a page each with its stroke, the two threads on a page of their own, then what lies behind the measures (the Advisor door and the Codex row). No page scrolls on 390 by 844 or on 390 by 667. | `CompatB1.jsx`, through `LeafReader` | LS1, LS2, UX-R5 |
+
+**Open.** MET2 (the percentage), MET5 (who sees the bars) and MET6 (a BaZi reader's review of the rules before release) are not ruled. The engine behind the seven measures is a draft, and no Reading document holds its method yet. A line for each band of each measure is asked of the content side.
+
 ### V1 — Coming Soon state
 
 > **[AUDIT 2026-06 · D8 — CANONICAL] Compatibility shipped as the FULL feature, not a Coming-Soon placeholder.** The live `CompatScreen` runs the complete flow: manual subject entry → real `engine/compatibility.js` calculation → result with versus seals + score medallion. The Coming-Soon placeholder described below is **historical**. **Gating (canonical):** Free users may run **unlimited** comparisons but see only the **teaser** (element grid + relationship archetype + one line); the **full reading + share card is Seeker**. The old "1 comparison/month" limit is **dropped** (it was never enforced). (Decision: unlimited teaser, full = Seeker.)
@@ -2160,6 +2240,8 @@ User fills a form for the comparison subject:
 
 #### Free tier result
 
+> **Superseded on the dev build (PR1, CM3, owner 2026-12-03).** The result is a reveal of two tiles and two paper readings. See "Under the Beta 1 design" at the top of §13.
+
 After calculation: slide-up results panel (modal sheet, covers 80% screen, X to dismiss).
 
 ```
@@ -2182,6 +2264,8 @@ After calculation: slide-up results panel (modal sheet, covers 80% screen, X to 
 ```
 
 #### Seeker tier result
+
+> **Superseded on the dev build (PR1, CM3, owner 2026-12-03).** See "Under the Beta 1 design" at the top of §13.
 
 All of free tier, plus:
 
@@ -2301,6 +2385,22 @@ Button: "Reset & Start Over"
 
 ## §15 — Shared Component Library
 
+### Under the Beta 1 design (dev only): the shared pieces
+
+Built behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`). It is not on elementum.life, which stays the older version until the owner releases the pass. The entries below this block describe the older components and are kept as history.
+
+| Piece | What it is | File | Ruling |
+|---|---|---|---|
+| **Tile** | The unit of a hub or catalogue: cardstock, an eyebrow, a serif headline, its thumbnail or its marks, the dark round arrow. One thing to tap, and no reading text. Each screen carries its own tile classes: `ej-tile` (energy and function), `ahb-tile` (the Almanac hub), `adb-tile` (the day and the month), `yc-tile` (the year), `cmp-tile` (compatibility). | The screen's own stylesheet | UI-A A |
+| **Paper page** | The unit of a reading: `.paper` and its vocabulary (§4, "Page kinds"). | `Elementum_App/src/components/shared/paperPage.css` | UI-A A |
+| **Card reader** | `LeafReader` turns a reading's units into pages. Under the switch it pages every reading of more than one unit and shows no one-page option. Its props: `units` (the selector of one page), `track`, `minChars`, and `next` (the door to the next reading). | `Elementum_App/src/components/journey/V5Reader.jsx` | LS1, LS2 |
+| **Page fitter** | `FitPages` takes a reading as its natural blocks (a passage, a row, a figure with its words) and lays them into as many paper pages as the screen needs. A block is never cut. A page scrolls only when one block alone is taller than the screen. Used where a reading's length changes with the chart: a domain, the Life Chapters, the Stars, the Blueprint. | `Elementum_App/src/components/journey/paperFit.jsx`, `Elementum_App/src/components/journey/paperFit.css` | LS1, LS2 |
+| **Ink marks** | One mark for each kind of number. `BrushLevel`: how much, a thin even stroke that thins at its tail, over the faint trace of a full stroke. `ThreadBead` and `ThreadEnds`: a vermilion bead on a thread, a place between two ends. `BeadCount`: a count of a set. `Ripples`: how loudly a time lands, one to five. `BrushRing`: one headline number. A tie is one line, broken once for a clash. Locked, missing and unknown are a pale wash, never dashes. A rule inside a page is a hairline that fades at both ends. The dominance wheel is left alone (DV11 A). | `Elementum_App/src/components/shared/InkMarks.jsx`, `Elementum_App/src/components/shared/inkMarks.css` | DV0 A |
+| **Measure panel** | The three function measures as marks (`MetricBars`), and the same measures one at a time with their ask line (`MeasureDeep`). The scale is in REA_19. | `Elementum_App/src/components/journey/MetricBars.jsx` | DV1 A, DV2 A, EP2 |
+| **Relation mark** | The bleed and the cut, with its loops (§4). Its classes are shared, so compatibility draws the same mark between two stem signs. | `RelationMark` in `Elementum_App/src/components/journey/EnergyJourney.jsx`, `Elementum_App/src/components/journey/relationMark.css` | EP3 A, MO1 |
+| **Measure icons** | Five for a day (`dm-drive`, `dm-mood`, `dm-stamina`, `dm-closeness`, `dm-mind`) and seven for a pair (`cm-chemistry`, `cm-comfort`, `cm-trust`, `cm-growth`, `cm-lasting`, `cm-gives`, `cm-leads`). The key `dm-closeness` draws Intimacy and the key `dm-mind` draws Instinct vs Intellect. | `Elementum_App/src/components/reading/ReadingSprite.jsx`, `Elementum_App/public/Library/Library_Iconography.html` §4 | IC1, IC2, AD4 |
+| **Doors and locks** | A door to another reading is a plain row with a hairline and a chevron. A lock or a teaser is one line and one button. Neither is a box. | Each screen's own stylesheet | UI-A A, UX-R5 |
+
 ### Card
 
 The primary content container. Used everywhere.
@@ -2358,6 +2458,8 @@ Inline SVG per element. Lucide icon wrappers:
 Props: `el` (element name), `color` (hex), `size` (px), `strokeWidth` (default 1.5).
 
 ### PipBar
+
+> **Superseded on the dev build (DV1 A, DV7 A, owner 2026-12-02).** A level is one brush stroke and an absent value is a pale wash, never dashed pips. See "Under the Beta 1 design" at the top of §15.
 
 Alternative to continuous progress bar. Renders N filled/unfilled pips.
 

@@ -135,3 +135,77 @@ Source: structural audit of the live reading IA (`App.jsx` FLOW + dashboard tabs
 | S8 | Two dev mockups + now-orphaned `mockup/` dir | **Delete** | ✅ App (`App.jsx`, `DevBar.jsx`, `mockup/` removed) |
 
 **Resolves earlier backlog items:** §3 **#8** (DES_04 nav-label staleness — patched via the S5 callouts) and the Minor-notes **"Dead code: `mockup-*`"** (S8) + **"Reveal CTA copy"** (the `App.jsx` comment now reads "Enter Your Readings"; §AM.1 copy is canonical).
+
+---
+
+## 5 · Beta 1 design pass rulings (owner, 2026-12-02 and 2026-12-03)
+
+Source: the owner's words as recorded in `ComparativeAnalysis/Handoffs/2026-11-29-pre-beta/DESIGN_PASS_PLAN.md` (the sections dated 2026-12-02 and 2026-12-03). What was built for each ruling, with its files and commits, is in DES_15 ("Follow-up · the log of 2 and 3 December"). The screens themselves are described in DES_04 (§4 and the "Under the Beta 1 design" block in §10, §11, §12, §13 and §15).
+
+**Everything in this section is built behind the dev-only design switch** (`DP2` in `Elementum_App/src/designPass.js`). None of it is on elementum.life, which stays the older version until the owner releases the pass (REL1). The rulings of 2026-12-01 and earlier in this pass are in the plan and are not repeated here.
+
+### 5a · Ruled
+
+| # | Item | Resolution | Landed where |
+|---|------|-----------|--------------|
+| REL1 | What elementum.life shows during the pass | **A.** "Nothing is pushed to Elementum.life yet. Elementum.life should stay as the older version for everything." The Daily Draw is back on the live site and retired on the dev link only. This settles IL4, which the owner withdrew the same day. | `Elementum_App/src/liveFlags.js` (`DRAW_LIVE`), `Elementum_App/src/designPass.js` (`DRAW_ON`) |
+| OB2, OB3, OB4, OB5 | The birth step paintings | **OB2 A:** each step's painting lies at the head of the step. **OB3:** no two steps share a subject (pine, crescent moon, rising sun, incense). **OB4 A:** the whole taichi sign on the gender step. **OB5 A:** the sequence is approved (pine, moon, sun, incense, river crossing, taichi, bell pavilion). | `Elementum_App/src/components/onboarding/OnboardingShell.jsx`, `Elementum_App/public/concept-arts/sections/` (`step_*`) |
+| ENG1 | The chart's current flow on the solar-term calendar | **A**, with ENG1-D A and ENG1-C A. Merged to main behind a release switch that is off on elementum.life (ENG1-REL). Engine work, tracked in PM_04 §3. | `Elementum_App/src/liveFlags.js` (`ENG1_LIVE`), DEV_01 §2.8 |
+| ENG2 | What a year shows | **A.** The solar terms are kept. Every year is named by its element and its animal, in the painting and in the reading. The 卦象 reading is for Advisor and locked with a teaser for the other tiers. | REA_20, `Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx` |
+| GD8, GD9 | The Guidance scroll's buttons | **GD8 not approved**, rebuilt with the app's black arrow button on each scene and tool and a chevron either side of the seals. **GD9 A:** approved as rebuilt. | `Elementum_App/src/components/journey/GuidanceHub.jsx` |
+| GD10 | The Guidance hub under the scroll | Self-Report leaves the hub on dev. The consultant is the lead card at about two thirds of the width, with the Codex beside it. The consultant takes a human name with no "AI". | `Elementum_App/src/components/journey/GuidanceHub.jsx` |
+| GD15 | The consultant's name | **A: your Mentor** ("Ask your Mentor"). It settles GD11. The hub keeps the name Guidance. | `Elementum_App/src/components/guidance/guideName.js` |
+| ART5 | The compatibility pair paintings | **A.** The four new checking pairs are approved. With Fire on Metal and the same-element pair, six pair paintings are approved. | `Elementum_App/public/concept-arts/sections/` (`compat_*`), DES_14 §7 |
+| YS1 | The year's painted animal | **A.** The Fire Horse painting is approved. The Fire Goat is painted before 4 February 2027, each later year as it comes. | `Elementum_App/public/concept-arts/sections/yearsign_fire_horse.png` |
+| EN1 | The energy page cover | **A:** the Day Master strip as a vertical box. The page it sat on was rebuilt as two tiles the next day (EP1). The strip stays on the energy tile. | `Elementum_App/src/components/journey/EnergyJourney.jsx` |
+| MET | Measures on Guidance, compatibility and the Almanac | Direction: a measure shown to a reader comes from a rule in the engine, with the rule written down. The sets are ruled per screen below (AD4, AD5, YC2, CM3). | `Elementum_App/src/engine/` (`functionMetrics.js`, `dayMetrics.js`, `compatMetrics.js`) |
+| RV1, RV2, RV3 | Keywords and measures on the revelation and the energy pages | Each energy card of the revelation shows one headline, three keywords, the share, the three bars and one teaser line. Keywords and bars are in view the moment an energy page opens. | `Elementum_App/src/components/journey/LadderViews.jsx`, `Elementum_App/src/components/journey/MetricBars.jsx` |
+| DV0 | The ink marks | **A, the whole set** (DV1 A to DV11 A): a brush stroke for how much, a vermilion bead on a thread for a place between two ends, a washed stroke for weight with a direction, a bead on a washed thread for the lift, ripples for loudness, a tie as one line broken once for a clash, a pale wash for locked or absent, a hairline that fades at both ends, beads on a thread for a count, one headline number in a brush ring. DV11 A: the dominance wheel is left alone. Amended the same day: the stroke is subtler, a thin even line that thins at its tail. | `Elementum_App/src/components/shared/InkMarks.jsx`, `Elementum_App/src/components/shared/inkMarks.css` |
+| UX-R1 to UX-R5 | How a reading page reads | **R1:** the reading about the person comes first, and nothing on a reading page explains the system. **R2:** at most two data marks in view at one time. **R3:** one page at a time, each with one job. **R4:** what each tier reads. **R5:** a technical reading is kept, in the Codex if general and as Advisor content if specific, each behind a quiet door. | `Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx`, `Elementum_App/src/components/dashboard/CodexScreen.jsx` |
+| UX-R1b | The intro lines of the Life Chapters, the Stars and the Blueprint | **A:** they leave the reading and sit behind a Codex door. | `Elementum_App/src/components/journey/JourneyStage.jsx` (`onCodex`), `Elementum_App/src/App.jsx` (`onOpenCodex`), `CodexDoor` in `Elementum_App/src/components/journey/DepthViews.jsx` |
+| Pass | Three sections of the App Map | The onboarding, the revelation sequence and the reading tab's catalogue page are passed as ready to implement. This is not a release to elementum.life. | No code change |
+| EP1, EP2 | The energy page | Two tiles and nothing else: the energy tile and the function tile. Each opens its own reading. | `Elementum_App/src/components/journey/EnergyJourney.jsx` (`EnergyTile`, `FunctionTile`) |
+| EP3 | The relation between an energy and the reader | **A: the bleed and the cut**, drawn as a mark and not written as an equation. The seal, the stroke and the stack were deleted on the ruling. | `Elementum_App/src/components/journey/relationMark.css`, DES_04 §4 |
+| MO1 | The relation mark in motion | A small loop that never ends: a clash for 克, a growing for 生, told for each element. | `Elementum_App/src/components/journey/relationMark.css`, DES_04 §4 |
+| WM1 | The tie on the wheel | **A:** it plays while an energy is lit. The wheel's drawing is not changed. | `Elementum_App/src/components/journey/wheelRelation.css`, DOMINANCE_WHEEL_RULES §5 |
+| EP5 | Grow or release, and the remedy | The function tile says grow or release and carries a remedy teaser. The remedy and the prescriptive diagnosis read on the function's page. **EP5e A:** the remedy words stay as written in the database. | `Elementum_App/src/components/journey/EnergyJourney.jsx` (`remedyTease`, `RemedyDeep`) |
+| AD1, AD2, AD3 | The Almanac day | A catalogue of two tiles, each opening a reading. A day is measured by the person's condition and a year by the parts of life. The keyword chips lose the red. | `Elementum_App/src/components/dashboard/almanac/AlmanacDayB1.jsx` |
+| AD4 | The day's measures | In the owner's words: Drive, Mood, Stamina, Intimacy, Instinct vs Intellect. | `Elementum_App/src/engine/dayMetrics.js` (a draft), `Elementum_App/src/components/dashboard/almanac/dayMeasureIcons.js` |
+| AD5 | The month's measures | **A:** the month keeps the parts of life. | `Elementum_App/src/components/dashboard/almanac/AlmanacMonthB1.jsx` |
+| DMR1 to DMR5 | The Day Master reading | The five energy readings leave it. Three topics in two pages each. **DMR5 A:** six pages as built. | `Elementum_App/src/components/journey/RunSequence.jsx` |
+| YC1, YC2, YC3, YC4 | The Almanac year | A catalogue of three tiles: the year's energy, the zodiac, the measures. Six parts of life as bars, which is the one exception to UX-R2. **YC4 A:** the money measure is named Wealth. | `Elementum_App/src/components/dashboard/almanac/AlmanacYearB2.jsx` |
+| UI-A | Hubs and reading pages | **A.** A hub or catalogue is tiles and thumbnails. A reading page is paper. It is the rule for every hub and every reading. | DES_04 §4, `Elementum_App/src/components/shared/paperPage.css`, `Elementum_App/public/Library/Library_Components.html` §11 |
+| PR1 | The remaining pages | The Almanac hub and month, the domains, the Life Chapters, the Stars, the Blueprint and compatibility move to tiles and paper. | DES_15 log |
+| IC1, IC2 | Icons for the measures | Five icons for the day measures and seven for the compatibility measures, in the line of the domain icons. | `Elementum_App/src/components/reading/ReadingSprite.jsx`, `Elementum_App/public/Library/Library_Iconography.html` §4 |
+| AH1 | The Almanac hub's pictures | One collection for the year, the month and the day in each of the five elements, chosen from paintings already approved. | `Elementum_App/src/components/dashboard/almanac/periodArt.js`, DES_14 §7 |
+| LS1, LS2, LS3 | No long scroll in a reading | No reading scrolls down into a new section. Each section gets the same weight, as its own page or its own tile. The year's readings get a guidance mechanism of their own (LS3, in build, not on main yet). | `Elementum_App/src/components/journey/V5Reader.jsx`, DES_04 §4 |
+| CM1, CM2, CM3 | The compatibility measures | **CM3, ruled:** five levels (Chemistry, Comfort, Trust, Growth, Lasting) and two places between the two people (Who gives, Who leads). It settles MET1. | `Elementum_App/src/engine/compatMetrics.js` (a draft), `Elementum_App/src/components/dashboard/tabs/CompatB1.jsx` |
+| CB1 to CB5, MM1, MM2 | Content coverage and the methods behind the measures | Direction: every field the new designs show is audited against the station, every painting and icon is counted as a variant set, and every measure has its calculation written down so the app computes it in code. The audit is running. No Reading document holds the day or compatibility methods yet. | Not landed |
+| DOC1, DOC2 | The documents and the library | One pass now for what is built (this section is part of it), and a full pass once every new design is in. | DES_04, DES_13, DES_14, DES_15, DOMINANCE_WHEEL_RULES, REA_19, REA_20, the four Library pages |
+
+### 5b · Open, not ruled
+
+The build stays on the first option until the owner rules. Nothing in this table is to be read as decided.
+
+| # | Question | As built on dev |
+|---|----------|-----------------|
+| FP1 | The function's reading: a guided run of pages, or keyword pills that open their reading | Guided pages. The pills show with `localStorage 'elm.dev.fn' = 'pills'`. The one not chosen is deleted on the ruling. |
+| YC5 | Growth and Social on the year's measures | Off the six bars. Still read on the measures page when the year has words for them. |
+| LCV1, LCV2 | The marks on the Life Chapters, and the decades read plainly as ages (owner's direction, 2026-12-03, not a ruling by code) | The decade strip on the energy page reads as ages. The Life Chapters' own marks are in build. |
+| IC3 | A second pass on the seven compatibility icons, simpler and more elegant (owner's direction, 2026-12-03) | The IC2 set is on dev. The new set is not drawn on main yet. |
+| GD12 | The privacy notice names "our AI provider (Anthropic)" | Kept as it is. |
+| GD13 | "AI-tailored daily readings" on the upgrade sheet | Left as it is. |
+| GD14 | Self-Report, a paid add-on with no door on dev | No door on dev. Its screen, route and purchase stay in the code. |
+| MET2 | The compatibility percentage: worked out from the measures, kept from the table, or dropped | Kept from the table, shown in the brush ring. |
+| MET4 | A period's keywords: the reader's own bar names, or written by hand | The reader's own bar names. |
+| MET5, YP1 | Who sees the compatibility bars and the year's bars | Everyone sees the bars. The written reading opens with Seeker. |
+| MET6 | The compatibility and day rules: reviewed by a BaZi reader before release, or released as drafted | Both engines are drafts with no such review. |
+| RV4 | A weighing energy shows hard keywords in the revelation | Shown as written. |
+| UX4 | A domain page shows four marks | Weight and This year first. |
+| UX5 | The Year page's length for Advisor | Three readings, page by page (LS3 in build). |
+| UX6 | The Codex door and the Advisor door: on every reading with a technical layer, or the Almanac only | On the Almanac, the year, and the Life Chapters, the Stars and the Blueprint (UX-R1b A). |
+| UX7 | A Free portrait for a day and a month | Not written. A content ask. |
+| Card counters | The counter at the top of a reading: beads, or plain segments | Plain segments. |
+| ENG1-LIVE, ENG3, ENG4, ENG5 | Engine questions found while testing ENG1 | Tracked in PM_04 §3. |
+
+**Overtaken by later direction, with no ruling by code.** MET3 (a day's measures) is settled by AD4. MET7 (the three domain measures) and UX1 (the compatibility reveal's seven marks) were overtaken by the two-marks rule and the compatibility rebuild. UX2 (the energy page's five marks) is answered by the two-tile page (EP1). UX3 (the revelation's four marks) stands as built, since the owner passed the revelation sequence on 2026-12-03. These five readings are the design director's and are the owner's to correct.

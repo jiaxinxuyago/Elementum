@@ -864,3 +864,48 @@ Owner, verbatim, with a screenshot of the measures page showing Ease, Teamwork, 
 Answer given: the icons are built and on the dev link. Commit `b06c1b9` carries the ruled set (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) and the seven `cm-*` icons. Both deploy runs for that commit succeeded, and the dev site's live bundle holds all seven icon ids and no longer holds "Staying power". The owner's screenshot is the older capture in the App Map artifact, which has not been recaptured. The map is recaptured in full under MAP3.
 
 Lesson recorded: when a ruled change is pushed, the artifact that shows the page it replaces goes stale the same minute. Say so in the delivery note, or recapture that page at once.
+
+### Owner feedback, 2026-12-03: the map is stale, and a second pass on the icons (IC3)
+
+Owner, verbatim, after seeing the measures page with its seven icons and the icon sheet:
+"Cool I think the App Map Journey artifact is outdated for some of your addressed updates
+Can we do another pass of those icons that are more simplistic and elegant?"
+
+Read as two things.
+1. The App Map shows pages that have since changed. The compatibility journey is recaptured and republished now. Every other journey is recaptured under MAP3 when the builders finish.
+2. IC3: redraw the seven compatibility measure icons simpler and more elegant. Same grid and stroke as the rest of the app's line icons. Fewer strokes, no picture of an object where a plain shape will do. Show the new set beside the current one, at size and at 16 px beside the name, and on the real tile.
+
+### Owner question, 2026-12-03: are the Almanac pages and the Life Chapters marks done
+
+Owner, verbatim, quoting my two "still in progress" lines back:
+"Are these 2 done? If so, update the app map journey artifact"
+
+Answer given: both builders reported finished minutes before the question. Neither was gated or pushed at that moment. Gated, pushed and recorded below, then the App Map is updated (MAP3).
+
+### Built and gated, 2026-12-03 (third batch of the day), dev only
+
+Gates on the whole tree, no builder editing: eslint 0 errors, engine regression matches golden, build, `npm run check` exit 0, journey sweep 17 of 17, route sweep clean.
+
+1. **LS1, LS2, LS3 on the Almanac (day, month, year).** Every reading is read page by page. No page scrolls at 844, for Free, Seeker, Advisor, a second chart, and the year before and after.
+   - Day sits 3 pages (Advisor 4). Day condition 3. Month sits 2. Month lands 2.
+   - Year energy 10 pages: a contents page, then The portrait 3, The reactions 4, The close 1, The two signs 1 (locked below Advisor, where it is 9). Year zodiac 6: contents with the painting, The animal and the seasons 2, The stars 2, The turning points 1. Year measures 5: the six bars are the contents, then one page for each part of life the year touches.
+   - Guidance: a contents page whose rows jump, and a "where you are" row of the named parts on every page after it. Locked parts show a lock.
+   - The Advisor's workings, which scrolled 234 to 494 px, now open as pages of their own.
+   - AD4: every day measure prints the ruled name (Intimacy, Instinct vs Intellect).
+   - The page reader takes a jump by index (`lf-goto` on its root, `V5Reader.jsx`).
+   - Still scrolls, at 667 only: the turning points page 112 to 134 px, the second chart's first day page 28 px, the year catalogue 113 px (unchanged).
+   - Not done: no "where you are" row on day or month (each is two or three pages). The workings panel is drawn whole on each of its pages and CSS shows one box. The month's last page is thin when no days remain.
+2. **LCV1, LCV2 on the Life Chapters.** The dashes are gone.
+   - Lift and weigh: arrows. Two up, one up, a level stroke, one down, two down. On the chapter head, the decade rows, the year rows, the lived-year chips and the age line. New mark `LiftArrows` in `shared/InkMarks.jsx`.
+   - How much each part of life carries: beads, none to four, under each part. A part carrying nothing is pale.
+   - Ages: the opening page has a row headed AGE ("8 to 17" with the element under it, and "now, you are 31" ringed). Chapter heads read "Ages 16 to 34 · now".
+   - Not done: decades are not tappable (they were not before). The old dashes stand where the switch is off, and in the Almanac's weighs-to-lifts thread, which is a different mark.
+3. **IC3, the second pass on the compatibility icons.** Each is one idea in three strokes at most: a spark, a cup, two strokes that lean on each other (as 人 is written), a sprout, one line that never ends, a bead sent on, a pennant. Same grid and stroke. Applied in `compatMeasureIcons.jsx`, the sprite and the library page. The first pass is in the history at `b06c1b9`. The other drawings tried are on the sheet by code (c2, f3, f4, t4, g4, l2, l5, v1, d2), so the owner can swap any one.
+   - Ruled out while drawing: a mountain (an archetype's own thing), a sun (the same), a crescent with a bead (reads as another emblem), a ring (reads as marriage).
+4. **DOC1, phase 1.** Twelve files synced to the design as built: DES_04, DES_13, DES_14, DES_15, DOMINANCE_WHEEL_RULES, REA_19, REA_20, the four library pages, Operations/README. Four errors in the documents were found and corrected (five ruled items listed as open, a wrong count of paintings, a wrong count of sprite symbols, a claim that day and month were already paged).
+
+### New question for the owner, found by the documentation pass (MET8)
+
+The page "How your {function} measures" shows each measure's one-line definition (its ask line). On 2026-10-15 the owner ruled: "no level glosses, static bars, and 15 metric definitions in the glossary (backlog them for now and do not reveal them from our app)". On 2026-12-03 the owner asked that the function tile open to "each measure explained", and later that each level of a measure have its own line from the database. The two stand against each other on the dev build.
+- A (recommended): the December direction stands. The definitions show on the measures page, and the October ruling is closed.
+- B: hide the definitions again until the per-level lines are written.

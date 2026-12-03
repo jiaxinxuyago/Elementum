@@ -121,5 +121,35 @@ this when the elemental relationships matter more than the ranking.
   radius `GEOM.r`, not individual disks.
 - Keep `D_MIN ≥ 40` base units, or the icon + number stop fitting.
 
+## 5. Motion on the wheel (WM1, owner ruling A, 2026-12-03)
+
+The drawing rules above are not changed by this section. It adds one thing only: a loop that plays while one energy is lit. It is built behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`) and is not on elementum.life until the owner releases the pass.
+
+The owner's words: "This big wheel when highlighted to play the motion of the relations as well but in a much larger scale and obvious motion, looping until clicked into new pages."
+
+**When it plays.** Only on the focused wheel, the one that rises above an energy's sheet with that energy lit. The lit sign and the seal at the centre play their tie along the line that joins them, and the loop runs until the reader leaves. The resting wheel on the reading tab does not move.
+
+**What plays.**
+
+| The lit energy and the core | The loop |
+|---|---|
+| One feeds the other (生) | The colour of the one that feeds runs down the line, and the one that is fed swells. |
+| One shapes the other (克) | The one that shapes draws back and strikes along the line, and the one that is shaped is knocked and settles. |
+| The lit energy is the core | The seal and the lit sign breathe once, slowly. |
+
+Each element acts in its own way, the same as on the small relation mark: Wood kindles and roots, Fire settles and forges, Earth bears and dams, Metal beads and cuts, Water soaks and quenches. The loops run from 3.4 to 6.6 seconds.
+
+**What may move.** The lit sign, the seal at the centre, and one wash laid along the line between them. Only translate, scale, rotate, opacity and filter.
+
+**What may not move or change.**
+
+- The disk sizes and the seats. No loop reseats a disk, and a sign that swells or is knocked comes back to its own size and place.
+- The five element signs, the stem seal and their labels as drawn. A loop redraws none of them and adds no arrow.
+- The four signs that are not lit.
+- The resting state. Every loop returns to the resting drawing.
+- Nothing moves for a reader who asks for reduced motion. The component does not add the loop classes at all.
+
+**Where it lives.** `wheelTie(el, core)` in `Elementum_App/src/components/journey/WheelMotion.jsx` decides the tie and sets the classes (`wm-rel feeds` or `wm-rel shapes`, `by-{element}`, `act-node` or `act-seal`, or `wm-rel own`). The loops are the `wr-*` keyframes in `Elementum_App/src/components/journey/wheelRelation.css`. The small mark they enlarge is described in DES_04 §4 ("The relation mark and its loops").
+
 _Implementation: `D_MIN`, `D_MAX`, `RING_ANGLES`, `diameterFor()`, and
 `applyDominanceRules()` in `Elementum_App/src/engine/dominanceWheel.js`._

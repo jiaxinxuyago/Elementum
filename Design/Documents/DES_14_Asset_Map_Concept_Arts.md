@@ -50,6 +50,8 @@ The Concept Arts folders already encode the **yin/yang split inside each element
 
 ## 2 · Per-screen slot assignments
 
+> **Superseded on the dev build (UI-A, owner ruling A, 2026-12-03).** §7 holds the paintings as the Beta 1 design uses them, behind the dev-only switch. This section stays as the record of the July wireframe pass.
+
 Read top-to-bottom as "when the wireframe for this screen is chosen, fill its slots from here." Cross-references to the wireframe brief's screen numbers.
 
 ### Today (brief §1) — `/dashboard/`
@@ -119,8 +121,9 @@ The "_Icon", "_Icons", "_icons", "Jewel_Icons", "Blade_Icon" PNG sets inside eac
 - `concept-arts/atmospheric/` — both depth maps. ✓
 - `concept-arts/stems/` — all 10 raw stem paintings, plus `concept-arts/stems/proc/` — the 10 processed stem medallions (`{stem}-{element}.png`), read by `JourneyStage.jsx` (`paintSrc`, the `stems/proc` medallion). ✓
 - `concept-arts/dots/` — the 5 per-element dot-ink marks (`dotf-{el}.png`). ✓
-- `concept-arts/stems/dm/` — the 30 Day Master page paintings (`{py}-d{1,2,3}.png`, D1 the sign · D2 your nature · D3 your edge), painted 2026-10-27 at F2 xieyi. Masters in `Design/Assets/DayMaster/` (README there). Read by `InkArt` in `MergedViews.jsx`. ✓
+- `concept-arts/stems/dm/` — the 30 Day Master page paintings (`{py}-d{1,2,3}.png`, D1 the sign · D2 your nature · D3 your edge), painted 2026-10-27 at F2 xieyi. The folder also holds the ten stage paintings (`{py}-stage.png`), forty files in all. Masters in `Design/Assets/DayMaster/` (README there). Read by `InkArt` in `MergedViews.jsx`. ✓
 - `concept-arts/pairs/` — per stem × energy: `strip_{py}_{el}` (Day Master card 4 scroll strips), `pair_{py}_{el}` (energy page relation box, 3:2). `concept-arts/energy/hero_{el}_{yang|yin}` — the energy page name band and sheet (new, falls back to the library art). All slots, prompts and status: `Design/Library/Design_Pass_2026-10/Ink_Painting_System.md`; code paths in `inkArt.jsx`; app copies rebuilt by `tools/build-ink-art.mjs`.
+- `concept-arts/sections/` (56 paintings: the birth steps, the functions, the domains, the Life Chapters, the star families, the compatibility pairs, the Guidance tools, the year by element and one year animal). This family was missing from this list. Its full account is in §7. ✓
 - `Stem Thumbnail/` — **`Geng_TheBlade.png` only** (1 of 10 stems). ✗ 9 missing.
 - `backgrounds/` — 24 PNGs, but **only ~5 are finished painted art** (reveal · onboarding · energymap · reading rice-paper); **8 are "PLACEHOLDER" spec cards** that bleed text and are replaced by CSS gradients in `SCREEN_BG`.
 
@@ -139,3 +142,59 @@ The "_Icon", "_Icons", "_icons", "Jewel_Icons", "Blade_Icon" PNG sets inside eac
 3. Curate + mirror that asset into `public/` (the gap list in §5 is the shopping list).
 4. Rebuild in React with real tokens + `SceneHero`/`VisualTile`/`PageBg`, keeping **one raster focal point per screen** (§0).
 5. Anything still un-sourced after §5 → ChatGPT/DALL-E dispatch, anchored on `_Curated/…/ref-*.jpg` + the §1 motif.
+
+---
+
+## 7 · The paintings as used under the Beta 1 design (dev only, 2026-12-03)
+
+This section is the account of what the app reads today behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`). None of these placements is on elementum.life until the owner releases the pass. Where this section and §2 disagree, this section is the newer one. §2 is kept as the record of the July wireframe pass.
+
+All paths are under `Elementum_App/public/concept-arts/`. All component paths are under `Elementum_App/src/components/`. The path helpers are in `journey/inkArt.jsx` (`dmArt`, `dmStage`, `stripArt`, `energyHero`, `sectionArt`, `compatArt`). The painting system, its slots and its prompts are in `Design/Library/Design_Pass_2026-10/Ink_Painting_System.md`.
+
+**The placement rule on a reading page (UI-A, owner ruling A, 2026-12-03).** A painting opens the page as a band or runs down one side, and it fades into the paper at straight edges. It is never cut round and never sits in a card. The classes are `.paper-art` and `.paper-strip` in `shared/paperPage.css`. On a hub a painting is a tile's thumbnail or its band.
+
+### 7a · The families
+
+| Family | Files | Count | Where it shows on dev |
+|---|---|---|---|
+| **Scroll strips**, one for each Day Master and energy | `pairs/strip_{stem}_{el}.png` | 50, all ten Day Masters | The energy tile of an energy page. The function's reading, large on its first page and melted under a lone last keyword (`journey/FunctionReading.jsx`). Page 2 of the Day Master reading (`journey/RunSequence.jsx`). The Almanac day (`dashboard/almanac/AlmanacDayB1.jsx`). The energy tile and the energy reading of the Almanac year (`dashboard/almanac/AlmanacYearB2.jsx`). The revelation's energy cards (`journey/LadderViews.jsx`). |
+| **Pair paintings**, the energy meeting the Day Master | `pairs/pair_{stem}_{el}.png` | 5, for 庚 only | The first page of an energy's own reading, as the band that opens the page (`PAIR_ART` in `journey/EnergyJourney.jsx`). Nine Day Masters have none and the page falls back to the strip. |
+| **Fan paintings** | `pairs/fan_geng_{el}.png` | 5, for 庚 only | No code reads them today. |
+| **Energy heroes**, each element at full size and in one small thing | `energy/hero_{el}_yang.png`, `energy/hero_{el}_yin.png` | 10 | The energy's sheet (`journey/JourneyStage.jsx`). The month tile of the Almanac hub and the month page (the yang five). The day tile of the Almanac hub (the yin five). See §7b. |
+| **Day Master pages** | `stems/dm/{stem}-d1.png`, `-d2.png`, `-d3.png`, `-stage.png` | 40 | The Day Master reading: D1 opens page 1 and the stage painting lies as a ground later in the sequence (`journey/RunSequence.jsx`). The revelation (`journey/LadderViews.jsx`). The Blueprint's head and its scene on the Guidance scroll (D1). |
+| **Stem seals and plates** | `stems/{stem}.png`, `stems/proc/{stem}-{element}.png` | 10 and 10 | The seal at the centre of the wheel, the Day Master card, the share card, the welcome screen. Unchanged by this pass. |
+| **Ink dot signs** | `dots/dotf-{el}.png` | 5 | The five element signs wherever a sign is drawn as an ink dot. Unchanged by this pass. |
+| **Year by element**, the element's season with a whole country in view | `sections/year_{el}.png` | 5 | The year tile of the Almanac hub, the zodiac tile of the year catalogue and the head of the zodiac reading, whenever the year has no painted animal. |
+| **Year animal** | `sections/yearsign_{el}_{animal}.png` | 1, the Fire Horse | Takes the place of the year's element painting wherever that would show (YS1 A). |
+| **Birth steps** | `sections/step_{year, month, day, hour, place, morning}.png` | 6 | The head of each birth step (`onboarding/OnboardingShell.jsx`). The gender step carries the taichi sign and no painting (OB4 A). |
+| **Domains** | `sections/dom_{domain}.png` | 8 | The Domains scene on the Guidance scroll, the eight tiles of the Domains hub, and the band that opens a domain's reading (`journey/DepthViews.jsx`). |
+| **Life Chapters** | `sections/chapter_{early, rising, home, late}.png` | 4 | The Life Chapters scene on the Guidance scroll and the chapter pages (`journey/ChaptersViews.jsx`). |
+| **Star families** | `sections/star_{family}.png` | 8 | The Stars scene on the Guidance scroll and the page of each guest (`journey/DepthViews.jsx`). |
+| **Compatibility pairs** | `sections/compat_{a}_{b}.png`, `sections/compat_same.png` | 11 | The reveal and the reading of a pair (`compatArt` in `journey/inkArt.jsx`, read by `dashboard/tabs/CompatB1.jsx`). Five checking pairs, five feeding pairs, one same-element pair. |
+| **Guidance tools** | `sections/tool_{consultant, codex, selfreport}.png` | 3 | The two cards under the Guidance scroll (your Mentor, the Codex) and the head of each tool's own screen. |
+| **Practice pages** | `sections/guide_{draw, manual}.png` | 2 in use of 5 | The Daily Draw and the Energy Manual screens. `guide_codex`, `guide_consultant` and `guide_selfreport` have no reader today. The tool paintings took their place. |
+| **Functions** | `sections/fn_{body, mind, expression, action, order}.png` | 5 | No code reads them today. `FN_ART` in `journey/EnergyJourney.jsx` still names the path. The function tile and the function's reading use the strip. |
+| **The older library tiles** | `library/t_{el}_{n}_{w, p, s}.png`, `library/g_hero_{n}.png` | 74 | Still the fallback art of the older design (`styles/backgrounds.js`). They left the Almanac hub on dev (AH1). |
+
+### 7b · The Almanac's picture collection (AH1, owner 2026-12-03)
+
+The owner's words: "the Almanac hub has the outdated illustration for Year Month and day for each different elements, pick a collection of illustration for each one and each elements in consistent aesthetic based on the approved ones we already have".
+
+Fifteen paintings, all approved before this pass, none new, all in the same wide format. One family for each period, so the five elements read as one set and the three periods are told apart by how much of the world is in view. The map and each tile's crop are in `dashboard/almanac/periodArt.js` (`periodArt(period, element)`, `periodFocus(period, element)`).
+
+| Period | Family | Wood | Fire | Earth | Metal | Water |
+|---|---|---|---|---|---|---|
+| **The year** | `sections/year_{el}`: the element's season | spring valley | summer sun | harvest fields | bare crags under a new moon | the river in snow |
+| **The month** | `energy/hero_{el}_yang`: one great form | the pine ridge | the sun over the peaks | the mountain | the cliff | the sea |
+| **The day** | `energy/hero_{el}_yin`: one small thing, close by | the vine | the lamp | the seedlings | the stone | the reeds |
+
+A year with its own painted animal takes that painting on the hub, as on the Year page. The decade tile has no painting. It shows its ten beads.
+
+### 7c · What is missing
+
+1. **Pair paintings for nine Day Masters.** Only 庚 has its five. Forty-five are not painted. The energy's own reading falls back to the strip.
+2. **Year animals.** One of the sixty is painted (the Fire Horse). By YS1 A the Fire Goat is painted before 4 February 2027 and each later year as it comes.
+3. **A painting for the decade tile** of the Almanac hub, if the owner wants one. None is asked for.
+4. **A folder the code names and the disk does not hold.** `PERSONA_ART` in `journey/EnergyJourney.jsx` points at `concept-arts/personas/`. The folder does not exist. The slot is drawn only on the older design and falls back.
+5. **Paintings on disk with no reader:** the five `fan_geng` paintings, the five `fn_` paintings, and `guide_codex`, `guide_consultant`, `guide_selfreport`. They are kept, not deleted.
+6. The gaps of §5 that this pass did not touch still stand: the per-stem thumbnails and the placeholder dashboard backgrounds.

@@ -47,6 +47,27 @@ The steps are a ruled table, not a formula: they can be moved by the owner witho
 
 The bars sit between the definition and the chips on the function detail page: label on the left, a five-segment track on the right; a trait bar fills its level, a style bar marks its position with its two ends printed beneath. Collapsed at rest; the panel is static (v0.2). On the friction pole the filled segments take the friction tint, so the page's pole shows at a glance.
 
+### §5a · Where the bars show under the Beta 1 design (dev only, 2026-12-03)
+
+This note says where the screens show what this document defines. The three bars, their labels, the scale of §3 and the station of §4 are not changed. Everything here is behind the dev-only design switch (`DP2` in `Elementum_App/src/designPass.js`) and is not on elementum.life until the owner releases the pass. §5 above describes the page with the switch off.
+
+**How a bar is drawn (DV0 A, owner 2026-12-02).** A trait bar is one brush stroke, longer for more, over the faint trace of a full stroke (`BrushLevel`). The style bar is a vermilion bead on a thread between its two ends (`ThreadEnds`). On the friction pole the stroke takes the friction tint, as the segments did. The marks are in `Elementum_App/src/components/shared/InkMarks.jsx`. The bars themselves are `Elementum_App/src/components/journey/MetricBars.jsx`, moved out of `JourneyStage.jsx` on 2026-12-02.
+
+**Where the three bars show.**
+
+| Screen | What shows | Component |
+|---|---|---|
+| The function tile of an energy page (EP1) | The three bars as marks, under the three keywords. Nothing on the tile opens a bar. | `FunctionTile` in `Elementum_App/src/components/journey/EnergyJourney.jsx` |
+| The function's reading, the page "How your {Function} measures" (EP2, FP1) | The three measures one under the other. Each shows its label, where the reader stands ("3 of 5", or "Leans" one end, or "Between the two"), its mark, and its ask line. | `MeasureDeep` in `Elementum_App/src/components/journey/MetricBars.jsx`, placed by `Elementum_App/src/components/journey/FunctionReading.jsx` |
+| The revelation, each energy's card (RV1, RV3) | The three bars as marks, with the three keywords and the share. | `Elementum_App/src/components/journey/LadderViews.jsx` |
+| A period's keywords on the Almanac (MET, §3c of REA_20) | No bar. The names of the bars are borrowed as a day's, month's or year's keywords (`periodKeywords` in `Elementum_App/src/engine/functionMetrics.js`). | `Elementum_App/src/components/dashboard/almanac/AlmanacViews.jsx` |
+
+**The ask line is now shown on dev.** §4 records the owner's ruling of 2026-10-15 that the fifteen definitions are backlogged for the glossary and not revealed from the app. Under the switch the function's measures page shows each bar's `candidates.bars[].ask` line, on the owner's direction of 2026-12-03 that the function tile opens "each measure explained" (EP2). The two stand against each other until the owner says which holds at release. This note records the state. It does not rule on it.
+
+**Level lines, not written.** A line for each level of each measure was asked of the content side on 2026-12-03 (fifteen measures by pole and band). The seventy-five drafts retired on 2026-10-15 are named as the starting point. None is written or shown. When they are, they show on the same measures page, under each ask line. §4 holds until the owner rules otherwise.
+
+**Measures that are not in this document.** The Beta 1 design also shows a day's five measures (Drive, Mood, Stamina, Intimacy, Instinct vs Intellect, AD4) and the seven compatibility measures (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads, CM3). Both are engine drafts with no check by a BaZi reader (`Elementum_App/src/engine/dayMetrics.js`, `Elementum_App/src/engine/compatMetrics.js`). No Reading document holds their method yet. A separate audit is producing it on the owner's direction of 2026-12-03 (MM1, MM2), and this document does not describe them.
+
 ## §6 · What is open
 
 - The owner's line-by-line ruling of the seventy-five lines.
@@ -60,3 +81,4 @@ The bars sit between the definition and the chips on the function detail page: l
 |---|---|---|
 | 2026-10-14 | Born: the fifteen metrics, the scale, the seventy-five lines, the engine, the page, the audit axis, contract M1 | owner 2026-10-14 (the session's rulings above) |
 | 2026-10-15 | v0.2: the level glosses retired (the seventy-five drafts to `retired_gloss`, station only), the bars static, the engine without a gloss, contract M1 without the gloss check; the fifteen metric definitions backlogged for the glossary, not rendered | owner 2026-10-15 ("no level glosses, static bars, and 15 metric definitions in the glossary (backlog them for now and do not reveal them from our app)") |
+| 2026-12-03 | §5a: where the bars show under the Beta 1 design (the function tile, the measures page with its ask line, the revelation), dev only. The scale, the labels and the station are unchanged. The ask line on dev against the ruling of 2026-10-15 is recorded as open | owner DV0 A (2026-12-02), EP1, EP2 (2026-12-03), recorded in DES_13 §5 |
