@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "T001",
+  "title": "Stars · 甲 Wood Day Master · Underfueled · male · age 59 · hour known · born 1967-9-7 16:00 · pillars 丁未 戊申 甲戌 壬申",
+  "before": {
+   "units": 21,
+   "top_opener": "through your twenties",
+   "top_opener_count": 5,
+   "top_opener_share": 0.24,
+   "you_still": 3,
+   "top_close3": [
+    "you came out",
+    2
+   ],
+   "void_notes": 8,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 21,
+   "top_opener": "from your late teens into your early thirties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.14,
+   "you_still": 1,
+   "top_close3": [
+    "you came out",
+    2
+   ],
+   "void_notes": 8,
+   "void_note_forms": 4
+  }
+ },
+ {
+  "id": "T002",
+  "title": "Stars · 丁 Fire Day Master · Underfueled · male · age 71 · hour known · born 1955-1-16 7:00 · pillars 甲午 丁丑 丁丑 甲辰",
+  "before": {
+   "units": 24,
+   "top_opener": "that year",
+   "top_opener_count": 11,
+   "top_opener_share": 0.46,
+   "you_still": 3,
+   "top_close3": [
+    "you still carry",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 24,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.17,
+   "you_still": 1,
+   "top_close3": [
+    "you still carry",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T003",
+  "title": "Stars · 丁 Fire Day Master · Underfueled · male · age 22 · hour known · born 2004-11-14 22:00 · pillars 甲申 乙亥 丁酉 辛亥",
+  "before": {
+   "units": 22,
+   "top_opener": "from your late forties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.18,
+   "you_still": 3,
+   "top_close3": [
+    "what you want",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 22,
+   "top_opener": "in the home you build after your mid-thirties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.14,
+   "you_still": 1,
+   "top_close3": [
+    "what you want",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T004",
+  "title": "Stars · 甲 Wood Day Master · Overfueled · male · age 43 · hour known · born 1983-3-27 0:00 · pillars 癸亥 乙卯 甲寅 甲子",
+  "before": {
+   "units": 20,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.3,
+   "you_still": 1,
+   "top_close3": [
+    "you want a",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 20,
+   "top_opener": "since your mid-thirties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.15,
+   "you_still": 0,
+   "top_close3": [
+    "you want a",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T005",
+  "title": "Stars · 庚 Metal Day Master · Underfueled · female · age 78 · hour known · born 1948-11-21 21:00 · pillars 戊子 癸亥 庚戌 丁亥",
+  "before": {
+   "units": 24,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.33,
+   "you_still": 6,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 24,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.17,
+   "you_still": 3,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T006",
+  "title": "Stars · 乙 Wood Day Master · Underfueled · male · age 60 · hour known · born 1966-4-26 6:00 · pillars 丙午 壬辰 乙卯 己卯",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.32,
+   "you_still": 5,
+   "top_close3": [
+    "you gain the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.16,
+   "you_still": 3,
+   "top_close3": [
+    "you learned in",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T007",
+  "title": "Stars · 甲 Wood Day Master · Underfueled · female · age 22 · hour known · born 2004-7-24 3:00 · pillars 甲申 辛未 甲辰 丙寅",
+  "before": {
+   "units": 15,
+   "top_opener": "from your mid-thirties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.27,
+   "you_still": 2,
+   "top_close3": [
+    "what you want",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "once you reach your mid-thirties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.13,
+   "you_still": 1,
+   "top_close3": [
+    "what you want",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T008",
+  "title": "Stars · 己 Earth Day Master · Overfueled · female · age 26 · hour known · born 2000-4-11 16:00 · pillars 庚辰 庚辰 己亥 壬申",
+  "before": {
+   "units": 16,
+   "top_opener": "from your late forties",
+   "top_opener_count": 5,
+   "top_opener_share": 0.31,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    4
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "in your late forties and after",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    3
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T009",
+  "title": "Stars · 丙 Fire Day Master · Overfueled · female · age 67 · hour known · born 1959-11-10 13:00 · pillars 己亥 乙亥 丙申 乙未",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 5,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "as a student and in your first jobs",
+   "top_opener_count": 2,
+   "top_opener_share": 0.11,
+   "you_still": 0,
+   "top_close3": [
+    "you give the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T010",
+  "title": "Stars · 壬 Water Day Master · Underfueled · male · age 21 · hour known · born 2005-1-18 0:00 · pillars 甲申 丁丑 壬寅 庚子",
+  "before": {
+   "units": 17,
+   "top_opener": "from your late forties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 1,
+   "top_close3": [
+    "you understand your",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "in your late forties and after",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 1,
+   "top_close3": [
+    "you understand your",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T011",
+  "title": "Stars · 丙 Fire Day Master · Overfueled · female · age 24 · hour known · born 2002-6-7 0:00 · pillars 壬午 丙午 丙午 戊子",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.39,
+   "you_still": 1,
+   "top_close3": [
+    "you want to",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 1,
+   "top_close3": [
+    "you want to",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T012",
+  "title": "Stars · 丁 Fire Day Master · Overfueled · female · age 41 · hour known · born 1985-6-27 10:00 · pillars 乙丑 壬午 丁酉 乙巳",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.31,
+   "you_still": 2,
+   "top_close3": [
+    "you find that",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "during that time",
+   "top_opener_count": 3,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you find that",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T013",
+  "title": "Stars · 甲 Wood Day Master · Overfueled · female · age 48 · hour known · born 1978-3-23 6:00 · pillars 戊午 乙卯 甲申 丁卯",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 4,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "across your mid-thirties and forties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 1,
+   "top_close3": [
+    "you came away",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T014",
+  "title": "Stars · 丙 Fire Day Master · Underfueled · female · age 19 · hour known · born 2007-4-22 19:00 · pillars 丁亥 甲辰 丙戌 戊戌",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.33,
+   "you_still": 1,
+   "top_close3": [
+    "you show the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "from your mid-thirties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.11,
+   "you_still": 0,
+   "top_close3": [
+    "you show the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T015",
+  "title": "Stars · 庚 Metal Day Master · Overfueled · male · age 42 · no birth hour · born 1984-1-17 21:00 · pillars 癸亥 乙丑 庚戌",
+  "before": {
+   "units": 17,
+   "top_opener": "since your mid-thirties",
+   "top_opener_count": 5,
+   "top_opener_share": 0.29,
+   "you_still": 2,
+   "top_close3": [
+    "you still remember",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "these days at home",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 0,
+   "top_close3": [
+    "you remember who",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T016",
+  "title": "Stars · 乙 Wood Day Master · Underfueled · male · age 26 · no birth hour · born 2000-6-16 19:00 · pillars 庚辰 壬午 乙巳",
+  "before": {
+   "units": 13,
+   "top_opener": "from your mid-thirties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 0,
+   "top_close3": [
+    "you want to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "from your mid-thirties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.23,
+   "you_still": 0,
+   "top_close3": [
+    "you want to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T017",
+  "title": "Stars · 壬 Water Day Master · Underfueled · male · age 39 · hour known · born 1987-3-4 3:00 · pillars 丁卯 壬寅 壬子 壬寅",
+  "before": {
+   "units": 18,
+   "top_opener": "through your twenties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 4,
+   "top_close3": [
+    "you still trust",
+    2
+   ],
+   "void_notes": 7,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "as a student and in your first jobs",
+   "top_opener_count": 2,
+   "top_opener_share": 0.11,
+   "you_still": 0,
+   "top_close3": [
+    "you want to",
+    2
+   ],
+   "void_notes": 7,
+   "void_note_forms": 4
+  }
+ },
+ {
+  "id": "T018",
+  "title": "Stars · 癸 Water Day Master · Underfueled · female · age 68 · hour known · born 1958-7-15 10:00 · pillars 戊戌 己未 癸巳 丁巳",
+  "before": {
+   "units": 17,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 2,
+   "top_close3": [
+    "you still thank",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 1,
+   "top_close3": [
+    "you are thankful",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T019",
+  "title": "Stars · 戊 Earth Day Master · Overfueled · female · age 25 · hour known · born 2001-5-25 20:00 · pillars 辛巳 癸巳 戊子 壬戌",
+  "before": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 10,
+   "top_opener_share": 0.48,
+   "you_still": 2,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 21,
+   "top_opener": "during that time",
+   "top_opener_count": 4,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you grew into",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T020",
+  "title": "Stars · 戊 Earth Day Master · Overfueled · male · age 76 · hour known · born 1950-7-22 14:00 · pillars 庚寅 癸未 戊午 己未",
+  "before": {
+   "units": 12,
+   "top_opener": "through your twenties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.25,
+   "you_still": 4,
+   "top_close3": [
+    "you still remember",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "through study and your first jobs",
+   "top_opener_count": 2,
+   "top_opener_share": 0.17,
+   "you_still": 3,
+   "top_close3": [
+    "you remember who",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T021",
+  "title": "Stars · 辛 Metal Day Master · Underfueled · female · age 39 · hour known · born 1987-6-1 0:00 · pillars 丁卯 乙巳 辛巳 戊子",
+  "before": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 9,
+   "top_opener_share": 0.43,
+   "you_still": 1,
+   "top_close3": [
+    "you give your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T022",
+  "title": "Stars · 己 Earth Day Master · Overfueled · female · age 73 · no birth hour · born 1953-8-6 21:00 · pillars 癸巳 己未 己丑",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 9,
+   "top_opener_share": 0.69,
+   "you_still": 0,
+   "top_close3": [
+    "you came to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 0,
+   "top_close3": [
+    "you came out",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T023",
+  "title": "Stars · 甲 Wood Day Master · Underfueled · female · age 34 · no birth hour · born 1992-6-7 9:00 · pillars 壬申 丙午 甲寅",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.38,
+   "you_still": 1,
+   "top_close3": [
+    "you want to",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.23,
+   "you_still": 1,
+   "top_close3": [
+    "you want to",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T024",
+  "title": "Stars · 乙 Wood Day Master · Underfueled · male · age 38 · hour known · born 1988-6-19 7:00 · pillars 戊辰 戊午 乙巳 庚辰",
+  "before": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.27,
+   "you_still": 1,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.27,
+   "you_still": 0,
+   "top_close3": [
+    "you wanted to",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T025",
+  "title": "Stars · 庚 Metal Day Master · Underfueled · female · age 46 · hour known · born 1980-3-8 7:00 · pillars 庚申 己卯 庚辰 庚辰",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.38,
+   "you_still": 2,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "in a year like this",
+   "top_opener_count": 3,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you grew into",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T026",
+  "title": "Stars · 庚 Metal Day Master · Overfueled · male · age 20 · hour known · born 2006-10-18 20:00 · pillars 丙戌 戊戌 庚辰 丙戌",
+  "before": {
+   "units": 20,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.4,
+   "you_still": 3,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 20,
+   "top_opener": "in your late forties and after",
+   "top_opener_count": 3,
+   "top_opener_share": 0.15,
+   "you_still": 1,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T027",
+  "title": "Stars · 癸 Water Day Master · Underfueled · female · age 19 · hour known · born 2007-2-28 12:00 · pillars 丁亥 壬寅 癸巳 戊午",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.31,
+   "you_still": 2,
+   "top_close3": [
+    "you are at",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "as a child",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 1,
+   "top_close3": [
+    "you lean on",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T028",
+  "title": "Stars · 辛 Metal Day Master · Overfueled · female · age 42 · no birth hour · born 1984-8-25 3:00 · pillars 甲子 壬申 辛卯",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.46,
+   "you_still": 4,
+   "top_close3": [
+    "you carry the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 1,
+   "top_close3": [
+    "when a problem",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T029",
+  "title": "Stars · 甲 Wood Day Master · Balanced · male · age 53 · no birth hour · born 1973-1-18 14:00 · pillars 壬子 癸丑 甲寅",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.5,
+   "you_still": 2,
+   "top_close3": [
+    "you still remember",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "over those months",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you remember who",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T030",
+  "title": "Stars · 壬 Water Day Master · Underfueled · male · age 37 · hour known · born 1989-1-22 8:00 · pillars 戊辰 乙丑 壬午 甲辰",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.35,
+   "you_still": 1,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.18,
+   "you_still": 1,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T031",
+  "title": "Stars · 丙 Fire Day Master · Underfueled · female · age 63 · hour known · born 1963-1-13 12:00 · pillars 壬寅 癸丑 丙辰 甲午",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.44,
+   "you_still": 1,
+   "top_close3": [
+    "you gain the",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 2,
+   "top_close3": [
+    "you still like",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T032",
+  "title": "Stars · 丁 Fire Day Master · Underfueled · male · age 44 · no birth hour · born 1982-1-14 22:00 · pillars 辛酉 辛丑 丁酉",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.44,
+   "you_still": 4,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "during that time",
+   "top_opener_count": 3,
+   "top_opener_share": 0.17,
+   "you_still": 1,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T033",
+  "title": "Stars · 庚 Metal Day Master · Underfueled · female · age 80 · no birth hour · born 1946-2-25 2:00 · pillars 丙戌 庚寅 庚午",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.46,
+   "you_still": 4,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "in your first home",
+   "top_opener_count": 2,
+   "top_opener_share": 0.15,
+   "you_still": 2,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T034",
+  "title": "Stars · 辛 Metal Day Master · Underfueled · female · age 51 · hour known · born 1974-12-6 16:00 · pillars 甲寅 乙亥 辛巳 丙申",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.26,
+   "you_still": 5,
+   "top_close3": [
+    "you still know",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.16,
+   "you_still": 2,
+   "top_close3": [
+    "you know now",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T035",
+  "title": "Stars · 癸 Water Day Master · Underfueled · female · age 59 · hour known · born 1967-7-8 13:00 · pillars 丁未 丁未 癸酉 己未",
+  "before": {
+   "units": 11,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.64,
+   "you_still": 1,
+   "top_close3": [
+    "you still have",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 11,
+   "top_opener": "in a year like this",
+   "top_opener_count": 3,
+   "top_opener_share": 0.27,
+   "you_still": 0,
+   "top_close3": [
+    "you have work",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T036",
+  "title": "Stars · 壬 Water Day Master · Overfueled · female · age 75 · hour known · born 1950-12-13 8:00 · pillars 庚寅 戊子 壬午 甲辰",
+  "before": {
+   "units": 10,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.4,
+   "you_still": 4,
+   "top_close3": [
+    "you still reach",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 10,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 2,
+   "top_opener_share": 0.2,
+   "you_still": 1,
+   "top_close3": [
+    "when a problem",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T037",
+  "title": "Stars · 戊 Earth Day Master · Overfueled · female · age 77 · hour known · born 1949-11-4 18:00 · pillars 己丑 甲戌 戊戌 辛酉",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 9,
+   "top_opener_share": 0.5,
+   "you_still": 4,
+   "top_close3": [
+    "you still have",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "during that time",
+   "top_opener_count": 3,
+   "top_opener_share": 0.17,
+   "you_still": 3,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T038",
+  "title": "Stars · 壬 Water Day Master · Balanced · male · age 63 · hour known · born 1963-4-9 21:00 · pillars 癸卯 丙辰 壬午 辛亥",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 4,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "across your mid-thirties and forties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.15,
+   "you_still": 0,
+   "top_close3": [
+    "you want to",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T039",
+  "title": "Stars · 丙 Fire Day Master · Underfueled · female · age 33 · hour known · born 1993-7-24 16:00 · pillars 癸酉 己未 丙午 丙申",
+  "before": {
+   "units": 14,
+   "top_opener": "from your late forties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.21,
+   "you_still": 1,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "where you study or work",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T040",
+  "title": "Stars · 己 Earth Day Master · Underfueled · male · age 33 · hour known · born 1993-2-17 18:00 · pillars 癸酉 甲寅 己巳 癸酉",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 10,
+   "top_opener_share": 0.56,
+   "you_still": 2,
+   "top_close3": [
+    "you still reach",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "during that time",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 1,
+   "top_close3": [
+    "when a problem",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T041",
+  "title": "Stars · 壬 Water Day Master · Overfueled · male · age 27 · no birth hour · born 1999-9-7 10:00 · pillars 己卯 壬申 壬戌",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.23,
+   "you_still": 2,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "in study and at work|at work and in study",
+   "top_opener_count": 2,
+   "top_opener_share": 0.15,
+   "you_still": 0,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T042",
+  "title": "Stars · 戊 Earth Day Master · Underfueled · male · age 78 · hour known · born 1948-9-20 3:00 · pillars 戊子 辛酉 戊申 甲寅",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.29,
+   "you_still": 2,
+   "top_close3": [
+    "you pass on",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "at this stage( of life)?",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 2,
+   "top_close3": [
+    "you kept a",
+    1
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T043",
+  "title": "Stars · 己 Earth Day Master · Overfueled · female · age 76 · hour known · born 1950-6-3 21:00 · pillars 庚寅 辛巳 己巳 乙亥",
+  "before": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.38,
+   "you_still": 4,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.24,
+   "you_still": 2,
+   "top_close3": [
+    "you know now",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T044",
+  "title": "Stars · 辛 Metal Day Master · Overfueled · female · age 38 · no birth hour · born 1988-10-3 20:00 · pillars 戊辰 辛酉 辛卯",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.38,
+   "you_still": 1,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 1,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T045",
+  "title": "Stars · 甲 Wood Day Master · Overfueled · female · age 64 · hour known · born 1961-12-17 0:00 · pillars 辛丑 庚子 甲申 甲子",
+  "before": {
+   "units": 10,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.3,
+   "you_still": 1,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 10,
+   "top_opener": "in your early years",
+   "top_opener_count": 1,
+   "top_opener_share": 0.1,
+   "you_still": 1,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T046",
+  "title": "Stars · 庚 Metal Day Master · Overfueled · male · age 30 · no birth hour · born 1996-8-21 2:00 · pillars 丙子 丙申 庚寅",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 9,
+   "top_opener_share": 0.53,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.18,
+   "you_still": 0,
+   "top_close3": [
+    "you do best",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T047",
+  "title": "Stars · 壬 Water Day Master · Overfueled · male · age 60 · hour known · born 1966-8-11 7:00 · pillars 丙午 丙申 壬寅 甲辰",
+  "before": {
+   "units": 13,
+   "top_opener": "through your twenties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.15,
+   "you_still": 3,
+   "top_close3": [
+    "you kept a",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 2,
+   "top_close3": [
+    "you kept a",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T048",
+  "title": "Stars · 壬 Water Day Master · Balanced · male · age 64 · hour known · born 1962-6-3 19:00 · pillars 壬寅 乙巳 壬申 庚戌",
+  "before": {
+   "units": 18,
+   "top_opener": "through your twenties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 6,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.17,
+   "you_still": 2,
+   "top_close3": [
+    "you remember who",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T049",
+  "title": "Stars · 乙 Wood Day Master · Overfueled · female · age 50 · no birth hour · born 1976-4-3 3:00 · pillars 丙辰 辛卯 乙酉",
+  "before": {
+   "units": 9,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.67,
+   "you_still": 2,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 9,
+   "top_opener": "during that time",
+   "top_opener_count": 2,
+   "top_opener_share": 0.22,
+   "you_still": 2,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T050",
+  "title": "Stars · 己 Earth Day Master · Underfueled · female · age 23 · hour known · born 2003-9-3 9:00 · pillars 癸未 庚申 己卯 己巳",
+  "before": {
+   "units": 13,
+   "top_opener": "in these working years",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 2,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 5,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "in study and at work|at work and in study",
+   "top_opener_count": 3,
+   "top_opener_share": 0.23,
+   "you_still": 0,
+   "top_close3": [
+    "what you want",
+    1
+   ],
+   "void_notes": 5,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T051",
+  "title": "Stars · 辛 Metal Day Master · Underfueled · female · age 68 · hour known · born 1958-5-14 1:00 · pillars 戊戌 丁巳 辛卯 己丑",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.5,
+   "you_still": 3,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you came out",
+    3
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T052",
+  "title": "Stars · 丁 Fire Day Master · Overfueled · female · age 44 · hour known · born 1982-3-25 3:00 · pillars 壬戌 癸卯 丁未 壬寅",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.42,
+   "you_still": 0,
+   "top_close3": [
+    "you came away",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.21,
+   "you_still": 0,
+   "top_close3": [
+    "what you want",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T053",
+  "title": "Stars · 乙 Wood Day Master · Overfueled · male · age 20 · hour known · born 2006-11-22 20:00 · pillars 丙戌 己亥 乙卯 丙戌",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.36,
+   "you_still": 0,
+   "top_close3": [
+    "you keep what",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you keep what",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T054",
+  "title": "Stars · 辛 Metal Day Master · Overfueled · female · age 75 · no birth hour · born 1951-10-18 19:00 · pillars 辛卯 戊戌 辛卯",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.47,
+   "you_still": 2,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 5,
+   "top_opener_share": 0.29,
+   "you_still": 2,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T055",
+  "title": "Stars · 丙 Fire Day Master · Overfueled · male · age 18 · hour known · born 2008-6-15 8:00 · pillars 戊子 戊午 丙戌 壬辰",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.35,
+   "you_still": 0,
+   "top_close3": [
+    "you hold the",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.18,
+   "you_still": 0,
+   "top_close3": [
+    "you hold the",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T056",
+  "title": "Stars · 丁 Fire Day Master · Overfueled · female · age 48 · no birth hour · born 1978-3-6 18:00 · pillars 戊午 乙卯 丁卯",
+  "before": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 10,
+   "top_opener_share": 0.48,
+   "you_still": 3,
+   "top_close3": [
+    "you still carry",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.19,
+   "you_still": 3,
+   "top_close3": [
+    "you still carry",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T057",
+  "title": "Stars · 乙 Wood Day Master · Overfueled · male · age 66 · hour known · born 1960-3-28 5:00 · pillars 庚子 己卯 乙卯 己卯",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.32,
+   "you_still": 5,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.16,
+   "you_still": 3,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T058",
+  "title": "Stars · 戊 Earth Day Master · Underfueled · female · age 36 · hour known · born 1989-12-24 15:00 · pillars 己巳 丙子 戊午 庚申",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.29,
+   "you_still": 3,
+   "top_close3": [
+    "what you write",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "when you come to your late forties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 1,
+   "top_close3": [
+    "what you write",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T059",
+  "title": "Stars · 癸 Water Day Master · Overfueled · male · age 36 · no birth hour · born 1990-9-5 17:00 · pillars 庚午 甲申 癸酉",
+  "before": {
+   "units": 11,
+   "top_opener": "through your twenties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.27,
+   "you_still": 3,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 11,
+   "top_opener": "these days at home",
+   "top_opener_count": 1,
+   "top_opener_share": 0.09,
+   "you_still": 1,
+   "top_close3": [
+    "you came out",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T060",
+  "title": "Stars · 癸 Water Day Master · Overfueled · male · age 21 · hour known · born 2005-8-17 20:00 · pillars 乙酉 甲申 癸酉 壬戌",
+  "before": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.25,
+   "you_still": 1,
+   "top_close3": [
+    "you keep what",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "in a year like this",
+   "top_opener_count": 2,
+   "top_opener_share": 0.17,
+   "you_still": 1,
+   "top_close3": [
+    "you keep what",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T061",
+  "title": "Stars · 戊 Earth Day Master · Underfueled · female · age 50 · no birth hour · born 1976-2-26 15:00 · pillars 丙辰 庚寅 戊申",
+  "before": {
+   "units": 11,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.45,
+   "you_still": 2,
+   "top_close3": [
+    "you kept a",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 11,
+   "top_opener": "from your late teens into your early thirties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.18,
+   "you_still": 1,
+   "top_close3": [
+    "you kept a",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T062",
+  "title": "Stars · 癸 Water Day Master · Balanced · female · age 24 · no birth hour · born 2002-4-25 17:00 · pillars 壬午 甲辰 癸亥",
+  "before": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.42,
+   "you_still": 2,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "over those months",
+   "top_opener_count": 2,
+   "top_opener_share": 0.17,
+   "you_still": 1,
+   "top_close3": [
+    "you grew into",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T063",
+  "title": "Stars · 己 Earth Day Master · Underfueled · male · age 32 · no birth hour · born 1994-3-24 4:00 · pillars 甲戌 丁卯 己酉",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 9,
+   "top_opener_share": 0.56,
+   "you_still": 1,
+   "top_close3": [
+    "you understand your",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you understand your",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T064",
+  "title": "Stars · 辛 Metal Day Master · Balanced · female · age 58 · no birth hour · born 1968-6-10 11:00 · pillars 戊申 戊午 辛亥",
+  "before": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.4,
+   "you_still": 3,
+   "top_close3": [
+    "you still remember",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "across your mid-thirties and forties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.13,
+   "you_still": 1,
+   "top_close3": [
+    "you know now",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T065",
+  "title": "Stars · 癸 Water Day Master · Overfueled · male · age 58 · hour known · born 1968-1-4 22:00 · pillars 丁未 壬子 癸酉 癸亥",
+  "before": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.5,
+   "you_still": 2,
+   "top_close3": [
+    "you still turn",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "in your years of study and first jobs",
+   "top_opener_count": 2,
+   "top_opener_share": 0.17,
+   "you_still": 2,
+   "top_close3": [
+    "you still turn",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T066",
+  "title": "Stars · 乙 Wood Day Master · Balanced · female · age 22 · hour known · born 2004-10-23 20:00 · pillars 甲申 甲戌 乙亥 丙戌",
+  "before": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.33,
+   "you_still": 1,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.2,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T067",
+  "title": "Stars · 乙 Wood Day Master · Balanced · female · age 75 · hour known · born 1951-5-15 15:00 · pillars 辛卯 癸巳 乙卯 甲申",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.21,
+   "you_still": 7,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.16,
+   "you_still": 5,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T068",
+  "title": "Stars · 丁 Fire Day Master · Balanced · male · age 51 · hour known · born 1975-1-21 6:00 · pillars 甲寅 丁丑 丁卯 癸卯",
+  "before": {
+   "units": 20,
+   "top_opener": "that year",
+   "top_opener_count": 11,
+   "top_opener_share": 0.55,
+   "you_still": 2,
+   "top_close3": [
+    "you gain the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 20,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.25,
+   "you_still": 2,
+   "top_close3": [
+    "you still like",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T069",
+  "title": "Stars · 癸 Water Day Master · Balanced · female · age 54 · no birth hour · born 1972-3-3 12:00 · pillars 壬子 壬寅 癸巳",
+  "before": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.38,
+   "you_still": 5,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 21,
+   "top_opener": "during that time",
+   "top_opener_count": 3,
+   "top_opener_share": 0.14,
+   "you_still": 3,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T070",
+  "title": "Stars · 乙 Wood Day Master · Balanced · male · age 32 · hour known · born 1994-7-18 11:00 · pillars 甲戌 辛未 乙巳 壬午",
+  "before": {
+   "units": 17,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 2,
+   "top_close3": [
+    "what you write",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 1,
+   "top_close3": [
+    "what you write",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T071",
+  "title": "Stars · 癸 Water Day Master · Balanced · female · age 29 · hour known · born 1997-10-27 23:00 · pillars 丁丑 庚戌 癸卯 壬子",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.39,
+   "you_still": 0,
+   "top_close3": [
+    "you are at",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 5,
+   "top_opener_share": 0.28,
+   "you_still": 0,
+   "top_close3": [
+    "you lean on",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T072",
+  "title": "Stars · 壬 Water Day Master · Balanced · male · age 74 · hour known · born 1952-5-26 21:00 · pillars 壬辰 乙巳 壬申 辛亥",
+  "before": {
+   "units": 16,
+   "top_opener": "through your twenties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.25,
+   "you_still": 5,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "from your late forties on",
+   "top_opener_count": 3,
+   "top_opener_share": 0.19,
+   "you_still": 2,
+   "top_close3": [
+    "you remember who",
+    1
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T073",
+  "title": "Stars · 丁 Fire Day Master · Balanced · male · age 23 · no birth hour · born 2003-4-24 14:00 · pillars 癸未 丙辰 丁卯",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.62,
+   "you_still": 1,
+   "top_close3": [
+    "you hold a",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.31,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T074",
+  "title": "Stars · 丁 Fire Day Master · Balanced · male · age 69 · no birth hour · born 1957-7-24 7:00 · pillars 丁酉 丁未 丁酉",
+  "before": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.33,
+   "you_still": 5,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "at home in your late thirties and forties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.13,
+   "you_still": 2,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T075",
+  "title": "Stars · 辛 Metal Day Master · Balanced · female · age 66 · no birth hour · born 1960-2-13 20:00 · pillars 庚子 戊寅 辛未",
+  "before": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 8,
+   "top_opener_share": 0.53,
+   "you_still": 5,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.2,
+   "you_still": 1,
+   "top_close3": [
+    "you came out",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T076",
+  "title": "Stars · 辛 Metal Day Master · Balanced · male · age 60 · no birth hour · born 1966-4-22 10:00 · pillars 丙午 壬辰 辛亥",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.46,
+   "you_still": 4,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.23,
+   "you_still": 2,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T077",
+  "title": "Stars · 庚 Metal Day Master · Balanced · male · age 57 · no birth hour · born 1969-6-14 6:00 · pillars 己酉 庚午 庚申",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.28,
+   "you_still": 2,
+   "top_close3": [
+    "you still judge",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 0,
+   "top_close3": [
+    "you judge a",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T078",
+  "title": "Stars · 戊 Earth Day Master · Balanced · male · age 49 · hour known · born 1977-2-20 13:00 · pillars 丁巳 壬寅 戊申 己未",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.26,
+   "you_still": 3,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "in a year like this",
+   "top_opener_count": 3,
+   "top_opener_share": 0.16,
+   "you_still": 1,
+   "top_close3": [
+    "you know now",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T079",
+  "title": "Stars · 己 Earth Day Master · Balanced · male · age 30 · hour known · born 1996-8-10 4:00 · pillars 丙子 丙申 己卯 丙寅",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.31,
+   "you_still": 2,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.25,
+   "you_still": 0,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T080",
+  "title": "Stars · 庚 Metal Day Master · Balanced · male · age 80 · hour known · born 1946-2-5 3:00 · pillars 丙戌 庚寅 庚戌 戊寅",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.37,
+   "you_still": 5,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.21,
+   "you_still": 3,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T081",
+  "title": "Stars · 庚 Metal Day Master · Balanced · male · age 64 · hour known · born 1962-4-22 20:00 · pillars 壬寅 甲辰 庚寅 丙戌",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.54,
+   "you_still": 2,
+   "top_close3": [
+    "you still trust",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.23,
+   "you_still": 1,
+   "top_close3": [
+    "you grew into",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T082",
+  "title": "Stars · 甲 Wood Day Master · Balanced · female · age 30 · hour known · born 1996-4-27 0:00 · pillars 丙子 壬辰 甲午 甲子",
+  "before": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.42,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "in study and at work|at work and in study",
+   "top_opener_count": 3,
+   "top_opener_share": 0.25,
+   "you_still": 0,
+   "top_close3": [
+    "you want to",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T083",
+  "title": "Stars · 戊 Earth Day Master · Balanced · female · age 59 · hour known · born 1967-9-1 14:00 · pillars 丁未 戊申 戊辰 己未",
+  "before": {
+   "units": 17,
+   "top_opener": "through your twenties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 6,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "in your early years",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 2,
+   "top_close3": [
+    "you still carry",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T084",
+  "title": "Stars · 戊 Earth Day Master · Balanced · female · age 36 · hour known · born 1990-2-12 12:00 · pillars 庚午 戊寅 戊申 戊午",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.39,
+   "you_still": 0,
+   "top_close3": [
+    "your best thinking",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "these days at home",
+   "top_opener_count": 2,
+   "top_opener_share": 0.11,
+   "you_still": 0,
+   "top_close3": [
+    "you think best",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T085",
+  "title": "Stars · 己 Earth Day Master · Balanced · female · age 20 · hour known · born 2006-3-1 3:00 · pillars 丙戌 庚寅 己丑 丙寅",
+  "before": {
+   "units": 21,
+   "top_opener": "that year",
+   "top_opener_count": 12,
+   "top_opener_share": 0.57,
+   "you_still": 1,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 21,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T086",
+  "title": "Stars · 丙 Fire Day Master · Balanced · female · age 21 · no birth hour · born 2005-10-19 9:00 · pillars 乙酉 丙戌 丙子",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.41,
+   "you_still": 2,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "once you reach your mid-thirties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 0,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T087",
+  "title": "Stars · 甲 Wood Day Master · Balanced · female · age 43 · hour known · born 1983-1-26 12:00 · pillars 壬戌 癸丑 甲寅 庚午",
+  "before": {
+   "units": 10,
+   "top_opener": "from your late forties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.3,
+   "you_still": 2,
+   "top_close3": [
+    "you still remember",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 10,
+   "top_opener": "in your late forties and after",
+   "top_opener_count": 2,
+   "top_opener_share": 0.2,
+   "you_still": 0,
+   "top_close3": [
+    "you remember who",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T088",
+  "title": "Stars · 丙 Fire Day Master · Balanced · male · age 61 · hour known · born 1965-4-12 14:00 · pillars 乙巳 庚辰 丙申 乙未",
+  "before": {
+   "units": 20,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.25,
+   "you_still": 3,
+   "top_close3": [
+    "you took from",
+    2
+   ],
+   "void_notes": 5,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 20,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.15,
+   "you_still": 2,
+   "top_close3": [
+    "you know now",
+    2
+   ],
+   "void_notes": 5,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T089",
+  "title": "Stars · 丙 Fire Day Master · Balanced · male · age 20 · hour known · born 2006-8-15 18:00 · pillars 丙戌 丙申 丙子 丁酉",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.31,
+   "you_still": 0,
+   "top_close3": [
+    "you stand tallest",
+    1
+   ],
+   "void_notes": 4,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.25,
+   "you_still": 0,
+   "top_close3": [
+    "you stand tallest",
+    1
+   ],
+   "void_notes": 4,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T090",
+  "title": "Stars · 己 Earth Day Master · Balanced · male · age 21 · no birth hour · born 2005-11-21 8:00 · pillars 乙酉 丁亥 己酉",
+  "before": {
+   "units": 18,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.39,
+   "you_still": 3,
+   "top_close3": [
+    "you still reach",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 18,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 4,
+   "top_opener_share": 0.22,
+   "you_still": 1,
+   "top_close3": [
+    "when a problem",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T091",
+  "title": "Stars · 壬 Water Day Master · Underfueled · female · age 76 · hour known · born 1950-6-26 14:00 · pillars 庚寅 壬午 壬辰 丁未",
+  "before": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.2,
+   "you_still": 3,
+   "top_close3": [
+    "you still have",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "growing up",
+   "top_opener_count": 1,
+   "top_opener_share": 0.07,
+   "you_still": 2,
+   "top_close3": [
+    "you still have",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T092",
+  "title": "Stars · 癸 Water Day Master · Underfueled · female · age 20 · no birth hour · born 2006-10-11 15:00 · pillars 丙戌 戊戌 癸酉",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.38,
+   "you_still": 2,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "in your first home",
+   "top_opener_count": 2,
+   "top_opener_share": 0.15,
+   "you_still": 1,
+   "top_close3": [
+    "you grew into",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T093",
+  "title": "Stars · 丁 Fire Day Master · Underfueled · male · age 33 · hour known · born 1993-1-26 18:00 · pillars 壬申 癸丑 丁未 己酉",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.29,
+   "you_still": 1,
+   "top_close3": [
+    "you stand tallest",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "from your late forties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you stand tallest",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T094",
+  "title": "Stars · 乙 Wood Day Master · Underfueled · female · age 56 · hour known · born 1970-7-4 15:00 · pillars 庚戌 壬午 乙酉 甲申",
+  "before": {
+   "units": 12,
+   "top_opener": "through your twenties",
+   "top_opener_count": 4,
+   "top_opener_share": 0.33,
+   "you_still": 1,
+   "top_close3": [
+    "you came away",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "from your late forties on",
+   "top_opener_count": 1,
+   "top_opener_share": 0.08,
+   "you_still": 0,
+   "top_close3": [
+    "you wanted to",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T095",
+  "title": "Stars · 壬 Water Day Master · Underfueled · female · age 22 · hour known · born 2004-6-12 13:00 · pillars 甲申 庚午 壬戌 丁未",
+  "before": {
+   "units": 11,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.27,
+   "you_still": 1,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 11,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 2,
+   "top_opener_share": 0.18,
+   "you_still": 1,
+   "top_close3": [
+    "what you want",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T096",
+  "title": "Stars · 丙 Fire Day Master · Underfueled · female · age 80 · no birth hour · born 1946-11-18 0:00 · pillars 丙戌 己亥 丙申",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.43,
+   "you_still": 5,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "as a student and in your first jobs",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 2,
+   "top_close3": [
+    "you kept a",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T097",
+  "title": "Stars · 甲 Wood Day Master · Underfueled · male · age 59 · hour known · born 1967-10-7 17:00 · pillars 丁未 己酉 甲辰 癸酉",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.36,
+   "you_still": 3,
+   "top_close3": [
+    "you carry the",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.21,
+   "you_still": 2,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T098",
+  "title": "Stars · 乙 Wood Day Master · Underfueled · female · age 35 · hour known · born 1991-10-22 18:00 · pillars 辛未 戊戌 乙丑 乙酉",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 10,
+   "top_opener_share": 0.62,
+   "you_still": 0,
+   "top_close3": [
+    "people close to",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.25,
+   "you_still": 0,
+   "top_close3": [
+    "you want to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T099",
+  "title": "Stars · 丙 Fire Day Master · Underfueled · female · age 32 · no birth hour · born 1994-9-17 7:00 · pillars 甲戌 癸酉 丙午",
+  "before": {
+   "units": 13,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.38,
+   "you_still": 1,
+   "top_close3": [
+    "what you want",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.23,
+   "you_still": 0,
+   "top_close3": [
+    "what you want",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T100",
+  "title": "Stars · 己 Earth Day Master · Overfueled · female · age 26 · no birth hour · born 2000-2-1 16:00 · pillars 己卯 丁丑 己丑",
+  "before": {
+   "units": 19,
+   "top_opener": "that year",
+   "top_opener_count": 12,
+   "top_opener_share": 0.63,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 19,
+   "top_opener": "during that time",
+   "top_opener_count": 4,
+   "top_opener_share": 0.21,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    3
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T101",
+  "title": "Stars · 己 Earth Day Master · Overfueled · male · age 21 · hour known · born 2005-7-24 14:00 · pillars 乙酉 癸未 己酉 辛未",
+  "before": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 6,
+   "top_opener_share": 0.5,
+   "you_still": 2,
+   "top_close3": [
+    "you still reach",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 2,
+   "top_opener_share": 0.17,
+   "you_still": 1,
+   "top_close3": [
+    "when a problem",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T102",
+  "title": "Stars · 壬 Water Day Master · Underfueled · male · age 48 · hour known · born 1978-1-20 17:00 · pillars 丁巳 癸丑 壬午 己酉",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.36,
+   "you_still": 5,
+   "top_close3": [
+    "you still know",
+    3
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "over those months",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 3,
+   "top_close3": [
+    "you still know",
+    2
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T103",
+  "title": "Stars · 甲 Wood Day Master · Underfueled · male · age 54 · hour known · born 1972-8-21 4:00 · pillars 壬子 戊申 甲申 丙寅",
+  "before": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.42,
+   "you_still": 2,
+   "top_close3": [
+    "you pass on",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "at this stage( of life)?",
+   "top_opener_count": 2,
+   "top_opener_share": 0.17,
+   "you_still": 2,
+   "top_close3": [
+    "what you want",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T104",
+  "title": "Stars · 庚 Metal Day Master · Underfueled · male · age 50 · no birth hour · born 1976-2-28 14:00 · pillars 丙辰 庚寅 庚戌",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.5,
+   "you_still": 3,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 3,
+   "top_opener_share": 0.21,
+   "you_still": 3,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T105",
+  "title": "Stars · 庚 Metal Day Master · Underfueled · male · age 80 · no birth hour · born 1946-6-15 16:00 · pillars 丙戌 甲午 庚申",
+  "before": {
+   "units": 11,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.45,
+   "you_still": 3,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 11,
+   "top_opener": "that year",
+   "top_opener_count": 2,
+   "top_opener_share": 0.18,
+   "you_still": 1,
+   "top_close3": [
+    "you still mend",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T106",
+  "title": "Stars · 癸 Water Day Master · Underfueled · female · age 69 · hour known · born 1957-7-20 11:00 · pillars 丁酉 丁未 癸巳 戊午",
+  "before": {
+   "units": 13,
+   "top_opener": "in your later years",
+   "top_opener_count": 2,
+   "top_opener_share": 0.15,
+   "you_still": 2,
+   "top_close3": [
+    "you still thank",
+    1
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 13,
+   "top_opener": "from your late forties on",
+   "top_opener_count": 2,
+   "top_opener_share": 0.15,
+   "you_still": 1,
+   "top_close3": [
+    "you are thankful",
+    1
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T107",
+  "title": "Stars · 乙 Wood Day Master · Underfueled · male · age 66 · hour known · born 1960-11-3 17:00 · pillars 庚子 丙戌 乙未 乙酉",
+  "before": {
+   "units": 15,
+   "top_opener": "through your twenties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.2,
+   "you_still": 4,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 2,
+   "top_opener_share": 0.13,
+   "you_still": 1,
+   "top_close3": [
+    "you know to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T108",
+  "title": "Stars · 庚 Metal Day Master · Overfueled · female · age 57 · hour known · born 1969-7-24 12:00 · pillars 己酉 辛未 庚子 壬午",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.29,
+   "you_still": 2,
+   "top_close3": [
+    "you still remember",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you learned in",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T109",
+  "title": "Stars · 丙 Fire Day Master · Underfueled · female · age 56 · hour known · born 1970-10-13 3:00 · pillars 庚戌 丙戌 丙寅 庚寅",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.44,
+   "you_still": 6,
+   "top_close3": [
+    "you still carry",
+    3
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "from your late teens into your early thirties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.12,
+   "you_still": 1,
+   "top_close3": [
+    "you came away",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T110",
+  "title": "Stars · 甲 Wood Day Master · Overfueled · female · age 41 · hour known · born 1985-11-21 15:00 · pillars 乙丑 丁亥 甲子 壬申",
+  "before": {
+   "units": 14,
+   "top_opener": "through your twenties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.21,
+   "you_still": 3,
+   "top_close3": [
+    "you still know",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "when you come to your late forties",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you came out",
+    2
+   ],
+   "void_notes": 2,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T111",
+  "title": "Stars · 甲 Wood Day Master · Underfueled · male · age 79 · hour known · born 1947-2-4 8:00 · pillars 丙戌 辛丑 甲寅 戊辰",
+  "before": {
+   "units": 12,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.42,
+   "you_still": 3,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 12,
+   "top_opener": "over those months",
+   "top_opener_count": 3,
+   "top_opener_share": 0.25,
+   "you_still": 0,
+   "top_close3": [
+    "you remember who",
+    1
+   ],
+   "void_notes": 1,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T112",
+  "title": "Stars · 丁 Fire Day Master · Underfueled · female · age 55 · no birth hour · born 1971-1-12 0:00 · pillars 庚戌 己丑 丁酉",
+  "before": {
+   "units": 16,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.44,
+   "you_still": 4,
+   "top_close3": [
+    "you still thank",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 16,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.19,
+   "you_still": 1,
+   "top_close3": [
+    "you are thankful",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T113",
+  "title": "Stars · 己 Earth Day Master · Underfueled · female · age 12 · hour known · born 2014-9-5 12:00 · pillars 甲午 壬申 己卯 庚午",
+  "before": {
+   "units": 15,
+   "top_opener": "from your late teens",
+   "top_opener_count": 4,
+   "top_opener_share": 0.27,
+   "you_still": 0,
+   "top_close3": [
+    "you grow fastest",
+    1
+   ],
+   "void_notes": 5,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "from your late teens",
+   "top_opener_count": 3,
+   "top_opener_share": 0.2,
+   "you_still": 0,
+   "top_close3": [
+    "you grow fastest",
+    1
+   ],
+   "void_notes": 5,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T114",
+  "title": "Stars · 辛 Metal Day Master · Overfueled · male · age 15 · no birth hour · born 2011-1-6 14:00 · pillars 庚寅 己丑 辛酉",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.29,
+   "you_still": 0,
+   "top_close3": [
+    "you learn early",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "right now",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you find the",
+    2
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T115",
+  "title": "Stars · 丁 Fire Day Master · Overfueled · female · age 10 · hour known · born 2016-6-24 18:00 · pillars 丙申 甲午 丁丑 己酉",
+  "before": {
+   "units": 15,
+   "top_opener": "from your late forties",
+   "top_opener_count": 5,
+   "top_opener_share": 0.33,
+   "you_still": 0,
+   "top_close3": [
+    "you stand tallest",
+    1
+   ],
+   "void_notes": 6,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "from your late forties",
+   "top_opener_count": 3,
+   "top_opener_share": 0.2,
+   "you_still": 0,
+   "top_close3": [
+    "you stand tallest",
+    1
+   ],
+   "void_notes": 6,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T116",
+  "title": "Stars · 丙 Fire Day Master · Overfueled · male · age 12 · hour known · born 2014-6-24 8:00 · pillars 甲午 庚午 丙寅 壬辰",
+  "before": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 7,
+   "top_opener_share": 0.41,
+   "you_still": 0,
+   "top_close3": [
+    "you do your",
+    2
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 17,
+   "top_opener": "that year",
+   "top_opener_count": 4,
+   "top_opener_share": 0.24,
+   "you_still": 0,
+   "top_close3": [
+    "you hold the",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T117",
+  "title": "Stars · 甲 Wood Day Master · Underfueled · female · age 10 · no birth hour · born 2016-5-12 0:00 · pillars 丙申 癸巳 甲午",
+  "before": {
+   "units": 14,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.36,
+   "you_still": 0,
+   "top_close3": [
+    "you go furthest",
+    1
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  },
+  "after": {
+   "units": 14,
+   "top_opener": "from your late teens",
+   "top_opener_count": 2,
+   "top_opener_share": 0.14,
+   "you_still": 0,
+   "top_close3": [
+    "you go furthest",
+    1
+   ],
+   "void_notes": 3,
+   "void_note_forms": 2
+  }
+ },
+ {
+  "id": "T118",
+  "title": "Stars · 癸 Water Day Master · Underfueled · female · age 11 · hour known · born 2015-10-14 19:00 · pillars 乙未 丙戌 癸亥 壬戌",
+  "before": {
+   "units": 8,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 2,
+   "top_opener_share": 0.25,
+   "you_still": 0,
+   "top_close3": [
+    "you come out",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 8,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 3,
+   "top_opener_share": 0.38,
+   "you_still": 0,
+   "top_close3": [
+    "you want to",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ },
+ {
+  "id": "T119",
+  "title": "Stars · 丙 Fire Day Master · Underfueled · female · age 8 · no birth hour · born 2017-12-15 15:00 · pillars 丁酉 壬子 丙子",
+  "before": {
+   "units": 15,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.33,
+   "you_still": 0,
+   "top_close3": [
+    "you do best",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  },
+  "after": {
+   "units": 15,
+   "top_opener": "?? in your next decade",
+   "top_opener_count": 2,
+   "top_opener_share": 0.13,
+   "you_still": 0,
+   "top_close3": [
+    "you do best",
+    1
+   ],
+   "void_notes": 2,
+   "void_note_forms": 1
+  }
+ },
+ {
+  "id": "T120",
+  "title": "Stars · 戊 Earth Day Master · Underfueled · male · age 10 · hour known · born 2016-9-3 20:00 · pillars 丙申 丙申 戊子 壬戌",
+  "before": {
+   "units": 9,
+   "top_opener": "that year",
+   "top_opener_count": 5,
+   "top_opener_share": 0.56,
+   "you_still": 0,
+   "top_close3": [
+    "you understand things",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  },
+  "after": {
+   "units": 9,
+   "top_opener": "during that time",
+   "top_opener_count": 2,
+   "top_opener_share": 0.22,
+   "you_still": 0,
+   "top_close3": [
+    "you understand things",
+    1
+   ],
+   "void_notes": 0,
+   "void_note_forms": 0
+  }
+ }
+]

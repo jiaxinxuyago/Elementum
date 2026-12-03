@@ -1,0 +1,20 @@
+[
+ {
+  "id": "SB-N1",
+  "ruling": "ST-3",
+  "key": "TEMPLATED tpl_stars · star_void.help.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "",
+  "new": "This gift ran lighter for you in those years, with the Empty Seat beside it.",
+  "note": "Sample line the owner saw (samples.json), reused as written. New key. depthResolve.js resolveStars would read it for `emptyNote` when the reading's tense is lived and the guest's kind is help (today it reads star_void.help for every tense)."
+ },
+ {
+  "id": "SB-N2",
+  "ruling": "ST-3",
+  "key": "TEMPLATED tpl_stars · star_void.test.lived",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_stars.json",
+  "old": "",
+  "new": "You carried this cost more lightly then, with the Empty Seat alongside it.",
+  "note": "Sample line the owner saw (samples.json), reused as written. New key. depthResolve.js resolveStars would read it for `emptyNote` when the reading's tense is lived and the guest's kind is not help."
+ }
+]

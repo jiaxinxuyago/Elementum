@@ -1,0 +1,44 @@
+batch.json 313 units, batch-new-keys.json 70 units
+{"LC-4":39,"P-1":15,"MINOR":74,"P-2":34,"LC-6":65,"LC-3":3,"LC-1":9,"P-4":167,"LC-5":16,"GATE Almanac H1":2,"LC-2":20}
+== section gate, the landing set over the live station
+PASS: 484 units clean.
+== section gate, the landing set and the new keys
+PASS: 554 units clean.
+== Almanac gate, every year landing
+✗ TEMPLATED tpl_almanac · land.year.clash.month.early
+   H1: the reader does not act in any sentence
+1 of 66 units fail
+== per-page check
+
+109 pages, 3628 prose units; 101 pages clean, 8 with a third use.
+     8 pages  carry "pace"
+Pages with one unit shown twice (the .b work, needs the resolver): 40; keys: ground.presses.release ×4, land.year.frame.year ×3, ground.drains.release ×2, ground.feeds.release ×6, ground.drains.grow ×1, ground.presses.grow ×7, ground.feeds.grow ×2, ground.resists.release ×2, ground.matches.release ×3, ground.resists.grow ×6, ground.matches.release.lived ×1, ground.drains.release.lived ×2, land.year.frame.year.late ×1
+✓ laws: hedge, "you can", fate word, banned mark, italic (written units): 0
+✓ WM8: the nouns catalyst and friction (written units): 0
+✓ written units that changed nothing: 0
+✓ LC-4: "on {el}" (draw on and lean on excepted), "under {el}", "bring {el}", "shaped by {el}", "the whole of the {el}" (whole station): 0
+✓ P-1: "partner" in a lived or now Home Chapter line: 0
+✓ P-4: "this chapter" in a domain line: 0
+✓ P-4: "this decade" in a coming decade line: 0
+✓ P-4: "<verb> {el} … as" (the wider frame: {el} then "as" within four words) in 26 of 120 decade lines, "meet/face {el} as" in 4 (cap one in four)
+  P-4: year lines with "whole year": action · year.need, body · year.core_under, mind · year.grow
+  P-4: year lines with "second year running": body · year.core_even.b, body · year.core_over.b, body · year.core_under.b, mind · year.even.b, mind · year.grow.b, mind · year.need.b
+  P-4: lines with "than your chart can use": expression · chapter_manual.release, order · chapter_manual.release, order · year.heavy
+✓ P-2 (gate rule to add): the last sentence of a year line opens on "You": 0
+✓ LC-5: amount pictures in a Body release line: 0
+✓ LC-6: "hour" in 0 of 35 action release lines (cap one in five)
+✓ LC-6: "walk" in 0 of 35 action release lines (cap one in five)
+✓ LC-6: "hand" in 1 of 35 action release lines (cap one in five): year.heavy
+✓ LC-6: "hour" in 1 of 35 body release lines (cap one in five): decade.release.early.a
+✓ LC-6: "walk" in 0 of 35 body release lines (cap one in five)
+✓ LC-6: "hand" in 6 of 35 body release lines (cap one in five): chapter.hour.release.coming, chapter.hour.release.now, decade.release.late.coming.a, decade.release.late.now, decade.release.lived.b, decade.release.early.now
+✓ LC-6: "hour" in 0 of 35 expression release lines (cap one in five)
+✓ LC-6: "walk" in 1 of 35 expression release lines (cap one in five): chapter_domain.Social.release
+✓ LC-6: "hand" in 2 of 35 expression release lines (cap one in five): chapter_domain.Career.release, decade.release.early.now
+✓ LC-6: "hour" in 0 of 35 mind release lines (cap one in five)
+✓ LC-6: "walk" in 0 of 35 mind release lines (cap one in five)
+✓ LC-6: "hand" in 0 of 35 mind release lines (cap one in five)
+✓ LC-6: "hour" in 4 of 35 order release lines (cap one in five): chapter.year.release.lived, chapter.year.release.now, year.heavy.b, decade.release.teen.a
+✓ LC-6: "walk" in 0 of 35 order release lines (cap one in five)
+✓ LC-6: "hand" in 1 of 35 order release lines (cap one in five): decade.release.late.coming.b
+✓ LC-6: "one finished over several begun" outside Action: 0

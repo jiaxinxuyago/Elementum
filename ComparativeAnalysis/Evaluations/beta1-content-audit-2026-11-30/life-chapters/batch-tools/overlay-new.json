@@ -1,0 +1,354 @@
+{
+ "units": [
+  {
+   "key": "ENERGY action · decade.grow.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} gives you Action that suits your chart, in chores, projects and small plans of your own. You put money by for the thing you want and offer to help when something needs doing. You try things out and start the next one as soon as the last is done."
+  },
+  {
+   "key": "ENERGY action · decade.release.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} fills your week with Action your chart does better without, in clubs, chores and plans that all want you at once. You start more things than a week has afternoons for. You get further when you pick one, finish it and tell the next one to wait."
+  },
+  {
+   "key": "ENERGY action · decade.grow.teen.a",
+   "kind": "decade_energy",
+   "text": "In those years you met {el} in a first Saturday job, a team to help run or money you saved yourself. You liked earning your own way and kept at it."
+  },
+  {
+   "key": "ENERGY action · decade.release.teen.a",
+   "kind": "decade_energy",
+   "text": "You met {el} in those years as too many clubs, plans and favours pulling at the same week. You got through by dropping one of them and finishing your schoolwork first."
+  },
+  {
+   "key": "ENERGY body · decade.grow.early.now",
+   "kind": "decade_now",
+   "text": "This decade gives you more of {el}, your own energy, which your chart wants. You hold your own in class and on a team and say what you think when friends disagree. You share each win with the others, a fair price for a place among them."
+  },
+  {
+   "key": "ENERGY body · decade.release.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} hands you more fight than your chart needs, your own energy doubled, and it comes out as a wish to win. You argue the rules of every game and dig in when a grown-up says no. You have an easier week when you let a friend go first and cheer for them."
+  },
+  {
+   "key": "ENERGY body · decade.grow.teen.a",
+   "kind": "decade_energy",
+   "text": "Through those years you met {el} in friends and classmates who matched your pace, on a team or across a desk. You learned to hold your ground with people your own age, and the habit stayed."
+  },
+  {
+   "key": "ENERGY body · decade.release.teen.a",
+   "kind": "decade_energy",
+   "text": "{el} gave you more fight in those years than your chart needed, and friends turned into rivals over marks and places on a team. You kept your friends by letting one of them win and meaning it."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} gives you Expression your chart enjoys, in drawing, music and games you invent. You show people what you make and tell stories to anyone who will sit still. You try new things for the fun of it and keep the ones you like."
+  },
+  {
+   "key": "ENERGY expression · decade.release.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} hands you more Expression than your chart wants, a quick tongue and a taste for every treat at once. You answer back in class before you have thought it through. You get on better when you ask a friend what they think and wait for the whole answer."
+  },
+  {
+   "key": "ENERGY expression · decade.grow.teen.a",
+   "kind": "decade_energy",
+   "text": "You met {el} in those years in a band, a sketchbook or a group of friends who liked your jokes. You worked out how you liked to say things and tried it out on anyone who would listen."
+  },
+  {
+   "key": "ENERGY expression · decade.release.teen.a",
+   "kind": "decade_energy",
+   "text": "In those years {el} gave you a sharp answer for every teacher and a wish to try everything at once. You kept out of trouble when you let a friend finish before you spoke."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} gives you Mind your chart soaks up, in books, patient teachers and grown-ups who explain things. You ask why until you understand and read past your bedtime. You take help when it is offered and thank the person who gave it."
+  },
+  {
+   "key": "ENERGY mind · decade.release.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} wraps you in more Mind than your chart wants, with grown-ups who do things for you and worries that keep you thinking. You plan a thing for days before you try it. You grow braver each time you build, bake or fix something by yourself and show it to someone."
+  },
+  {
+   "key": "ENERGY mind · decade.grow.teen.a",
+   "kind": "decade_energy",
+   "text": "Through those years {el} reached you in a teacher who took you seriously and subjects you read beyond the lesson. You asked for help when you were stuck and used it."
+  },
+  {
+   "key": "ENERGY mind · decade.release.teen.a",
+   "kind": "decade_energy",
+   "text": "You lived with {el} in those years as long revision, second thoughts and adults who decided for you. You found your nerve when you made something yourself, a meal, a model or a mended bike."
+  },
+  {
+   "key": "ENERGY order · decade.grow.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} gives you Order that suits your chart, in clear rules at school and grown-ups who mean what they say. You like knowing the rules and do things properly. You take on a task at home or in class and keep at it until it is done."
+  },
+  {
+   "key": "ENERGY order · decade.release.early.now",
+   "kind": "decade_now",
+   "text": "This decade {el} puts more Order on you than your chart wants, in strict marking, full timetables and grown-ups who expect a lot. You try hard to get everything right and worry when you slip. You breathe easier when you slow one piece of work right down and say which tasks are not yours."
+  },
+  {
+   "key": "ENERGY order · decade.grow.teen.a",
+   "kind": "decade_energy",
+   "text": "You met {el} in those years in exams, a timetable and a teacher or coach who expected your best. You liked a clear target and worked steadily toward it."
+  },
+  {
+   "key": "ENERGY order · decade.release.teen.a",
+   "kind": "decade_energy",
+   "text": "In these years you answered to {el} through strict marking, exam dates and adults who set your timetable. You got through by keeping a pace of your own outside school hours."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.year.early",
+   "kind": "land",
+   "text": "You spend more time beside a grown-up in your family this year, and listen to the stories they tell."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.month.early",
+   "kind": "land",
+   "text": "You tie yourself more closely to a class, a team or a group of friends this year, and turn up for them each week."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.bind.day.early",
+   "kind": "land",
+   "text": "You grow closer to the people you live with this year, and take a bigger part in how the days at home go."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.year.early",
+   "kind": "land",
+   "text": "You meet a sudden change in how the grown-ups in your family arrange things this year, and ask your questions out loud."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.month.early",
+   "kind": "land",
+   "text": "You find school changing sharply around you this year, in a class or among friends, and take it one week at a time."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.clash.day.early",
+   "kind": "land",
+   "text": "You meet a strong push this year to change something in your daily life at home, and give yourself time to get used to it."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.year.early",
+   "kind": "land",
+   "text": "You come in for closer watching from older relatives this year, and keep your temper by asking what they want."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month.early",
+   "kind": "land",
+   "text": "You get your work at school checked more strictly this year, with small slips picked up, and take it one piece of homework after another."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.day.early",
+   "kind": "land",
+   "text": "You run into small rubs with the people at home this year, the same ones again and again, and cool off before you answer."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.year.early",
+   "kind": "land",
+   "text": "You notice an older relative grow a little distant this year, and stay kind on the days you see them."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.month.early",
+   "kind": "land",
+   "text": "You notice a friendship or a class at school going sour quietly this year, and spend your breaks where you get a welcome."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.harm.day.early",
+   "kind": "land",
+   "text": "You sense a small hurt at home going unspoken this year, and name the trouble before it grows."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.year.early",
+   "kind": "land",
+   "text": "You get pulled into a plan your whole family shares this year, and choose a part in it that you want to do."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.month.early",
+   "kind": "land",
+   "text": "You find classmates and friends gathering around a shared plan this year, and decide what to bring to it."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.day.early",
+   "kind": "land",
+   "text": "You see more people coming and going through your home this year, and find where your own corner fits among them."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.year.early",
+   "kind": "land",
+   "text": "You go back to an old family habit or an old argument this year, and look at it again with older eyes."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.month.early",
+   "kind": "land",
+   "text": "You meet a lesson or a skill you thought you had finished with again this year, and try it more slowly than before."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.repeat.day.early",
+   "kind": "land",
+   "text": "You pick up an old habit of your own again at home this year, then decide whether to keep it."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.day.b",
+   "kind": "land",
+   "text": "You find more people looking to your home this year, then keep some evenings for yourself."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.hour.b",
+   "kind": "land",
+   "text": "You see the people after you pulling together around one aim this year, and add your effort where they ask for it."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.month.b",
+   "kind": "land",
+   "text": "You watch support collect around something you are working on this year, and share the lead with those who offer help."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.month.late.b",
+   "kind": "land",
+   "text": "You find others rallying to work you care about this year, and pass part of it to those who want to learn."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.year.b",
+   "kind": "land",
+   "text": "You find your older relatives rallying around one family matter this year, and say plainly how much of it is yours to do."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.frame.year.late.b",
+   "kind": "land",
+   "text": "You are asked into a plan that gathers your wider family this year, and give it the time you choose."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.day.b",
+   "kind": "land",
+   "text": "You meet the same small rub at home again and again this year, and let one point go each week."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.hour.b",
+   "kind": "land",
+   "text": "You find someone younger pressing against your standards this year, and explain each one once, calmly."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month.b",
+   "kind": "land",
+   "text": "You have your work measured against a stricter rule this year, and check each piece before it leaves you."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.month.late.b",
+   "kind": "land",
+   "text": "You notice the people who share your work looking harder at it this year, and answer each question without hurry."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.year.b",
+   "kind": "land",
+   "text": "You meet firm expectations this year from the older generation, and pick the ones you will answer."
+  },
+  {
+   "key": "TEMPLATED tpl_almanac · land.year.punish.year.late.b",
+   "kind": "land",
+   "text": "You find an old family rule pressing again this year, and decide calmly how much of it still holds."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.grow.b",
+   "kind": "ground",
+   "text": "You draw on that help again and it is not used up, since the {e} is fed by the {g} underneath."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.grow.lived.b",
+   "kind": "ground",
+   "text": "You kept finding that help when you went back for it, since the {g} underneath never stopped feeding the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.release.b",
+   "kind": "ground",
+   "text": "You find the strain refilled here as fast as you ease it, with the {g} underneath feeding the {e} all the while."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.feeds.release.lived.b",
+   "kind": "ground",
+   "text": "You put the strain down and found it waiting, while the {g} underneath fed the {e} again and again."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.grow.b",
+   "kind": "ground",
+   "text": "You have that help in a slightly smaller measure here, since some of the {e} is drawn off by the {g} underneath."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.grow.lived.b",
+   "kind": "ground",
+   "text": "You had somewhat less of that help to spend then, with the {g} underneath drawing off a share of the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.release.b",
+   "kind": "ground",
+   "text": "You find the strain thinner here than it first looks, as the {g} underneath draws off the {e} bit by bit."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.drains.release.lived.b",
+   "kind": "ground",
+   "text": "You watched the strain thin out over that stretch, once the {g} underneath had drawn off enough of the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.grow.b",
+   "kind": "ground",
+   "text": "You do part of the work yourself here before that help arrives, because holding down the {g} underneath keeps the {e} occupied."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.grow.lived.b",
+   "kind": "ground",
+   "text": "You topped up that help with work of your own then, since holding down the {g} underneath took some of the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.release.b",
+   "kind": "ground",
+   "text": "You have less of the strain to answer here, with the {e} kept busy by the {g} underneath that it holds down."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.presses.release.lived.b",
+   "kind": "ground",
+   "text": "You had an easier time of the strain then, as the {e} wore itself out on the {g} underneath it held down."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.grow.b",
+   "kind": "ground",
+   "text": "You push a little for that help here too, since the {e} meets the {g} underneath pushing back."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.grow.lived.b",
+   "kind": "ground",
+   "text": "You pushed for that help then as well, with the {g} underneath set against the {e} and pushing back."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.release.b",
+   "kind": "ground",
+   "text": "You get some relief from the strain here, as the {g} underneath pushes back and takes the edge off the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.resists.release.lived.b",
+   "kind": "ground",
+   "text": "You were spared part of the strain then, once the {g} underneath pushed back and blunted the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.grow.b",
+   "kind": "ground",
+   "text": "You have that help undiluted here, since the {g} underneath is the same energy as the {e}."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.grow.lived.b",
+   "kind": "ground",
+   "text": "You had that help in full then, with the {e} and the {g} underneath made of one energy."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.release.b",
+   "kind": "ground",
+   "text": "You meet the strain here with nothing to soften it, as the {e} sits on a matching {g} underneath."
+  },
+  {
+   "key": "TEMPLATED tpl_chapters · ground.matches.release.lived.b",
+   "kind": "ground",
+   "text": "You took the strain undivided then, since the {e} was matched all the way down by the {g} underneath."
+  }
+ ]
+}

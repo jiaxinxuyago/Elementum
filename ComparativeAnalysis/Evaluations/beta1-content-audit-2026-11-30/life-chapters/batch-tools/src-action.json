@@ -1,0 +1,275 @@
+{
+ "prefix": "ENERGY action · ",
+ "units": {
+  "chapter.day.grow.coming": [
+   "LC-4",
+   "From your mid-thirties you make your home with {el}, the energy of Action, and your chart is glad of it. You and a partner widen your reach together, with more coming in and more to look after. You take on the house as a shared project, and the effort shows in every corner of it.",
+   "Beyond the ten units the finding names: \"bring {el} into your household\" would fail the gate rule the ruling adds. Only the first sentence changes. A coming line keeps \"a partner\" (P-1)."
+  ],
+  "chapter.day.grow.lived": [
+   "P-1 + LC-4",
+   "From your mid-thirties to your late forties you ran a busy household with {el}, the energy of Action, and your chart made use of all of it. You treated the home as a working concern and built something with real weight there. You left those years with a home that stood firmly on its own.",
+   "No partner stated. \"ran your household on {el}\" also goes (LC-4 gate rule)."
+  ],
+  "chapter.day.grow.now": [
+   "P-1 + MINOR LC-m31",
+   "Since your mid-thirties you have kept house with {el}, the energy of Action, and your chart takes it in gladly. You make things work at home and take on more to manage each year. You put steady work into the place and mend what needs mending the week you notice it.",
+   "No partner stated. \"You see each plan through\" went because it contradicted the decade and year lines on L080 (LC-m31), and the close now stops before the result (P-2)."
+  ],
+  "chapter.day.release.lived": [
+   "P-1 + LC-4",
+   "Between your mid-thirties and your late forties you kept a household going with {el}, the energy of Action, while your chart worked against it. You covered the costs and juggled plans that pulled in different directions. You learned to measure a week by what you finished and to leave the rest unstarted.",
+   "\"With a partner's steadiness to lean on\" stated a partner. \"running on {el}\" also goes (LC-4 gate rule). The carry is Action's own (fewer things)."
+  ],
+  "chapter.hour.grow.now": [
+   "LC-4 + P-2",
+   "Since your late forties you have filled your days with {el}, the energy of Action, and your chart is still eager for it. You tend what you built and take up the fresh plans that reach you from the people after you. You stay busy by choice, which is a different thing from being kept busy.",
+   "Beyond the ten named units: \"run your days on {el}\" fails the LC-4 gate rule. \"What you built keeps paying out\" stated a return (P-2, and the repeat filed as LC-m65). The last sentence was named a best line and is kept word for word."
+  ],
+  "chapter.hour.release.coming": [
+   "LC-4",
+   "From your late forties you meet {el} as the energy of Action in all that still wants tending, and your chart works against it. Requests and ventures that the people after you set going land with you as well. You take it task by task, and the rest keeps until tomorrow.",
+   "Beyond the ten named units: \"under {el}\" fails the LC-4 gate rule. Only the first sentence changes."
+  ],
+  "chapter.hour.release.now": [
+   "LC-6",
+   "Since your late forties you have lived with a steady pull from {el}, the energy of Action, though your chart leans away from it. You manage the accounts and settle what the people after you ask for. You answer one request a day and tell the others plainly that they wait their turn.",
+   "The carry was an hour, a walk and quiet, which belong to other functions. Action is carried by fewer things and a plain no."
+  ],
+  "chapter.month.grow.now": [
+   "MINOR LC-m11",
+   "Since your late teens you have taken hold of {el}, the energy of Action, and your chart puts it to good use. Work and study keep handing you things to grasp, your own wage or a venture that pays its way. You stretch a little further each year and learn as much from the misses as from the catches.",
+   "\"a first wage\" fitted only the youngest readers of a line that serves 16 to 34."
+  ],
+  "chapter.month.release.now": [
+   "MINOR LC-m26",
+   "Since your late teens you have had more to chase than you catch because {el}, the energy of Action, works against your chart. Offers and side plans come at you, along with people who want your time. You get through by finishing what you started before you take on the next thing.",
+   "\"side ventures\" and \"people who want a share\" did not fit a reader of 16 to 19."
+  ],
+  "chapter.year.release.lived": [
+   "LC-3",
+   "As a child you met {el}, the energy of Action, in a chart that did better without it. Your first home was busy with getting and keeping, and the grown-ups around you counted every effort. You grew up restless, and an older relative's patience taught you to slow your reach.",
+   "The third line that carried the \"small\" frame: \"As a small child\" opened a chapter that runs to fifteen. Only the opener changes."
+  ],
+  "chapter_manual.grow": [
+   "LC-1",
+   "You have Action on your side this chapter, the reach your chart welcomes. You use it best when you take up an offer the week it comes and do the first piece of work yourself.",
+   "The owner's sample, as written."
+  ],
+  "chapter_manual.release": [
+   "LC-1",
+   "You have more Action to chase this chapter than your chart has use for, and it spreads you thin. You hold your ground when you finish one thing and say a plain no to the next.",
+   "The reader is the subject and the energy is named. \"than your chart can use\" is reworded so that the clause is not on the page a third time (P-4)."
+  ],
+  "chapter_domain.Career.grow": [
+   "P-4",
+   "In Career, you keep more than one thing running, choosing work that pays as it goes over work that pays at the end.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Career.release": [
+   "P-4",
+   "In Career, you earn more from one role done well than from several begun, because the depth you build counts for more than reach.",
+   "\"this chapter\" dropped. \"One finished over several begun\" stays here, since it is Action's own act (LC-6)."
+  ],
+  "chapter_domain.Family.grow": [
+   "P-4",
+   "At home, you make shared plans rather than private ones and run the household as a joint venture.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Family.release": [
+   "P-4",
+   "At home, you count for more by turning up and helping than by sending money.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Growth.grow": [
+   "P-4",
+   "In Growth, you learn by doing rather than from a book, picking things up from tasks set just beyond your reach.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Growth.release": [
+   "P-4",
+   "In Growth, you grow by staying with what you already have, doing one thing slowly and well instead of starting fresh each season.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Health.grow": [
+   "P-4",
+   "In Health, you have the most energy when you are busy with something real and you move through the day rather than saving yourself for later.",
+   "\"this chapter\" dropped, and \"hands\" with it (a carry word capped per page)."
+  ],
+  "chapter_domain.Health.release": [
+   "P-4 + MINOR LC-m50",
+   "In Health, you have more energy once the list stops growing and you let one errand wait until tomorrow.",
+   "\"this chapter\" dropped. \"Appetite\" was Expression's word and the close had to be read twice (LC-m50). \"A slower pace\" was Order's carry (LC-6)."
+  ],
+  "chapter_domain.Love.grow": [
+   "P-4",
+   "In Love, you show care through the things you fix and pay for more than through fine words.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Love.release": [
+   "P-4",
+   "In Love, you give a partner more with an unhurried night together than with plans for more, because your time counts above anything you bring home.",
+   "\"this chapter\" dropped; \"an evening\" reworded (the word stood a third time on the audit pages). Love lines keep \"a partner\" (P-1)."
+  ],
+  "chapter_domain.Mind.grow": [
+   "P-4",
+   "In your thinking, you trust the ideas you test within a week, and a problem you solve today draws you more than a question with no end.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Mind.release": [
+   "P-4",
+   "In your thinking, you see most clearly on an unplanned afternoon, when the day asks little of you and the list stays short.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Social.grow": [
+   "P-4",
+   "With friends, you do better saying yes to the invitation than staying in, because people you meet in passing open doors you would not find by yourself.",
+   "\"this chapter\" dropped, and \"alone\" with it (a carry word capped per page)."
+  ],
+  "chapter_domain.Social.release": [
+   "P-4",
+   "With friends, you keep a few close people rather than a wide circle, and the ones you hold on to leave your money out of it.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Wealth.grow": [
+   "P-2 + P-4 + MINOR LC-m04",
+   "In Wealth, you favour money you put to work over money left to sit, keeping a close eye on where each piece of it goes.",
+   "The old line promised that investing pays better than saving. The new one names the leaning and what it asks, with no return."
+  ],
+  "chapter_domain.Wealth.release": [
+   "P-4",
+   "In Wealth, you rest easier with a clear budget than with a bigger income, once every bill has a name and a date.",
+   "The owner's sample, as written."
+  ],
+  "decade.grow.coming.a": [
+   "P-2 + P-4",
+   "You meet {el} in that decade through practical work that asks for steady care, a trade, a household or savings you tend. You give it that care week by week and keep your own accounts.",
+   "The old line promised steady returns and security. \"This decade\" is kept for the current decade."
+  ],
+  "decade.grow.coming.b": [
+   "P-2 + P-4",
+   "{el} reaches you in that decade through chances that open sideways, a neighbour's idea or a skill someone asks you for. You follow up the ones that suit you and look in places you had passed over.",
+   "\"You find money and company\" was a result."
+  ],
+  "decade.grow.late.coming.a": [
+   "P-2 + P-4",
+   "Over that decade you find {el} in the upkeep of what you have built, a house, a plot or a set of accounts. You spend with a clear head and choose where to be generous.",
+   "\"what you built starting to pay you back\" was a return."
+  ],
+  "decade.grow.late.coming.b": [
+   "P-2 + P-4",
+   "You find {el} in that decade in practical chances, a plan with friends or a use for something you own. You say yes to the ones you have the time and strength to finish.",
+   "\"a move, a sale\" named events. \"hands\" goes (carry cap)."
+  ],
+  "decade.grow.late.lived.a": [
+   "P-2",
+   "In these years you lived with {el} in practical plans you saw through, a house put in order and accounts kept straight. You took hold of what you had built and gave it your working days.",
+   "\"plans that came good\" and \"savings that held\" stated results."
+  ],
+  "decade.grow.late.lived.b": [
+   "P-2 + P-4",
+   "In these years {el} came to you through projects you could finish yourself, a kitchen rebuilt or a garden laid out. You liked seeing the result each evening and started the next one gladly.",
+   "Named by LC-B4 with the late set. It states no return, so only \"came into your hands\" changes (carry cap on \"hands\")."
+  ],
+  "decade.grow.late.now": [
+   "P-2 + LC-4 + MINOR LC-m65",
+   "This decade you fill your days with {el}, an Action your chart wants, in plans for the house and money you send where you choose. You look after what you built earlier and keep it in use. You take on the projects you choose and see each one through.",
+   "\"run on {el}\" fails the LC-4 gate rule. \"What you built keeps its value\" was a return and the third \"what you built\" in a row on L053."
+  ],
+  "decade.grow.now": [
+   "P-2 + MINOR LC-m18",
+   "This decade you live with {el}, the Action your chart thrives on, in work that pays and chances you take hold of. You earn at a steady pace and handle practical life with a surer hand. Each year you reach a little further and look after what you already hold.",
+   "\"practical life gets easier\" contradicted the ground line under it (LC-m18). \"keep most of what you gain\" was a return."
+  ],
+  "decade.release.coming.a": [
+   "P-4",
+   "{el} pulls you in several directions at once in that decade, with demands from every side. You keep your footing by taking one task, finishing it and only then picking up the next.",
+   "\"this decade\" on a coming decade. \"one task at a time\" reworded (the \"at a time\" close is capped per page)."
+  ],
+  "decade.release.coming.b": [
+   "P-4 + LC-6",
+   "Through that decade you live with {el} as more to earn and more to spend, and every gain costs you an afternoon. You take on less and turn down the offers that cost more than they give.",
+   "\"a slower pace\" was Order's carry. \"an hour\" goes (carry cap)."
+  ],
+  "decade.release.late.coming.a": [
+   "P-4",
+   "{el} comes at you in that decade as offers, schemes and calls on your money from every direction. You say no to most of them and keep your days for what you want.",
+   "\"this decade\" on a coming decade."
+  ],
+  "decade.release.late.coming.b": [
+   "P-4 + LC-4 + LC-6",
+   "You keep a busy house with {el} in that decade, with things to fix and move and pay for at once. You do the one that matters most each day and leave the others for another week.",
+   "\"under {el}\" fails the LC-4 gate rule. \"You set your own pace\" was Order's carry in an Action line (one of the five LC-B11 names)."
+  ],
+  "decade.release.now": [
+   "P-4",
+   "This decade you live with {el}, an Action that pulls against your chart, with money to manage and a household that leans on it. Each gain asks more work of you than it asks of others. You split the chores with someone close and keep a clear count of what your life costs to run.",
+   "\"more Action than your chart can use\" reworded so the clause is not on a page a third time. A direction, not an amount (AM3)."
+  ],
+  "year.even": [
+   "P-4 + MINOR LC-m61",
+   "You live this year with {el}, the energy of Action, as an even weight on the practical side of your chart. You earn and spend at your usual rate and notice how much of your week runs without a push.",
+   "Year opener varied. The close gives a level year one thing to notice (LC-m61). Shared with Your Almanac's Year page."
+  ],
+  "year.even.b": [
+   "P-4 + MINOR LC-m17",
+   "Again this year you live with {el}, the energy of Action, and your practical life keeps level. You earn, fix and arrange at last year's rate and put the spare effort where you choose.",
+   "Year opener varied. The old close forecast that earnings stay as last year and was not about the reader. Shared with Your Almanac's Year page."
+  ],
+  "year.grow": [
+   "P-2 + P-4",
+   "You spend this year reaching with {el}, the energy of Action, and your chart makes good use of it. You move practical plans at the speed you set and follow each one up before the week is out.",
+   "\"your effort pays back promptly\" was a return. Shared with Your Almanac's Year page."
+  ],
+  "year.grow.b": [
+   "P-2",
+   "You go into a second year of {el}, the energy of Action, with your reach still holding. You keep last year's plan going and widen it with care, one new piece each season.",
+   "\"pays its way\" was a return, and the last sentence had a plan as its subject. Shared with Your Almanac's Year page."
+  ],
+  "year.heavy": [
+   "P-4",
+   "Month after month this year {el} gives you more Action to chase than your chart wants. You face more tasks than days to give them and keep your week in hand with a short list and a plain no.",
+   "Year opener varied and \"than your chart can use\" reworded. Shared with Your Almanac's Year page."
+  ],
+  "year.heavy.b": [
+   "P-4",
+   "You live another year with {el}, the energy of Action, and your chart pulls against it. You bring last year's list into this one and cross off what does not matter.",
+   "\"a second year running\" varied. Shared with Your Almanac's Year page."
+  ],
+  "year.need": [
+   "P-2",
+   "This whole year you take in {el}, the energy of Action, a reach your chart runs short of. You put your effort into offers and practical plans, and each one asks you to follow it up the same week.",
+   "The owner's sample, as written. Shared with Your Almanac's Year page."
+  ],
+  "year.need.b": [
+   "P-2 + P-4",
+   "You work with {el} for a second year, the energy of Action and a reach your chart wants. You go back to what you opened last year and give each piece the steady hours it asks for.",
+   "\"turns into steady gains\" was a return, and the last sentence had a thing as its subject. Shared with Your Almanac's Year page."
+  ],
+  "favours.decade.Family.grow": [
+   "MINOR LC-m46",
+   "Doing up the house together|each keeping to their own corner",
+   "The over phrase had no noun."
+  ],
+  "decade.release.early.a": [
+   "P-4",
+   "In these years {el} pulled you different ways at once, with clubs, plans and errands. With a close friend beside you, you learned to choose one thing and stay with it.",
+   "\"one thing at a time\" reworded (the close is capped per page)."
+  ],
+  "decade.release.lived.b": [
+   "P-4",
+   "You shouldered {el} in these years as the weight of practical life, a home to run and costs that kept climbing. You got help from a friend who pitched in without being asked.",
+   "Opener varied: \"In these years\" opened a third decade line on an audit page."
+  ],
+  "chapter.day.release.coming": [
+   "P-4",
+   "From your mid-thirties you meet {el} at home as the energy of Action, which your chart does better without. The household asks you for steady effort, with bills to meet and plans to fund beside your own. You take on fewer of the jobs, share the rest with someone close and get your weekends back.",
+   "\"evenings\" reworded: the word stood a third time on the audit pages."
+  ],
+  "decade.release.late.lived.a": [
+   "P-4",
+   "Through these years you met {el} as repairs, errands and accounts that kept piling up. You got through it by doing one job each morning and leaving the rest for the next day.",
+   "Opener varied: \"In these years\" opened a third decade line on the audit pages."
+  ]
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "prefix": "ENERGY mind · ",
+ "units": {
+  "decade.grow.early.now": [
+   "P-3",
+   "This decade {el} gives you Mind your chart soaks up, in books, patient teachers and grown-ups who explain things. You ask why until you understand and read past your bedtime. You take help when it is offered and thank the person who gave it.",
+   "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+   {
+    "old_from": "ENERGY mind · decade.grow.now"
+   }
+  ],
+  "decade.release.early.now": [
+   "P-3",
+   "This decade {el} wraps you in more Mind than your chart wants, with grown-ups who do things for you and worries that keep you thinking. You plan a thing for days before you try it. You grow braver each time you build, bake or fix something by yourself and show it to someone.",
+   "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+   {
+    "old_from": "ENERGY mind · decade.release.now"
+   }
+  ],
+  "decade.grow.teen.a": [
+   "LC-3",
+   "Through those years {el} reached you in a teacher who took you seriously and subjects you read beyond the lesson. You asked for help when you were stuck and used it.",
+   "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+   {
+    "old_from": "ENERGY mind · decade.grow.lived.a"
+   }
+  ],
+  "decade.release.teen.a": [
+   "LC-3",
+   "You lived with {el} in those years as long revision, second thoughts and adults who decided for you. You found your nerve when you made something yourself, a meal, a model or a mended bike.",
+   "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+   {
+    "old_from": "ENERGY mind · decade.release.lived.a"
+   }
+  ]
+ }
+}

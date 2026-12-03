@@ -1,0 +1,135 @@
+{
+ "arriving.year": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "that year": 6,
+   "in a year like this": 4,
+   "during that time": 4,
+   "over those months": 3,
+   "all through that year": 1
+  }
+ },
+ "reading.day.coming": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "from your mid-thirties": 6,
+   "once you reach your mid-thirties": 4,
+   "in your late thirties and forties": 4,
+   "in the home you build after your mid-thirties": 4
+  }
+ },
+ "reading.day.lived": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "from your mid-thirties into your forties": 5,
+   "at home in your late thirties and forties": 5,
+   "through your mid-thirties and forties": 4,
+   "across your mid-thirties and forties": 4
+  },
+  "you_still": 6
+ },
+ "reading.day.now": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "since your mid-thirties": 6,
+   "at home (in )?these years": 5,
+   "these days at home": 4,
+   "under your own roof": 3
+  }
+ },
+ "reading.hour.coming": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "from your late forties": 6,
+   "once you reach your late forties": 4,
+   "in your late forties and after": 4,
+   "when you come to your late forties": 4
+  }
+ },
+ "reading.hour.lived": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "from your late forties": 6,
+   "in the years after your late forties": 6,
+   "once you were past your late forties": 6
+  },
+  "you_still": 4
+ },
+ "reading.hour.now": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "at this stage( of life)?": 6,
+   "since your late forties": 5,
+   "from your late forties on": 5,
+   "with the people after you": 2
+  }
+ },
+ "reading.month.coming": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "from your late teens": 6,
+   "between your late teens and your early thirties": 5,
+   "in study and in your first jobs": 2,
+   "once you reach your late teens": 2,
+   "as study and first jobs begin": 1,
+   "through your twenties and early thirties": 1,
+   "when study and first jobs begin": 1
+  }
+ },
+ "reading.month.lived": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "between your late teens and your early thirties": 4,
+   "from your late teens into your early thirties": 4,
+   "as a student and in your first jobs": 4,
+   "through study and your first jobs": 3,
+   "in your years of study and first jobs": 3
+  },
+  "you_still": 5
+ },
+ "reading.month.now": {
+  "units": 18,
+  "limit": 6,
+  "openers": {
+   "in study and at work|at work and in study": 6,
+   "where you study or work": 5,
+   "in class or at work": 3,
+   "with colleagues and friends": 1,
+   "these days": 1,
+   "with classmates, colleagues and friends": 1,
+   "in study, at work and among friends": 1
+  }
+ },
+ "reading.year.lived": {
+  "units": 14,
+  "limit": 4,
+  "openers": {
+   "growing up": 4,
+   "as a child": 4,
+   "in your first home": 3,
+   "in your early years": 2,
+   "in class and in your first home": 1
+  },
+  "you_still": 4
+ },
+ "reading.year.now": {
+  "units": 14,
+  "limit": 4,
+  "openers": {
+   "as a child": 4,
+   "at school and at home|at home and at school": 4,
+   "right now": 3,
+   "in these early years": 2,
+   "at school": 1
+  }
+ }
+}

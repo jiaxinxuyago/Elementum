@@ -1,0 +1,671 @@
+[
+ {
+  "id": "LC-N001",
+  "ruling": "P-3",
+  "key": "ENERGY action · decade.grow.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} gives you Action that suits your chart, in chores, projects and small plans of your own. You put money by for the thing you want and offer to help when something needs doing. You try things out and start the next one as soon as the last is done.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY action · decade.grow.now"
+ },
+ {
+  "id": "LC-N002",
+  "ruling": "P-3",
+  "key": "ENERGY action · decade.release.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} fills your week with Action your chart does better without, in clubs, chores and plans that all want you at once. You start more things than a week has afternoons for. You get further when you pick one, finish it and tell the next one to wait.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now. The owner's sample, as written.",
+  "old_from": "ENERGY action · decade.release.now"
+ },
+ {
+  "id": "LC-N003",
+  "ruling": "LC-3",
+  "key": "ENERGY action · decade.grow.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "In those years you met {el} in a first Saturday job, a team to help run or money you saved yourself. You liked earning your own way and kept at it.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY action · decade.grow.lived.a"
+ },
+ {
+  "id": "LC-N004",
+  "ruling": "LC-3",
+  "key": "ENERGY action · decade.release.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You met {el} in those years as too many clubs, plans and favours pulling at the same week. You got through by dropping one of them and finishing your schoolwork first.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY action · decade.release.lived.a"
+ },
+ {
+  "id": "LC-N005",
+  "ruling": "P-3",
+  "key": "ENERGY body · decade.grow.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade gives you more of {el}, your own energy, which your chart wants. You hold your own in class and on a team and say what you think when friends disagree. You share each win with the others, a fair price for a place among them.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now. The owner's sample, as written.",
+  "old_from": "ENERGY body · decade.grow.now"
+ },
+ {
+  "id": "LC-N006",
+  "ruling": "P-3",
+  "key": "ENERGY body · decade.release.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} hands you more fight than your chart needs, your own energy doubled, and it comes out as a wish to win. You argue the rules of every game and dig in when a grown-up says no. You have an easier week when you let a friend go first and cheer for them.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY body · decade.release.now"
+ },
+ {
+  "id": "LC-N007",
+  "ruling": "LC-3",
+  "key": "ENERGY body · decade.grow.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "Through those years you met {el} in friends and classmates who matched your pace, on a team or across a desk. You learned to hold your ground with people your own age, and the habit stayed.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN). The owner's sample, as written.",
+  "old_from": "ENERGY body · decade.grow.lived.a"
+ },
+ {
+  "id": "LC-N008",
+  "ruling": "LC-3",
+  "key": "ENERGY body · decade.release.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "{el} gave you more fight in those years than your chart needed, and friends turned into rivals over marks and places on a team. You kept your friends by letting one of them win and meaning it.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY body · decade.release.lived.a"
+ },
+ {
+  "id": "LC-N009",
+  "ruling": "P-3",
+  "key": "ENERGY expression · decade.grow.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} gives you Expression your chart enjoys, in drawing, music and games you invent. You show people what you make and tell stories to anyone who will sit still. You try new things for the fun of it and keep the ones you like.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY expression · decade.grow.now"
+ },
+ {
+  "id": "LC-N010",
+  "ruling": "P-3",
+  "key": "ENERGY expression · decade.release.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} hands you more Expression than your chart wants, a quick tongue and a taste for every treat at once. You answer back in class before you have thought it through. You get on better when you ask a friend what they think and wait for the whole answer.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY expression · decade.release.now"
+ },
+ {
+  "id": "LC-N011",
+  "ruling": "LC-3",
+  "key": "ENERGY expression · decade.grow.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You met {el} in those years in a band, a sketchbook or a group of friends who liked your jokes. You worked out how you liked to say things and tried it out on anyone who would listen.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY expression · decade.grow.lived.a"
+ },
+ {
+  "id": "LC-N012",
+  "ruling": "LC-3",
+  "key": "ENERGY expression · decade.release.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "In those years {el} gave you a sharp answer for every teacher and a wish to try everything at once. You kept out of trouble when you let a friend finish before you spoke.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY expression · decade.release.lived.a"
+ },
+ {
+  "id": "LC-N013",
+  "ruling": "P-3",
+  "key": "ENERGY mind · decade.grow.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} gives you Mind your chart soaks up, in books, patient teachers and grown-ups who explain things. You ask why until you understand and read past your bedtime. You take help when it is offered and thank the person who gave it.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY mind · decade.grow.now"
+ },
+ {
+  "id": "LC-N014",
+  "ruling": "P-3",
+  "key": "ENERGY mind · decade.release.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} wraps you in more Mind than your chart wants, with grown-ups who do things for you and worries that keep you thinking. You plan a thing for days before you try it. You grow braver each time you build, bake or fix something by yourself and show it to someone.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY mind · decade.release.now"
+ },
+ {
+  "id": "LC-N015",
+  "ruling": "LC-3",
+  "key": "ENERGY mind · decade.grow.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "Through those years {el} reached you in a teacher who took you seriously and subjects you read beyond the lesson. You asked for help when you were stuck and used it.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY mind · decade.grow.lived.a"
+ },
+ {
+  "id": "LC-N016",
+  "ruling": "LC-3",
+  "key": "ENERGY mind · decade.release.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You lived with {el} in those years as long revision, second thoughts and adults who decided for you. You found your nerve when you made something yourself, a meal, a model or a mended bike.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY mind · decade.release.lived.a"
+ },
+ {
+  "id": "LC-N017",
+  "ruling": "P-3",
+  "key": "ENERGY order · decade.grow.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} gives you Order that suits your chart, in clear rules at school and grown-ups who mean what they say. You like knowing the rules and do things properly. You take on a task at home or in class and keep at it until it is done.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY order · decade.grow.now"
+ },
+ {
+  "id": "LC-N018",
+  "ruling": "P-3",
+  "key": "ENERGY order · decade.release.early.now",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "This decade {el} puts more Order on you than your chart wants, in strict marking, full timetables and grown-ups who expect a lot. You try hard to get everything right and worry when you slip. You breathe easier when you slow one piece of work right down and say which tasks are not yours.",
+  "note": "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+  "old_from": "ENERGY order · decade.release.now"
+ },
+ {
+  "id": "LC-N019",
+  "ruling": "LC-3",
+  "key": "ENERGY order · decade.grow.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You met {el} in those years in exams, a timetable and a teacher or coach who expected your best. You liked a clear target and worked steadily toward it.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+  "old_from": "ENERGY order · decade.grow.lived.a"
+ },
+ {
+  "id": "LC-N020",
+  "ruling": "LC-3",
+  "key": "ENERGY order · decade.release.teen.a",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "In these years you answered to {el} through strict marking, exam dates and adults who set your timetable. You got through by keeping a pace of your own outside school hours.",
+  "note": "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN). The owner's sample, as written.",
+  "old_from": "ENERGY order · decade.release.lived.a"
+ },
+ {
+  "id": "LC-N021",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.bind.year.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You spend more time beside a grown-up in your family this year, and listen to the stories they tell.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.bind.year"
+ },
+ {
+  "id": "LC-N022",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.bind.month.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You tie yourself more closely to a class, a team or a group of friends this year, and turn up for them each week.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.bind.month"
+ },
+ {
+  "id": "LC-N023",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.bind.day.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You grow closer to the people you live with this year, and take a bigger part in how the days at home go.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.bind.day"
+ },
+ {
+  "id": "LC-N024",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.clash.year.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You meet a sudden change in how the grown-ups in your family arrange things this year, and ask your questions out loud.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.clash.year"
+ },
+ {
+  "id": "LC-N025",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.clash.month.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find school changing sharply around you this year, in a class or among friends, and take it one week at a time.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page. The owner's sample, as written. It fails the Almanac gate's H1 check on \"around you\" (the check reads any \"around you\" as the reader not acting, although the reader finds and takes here).",
+  "old_from": "TEMPLATED tpl_almanac · land.year.clash.month",
+  "alt": "You find school changing sharply this year, in a class or among friends, and take it one week at a time."
+ },
+ {
+  "id": "LC-N026",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.clash.day.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You meet a strong push this year to change something in your daily life at home, and give yourself time to get used to it.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.clash.day"
+ },
+ {
+  "id": "LC-N027",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.year.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You come in for closer watching from older relatives this year, and keep your temper by asking what they want.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.punish.year"
+ },
+ {
+  "id": "LC-N028",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.month.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You get your work at school checked more strictly this year, with small slips picked up, and take it one piece of homework after another.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.punish.month"
+ },
+ {
+  "id": "LC-N029",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.day.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You run into small rubs with the people at home this year, the same ones again and again, and cool off before you answer.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.punish.day"
+ },
+ {
+  "id": "LC-N030",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.harm.year.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You notice an older relative grow a little distant this year, and stay kind on the days you see them.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.harm.year"
+ },
+ {
+  "id": "LC-N031",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.harm.month.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You notice a friendship or a class at school going sour quietly this year, and spend your breaks where you get a welcome.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.harm.month"
+ },
+ {
+  "id": "LC-N032",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.harm.day.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You sense a small hurt at home going unspoken this year, and name the trouble before it grows.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.harm.day"
+ },
+ {
+  "id": "LC-N033",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.year.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You get pulled into a plan your whole family shares this year, and choose a part in it that you want to do.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.frame.year"
+ },
+ {
+  "id": "LC-N034",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.month.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find classmates and friends gathering around a shared plan this year, and decide what to bring to it.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.frame.month"
+ },
+ {
+  "id": "LC-N035",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.day.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You see more people coming and going through your home this year, and find where your own corner fits among them.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.frame.day"
+ },
+ {
+  "id": "LC-N036",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.repeat.year.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You go back to an old family habit or an old argument this year, and look at it again with older eyes.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.repeat.year"
+ },
+ {
+  "id": "LC-N037",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.repeat.month.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You meet a lesson or a skill you thought you had finished with again this year, and try it more slowly than before.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.repeat.month"
+ },
+ {
+  "id": "LC-N038",
+  "ruling": "P-3",
+  "key": "TEMPLATED tpl_almanac · land.year.repeat.day.early",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You pick up an old habit of your own again at home this year, then decide whether to keep it.",
+  "note": "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+  "old_from": "TEMPLATED tpl_almanac · land.year.repeat.day"
+ },
+ {
+  "id": "LC-N039",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.day.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find more people looking to your home this year, then keep some evenings for yourself.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N040",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.hour.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You see the people after you pulling together around one aim this year, and add your effort where they ask for it.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N041",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.month.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You watch support collect around something you are working on this year, and share the lead with those who offer help.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N042",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.month.late.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find others rallying to work you care about this year, and pass part of it to those who want to learn.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N043",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.year.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find your older relatives rallying around one family matter this year, and say plainly how much of it is yours to do.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N044",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.frame.year.late.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You are asked into a plan that gathers your wider family this year, and give it the time you choose.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N045",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.day.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You meet the same small rub at home again and again this year, and let one point go each week.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N046",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.hour.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find someone younger pressing against your standards this year, and explain each one once, calmly.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N047",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.month.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You have your work measured against a stricter rule this year, and check each piece before it leaves you.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N048",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.month.late.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You notice the people who share your work looking harder at it this year, and answer each question without hurry.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N049",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.year.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You meet firm expectations this year from the older generation, and pick the ones you will answer.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N050",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_almanac · land.year.punish.year.late.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find an old family rule pressing again this year, and decide calmly how much of it still holds.",
+  "note": "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+ },
+ {
+  "id": "LC-N051",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.feeds.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You draw on that help again and it is not used up, since the {e} is fed by the {g} underneath.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N052",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.feeds.grow.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You kept finding that help when you went back for it, since the {g} underneath never stopped feeding the {e}.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N053",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.feeds.release.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find the strain refilled here as fast as you ease it, with the {g} underneath feeding the {e} all the while.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N054",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.feeds.release.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You put the strain down and found it waiting, while the {g} underneath fed the {e} again and again.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N055",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.drains.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You have that help in a slightly smaller measure here, since some of the {e} is drawn off by the {g} underneath.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N056",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.drains.grow.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You had somewhat less of that help to spend then, with the {g} underneath drawing off a share of the {e}.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N057",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.drains.release.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You find the strain thinner here than it first looks, as the {g} underneath draws off the {e} bit by bit.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N058",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.drains.release.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You watched the strain thin out over that stretch, once the {g} underneath had drawn off enough of the {e}.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N059",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.presses.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You do part of the work yourself here before that help arrives, because holding down the {g} underneath keeps the {e} occupied.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N060",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.presses.grow.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You topped up that help with work of your own then, since holding down the {g} underneath took some of the {e}.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N061",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.presses.release.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You have less of the strain to answer here, with the {e} kept busy by the {g} underneath that it holds down.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N062",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.presses.release.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You had an easier time of the strain then, as the {e} wore itself out on the {g} underneath it held down.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N063",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.resists.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You push a little for that help here too, since the {e} meets the {g} underneath pushing back.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N064",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.resists.grow.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You pushed for that help then as well, with the {g} underneath set against the {e} and pushing back.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N065",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.resists.release.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You get some relief from the strain here, as the {g} underneath pushes back and takes the edge off the {e}.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N066",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.resists.release.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You were spared part of the strain then, once the {g} underneath pushed back and blunted the {e}.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N067",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.matches.grow.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You have that help undiluted here, since the {g} underneath is the same energy as the {e}.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N068",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.matches.grow.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You had that help in full then, with the {e} and the {g} underneath made of one energy.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N069",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.matches.release.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You meet the strain here with nothing to soften it, as the {e} sits on a matching {g} underneath.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ },
+ {
+  "id": "LC-N070",
+  "ruling": "LC-2",
+  "key": "TEMPLATED tpl_chapters · ground.matches.release.lived.b",
+  "file": "Reading/Database/templates/by_axis/json/TEMPLATED/tpl_chapters.json",
+  "old": "",
+  "new": "You took the strain undivided then, since the {e} was matched all the way down by the {g} underneath.",
+  "note": "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+ }
+]

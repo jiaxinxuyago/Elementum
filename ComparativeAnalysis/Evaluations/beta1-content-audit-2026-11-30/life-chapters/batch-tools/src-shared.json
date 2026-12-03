@@ -1,0 +1,185 @@
+{
+ "prefix": "TEMPLATED ",
+ "units": {
+  "tpl_almanac · land.year.clash.month": [
+   "P-2",
+   "You meet a sharp strain between yourself and your role or team this year, and work out what you have outgrown before you act on it.",
+   "The owner's sample, as written. Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.clash.day": [
+   "P-2",
+   "You face a strong push to change how you live at home this year, and give every choice about it time to settle.",
+   "The owner's sample, as written. Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.clash.year": [
+   "P-2 + MINOR LC-m01",
+   "You come up against a sudden shift in an old family arrangement this year, and work through it one conversation after another.",
+   "The old line named a house move and could not be parsed on first read (LC-m01). Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.clash.hour": [
+   "P-2 + MINOR LC-m21",
+   "You watch someone you look out for pull sharply in a new direction this year, and stay close by asking more and advising less.",
+   "\"a move or a new direction\" named the event and the line closed on effort with nothing that carries the reader; \"the people after you\" has no one in it at 26 (LC-m21). Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.bind.month": [
+   "P-2",
+   "You are pulled more strongly toward a workplace or a team this year, and weigh how much of yourself to promise it.",
+   "\"by contract or by loyalty, and its plans start to include you\" stated a signed contract and its result. Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.bind.year": [
+   "P-2 + MINOR LC-m15",
+   "You draw closer this year to an older relative, and give the time you spend together more of your attention.",
+   "\"turns from duty into friendship\" said how the year ends (LC-m15). Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.frame.month": [
+   "P-2",
+   "You find a gathering of people and effort around your work this year, then choose which part of it to lead.",
+   "\"You start something at work\" was a dated event. Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.frame.day": [
+   "P-2",
+   "You meet more calls on your home this year from friends and family, and decide how wide to open the door.",
+   "\"friends who become regulars or family who come to stay\" named events. Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.frame.year": [
+   "P-2",
+   "You are drawn into a shared family plan this year among your older relatives, and choose the part you are willing to play in it.",
+   "The old line had no stance for the reader. Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.bind.hour": [
+   "GATE Almanac H1",
+   "You draw the people after you closer this year, and give a younger relative or someone you train more of your time.",
+   "Not named by a ruling. The live line fails the Almanac gate (H1, \"count on you\"), so the gate could not pass clean without it. Rewritten on the P-2 rule: what the reader meets and does, not what the other person starts to do. Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.punish.month": [
+   "GATE Almanac H1",
+   "You come under closer scrutiny at work this year, with every slip noticed and each rule applied strictly, and take it task by task.",
+   "Not named by a ruling. The live line (the tweak of 2026-12-01) fails the Almanac gate (H1, \"strictly to you\"). \"one task at a time\" also reworded (the close is capped per page). Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.punish.year": [
+   "MINOR LC-m45",
+   "You come under a closer eye from the older generation this year, with family expectations pressing hard, and keep your patience through time apart.",
+   "\"meet closer watching\" was not something a person would say (LC-m45; the tweak of 2026-12-01 had changed it to \"are watched more closely\"). The live line also fails the Almanac gate (H1, \"grinding at you\"). Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.punish.day": [
+   "MINOR LC-m35",
+   "You face small irritations at home this year that grind on, and keep your patience by taking time that is yours.",
+   "\"in reserve with time that is yours\" joined two carries with no verb between them (LC-m35). \"frictions\" also goes, so the reader never meets the noun (WM8). Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.harm.year.late": [
+   "MINOR LC-m43",
+   "You find a warmth cooling this year in the family you were born into, one you had counted on, and reach for it with small gestures.",
+   "A garden path: \"cooling\" arrived fourteen words after its noun (LC-m43). Shared with Your Almanac's Year page."
+  ],
+  "tpl_almanac · land.year.clash.year.late": [
+   "MINOR LC-m44",
+   "You meet a shift this year in an old tie to the family you grew up in, a new plan or a new place, and give ground slowly.",
+   "\"the family you grew up in this year\" said the reader grew up this year (LC-m44). Shared with Your Almanac's Year page."
+  ],
+  "tpl_chapters · ground.feeds.grow": [
+   "LC-2",
+   "You find that help still there each time you reach for it, because the {g} underneath keeps feeding the {e}.",
+   ""
+  ],
+  "tpl_chapters · ground.feeds.grow.lived": [
+   "LC-2",
+   "You had that help to hand all the way through, because the {g} underneath kept feeding the {e}.",
+   ""
+  ],
+  "tpl_chapters · ground.feeds.release": [
+   "LC-2",
+   "You notice the strain come back soon after each rest, because the {g} underneath keeps feeding the {e}.",
+   "The owner's sample, as written."
+  ],
+  "tpl_chapters · ground.feeds.release.lived": [
+   "LC-2",
+   "You saw the strain return after every break you took, because the {g} underneath went on feeding the {e}.",
+   ""
+  ],
+  "tpl_chapters · ground.drains.grow": [
+   "LC-2",
+   "You get a little less of that help than you count on, because the {g} underneath draws some of the {e} off.",
+   ""
+  ],
+  "tpl_chapters · ground.drains.grow.lived": [
+   "LC-2",
+   "You made do with a smaller share of that help back then, because the {g} underneath drew part of the {e} off.",
+   ""
+  ],
+  "tpl_chapters · ground.drains.release": [
+   "LC-2",
+   "You notice the strain ease a little as time goes on, since the {g} underneath draws the {e} off.",
+   ""
+  ],
+  "tpl_chapters · ground.drains.release.lived": [
+   "LC-2",
+   "You carried a little less of the strain each year, as the {g} underneath slowly drew the {e} off.",
+   ""
+  ],
+  "tpl_chapters · ground.presses.grow": [
+   "LC-2",
+   "You put in some effort of your own to use that help, because the {e} is busy holding down the {g} underneath.",
+   ""
+  ],
+  "tpl_chapters · ground.presses.grow.lived": [
+   "LC-2 + MINOR LC-m36",
+   "You worked a little harder for that help in those years, because the {e} spent some of its strength holding down the {g} underneath.",
+   "The owner's sample, as written."
+  ],
+  "tpl_chapters · ground.presses.release": [
+   "LC-2",
+   "You carry a lighter strain than you would otherwise, because the {e} uses up force holding down the {g} underneath.",
+   ""
+  ],
+  "tpl_chapters · ground.presses.release.lived": [
+   "LC-2 + MINOR LC-m48",
+   "You met a lighter strain in those years, since the {e} spent force keeping the {g} underneath held down.",
+   "\"paid in force\" was not an English idiom (LC-m48)."
+  ],
+  "tpl_chapters · ground.resists.grow": [
+   "LC-2",
+   "You work for that help before it reaches you, because the {g} underneath pushes back against the {e}.",
+   ""
+  ],
+  "tpl_chapters · ground.resists.grow.lived": [
+   "LC-2",
+   "In those years you earned that help piece by piece, because the {g} underneath pushed back against the {e}.",
+   ""
+  ],
+  "tpl_chapters · ground.resists.release": [
+   "LC-2",
+   "You find the strain has less grip on you than it could, since the {e} has the {g} underneath pushing back against it.",
+   ""
+  ],
+  "tpl_chapters · ground.resists.release.lived": [
+   "LC-2 + MINOR LC-m47",
+   "You faced the strain back then with some of its force gone, because the {g} underneath kept pushing back against the {e}.",
+   "\"while the two fought\" had nothing to point to on first read (LC-m47)."
+  ],
+  "tpl_chapters · ground.matches.grow": [
+   "LC-2 + LC-4",
+   "You get that help at full strength, because the {g} underneath matches the {e} above and adds to it.",
+   "\"the whole of the {e}\" is one of the phrases LC-B9 names."
+  ],
+  "tpl_chapters · ground.matches.grow.lived": [
+   "LC-2 + LC-4 + MINOR LC-m33",
+   "You had the whole of that help to use, because the {g} underneath matched the {e} on top and doubled it.",
+   "\"the Fire below matched the Fire\" named one thing twice (LC-m33); the line now reads with any element in both slots."
+  ],
+  "tpl_chapters · ground.matches.release": [
+   "LC-2 + LC-4 + MINOR LC-m59",
+   "You get no let-up in the strain, because the {g} underneath matches the {e} over it and pulls the same way.",
+   "\"softer layer\" and \"at the root\" were two pictures with no plain meaning after them (LC-m59)."
+  ],
+  "tpl_chapters · ground.matches.release.lived": [
+   "LC-2 + LC-4 + MINOR LC-m38",
+   "You met the strain at full strength through that time, since the {g} underneath matched the {e} above it.",
+   "The owner's sample, as written. Named a worst line (\"the shape of the Earth\")."
+  ],
+  "tpl_almanac · land.year.punish.month.late": [
+   "P-4",
+   "You find your work under a closer eye this year from the people who share it, and protect your goodwill by taking your time.",
+   "\"a slower pace\" reworded: \"pace\" stood a third time on three audit pages beside two of the owner's sample lines. Shared with Your Almanac's Year page."
+  ]
+ }
+}

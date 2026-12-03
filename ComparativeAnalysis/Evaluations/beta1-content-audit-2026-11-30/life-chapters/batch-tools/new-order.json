@@ -1,0 +1,37 @@
+{
+ "prefix": "ENERGY order · ",
+ "units": {
+  "decade.grow.early.now": [
+   "P-3",
+   "This decade {el} gives you Order that suits your chart, in clear rules at school and grown-ups who mean what they say. You like knowing the rules and do things properly. You take on a task at home or in class and keep at it until it is done.",
+   "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+   {
+    "old_from": "ENERGY order · decade.grow.now"
+   }
+  ],
+  "decade.release.early.now": [
+   "P-3",
+   "This decade {el} puts more Order on you than your chart wants, in strict marking, full timetables and grown-ups who expect a lot. You try hard to get everything right and worry when you slip. You breathe easier when you slow one piece of work right down and say which tasks are not yours.",
+   "Resolver (chaptersResolve.js, the decade key): when the reader is under 16 (`minor`) and the decade is the current one, read `ENERGY <fn> · decade.<dir>.early.now` before `decade.<dir>.now`. Kind decade_now.",
+   {
+    "old_from": "ENERGY order · decade.release.now"
+   }
+  ],
+  "decade.grow.teen.a": [
+   "LC-3",
+   "You met {el} in those years in exams, a timetable and a teacher or coach who expected your best. You liked a clear target and worked steadily toward it.",
+   "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN).",
+   {
+    "old_from": "ENERGY order · decade.grow.lived.a"
+   }
+  ],
+  "decade.release.teen.a": [
+   "LC-3",
+   "In these years you answered to {el} through strict marking, exam dates and adults who set your timetable. You got through by keeping a pace of your own outside school hours.",
+   "Resolver (chaptersResolve.js, the decade key): a lived decade whose startAge is 11 to 15 reads `ENERGY <fn> · decade.<dir>.teen.a` before `decade.<dir>.lived.<a/b>` (today `early` is startAge 10 or younger in the Early Chapter, and 11 to 15 falls through to the adult lived line). Only one decade can start at 11 to 15, so there is no `.b`. Kind decade_energy. The gate needs `teen` added to its tense list and its child-word check (EARLY_BAN). The owner's sample, as written.",
+   {
+    "old_from": "ENERGY order · decade.release.lived.a"
+   }
+  ]
+ }
+}

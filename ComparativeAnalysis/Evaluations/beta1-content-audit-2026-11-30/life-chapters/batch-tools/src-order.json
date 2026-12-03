@@ -1,0 +1,295 @@
+{
+ "prefix": "ENERGY order · ",
+ "units": {
+  "chapter.day.grow.coming": [
+   "MINOR LC-m40",
+   "From your mid-thirties you meet {el} at home, the energy of Order, and your chart leans into it. You give the household a firmer shape, with a partner who keeps you to your word and duties that frame the week. You settle into it, and the relief surprises you.",
+   "Two chapters in a row on one page closed their first sentence on \"and your chart is ready for it\"."
+  ],
+  "chapter.day.grow.lived": [
+   "P-1 + LC-4",
+   "From your mid-thirties to your late forties you made your home with {el}, the energy of Order, whose firm hand your chart welcomed. You kept the agreements you made at home and did each task on the day you had named. You came away with a household in good order and a reputation for doing what you said.",
+   "The owner's sample, as written."
+  ],
+  "chapter.day.grow.now": [
+   "P-1",
+   "Since your mid-thirties you have kept house with {el}, the energy of Order, which your chart welcomes. You hold a clear place there, with duties that are plainly yours and habits that hold the week together. Each morning you know what the day asks of you, and the week stands straighter for it.",
+   "\"a partner who counts on you\" stated a partner."
+  ],
+  "chapter.day.release.coming": [
+   "LC-4 + LC-6",
+   "From your mid-thirties you keep a household with {el}, the energy of Order, against the grain of your chart. You face obligation on obligation, a partner's expectations and a calendar that rarely clears. You keep your temper where others lose theirs by leaving one day a week that nobody else fills.",
+   "Beyond the ten named units: \"run a household on {el}\" fails the LC-4 gate rule. The carry was \"time alone in a corner of your own\"; Order keeps time that is the reader's. A coming line keeps \"a partner\"."
+  ],
+  "chapter.day.release.lived": [
+   "P-1 + LC-4 + LC-6",
+   "Between your mid-thirties and your late forties you ran a home with {el}, the energy of Order, though it worked against your chart. You met duties at home, standards set by others and a household that expected you on time. You learned to work at your own speed and to put down duties that belonged to others.",
+   "\"a partner's standards\" stated a partner. \"lived under {el}\" fails the LC-4 gate rule. The carry was \"an hour each evening for yourself\"."
+  ],
+  "chapter.day.release.now": [
+   "P-1 + LC-4 + LC-6",
+   "Since your mid-thirties you have lived at home with {el}, the energy of Order, which works against your chart. You answer to duties at home, to other people's standards and to a household that runs to the clock. You bend more than you would choose, then take back your own pace on the evenings you keep free.",
+   "The owner's sample, as written."
+  ],
+  "chapter.hour.release.coming": [
+   "P-4",
+   "From your late forties duty follows you in the form of {el}, the energy of Order, though your chart would rather do without it. You answer for a name you are expected to uphold and for the people after you. You find time for something of your own, and the weight is lighter on the days you do.",
+   "\"quiet hours\" becomes \"time\" (carry cap on \"quiet\" and \"hour\")."
+  ],
+  "chapter.hour.release.now": [
+   "P-4",
+   "Since your late forties you have answered to {el}, the energy of Order, and your chart leans the other way. You are the one held responsible for what you built and for how the people after you turn out. You turn down the smaller claims and find a freedom in no longer having the final word.",
+   "\"more of it than your chart can use\" reworded so the clause is not on a page a third time. The carry already refuses a claim."
+  ],
+  "chapter.month.grow.now": [
+   "MINOR LC-m02",
+   "Since your late teens you have lived with {el}, the energy of Order, and you do your best work inside its clear lines. You take on set tasks at work and in study, and answer to people who hold you to account. You learn a little more of who you are with each role you take on.",
+   "\"You have earned titles at work\" was a claim a reader of 20 has not lived, and the last sentence had \"Each role\" as its subject. The first sentence is the owner's F A line, kept word for word."
+  ],
+  "chapter.month.release.coming": [
+   "LC-4",
+   "From your late teens you meet {el} as the energy of Order wherever you work or study, and your chart pushes back against it. You work for people who watch closely, with a calendar that seldom clears. You stay yourself on the evenings you spend with an old friend, far from any title.",
+   "Beyond the ten named units: \"come under {el}\" fails the LC-4 gate rule. Only the first sentence changes."
+  ],
+  "chapter.month.release.lived": [
+   "LC-4",
+   "From your late teens to your mid-thirties you answered to {el} at work, the energy of Order, and your chart chafed against it. You met tight rules and managers who watched closely, and bending to fit cost you more than you showed. You stayed level with loyal friends beside you and came out able to stand firm under pressure.",
+   "Beyond the ten named units: \"worked under {el}\" fails the LC-4 gate rule. Only the first sentence changes."
+  ],
+  "chapter.month.release.now": [
+   "LC-4",
+   "Since your late teens your work and study have put you up against {el}, the energy of Order, in a chart that does better without it. You answer to managers, tutors and deadlines that rarely let up. With friends who knew you before any of it, you keep a part of yourself that no role can claim.",
+   "Beyond the ten named units: \"worked and studied under {el}\" fails the LC-4 gate rule. Only the first sentence changes."
+  ],
+  "chapter.year.release.now": [
+   "LC-4 + P-4",
+   "Since your first years {el} has set a high bar for you as the energy of Order, and your chart does better with less. You keep strict hours and chase marks that do not seem high enough. You breathe out on the days a kind friend makes you laugh at all of it.",
+   "\"under {el}\" fails the LC-4 gate rule, and \"more than your chart can use\" is reworded (capped per page)."
+  ],
+  "chapter_manual.grow": [
+   "LC-1",
+   "You have Order to work inside this chapter, a frame your chart is glad of. You do your hardest and best work when you take a clear role and hold to firm dates.",
+   "The reader is the subject and the energy is named."
+  ],
+  "chapter_manual.release": [
+   "LC-1 + LC-6",
+   "You answer to more Order this chapter than your chart can use, set mostly by others. You hold up best when you slow to your own pace and refuse one claim that is not yours.",
+   "The owner's sample, as written."
+  ],
+  "chapter_domain.Career.grow": [
+   "P-4",
+   "In Career, you do well in a role with clear duties rather than a free hand, and you earn a name for keeping your promises.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Career.release": [
+   "LC-6 + P-4",
+   "In Career, you work best at a pace you set yourself, with fewer people to answer to and without the tasks that belong to someone else.",
+   "The owner's sample, as written."
+  ],
+  "chapter_domain.Family.grow": [
+   "P-4",
+   "At home, you favour set routines over loose ones, and what you decide becomes the way the household runs.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Family.release": [
+   "P-4",
+   "At home, you relax in a house that forgives a little mess, letting small things slide instead of keeping every standard.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Growth.grow": [
+   "P-4",
+   "In Growth, you rise fastest against a clear standard, when someone you respect tests what you know instead of leaving you to guess at your progress.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Growth.release": [
+   "P-4",
+   "In Growth, you learn in your own time instead of chasing approval, and grow most in places where your work goes unmarked.",
+   "\"this chapter\" dropped. \"at your own pace\" reworded, since the Career line and the manual beside it carry \"pace\" already."
+  ],
+  "chapter_domain.Health.grow": [
+   "P-4",
+   "In Health, you have more energy once your days run to a pattern, with regular meals and set times instead of grazing.",
+   "\"this chapter\" dropped; \"set hours\" reworded (carry cap on \"hour\")."
+  ],
+  "chapter_domain.Health.release": [
+   "P-4",
+   "In Health, you recover faster by resting instead of testing how much strain you will stand.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Love.grow": [
+   "P-4",
+   "In Love, you feel safest when you and a partner make firm plans and agree on how the house runs.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Love.release": [
+   "P-4",
+   "In Love, you stay close by saying no out loud and disagreeing in the open, instead of going along in silence.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Mind.grow": [
+   "P-4",
+   "In your thinking, you get further with a clear method than with loose ideas, given a plain goal and a date to meet it.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Mind.release": [
+   "P-4",
+   "In your thinking, you trust your own judgement over other people's expectations, and think most freely on an afternoon that belongs only to you.",
+   "\"this chapter\" dropped, and \"alone\" with it (carry cap)."
+  ],
+  "chapter_domain.Social.grow": [
+   "P-4",
+   "With friends, you value people who turn up on time more than people who keep you amused, and groups with a purpose give you standing.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Social.release": [
+   "P-4",
+   "With friends, you prefer easy company to clubs with duties, and you recover from a demanding week among people who want no formality from you.",
+   "\"this chapter\" dropped."
+  ],
+  "chapter_domain.Wealth.grow": [
+   "P-4 + MINOR LC-m56",
+   "In Wealth, you build from sums you count on, money that arrives on a fixed day rather than by a gamble.",
+   "\"this chapter\" read as the object of \"build\", and \"rather than a gamble\" was not parallel (LC-m56)."
+  ],
+  "chapter_domain.Wealth.release": [
+   "P-4",
+   "In Wealth, you breathe easier with fewer loans and contracts in your name and money you control rather than money tied to someone else's terms.",
+   "\"this chapter\" dropped."
+  ],
+  "decade.grow.coming.a": [
+   "P-4",
+   "You meet {el} in that decade as pressure you put to use, a hard deadline or a role with stakes. You think more clearly with the clock running.",
+   "\"this decade\" on a coming decade."
+  ],
+  "decade.grow.coming.b": [
+   "P-4",
+   "When that decade comes {el} gives you a reputation that arrives before you do, with people who expect you to lead. You take charge when asked and learn what leading costs you in evenings and patience.",
+   "\"this decade\" on a coming decade."
+  ],
+  "decade.grow.late.coming.a": [
+   "P-4",
+   "Over that decade you settle into {el} as an order to your days, with a place for each thing and a reason to rise early. You keep the rhythm for your own sake, and it steadies you.",
+   "\"this decade\" on a coming decade."
+  ],
+  "decade.grow.late.coming.b": [
+   "P-4",
+   "{el} comes to you in that decade through a name people respect, as friends and younger relatives turn to you for a fair word. You answer plainly, and your judgement settles more than one quarrel.",
+   "\"this decade\" on a coming decade."
+  ],
+  "decade.grow.late.lived.b": [
+   "LC-4",
+   "You knew {el} in these years as a role, keeping a club, a garden plot or a family gathering in order. You liked the shape it gave your week and the people who relied on you.",
+   "Beyond the ten named units: \"took on {el}\" reads as a boat with Water in the slot. Only the verb changes."
+  ],
+  "decade.grow.lived.b": [
+   "LC-4",
+   "You met {el} in these years in reviews, deadlines and people checking what you made. You did your best under that pressure, and your name began to carry weight.",
+   "One of the ten named units: \"You worked under Fire in these years\"."
+  ],
+  "decade.release.coming.a": [
+   "P-4",
+   "In that decade you face {el} in deadlines that stack up and people above you who want more. You lean on a quiet home and real rest, and go back to the pressure fresher than those around you.",
+   "The owner's sample, as written."
+  ],
+  "decade.release.coming.b": [
+   "P-4",
+   "Your name goes on more things in that decade as {el} turns a brighter spotlight on you, with people watching how you handle them. You get through by saying no to the jobs that belong to other people.",
+   "\"this decade\" on a coming decade."
+  ],
+  "decade.release.early.a": [
+   "LC-4 + P-4",
+   "In your school years you lived with {el} as strict rules and grown-ups who were quick to correct you. You kept a corner of calm for yourself, a place nobody else set the rules for.",
+   "\"lived under {el}\" fails the LC-4 gate rule. \"a quiet place that was yours alone\" reworded (carry cap on \"quiet\" and \"alone\")."
+  ],
+  "decade.release.late.coming.a": [
+   "P-4 + LC-4",
+   "You hold {el} in that decade in the form of a role, keeping everyone else's plans in order. You meet it in your own time and turn down whatever belongs to someone else.",
+   "\"this decade\" on a coming decade, and \"take on {el}\" goes (LC-4)."
+  ],
+  "decade.release.late.coming.b": [
+   "P-4",
+   "{el} hands you a name to live up to in that decade, with eyes on how you carry it. You set it down each evening with someone close who wants you and not your name.",
+   "\"this decade\" on a coming decade. The last sentence was named a best line and is kept word for word."
+  ],
+  "decade.release.late.now": [
+   "LC-6",
+   "Duties land on you this decade because others expect you to take them, and they come with {el}, an Order that works against your chart. You fill the family calendar while other people decide how fast it turns. You get by on mornings you keep unbooked and one friend who lets you be idle.",
+   "\"a walk most mornings\" was not Order's carry; Order keeps time that is the reader's."
+  ],
+  "decade.release.now": [
+   "P-4 + LC-6",
+   "This decade you live with {el}, an Order your chart does better without, in deadlines and people who judge your work. You answer to pressure from several sides at once. You get through by handing back the tasks that are not yours and keeping your weekends unbooked.",
+   "\"more Order than your chart can use\" reworded (the manual and the year line keep the clause, so a third use is avoided). The close refuses a claim; \"pace\" is on the manual and Career lines beside it."
+  ],
+  "year.even": [
+   "P-4 + MINOR LC-m61",
+   "All year you live with {el}, the energy of Order, neither a prop nor a burden for your chart. You keep your duties at their usual size and notice which of them you would choose again.",
+   "Year opener varied. The close gives a level year one thing to notice."
+  ],
+  "year.even.b": [
+   "P-4",
+   "You keep {el}, the energy of Order, for another year as a steady frame for your chart. You hold last year's roles at the same size, with no new title to chase and none to defend.",
+   "\"a second year running\" varied."
+  ],
+  "year.grow": [
+   "P-4",
+   "All year you keep to {el}, the energy of Order, a firm frame your chart leans on. You take on a role with clear edges, where others know what to bring you.",
+   "Year opener varied."
+  ],
+  "year.grow.b": [
+   "P-4",
+   "You have Order from {el} for one more year, and the frame holds. You let last year's duties settle into habit and give the newer parts of the role your full attention.",
+   "\"a second year running\" varied. The reader is now the subject of the whole last sentence."
+  ],
+  "year.heavy": [
+   "P-4 + LC-6",
+   "All year you answer to {el}, the energy of Order, more duty than your chart can use. You meet claims on your time from above and the side, then set your own pace for an evening or talk with someone close.",
+   "The owner's sample, as written. (LC-m34 asked for \"from above and from the side\"; the sample keeps \"from above and the side\", so it stands.)"
+  ],
+  "year.heavy.b": [
+   "P-4",
+   "You carry {el}, the energy of Order, into a second year and the weight does not lift. You meet the same demands again and guard a few unhurried hours each week on purpose.",
+   "The owner's sample, as written."
+  ],
+  "year.need": [
+   "P-4 + MINOR LC-m20",
+   "All year you meet {el}, the energy of Order and a frame your chart runs short of. You give your strength a shape inside clear tasks and fair rules and keep your word in the small things.",
+   "\"as people learn to count on your word\" told a reader of 81 that people were only now learning to trust them (LC-m20)."
+  ],
+  "year.need.b": [
+   "P-4 + MINOR LC-m42",
+   "{el} stays with you for a second year, the energy of Order that your chart wants. You grow used to the role you took on last year and put your name to work done well.",
+   "\"A role settling into its proper size\" was nothing a reader could picture (LC-m42)."
+  ],
+  "favours.decade.Family.grow": [
+   "MINOR LC-m52",
+   "Keeping your word at home|winning a point",
+   "The lean phrase had no verb sense."
+  ],
+  "favours.decade.Growth.grow": [
+   "MINOR LC-m06",
+   "A standard to meet|a path of your own",
+   "\"A title to earn\" fitted neither a child of 11 nor a reader of 67."
+  ],
+  "favours.decade.Social.release": [
+   "MINOR LC-m29",
+   "Friends with no agenda|people who want something",
+   "A reader of 80 has no contacts from work."
+  ],
+  "decade.grow.lived.a": [
+   "P-4",
+   "You lived with {el} in these years through a role with a title, a place in an organisation that gave your days a shape. You kept your word to the people above you, and they noticed.",
+   "Opener varied: \"In these years\" opened a third decade line on the audit pages."
+  ],
+  "decade.release.lived.b": [
+   "P-4",
+   "You lived with {el} through obligations you did not choose, roles that others expected you to fill. You talked things over with a friend who listened, and took your own time over each of them.",
+   "\"kept your own pace\" (the tweak of 2026-12-01) reworded, since \"pace\" stood a third time on the audit pages. Still Order's carry: time that is the reader's."
+  ],
+  "decade.release.late.lived.a": [
+   "P-4",
+   "{el} came in these years as duties to the people after you and a calendar others filled. You learned to say no without guilt and kept one day a week for yourself.",
+   "Opener varied: \"In these years\" opened a third decade line on the audit pages."
+  ]
+ }
+}

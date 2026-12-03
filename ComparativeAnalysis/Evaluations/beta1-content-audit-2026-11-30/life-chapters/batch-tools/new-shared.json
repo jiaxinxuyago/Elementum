@@ -1,0 +1,310 @@
+{
+ "prefix": "TEMPLATED ",
+ "units": {
+  "tpl_almanac · land.year.bind.year.early": [
+   "P-3",
+   "You spend more time beside a grown-up in your family this year, and listen to the stories they tell.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.bind.year"
+   }
+  ],
+  "tpl_almanac · land.year.bind.month.early": [
+   "P-3",
+   "You tie yourself more closely to a class, a team or a group of friends this year, and turn up for them each week.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.bind.month"
+   }
+  ],
+  "tpl_almanac · land.year.bind.day.early": [
+   "P-3",
+   "You grow closer to the people you live with this year, and take a bigger part in how the days at home go.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.bind.day"
+   }
+  ],
+  "tpl_almanac · land.year.clash.year.early": [
+   "P-3",
+   "You meet a sudden change in how the grown-ups in your family arrange things this year, and ask your questions out loud.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.clash.year"
+   }
+  ],
+  "tpl_almanac · land.year.clash.month.early": [
+   "P-3",
+   "You find school changing sharply around you this year, in a class or among friends, and take it one week at a time.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page. The owner's sample, as written. It fails the Almanac gate's H1 check on \"around you\" (the check reads any \"around you\" as the reader not acting, although the reader finds and takes here).",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.clash.month",
+    "alt": "You find school changing sharply this year, in a class or among friends, and take it one week at a time."
+   }
+  ],
+  "tpl_almanac · land.year.clash.day.early": [
+   "P-3",
+   "You meet a strong push this year to change something in your daily life at home, and give yourself time to get used to it.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.clash.day"
+   }
+  ],
+  "tpl_almanac · land.year.punish.year.early": [
+   "P-3",
+   "You come in for closer watching from older relatives this year, and keep your temper by asking what they want.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.punish.year"
+   }
+  ],
+  "tpl_almanac · land.year.punish.month.early": [
+   "P-3",
+   "You get your work at school checked more strictly this year, with small slips picked up, and take it one piece of homework after another.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.punish.month"
+   }
+  ],
+  "tpl_almanac · land.year.punish.day.early": [
+   "P-3",
+   "You run into small rubs with the people at home this year, the same ones again and again, and cool off before you answer.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.punish.day"
+   }
+  ],
+  "tpl_almanac · land.year.harm.year.early": [
+   "P-3",
+   "You notice an older relative grow a little distant this year, and stay kind on the days you see them.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.harm.year"
+   }
+  ],
+  "tpl_almanac · land.year.harm.month.early": [
+   "P-3",
+   "You notice a friendship or a class at school going sour quietly this year, and spend your breaks where you get a welcome.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.harm.month"
+   }
+  ],
+  "tpl_almanac · land.year.harm.day.early": [
+   "P-3",
+   "You sense a small hurt at home going unspoken this year, and name the trouble before it grows.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.harm.day"
+   }
+  ],
+  "tpl_almanac · land.year.frame.year.early": [
+   "P-3",
+   "You get pulled into a plan your whole family shares this year, and choose a part in it that you want to do.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.frame.year"
+   }
+  ],
+  "tpl_almanac · land.year.frame.month.early": [
+   "P-3",
+   "You find classmates and friends gathering around a shared plan this year, and decide what to bring to it.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.frame.month"
+   }
+  ],
+  "tpl_almanac · land.year.frame.day.early": [
+   "P-3",
+   "You see more people coming and going through your home this year, and find where your own corner fits among them.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.frame.day"
+   }
+  ],
+  "tpl_almanac · land.year.repeat.year.early": [
+   "P-3",
+   "You go back to an old family habit or an old argument this year, and look at it again with older eyes.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.repeat.year"
+   }
+  ],
+  "tpl_almanac · land.year.repeat.month.early": [
+   "P-3",
+   "You meet a lesson or a skill you thought you had finished with again this year, and try it more slowly than before.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.repeat.month"
+   }
+  ],
+  "tpl_almanac · land.year.repeat.day.early": [
+   "P-3",
+   "You pick up an old habit of your own again at home this year, then decide whether to keep it.",
+   "Resolver (chaptersResolve.js, the year landing; Your Almanac's almanacResolve.js reads the same key): for a year lived under 16 (`under`), read `land.year.<kind>.<gate>.early` in place of the base line. Today the P-3 code hides the landing in such a year (`b = under ? null : b0`); with these lines written it can show the bond again for the Year, Month and Day Gates and keep hiding the Hour Gate. Your Almanac has to pass the reader's age, as it does for `.late`. Kind land. Shared with Your Almanac's Year page.",
+   {
+    "old_from": "TEMPLATED tpl_almanac · land.year.repeat.day"
+   }
+  ],
+  "tpl_almanac · land.year.frame.day.b": [
+   "LC-2",
+   "You find more people looking to your home this year, then keep some evenings for yourself.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.frame.hour.b": [
+   "LC-2",
+   "You see the people after you pulling together around one aim this year, and add your effort where they ask for it.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.frame.month.b": [
+   "LC-2",
+   "You watch support collect around something you are working on this year, and share the lead with those who offer help.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.frame.month.late.b": [
+   "LC-2",
+   "You find others rallying to work you care about this year, and pass part of it to those who want to learn.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.frame.year.b": [
+   "LC-2",
+   "You find your older relatives rallying around one family matter this year, and say plainly how much of it is yours to do.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.frame.year.late.b": [
+   "LC-2",
+   "You are asked into a plan that gathers your wider family this year, and give it the time you choose.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.punish.day.b": [
+   "LC-2",
+   "You meet the same small rub at home again and again this year, and let one point go each week.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.punish.hour.b": [
+   "LC-2",
+   "You find someone younger pressing against your standards this year, and explain each one once, calmly.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.punish.month.b": [
+   "LC-2",
+   "You have your work measured against a stricter rule this year, and check each piece before it leaves you.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.punish.month.late.b": [
+   "LC-2",
+   "You notice the people who share your work looking harder at it this year, and answer each question without hurry.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.punish.year.b": [
+   "LC-2",
+   "You meet firm expectations this year from the older generation, and pick the ones you will answer.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_almanac · land.year.punish.year.late.b": [
+   "LC-2",
+   "You find an old family rule pressing again this year, and decide calmly how much of it still holds.",
+   "Resolver (chaptersResolve.js, the year landing): when the same landing key has already been read on an earlier year card of the page, read `<key>.b`, with the base line as fallback. Your Almanac's Year page shows one year, so it keeps the base line. Kind land."
+  ],
+  "tpl_chapters · ground.feeds.grow.b": [
+   "LC-2",
+   "You draw on that help again and it is not used up, since the {e} is fed by the {g} underneath.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.feeds.grow.lived.b": [
+   "LC-2",
+   "You kept finding that help when you went back for it, since the {g} underneath never stopped feeding the {e}.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.feeds.release.b": [
+   "LC-2",
+   "You find the strain refilled here as fast as you ease it, with the {g} underneath feeding the {e} all the while.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.feeds.release.lived.b": [
+   "LC-2",
+   "You put the strain down and found it waiting, while the {g} underneath fed the {e} again and again.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.drains.grow.b": [
+   "LC-2",
+   "You have that help in a slightly smaller measure here, since some of the {e} is drawn off by the {g} underneath.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.drains.grow.lived.b": [
+   "LC-2",
+   "You had somewhat less of that help to spend then, with the {g} underneath drawing off a share of the {e}.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.drains.release.b": [
+   "LC-2",
+   "You find the strain thinner here than it first looks, as the {g} underneath draws off the {e} bit by bit.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.drains.release.lived.b": [
+   "LC-2",
+   "You watched the strain thin out over that stretch, once the {g} underneath had drawn off enough of the {e}.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.presses.grow.b": [
+   "LC-2",
+   "You do part of the work yourself here before that help arrives, because holding down the {g} underneath keeps the {e} occupied.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.presses.grow.lived.b": [
+   "LC-2",
+   "You topped up that help with work of your own then, since holding down the {g} underneath took some of the {e}.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.presses.release.b": [
+   "LC-2",
+   "You have less of the strain to answer here, with the {e} kept busy by the {g} underneath that it holds down.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.presses.release.lived.b": [
+   "LC-2",
+   "You had an easier time of the strain then, as the {e} wore itself out on the {g} underneath it held down.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.resists.grow.b": [
+   "LC-2",
+   "You push a little for that help here too, since the {e} meets the {g} underneath pushing back.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.resists.grow.lived.b": [
+   "LC-2",
+   "You pushed for that help then as well, with the {g} underneath set against the {e} and pushing back.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.resists.release.b": [
+   "LC-2",
+   "You get some relief from the strain here, as the {g} underneath pushes back and takes the edge off the {e}.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.resists.release.lived.b": [
+   "LC-2",
+   "You were spared part of the strain then, once the {g} underneath pushed back and blunted the {e}.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.matches.grow.b": [
+   "LC-2",
+   "You have that help undiluted here, since the {g} underneath is the same energy as the {e}.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.matches.grow.lived.b": [
+   "LC-2",
+   "You had that help in full then, with the {e} and the {g} underneath made of one energy.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.matches.release.b": [
+   "LC-2",
+   "You meet the strain here with nothing to soften it, as the {e} sits on a matching {g} underneath.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ],
+  "tpl_chapters · ground.matches.release.lived.b": [
+   "LC-2",
+   "You took the strain undivided then, since the {e} was matched all the way down by the {g} underneath.",
+   "Resolver (chaptersResolve.js, `groundKeys` and `unit`): keep a per-page count of the ground keys read (the chapters in order, then the current decade); the second use of a key reads `<key>.b`, with the base line as fallback. On the 109 audit pages a ground key is read twice on 31 page-keys and three times on 5 (presses.grow twice, matches.release, resists.grow, feeds.release); a third use goes back to the base line unless a `.c` line is written for those four keys, which this batch does not do. Kind ground."
+  ]
+ }
+}
