@@ -323,7 +323,10 @@ The owner's rule of thumb, ruled A the same day: a hub is tiles and thumbnails w
 
 - **Vocabulary:** `Elementum_App/src/components/shared/paperPage.css`.
 - **Applied, first round (commit ecc3159):** the five energy pages (two tiles, two paper pages each), the Day Master reading (six paper pages), the Almanac day (two tiles, two paper pages), the Almanac year (three tiles, three paper pages).
-- **Applied, second round:** the Almanac hub and month, the domains, the Life Chapters, the Stars, the Energy Blueprint and compatibility.
+- **Applied, second round (commits aa6fd5b, 0129207, 4f61866):** the Almanac hub (four tiles, one picture collection from approved paintings: `almanac/periodArt.js`) and month, the domains, the Life Chapters, the Stars, the Energy Blueprint and compatibility. Every hub is tiles and every reading is paper.
+- **Icons for the day measures (IC1):** five symbols in the line of the domain icons, in `ReadingSprite.jsx`, `almanac/dayMeasureIcons.js` and the library's iconography page.
+- **The remedy on the energy pages (EP5):** the function tile closes on the Grow it or Release it pill and a remedy teaser. The function's page closes on a remedy section placed from the database readings, with no word changed.
+- **A proposal awaiting the owner (WM1):** the tie played on the wheel while an energy is lit (`journey/wheelRelation.css`). The resting wheel is untouched.
 - **The relation mark (EP3, ruled A):** the bleed and the cut, with a loop for each of the ten ties (MO1). The seal, the stroke and the stack were drawn beside it and deleted on the ruling.
 - **Open beside it:** DMR5, AD4, AD5, YC4, YC5, GD15 (see the plan).
 

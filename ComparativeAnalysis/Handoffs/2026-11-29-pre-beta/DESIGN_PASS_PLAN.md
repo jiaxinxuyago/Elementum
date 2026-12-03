@@ -723,3 +723,16 @@ The owner's words, sent with the Earth page (the two tiles marked) and the Earth
 - **EP5c.** The try line and the state's turn (the prescriptive diagnosis) left the energy's page. The function's page now closes on a remedy section, all from the database and placed without rewording: the turn, then for an energy to release the energy to seek as a door and the remedy's paragraph, for an energy to grow the advice and the edge with its three parts of life as doors, then the one thing to try. The advice and remedy paragraphs (`advise_friction`, `advise_catalyst`) had not been shown since the energy journey went live.
 - **EP5d.** On 390x844 the function tile ends at 759 against a tab bar at 768, with a two-line teaser. On 390x667 it ends at 695 against 591, so the page scrolls 104 px.
 - **EP5e, said plainly.** No word in the station was changed. The remedy readings were applied as written. What a polish would touch, for the owner to rule: on some function pages the turn's closing action, the advice's actions and the try line give three or four things to do (for Fire as Order: "Take on one deadline you did not set", "Join one team this month", "Volunteer for the most visible job", "Take on one commitment someone else will hold you to").
+
+### Delivered, 2026-12-03 (second round)
+
+- Pushed as `ced8874` (the mark in motion, the library and documents), `aa6fd5b` (compatibility), `0129207` (the Almanac hub and month, icons, the four Guidance readings, the wheel prototype) and `4f61866` (the remedy). Every push passed lint, the engine regression, the build, the full check, the journey sweep (17 of 17) and the route sweep, and the older design was checked to render with the switch off. Both deploy runs succeeded for each.
+- The App Map, second edition, at the same link: https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J (Version 2). Seventeen journeys, 159 screens, the relation mark live in the page, four recordings of the wheel prototype, the picture collection, the five icons, eight rulings, a plain not-done list.
+- Rulings put to the owner: WM1, EP5e, UX-R1b, and still open AD4, AD5, YC4, DMR5, GD15.
+
+### More content asks from the second round (for the coordinator)
+
+5. **Compatibility measures, a line per band.** Six measures by three bands. Ease, Spark and Closeness usually show their name and standing only.
+6. **Month parts, a full line each.** Most parts of a month have only the "X over Y" pair.
+7. **The pair readings in compatibility** still carry dashes and the phrase "five-element system" (existing corpus).
+8. **EP5e, if the owner rules B:** trim where the turn, the advice and the try line of one function page each name an action.
