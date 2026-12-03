@@ -56,6 +56,7 @@ import { LeafReader } from '../../journey/V5Reader.jsx';
 import { CmIcon } from './compatMeasureIcons.jsx';
 import { useCircle, seatOf, CircleSeats } from './CompatCircle.jsx';
 import '../../journey/relationMark.css';
+import { viewTurn } from '../../shared/viewTurn.js';
 
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
 // MMR-3 A (owner 2026-12-03): the ring's number is computed from the five measures (engine/compatMetrics.js ringNumber),
@@ -192,7 +193,7 @@ export default function CompatB1({ result, tier, onAdd, onUnlock, onUpgradeAdvis
     mo.observe(body, { attributes: true, attributeFilter: ['data-lf-off'], subtree: true });
     return () => mo.disconnect();
   }, [view]);
-  const open = (v) => { setWhy(false); setView(v); };
+  const open = (v) => { const f = () => { setWhy(false); setView(v); }; if (!viewTurn('open', f)) f(); };   // MO2: the reveal and its readings melt into each other
   const seeker = tier !== 'free'; const adv = tier === 'advisor';
 
   // ── the door: a hub of tiles ──

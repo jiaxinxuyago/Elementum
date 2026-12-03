@@ -33,6 +33,7 @@ import { PagedReading } from './AlmanacDayB1.jsx';
 import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 import './almanacMonthB1.css';
+import { viewTurn } from '../../shared/viewTurn.js';
 
 // the six parts of life the year measures (owner YC2). Growth and Social are read on the page when the month has a line for them.
 const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
@@ -71,7 +72,7 @@ export default function AlmanacMonthB1({ onBack, onOpenCodex, kit }) {
   if (!m) return <main className="al"><Back label="Almanac · Month" onBack={onBack} /></main>;
   const p = m.period; const seeker = isSeeker(tier); const adv = tier === 'advisor'; const L = m.landing;
   const eyebrow = `${fmt(p.start)} to ${fmt(p.end)} · ${/^[AEIOU]/.test(m.energy.el) ? 'an' : 'a'} ${m.energy.el} month`;
-  const open = (v) => { setWork(false); setView(v); };
+  const open = (v) => { const f = () => { setWork(false); setView(v); }; if (!viewTurn('open', f)) f(); };   // MO2: melts, as the day does
   const row = Object.fromEntries(m.domains.map((r) => [r.domain, r]));
   const six = SIX.map((d) => row[d]).filter(Boolean).sort((a, b) => byWeight(a, b) || SIX.indexOf(a.domain) - SIX.indexOf(b.domain));
   const has = (r) => !!(r.line?.text || (r.fav && !r.fav.draft));

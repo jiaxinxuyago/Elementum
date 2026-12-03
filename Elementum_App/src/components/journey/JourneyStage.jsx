@@ -18,7 +18,8 @@
 //     accounts stack lands — INF backlog).
 // ===================================================================
 
-import { useEffect, useMemo, useRef, useState, useCallback } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, useCallback } from 'react';
+import { viewTurn } from '../shared/viewTurn.js';
 import { IS_DEV_TOOLS } from '../../devtools.js';
 import { useReading } from '../reading/useReading.js';
 import { useChart } from '../../store/chartContext.jsx';
@@ -134,6 +135,8 @@ const DEPTH_SCREENS = ['domains', 'chapters', 'stars', 'blueprint'];
 // elementum.life from 2026-10-21 (the switch is in mergeFlag.js).
 // V5 (DES_15 R2): where each section page splits into cards, and what follows it
 // under the design switch the Stars and the Blueprint turn paper pages (`.dpp-page`, UI-A A, DepthViews.jsx)
+// MO2: a screen of the stage that changed inside a view transition has its own fade finished at once
+const finishScreens = (stage) => (stage || document).querySelectorAll('.jscreen').forEach((el) => el.getAnimations?.().forEach((a) => { if (a.animationName === 'moScreenIn' || a.transitionProperty) a.finish(); }));
 const V5_UNITS = { domains: '.dp-head, .dp-domgrid', chapters: DP2 ? '.dpp-page' : '.dp-head, .lc-chap, .lc-landpg, .lc-dec.now, .lc-years', stars: DP2 ? '.dpp-page' : '.dp-head, .dp-starcard, .dp-seats > .dp-seat', blueprint: DP2 ? '.dpp-page' : '.dp-head, .dp-bp' };
 const V5_TITLE = { domains: 'Your domains', chapters: 'Your life chapters', stars: 'Your stars', blueprint: 'Your energy blueprint' };
 const V5_ORDER = { domains: 'chapters', chapters: 'stars', stars: 'blueprint', blueprint: null };
@@ -255,7 +258,12 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
   }, []);
 
 
-  const goElement = useCallback((el) => { setElOpen(el); setPosOpen(null); setScreen('element'); if (V5_LIVE) markRead('energies'); }, []);
+  // MO2: the sheet and the wheel melt into the energy's page. This change set the screen itself and so cut in one frame.
+  const goElement = useCallback((el) => {
+    const f = () => { setElOpen(el); setPosOpen(null); setScreen('element'); };
+    if (!viewTurn('screen', f, () => finishScreens())) f();
+    if (V5_LIVE) markRead('energies');
+  }, []);
 
   // Dev-only: expose the in-journey element screen to the DevBar
   // (it is internal state, not a hash route), and broadcast the current
@@ -273,13 +281,21 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
     return () => { delete window.__journeyScreen; delete window.__journeyElOpen; };
   }, [screen, elOpen]);
   // Beta 1 (owner GD1 A): inside the Guidance tab the home of every page is the Guidance catalogue
+  // MO2: the stage's first screen arrives with the route, and the route already brings it in. Its own arrival
+  // animation on top of that made the screen fade twice, which read as a dip. It is finished before the first paint.
+  useLayoutEffect(() => {
+    if (!DP2) return;
+    stageRef.current?.querySelectorAll('.jscreen.active').forEach((el) => el.getAnimations?.().forEach((a) => { if (a.animationName === 'moScreenIn') a.finish(); }));
+  }, []);
   const goScreen = useCallback((asked) => {
     const name = hub && asked === 'catalogue' ? 'gcat' : asked;
+    const top = () => { const sw = stageRef.current?.querySelector(`.jscreen[data-screen="${name}"] .scrollwrap`); if (sw) sw.scrollTop = 0; };
+    // MO2: inside a view transition the old screen's picture fades off the new screen, which is whole underneath.
+    // The screens' own fades are finished at once so they do not run under it and thin the page out.
+    const settle = () => { top(); finishScreens(stageRef.current); };
+    if (viewTurn('screen', () => setScreen(name), settle)) return;
     setScreen(name);
-    requestAnimationFrame(() => {
-      const sw = stageRef.current?.querySelector(`.jscreen[data-screen="${name}"] .scrollwrap`);
-      if (sw) sw.scrollTop = 0;
-    });
+    requestAnimationFrame(top);
   }, [hub]);
 
   // (insToggle/folio retired with the beat-1 folio — its teaching lines

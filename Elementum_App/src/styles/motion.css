@@ -47,6 +47,22 @@
 /* ── the ceremony: the loading screen blooms to white, and the white melts off the page that follows ── */
 .mo-whiteout { position: absolute; inset: 0; z-index: 300; background: #fff; pointer-events: none; animation: moFadeOut 900ms cubic-bezier(.4,0,.2,1) 220ms both; }
 
+/* ── MO2 (owner 2026-12-03, "no glitches and blinks are allowed"): one page melts into the next (shared/viewTurn.js).
+   The picture of the old page fades while the new page fades in, at one pace, so what the two share (the paper, the
+   tab bar, a page's head) holds still and the paper is never bare. Only the dev build starts these transitions. ── */
+::view-transition { pointer-events: none; }
+/* The new page sits whole underneath and the picture of the old page fades off the top of it. Two half-clear layers
+   added together (the browser's default) washed the screen bright for a frame or two. One layer fading cannot. */
+@keyframes vtOldOut { from { opacity: 1; } to { opacity: 0; } }
+html[data-vt]::view-transition-group(root) { animation-duration: 200ms; }
+html[data-vt]::view-transition-new(root) { animation: none; mix-blend-mode: normal; opacity: 1; }
+html[data-vt]::view-transition-old(root) { animation: vtOldOut 200ms ease-out both; mix-blend-mode: normal; z-index: 1; }
+html[data-vt="route"]::view-transition-group(root) { animation-duration: 240ms; }
+html[data-vt="route"]::view-transition-old(root) { animation-duration: 240ms; }
+/* a screen that arrived this way keeps its small settle and leaves the fading to the transition */
+@keyframes el-screen-settle { from { transform: translateY(6px); } to { transform: none; } }
+.el-screen-settle { animation: el-screen-settle 260ms ease-out; }
+
 /* ── the card reader's progress line fills instead of jumping ── */
 .dp2 .lf-prog i { transition: background-color .3s ease-out; }
 

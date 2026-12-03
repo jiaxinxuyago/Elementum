@@ -122,7 +122,10 @@ async function wheelCentered(page) {
     if (!lb) return null;
     const r = lb.getBoundingClientRect();
     const el = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
-    return el ? (el.textContent || '').trim() : null;
+    // MO2: while one screen melts into the next (a view transition) a point lands on the document, not on the wheel.
+    // That is not a reading yet, so the caller keeps waiting.
+    if (!el || el === document.documentElement || el === document.body) return null;
+    return (el.textContent || '').trim();
   });
 }
 

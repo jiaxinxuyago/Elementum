@@ -36,6 +36,7 @@ import { DM_ICON, DM_SPRITE } from './dayMeasureIcons.js';
 import { LeafReader } from '../../journey/V5Reader.jsx';
 import '../../shared/paperPage.css';
 import './almanacDayB1.css';
+import { viewTurn } from '../../shared/viewTurn.js';
 
 // ── LS1, LS2, LS3 (owner 2026-12-03, dev only): the Almanac's readings, page by page, with guidance ──
 // "identity the long scroll reading pages in our app and avoid scroll down to new sections ... apply a different
@@ -114,24 +115,15 @@ export function PagedReading({ id, title, sections, next = null, Use, packKey = 
     const tap = t.closest('.lf-body') && !t.closest('button, a, input, select, textarea, summary, label, [role="button"]');
     if (nav || tap) toTop(e.currentTarget);
   };
-  // jump to the page that holds a section. The card reader has no door for this yet, so the event is sent for the day
-  // it has one ('lf-goto', the page's index), and until then its own buttons are pressed, out of sight, page by page.
+  // jump to the page that holds a section. The card reader takes the page's index ('lf-goto', V5Reader.jsx) and turns
+  // straight to it. MO2: the earlier stand-in, which pressed the reader's own buttons page by page, is gone. It raced
+  // the reader's own turn and showed a bare page on the way.
   const jump = (key, from) => {
     const hostEl = from?.closest?.('.alp-host'); const root = hostEl?.querySelector('.lf');
     const to = pages.findIndex((g) => g.some((i) => list[i].key === key));
     if (to < 0 || !root) return;
-    const at = () => root.querySelectorAll('.lf-prog i.on').length - 1;
+    toTop(hostEl);
     root.dispatchEvent(new CustomEvent('lf-goto', { detail: to }));
-    hostEl.classList.add('alp-jump'); let guard = 0; let wait = 0;
-    const done = () => { hostEl.classList.remove('alp-jump'); toTop(hostEl); };
-    const step = () => {
-      const c = at(); if (c === to || (guard += 1) > 80) return done();
-      const btn = root.querySelector(c < to ? 'button[aria-label="Next card"]' : 'button[aria-label="Previous card"]');
-      // pages laid a moment ago may not have reached the reader's own buttons yet: wait a few frames before giving up
-      if (!btn || btn.disabled) { if ((wait += 1) > 20) return done(); return requestAnimationFrame(step); }
-      wait = 0; btn.click(); return requestAnimationFrame(step);
-    };
-    requestAnimationFrame(step);
   };
   // a door that opens pages of its own (the Advisor's workings) names the first of them, and the reader turns to it once it is laid
   const went = React.useRef('');
@@ -248,7 +240,8 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
   const t = atNoon(date); const seeker = isSeeker(tier); const adv = tier === 'advisor'; const L = m.landing;
   const isToday = date === today; const when = isToday ? 'today' : 'this day';
   const eyebrow = `${WDL[t.getDay()]} ${fmt(date)} · ${/^[AEIOU]/.test(m.energy.el) ? 'an' : 'a'} ${m.energy.el} day`;
-  const open = (v) => { setWork(false); setWhy(false); setView(v); };
+  // MO2: the catalogue and a reading melt into each other. Before, one cut to the other and the page built from bare paper.
+  const open = (v) => { const f = () => { setWork(false); setWhy(false); setView(v); }; if (!viewTurn('open', f)) f(); };
   const pick = (d) => { setDate(d); open('cat'); };
   const bars = dx?.bars || [];
   const levels = bars.filter((b) => b.kind !== 'style');

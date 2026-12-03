@@ -1,4 +1,5 @@
-import React, { useState, useEffect, useRef, useTransition, Suspense, lazy } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef, useTransition, Suspense, lazy } from 'react';
+import { viewTurnAsync, picturesReady } from './components/shared/viewTurn.js';
 import {
   ChartProvider,
   useChart,
@@ -415,6 +416,8 @@ export default function App() {
   // dropping to the blank Suspense fallback — so there's no "white blink" even
   // on a cold cache. Eager core screens (above) swap synchronously regardless.
   const [, startTransition] = useTransition();
+  const meltDone = useRef(null);
+  const [melted, setMelted] = useState(false);   // MO2: this screen arrived inside a view transition
 
   // Keep URL hash in sync so reloads preserve state (and screens are
   // deep-linkable during development).
@@ -426,12 +429,18 @@ export default function App() {
     if (name !== 'app-reading') { setEnergyTarget(null); setSectionTarget(null); }
     // Beta 1 (GD1 A): a reading opened in Guidance does not follow the reader to the Your reading tab
     else if (DP2) setSectionTarget((t) => (GUIDE_SECTIONS.includes(t) ? null : t));
-    startTransition(() => setScreenState(name));
+    // MO2 (dev only): the old screen melts into the new one inside a view transition, so the paper is never bare
+    // between them. The hash is set in the same step, or its own listener would change the screen before the
+    // old one is pictured. Where the browser has no view transitions the old path runs as it always did.
+    const change = (melt) => {
+      startTransition(() => { setMelted(melt); setScreenState(name); });
+      if (typeof window !== 'undefined') window.location.hash = `#/${name}`;
+    };
+    const settle = name !== screen ? viewTurnAsync('route', () => change(true)) : null;
+    if (settle) meltDone.current = settle; else change(false);
     track('screen_view', { screen: name });
-    if (typeof window !== 'undefined') {
-      window.location.hash = `#/${name}`;
-    }
   };
+  useLayoutEffect(() => { if (meltDone.current) { const f = meltDone.current; meltDone.current = null; const w = picturesReady(); if (w) w.then(f); else f(); } }, [screen]);
 
   // Listen for external hash changes (e.g. preview_eval setting location.hash)
   useEffect(() => {
@@ -746,7 +755,7 @@ export default function App() {
                 fade-through-silk enter animation (global.css .el-screen-enter).
                 The tab bar below is a sibling, so it stays static. */}
             <ErrorBoundary><Suspense fallback={<ScreenFallback />}>
-              <div key={screen} className="el-screen-enter" style={{ position: 'absolute', inset: 0 }}>{rendered}</div>
+              <div key={screen} className={melted ? 'el-screen-settle' : 'el-screen-enter'} style={{ position: 'absolute', inset: 0 }}>{rendered}</div>
             </Suspense></ErrorBoundary>
             {whiteOut > 0 && <div key={whiteOut} className="mo-whiteout" aria-hidden="true" onAnimationEnd={() => setWhiteOut(0)} />}
             {/* One global D13 glyph sprite feeds every #tab-/#el-/#ico- <use>

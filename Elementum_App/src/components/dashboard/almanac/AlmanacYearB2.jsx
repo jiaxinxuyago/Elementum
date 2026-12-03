@@ -39,6 +39,7 @@ import { BrushLevel, BeadCount } from '../../shared/InkMarks.jsx';
 import { PagedReading } from './AlmanacDayB1.jsx';
 import '../../shared/paperPage.css';
 import './almanacYearB2.css';
+import { viewTurn } from '../../shared/viewTurn.js';
 
 // the six parts of life the owner named (YC2). Growth and Social are read on the page when the year has words for them.
 const SIX = ['Career', 'Wealth', 'Love', 'Family', 'Health', 'Mind'];
@@ -152,7 +153,8 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
   const reader = (name, title, next, sections) => (
     <PagedReading id={`almanac-year-${item.which}-${name}`} title={title} sections={sections} next={next} Use={Use} packKey={`${item.which}|${depth}|${tier}`} solo guide />
   );
-  const go = (p) => () => setPage(p);
+  const turnPage = (p) => { if (!viewTurn('open', () => setPage(p))) setPage(p); };   // MO2: melts, as the day does
+  const go = (p) => () => turnPage(p);
   const goMark = <span className="yc-go" aria-hidden="true"><Use id="ico-arrow-r" /></span>;
   const landTitle = lived ? 'Where that year landed in your life' : 'Where the year lands in your life';
 
@@ -188,7 +190,7 @@ export default function AlmanacYearB2({ onBack, onOpenCodex, kit }) {
   );
 
   // ── the three reading pages: paper, no boxes ──────────────────────
-  const back = <Back label={`${short} · ${page === 'energy' ? 'The energy' : page === 'zodiac' ? 'The zodiac' : 'The measures'}`} onBack={() => setPage(null)} />;
+  const back = <Back label={`${short} · ${page === 'energy' ? 'The energy' : page === 'zodiac' ? 'The zodiac' : 'The measures'}`} onBack={() => turnPage(null)} />;
   if (page === 'energy') {
     const ownFig = y.own && !y.own.none ? signBox(y.own.lines, y.own.line, y.own.title, y.own.name, y.own.zh) : null;
     const P1 = 'The portrait'; const P2 = 'The reactions'; const P3 = 'The close'; const P4 = lived ? 'The sign of that year' : 'The two signs';

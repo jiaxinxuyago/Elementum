@@ -1098,3 +1098,31 @@ Rulings put to the owner on the page, A first.
 - ICR-3, the painted signs. A: untouched. B: named ones reviewed.
 
 Correction to an earlier line in this session's notes to the owner: the commit carrying CMD1 and the engine package was first reported as pushed when the push had been refused, because another session had pushed in between. It was replayed on top and pushed as `0af9169`. Lesson: read the remote's head after every push before saying "pushed".
+
+### MO2 built and gated, 2026-12-03: the motion sweep, dev only
+
+Measured, not judged by eye: 105 interactions, at normal and at reduced motion, on the dev server and on a production build with the switch on. Flagged before: 64. Flagged after: 7, none of them a blink, a flash, a reversal, a snap or a late picture. The ledger is `MOTION_SWEEP_2026-12-03.md` beside this file.
+
+| What failed | Before | After | Fix |
+|---|---|---|---|
+| Screen and tab changes (24) | the old page cut, bare paper for 100 to 150 ms | step 0.017 at most | the old page melts into the new through a view transition |
+| Page turns in every reader (45) | a bare page for 33 to 67 ms | clean | the same, inside the reader |
+| Tile to reading and back (16) | a cut, the page built from bare paper, back an instant cut | step 0.012 to 0.039 | the same |
+| The sheet's button into the energy page | a cut, step 0.117 | melts | the same |
+| The year's contents jump | a flash and a reversal | clean | the button-pressing stand-in removed, the reader's own jump used |
+| A reading opening (10) | layout shift 0.042 to 0.077 | 0.000 | pages counted before first paint |
+| Late pictures | 4 one frame late, 1 at 152 ms | 0 | the old page is held until the pictures decode, 240 ms at most |
+
+Two faults the fix itself brought were also fixed: the browser's default cross-fade washed the screen bright for a frame, and taps made during a melt were lost.
+
+Gates on the whole tree, no builder editing: eslint 0 errors, regression matches golden, build, check exit 0, journey sweep 17 of 17, route sweep clean. With the switch off the old pages and the old motion are unchanged. The tap-out test (FLOW1) still passes.
+
+Files: `shared/viewTurn.js` (new), `App.jsx`, `styles/motion.css`, `journey/V5Reader.jsx`, `journey/JourneyStage.jsx`, the three Almanac pages, `CompatB1.jsx`, `tools/qa-journey-sweep.mjs` (it waits out a melt before reading the birth wheel).
+
+Still open, said plainly.
+- Safari before 18 and Firefox before 144 have no view transitions. They keep the old cut and fade.
+- A delay, not a blink: the revelation's first task takes 278 ms and the Guidance hub's mount 112 ms on the production build.
+- In the stage's readers the Next button moves a little between pages of different height (shift 0.006 to 0.013). Pinning it touches the page-fitting code.
+- Left as designed: the Guidance hub's nudge, the Mentor's streaming greeting, the revelation's white.
+- Not measured: Blueprint page turns (Seeker has one page) and the new add-a-person steps.
+- `.alp-jump` in `almanacDayB1.css` is dead and goes in the clean-up commit.

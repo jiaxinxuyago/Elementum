@@ -7,6 +7,7 @@ import { useEffect, useLayoutEffect, useRef, useState, useCallback } from 'react
 import { readMap, markRead, getLast, setLast, V5_SECTIONS, rj, wj, MK } from './v5State.js';
 import './v5.css';
 import { DP2 } from '../../designPass.js';
+import { viewTurn } from '../shared/viewTurn.js';
 
 export const minutesOf = (chars) => Math.max(1, Math.round(chars / 5.6 / 265));
 
@@ -58,18 +59,25 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
     us.forEach((u) => { if (u !== active && active.contains(u)) u.setAttribute('data-lf-off', ''); });
   }, [unitEls, cards, cur, pinned, labels]);
 
+  // MO2: the pages are counted before the first paint. Counting them a frame later showed every section stacked
+  // for one frame, then snapped to the first page (a layout shift of 0.04 to 0.08 on every reading that opens).
+  useLayoutEffect(() => { if (DP2) measure(); }, [measure]);
   useLayoutEffect(() => { apply(); });
   // motion pass (2026-12-02): a turned card arrives from the side it was turned to,
   // and the switch between cards and one page settles in instead of cutting
   const turn = useRef(0);
+  const melted = useRef(false);
   const seen = useRef(null);
   useLayoutEffect(() => {
     const key = `${cards ? 'c' : 'p'}${cur}`;
     if (seen.current !== null && seen.current !== key) {
       const d = turn.current;
+      // MO2: inside a view transition the old page melts into the new one, so the arriving page only slides in.
+      // Fading it from nothing as well is what left the paper bare for a few frames.
+      const o = melted.current ? 1 : 0; melted.current = false;
       replay(bodyRef.current, d
-        ? [{ opacity: 0, transform: `translateX(${d > 0 ? 18 : -18}px)` }, { opacity: 1, transform: 'none' }]
-        : [{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: d ? 320 : 280 });
+        ? [{ opacity: o, transform: `translateX(${d > 0 ? 18 : -18}px)` }, { opacity: 1, transform: 'none' }]
+        : [{ opacity: o, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], { duration: d ? 320 : 280 });
     }
     seen.current = key; turn.current = 0;
   }, [cards, cur]);
@@ -82,13 +90,19 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
   }, [apply, measure]);
 
   const sw = () => bodyRef.current?.closest('.scrollwrap') || document.scrollingElement;
+  // MO2: the page is changed and brought to its top in one step, inside a view transition where the browser has one,
+  // so the old page melts into the new one and the scroll never moves after the new page is painted
+  const turnTo = (to, d) => {
+    const apply = () => { turn.current = d; setIdx(to); };
+    const top = () => { const s = sw(); if (s) s.scrollTop = 0; };
+    melted.current = true;
+    if (!viewTurn(d > 0 ? 'fwd' : 'back', () => { apply(); top(); })) { melted.current = false; apply(); top(); }
+  };
   const go = (d) => {
     const to = Math.max(0, Math.min(n - 1, cur + d));
     if (to === cur) return;
-    setIdx(to);
-    turn.current = d;
+    turnTo(to, d);
     if (track) { setLast({ id, idx: to, n, title, route }); if (to === n - 1) markRead(id); }
-    const s = sw(); if (s) s.scrollTop = 0;
   };
   // LS3: a page can ask for another by its index ('lf-goto' on the reader's root), so a contents row can jump straight to its part
   useEffect(() => {
@@ -96,8 +110,9 @@ export function LeafReader({ id, title, units, pinned = '', labels = '.dp-stepey
     const f = (e) => {
       const to = Math.max(0, Math.min(n - 1, Number(e.detail) || 0));
       if (to === cur) return;
-      turn.current = to > cur ? 1 : -1;
-      setIdx(to);
+      const d = to > cur ? 1 : -1;
+      melted.current = true;
+      if (!viewTurn(d > 0 ? 'fwd' : 'back', () => { turn.current = d; setIdx(to); })) { melted.current = false; turn.current = d; setIdx(to); }
       if (track) { setLast({ id, idx: to, n, title, route }); if (to === n - 1) markRead(id); }
     };
     el.addEventListener('lf-goto', f);
