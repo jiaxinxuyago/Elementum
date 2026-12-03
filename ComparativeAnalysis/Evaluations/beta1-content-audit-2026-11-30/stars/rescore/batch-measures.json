@@ -1,0 +1,371 @@
+{
+ "rows": 158,
+ "units in the station": 287,
+ "rows per rule (a row may carry several)": {
+  "rule 1": 77,
+  "rule 2": 17,
+  "rule 3": 29,
+  "rule 4": 48,
+  "rule 5": 14,
+  "rule 6": 5,
+  "rule 7": 4,
+  "rule 8": 53
+ },
+ "protected lines changed": [
+  "STAR guasu · arriving.year",
+  "STAR guchen · arriving.year",
+  "STAR hongluan · arriving.decade.coming",
+  "STAR hongluan · reading.hour.now",
+  "STAR huagai · arriving.year",
+  "STAR jiesha · reading.month.lived",
+  "STAR kongwang · line",
+  "STAR kongwang · line.arriving",
+  "STAR kongwang · reading.month.lived",
+  "STAR kuigang · reading.day.now",
+  "STAR lu · arriving.year",
+  "STAR tianyi · arriving.year",
+  "STAR tianyi · reading.hour.coming",
+  "STAR tianyi · reading.month.now",
+  "STAR wenchang · arriving.year",
+  "STAR wenchang · reading.hour.now",
+  "STAR wenchang · reading.year.lived",
+  "STAR yangren · reading.day.coming",
+  "STAR yima · arriving.decade.coming",
+  "STAR yuede · reading.month.lived",
+  "TEMPLATED tpl_stars · star_void.help",
+  "TEMPLATED tpl_stars · star_void.test"
+ ],
+ "protected lines in the station": 49,
+ "joint \", and you\" before": {
+  "sentences": 721,
+  "with the joint": 203,
+  "share": 0.282,
+  "by kind": {
+   "decade and year units": {
+    "sentences": 108,
+    "with the joint": 65,
+    "share": 0.602
+   },
+   "chips and notes": {
+    "sentences": 43,
+    "with the joint": 2,
+    "share": 0.047
+   },
+   "gate readings": {
+    "sentences": 570,
+    "with the joint": 136,
+    "share": 0.239
+   }
+  },
+  "units with it in two sentences or more": 37,
+  "double units": [
+   "STAR guasu · arriving.decade.coming",
+   "STAR guasu · reading.day.lived",
+   "STAR guasu · reading.hour.now",
+   "STAR guchen · reading.day.now",
+   "STAR hongluan · arriving.decade.coming",
+   "STAR hongluan · arriving.decade.now",
+   "STAR hongluan · reading.day.lived",
+   "STAR hongluan · reading.hour.now",
+   "STAR jiangxing · arriving.decade.coming",
+   "STAR jiangxing · reading.hour.now",
+   "STAR jiesha · reading.day.lived",
+   "STAR jiesha · reading.month.coming",
+   "STAR jinyu · arriving.decade.now",
+   "STAR kuigang · reading.day.coming",
+   "STAR kuigang · reading.day.now",
+   "STAR taohua · arriving.decade.coming",
+   "STAR taohua · arriving.decade.now",
+   "STAR taohua · arriving.year",
+   "STAR taohua · reading.day.lived",
+   "STAR taohua · reading.day.now",
+   "STAR taohua · reading.year.lived",
+   "STAR tiande · arriving.year",
+   "STAR tiande · reading.day.now",
+   "STAR tianxi · reading.day.now",
+   "STAR tianyi · reading.hour.lived",
+   "STAR tianyi · reading.month.lived",
+   "STAR tianyi · reading.month.now",
+   "STAR tianyi · reading.year.now",
+   "STAR wangshen · arriving.decade.coming",
+   "STAR wangshen · arriving.decade.now",
+   "STAR wangshen · arriving.year",
+   "STAR wenchang · arriving.decade.coming",
+   "STAR wenchang · reading.month.lived",
+   "STAR yima · arriving.decade.coming",
+   "STAR yima · reading.day.lived",
+   "STAR yuede · arriving.year",
+   "STAR yuede · reading.hour.now"
+  ],
+  "decade and year units that hold it": 50,
+  "decade and year units": 54,
+  "decade and year units with it in both sentences": 15,
+  "per guest (units, units that hold it)": {
+   "TEMPLATED tpl_stars": [
+    6,
+    0
+   ],
+   "guasu": [
+    14,
+    12
+   ],
+   "guchen": [
+    14,
+    8
+   ],
+   "hongluan": [
+    14,
+    10
+   ],
+   "huagai": [
+    16,
+    7
+   ],
+   "jiangxing": [
+    16,
+    7
+   ],
+   "jiesha": [
+    16,
+    10
+   ],
+   "jinyu": [
+    16,
+    10
+   ],
+   "kongwang": [
+    13,
+    5
+   ],
+   "kuigang": [
+    4,
+    2
+   ],
+   "lu": [
+    16,
+    5
+   ],
+   "taohua": [
+    16,
+    11
+   ],
+   "tiande": [
+    16,
+    8
+   ],
+   "tianxi": [
+    14,
+    8
+   ],
+   "tianyi": [
+    16,
+    12
+   ],
+   "wangshen": [
+    16,
+    10
+   ],
+   "wenchang": [
+    16,
+    9
+   ],
+   "yangren": [
+    16,
+    8
+   ],
+   "yima": [
+    16,
+    11
+   ],
+   "yuede": [
+    16,
+    11
+   ]
+  },
+  "guests over half": [
+   "guasu",
+   "guchen",
+   "hongluan",
+   "jiesha",
+   "jinyu",
+   "taohua",
+   "tianxi",
+   "tianyi",
+   "wangshen",
+   "wenchang",
+   "yima",
+   "yuede"
+  ]
+ },
+ "joint \", and you\" after": {
+  "sentences": 721,
+  "with the joint": 100,
+  "share": 0.139,
+  "by kind": {
+   "decade and year units": {
+    "sentences": 108,
+    "with the joint": 21,
+    "share": 0.194
+   },
+   "chips and notes": {
+    "sentences": 43,
+    "with the joint": 2,
+    "share": 0.047
+   },
+   "gate readings": {
+    "sentences": 570,
+    "with the joint": 77,
+    "share": 0.135
+   }
+  },
+  "units with it in two sentences or more": 0,
+  "double units": [],
+  "decade and year units that hold it": 21,
+  "decade and year units": 54,
+  "decade and year units with it in both sentences": 0,
+  "per guest (units, units that hold it)": {
+   "TEMPLATED tpl_stars": [
+    6,
+    0
+   ],
+   "guasu": [
+    14,
+    6
+   ],
+   "guchen": [
+    14,
+    6
+   ],
+   "hongluan": [
+    14,
+    6
+   ],
+   "huagai": [
+    16,
+    5
+   ],
+   "jiangxing": [
+    16,
+    6
+   ],
+   "jiesha": [
+    16,
+    6
+   ],
+   "jinyu": [
+    16,
+    5
+   ],
+   "kongwang": [
+    13,
+    4
+   ],
+   "kuigang": [
+    4,
+    2
+   ],
+   "lu": [
+    16,
+    3
+   ],
+   "taohua": [
+    16,
+    6
+   ],
+   "tiande": [
+    16,
+    4
+   ],
+   "tianxi": [
+    14,
+    6
+   ],
+   "tianyi": [
+    16,
+    6
+   ],
+   "wangshen": [
+    16,
+    6
+   ],
+   "wenchang": [
+    16,
+    6
+   ],
+   "yangren": [
+    16,
+    6
+   ],
+   "yima": [
+    16,
+    6
+   ],
+   "yuede": [
+    16,
+    5
+   ]
+  },
+  "guests over half": []
+ },
+ "year openers before": {
+  "units": 18,
+  "open on a time phrase": 17,
+  "open on \"You\"": 1,
+  "first word": {
+   "In": 8,
+   "During": 5,
+   "Over": 4,
+   "You": 1
+  },
+  "first two words": {
+   "In a": 8,
+   "During that": 5,
+   "Over those": 4,
+   "You are": 1
+  },
+  "commonest first two words": [
+   "In a",
+   8
+  ]
+ },
+ "year openers after": {
+  "units": 18,
+  "open on a time phrase": 0,
+  "open on \"You\"": 12,
+  "first word": {
+   "You": 12,
+   "In": 6
+  },
+  "first two words": {
+   "You keep": 1,
+   "You draw": 1,
+   "In love": 1,
+   "You lean": 1,
+   "In any": 1,
+   "You notice": 1,
+   "In company": 1,
+   "You chase": 1,
+   "In your": 1,
+   "You win": 1,
+   "In a": 1,
+   "You are": 1,
+   "You ask": 1,
+   "You think": 1,
+   "In reading": 1,
+   "You turn": 1,
+   "You want": 1,
+   "You make": 1
+  },
+  "commonest first two words": [
+   "You keep",
+   1
+  ]
+ },
+ "rule 3 clauses read by hand and left": {
+  "STAR tianxi · arriving.decade.now": "What you lose in quiet weeks you gain (object first; the reader is the subject)",
+  "STAR jiesha · arriving.decade.now": "owner-approved; \"because what you want most is the next chance\": the reader's want",
+  "STAR wenchang · arriving.decade.coming": "\"What you want in those years is to understand more\": the reader's want",
+  "STAR tianyi · arriving.decade.now": "\"What you want from them is a fair look\": the reader's want",
+  "STAR guchen · arriving.year": "approved close: \"what you want is time alone\""
+ }
+}
