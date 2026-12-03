@@ -1,0 +1,42 @@
+/* ===================================================================
+   ELEMENTUM · the Almanac month, Beta 1 (PR1, owner 2026-12-03 · dev only)
+   The catalogue of two tiles and the two paper pages. The tiles and the
+   paper overrides are the day page's (almanacDayB1.css, .al.adb). This
+   file adds the six strokes and the parts read in words.
+   =================================================================== */
+
+/* six strokes in one panel */
+.al.amb .amb-bars{ display:flex; flex-direction:column; gap:8px; background:rgba(107,83,57,.045); border:1px solid rgba(139,115,85,.22); border-radius:12px; padding:11px 12px; }
+.al.amb .amb-bar{ display:grid; grid-template-columns:92px 1fr 46px; align-items:center; column-gap:10px; }
+.al.amb .amb-barlab{ display:flex; align-items:center; gap:7px; font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; font-weight:600; line-height:1; color:var(--ink); white-space:nowrap; }
+.al.amb .amb-barlab > svg{ width:15px; height:15px; flex:none; color:var(--inks); }
+.al.amb .amb-bar > em{ font-style:normal; font-size:9px; letter-spacing:1.3px; text-transform:uppercase; color:var(--inkl); text-align:right; white-space:nowrap; }
+.al.amb .amb-bar.d-open > em{ color:var(--grow); }
+.al.amb .amb-bar.d-tested > em{ color:var(--rel); }
+.al.amb .amb-bar.d-quiet > .amb-barlab{ color:var(--inkl); font-weight:500; }
+.al.amb .amb-bar.d-quiet > .amb-barlab > svg{ color:var(--inkl); opacity:.7; }
+.al.amb .amb-bar.d-quiet > em{ opacity:.75; }
+.al.amb .paper-data > .amb-bars{ border:0; background:none; padding:0; }
+
+/* page 1: the month's painting opens the page and melts into the ground */
+.al.amb .paper > .amb-art{ height:178px; object-position:50% 46%; margin-bottom:-8px; }
+
+/* page 2: each part the month touches, in words, with a hairline between */
+.al.amb .amb-parts{ display:flex; flex-direction:column; }
+.al.amb .amb-part{ display:flex; flex-direction:column; gap:7px; padding:13px 0 14px; }
+.al.amb .amb-part + .amb-part{ border-top:1px solid color-mix(in srgb, var(--inkLight) 30%, transparent); }
+.al.amb .amb-parthead{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+.al.amb .amb-parthead > .paper-h2{ margin:0; display:flex; align-items:center; gap:9px; }
+.al.amb .amb-parthead > .paper-h2 > svg{ width:18px; height:18px; flex:none; color:var(--inks); }
+.al.amb .amb-parthead > small{ font-family:Cinzel,Georgia,serif; font-size:9.5px; letter-spacing:1.6px; text-transform:uppercase; color:var(--inkLight); white-space:nowrap; }
+.al.amb .amb-part.d-open .amb-parthead > small{ color:var(--grow); } .al.amb .amb-part.d-tested .amb-parthead > small{ color:var(--rel); }
+.al.amb .amb-pair > b{ font-weight:600; color:var(--ink); }
+.al.amb .amb-rest{ font-size:14.5px; color:var(--inkLight); }
+
+/* a short phone: both tiles still stand above the tab bar */
+@media (max-height: 700px){
+  .al.amb .amb-bars{ gap:5px; padding:8px 11px; }
+  .al.amb .amb-barlab{ font-size:15.5px; }
+  .al.amb .amb-tile-lands .adb-thead.sm{ display:none; }
+  .al.amb .paper > .amb-art{ height:140px; }
+}

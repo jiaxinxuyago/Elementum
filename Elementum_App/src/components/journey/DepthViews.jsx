@@ -13,10 +13,12 @@
 // the domain angles By decade and By year.
 // ===================================================================
 
-import { useState, useRef } from 'react';
+import { useState, useRef, Fragment } from 'react';
 import './depth.css';
+import '../shared/paperPage.css';
+import './depthPaper.css';
 import { EnergyChaptersPage } from './ChaptersViews.jsx';
-import { DP2, SectionArt, STAR_FAMILY } from './inkArt.jsx';
+import { DP2, SectionArt, STAR_FAMILY, sectionArt, useArtSrc } from './inkArt.jsx';
 import { GatesFigure, ShareFigure, SeasonFigure, SeekEase } from './BlueprintFigures.jsx';
 import { BrushLevel, ThreadEnds } from '../shared/InkMarks.jsx';
 
@@ -32,7 +34,32 @@ export function U({ u, as: Tag = 'p', className = 'elpos-domread dp-text' }) {
   return <Tag className={className}>{u.text}{u.draft ? <span className="dp-draft">draft</span> : null}</Tag>;
 }
 
+// ── THE PAPER PAGES (UI-A A, owner 2026-12-03, dev only) ─────────────────
+// "For reading pages that have one page goes to the next, we don't want to introduce tiles and boxes here, we
+// should try let the text lay on the background and the illustrations blend into the background like texts
+// writing on paper. We only introduce boxes for a group of visual information of data when necessary."
+// Every reading below has a paper form under the switch (shared/paperPage.css, depthPaper.css): a painting that
+// opens the page and melts into the ground, the words on the ground, one quiet box for a group of data marks,
+// a lock as a line and one button, a door as a plain row. The card reader turns the `.dpp-page` units.
+const chunk = (a, n) => a.reduce((o, x, i) => { if (i % n) o[o.length - 1].push(x); else o.push([x]); return o; }, []);
+function PaperArt({ src, className = '' }) {
+  const a = useArtSrc(DP2 ? src : null, null);
+  if (!src || !a.painted) return null;
+  return <img className={`paper-art ${className}`} src={a.src} alt="" />;
+}
+const PU = ({ u }) => <U u={u} className="paper-p" />;
+const PMeta = ({ children }) => <span className="dpp-meta">{children}</span>;
+function Door({ children, onClick, Use }) {
+  return <button type="button" className="dpp-door" onClick={onClick}><span>{children}</span><Use id="ico-chev-r" /></button>;
+}
+
 function Lock({ tier = 'Seeker', what, onUpgrade }) {
+  if (DP2) return (
+    <div className="dpp-lock">
+      <p className="paper-p">{what}</p>
+      <button type="button" className="el-domsheet-cta dpp-lockbtn" onClick={() => onUpgrade?.(tier === 'Advisor' ? 'Advisor' : 'Seeker')}>Open with {tier}</button>
+    </div>
+  );
   return (
     <div className="dp-lock">
       <p className="body2 el-domlock" style={{ margin: 0 }}>{what}</p>
@@ -189,7 +216,87 @@ function DomainMeasure({ x, domain }) {
     </div>
   );
 }
-export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgrade, onChapters, Use, DOM, measure = null }) {
+// A domain on paper: its painting, its headline and the three measures as the one box. Then how the reader is,
+// the life line as the seats' own box, and the seats two to a page as titled passages.
+function DomainPaper({ v, positions, age, hourUnknown, tier, onUpgrade, onChapters, Use, DOM, measure = null }) {
+  const [tab, setTab] = useState(0);
+  const seeker = isSeeker(tier); const adv = tier === 'advisor';
+  const blocks = v.blocks.filter((b) => !(b.kind === 'gap' && b.decInGate && adv));
+  const seatBlocks = v.blocks.filter((b) => b.kind === 'seat'); const seatCount = seatBlocks.reduce((n, b) => n + (b.count || 1), 0);
+  const seatHead = `The ${seatCount === 1 ? 'seat that rules' : `${NUMW[seatCount].toLowerCase()} seats that rule`} your ${v.domain}`;
+  const groups = chunk(blocks, 2);
+  const tail = (
+    <>
+      {v.notes?.map((t) => <p key={t} className="paper-p dpp-note">{t}</p>)}
+      <Door onClick={onChapters} Use={Use}>See your {v.domain} across your Life Chapters</Door>
+    </>
+  );
+  const passages = (list, render) => chunk(list, 3).map((grp, gi) => (
+    <div key={gi} className="paper dpp-page">
+      {grp.map((x, i) => <Fragment key={x.label}>{i ? <span className="paper-rule" /> : null}<div className="dpp-seat"><h3 className="paper-h2">{x.label}</h3>{render(x)}</div></Fragment>)}
+    </div>
+  ));
+  return (
+    <div className="dpp dpp-domain">
+      <div className="paper dpp-page dpp-open">
+        <PaperArt src={sectionArt('dom', v.domain)} />
+        <span className="paper-ey"><Use id={DOM[v.domain]} className="dpp-eyic" />The domains · {v.domain}</span>
+        {v.headline ? <h2 className="paper-h">{v.headline}</h2> : null}
+        <p className="paper-p">{v.intro}</p>
+        {measure ? <div className="paper-data dpp-measurebox"><DomainMeasure x={measure} domain={v.domain} /></div> : null}
+      </div>
+      <div className="dpp-tabs" role="tablist">
+        {['By position', 'By decade', 'By year'].map((t, i) => (
+          <button type="button" role="tab" aria-selected={tab === i} key={t} className={`dpp-tab${tab === i ? ' on' : ''}`} onClick={() => setTab(i)}>{t}{i > 0 ? <small>Advisor</small> : null}</button>
+        ))}
+      </div>
+      {tab === 0 && (<>
+        <div className="paper dpp-page">
+          <span className="paper-ey">How you are</span>
+          {v.how ? <p className="paper-p">{v.how}</p> : null}
+          {v.pattern ? <p className="paper-p">{v.pattern.text}</p> : null}
+          <span className="paper-rule" />
+          {seatBlocks.length > 0 ? <span className="paper-ey">{seatHead}</span> : null}
+          <div className="paper-data dpp-lifebox"><LifeLine positions={positions} age={age} lit={v.lit} hourUnknown={hourUnknown} large /></div>
+          {blocks.length === 0 ? tail : null}
+        </div>
+        {seeker ? groups.map((grp, gi) => (
+          <div key={gi} className="paper dpp-page">
+            <span className="paper-ey">{seatBlocks.length > 0 ? seatHead : `Your ${v.domain}`}</span>
+            {grp.map((b, i) => (
+              <Fragment key={b.kind === 'gap' ? `g${gi}${i}` : b.seat.id}>
+                {i ? <span className="paper-rule" /> : null}
+                {b.kind === 'gap'
+                  ? <p className="paper-p dpp-gap"><b>{b.label}</b> {b.text}</p>
+                  : <div className="dpp-seat"><h3 className="paper-h2">{b.name}</h3><PMeta>{b.meta}</PMeta>{b.text ? <p className="paper-p">{b.text}</p> : null}</div>}
+              </Fragment>
+            ))}
+            {gi === groups.length - 1 ? tail : null}
+          </div>
+        )) : blocks.length > 0 ? (
+          <div className="paper dpp-page">
+            <span className="paper-ey">{seatBlocks.length > 0 ? seatHead : `Your ${v.domain}`}</span>
+            <div className="dpp-seatlist">
+              {blocks.map((b, i) => (b.kind === 'gap'
+                ? <div key={`g${i}`} className="dpp-seatrow"><b>{b.label}</b></div>
+                : <div key={b.seat.id} className="dpp-seatrow"><b>{b.name}</b><PMeta>{b.meta}</PMeta></div>))}
+            </div>
+            <Lock what={`Your ${v.domain} seats, what they have already done and what they bring next, open with Seeker.`} onUpgrade={onUpgrade} />
+            {tail}
+          </div>
+        ) : null}
+      </>)}
+      {tab === 1 && (adv
+        ? (v.byDecade.length ? passages(v.byDecade, (x) => <p className="paper-p">{x.text}</p>) : <div className="paper dpp-page"><p className="paper-p">No decade in your reading window rules your {v.domain}.</p></div>)
+        : <div className="paper dpp-page"><Lock tier="Advisor" what={`Your ${v.domain} decade by decade opens with Advisor.`} onUpgrade={onUpgrade} /></div>)}
+      {tab === 2 && (adv
+        ? (v.byYear.length ? passages(v.byYear, (x) => <PU u={x} />) : <div className="paper dpp-page"><p className="paper-p">No year left in this decade touches your {v.domain} directly.</p></div>)
+        : <div className="paper dpp-page"><Lock tier="Advisor" what={`Your ${v.domain} year by year opens with Advisor.`} onUpgrade={onUpgrade} /></div>)}
+    </div>
+  );
+}
+export function DomainReadingPage(props) { return DP2 ? <DomainPaper {...props} /> : <DomainReadingCards {...props} />; }
+function DomainReadingCards({ v, positions, age, hourUnknown, tier, onUpgrade, onChapters, Use, DOM, measure = null }) {
   const [tab, setTab] = useState(0);
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
   const seatBlocks = v.blocks.filter((b) => b.kind === 'seat'); const seatCount = seatBlocks.reduce((n, b) => n + (b.count || 1), 0);
@@ -243,9 +350,12 @@ export function DomainReadingPage({ v, positions, age, hourUnknown, tier, onUpgr
 }
 
 // ── Life Chapters ────────────────────────────────────────────────────
+const BoxedLifeLine = (props) => <div className="paper-data dpp-lifebox"><LifeLine {...props} /></div>;
 export function ChaptersPage({ L, positions, hourUnknown, tier, onUpgrade, onOpenDomain, onDiscoverHour, onOpenStars, Use }) {
   // Life Chapters, energy first (owner 2026-10-21): ChaptersViews.jsx; the round-1 page retired (A4)
-  return <EnergyChaptersPage L={L} positions={positions} hourUnknown={hourUnknown} tier={tier} onUpgrade={onUpgrade} onOpenDomain={onOpenDomain} onDiscoverHour={onDiscoverHour} onOpenStars={onOpenStars} Use={Use} U={U} Lock={Lock} LifeLine={LifeLine} />;
+  const page = <EnergyChaptersPage L={L} positions={positions} hourUnknown={hourUnknown} tier={tier} onUpgrade={onUpgrade} onOpenDomain={onOpenDomain} onDiscoverHour={onDiscoverHour} onOpenStars={onOpenStars} Use={Use} U={U} Lock={Lock} LifeLine={DP2 ? BoxedLifeLine : LifeLine} />;
+  // on paper (UI-A A): the cards lose their boxes in depthPaper.css, the paintings melt in, and the life line is the data box
+  return DP2 ? <div className="dpp dpp-chapters">{page}</div> : page;
 }
 
 // ── Stars ────────────────────────────────────────────────────────────
@@ -265,8 +375,88 @@ function StarCard({ s, kind, seeker, art = false }) {
     </div>
   );
 }
+// The stars on paper: the claim and who is here, then one page for each family of guests (at most two guests to
+// a page) with the family's painting melting in on its first page, then the guests the years bring.
+function StarPassage({ s, kind, seeker }) {
+  const readings = (s.readings || [s.reading]).filter(shown);
+  return (
+    <div className="dpp-star">
+      <div className="dpp-starhead"><span className={`dp-star ${kind === 'help' ? 'gift' : kind}`}>{s.en}</span><span className="dp-zh">a star · {s.zh}</span></div>
+      <PMeta>{s.where}</PMeta>
+      {shown(s.line) ? <U u={s.line} className="paper-lead dpp-one" /> : null}
+      {seeker ? readings.map((r, i) => <div key={i} className="dpp-reading">{r.label ? <PMeta>{r.label}</PMeta> : null}<PU u={r} />{shown(r.emptyNote) ? <PU u={r.emptyNote} /> : null}</div>) : null}
+    </div>
+  );
+}
+const STAR_HEAD = { help: 'Guests who help', test: 'Guests who test', come: 'Guests on their way' };
+function StarsPaper({ S, tier, onUpgrade, Use }) {
+  const seeker = isSeeker(tier); const adv = tier === 'advisor';
+  const yearStars = S.yearStars.filter((s) => adv ? shown(s.reading) : true);
+  const years = [...new Set(yearStars.flatMap((s) => s.years))].sort();
+  // one page per family inside each kind, two guests at most, the painting on the family's first page only
+  const painted = new Set();
+  const pagesOf = (list, kind) => {
+    const fams = []; const by = {};
+    list.forEach((x) => { const f = STAR_FAMILY[x.id] || x.id; if (!by[f]) { by[f] = []; fams.push(f); } by[f].push(x); });
+    return fams.flatMap((f) => chunk(by[f], 2).map((items) => { const art = !painted.has(f) && STAR_FAMILY[items[0].id] ? f : null; painted.add(f); return { kind, fam: f, items, art }; }));
+  };
+  const fold = (list) => list.reduce((o, pg) => { const prev = o[o.length - 1]; if (prev && !pg.art && pg.items.length === 1 && prev.items.length === 1) prev.items = [...prev.items, ...pg.items]; else o.push(pg); return o; }, []);
+  const pages = [...fold(pagesOf(S.help, 'help')), ...fold(pagesOf(S.test, 'test')), ...fold(pagesOf(S.arriving, 'come'))];
+  const yearPages = adv ? chunk(yearStars, 3) : [];
+  const lastIsGuest = yearPages.length === 0;
+  const foot = (
+    <>
+      {years.length > 0 && !adv ? <><span className="paper-rule" /><Lock tier="Advisor" what={`The guests your years bring, from ${years[0]} to ${years[years.length - 1]}, open with Advisor.`} onUpgrade={onUpgrade} /></> : null}
+      {!seeker ? <><span className="paper-rule" /><Lock what="Every guest’s reading, and the guests your decades bring, open with Seeker." onUpgrade={onUpgrade} /></> : null}
+    </>
+  );
+  return (
+    <div className="dpp dpp-stars">
+      <div className="paper dpp-page dpp-open">
+        <span className="paper-ey"><Use id="ico-spark" className="dpp-eyic" />Your stars</span>
+        <h2 className="paper-h">{S.claim.text}</h2>
+        <p className="paper-p">The stars are an older, lighter layer of your reading. Each one is a guest that colours one part of your life at certain ages, and none of them outweighs the rest of your chart.</p>
+        <span className="paper-rule" />
+        {[['help', S.help], ['test', S.test], ['come', S.arriving]].filter(([, l]) => l.length).map(([k, l]) => (
+          <div key={k} className="dpp-who">
+            <span className="paper-ey">{STAR_HEAD[k]}</span>
+            <div className="dpp-chips">{l.map((x) => <span key={x.id + (x.decade?.startYear || '')} className={`dp-star ${k === 'help' ? 'gift' : k}`}>{x.en}{k === 'come' && x.decade ? ` · ${x.decade.startYear} to ${x.decade.endYear}` : ''}</span>)}</div>
+          </div>
+        ))}
+        {pages.length === 0 && lastIsGuest ? foot : null}
+      </div>
+      {pages.map((pg, pi) => (
+        <div key={pi} className={`paper dpp-page dpp-starpage ${pg.kind}`}>
+          {pg.art ? <PaperArt src={sectionArt('star', pg.art)} className="low" /> : null}
+          <span className="paper-ey">{STAR_HEAD[pg.kind]}</span>
+          {pg.items.map((x, i) => (
+            <Fragment key={x.id + (x.decade?.startYear || '')}>
+              {i ? <span className="paper-rule" /> : null}
+              {pg.kind === 'come' && !seeker
+                ? <div className="dpp-star"><div className="dpp-starhead"><span className="dp-star come">{x.en}</span><span className="dp-zh">a star · {x.zh}</span></div><PMeta>{x.where}</PMeta></div>
+                : <StarPassage s={x} kind={pg.kind} seeker={seeker} />}
+            </Fragment>
+          ))}
+          {pi === pages.length - 1 && lastIsGuest ? foot : null}
+        </div>
+      ))}
+      {yearPages.map((grp, gi) => (
+        <div key={`y${gi}`} className="paper dpp-page dpp-starpage years">
+          <span className="paper-ey">Guests your years bring{yearPages.length > 1 ? ` · ${gi + 1} of ${yearPages.length}` : ''}</span>
+          {grp.map((x, i) => (
+            <Fragment key={x.id}>
+              {i ? <span className="paper-rule" /> : null}
+              <div className="dpp-star"><h3 className="paper-h2">{x.when}</h3><PMeta>{x.en} · {x.zh}</PMeta><PU u={x.reading} /></div>
+            </Fragment>
+          ))}
+        </div>
+      ))}
+    </div>
+  );
+}
 export function StarsPage({ S, tier, onUpgrade, Use }) {
   const seeker = isSeeker(tier); const adv = tier === 'advisor';
+  if (DP2) return <StarsPaper S={S} tier={tier} onUpgrade={onUpgrade} Use={Use} />;
   const yearStars = S.yearStars.filter((s) => adv ? shown(s.reading) : true);
   const years = [...new Set(yearStars.flatMap((s) => s.years))].sort();
   // one painting per guest family, on the first card of that family down the page.
@@ -300,7 +490,87 @@ export function StarsPage({ S, tier, onUpgrade, Use }) {
 // ── Energy Blueprint ─────────────────────────────────────────────────
 const Lab = ({ children }) => <b className="el-funclab">{children}</b>;
 const Meta = ({ children }) => <span className="dp-seatmeta">{children}</span>;
+// The Blueprint on paper: the painting with the title standing on it, then each part as a page whose figure is
+// the one box and whose words lie on the ground under it.
+const Lead = ({ children }) => <b className="dpp-lab">{children}</b>;
+const BP_PARTS = [['Your structure', 'The shape your chart takes and the force that leads it.'], ['What your chart runs on and lacks', 'The energy your chart needs most and the one it holds too much of.'], ['Seen and unseen', 'What shows on the surface of your chart and what works underneath.'], ['Pairings and clashes', 'Where your gates join forces and where they pull against each other.']];
+function BlueprintPaper({ B, tier, onUpgrade, seek, ease, Use, art, cols, shares }) {
+  const adv = tier === 'advisor';
+  const open = (
+    <div className="paper dpp-page dpp-open dpp-bpopen">
+      <div className="dpp-arthead">
+        <PaperArt src={art} />
+        <div className="dpp-arttitle">
+          <span className="paper-ey">{adv ? null : <Use id="ico-lock" className="dpp-eyic" />}Your energy blueprint</span>
+          <h2 className="paper-h">{B.title.replace(/ · .*/, '')}</h2>
+          {B.zh ? <small className="dpp-zh">{B.zh}</small> : null}
+        </div>
+      </div>
+      <p className="paper-p">The decoding of your chart: why the rest of your reading comes out the way it does.</p>
+      {adv ? <PU u={B.structure.reading} /> : null}
+      <div className={`dpp-parts${adv ? ' short' : ''}`}>
+        {BP_PARTS.map(([t, d], i) => <div key={t} className="dpp-part">{adv ? <i>{i + 1}</i> : <Use id="ico-lock" />}<span><b>{t}</b>{adv ? null : <small>{d}</small>}</span></div>)}
+      </div>
+      {adv ? null : <Lock tier="Advisor" what="The four parts of your Blueprint open with Advisor." onUpgrade={onUpgrade} />}
+    </div>
+  );
+  if (!adv) return <div className="dpp dpp-blueprint">{open}</div>;
+  const { structure: s, runs: r, seen, pairs } = B;
+  const fig = !!(cols && B.fig);
+  const month = fig ? cols.find((c) => c.key === 'month') : null; const hasSeason = !!r.season || r.needs.length > 0;
+  const se = <SeekEase seek={seek} ease={ease} Use={Use} />;
+  const item = (x, key) => <div key={key} className="dpp-item"><PMeta>{x.label}</PMeta><PU u={x} /></div>;
+  const seasonWords = (
+    <>
+      {r.season ? <><p className="paper-p"><Lead>Your season · 调候.</Lead></p><div className="dpp-item"><PMeta>{r.seasonCell.name} · 穷通宝鉴</PMeta><PU u={r.season} />{r.bridge ? <PU u={r.bridge} /> : null}</div></> : null}
+      {r.needs.map((x) => item(x, x.key))}
+    </>
+  );
+  return (
+    <div className="dpp dpp-blueprint">
+      {open}
+      <div className="paper dpp-page"><span className="paper-ey">1 · Your structure</span>
+        {fig ? <GatesFigure cols={cols} mode="structure" pick={B.fig.pick} Use={Use} /> : null}
+        <div className="dpp-item"><PMeta>why · the revealed-stem rule</PMeta><PU u={s.rule} /></div>
+        <p className="paper-p"><Lead>{s.statusLabel}</Lead> {s.status.text}{s.status.draft ? <span className="dp-draft">draft</span> : null}</p>
+        {s.rescue ? <div className="dpp-item"><PMeta>{s.rescue.label}</PMeta><PU u={s.rescue} /></div> : null}
+      </div>
+      <div className="paper dpp-page"><span className="paper-ey">2 · What your chart runs on and lacks</span>
+        {fig ? <ShareFigure shares={shares} top={B.fig.top} Use={Use} /> : null}
+        <p className="paper-p"><Lead>Strongest.</Lead> {r.strongest.text}{r.strongest.draft ? <span className="dp-draft">draft</span> : null}</p>
+        {r.missing.length > 0 ? <p className="paper-p"><Lead>Missing.</Lead></p> : null}
+        {r.missing.map((x) => item(x, x.god))}
+        {fig && hasSeason ? null : <>{seasonWords}{se}</>}
+      </div>
+      {fig && hasSeason ? (
+        <div className="paper dpp-page"><span className="paper-ey">2 · What your season asks</span>
+          <SeasonFigure col={month} asks={B.fig.asks} hourUnknown={cols.some((c) => c.unset)} Use={Use} />
+          {seasonWords}
+          {se}
+        </div>
+      ) : null}
+      <div className="paper dpp-page"><span className="paper-ey">3 · Seen</span>
+        {fig ? <GatesFigure cols={cols} mode="plain" Use={Use} /> : null}
+        <p className="paper-p"><Lead>In plain view.</Lead></p>
+        {seen.plain.map((x) => item(x, x.key))}
+      </div>
+      <div className="paper dpp-page"><span className="paper-ey">3 · Unseen</span>
+        {fig ? <GatesFigure cols={cols} mode="inside" Use={Use} /> : null}
+        <p className="paper-p"><Lead>Inside.</Lead></p>
+        {seen.inside.map((x) => item(x, x.key))}
+        <PU u={seen.close} />
+      </div>
+      <div className="paper dpp-page"><span className="paper-ey">4 · Pairings and clashes</span>
+        {fig ? <GatesFigure cols={cols} mode="ties" bonds={pairs.bonds} Use={Use} /> : null}
+        {pairs.pairs.map((x) => item(x, x.key))}
+        {pairs.bonds.map((x, i) => item(x, x.key + i))}
+        {pairs.noneHard ? <U u={pairs.noneHard} className="paper-p dpp-note" /> : null}
+      </div>
+    </div>
+  );
+}
 export function BlueprintPage({ B, tier, onUpgrade, seek, ease, Use, art = null, cols = null, shares = null }) {
+  if (DP2) return <BlueprintPaper B={B} tier={tier} onUpgrade={onUpgrade} seek={seek} ease={ease} Use={Use} art={art} cols={cols} shares={shares} />;
   const head = (
     <div className="cardstock dp-head dp-deep">{art ? <SectionArt src={art} shape="band wide" /> : null}<span className="laylab">{tier !== 'advisor' && <Use id="ico-lock" className="dp-labic" />}YOUR ENERGY BLUEPRINT</span><span className="serifline el-teasetitle dp-title">{B.title}</span>
       <p className="body2" style={{ margin: 0 }}>The decoding of your chart: why the rest of your reading comes out the way it does.</p></div>

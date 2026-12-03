@@ -83,3 +83,14 @@
   .al.adb .adb-bars .ink-lab{ font-size:16px; }
   .al.adb .adb-bars .ink-row.style{ padding-top:9px; }
 }
+
+/* IC1 (owner 2026-12-03): the day measures carry their icons, as the domains do */
+.al.adb .adb-bars .ink-lab{ display:flex; align-items:center; gap:8px; overflow:visible; }
+.al.adb .adb-bars .ink-lab > svg{ width:17px; height:17px; flex:none; color:var(--inks); }
+.al.adb .adb-bars .ink-row.style{ grid-template-columns:17px 1fr; column-gap:10px; align-items:start; }
+.al.adb .adb-mic{ display:block; width:17px; height:17px; color:var(--inks); margin-top:-3px; }
+.al.adb .adb-mic > svg{ width:17px; height:17px; }
+.al.adb .adb-mhead > .paper-h2{ display:flex; align-items:center; gap:9px; }
+.al.adb .adb-mhead > .paper-h2 > svg{ width:19px; height:19px; flex:none; color:var(--inks); }
+.al.adb .adb-whyrow > b{ display:flex; align-items:center; gap:8px; }
+.al.adb .adb-whyrow > b > svg{ width:16px; height:16px; flex:none; color:var(--inks); }

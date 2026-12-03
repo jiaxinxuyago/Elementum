@@ -25,6 +25,8 @@ import { motion, useMotionValue, useTransform, animate } from 'framer-motion';
 // our own check: the library's hook logs a console warning in development
 const useReducedMotion = () => typeof window !== 'undefined' && !!window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 import './wheelMotion.css';
+import './wheelRelation.css';
+import { FEEDS, TAMES } from '../../content/cycles.js';
 
 export const WCX = 156.4; export const WCY = 147.2; export const WR = 121.4;
 const RANK_SIZES = [59, 53, 48, 42, 37];
@@ -188,14 +190,34 @@ function Dot({ r, target, order, row, focus, dim, still, onTap, fnNoun, Use, Dis
   );
 }
 
+// WM1 (owner 2026-12-03, a proposal built for the owner's ruling, dev only): "This big wheel when highlighted to play
+// the motion of the relations as well but in a much larger scale and obvious motion, looping until clicked into new
+// pages." When an energy is lit above its sheet, the lit sign and the seal at the centre play the tie between them
+// along the line that joins them, in the small mark's own vocabulary (relationMark.css) made large: what feeds runs
+// its colour down the line and the fed one swells, what shapes draws back and strikes and the shaped one is knocked.
+// Nothing in the wheel's resting drawing changes: only motion is added, and every loop returns to rest.
+function wheelTie(el, core) {
+  if (!el || !core || el === core) return null;
+  if (FEEDS[el] === core) return { verb: 'feeds', actor: 'node', by: el };
+  if (FEEDS[core] === el) return { verb: 'feeds', actor: 'seal', by: core };
+  if (TAMES[el] === core) return { verb: 'shapes', actor: 'node', by: el };
+  if (TAMES[core] === el) return { verb: 'shapes', actor: 'seal', by: core };
+  return null;
+}
+
 export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerCls, centerSrc, onSeal, onDot, fnNoun, Use, Disc, hidden = false, intro = true }) {
   const still = useReducedMotion();
   const layout = wheelLayout(m, g, view);
+  const coreEl = (m.els.find((r) => r.isCore) || {}).el;
+  const tie = focus && !still ? wheelTie(focus, coreEl) : null;
+  const tieAng = tie ? layout[focus].ang : 0; const tieRad = (tieAng * Math.PI) / 180;
+  // the unit vector from the lit sign toward the centre, and the lane's turn (its own x axis runs from the centre out to the sign)
+  const tieStyle = tie ? { '--wx': (-Math.sin(tieRad)).toFixed(4), '--wy': Math.cos(tieRad).toFixed(4) } : null;
   const order = Object.fromEntries([...m.els].sort((a, b) => b.presence - a.presence).map((r, i) => [r.el, i]));
   const sides = view === 'do' && !m.balanced;
   return (
-    <div className={`wheel mg-wheel wm${view === 'do' ? ' mg-do' : ''}${sides && zoneVariant().startsWith('taichi') ? ' wm-taichi' : ''}${focus ? ' wm-has-focus' : ''}${intro ? '' : ' wm-nointro'}`} ref={wheelRef}
-      style={hidden ? { opacity: 0, pointerEvents: 'none' } : undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
+    <div className={`wheel mg-wheel wm${view === 'do' ? ' mg-do' : ''}${sides && zoneVariant().startsWith('taichi') ? ' wm-taichi' : ''}${focus ? ' wm-has-focus' : ''}${intro ? '' : ' wm-nointro'}${tie ? ` wm-rel ${tie.verb} by-${tie.by} act-${tie.actor}` : focus && !still && focus === coreEl ? ' wm-rel own' : ''}`} ref={wheelRef}
+      style={hidden ? { opacity: 0, pointerEvents: 'none' } : tieStyle || undefined} aria-label="Dominance wheel: tap any energy to open its sheet">
       <button className={centerCls} style={{ backgroundImage: `url('${centerSrc}')` }} aria-label="Your seal: how am I running?" onClick={onSeal} />
       {/* the two zones of the relations view (owner WM3, 2026-12-01): a wash of ink behind each side of the ring */}
       <Zones arcs={wheelArcs(m, g)} on={sides && (!focus || zoneVariant().startsWith('taichi'))} still={still} coreEl={(m.els.find((r) => r.isCore) || {}).el} dots={m.els.map((r) => ({ el: r.el, ang: layout[r.el].ang, pole: g.rows[r.el].pole }))} />
@@ -203,6 +225,11 @@ export function WheelMotion({ m, g, view, focus = null, wheelRef = null, centerC
         <Dot key={r.el} r={r} target={layout[r.el]} order={order[r.el]} row={g.rows[r.el]} still={still}
           focus={focus === r.el} dim={!!focus && focus !== r.el} onTap={onDot} fnNoun={fnNoun} Use={Use} Disc={Disc} />
       ))}
+      {tie ? (
+        <span className="wm-lane" style={{ left: WCX, top: WCY, rotate: `${(tieAng - 90).toFixed(1)}deg` }} aria-hidden="true">
+          {tie.verb === 'feeds' ? <i className="wm-relbleed" /> : <i className="wm-relfx" />}
+        </span>
+      ) : null}
     </div>
   );
 }

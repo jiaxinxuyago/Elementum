@@ -24,6 +24,8 @@ import { STEM_ELEM } from '../../../engine/index.js';
 import { yearPlan, resolveYear } from './yearResolve.js';
 import AlmanacYearB2 from './AlmanacYearB2.jsx';
 import AlmanacDayB1 from './AlmanacDayB1.jsx';
+import AlmanacMonthB1 from './AlmanacMonthB1.jsx';
+import AlmanacHubB1 from './AlmanacHubB1.jsx';
 import './almanac.css';
 import { V5_LIVE } from '../../../liveFlags.js';
 import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
@@ -459,7 +461,11 @@ function AlmanacDayOld({ onBack, onOpenCodex }) {
 }
 
 // ── the Month ───────────────────────────────────────────────────────
-export function AlmanacMonth({ onBack, onOpenCodex }) {
+// PR1 (owner 2026-12-03, dev only): the Month page as a catalogue of two tiles, each opening a paper page
+// (AlmanacMonthB1.jsx), in the shape of the Day page. It takes the Almanac's own pieces as a kit.
+const MONTH_KIT = { Use, Sprite, T, Dot, Meter, Lock, Back, useModel, Hero, Advice, Behind, Workings, fmt, isSeeker, DOMI, CUE };
+export function AlmanacMonth(props) { return DP2 ? <AlmanacMonthB1 {...props} kit={MONTH_KIT} /> : <AlmanacMonthOld {...props} />; }
+function AlmanacMonthOld({ onBack, onOpenCodex }) {
   const { tier } = useChart(); const m = useModel('month', isoDay(new Date()));
   if (!m) return <main className="al"><Back label="Almanac · Month" onBack={onBack} /></main>;
   const p = m.period;
@@ -608,7 +614,10 @@ function usePushSchedule() {
   }, [chart, birthData]);
 }
 
-export function AlmanacHub({ onOpen }) {
+// PR1 and AH1 (owner 2026-12-03, dev only): the hub as four tiles with one picture collection (AlmanacHubB1.jsx)
+const HUB_KIT = { Use, Sprite, Dot, Words, useModel, usePushSchedule, fmt, WDL, YEAR_ANIMAL };
+export function AlmanacHub(props) { return DP2 ? <AlmanacHubB1 {...props} kit={HUB_KIT} /> : <AlmanacHubOld {...props} />; }
+function AlmanacHubOld({ onOpen }) {
   usePushSchedule();
   const { tier } = useChart();
   const m = useModel('hub', isoDay(new Date()));

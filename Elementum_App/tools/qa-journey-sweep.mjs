@@ -493,11 +493,13 @@ async function scenarioB(browser) {
     // Beta 1 (owner GD1 A, 2026-12-01): with the design pass on (the dev build, html.dp2) the four readings
     // live in Guidance, so the tile opens Life Chapters there. Without it, on Your reading as before.
     const chaptersHome = (await page.evaluate(() => document.documentElement.classList.contains('dp2'))) ? 'app-guidance' : 'app-reading';
+    // The hub as four tiles (owner UI-A A, 2026-12-03, behind the design switch): the same four drills, read by
+    // the tile's own class. Each selector takes the tile of whichever hub is on the page.
     const drills = [
-      { sel: '.al .al-hero', route: 'app-day' },
-      { sel: '.al .al-tile:has-text("This month")', route: 'app-month' },
-      { sel: '.al .al-tile:has-text("This year")', route: 'app-year' },
-      { sel: '.al .al-tile:has-text("Life chapter")', route: chaptersHome, screen: 'chapters' },
+      { sel: '.al .al-hero, .al .ahb-tile.ahb-day', route: 'app-day' },
+      { sel: '.al .al-tile:has-text("This month"), .al .ahb-tile.ahb-month', route: 'app-month' },
+      { sel: '.al .al-tile:has-text("This year"), .al .ahb-tile.ahb-year', route: 'app-year' },
+      { sel: '.al .al-tile:has-text("Life chapter"), .al .ahb-tile.ahb-decade', route: chaptersHome, screen: 'chapters' },
     ];
     const opened = [];
     for (const { sel, route, screen } of drills) {

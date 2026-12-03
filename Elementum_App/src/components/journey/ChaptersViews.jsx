@@ -17,7 +17,7 @@ import { useState } from 'react';
 // ===================================================================
 
 import './chapters.css';
-import { DP1, SectionArt } from './inkArt.jsx';
+import { DP1, DP2, SectionArt } from './inkArt.jsx';
 
 const DOMI = { Wealth: 'dom-wealth', Health: 'dom-health', Career: 'dom-career', Love: 'dom-love', Family: 'dom-family', Social: 'dom-social', Mind: 'dom-mind', Growth: 'dom-growth' };
 const FNI = { Body: 'fn-body', Mind: 'fn-mind', Expression: 'fn-expression', Action: 'fn-action', Order: 'fn-order' };
@@ -56,6 +56,12 @@ function Board({ board, picks, onOpenDomain, Use }) {
   );
 }
 const Sec = ({ children }) => <span className="lc-sec">{children}</span>;
+// On paper (UI-A A, owner 2026-12-03, dev only) a long chapter breaks into pages the card reader can turn:
+// where the chapter lands is a page of its own under the chapter's name, and the years read two to a page.
+function LandPage({ name, children }) {
+  return DP2 ? <div className="lc-landpg"><span className="lc-pgname">{name}</span>{children}</div> : children;
+}
+const yearPages = (ys) => ys.reduce((o, y, i) => { if (i % 2) o[o.length - 1].push(y); else o.push([y]); return o; }, []);
 
 function YearCard({ y, U, Use, onOpenStars }) {
   return (
@@ -107,7 +113,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
               {full || c.status !== 'coming' ? <><Sec>The energy</Sec><U u={c.energyU} /></> : null}
               {(full || c.status === 'now') && c.groundU ? <><Sec>Underneath · {c.energy.ground.el}, {c.energy.ground.fn}</Sec><U u={c.groundU} /></> : null}
             </> : <p className="dp-locked">This chapter’s reading opens with Seeker.</p>}
-            {full || c.status === 'now' ? <>
+            {full || c.status === 'now' ? <LandPage name={c.name}>
             <Sec>Where it lands</Sec>
             <Board board={c.board} picks={c.lines.map((x) => x.domain)} onOpenDomain={onOpenDomain} Use={Use} />
             {seeker && c.lines.map((x) => (
@@ -117,7 +123,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
               <Sec>Working with it</Sec><U u={c.manual} />
               {c.manual.seek.length ? <div className="lc-seek"><span className="role-pill cat"><Use id="ar-up" />Seek</span>{c.manual.seek.map((s) => <span key={s.el} className="lc-seekel"><El el={s.el} size="s" Use={Use} />{s.el}, {s.fn}</span>)}{c.manual.brings ? <span className="lc-brings">{c.manual.brings}</span> : null}</div> : null}
             </> : null}
-            </> : null}
+            </LandPage> : null}
           </>)}
           {c.decades.map((d) => (
             <div key={d.startYear} className={`dp-dec lc-dec${d.tense === 'now' ? ' now' : ''}`}>
@@ -131,7 +137,7 @@ export function EnergyChaptersPage({ L, positions, hourUnknown, tier, onUpgrade,
               {d.tense === 'now' && (
                 <>
                   <div className="lc-lived">{L.lived.map((y) => <span key={y.year} className={`lc-yc s${y.step}`}><El el={y.el} size="xs" Use={Use} />{y.year}</span>)}</div>
-                  {adv ? <div className="lc-years">{L.years.map((y) => <YearCard key={y.year} y={y} U={U} Use={Use} onOpenStars={onOpenStars} />)}</div>
+                  {adv ? (DP2 ? yearPages(L.years) : [L.years]).map((grp) => <div key={grp[0]?.year ?? 'y'} className="lc-years">{grp.map((y) => <YearCard key={y.year} y={y} U={U} Use={Use} onOpenStars={onOpenStars} />)}</div>)
                     : nowYear ? <Lock tier="Advisor" what={`${nowYear.year}, ${an(nowYear.el)} ${nowYear.el} year: what it brings you, and each year to ${L.years[L.years.length - 1].year}.`} onUpgrade={onUpgrade} /> : null}
                 </>
               )}

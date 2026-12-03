@@ -1,0 +1,51 @@
+/* ===================================================================
+   ELEMENTUM · the Almanac hub, Beta 1 (PR1, AH1, owner 2026-12-03 · dev only)
+   Four tiles: the day (large, its painting as a band), the month and the
+   year (rows, each with a box thumbnail), the decade (a compact row).
+   Reached only under the dev-only switch (AlmanacHubB1.jsx).
+   =================================================================== */
+.al.ahb{ gap:10px; }
+.al.ahb .al-header{ margin-bottom:0; } .al.ahb .al-header h1{ font-size:27px; margin-top:2px; }
+.al.ahb .ahb-tile{ position:relative; background:var(--card); border:1px solid var(--hair); border-radius:16px; overflow:hidden; cursor:pointer; text-align:left; color:inherit; box-shadow:0 6px 18px rgba(60,45,25,.07); -webkit-tap-highlight-color:transparent; }
+.al.ahb .ahb-tile:focus-visible{ outline:2px solid var(--bronze); outline-offset:2px; }
+.al.ahb .ahb-tile:active{ background:rgba(244,236,218,.96); }
+.al.ahb .ahb-body{ display:flex; flex-direction:column; gap:7px; min-width:0; }
+.al.ahb .ahb-top{ display:flex; align-items:center; gap:8px; min-height:30px; }
+.al.ahb .ahb-row .ahb-top{ min-height:28px; } .al.ahb .ahb-row .ahb-go{ width:28px; height:28px; }
+.al.ahb .ahb-ey{ flex:1; min-width:0; font-size:9.5px; letter-spacing:1.8px; text-transform:uppercase; color:var(--bronze); font-weight:600; line-height:1.35; }
+.al.ahb .ahb-go{ width:30px; height:30px; border-radius:50%; background:#26221D; color:#F3EDDF; display:flex; align-items:center; justify-content:center; flex:none; box-shadow:0 4px 12px rgba(40,30,20,.28); }
+.al.ahb .ahb-go svg{ width:13px; height:13px; }
+.al.ahb .ahb-head{ font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:19px; line-height:1.14; color:var(--ink); text-wrap:balance; }
+.al.ahb .ahb-head.sm{ font-size:19px; white-space:nowrap; }
+.al.ahb .ahb-tile .al-words{ margin-top:0; }
+
+/* the day: the large tile, its painting as a band that fades into the card */
+.al.ahb .ahb-day{ display:flex; flex-direction:column; }
+.al.ahb .ahb-band{ display:block; height:104px; background-size:cover; background-position:50% 62%;
+  -webkit-mask-image:linear-gradient(to bottom, #000 0, #000 62%, transparent 100%); mask-image:linear-gradient(to bottom, #000 0, #000 62%, transparent 100%); }
+.al.ahb .ahb-day > .ahb-body{ padding:0 14px 14px; margin-top:-14px; position:relative; }
+.al.ahb .ahb-day .ahb-head{ font-size:24px; font-weight:500; line-height:1.08; }
+
+/* the month and the year: a box thumbnail, then the words */
+.al.ahb .ahb-row{ display:flex; align-items:stretch; }
+.al.ahb .ahb-thumb{ position:relative; flex:none; width:92px; background-size:cover; background-position:50% 50%; border-right:1px solid color-mix(in srgb, var(--hair) 70%, transparent); }
+/* the element's sign sits on its painting like a seal */
+.al.ahb .ahb-thumb > .al-dot{ position:absolute; left:6px; top:6px; }
+.al.ahb .ahb-row .al-words{ gap:5px; }
+.al.ahb .ahb-row .al-words > span{ font-size:13.5px; padding:4px 7px 5px; }
+.al.ahb .ahb-row > .ahb-body{ flex:1; padding:9px 11px 11px 13px; gap:5px; }
+
+/* the decade: one compact row, its ten beads */
+.al.ahb .ahb-decade{ display:flex; flex-direction:column; gap:4px; padding:8px 11px 11px 13px; }
+.al.ahb .ahb-drow{ display:flex; align-items:center; gap:14px; }
+.al.ahb .ahb-drow > .ink-count{ flex:1; min-width:0; }
+
+/* a short phone: tighter, the day's band lower */
+@media (max-height: 700px){
+  .al.ahb{ gap:8px; }
+  .al.ahb .ahb-band{ height:84px; }
+  .al.ahb .ahb-day .ahb-head{ font-size:21px; }
+  .al.ahb .ahb-head{ font-size:17.5px; }
+  .al.ahb .ahb-thumb{ width:78px; }
+  .al.ahb .ahb-row > .ahb-body{ padding:9px 11px 10px 12px; gap:5px; }
+}

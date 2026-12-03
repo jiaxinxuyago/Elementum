@@ -132,7 +132,8 @@ const DEPTH_SCREENS = ['domains', 'chapters', 'stars', 'blueprint'];
 // seal's share action retire under it (owner 2026-10-20). Live on
 // elementum.life from 2026-10-21 (the switch is in mergeFlag.js).
 // V5 (DES_15 R2): where each section page splits into cards, and what follows it
-const V5_UNITS = { domains: '.dp-head, .dp-domgrid', chapters: '.dp-head, .lc-chap, .lc-dec.now, .lc-years', stars: '.dp-head, .dp-starcard, .dp-seats > .dp-seat', blueprint: '.dp-head, .dp-bp' };
+// under the design switch the Stars and the Blueprint turn paper pages (`.dpp-page`, UI-A A, DepthViews.jsx)
+const V5_UNITS = { domains: '.dp-head, .dp-domgrid', chapters: '.dp-head, .lc-chap, .lc-landpg, .lc-dec.now, .lc-years', stars: DP2 ? '.dpp-page' : '.dp-head, .dp-starcard, .dp-seats > .dp-seat', blueprint: DP2 ? '.dpp-page' : '.dp-head, .dp-bp' };
 const V5_TITLE = { domains: 'Your domains', chapters: 'Your life chapters', stars: 'Your stars', blueprint: 'Your energy blueprint' };
 const V5_ORDER = { domains: 'chapters', chapters: 'stars', stars: 'blueprint', blueprint: null };
 const WHEEL_VIEW_KEY = 'elm.wheelView';
@@ -1582,7 +1583,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               <div className="scrollwrap"><div className="padv2 dp-pad">
                 {V5_LIVE ? (
                   <LeafReader key={domView.domain} id={`domain-${domView.domain}`} title={domView.domain} Use={Use}
-                    units=".dp-head, .dp-step, .dp-seats > .dp-seat, .dp-seats > .dp-gaprow, .dp-dec, .dp-yr" pinned=".dp-tabs">
+                    units={DP2 ? '.dpp-page' : '.dp-head, .dp-step, .dp-seats > .dp-seat, .dp-seats > .dp-gaprow, .dp-dec, .dp-yr'} pinned={DP2 ? '.dpp-tabs' : '.dp-tabs'}>
                     <DomainReadingPage measure={domMeasure} v={domView} positions={allPositions} age={depth.chapters.age} hourUnknown={hourUnknown} tier={tier} onUpgrade={openUpgrade} onChapters={() => openDepth('chapters', null, 'domain')} Use={Use} DOM={DOM} />
                   </LeafReader>
                 ) : (

@@ -695,3 +695,24 @@ The owner's words, sent with the reading tab's wheel and the sheet for Fire open
 ### Built in the second round, continued
 
 - **CMP, compatibility** (`dashboard/tabs/CompatB1.jsx`, `compatPaper.css`, a branch in `CompatScreen.jsx`, one prop in `App.jsx`). The door is a hub of tiles. The reveal is the two signs, the number in its brush ring and two tiles. Both readings are paper pages. The pair mark uses the shared relation mark classes, so the loops play here too. The reveal's last tile ends at 753 against a tab bar at 768.
+
+### Owner's direction, 2026-12-03 (EP5, grow or release and the remedy on the energy pages)
+
+The owner's words, sent with the Earth page (the two tiles marked) and the Earth energy page (the "you might notice" and "release it" lines marked): "either the energy or the function tile should show this is the energy to grow or release, and there should be a remedy teaser especially on the function tile on how to do with it. Remedy lines and the prescriptive diagnosis should be added from the energy tile to the function tile as detailed readings. Please redesign these pages to make sure the layout fits, and apply the remedy from our database readings, polish those for this new design and apply those to our reading content".
+
+- **EP5a.** One of the two tiles says plainly whether this energy is one to grow or one to release.
+- **EP5b.** The function tile carries a remedy teaser: what to do with it.
+- **EP5c.** The remedy lines and the prescriptive diagnosis move from the energy's page to the function's page, as detailed reading.
+- **EP5d.** The pages are laid out again so it all fits.
+- **EP5e.** The remedy comes from the readings in the database, polished for this design and applied to the reading content. This is the owner asking the design director to touch reading words for this one purpose. It is done through the station, never in the code file, and every changed line is listed for the owner.
+
+### Built in the second round, the rest (2026-12-03)
+
+- **ALM, the Almanac hub and month, the picture collection, the icons** (`almanac/AlmanacHubB1.jsx`, `AlmanacMonthB1.jsx`, `periodArt.js`, `dayMeasureIcons.js`, their stylesheets, switches in `AlmanacViews.jsx`, five symbols added to `ReadingSprite.jsx` and to the library's iconography page).
+  - **AH1.** One collection of fifteen approved paintings, none new: the year from `sections/year_{el}`, the month from `energy/hero_{el}_yang`, the day from `energy/hero_{el}_yin`. A year with its painted animal takes that painting, as on the Year page.
+  - The hub is four tiles (day, month, year, decade) with no scroll at 390x844: the last tile ends at 703 against a tab bar at 768. At 667 it scrolls 96 px. The week strip and the next loud day moved inside the day's reading.
+  - The month is a header and two tiles (how it sits with you, where it lands in six parts of life), each opening a paper page. Free sees the six bars with the written parts locked.
+  - **IC1.** Five icons for the day measures: Drive a boat with wind in its sail, Mood the sun behind a cloud, Stamina a candle, Closeness two heads over one pair of shoulders, Instinct or Intellect a two-way signpost.
+- **GDP, the four Guidance readings** (`journey/DepthViews.jsx`, `ChaptersViews.jsx`, `depthPaper.css`, three small edits in `JourneyStage.jsx`). The domains hub keeps its tiles. A domain, the Life Chapters, the Stars and the Energy Blueprint are paper pages with one data box each. Stars went from 18 cards to 9. Three pages run about 1.3 phone pages. The three intro lines that explain the system are still there, for the owner's call under UX-R1.
+- **WM1, the wheel prototype** (`journey/WheelMotion.jsx`, `wheelRelation.css`). When an energy is lit above its sheet, the lit sign and the seal play their tie along the line between them, larger than on the small mark, looping until the reader leaves. The resting wheel on the reading tab is untouched. A proposal for the owner's ruling.
+- The journey sweep reads the hub's four tiles.

@@ -1,0 +1,134 @@
+/* ===================================================================
+   ELEMENTUM · the tie, played on the wheel  (WM1 · a proposal for the
+   owner's ruling · dev only)
+   ===================================================================
+   Owner, 2026-12-03: "This big wheel when highlighted to play the
+   motion of the relations as well but in a much larger scale and
+   obvious motion, looping until clicked into new pages."
+
+   When an energy is lit above its sheet, the lit sign and the seal at
+   the centre play their tie along the line that joins them. The same
+   vocabulary as the small mark (relationMark.css), made large:
+
+     生  the colour of the one that feeds runs down the line, and the
+         one that is fed swells
+     克  the one that shapes draws back and strikes along the line, and
+         the one that is shaped is knocked and settles
+
+   Each element acts in its own way (class by-{element} on the wheel):
+     Wood kindles and roots, Fire settles and forges, Earth bears and
+     dams, Metal beads and cuts, Water soaks and quenches.
+
+   --wx, --wy   the unit vector from the lit sign toward the centre
+   .wm-lane     a zero-size anchor at the centre, turned so that its
+                own x axis runs out to the lit sign
+   act-node     the lit sign acts on the seal.   act-seal  the seal acts.
+
+   THE WHEEL'S DRAWING IS NOT CHANGED. Only translate, scale, rotate,
+   opacity and filter move, on the lit sign, the seal and one wash, and
+   every loop returns to the resting drawing. A reader who asks for
+   reduced motion gets no loop at all (the component does not add these
+   classes). The lit sign's loops are marked important because the focused
+   wheel switches its signs' entry animation off with an important rule.
+   =================================================================== */
+.jny .wheel.wm-rel.by-wood{ --wr-act:var(--woodDeep, #587A4D); } .jny .wheel.wm-rel.by-fire{ --wr-act:var(--fireDeep, #9E5540); }
+.jny .wheel.wm-rel.by-earth{ --wr-act:var(--earthDeep, #927750); } .jny .wheel.wm-rel.by-metal{ --wr-act:var(--metalDeep, #6A849A); }
+.jny .wheel.wm-rel.by-water{ --wr-act:var(--waterDeep, #3E5F85); }
+.jny .wm-lane{ position:absolute; width:0; height:0; z-index:2; pointer-events:none; transform-origin:0 0; }
+/* 生: one wash down the line. It starts under the lit sign and reaches the blade. */
+.jny .wm-relbleed{ position:absolute; left:10px; top:-34px; width:108px; height:68px; border-radius:50%; filter:blur(3.5px); opacity:0; mix-blend-mode:multiply;
+  background:radial-gradient(ellipse 100% 62% at 100% 50%, var(--wr-act) 0%, color-mix(in srgb, var(--wr-act) 55%, transparent) 48%, transparent 100%); transform-origin:100% 50%; }
+.jny .wheel.wm-rel.act-seal .wm-relbleed{ background:radial-gradient(ellipse 100% 62% at 0% 50%, var(--wr-act) 0%, color-mix(in srgb, var(--wr-act) 55%, transparent) 48%, transparent 100%); transform-origin:0 50%; }
+/* 克: the mark the blow leaves, on the one that is struck */
+.jny .wm-relfx{ position:absolute; left:14px; top:-56px; width:112px; height:112px; opacity:0; border-radius:50%; }
+.jny .wheel.wm-rel.act-seal .wm-relfx{ left:82px; top:-40px; width:80px; height:80px; }
+
+/* ── 生 growing ── */
+.jny .wheel.wm-rel.feeds .wm-relbleed{ animation:wr-run 5.2s cubic-bezier(.4,0,.2,1) infinite; }
+.jny .wheel.wm-rel.feeds.act-node .node.wm-focus{ animation:wr-give 5.2s ease-in-out infinite !important; }
+.jny .wheel.wm-rel.feeds.act-node .center-seal{ animation:wr-fed-seal 5.2s cubic-bezier(.4,0,.2,1) infinite; }
+.jny .wheel.wm-rel.feeds.act-seal .center-seal{ animation:wr-give-seal 5.2s ease-in-out infinite; }
+.jny .wheel.wm-rel.feeds.act-seal .node.wm-focus{ animation:wr-fed 5.2s cubic-bezier(.4,0,.2,1) infinite !important; }
+.jny .wheel.wm-rel.feeds.by-wood .wm-relbleed{ animation-name:wr-run-kindle; }
+.jny .wheel.wm-rel.feeds.by-wood.act-seal .node.wm-focus{ animation-name:wr-fed-kindle !important; }
+.jny .wheel.wm-rel.feeds.by-wood.act-node .center-seal{ animation-name:wr-fed-seal-kindle; }
+.jny .wheel.wm-rel.feeds.by-fire .wm-relbleed, .jny .wheel.wm-rel.feeds.by-fire .node.wm-focus, .jny .wheel.wm-rel.feeds.by-fire .center-seal{ animation-duration:6s !important; }
+.jny .wheel.wm-rel.feeds.by-earth .wm-relbleed, .jny .wheel.wm-rel.feeds.by-earth .node.wm-focus, .jny .wheel.wm-rel.feeds.by-earth .center-seal{ animation-duration:6.6s !important; }
+.jny .wheel.wm-rel.feeds.by-earth.act-node .center-seal{ animation-name:wr-fed-seal-bear; }
+.jny .wheel.wm-rel.feeds.by-earth.act-seal .node.wm-focus{ animation-name:wr-fed-bear !important; }
+.jny .wheel.wm-rel.feeds.by-metal .wm-relbleed{ animation-name:wr-run-bead; }
+.jny .wheel.wm-rel.feeds.by-metal.act-seal .wm-relbleed{ animation-name:wr-run-bead-out; }
+.jny .wheel.wm-rel.feeds.by-metal.act-seal .node.wm-focus{ animation-name:wr-fed-ring !important; }
+.jny .wheel.wm-rel.feeds.by-metal.act-node .center-seal{ animation-name:wr-fed-seal-ring; }
+.jny .wheel.wm-rel.feeds.by-water .wm-relbleed{ animation-name:wr-run-soak; }
+
+/* ── 克 the clash ── */
+.jny .wheel.wm-rel.shapes.act-node .node.wm-focus{ animation:wr-strike-in 4s cubic-bezier(.5,0,.2,1) infinite !important; }
+.jny .wheel.wm-rel.shapes.act-node .center-seal{ animation:wr-struck-seal 4s cubic-bezier(.3,0,.2,1) infinite; }
+.jny .wheel.wm-rel.shapes.act-seal .center-seal{ animation:wr-strike-out 4s cubic-bezier(.5,0,.2,1) infinite; }
+.jny .wheel.wm-rel.shapes.act-seal .node.wm-focus{ animation:wr-struck 4s cubic-bezier(.3,0,.2,1) infinite !important; }
+/* Wood roots: two thrusts, the struck one trembles */
+.jny .wheel.wm-rel.shapes.by-wood.act-node .node.wm-focus{ animation-name:wr-root-in !important; } .jny .wheel.wm-rel.shapes.by-wood.act-seal .center-seal{ animation-name:wr-root-out; }
+.jny .wheel.wm-rel.shapes.by-wood.act-node .center-seal{ animation-name:wr-tremble-seal; } .jny .wheel.wm-rel.shapes.by-wood.act-seal .node.wm-focus{ animation-name:wr-tremble !important; }
+/* Fire forges: no blow. A flare, and the struck one glows and softens */
+.jny .wheel.wm-rel.shapes.by-fire .node.wm-focus, .jny .wheel.wm-rel.shapes.by-fire .center-seal, .jny .wheel.wm-rel.shapes.by-fire .wm-relfx{ animation-duration:5s !important; }
+.jny .wheel.wm-rel.shapes.by-fire.act-node .node.wm-focus{ animation-name:wr-flare !important; } .jny .wheel.wm-rel.shapes.by-fire.act-seal .center-seal{ animation-name:wr-flare-seal; }
+.jny .wheel.wm-rel.shapes.by-fire.act-node .center-seal{ animation-name:wr-soften-seal; } .jny .wheel.wm-rel.shapes.by-fire.act-seal .node.wm-focus{ animation-name:wr-soften !important; }
+.jny .wheel.wm-rel.shapes.by-fire .wm-relfx{ background:radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--wr-act) 70%, #e9a25a) 0%, transparent 68%); mix-blend-mode:multiply; animation:wr-glow 5s ease-in-out infinite; }
+/* Earth dams: slides in and holds, the struck one is pressed */
+.jny .wheel.wm-rel.shapes.by-earth .node.wm-focus, .jny .wheel.wm-rel.shapes.by-earth .center-seal{ animation-duration:4.8s !important; }
+.jny .wheel.wm-rel.shapes.by-earth.act-node .node.wm-focus{ animation-name:wr-dam-in !important; } .jny .wheel.wm-rel.shapes.by-earth.act-seal .center-seal{ animation-name:wr-dam-out; }
+.jny .wheel.wm-rel.shapes.by-earth.act-node .center-seal{ animation-name:wr-pressed-seal; } .jny .wheel.wm-rel.shapes.by-earth.act-seal .node.wm-focus{ animation-name:wr-pressed !important; }
+/* Metal cuts: the fastest, and one stroke of ink across */
+.jny .wheel.wm-rel.shapes.by-metal .node.wm-focus, .jny .wheel.wm-rel.shapes.by-metal .center-seal, .jny .wheel.wm-rel.shapes.by-metal .wm-relfx{ animation-duration:3.4s !important; }
+.jny .wheel.wm-rel.shapes.by-metal .wm-relfx{ border-radius:0; background:linear-gradient(90deg, transparent 46.5%, rgba(47,42,36,.88) 48.6%, rgba(47,42,36,.88) 51.4%, transparent 53.5%); animation:wr-slash 3.4s linear infinite; }
+/* Water quenches: washes over, the struck one dims and returns */
+.jny .wheel.wm-rel.shapes.by-water .node.wm-focus, .jny .wheel.wm-rel.shapes.by-water .center-seal{ animation-duration:5s !important; }
+.jny .wheel.wm-rel.shapes.by-water.act-node .node.wm-focus{ animation-name:wr-wash-in !important; } .jny .wheel.wm-rel.shapes.by-water.act-seal .center-seal{ animation-name:wr-wash-out; }
+.jny .wheel.wm-rel.shapes.by-water.act-node .center-seal{ animation-name:wr-dim-seal; } .jny .wheel.wm-rel.shapes.by-water.act-seal .node.wm-focus{ animation-name:wr-dim !important; }
+/* the reader's own energy: one slow breath, the lit sign and the seal together */
+.jny .wheel.wm-rel.own .center-seal{ animation:wr-breath 5.6s ease-in-out infinite; }
+.jny .wheel.wm-rel.own .node.wm-focus{ animation:wr-breath-node 5.6s ease-in-out infinite !important; }
+
+/* the wash */
+@keyframes wr-run{ 0%{ transform:scaleX(.14); opacity:0; } 10%{ opacity:.95; } 52%{ transform:scaleX(1); opacity:.95; } 78%{ transform:scaleX(1.04); opacity:.4; } 100%{ transform:scaleX(1.06); opacity:0; } }
+@keyframes wr-run-kindle{ 0%{ transform:scaleX(.14); opacity:0; } 10%{ opacity:.95; } 46%{ transform:scaleX(1); opacity:.95; } 54%{ opacity:.42; } 60%{ opacity:.9; } 68%{ opacity:.36; } 76%{ transform:scaleX(1.04); opacity:.78; } 100%{ transform:scaleX(1.06); opacity:0; } }
+@keyframes wr-run-soak{ 0%{ transform:scaleX(.14); opacity:0; } 8%{ opacity:.95; } 30%{ transform:scaleX(.72); opacity:.95; } 42%{ transform:scaleX(.46); opacity:.5; } 66%{ transform:scaleX(1); opacity:.95; } 84%{ transform:scaleX(1.04); opacity:.36; } 100%{ transform:scaleX(1.06); opacity:0; } }
+@keyframes wr-run-bead{ 0%{ transform:translateX(0) scale(.3,.62); opacity:0; } 12%{ opacity:.92; } 30%{ transform:translateX(0) scale(.2,.5); opacity:.92; } 58%{ transform:translateX(-58px) scale(.2,.5); opacity:.92; } 70%{ transform:translateX(-66px) scale(.46,1.1); opacity:.46; } 84%,100%{ transform:translateX(-66px) scale(.6,1.3); opacity:0; } }
+@keyframes wr-run-bead-out{ 0%{ transform:translateX(0) scale(.3,.62); opacity:0; } 12%{ opacity:.92; } 30%{ transform:translateX(0) scale(.2,.5); opacity:.92; } 58%{ transform:translateX(58px) scale(.2,.5); opacity:.92; } 70%{ transform:translateX(66px) scale(.46,1.1); opacity:.46; } 84%,100%{ transform:translateX(66px) scale(.6,1.3); opacity:0; } }
+/* the one that gives, the one that is fed */
+@keyframes wr-give{ 0%,100%{ scale:1; } 28%{ scale:.94; } 62%{ scale:1; } }
+@keyframes wr-give-seal{ 0%,100%{ scale:1; } 28%{ scale:.975; } 62%{ scale:1; } }
+@keyframes wr-fed{ 0%,46%{ scale:1; } 72%{ scale:1.18; } 100%{ scale:1; } }
+@keyframes wr-fed-seal{ 0%,46%{ scale:1; } 72%{ scale:1.055; } 100%{ scale:1; } }
+@keyframes wr-fed-kindle{ 0%,44%{ scale:1; } 54%{ scale:1.12; } 60%{ scale:1.05; } 68%{ scale:1.2; } 76%{ scale:1.1; } 100%{ scale:1; } }
+@keyframes wr-fed-seal-kindle{ 0%,44%{ scale:1; } 54%{ scale:1.04; } 60%{ scale:1.015; } 68%{ scale:1.06; } 76%{ scale:1.03; } 100%{ scale:1; } }
+@keyframes wr-fed-bear{ 0%,46%{ scale:1; filter:brightness(1); } 74%{ scale:1.16; filter:brightness(1.16); } 88%{ scale:1.13; filter:brightness(1.03); } 100%{ scale:1; filter:brightness(1); } }
+@keyframes wr-fed-seal-bear{ 0%,46%{ scale:1; filter:brightness(1); } 74%{ scale:1.05; filter:brightness(1.1); } 88%{ scale:1.04; filter:brightness(1.02); } 100%{ scale:1; filter:brightness(1); } }
+@keyframes wr-fed-ring{ 0%,60%{ scale:1; } 68%{ scale:1.2; } 76%{ scale:.97; } 84%{ scale:1.08; } 92%,100%{ scale:1; } }
+@keyframes wr-fed-seal-ring{ 0%,60%{ scale:1; } 68%{ scale:1.06; } 76%{ scale:.99; } 84%{ scale:1.025; } 92%,100%{ scale:1; } }
+/* the blow. "in" is the lit sign striking the centre, "out" is the seal striking outward */
+@keyframes wr-strike-in{ 0%,38%{ translate:0 0; } 53%{ translate:calc(var(--wx) * -14px) calc(var(--wy) * -14px); } 60%{ translate:calc(var(--wx) * 16px) calc(var(--wy) * 16px); } 76%,100%{ translate:0 0; } }
+@keyframes wr-strike-out{ 0%,38%{ translate:0 0; } 53%{ translate:calc(var(--wx) * 8px) calc(var(--wy) * 8px); } 60%{ translate:calc(var(--wx) * -12px) calc(var(--wy) * -12px); } 76%,100%{ translate:0 0; } }
+@keyframes wr-struck{ 0%,58%{ translate:0 0; rotate:0deg; } 64%{ translate:calc(var(--wx) * -13px) calc(var(--wy) * -13px); rotate:9deg; } 78%{ translate:calc(var(--wx) * 2px) calc(var(--wy) * 2px); rotate:-3deg; } 90%,100%{ translate:0 0; rotate:0deg; } }
+@keyframes wr-struck-seal{ 0%,58%{ translate:0 0; rotate:0deg; } 64%{ translate:calc(var(--wx) * 9px) calc(var(--wy) * 9px); rotate:2.4deg; } 78%{ translate:calc(var(--wx) * -1.5px) calc(var(--wy) * -1.5px); rotate:-.8deg; } 90%,100%{ translate:0 0; rotate:0deg; } }
+@keyframes wr-root-in{ 0%,34%{ translate:0 0; } 44%{ translate:calc(var(--wx) * -8px) calc(var(--wy) * -8px); } 50%{ translate:calc(var(--wx) * 9px) calc(var(--wy) * 9px); } 56%{ translate:calc(var(--wx) * 2px) calc(var(--wy) * 2px); } 63%{ translate:calc(var(--wx) * 15px) calc(var(--wy) * 15px); } 80%,100%{ translate:0 0; } }
+@keyframes wr-root-out{ 0%,34%{ translate:0 0; } 44%{ translate:calc(var(--wx) * 5px) calc(var(--wy) * 5px); } 50%{ translate:calc(var(--wx) * -6px) calc(var(--wy) * -6px); } 56%{ translate:calc(var(--wx) * -1px) calc(var(--wy) * -1px); } 63%{ translate:calc(var(--wx) * -11px) calc(var(--wy) * -11px); } 80%,100%{ translate:0 0; } }
+@keyframes wr-tremble{ 0%,48%{ translate:0 0; rotate:0deg; } 52%{ translate:calc(var(--wx) * -5px) calc(var(--wy) * -5px); rotate:4deg; } 57%{ rotate:-3deg; } 65%{ translate:calc(var(--wx) * -10px) calc(var(--wy) * -10px); rotate:6deg; } 72%{ rotate:-4deg; } 80%{ translate:calc(var(--wx) * -2px) calc(var(--wy) * -2px); rotate:2deg; } 90%,100%{ translate:0 0; rotate:0deg; } }
+@keyframes wr-tremble-seal{ 0%,48%{ translate:0 0; rotate:0deg; } 52%{ translate:calc(var(--wx) * 3px) calc(var(--wy) * 3px); rotate:1.2deg; } 57%{ rotate:-1deg; } 65%{ translate:calc(var(--wx) * 6px) calc(var(--wy) * 6px); rotate:1.8deg; } 72%{ rotate:-1.2deg; } 80%{ translate:calc(var(--wx) * 1px) calc(var(--wy) * 1px); rotate:.6deg; } 90%,100%{ translate:0 0; rotate:0deg; } }
+@keyframes wr-flare{ 0%,30%{ scale:1; translate:0 0; } 44%{ scale:1.2; translate:calc(var(--wx) * 6px) calc(var(--wy) * 6px); } 52%{ scale:1.08; } 62%{ scale:1.26; translate:calc(var(--wx) * 8px) calc(var(--wy) * 8px); } 86%,100%{ scale:1; translate:0 0; } }
+@keyframes wr-flare-seal{ 0%,30%{ scale:1; } 44%{ scale:1.045; } 52%{ scale:1.015; } 62%{ scale:1.06; } 86%,100%{ scale:1; } }
+@keyframes wr-soften{ 0%,36%{ scale:1; rotate:0deg; filter:brightness(1) saturate(1); } 58%{ scale:1.06 .95; rotate:3deg; filter:brightness(1.14) saturate(1.35); } 68%{ scale:1.08 .93; rotate:-3deg; filter:brightness(1.18) saturate(1.45); } 90%,100%{ scale:1; rotate:0deg; filter:brightness(1) saturate(1); } }
+@keyframes wr-soften-seal{ 0%,36%{ scale:1; rotate:0deg; filter:brightness(1) saturate(1); } 58%{ scale:1.02 .985; rotate:1deg; filter:brightness(1.08) saturate(1.25); } 68%{ scale:1.028 .98; rotate:-1deg; filter:brightness(1.12) saturate(1.35); } 90%,100%{ scale:1; rotate:0deg; filter:brightness(1) saturate(1); } }
+@keyframes wr-glow{ 0%,34%{ opacity:0; } 60%{ opacity:.46; } 70%{ opacity:.6; } 90%,100%{ opacity:0; } }
+@keyframes wr-dam-in{ 0%,30%{ translate:0 0; } 46%{ translate:calc(var(--wx) * 14px) calc(var(--wy) * 14px); } 72%{ translate:calc(var(--wx) * 14px) calc(var(--wy) * 14px); } 88%,100%{ translate:0 0; } }
+@keyframes wr-dam-out{ 0%,30%{ translate:0 0; } 46%{ translate:calc(var(--wx) * -10px) calc(var(--wy) * -10px); } 72%{ translate:calc(var(--wx) * -10px) calc(var(--wy) * -10px); } 88%,100%{ translate:0 0; } }
+@keyframes wr-pressed{ 0%,36%{ scale:1; translate:0 0; } 48%{ scale:.86; translate:calc(var(--wx) * -4px) calc(var(--wy) * -4px); } 72%{ scale:.86; translate:calc(var(--wx) * -4px) calc(var(--wy) * -4px); } 88%,100%{ scale:1; translate:0 0; } }
+@keyframes wr-pressed-seal{ 0%,36%{ scale:1; translate:0 0; } 48%{ scale:.955; translate:calc(var(--wx) * 3px) calc(var(--wy) * 3px); } 72%{ scale:.955; translate:calc(var(--wx) * 3px) calc(var(--wy) * 3px); } 88%,100%{ scale:1; translate:0 0; } }
+@keyframes wr-slash{ 0%,57%{ opacity:0; translate:0 -34px; } 60%{ opacity:.95; translate:0 -10px; } 66%{ opacity:.5; translate:0 18px; } 70%,100%{ opacity:0; translate:0 30px; } }
+@keyframes wr-wash-in{ 0%,28%{ translate:0 0; } 50%{ translate:calc(var(--wx) * 16px) calc(var(--wy) * 16px); } 66%{ translate:calc(var(--wx) * 13px) calc(var(--wy) * 13px); } 90%,100%{ translate:0 0; } }
+@keyframes wr-wash-out{ 0%,28%{ translate:0 0; } 50%{ translate:calc(var(--wx) * -11px) calc(var(--wy) * -11px); } 66%{ translate:calc(var(--wx) * -9px) calc(var(--wy) * -9px); } 90%,100%{ translate:0 0; } }
+@keyframes wr-dim{ 0%,34%{ opacity:1; filter:saturate(1); scale:1; } 54%{ opacity:.45; filter:saturate(.2); scale:.9; } 68%{ opacity:.45; filter:saturate(.2); scale:.9; } 92%,100%{ opacity:1; filter:saturate(1); scale:1; } }
+@keyframes wr-dim-seal{ 0%,34%{ opacity:1; filter:saturate(1); scale:1; } 54%{ opacity:.55; filter:saturate(.25); scale:.975; } 68%{ opacity:.55; filter:saturate(.25); scale:.975; } 92%,100%{ opacity:1; filter:saturate(1); scale:1; } }
+@keyframes wr-breath{ 0%,100%{ scale:1; } 50%{ scale:1.03; } }
+@keyframes wr-breath-node{ 0%,100%{ scale:1; } 50%{ scale:1.1; } }

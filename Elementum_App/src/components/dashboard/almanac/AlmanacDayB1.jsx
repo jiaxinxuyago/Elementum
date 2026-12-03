@@ -32,6 +32,7 @@ import { isoDay } from '../../../engine/almanac/index.js';
 import { dayMetrics } from '../../../engine/dayMetrics.js';
 import { BrushLevel, ThreadEnds } from '../../shared/InkMarks.jsx';
 import { stripArt, useArtSrc } from '../../journey/inkArt.jsx';
+import { DM_ICON, DM_SPRITE } from './dayMeasureIcons.js';
 import '../../shared/paperPage.css';
 import './almanacDayB1.css';
 
@@ -43,17 +44,19 @@ const stand = (b) => (b.kind === 'style' ? (b.level < 3 ? `Leans ${b.ends[0]}` :
 const BORROW = { stamina: 'Health', closeness: 'Love', mind: 'Mind' };
 const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
 
+// IC1 (owner 2026-12-03): each measure carries its icon, as the domains do (dayMeasureIcons.js)
+const DmSprite = () => <span style={{ display: 'none' }} dangerouslySetInnerHTML={{ __html: DM_SPRITE }} />;
 // the five measures as one ink panel: a stroke for how much, a bead on a thread for the two-ended one
-function DayBars({ bars }) {
+function DayBars({ bars, Use }) {
   return (
     <div className="adb-bars ink-rows" role="list" aria-label="Your condition in five measures">
       {bars.map((b) => (b.kind === 'style' ? (
         <div key={b.key} className="ink-row style" role="listitem" aria-label={`${b.ends[0]} or ${b.ends[1]}: step ${b.level} of 5`}>
-          <ThreadEnds at={b.level} ends={b.ends} />
+          <span className="adb-mic" aria-hidden="true"><Use id={DM_ICON[b.key]} /></span><ThreadEnds at={b.level} ends={b.ends} />
         </div>
       ) : (
         <div key={b.key} className="ink-row" role="listitem" aria-label={`${b.label}: level ${b.level} of 5`}>
-          <span className="ink-lab">{b.label}</span><BrushLevel level={b.level} />
+          <span className="ink-lab"><Use id={DM_ICON[b.key]} />{b.label}</span><BrushLevel level={b.level} />
         </div>
       )))}
     </div>
@@ -144,16 +147,16 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
       return r.line?.text ? <p className="paper-p">{r.line.text}</p> : r.fav && !r.fav.draft ? <p className="paper-p adb-pair"><b>{r.fav.lean}</b> over {r.fav.over}</p> : null;
     };
     return (
-      <main className="al adb adb-page" ref={ref}><Sprite />
+      <main className="al adb adb-page" ref={ref}><Sprite /><DmSprite />
         <Back label="Day · Your condition" onBack={() => open('cat')} />
         <div className="paper">
           <span className="paper-ey">{eyebrow}</span>
           <h1 className="paper-h">Your condition {when}</h1>
-          <div className="paper-data"><DayBars bars={bars} /></div>
+          <div className="paper-data"><DayBars bars={bars} Use={Use} /></div>
           <div className="adb-measures">
             {bars.map((b) => (
               <div key={b.key} className="adb-m" role="group" aria-label={`${b.kind === 'style' ? b.ends.join(' or ') : b.label}: ${stand(b)}`}>
-                <div className="adb-mhead"><h2 className="paper-h2">{b.kind === 'style' ? b.ends.join(' or ') : b.label}</h2><small>{stand(b)}</small></div>
+                <div className="adb-mhead"><h2 className="paper-h2"><Use id={DM_ICON[b.key]} />{b.kind === 'style' ? b.ends.join(' or ') : b.label}</h2><small>{stand(b)}</small></div>
                 {text(b)}
               </div>
             ))}
@@ -179,7 +182,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
             <div className="adb-why">
               <span className="paper-ey">What each measure was read from · {dx.stem}{dx.branch}</span>
               {bars.map((b) => (
-                <div key={b.key} className="adb-whyrow"><b>{b.kind === 'style' ? b.ends.join(' or ') : b.label}</b><ul>{b.facts.map((f) => <li key={f}>{f}</li>)}</ul></div>
+                <div key={b.key} className="adb-whyrow"><b><Use id={DM_ICON[b.key]} />{b.kind === 'style' ? b.ends.join(' or ') : b.label}</b><ul>{b.facts.map((f) => <li key={f}>{f}</li>)}</ul></div>
               ))}
             </div>
           ) : null}
@@ -191,7 +194,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
   // ── the catalogue: the day's header and two tiles ──
   const tease = L.body?.text ? firstSentence(L.body.text) : '';
   return (
-    <main className="al adb adb-cat" ref={ref}><Sprite />
+    <main className="al adb adb-cat" ref={ref}><Sprite /><DmSprite />
       <Back label="Almanac · Day" onBack={onBack} />
       <Hero el={m.energy.el} sign={m.energy.sign} m={m} eyebrow={eyebrow} head={m.head} />
       {isToday ? null : <button type="button" className="adb-today" onClick={() => pick(today)}><Use id="ico-chev-l" />Back to today</button>}
@@ -205,7 +208,7 @@ export default function AlmanacDayB1({ onBack, onOpenCodex, kit }) {
         <div role="button" tabIndex={0} className="adb-tile adb-tile-cond" onClick={() => open('cond')} onKeyDown={tileKey(() => open('cond'))} aria-label={`Your condition ${when}. Read each measure`}>
           <span className="adb-trow"><span className="adb-ey">Your condition {when}</span><span className="adb-go" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
           <b className="adb-thead sm">{top.level === low.level ? 'Even on every measure' : `${top.label} runs highest, ${low.label} lowest`}</b>
-          <DayBars bars={bars} />
+          <DayBars bars={bars} Use={Use} />
         </div>
       ) : null}
     </main>
