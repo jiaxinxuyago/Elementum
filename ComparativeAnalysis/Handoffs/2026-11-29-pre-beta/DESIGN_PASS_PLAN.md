@@ -849,3 +849,18 @@ The owner's words, sent with the chapter pages (the three-segment lift meter and
 - **LCV2.** The decades read plainly as ages.
 - The owner added: "For the generated scripts audit, we also need to include image and icon assets as varaints as well that take into accounts for the massive template generation".
 - **CB5.** The audit inventories every painting and icon as a variant set too: what each field's picture varies by, how many exist against how many that needs, what a reader sees where one is missing, and what the missing sets take to make.
+
+### Owner's request, 2026-12-03 (MAP3, the App Map after this round)
+
+The owner's words: "deliver to me a full new app map journey with new pages mockups after all my previous feedbacks are addressed and rest of the pages built."
+
+- **MAP3.** One more App Map, after everything from today is addressed and the remaining pages are built: every journey, every page as it is read, from the dev build.
+
+### Owner question, 2026-12-03 (after MAP3): the compatibility icons
+
+Owner, verbatim, with a screenshot of the measures page showing Ease, Teamwork, Spark, Closeness, Staying power, Who gives and no icons:
+"What about other feedbacks such as adding icons for the compatibility metrics?"
+
+Answer given: the icons are built and on the dev link. Commit `b06c1b9` carries the ruled set (Chemistry, Comfort, Trust, Growth, Lasting, Who gives, Who leads) and the seven `cm-*` icons. Both deploy runs for that commit succeeded, and the dev site's live bundle holds all seven icon ids and no longer holds "Staying power". The owner's screenshot is the older capture in the App Map artifact, which has not been recaptured. The map is recaptured in full under MAP3.
+
+Lesson recorded: when a ruled change is pushed, the artifact that shows the page it replaces goes stale the same minute. Say so in the delivery note, or recapture that page at once.
