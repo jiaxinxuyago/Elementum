@@ -946,3 +946,19 @@ The answer, as given to the owner.
 Eleven rulings for the owner, A recommended in each: CBR-1 (a written line for each band of a measure), CBR-2 (the month's parts of life), CBR-3 (the latent edge leads), CBR-4 (the grain of the pair reading), MMR-1 (one station axis for methods), MMR-2 (a BaZi reader's check before the lines), MMR-3 (the ring number computed from the measures), ASR-1 (the scroll strip stands for the pair painting), ASR-2 (hide the persona seal slot), ASR-3 (one painting a year sign), ASR-4 (no icons for function and domain measures). CBR-1 A also settles MET8.
 
 Ordered next step, once ruled: the methods package first, the month lines and the latent edge the same day, the measure lines after the methods package, the lived Fire Horse year before 2027-02-04, the next year before 2027-07-01, then the three year sign paintings.
+
+### Owner question, 2026-12-03, on the audit's methods ruling (MM3)
+
+Owner, verbatim. The message ends mid-sentence:
+"Do we need methods behind measure and each outcome to be recorded in database as long as we can calculate in real-time? I think the reading to each outcome should be"
+
+Read as: the rule that computes a measure can stay in code, since code computes it at reading time. What the database must hold is the reading for each outcome. The last clause is taken to end "recorded in the database". To be confirmed by the owner.
+
+Answer given, and the director's position: agreed. The calculation does not need to live in the database. This turns MMR-1 from A to B, with two conditions that are not database work.
+1. Each rule is written down once in plain words (METHODS.md already does this), so a BaZi reader can check it.
+2. Each rule has a test that fixes its levels, so a changed weight fails the gate. The words are written for named levels, and a rule that drifts silently would leave the words describing the wrong level.
+What goes into the database: the line for each outcome of each measure (CBR-1), keyed by measure and level. What stays in code: every weight, threshold and step. The methods package shrinks to tests, the D1 fix and the reader's check. Its cost is below the audit's one-session figure. Not measured.
+
+### FLOW1 pushed and confirmed, 2026-12-03
+
+Commit `969eca9`. Full gates in a clean checkout: eslint 0 errors, regression, build, check exit 0, journey sweep 17 of 17, route sweep clean. The dev site's stylesheet serves the fix. With the design switch off the build renders the older pages (tiles 0, the old run head 1, no new Almanac or year tiles), so elementum.life is unchanged in what it shows.
