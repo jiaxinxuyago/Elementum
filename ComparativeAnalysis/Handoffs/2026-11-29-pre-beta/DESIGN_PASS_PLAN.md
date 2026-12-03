@@ -1146,3 +1146,65 @@ ICR-0 done, 2026-12-03. A census of the running build with the design switch on 
 - Section 1 before and after: line icons 93 to 73, families 12 to 11, files that draw them 15 to 11, drawn more than once 35 to 32, breaking the house rule 62 to 43. One double still differs (`ico-lock`).
 - Not reached: the birthplace field's chosen state needs the city lookup, which the sandbox network blocks. It is kept and marked.
 - No icon definition in the code was removed. ICR-2 decides where icons live.
+
+### Owner direction, 2026-12-03: the icon collections (ICR-4)
+
+Owner, verbatim:
+"The icons and image that have a solid pass are the Yin and Yang, Brand Marks, Five Element Signs and the Day Master Stem and Five Energy painted signs. We can lock those in.
+
+For Function Icons, Domains and Metric Icons, they shall live in the same collection and share the same aesthetic direction and fidelity, make sure they are consistent visually and generate a new batch of design for them. The Data Marks also has a solid pass on them, the function, domain, and metric icons should resemble its collection's asethetic
+
+Similarly, tab bar and interface icons are the same collection with same asethetic batch.
+
+Think critically about this feedback and generate high-fileity and more stylish icon designs for each collection."
+
+Recorded as.
+- **Locked, not to be redrawn:** Yin and Yang, the brand marks, the five element signs, the Day Master stem paintings, the five energy paintings. The data marks are also passed, and they are now the reference.
+- **Collection one, the reading icons:** the function icons, the domain icons and the measure icons (day and compatibility) become one set, drawn in the data marks' hand: ink with a brush's swell and taper, not an even line.
+- **Collection two, the frame icons:** the tab bar and the interface icons become one set of their own.
+- A new batch is designed for both and shown before anything changes in the build. This supersedes ICR-1 (the scope is now set by the owner) and the second-pass sets IC3 and IC4 (they become the starting ideas, redrawn in the new hand).
+
+#### ICR-4, the design director's brief
+
+**What the data marks actually are, so the icons can be drawn in their hand.** The level is a brush stroke that swells and tapers, in ink at about 82%, on a pale track at 9%. The ring is a heavy stroke with a thin dry-brush tail at 50%. The arrows are heavy and round-capped. Every ink edge carries a slight grain (the `ink-rough` and `ink-soft` filters). The one colour is vermilion, and it always means one thing: where you stand.
+
+**Collection one, the reading icons: one grammar for all.**
+1. One main stroke, drawn with a brush: it swells and tapers, in ink at about 85%.
+2. At most one second stroke, thinner. It may be a dry tail at 50%, as on the ring.
+3. At most one ink dot.
+4. At most one wash: a pale area at about 10%, the same wash as the data marks' track, for volume.
+5. The 24 grid. The swell is 2.4 to 3.0, the taper ends near 0.8. The grain is baked into the outline, not a live filter, so it stays crisp at 16 px and costs nothing to draw.
+6. Ink only. No vermilion in any icon, because in every measure row the red bead means where you stand, and a red icon beside it would compete with it.
+
+**Collection two, the frame icons: quieter on purpose.** The frame points the way. The readings speak. So the frame is a pen and not a brush.
+1. One even pen line, 1.6, with lifted ends.
+2. Regular geometry. No grain.
+3. At rest: ink at about 55%. Active or selected: full ink, with the same 10% wash filling the shape. This is the data marks' track and fill logic, used as state.
+4. The same ink as collection one, so the two sets are kin.
+
+**How each kind of icon chooses its picture.** Domains are labels a reader scans, so they take familiar objects. Functions are BaZi ideas, so they may take emblems. Measures are states, so they take gestures.
+
+**Collisions fixed.**
+- Stamina was a candle, which is the Day Master 丁's own thing. It becomes bamboo: endurance.
+- The sprout meant Wood, the Growth part of life and Growth between two people. The Growth part of life becomes steps rising. Growth between two people becomes two shoots from one root.
+- Mind is both a function and a part of life. The function becomes a spiral turning inward. The part of life becomes a crescent moon.
+- The book meant the reading tab, the Codex and Mind. The reading tab keeps an open book. The Codex becomes a closed, bound volume with a ribbon. Mind becomes the spiral.
+- Trust was 人, which Body now needs. Trust becomes a knot, one looping stroke.
+- Comfort's cup would sit beside the condition bowls. Comfort becomes a teapot.
+
+**Families nobody named, assigned.** The three condition icons, the Grow and Release arrows and the day's relation signs sit in readings beside the data marks, so they join collection one. Grow and Release take the lift arrows' own drawing, which has already passed. The interface icons used for the Codex, link, save, share and spark join collection two.
+
+**Collection one, 38 drawings.**
+- Functions: Body, 人 with a head. Mind, an ink spiral, heavy outside and thin at the centre. Expression, the writing brush with its tip pressed. Action, two footprints striding. Order, the carpenter's square 矩 as one turning stroke.
+- Parts of life: Career, a briefcase. Wealth, a cash coin, round with a square hole. Love, a heart in two strokes that meet at the point. Family, a roof with a hearth dot (宀). Social, three heads over one arc. Health, a pulse with one beat and a dry tail. Mind, a crescent moon. Growth, steps rising in one stroke.
+- Day measures: Drive, a sail full of wind over its hull. Mood, the sun behind a cloud. Stamina, a bamboo stalk with two nodes and a leaf. Intimacy, two heads over one pair of shoulders. Instinct vs Intellect, a signpost with two arms. Read with Social and the profile tab, the heads count: one is you, two is closeness, three is company.
+- Compatibility: Chemistry, a spark. Comfort, a teapot. Trust, a knot. Growth, two shoots from one root. Lasting, one line that never ends. Who gives, a bead sent on. Who leads, a pennant.
+- Conditions, one bowl in three states: Overfueled brims over with one drop. Balanced has a level line at its middle. Underfueled is empty and open.
+- Grow and Release: the lift arrow.
+- The day's relation signs: their ideas kept, redrawn in this hand.
+
+**Collection two, 16 drawings.** Tabs: Today, a tear-off almanac page with its binding and one dot. Guidance, a compass with its needle. Reading, an open book. Compatibility, two overlapping circles. Profile, one head and shoulders. Interface: the two chevrons, the arrow, close, dismiss, lock, share, link, save, spark, and the Codex as a closed bound volume with a ribbon.
+
+**Where they live.** One sprite file a collection (ICR-2 A, put to the owner with the drawings).
+
+**What is shown before anything changes in the build.** Both collections at 48, 24 and 16, beside today's drawings, and in place on real screens of the dev build, with the new sprite swapped in for the capture only: a measures panel with its bars, the function page's title, a part-of-life row, a wheel node, the tab bar at rest and active.
