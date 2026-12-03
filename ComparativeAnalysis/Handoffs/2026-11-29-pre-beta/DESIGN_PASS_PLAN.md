@@ -916,3 +916,33 @@ Owner, verbatim, with a screenshot of the reading tab: Fire lit on the wheel, th
 "Severe flow issue, you cannot tap the outside to tap out from the CTA reading, this blocks the flow from going backwards, prioritize fixing this first"
 
 Read as: with the energy sheet open, a tap outside it must close it and return the reader to the wheel at rest. It does not. Everything else waits behind this.
+
+FLOW1, cause and fix. Cause: on the dev build the raised wheel (`.wm-rise`, 320 px square) sat above the scrim with `pointer-events:auto`, so every tap on it was swallowed and only the thin margins beside it reached the scrim. The live site has no raised wheel and was never affected. Fix, dev only: the raised wheel takes no taps except on its energies and its seal. A tap anywhere else above the sheet closes the sheet. A tap on the lit energy closes it. A tap on the seal closes it. A tap on another energy changes the sheet to that energy. The handle on the sheet closes it too. Tested by tapping on the build at 844 and 667: both corners, the gap above the sheet, the wheel's blank ground, the seal, the lit energy, another energy, the handle, the button.
+
+### Owner feedback, 2026-12-03: the compatibility add-a-person journey (CMO1)
+
+Owner, verbatim:
+"The compatibility onbaording journey of inputting other person's birth data, those pages design are outdated, make sure we do another design pass on that with most relevant illustration art and design, and make the journey distinguishable from our onboarding journey"
+
+Read as three things.
+1. The steps that take the other person's birth data get the Beta 1 design: paper pages, one job a page, no page that scrolls.
+2. They carry the most relevant approved painting. No new painting is made without the one-test rule.
+3. They must not look like first run. First run is about you. This journey is about a second person and the pair, and it should look like that from its first page.
+
+### Delivered, 2026-12-03: the coverage, budget, methods and assets audit (CB1 to CB5, MM1, MM2)
+
+Owner asked: "How's the audit going?" It is finished. The three documents and their scripts are in `ComparativeAnalysis/Handoffs/2026-12-03-content-coverage/` (`COVERAGE.md`, `METHODS.md`, `ASSETS.md`, `coverage.json`, `scripts/`). Read-only: the audit changed no file.
+
+The answer, as given to the owner.
+- Written: 92.5%. 5,942 of 6,427 cells behind the new pages resolve to station text. 61 of 72 fields are complete. All 1,802 files under `Reading/` were walked.
+- Missing words: 410 units to write (17,790 words), 75 retired drafts to revive (920 words), 231 strings that code builds and the station should hold.
+- No Free reader meets a gap in the first three screens of any feature.
+- Methods: 18 measure families, all computed in code, none by a model. The Mentor chat is the only model call in the app. 5 families (31 measures) are drafts or unruled. 5 have no test. The day and pair rules have had no BaZi reader's check.
+- Pictures: 58 files a page asks for are absent (45 pair paintings, 3 year signs, 10 persona seals on an older screen). Every icon the new pages print exists. 44 shipped files (33.6 MB) are read by no page.
+- Cost: $146.96 to $428.78 for writing, revival and one methods session. The low end is the year session's measured rate and the one to trust. Painting credits are recorded nowhere, so no money is given for pictures.
+- Main risk: lines written now for the 12 day and pair measures describe levels that will move once the rules are checked.
+- Defect D1, not fixed, needs the owner's go-ahead as an engine change: the Body page's Solo or Team bar reads 3 or 5 only, from a key mismatch, and its test skips for the same reason.
+
+Eleven rulings for the owner, A recommended in each: CBR-1 (a written line for each band of a measure), CBR-2 (the month's parts of life), CBR-3 (the latent edge leads), CBR-4 (the grain of the pair reading), MMR-1 (one station axis for methods), MMR-2 (a BaZi reader's check before the lines), MMR-3 (the ring number computed from the measures), ASR-1 (the scroll strip stands for the pair painting), ASR-2 (hide the persona seal slot), ASR-3 (one painting a year sign), ASR-4 (no icons for function and domain measures). CBR-1 A also settles MET8.
+
+Ordered next step, once ruled: the methods package first, the month lines and the latent edge the same day, the measure lines after the methods package, the lived Fire Horse year before 2027-02-04, the next year before 2027-07-01, then the three year sign paintings.

@@ -1,0 +1,20 @@
+const root = '/home/user/elementum/Elementum_App/src/content/';
+const { K2_CELLS } = await import(root + 'k2.js'); const { PAIR_CELLS } = await import(root + 'pairs.js');
+const { LADDER, STEM_LADDER } = await import(root + 'ladder.js'); const { DM_POOLS } = await import(root + 'dmPools.js');
+const { STEM_CARD_DATA } = await import(root + 'archetypeSource.js'); const { DM_READING } = await import(root + 'reading/readingContent.js');
+const j = (v, n = 900) => JSON.stringify(v, null, 0).slice(0, n);
+console.log('K2 木_比肩 keys', Object.keys(K2_CELLS['木_比肩']));
+console.log('adj', j(K2_CELLS['木_比肩'].adj));
+console.log('fnReading.catalyst', j(K2_CELLS['木_比肩'].fnReading.catalyst, 1400));
+console.log('edge', j(K2_CELLS['木_比肩'].edge));
+console.log('PAIR 金_火', Object.keys(PAIR_CELLS['金_火']));
+console.log('mechanism', j(PAIR_CELLS['金_火'].mechanism, 700));
+console.log('mechanism_yin', j(PAIR_CELLS['金_火'].mechanism_yin, 500));
+console.log('function', j(PAIR_CELLS['金_火'].function, 1600));
+console.log('cta', PAIR_CELLS['金_火'].cta_verdict);
+console.log('LADDER keys', Object.keys(LADDER));
+for (const k of Object.keys(LADDER)) { const v = LADDER[k]; if (typeof v === 'object') console.log(' ', k, j(v, 260)); }
+console.log('STEM_LADDER 庚', j(STEM_LADDER['庚'], 700));
+console.log('DM_POOLS 庚 gifts[0]', j(DM_POOLS['庚'].gifts[0]), 'door_note', j(DM_POOLS['庚'].door_note));
+console.log('STEM_CARD identity keys', Object.keys(STEM_CARD_DATA['庚'].identity), j(STEM_CARD_DATA['庚'].identity, 900));
+console.log('DM_READING 庚', j(DM_READING['庚']));
