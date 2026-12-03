@@ -659,3 +659,16 @@ The owner's words: "continue with the energy pages artifact and Almanac pages". 
 - The owner wrote "Finance". The app says "Wealth". Your block title is "Money". Ruling YC4 is with the owner.
 - The lived year's ten world parts still carry present-tense subtitles.
 - Every unit `resolveYear` returns has one home: the energy page (`mantra`, `feel`, `makeup`, `react.*`, `closing`, `teaseAdvisor`, `world`, `own`), the zodiac page (`lunar`, `animal`, `seasons`, `star.*`, `meet.*`, `turns`, the month ribbon, the decade), the measures page (the six bars, `domain.*`, `land.*`, `teaseSeeker`).
+
+### Owner's rulings and direction, 2026-12-03 (second message of the day)
+
+The owner's words: "UI-A A, EP3 A, apply the paper rule to all remaining pages. Several feedbacks: 1. Can we apply a little motion design to the 克 and 生 relation formula graphs? Such as 克 we can do a clash animation and 生 we can do a grow animation. It loops indefinitely so that we can vividly portray what the relation looks like. Please think creatively for each relations and energies so that we can have this tiny animation elements playing and looping at the place we need to to illustrate the relation for better comprehension 2. Domains such as Career and Family has their icons, the day metrics need them to, such as Drive, Mood, Stamina and Closeness, etc. Pick some icons to better illustrate this, we need this part to be graphically reach. 3. Noticed that the Almanac hub has the outdated iluustration for Year Month and day for each different elements, pick a collection of illustration for each one and each elements in consistent aesthetic based on the approved ones we already have 4. After addressing these feedbacks, redesign the Almanac hub and month, domains, Life Chapters, Stars, Blueprint, compatibility from cards and boxes to this new tile and paper design direction. Then give me a new app map journeys for all pages".
+
+- **UI-A, ruled A.** Tiles on hubs, paper on reading pages, everywhere. It goes into the design library and the documents.
+- **EP3, ruled A.** The relation mark is the bleed and the cut. The seal, the stroke and the stack are deleted.
+- **MO1.** The relation mark moves, in a small loop that never ends: a clash for 克, a growing for 生, thought through for each relation and each energy.
+- **IC1.** The day measures (Drive, Mood, Stamina, Closeness and the thread) each get an icon, as the domains have.
+- **AH1.** The Almanac hub's pictures for the year, the month and the day are out of date. One collection, for each of the three and each of the five elements, chosen from the paintings already approved.
+- **PR1.** The Almanac hub and month, the domains, the Life Chapters, the Stars, the Blueprint and compatibility move from cards and boxes to tiles and paper.
+- **MAP2.** Then a new App Map of journeys for every page.
+- The other rulings of this morning (DMR5, AD4, AD5, YC4, YC5, GD15) were not answered. They stay open and the builds stay on my pick.
