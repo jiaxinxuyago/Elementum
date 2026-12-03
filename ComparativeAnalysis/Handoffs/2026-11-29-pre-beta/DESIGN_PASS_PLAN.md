@@ -1002,3 +1002,23 @@ https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J (Version 3). 230 real screens 
 Holds: first run and the revelation (reused, unchanged), the reading tab, the energy sheet and the way out, all five energies (tiles, three own pages, five or six function pages, and the pills direction), the Day Master reading, the Guidance hub, the domains, Life Chapters, Stars, the Blueprint, the Mentor and the Codex, the Almanac hub, day, month and year, compatibility with the new add-a-person steps, and the profile. Top block: what changed since the last map. Then fourteen rulings of this round, the ruled list, and what is not done.
 
 Known limits of the page: the decade tile opens Life Chapters and has no page of its own. Earth's sheet was opened directly for the capture. The motion sweep (MO2) was still running when it was published, so its fixes are not described on it yet.
+
+### Owner ruling, 2026-12-03: all ten pages-and-design rulings, A
+
+Owner, verbatim: "All As for Pages and Design rulings"
+
+Ruled, each A:
+- **FP1 A.** The function's reading is guided pages. The pills direction and its dev pick (`elm.dev.fn`) are deleted.
+- **MET8 A.** The measures page keeps each measure's one-line definition. The ruling of 2026-10-15 that kept definitions out of the app is closed for this page.
+- **IC3 A.** The simpler set of seven compatibility icons stands as on dev.
+- **IC4 A.** The five day-measure icons take the same simpler pass.
+- **LCV3 A.** Life Chapters keeps arrows for lift and beads for weight. The ring tried for weight (`elm.dev.lcw`) is deleted.
+- **YC5 A.** Growth and Social stay off the year's six bars and are still read on the measures page when the year has words for them.
+- **UX4 A.** A domain page shows Weight and This year first, the other two lower.
+- **UX6 A.** The Codex door and the Advisor door stand on the Almanac, the year, Life Chapters, Stars and the Blueprint.
+- **CC1 A.** The counter at the top of a reading is plain segments.
+- **RV4 A.** A weighing energy shows its keywords in the revelation as written.
+
+Work that follows: IC4 is drawn now. The two deletions (FP1, LCV3) wait until the motion builder has finished with the shared files, then go in one gated commit. Twenty-four rulings remain open.
+
+IC4 built and gated (eslint 0 errors, regression, build, check exit 0, journey sweep 17 of 17, route sweep clean), dev only. Drive: a sail over its hull (was a boat with two sails and a drawn hull). Mood: the sun behind a cloud with no rays. Stamina: a candle, flame and body only. Intimacy: unchanged, it was already three strokes. Instinct vs Intellect: the signpost without its foot. In `dayMeasureIcons.js`, the sprite and the library page. The first pass is in the history at `4ac2cfb`.
