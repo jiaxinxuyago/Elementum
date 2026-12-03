@@ -77,8 +77,8 @@ What you push for here arrives late, or lighter than you hope.
 **READING · the Empty Seat** Month Gate · Rising Chapter · from 2030 [STAR kongwang · reading.month.coming]
 From your late teens you work for praise and progress that come late or thin, at school and in early jobs. You feel the setbacks of that time less, too. You tire in those years of waiting on what has not come.
 
-**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.test]
-This cost weighs less on you than it reads, since the Empty Seat shares its place.
+**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.own]
+You feel what sits beside this seat more lightly, the good and the hard alike.
 
 **GUESTS ON THEIR WAY · decade · the Temple Poet (a star · 华盖)** With your Artisan decade, 2024 to 2033 · chip line [STAR huagai · line.arriving]
 You turn your attention inward, to art and solitary thought.
@@ -92,7 +92,7 @@ During that time you are drawn toward art, belief or a long piece of thinking, a
 **GUESTS ON THEIR WAY · year 2029 · the Bright Scholar · 文昌** [STAR wenchang · arriving.year]
 In a year it visits, you read closely and write with ease, whatever the page is for. You do your clearest thinking with a pen in your hand.
 
-_Compound check: 844 words, 56 sentences; word "work" ×11; word "year" ×10; word "people" ×8; word "late" ×8; word "turn" ×5; word "easy" ×5; word "want" ×5; word "new" ×5; word "get" ×4; word "study" ×4; word "someth" ×4; word "quiet" ×4; word "first" ×4; word "job" ×4; word "well" ×4; word "keep" ×4; word "teen" ×4; word "ear" ×3; word "back" ×3; word "grow" ×3; word "colleagu" ×3; word "earn" ×3; word "know" ×3; word "carry" ×3; word "good" ×3; word "friend" ×3; word "home" ×3; word "feel" ×3; word "chance" ×3; word "read" ×3; word "come" ×3; word "art" ×3; joint "more than" ×2; joint "and you" ×9; opener "from your" ×5; close "you grow …" ×2; close "you are …" ×2; close "you carry …" ×2; close "you do …" ×2; close "you want …" ×2; close "what you …" ×2; "You" opens 45% of sentences_
+_Compound check: 843 words, 56 sentences; word "work" ×11; word "year" ×10; word "people" ×8; word "late" ×8; word "turn" ×5; word "easy" ×5; word "want" ×5; word "new" ×5; word "get" ×4; word "study" ×4; word "someth" ×4; word "quiet" ×4; word "first" ×4; word "job" ×4; word "well" ×4; word "keep" ×4; word "good" ×4; word "teen" ×4; word "feel" ×4; word "ear" ×3; word "back" ×3; word "grow" ×3; word "colleagu" ×3; word "earn" ×3; word "know" ×3; word "carry" ×3; word "friend" ×3; word "home" ×3; word "chance" ×3; word "come" ×3; word "art" ×3; joint "more than" ×2; joint "and you" ×9; opener "from your" ×5; close "you grow …" ×2; close "you are …" ×2; close "you carry …" ×2; close "you do …" ×2; close "you want …" ×2; close "what you …" ×2; "You" opens 46% of sentences_
 
 ## T114 · Stars · 辛 Metal Day Master · Overfueled · male · age 15 · no birth hour · born 2011-1-6 14:00 · pillars 庚寅 己丑 辛酉
 
@@ -156,8 +156,8 @@ What you push for here arrives late, or lighter than you hope.
 **READING · the Empty Seat** Month Gate · Rising Chapter · from 2027 [STAR kongwang · reading.month.coming]
 From your late teens you work for praise and progress that come late or thin, at school and in early jobs. You feel the setbacks of that time less, too. You tire in those years of waiting on what has not come.
 
-**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.test]
-This cost weighs less on you than it reads, since the Empty Seat shares its place.
+**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.own]
+You feel what sits beside this seat more lightly, the good and the hard alike.
 
 **GUESTS ON THEIR WAY · decade · the Blossom Charmer (a star · 桃花)** With your Twin decade, 2031 to 2040 · chip line [STAR taohua · line.arriving]
 You charm people without trying, and you choose whose notice to answer.
@@ -177,7 +177,7 @@ Over those months you want to move, whether to a new address or a new way of fil
 **GUESTS ON THEIR WAY · year 2028 · the Masked Actor · 亡神** [STAR wangshen · arriving.year]
 During that time you think long and quietly, and you plan far past anything you say at the table. The people closest to you hear last, and you are slow to see what the wait costs them.
 
-_Compound check: 753 words, 49 sentences; word "people" ×7; word "late" ×7; word "work" ×6; word "friend" ×6; word "home" ×5; word "school" ×5; word "find" ×5; word "year" ×5; word "ear" ×5; word "help" ×4; word "turn" ×4; word "hard" ×4; word "quiet" ×4; word "between" ×4; word "long" ×4; word "feel" ×4; word "teen" ×4; word "time" ×4; word "want" ×4; word "without" ×3; word "day" ×3; word "think" ×3; word "come" ×3; word "make" ×3; word "thirti" ×3; word "cost" ×3; word "wait" ×3; word "new" ×3; joint "and you" ×11; joint "because" ×2; opener "you find" ×3; opener "what you" ×3; close "you find …" ×3; close "what you …" ×3; "You" opens 41% of sentences_
+_Compound check: 752 words, 49 sentences; word "people" ×7; word "late" ×7; word "work" ×6; word "friend" ×6; word "home" ×5; word "school" ×5; word "find" ×5; word "hard" ×5; word "year" ×5; word "feel" ×5; word "ear" ×5; word "help" ×4; word "turn" ×4; word "quiet" ×4; word "between" ×4; word "long" ×4; word "teen" ×4; word "time" ×4; word "want" ×4; word "sit" ×3; word "without" ×3; word "day" ×3; word "think" ×3; word "come" ×3; word "make" ×3; word "good" ×3; word "thirti" ×3; word "wait" ×3; word "new" ×3; joint "and you" ×11; joint "because" ×2; opener "you find" ×3; opener "what you" ×3; close "you find …" ×3; close "what you …" ×3; "You" opens 43% of sentences_
 
 ## T115 · Stars · 丁 Fire Day Master · Overfueled · female · age 10 · hour known · born 2016-6-24 18:00 · pillars 丙申 甲午 丁丑 己酉
 
@@ -253,8 +253,8 @@ In these early years you try for things that come later than you want, at home a
 **READING · the Empty Seat** Hour Gate · Late Chapter · from 2064 [STAR kongwang · reading.hour.coming]
 From your late forties an empty seat stands near what you hope to hand on, and the reward of it comes slowly. You wait longer than you planned for the people after you to take up your work, and the waiting wears on you. What you want in those years is one finished thing they keep using.
 
-**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.test]
-This cost weighs less on you than it reads, since the Empty Seat shares its place.
+**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.own]
+You feel what sits beside this seat more lightly, the good and the hard alike.
 
 **GUESTS ON THEIR WAY · decade · the Swift Hunter (a star · 劫煞)** With your General decade, 2022 to 2031 · chip line [STAR jiesha · line.arriving]
 You are quick to take each chance that passes.
@@ -271,7 +271,7 @@ In your next decade you give more of your evenings to art, belief or a question 
 **GUESTS ON THEIR WAY · year 2027 · the Quiet Hermit · 寡宿** [STAR guasu · arriving.year]
 Over those months you keep more to yourself than usual, and the calm suits you. You let some invitations go unanswered, and you are content to hear the house stay still in the evenings.
 
-_Compound check: 830 words, 56 sentences; word "people" ×13; word "late" ×8; word "year" ×7; word "turn" ×6; word "good" ×6; word "stand" ×5; word "forti" ×5; word "school" ×5; word "home" ×5; word "keep" ×5; word "want" ×5; word "work" ×4; word "take" ×4; word "help" ×3; word "reach" ×3; word "quick" ×3; word "mind" ×3; word "carry" ×3; word "further" ×3; word "day" ×3; word "quiet" ×3; word "around" ×3; word "easy" ×3; word "thing" ×3; word "next" ×3; word "weigh" ×3; word "chance" ×3; joint "more than" ×3; joint "and you" ×6; joint "because" ×2; opener "from your" ×5; opener "what you" ×3; opener "you are" ×4; close "you stand …" ×2; close "what you …" ×3; close "you are …" ×4; "You" opens 45% of sentences_
+_Compound check: 829 words, 56 sentences; word "people" ×13; word "late" ×8; word "year" ×7; word "good" ×7; word "turn" ×6; word "stand" ×5; word "forti" ×5; word "school" ×5; word "home" ×5; word "keep" ×5; word "want" ×5; word "work" ×4; word "take" ×4; word "help" ×3; word "reach" ×3; word "quick" ×3; word "mind" ×3; word "carry" ×3; word "further" ×3; word "day" ×3; word "quiet" ×3; word "around" ×3; word "easy" ×3; word "thing" ×3; word "next" ×3; word "chance" ×3; joint "more than" ×3; joint "and you" ×6; joint "because" ×2; opener "from your" ×5; opener "what you" ×3; opener "you are" ×4; close "you stand …" ×2; close "what you …" ×3; close "you are …" ×4; close "you feel …" ×2; "You" opens 46% of sentences_
 
 ## T116 · Stars · 丙 Fire Day Master · Overfueled · male · age 12 · hour known · born 2014-6-24 8:00 · pillars 甲午 庚午 丙寅 壬辰
 
@@ -396,8 +396,8 @@ What you push for here arrives late, or lighter than you hope.
 **READING · the Empty Seat** Month Gate · Rising Chapter · from 2032 [STAR kongwang · reading.month.coming]
 From your late teens you work for praise and progress that come late or thin, at school and in early jobs. You feel the setbacks of that time less, too. You tire in those years of waiting on what has not come.
 
-**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.test]
-This cost weighs less on you than it reads, since the Empty Seat shares its place.
+**EMPTY SEAT NOTE · under the Empty Seat** [TEMPLATED tpl_stars · star_void.own]
+You feel what sits beside this seat more lightly, the good and the hard alike.
 
 **GUESTS ON THEIR WAY · decade · the Golden Courtier (a star · 金舆)** With your Alchemist decade, 2018 to 2027 · chip line [STAR jinyu · line.arriving]
 You grow more polished, with a surer eye and an easier manner.
@@ -438,7 +438,7 @@ During that time you make something of whatever goes wrong, and you waste little
 **GUESTS ON THEIR WAY · year 2030 · the Temple Poet · 华盖** [STAR huagai · arriving.year]
 During that time you are drawn toward art, belief or a long piece of thinking, and the crowd matters less than the work. Fewer people follow what you make, and you come out of it with something only you could have made.
 
-_Compound check: 689 words, 44 sentences; word "work" ×9; word "late" ×5; word "year" ×5; word "time" ×5; word "carry" ×4; word "think" ×4; word "decade" ×4; word "hard" ×4; word "turn" ×4; word "ask" ×4; word "quick" ×3; word "teen" ×3; word "well" ×3; word "around" ×3; word "new" ×3; word "ear" ×3; word "take" ×3; word "tak" ×3; word "chance" ×3; word "feel" ×3; word "stay" ×3; word "long" ×3; word "come" ×3; word "art" ×3; word "follow" ×3; word "someth" ×3; word "people" ×3; word "make" ×3; joint "and you" ×14; close "you take …" ×2; close "what you …" ×2; "You" opens 41% of sentences_
+_Compound check: 688 words, 44 sentences; word "work" ×9; word "late" ×5; word "year" ×5; word "time" ×5; word "hard" ×5; word "carry" ×4; word "feel" ×4; word "think" ×4; word "decade" ×4; word "turn" ×4; word "ask" ×4; word "quick" ×3; word "teen" ×3; word "well" ×3; word "around" ×3; word "new" ×3; word "ear" ×3; word "take" ×3; word "tak" ×3; word "chance" ×3; word "stay" ×3; word "long" ×3; word "come" ×3; word "light" ×3; word "art" ×3; word "follow" ×3; word "someth" ×3; word "people" ×3; word "make" ×3; joint "and you" ×14; close "you take …" ×2; close "what you …" ×2; "You" opens 43% of sentences_
 
 ## T118 · Stars · 癸 Water Day Master · Underfueled · female · age 11 · hour known · born 2015-10-14 19:00 · pillars 乙未 丙戌 癸亥 壬戌
 
