@@ -1,5 +1,99 @@
 [
  {
+  "code": "UX-A",
+  "rule": "An energy line is two fields. The person line is read by everyone: it opens on \"You\", names no element, no energy name and no \"your chart\", says what the reader does or feels in the period and what the period needs from them, and stops before any event. The reading from the chart is one sentence in a second field, shown only behind the Advisor door.",
+  "size": 76,
+  "samples": [
+   {
+    "key": "ENERGY body · day.core_over.b",
+    "where": "Day page, first card, for everyone (Body, a day to release). On the golden chart this is Thursday 3 December 2026. The why sits behind \"How today was read from your chart\"",
+    "old": "{el} brings more Body, the energy you are made of, when it weighs on you. You take on more than your share, while the people near you carry the extra load.",
+    "new": "You go at today harder than it needs and take on more than your share. You give way once where you would rather win, and keep that strength for the evening.",
+    "why": "{el} is your own element, and today it adds Body to a chart that holds more strength and will than it can use."
+   },
+   {
+    "key": "ENERGY mind · month.even.b",
+    "where": "Month page, first card, for a Seeker reader (Mind, an even month). The why sits behind \"How this month was read from your chart\"",
+    "old": "{el} brings Mind for a whole month, an even supply of support for your chart. Help and learning arrive on schedule, while you spend no extra effort on them.",
+    "new": "You think at your normal depth this month, with enough quiet to learn what you need. You choose one question to follow through the weeks and leave the others be.",
+    "why": "{el} adds Mind for a whole month, the energy of learning and support, in a measure your chart meets evenly."
+   },
+   {
+    "key": "ENERGY expression · day.need.a",
+    "where": "Day page, first card, for everyone (Expression, a day to grow). On the golden chart this is Monday 14 December 2026",
+    "old": "{el} brings Expression, an outlet your chart runs short of. Something you make or say today wants a listener, though you choose whether to let it out.",
+    "new": "You have something ready to be heard today, a thing you made or thought through. You pick your listener and say it in plain words.",
+    "why": "{el} adds Expression today, the energy of what you make and say, and your chart runs short of it."
+   },
+   {
+    "key": "ENERGY action · month.grow.b",
+    "where": "Month page, first card, for a Seeker reader (Action, a month to grow)",
+    "old": "{el} brings Action for a whole month, a drive your chart takes gladly. You trade and pick up paid work at a quicker pace, while each fresh deal wants its own hours.",
+    "new": "You bring more drive to practical things this month, and your effort goes further than usual. You put it into what you want to keep, week after week.",
+    "why": "{el} adds Action for a whole month, the energy of effort and what it earns, and your chart puts more of it to good use."
+   },
+   {
+    "key": "ENERGY order · day.heavy.a",
+    "where": "Day page, first card, for everyone (Order, a day to release)",
+    "old": "{el} brings Order, a strain your chart would sooner be spared. You get demands from several sides at once, and each one wants its answer first.",
+    "new": "You carry every demand as if it were yours today, and your shoulders tell you first. You sort out which ones are truly yours before you answer any.",
+    "why": "{el} adds Order today, the energy of rules and duty, and your chart holds more of it than it wants."
+   }
+  ],
+  "note": "New in version 2, under the owner's direction of 2026-12-02 (UX-R1, UX-R5). Size: the station holds 76 day and month energy keys (38 day, 38 month), and every one is rewritten, because every one opens on the decoding sentence today. The second field: the station would need a why beside the text of each energy key, as a second field on the unit or as a sibling key (for example \"ENERGY body · day.core_over.b · why\"). That is 76 new why units if each key has its own, 38 if the two variants of a key share one, and 19 state clauses filled by code if it is composed (the two Action samples here differ only in the horizon words, which shows how little a why varies). The 19 year keys are apart from this count: the Year page reads Life Chapters' lines first. With them it is 95 and 95. Code this needs, not done here: energyLine() in almanacResolve.js returns both fields, DayFlow and MonthFlow show the person line on the first card, Workings shows the why. Today the rebuilt pages show the whole energy line only inside the Advisor layer, so no reader below Advisor sees an energy sentence at all. Gate run: almanac/batch/gate.mjs (the Almanac section gate). All five person lines pass every rule, with no failure. The gate has no rule that checks the opener: \"{el} brings\" is a rule of the writers' brief (batch/BRIEF.md, \"Energy lines keep the opener\") and of AUDITOR_BRIEF.md (\"Opens {Element} brings <Function>\"), and no line of gate.mjs tests it. What the gate does carry from the old shape is one line, the acting-reader test, which skips the first sentence of an energy line because that sentence used to belong to the system. If the owner approves this shape, that line changes to test the whole text, a new rule is added (an energy line opens on \"You\" and holds no {el}, no element name, no energy name and no \"your chart\"), and the opener rule in the two briefs is retired. The why fields were not sent to the gate. They are Advisor text and name the element, the energy and the chart on purpose. They were checked by hand against the punctuation, hedge and fate-word laws. Each person line stops before the event and no third person acts in it (P-2). Three live lines sampled here break P-2 today: \"the people near you carry the extra load\", \"Help and learning arrive on schedule\", \"You get demands from several sides at once\". The last is one of the 19 lines the owner approved on 2026-11-29. The Action sample holds for both of Action's characters and for a reader with no paid work (ALM-6). The even sample follows ALM-8. Conservative reading taken: the person line does not repeat the advice line under it, and it keeps the 16 to 32 word budget and two sentences. Not decided by any ruling, and left as they are: the headline half and the hero line still name the element (\"{el} makes you dig in\", \"a Metal day\"), and the advice line still names the energy (\"Use your Body\")."
+ },
+ {
+  "code": "UX-B",
+  "rule": "A Free reader of a Day page or a Month page reads a portrait of two paragraphs before anything else. The first says how the period feels and what the reader does in it. The second takes the animal of the period and the part of life it touches. No element, no energy name, no chart word, no event forecast.",
+  "size": 121,
+  "samples": [
+   {
+    "key": "PORTRAIT day (new, keys proposed in the note) · golden chart 1995-04-29 18:00, Friday 4 December 2026, a Rat day",
+    "where": "Day page, first card, Free tier. Today a Free reader sees the headline, the lift, the landing and one line of advice",
+    "old": "Water loosens your tongue, and work gathers pace · Lifts you · Momentum builds at work, and people line up behind a task you care about. Out in front, you give it more hours than you meant to. · Use your Expression to finish one thing and show it.",
+    "new": "Today you are easy to hear. You say a thing or two that sat in your chest all week, and the words come up without a fight. It is a relief, and it leaves you a little bare. You speak plainly and stop when you have said it.\n\nThe Rat is quick, and today it lends you some of that speed. A task you care about gathers pace as you work on it, and it takes more hours than you meant to give. Decide early which hours it gets, and keep the evening for yourself.",
+    "why": "The day is 壬子. Its Water adds Expression, which this chart runs short of, at full strength and with the lift at its top step. Its Rat joins the Dragon in the Month Gate, which stands for work."
+   },
+   {
+    "key": "PORTRAIT month (new, keys proposed in the note) · golden chart 1995-04-29 18:00, the Ox month, 5 January to 3 February 2027",
+    "where": "Month page, first card, Free tier. Today a Free reader sees the headline, three keywords, the lift and one line of advice",
+    "old": "Metal makes you dig in, and plans for later gain strength · Leans against you · Use your Body to hand one load to someone else.",
+    "new": "This month you dig in. Your will sets early, and each small push meets a bigger one from you. You hold your ground on things that do not need holding, and it tires you in the jaw and the shoulders. Give way once a week where it costs you little, and keep your strength for what is yours.\n\nThe Ox pulls one furrow at a time, and this month it lends you its patience. The plans you hold for later gather weight as you work on them, and they claim evenings you had kept free. Choose the one that matters, and give it your steadiest hour each week.",
+    "why": "The month is 辛丑. Its Metal is this chart's own element and adds Body to a chart that runs over, fed by the Earth under it, with the lift one step below even. Its Ox joins the Rooster in the Hour Gate, which stands for plans for later."
+   }
+  ],
+  "note": "New in version 2 (UX-R4, READING_FLOW.md section 5 item 1). Open ruling UX7 (a Free portrait for a day and a month: A the content side writes two personal paragraphs for each, B leave as is) is not ruled. No batch starts before it is. Both portraits are true of the golden chart (1995-04-29 18:00 Beijing, 庚 Metal Day Master, Overfueled). The period was resolved with the app's own resolveAlmanac, as tools/qa-reading-coverage.mjs does, and the why field holds what it returned. The day is Friday 4 December 2026 (壬子, key ENERGY expression · day.need.b, lift \"Lifts you\", landing frame.month). The month is 5 January to 3 February 2027 (辛丑, key ENERGY body · month.core_over.b, lift \"Leans against you\", landing frame.hour). Word counts: 95 and 108. The register is the year reading's (tpl_year.json, families feel and animal): the reader's own day, the body, one plain act at the end. Two things are held tighter than the year reading does, because the audit rulings stand on this surface: no event and no third person who acts (P-2), and no \"you feel\" and no \", and you\" joint (AM4). The animal is named (the owner asks for the zodiac). The element is not. A portrait per chart cannot be hand-written. One reader has a new day every day, and the same day reads differently for each state of each chart. The year reading solved this for one year at a time with units keyed by year and state. A day or a month needs the same idea with keys that repeat. Proposed composition, and each sample above is written the way the composed text would read, seams included: (1) paragraph one, how it feels, keyed like the energy lines by energy and state, one per horizon: 19 states for the day and 19 for the month, 38 units of about 50 words. (2) paragraph two opens on one sentence for the animal, keyed by the animal alone and written to stand before any landing: 12 for the day and 12 for the month, 24 units of about 13 words. (3) paragraph two continues with where the period lands, keyed like the landings by kind and part of life: 24 for the day and 20 for the month, and about 15 more for the days no part of life leads (the five markers, the birth day returned and turned, the gap day, the five stars, the quiet day and the quiet month). About 59 units of about 35 words. Total about 121 units and about 4,300 words. A smaller option is 62 units: parts 1 and 2 only, with the rebuilt landing line itself closing paragraph two. That gives a Free reader the month landing, which is Seeker text today, so it is a tier decision. A larger option, one written portrait per day pillar and state as the year reading does per year, is 60 pillars by 19 states by 2 horizons, 2,280 units, and is not proposed. Costs of composing: the animal sentence does not know what follows it, so the join is looser than in the year reading, and the day portrait repeats every time the same energy state, animal and landing meet. Day variants (the a and b turn the energy lines use) would add 19 units. Not done: no gate exists for a portrait, so the two were checked by hand against the laws (punctuation, hedges, \"you can\", fate words, the reader acting in the last sentence of each paragraph). Whether 95 to 108 words fill two thirds of a phone screen was not measured on the dev build. The teaser the owner asks for is screen text today (the Seeker lock line) and is not sampled."
+ },
+ {
+  "code": "UX-C",
+  "rule": "A landing is a conclusion about the reader's life. It names the part of life in plain words, with no gate, no element and no verb of the system (strikes, ties into, joins), and the sentence that reads it from the chart sits behind the Advisor door. The quiet line says the same with no chart word.",
+  "size": 45,
+  "samples": [
+   {
+    "key": "TEMPLATED tpl_almanac · land.day.clash.hour",
+    "where": "Day page, first card, for everyone. On the golden chart this is Saturday 19 December 2026. The why sits behind \"How today was read from your chart\"",
+    "old": "The day's Wood strikes the Metal in your Hour Gate, which stands for the people after you. Something you promised for later gets pushed back, a visit with someone younger or a step in a long project. The delay costs you a piece of their trust and your own timetable.",
+    "new": "You have a plan for later that today pulls against, a step in a long project or a promise to someone younger. You choose what waits, and give up your tidy timetable for it.",
+    "why": "The day's Wood strikes the Metal in your Hour Gate, which stands for the people after you."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.month.clash.day",
+    "where": "Month page, first card, for a Seeker reader. On the golden chart this is the month from 7 August to 6 September 2027",
+    "old": "The month's Metal strikes the Wood in your Day Gate, which stands for your home and partner. Your home life is shaken up this month, in the furniture, the plans or the shape of a shared week. You watch old habits at home stop working, while new ones cost you effort to build.",
+    "new": "You find this month pulling against the way your home runs, from small routines to the shape of a shared week. You drop what no longer works and build new habits, at the cost of some comfort.",
+    "why": "The month's Metal strikes the Wood in your Day Gate, which stands for your home and partner."
+   },
+   {
+    "key": "TEMPLATED tpl_almanac · land.quiet",
+    "where": "Day, Month and Year page, first card, when no bond leads. On the golden chart this is Friday 11 December 2026",
+    "old": "No strong pull lands on your chart this time. You meet the period at the pace its energy sets.",
+    "new": "You meet no hard pull from any side just now. You set your own pace through it, and where your effort goes is your choice.",
+    "why": "The sign of this period forms no bond with any of your four gates, and the reading rests on its energy alone."
+   }
+  ],
+  "note": "New in version 2 (UX-R1, UX-R5, READING_FLOW.md section 5 item 3). Size: 24 day landings, 20 month landings and land.quiet. All 44 landings are already inside the P-2 rebuild, so this adds a rule to that brief and no units. For the two landings, old is what the page showed before the rebuild: the engine's clause, then the station line. The clause is built in code (landing() in almanacResolve.js, the verbs strikes, grinds against, wears at, ties into, joins, repeats) and now shows only in the Advisor layer. The why here is that clause, word for word, so the Advisor reading of a landing needs no new station unit. One code matter for the owner: the clause still says \"the people after you\" for the Hour Gate and \"your first home\" for the Year Gate (GATE_LIFE in engine/almanac/index.js), which ALM-4 ruled out of the station text. With the clause gone from the page, the line itself has to name the part of life, and both samples do in their first sentence. Both follow P-2 (a pull the reader meets, what the reader does, what it costs, no event) and the day sample follows ALM-4 (the plan for later leads, a younger person is the second option). land.quiet: the live station line names no gates. It says \"No strong pull lands on your chart this time.\" The sentence READING_FLOW.md quotes (\"Nothing touches your gates, and the time is yours to spend.\") is the draft stand-in in almanacResolve.js line 97, which shows only if the station unit is missing. The rewrite takes out \"your chart\" and \"the energy above\" (version 1's wording, which pointed at a card that is no longer above it). Its why is one new unit, or one line of code. One unit serves the Day, Month and Year pages, so it names no horizon (\"just now\"), as in version 1. Gate run: almanac/batch/gate.mjs (the Almanac section gate), kind land. All three pass. The why fields were not sent to the gate (Advisor text, system words on purpose). Not sampled, and they carry reasoning on a page everyone reads: land.void (\"a gap in your chart that opens two days in every twelve\"), pillar.return (\"in a sixty-day cycle, which happens six times a year\"), pillar.turned, and the fixed line \"A Void day: what starts today arrives late or light.\" in DayFlow, which is screen text. They need the same split and no ruling names them yet."
+ },
+ {
   "code": "P-2",
   "rule": "No Almanac line says what will happen to the reader on a named day or in a named month or year, and no third person acts in it. A line names the pull the reader meets, says what the reader does with it and what that costs, and stops before the event.",
   "size": 108,
@@ -30,12 +124,13 @@
    },
    {
     "key": "ENERGY mind · day.need.b",
-    "where": "Day page, Today carries, a Mind day the chart wants",
+    "where": "Day page, first card, for everyone (Mind, a day to grow)",
     "old": "{el} brings Mind, the energy that nourishes you and one your chart wants. Today you find someone who backs you unprompted, and your thinking stands on firmer ground.",
-    "new": "{el} brings Mind, a backing your chart wants. You listen more readily today, and let a sound idea settle before you act on it."
+    "new": "You take things in more readily today, and a sound idea has time to settle in you. You hear it out in full before you act on it.",
+    "why": "{el} adds Mind today, the energy of learning and support, and your chart wants more of it."
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. Size is the Almanac-owned count (24 day landings, 20 month landings, 24 landing halves, 9 bond reminders, 4 star lines and 2 star halves, the turned-day line, 24 energy lines); the ruling page counts about 148 with the Life Chapters and Domains lines on the Year page, which their sections sample. land.month.bind.month is one of the 19 lines the owner approved word for word on 2026-11-29; P-2 rebuilds every month landing, so it is shown here on purpose. Conservative reading taken: a landing may still name the area of life the pull falls on (home, work) and a thing the reader holds there (a plan, a routine), but never a change that happens to it or a person who does something."
+  "note": "Version 2. Four samples are unchanged from version 1 (the two landings, the headline half, the reminder): they are conclusions already and name no gate and no element. The fifth, ENERGY mind · day.need.b, is rewritten to the UX-A shape: the person line stands alone and the decoding moves to why. Gate run: almanac/batch/gate.mjs (the Almanac section gate). All five pass, the new person line included (the gate has no opener rule, see UX-A). Size as in version 1, the Almanac-owned count (24 day landings, 20 month landings, 24 landing halves, 9 bond reminders, 4 star lines and 2 star halves, the turned-day line, 24 energy lines). The ruling page counts about 148 with the Life Chapters and Domains lines on the Year page, which their sections sample. Under UX-A all 76 energy lines are rewritten, so the 24 here are inside that pass. land.month.bind.month is one of the 19 lines the owner approved word for word on 2026-11-29. P-2 rebuilds every month landing, so it is shown here on purpose. Conservative reading taken: a landing may still name the area of life the pull falls on (home, work) and a thing the reader holds there (a plan, a routine), but never a change that happens to it or a person who does something."
  },
  {
   "code": "ALM-1",
@@ -61,7 +156,7 @@
     "new": "patience at home wears thin"
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. Size is the 48 new month and year forms; the 24 day forms are rebuilt under P-2 in the same pass, so the day form here is also new. For the month and year forms \"old\" is the day half those tiles show today. The halves are written as a pull with a noun subject and do not open on \"you\", because the headline joins its halves with \", and\" and the section bans the \", and you\" joint (AM4). The two new keys are a proposal; the resolver change in ALM-1 decides the real ones."
+  "note": "Version 2: unchanged from version 1. The landing halves name no gate and no element. Gate run: almanac/batch/gate.mjs (the Almanac section gate), all three pass. Size is the 48 new month and year forms. The 24 day forms are rebuilt under P-2 in the same pass, so the day form here is also new. For the month and year forms \"old\" is the day half those tiles show today. The halves are written as a pull with a noun subject and do not open on \"you\", because the headline joins its halves with \", and\" and the section bans the \", and you\" joint (AM4). The two new keys are a proposal. The resolver change in ALM-1 decides the real ones. Open under the new direction, not ruled: the other half of every headline still opens on the element (\"{el} makes you dig in\")."
  },
  {
   "code": "ALM-4",
@@ -87,7 +182,7 @@
     "new": "You turn toward your family more easily today, over a shared habit or a matter that concerns you all. You give it an hour you had kept for yourself, along with a little of your guard."
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. About 40 units (14 Hour Gate, 26 Year Gate), 30 of them inside the P-2 rebuild, so these samples also follow P-2. Conservative reading taken on the Year Gate: \"your family\" alone, which holds for a reader of 14 who lives there and a reader of 76; \"the family you come from\" is the fallback where \"your family\" would be confused with the home gate on the same page."
+  "note": "Version 2: unchanged from version 1. All three are conclusions with no system word. Gate run: almanac/batch/gate.mjs (the Almanac section gate), all three pass. About 40 units (14 Hour Gate, 26 Year Gate), 30 of them inside the P-2 rebuild, so these samples also follow P-2. Conservative reading taken on the Year Gate: \"your family\" alone, which holds for a reader of 14 who lives there and a reader of 76. \"The family you come from\" is the fallback where \"your family\" would be confused with the home gate on the same page. The Advisor clause for these two gates still uses the words this ruling removed (see UX-C)."
  },
  {
   "code": "ALM-5",
@@ -113,7 +208,7 @@
     "new": "A plan you settled in your work is under strain. Read your day."
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. 6 day landings and 2 reminders, all inside the P-2 rebuild. land.day.clash.month is an owner-approved sample line of 2026-11-29; the rewrite also fixes its misplaced clause (\"the case that you had meant for other tasks\")."
+  "note": "Version 2: unchanged from version 1. Gate run: almanac/batch/gate.mjs (the Almanac section gate), all three pass. 6 day landings and 2 reminders, all inside the P-2 rebuild. land.day.clash.month is an owner-approved sample line of 2026-11-29. The rewrite also fixes its misplaced clause (\"the case that you had meant for other tasks\"). On the golden chart this landing falls on Monday 14 December 2026, the day whose clause READING_FLOW.md quotes."
  },
  {
   "code": "ALM-6",
@@ -122,15 +217,17 @@
   "samples": [
    {
     "key": "ENERGY action · day.need.a",
-    "where": "Day page, Today carries, an Action day the chart runs short of",
+    "where": "Day page, first card, for everyone (Action, a day to grow)",
     "old": "{el} brings Action, an energy your chart runs short of. You notice a chance to earn or to go further today, and chasing it takes your own push.",
-    "new": "{el} brings Action, an energy your chart runs short of. You see what your effort is worth today and go after it, though the push has to be your own."
+    "new": "You see more clearly today what your effort is worth, and the wish to go after it wakes up. You start under your own push and stay with it.",
+    "why": "{el} adds Action today, the energy of effort and what it earns, and your chart runs short of it."
    },
    {
     "key": "ENERGY action · month.need",
-    "where": "Month page, The month carries, an Action month the chart runs short of",
+    "where": "Month page, first card, for a Seeker reader (Action, a month to grow)",
     "old": "{el} brings Action for a whole month, an energy your chart runs short of. At work and in trade you find new openings, and each one needs your own push.",
-    "new": "{el} brings Action for a whole month, an energy your chart runs short of. You weigh what your effort earns each week, and put more of it where the return is real."
+    "new": "You have a sharper sense this month of what your effort is worth. You weigh each week what it earns, and put more of it where the return is real.",
+    "why": "{el} adds Action for a whole month, the energy of effort and what it earns, and your chart runs short of it."
    },
    {
     "key": "TEMPLATED tpl_almanac · head.energy.action.release",
@@ -139,7 +236,7 @@
     "new": "{el} spreads your effort thin"
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. 6 Action helping lines and 2 Action headline halves. ENERGY action · day.need.a is an owner-approved sample line of 2026-11-29. The lines also drop \"earn\", \"pay\" as a fact and \"in trade\", so they hold for a reader with no paid work; that is the conservative reading of the open note ALM-m107, which no ruling covers yet."
+  "note": "Version 2. The two energy lines are rewritten to the UX-A shape, with the decoding in why. The headline half is unchanged from version 1. Gate run: almanac/batch/gate.mjs (the Almanac section gate), all three pass. 6 Action helping lines and 2 Action headline halves. ENERGY action · day.need.a is an owner-approved sample line of 2026-11-29. The lines keep what ALM-6 ruled (the gain is what the reader's effort is worth, true of the Steward and the Horizon) and still drop \"earn\" as a fact, \"pay\" and \"in trade\", so they hold for a reader with no paid work. That is the conservative reading of the open note ALM-m107, which no ruling covers yet. The headline half keeps its {el} slot. Whether a headline may name the element under the new direction is not ruled."
  },
  {
   "code": "ALM-7",
@@ -165,18 +262,19 @@
     "new": "You carry this year's pressure in your body as well as your plans, and pay for it first in rest you skip."
    }
   ],
-  "note": "These 30 lines are Domains-owned; they are sampled here because the ruling came from the Almanac's Year page. Gate run: Elementum_App/tools/qa-domains-gate.mjs --au --with (kind year_domain), all pass; they also keep the Almanac page laws (no \", and you\", no \"you feel\"). 20 of the 30 are rebuilt under P-2 anyway, so each sample also names no event (no title gained, no job offered) and promises no result. A third By-year sample written to P-1 as well (GOD zhengcai · year_domain.Family) is in the Domains file."
+  "note": "Version 2: unchanged from version 1. These 30 lines are Domains-owned and name no element, no energy and no chart. They are sampled here because the ruling came from the Almanac's Year page. Gate in version 1: Elementum_App/tools/qa-domains-gate.mjs --au --with (kind year_domain), all pass. It was not run again, since no word changed. They also keep the Almanac page laws (no \", and you\", no \"you feel\"). 20 of the 30 are rebuilt under P-2 anyway, so each sample also names no event (no title gained, no job offered) and promises no result. A third By-year sample written to P-1 as well (GOD zhengcai · year_domain.Family) is in the Domains file."
  },
  {
   "code": "ALM-8",
-  "rule": "An even energy line names what the energy is for and the choice it leaves the reader, the one even \"Use it\" rule becomes five with one concrete use per energy, and the quiet landing says the energy stands alone.",
+  "rule": "An even energy line names what the energy is for and the choice it leaves the reader, the one even \"Use it\" rule becomes five with one concrete use per energy, and the quiet landing says that no other pull is at work and the choice is the reader's.",
   "size": 31,
   "samples": [
    {
     "key": "ENERGY body · month.core_even.b",
-    "where": "Month page, The month carries, a Body month on a balanced chart",
+    "where": "Month page, first card, for a Seeker reader (Body, an even month)",
     "old": "{el} brings more Body for a whole month, an amount your chart meets on equal terms. Strength and will stay at their normal setting while you carry your usual loads.",
-    "new": "{el} brings more Body for a whole month, in a measure your chart meets evenly. You have the strength your loads need and no surplus, and decide each week where it goes."
+    "new": "You have the strength your loads need this month and no surplus. You decide each week where it goes, and that choice counts for more than how hard you push.",
+    "why": "{el} is your own element, and this month it adds Body in a measure your chart meets evenly."
    },
    {
     "key": "TEMPLATED tpl_almanac · rule.body.even (new)",
@@ -212,10 +310,11 @@
     "key": "TEMPLATED tpl_almanac · land.quiet",
     "where": "Day, Month and Year page, Where it lands, when no bond leads",
     "old": "No strong pull lands on your chart this time. You meet the period at the pace its energy sets.",
-    "new": "No other part of your chart pulls hard just now. You have the energy above to yourself, and where it goes is your choice."
+    "new": "You meet no hard pull from any side just now. You set your own pace through it, and where your effort goes is your choice.",
+    "why": "The sign of this period forms no bond with any of your four gates, and the reading rests on its energy alone."
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. About 25 even energy lines, 5 action rules in place of 1 and land.quiet. The five rules are owner-adopted text (ALM-AR1), so the owner approves each of the five; for them \"old\" is the single rule.even with {fn} unfilled. land.quiet is an owner-approved sample line and one unit serves the Day, Month and Year pages, so the rewrite names no horizon (\"just now\"); splitting it by horizon so the Day page can say \"today\" is a decision the owner has not made. The energy sample changes the clause after the opener as well (\"an amount your chart meets on equal terms\" to \"in a measure your chart meets evenly\") to stay inside 32 words."
+  "note": "Version 2. The energy line is rewritten to the UX-A shape, with the decoding in why. land.quiet takes the UX-C wording, with no \"your chart\" and no \"the energy above\". The five rules are unchanged from version 1. Gate run: almanac/batch/gate.mjs (the Almanac section gate), all seven pass. About 25 even energy lines, 5 action rules in place of 1 and land.quiet. The five rules are owner-adopted text (ALM-AR1), so the owner approves each of the five. For them \"old\" is the single rule.even with {fn} unfilled. They still name the energy (\"Use your Body\") on a card everyone reads, while the rebuilt page moved the energy names to the Advisor layer. No ruling covers that, so the adopted frame is kept. land.quiet is an owner-approved sample line and one unit serves the Day, Month and Year pages, so the rewrite names no horizon (\"just now\"). Splitting it by horizon so the Day page says \"today\" is a decision the owner has not made."
  },
  {
   "code": "OWN-1",
@@ -229,7 +328,7 @@
     "new": "A new month in your chart starts today. In the first days you notice which of your habits still fit."
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. One unit, so one sample. The fix is the one shown on the rulings page, unchanged."
+  "note": "Version 2: unchanged from version 1. Gate run: almanac/batch/gate.mjs (the Almanac section gate), passes. One unit, so one sample. The fix is the one shown on the rulings page. The line keeps \"in your chart\", which is the ruled wording. It names the chart and decodes nothing."
  },
  {
   "code": "OWN-2",
@@ -243,7 +342,7 @@
     "new": "Use your Body on the load that is yours alone to carry."
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. One unit, so one sample. The fix is the one shown on the rulings page, unchanged."
+  "note": "Version 2: unchanged from version 1. Gate run: almanac/batch/gate.mjs (the Almanac section gate), passes. One unit, so one sample. The fix is the one shown on the rulings page. It keeps the adopted frame \"Use your Body\" (see ALM-8)."
  },
  {
   "code": "OWN-3",
@@ -252,9 +351,10 @@
   "samples": [
    {
     "key": "ENERGY expression · month.grow",
-    "where": "Month page, The month carries, an Expression month that helps",
+    "where": "Month page, first card, for a Seeker reader (Expression, a month to grow)",
     "old": "{el} brings Expression this month, more of an outlet that serves your chart. You share more of what you make, and each reply wants more of your time.",
-    "new": "{el} brings Expression this month, an outlet that serves your chart. You show more of what you make, and each reply wants some of your time."
+    "new": "You have an easier way with words and with making this month. You show more of what you make, and each reply wants some of your time.",
+    "why": "{el} adds Expression this month, the energy of what you make and say, and your chart puts it to good use."
    },
    {
     "key": "TEMPLATED tpl_almanac · echo.month",
@@ -263,6 +363,6 @@
     "new": "Today you meet again the pressure the month has put on your work, now at its sharpest."
    }
   ],
-  "note": "Gate run: almanac/batch/gate.mjs (the Almanac section gate), all samples pass. Two units, so two samples. Both are the fixes filed in almanac/REPORT.md section 6, unchanged. The acting-reader test passes on both: \"you meet\" in the echo and \"You show\" in the energy line."
+  "note": "Version 2. The energy line is rewritten to the UX-A shape, so OWN-3's own fix (\"more\" said once) is kept inside a line that no longer opens on the element. Its second sentence is the fixed sentence from version 1, word for word. The echo is unchanged from version 1. Gate run: almanac/batch/gate.mjs (the Almanac section gate), both pass. Two units, so two samples. The acting-reader test passes on both: \"you meet\" in the echo and \"You show\" in the energy line. One thing for the P-2 batch to settle: \"each reply wants some of your time\" is from the owner-approved line, and it rests on other people replying."
  }
 ]
