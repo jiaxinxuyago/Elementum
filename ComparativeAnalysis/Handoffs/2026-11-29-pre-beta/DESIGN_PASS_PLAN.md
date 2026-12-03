@@ -982,3 +982,15 @@ Read as.
 Task 1 delivered: `PENDING_RULINGS.md` beside this file holds all thirty-four, grouped, A first. New codes minted there so nothing is nameless: IC4 (the day icons take the same simpler pass), LCV3 (arrows and beads as built, or a ring for weight), CC1 (the card counter, was "Card counters"). MET6 is carried as MMR-2 and MET2 as MMR-3. UX5 is closed by LS3. GD11 is closed by GD15.
 
 Task 2 started: MO2 runs as one builder with a detector on disk, a ledger at the scratch path `mo2/MOTION_SWEEP.md`, a fixed list of interactions, and a cap of fourteen fixes taken worst first.
+
+### Built and gated, 2026-12-03: CMO1, adding a person to compatibility ("the second seat"), dev only
+
+Gates in a clean checkout: eslint 0 errors, regression, build, check exit 0, journey sweep 17 of 17, route sweep clean. With the switch off the old flow renders.
+
+- A pair header stays on every step. Your seal sits on the left. Their brushed ring on the right fills as the data arrives. Their Day Master sign and archetype appear the moment the date is in, with the date and hour under them. This is what sets the journey apart from first run, which shows one person.
+- Steps: the name (optional, "Go on without a name"), the birth date (three wheels abreast), the hour (with "I only know the general time", six parts of the day, and "I have no idea"), the gender ("Prefer not to specify" leads to the current), then the reveal.
+- One painting a page, melted into the paper: the door's own until the date is in, then their element's approved hero. No new painting.
+- The name is stored with no migration, capped at 14 characters, and replaces "Them" in this journey and on the reveal's header.
+- Nothing scrolls at 667, 740 or 844.
+- Files: `dashboard/CompatFriendB1.jsx`, `dashboard/compatFriendB1.css` (new), `dashboard/CompatFriendFlow.jsx` (the switch only).
+- Not done: the day wheel still offers 31 days in every month, as before. "Them" still stands on the measure thread ends and the tie lines. The circle still holds one person.

@@ -23,11 +23,19 @@ import {
   FriendYear, FriendMonth, FriendDay, FriendHour, FriendHourWindow, FriendGender, FriendCurrent,
 } from './CompatFriendSteps.jsx';
 import { ink, inkSoft, inkLight, silk, cream, paperHair, bronzeDark } from '../../styles/tokens';
+import { DP2 } from '../../designPass.js';
+import CompatFriendFlowB1 from './CompatFriendB1.jsx';
 
 const INITIAL_FRIEND = { year: null, month: null, day: null, hour: null, hourWindow: null, hourUnknown: false, gender: null, polarity: 'yang' };
 const archetypeOf = (stem, element) => STEM_CARD_DATA[stem]?.identity?.archetypeName || `${element} Day Master`;
 
-export default function CompatFriendFlow({ onExit, onDone }) {
+// CMO1 (owner 2026-12-03, dev only): under the design switch the journey is the second seat (CompatFriendB1.jsx).
+// With the switch off, and on the live site, the flow below runs unchanged.
+export default function CompatFriendFlow(props) {
+  return DP2 ? <CompatFriendFlowB1 {...props} /> : <CompatFriendFlowLive {...props} />;
+}
+
+function CompatFriendFlowLive({ onExit, onDone }) {
   const { chart, setCompatResult } = useChart();
   const [phase, setPhase] = useState('year');
   const [friend, setFriend] = useState(INITIAL_FRIEND);

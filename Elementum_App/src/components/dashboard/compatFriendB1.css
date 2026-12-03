@@ -1,0 +1,114 @@
+/* ===================================================================
+   ELEMENTUM · adding someone to your circle, Beta 1 (CMO1 · dev only)
+   Styles what CompatFriendB1.jsx renders, and nothing else carries
+   these names. The page type is the paper vocabulary's own
+   (shared/paperPage.css). The only box is the input.
+   =================================================================== */
+.cfb{ --ink:#2B2722; --inkSoft:#4A433B; --inkLight:#857D72; --silkDeep:#ECE2C9; --hair:#CDBE9E; --bronze:#6b5339;
+  position:absolute; inset:0; overflow:hidden; background:#F1E9D6; color:var(--ink); font-family:'EB Garamond',Georgia,serif; }
+
+/* the one painting of the page: a band at the head, melted down into the paper. Straight edges only */
+.cfb .cfb-art{ position:absolute; left:0; top:0; width:100%; max-width:none; margin:0; height:214px; object-fit:cover; object-position:50% 46%; z-index:1; opacity:.92; animation:cfbArt .8s ease both;
+  -webkit-mask-image:linear-gradient(to bottom, #000 0, #000 30%, transparent 96%); mask-image:linear-gradient(to bottom, #000 0, #000 30%, transparent 96%);
+  -webkit-mask-composite:source-over; mask-composite:add; }
+.cfb .cfb-art.door{ object-position:50% 20%; }
+
+.cfb-in{ position:relative; z-index:2; height:100%; box-sizing:border-box; padding:54px 22px 22px; display:flex; flex-direction:column; }
+
+/* the way out, back to Your Circle */
+.cfb-back{ appearance:none; border:0; align-self:flex-start; display:flex; align-items:center; gap:6px; margin-left:-8px; padding:6px 12px 6px 8px; border-radius:999px; background:rgba(246,239,223,.78);
+  font-family:'EB Garamond',Georgia,serif; font-size:11px; letter-spacing:2.4px; text-transform:uppercase; color:var(--inkSoft); cursor:pointer; }
+
+/* ── the pair header: you, already seated. Them, arriving ── */
+.cfb-pair{ display:grid; grid-template-columns:1fr 46px 1fr; align-items:start; margin-top:44px; }
+.cfb-seat{ display:flex; flex-direction:column; align-items:center; text-align:center; gap:2px; min-width:0; }
+.cfb-lab{ max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; margin-bottom:3px; font-size:10px; letter-spacing:2.4px; text-transform:uppercase; color:var(--inkSoft); }
+.cfb-ring{ position:relative; width:72px; height:72px; display:grid; place-items:center; }
+.cfb-ringsvg{ position:absolute; inset:0; width:100%; height:100%; overflow:visible; }
+.cfb-ringfill{ transition:stroke-dasharray .8s cubic-bezier(.3,.7,.2,1); }
+.cfb-seal{ animation:cfbSeat .7s cubic-bezier(.2,.8,.2,1) both; }
+.cfb-seat b{ margin-top:5px; font-family:'Cormorant Garamond',Georgia,serif; font-size:20px; font-weight:500; line-height:1.05; color:var(--ink); }
+.cfb-seat b.pale{ color:var(--inkLight); }
+.cfb-seat small{ min-height:13px; max-width:100%; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; font-size:9.5px; letter-spacing:1.8px; text-transform:uppercase; color:var(--inkLight); }
+/* the labels over the seats keep a breath of paper round them where the painting runs behind */
+.cfb-lab, .cfb-seat b, .cfb-seat small{ text-shadow:0 0 5px rgba(241,233,214,.95), 0 0 10px rgba(241,233,214,.8); }
+.cfb-thread{ height:1px; margin-top:55px; background:repeating-linear-gradient(90deg, color-mix(in srgb, var(--inkLight) 70%, transparent) 0 2px, transparent 2px 7px); transition:background .6s ease; }
+.cfb-thread.on{ background:linear-gradient(90deg, transparent, color-mix(in srgb, var(--ink) 62%, transparent) 22%, color-mix(in srgb, var(--ink) 62%, transparent) 78%, transparent); }
+
+/* ── the page: one question, set left in ink ── */
+.cfb .cfb-body{ flex:1; min-height:0; margin-top:26px; padding:0; gap:8px; }
+.cfb .cfb-body .paper-h{ text-wrap:balance; }
+.cfb .cfb-body .paper-p{ font-size:16.5px; line-height:1.5; }
+.cfb-input{ margin-top:12px; }
+.cfb-col{ display:block; margin-bottom:2px; text-align:center; font-family:Cinzel,Georgia,serif; font-size:9.5px; letter-spacing:2.2px; text-transform:uppercase; color:var(--inkLight); }
+
+/* the wheels: the date on one page, three abreast */
+.cfb-wheels.three{ display:grid; grid-template-columns:.8fr 1fr 1fr; gap:0; }
+.cfb-wheels.one{ max-width:240px; margin:0 auto; }
+
+/* the name: one line to write on */
+.cfb-field{ display:block; }
+.cfb-field input{ width:100%; box-sizing:border-box; border:0; border-bottom:1px solid color-mix(in srgb, var(--ink) 70%, transparent); border-radius:0; background:none; padding:8px 0 9px; outline:none;
+  font-family:'Cormorant Garamond',Georgia,serif; font-size:31px; font-weight:500; line-height:1.1; color:var(--ink); }
+.cfb-field input::placeholder{ color:color-mix(in srgb, var(--inkLight) 58%, transparent); }
+.cfb-field input:focus{ border-bottom-color:var(--ink); box-shadow:0 1px 0 var(--ink); }
+
+/* a choice: the chosen one is filled in ink */
+.cfb-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.cfb-stack{ display:flex; flex-direction:column; gap:10px; }
+.cfb-opt{ appearance:none; width:100%; box-sizing:border-box; display:flex; flex-direction:column; align-items:center; gap:1px; padding:13px 12px 12px; border-radius:14px; cursor:pointer;
+  border:1px solid color-mix(in srgb, var(--inkLight) 30%, transparent); background:color-mix(in srgb, var(--silkDeep) 46%, transparent);
+  font-family:'Cormorant Garamond',Georgia,serif; font-size:20px; font-weight:500; line-height:1.15; color:var(--ink); transition:background .22s ease, color .22s ease, border-color .22s ease; -webkit-tap-highlight-color:transparent; }
+.cfb-opt small{ font-family:'EB Garamond',Georgia,serif; font-size:12.5px; font-weight:400; letter-spacing:.3px; color:var(--inkLight); font-variant-numeric:tabular-nums; }
+.cfb-opt.quiet{ font-size:17px; color:var(--inkSoft); }
+.cfb-opt.on{ border-color:#26221D; background:#26221D; color:#F3EDDF; }
+.cfb-opt.on small{ color:rgba(243,237,223,.7); }
+.cfb-opt:focus-visible, .cfb-link:focus-visible, .cfb-prev:focus-visible, .cfb-next:focus-visible, .cfb-back:focus-visible{ outline:2px solid var(--bronze); outline-offset:2px; }
+
+/* the quiet ways round a question */
+.cfb-links{ display:flex; flex-direction:column; align-items:flex-start; gap:6px; margin-top:12px; }
+.cfb-link{ appearance:none; border:0; background:none; padding:4px 0; cursor:pointer; font-family:'EB Garamond',Georgia,serif; font-size:15.5px; color:var(--bronze); text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:1px; }
+.cfb-link.soft{ font-size:14.5px; color:var(--inkLight); }
+
+/* the foot: a step back on the left, the way on at the right, as on the reading pages */
+.cfb-foot{ display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:10px; }
+.cfb-prev{ appearance:none; width:44px; height:44px; border-radius:50%; border:1px solid var(--hair); background:rgba(250,246,238,.9); color:var(--ink); display:grid; place-items:center; cursor:pointer; }
+.cfb-next{ appearance:none; border:0; background:none; padding:0; display:flex; align-items:center; gap:14px; cursor:pointer; font-family:'EB Garamond',Georgia,serif; font-size:12px; letter-spacing:2.4px; text-transform:uppercase; color:var(--ink); }
+.cfb-next i{ width:52px; height:52px; border-radius:50%; background:#26221D; color:#F3EDDF; display:grid; place-items:center; box-shadow:0 6px 16px rgba(40,30,20,.28); }
+
+/* leaving half way */
+.cfb-scrim{ position:absolute; inset:0; z-index:60; display:flex; align-items:center; justify-content:center; padding:24px; background:rgba(28,24,19,.42); }
+.cfb-ask{ width:100%; max-width:300px; box-sizing:border-box; padding:22px 20px; border-radius:16px; text-align:center; background:#F8F1E1; border:1px solid var(--hair); box-shadow:0 12px 40px rgba(28,24,19,.35); }
+.cfb-ask b{ display:block; font-family:'Cormorant Garamond',Georgia,serif; font-size:21px; font-weight:500; line-height:1.2; color:var(--ink); }
+.cfb-ask p{ margin:8px 0 18px; font-size:14.5px; line-height:1.5; color:var(--inkSoft); }
+.cfb-ask div{ display:flex; gap:10px; }
+.cfb-ask button{ flex:1; padding:12px; border-radius:999px; border:1px solid var(--hair); background:transparent; color:var(--bronze); cursor:pointer; font-family:'EB Garamond',Georgia,serif; font-size:13px; letter-spacing:1px; text-transform:uppercase; }
+.cfb-ask button.dark{ border-color:#26221D; background:#26221D; color:#F3EDDF; }
+
+/* a tall phone: the painting and the pair take more room */
+@media (min-height:800px){
+  .cfb .cfb-art{ height:250px; }
+  .cfb-pair{ margin-top:62px; }
+  .cfb .cfb-body{ margin-top:30px; }
+  .cfb-input{ margin-top:14px; }
+}
+
+/* a short phone: everything draws in, nothing scrolls */
+.cfb.short .cfb-in{ padding:38px 20px 14px; }
+.cfb.short .cfb-art{ height:136px; opacity:.86; -webkit-mask-image:linear-gradient(to bottom, #000 0, #000 16%, transparent 94%); mask-image:linear-gradient(to bottom, #000 0, #000 16%, transparent 94%); }
+.cfb.short .cfb-pair{ margin-top:14px; transform:scale(.86); transform-origin:50% 0; margin-bottom:-18px; }
+.cfb.short .cfb-body{ margin-top:14px; gap:6px; }
+.cfb.short .cfb-body .paper-h{ font-size:25px; }
+.cfb.short .cfb-body .paper-p{ font-size:15.5px; line-height:1.42; }
+.cfb.short .cfb-input{ margin-top:8px; }
+.cfb.short .cfb-opt{ padding:9px 12px 8px; font-size:18.5px; }
+.cfb.short .cfb-opt.quiet{ font-size:16px; }
+.cfb.short .cfb-grid, .cfb.short .cfb-stack{ gap:8px; }
+.cfb.short .cfb-links{ margin-top:6px; gap:2px; }
+.cfb.short .cfb-foot{ padding-top:6px; }
+.cfb.short .cfb-next i{ width:46px; height:46px; }
+.cfb.short .cfb-prev{ width:40px; height:40px; }
+
+@keyframes cfbArt{ from{ opacity:0; } to{ opacity:.92; } }
+@keyframes cfbSeat{ from{ opacity:0; transform:scale(.72); } to{ opacity:1; transform:none; } }
+@media (prefers-reduced-motion: reduce){ .cfb .cfb-art, .cfb-seal{ animation:none; } .cfb-ringfill, .cfb-thread, .cfb-opt{ transition:none; } }
