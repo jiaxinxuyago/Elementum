@@ -1,0 +1,87 @@
+/* ===================================================================
+   ELEMENTUM · the Year page as a catalogue (Beta 1 design pass · YC · dev only)
+   Three tiles in the look of the energy page's two (.ej-tile), on the
+   Almanac's own ground. Loaded only by AlmanacYearB2.jsx.
+   =================================================================== */
+.al.yc .yc-tile{ display:flex; cursor:pointer; text-align:left; color:inherit; background:var(--card); border:1px solid var(--hair); border-radius:16px; overflow:hidden; box-shadow:0 6px 18px rgba(60,45,25,.07); }
+.al.yc .yc-tile:focus-visible{ outline:2px solid var(--bronze); outline-offset:2px; }
+.al.yc .yc-go{ width:34px; height:34px; flex:none; border-radius:50%; background:#26221D; color:#F3EDDF; display:flex; align-items:center; justify-content:center; box-shadow:0 4px 12px rgba(40,30,20,.28); }
+.al.yc .yc-go svg{ width:14px; height:14px; }
+.al.yc .yc-ey{ display:block; font-size:9.5px; letter-spacing:1.9px; text-transform:uppercase; color:var(--inkl); line-height:1.3; }
+.al.yc .yc-thead{ font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:600; line-height:1.15; color:var(--ink); }
+.al.yc .yc-thead.lg{ font-size:23px; font-weight:500; line-height:1.08; text-wrap:balance; }
+.al.yc .yc-tsub{ font-size:13.5px; line-height:1.3; color:var(--inks); }
+
+/* 1 · the year's energy: the reader's strip down one side, the year named beside it, one mark */
+.al.yc .yc-tile-energy{ flex-direction:row; align-items:stretch; }
+.al.yc .yc-tile-energy > .yc-strip{ flex:none; width:96px; min-height:0; height:auto; align-self:stretch; border-radius:0; background-position:center; }
+.al.yc .yc-tbody{ flex:1; min-width:0; display:flex; flex-direction:column; gap:6px; padding:13px 14px 12px; }
+.al.yc .yc-tyear{ font-family:'Cormorant Garamond',Georgia,serif; font-size:25px; font-weight:500; line-height:1.05; text-wrap:balance; }
+.al.yc .yc-tfn{ display:flex; align-items:center; gap:8px; }
+.al.yc .yc-tile .al-words{ margin-top:0; }
+.al.yc .yc-tmark{ margin-top:auto; padding-top:6px; display:flex; align-items:center; gap:12px; }
+.al.yc .yc-tmark > .al-lift{ flex:1; min-width:0; }
+
+/* 2 · the zodiac: the year's painting as a box, never a round crop */
+.al.yc .yc-tile-zodiac{ flex-direction:row; align-items:center; gap:0; padding-right:14px; }
+.al.yc .yc-thumb{ flex:none; width:92px; align-self:stretch; min-height:84px; display:flex; }
+.al.yc .yc-tile-zodiac .yc-thead.lg{ font-size:20px; font-weight:600; }
+.al.yc .yc-thumb > .sec-art{ width:100%; height:auto; align-self:stretch; border-radius:0; background-position:38% 60%; -webkit-mask-image:none; mask-image:none; }
+.al.yc .yc-thumb > .sec-todo{ width:100%; }
+.al.yc .yc-tile-zodiac > .yc-tbody{ gap:4px; padding:12px 12px 12px 14px; }
+
+/* 3 · the measures: six strokes in one panel */
+.al.yc .yc-tile-measures{ flex-direction:column; gap:9px; padding:12px 14px 13px; }
+.al.yc .yc-trow{ display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.al.yc .yc-tcol{ display:flex; flex-direction:column; gap:3px; min-width:0; }
+.al.yc .yc-tile-measures .yc-thead.lg{ font-size:21px; font-weight:600; }
+.al .yc-bars{ display:flex; flex-direction:column; gap:8px; background:rgba(107,83,57,.055); border:1px solid color-mix(in srgb, var(--hair) 70%, transparent); border-radius:12px; padding:11px 12px; }
+.al .yc-bar{ display:grid; grid-template-columns:92px 1fr 46px; align-items:center; column-gap:10px; }
+.al .yc-barlab{ display:flex; align-items:center; gap:7px; font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; font-weight:600; line-height:1; color:var(--ink); white-space:nowrap; }
+.al .yc-barlab > svg{ width:14px; height:14px; flex:none; color:var(--inks); }
+.al .yc-bar > em, .al .yc-partbar > em{ font-style:normal; font-size:9px; letter-spacing:1.3px; text-transform:uppercase; color:var(--inkl); text-align:right; white-space:nowrap; }
+.al .yc-bar.d-open > em, .al .yc-partbar.d-open > em{ color:var(--grow); }
+.al .yc-bar.d-tested > em, .al .yc-partbar.d-tested > em{ color:var(--rel); }
+.al .yc-bar.d-quiet > .yc-barlab{ color:var(--inkl); font-weight:500; }
+.al .yc-bar.d-quiet > .yc-barlab > svg{ color:var(--inkl); opacity:.7; }
+.al .yc-bar.d-quiet > em{ opacity:.75; }
+
+/* the three reading pages: paper, no boxes (UI-A2, shared/paperPage.css). The Almanac's ground names its inks
+   differently from the journey's, so the paper page's three variables are given here. */
+.al.yc{ --inkLight:var(--inkl); --inkSoft:var(--inks); --silkDeep:#ECE2C9; }
+.al.yc .yc-phead{ gap:6px; padding:2px 6px 4px; }
+.al.yc .yc-pfn{ display:flex; align-items:center; gap:9px; font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:600; line-height:1.15; color:var(--inks); }
+.al.yc .yc-phead .al-words{ margin-top:2px; }
+.al.yc .yc-lunar{ font-size:13.5px; line-height:1.45; color:var(--inkl); }
+.al.yc .yc-leaf{ gap:10px; }
+.al.yc .yc-h2{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+.al.yc .yc-mark{ flex:none; font-family:'Noto Serif SC','Songti SC',serif; font-size:11px; font-weight:400; letter-spacing:1px; color:var(--inkl); }
+.al.yc .yc-mantra{ display:flex; flex-direction:column; gap:5px; padding:1px 0 1px 12px; border-left:2px solid #a8402e; }
+.al.yc .yc-mantra .paper-lead{ font-size:23px; line-height:1.2; }
+.al.yc .yc-flow{ display:block; }
+.al.yc .yc-flow > .paper-h2{ margin:2px 0 6px; }
+.al.yc .yc-close{ text-align:center; padding:2px 12px 0; text-wrap:balance; }
+.al.yc .yc-lock{ display:flex; flex-direction:column; align-items:flex-start; gap:8px; }
+.al.yc .yc-lock > .paper-h2{ margin:0; }
+.al.yc .yc-lockbtn{ appearance:none; cursor:pointer; align-self:flex-start; display:inline-flex; align-items:center; gap:7px; border:1px solid #26221D; background:#26221D; color:#F3EDDF; border-radius:99px; padding:8px 16px; font:inherit; font-size:14px; line-height:1.2; }
+.al.yc .yc-lockbtn svg{ width:12px; height:12px; }
+.al.yc .yc-lockbtn.line{ background:none; border-color:var(--bronze); color:var(--bronze); }
+.al.yc .yc-codex{ appearance:none; cursor:pointer; font:inherit; color:inherit; text-align:left; display:grid; grid-template-columns:30px 1fr auto; align-items:center; gap:11px; width:100%; margin-top:8px; padding:12px 2px 0; background:none; border:0; border-top:1px solid var(--hair); }
+.al.yc .yc-codex > svg{ width:14px; height:14px; color:var(--inks); }
+.al.yc .yc-codextxt{ display:flex; flex-direction:column; gap:1px; min-width:0; }
+.al.yc .yc-codextxt > b{ font-family:'Cormorant Garamond',Georgia,serif; font-size:18px; font-weight:600; line-height:1.15; }
+.al.yc .yc-codextxt > small{ font-size:12.5px; line-height:1.3; color:var(--inkl); }
+.al.yc .yc-partbar{ display:grid; grid-template-columns:1fr auto; align-items:center; column-gap:12px; margin:-2px 0 0; }
+.al.yc .yc-rest{ font-size:14px; line-height:1.5; color:var(--inkl); }
+.al.yc .yc-sixbox .yc-bars{ background:none; border:0; padding:10px 0 0; }
+.al.yc .yc-decade{ display:flex; flex-direction:column; gap:10px; }
+.al.yc .yr-turn .paper-p{ font-size:15.5px; line-height:1.5; }
+.al.yc .paper-data.yr-signrow{ padding:14px 16px; }
+
+@media (max-height: 700px){
+  .al.yc .yc-tile-energy > .yc-strip{ width:84px; }
+  .al.yc .yc-tbody{ gap:5px; padding:11px 12px 10px; }
+  .al.yc .yc-tyear{ font-size:23px; }
+  .al.yc .yc-thumb{ width:84px; min-height:76px; }
+  .al .yc-bars{ gap:7px; padding:10px 11px; } .al .yc-barlab{ font-size:16px; }
+}

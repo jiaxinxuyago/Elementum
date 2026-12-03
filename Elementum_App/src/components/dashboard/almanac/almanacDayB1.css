@@ -1,0 +1,85 @@
+/* ===================================================================
+   ELEMENTUM · the Almanac day, Beta 1 (AD1 to AD3, owner 2026-12-03 · dev only)
+   The catalogue of two tiles, the two paper reading pages, and the keyword chips.
+   Everything here is reached only under the dev-only switch: the tiles and
+   pages render from AlmanacDayB1.jsx, the chips are scoped to .dp2.
+   =================================================================== */
+
+/* AD3 · the keyword chips under a headline lose the red: a pale wash and ink, the family of the function tile's words */
+.dp2 .al .al-words{ gap:6px; margin-top:8px; }
+.dp2 .al .al-words > span{ font-family:'Cormorant Garamond',Georgia,serif; font-size:15px; font-weight:500; line-height:1; letter-spacing:.1px; text-transform:none; color:var(--ink); background:rgba(107,83,57,.1); border-radius:7px; padding:5px 9px 6px; }
+
+/* the two tiles */
+.al.adb .adb-tile{ background:var(--card); border:1px solid var(--hair); border-radius:16px; padding:13px 15px 14px; display:flex; flex-direction:column; gap:10px; cursor:pointer; text-align:left; -webkit-tap-highlight-color:transparent; }
+.al.adb .adb-tile:focus-visible{ outline:2px solid var(--bronze); outline-offset:2px; }
+.al.adb .adb-tile:active{ background:rgba(244,236,218,.96); }
+.al.adb .adb-trow{ display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.al.adb .adb-ey{ font-size:10px; letter-spacing:2px; text-transform:uppercase; color:var(--bronze); font-weight:600; }
+.al.adb .adb-go{ width:34px; height:34px; border-radius:50%; background:#26221D; color:#F3EDDF; display:flex; align-items:center; justify-content:center; flex:none; box-shadow:0 4px 12px rgba(40,30,20,.28); }
+.al.adb .adb-go svg{ width:14px; height:14px; }
+.al.adb .adb-thead{ font-family:'Cormorant Garamond',Georgia,serif; font-size:28px; font-weight:500; line-height:1.05; color:var(--ink); margin-top:-8px; padding-right:44px; text-wrap:balance; }
+.al.adb .adb-thead.sm{ font-size:22px; line-height:1.12; }
+.al.adb .adb-tline{ font-size:16px; line-height:1.45; color:var(--inks); display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+.al.adb .adb-tile-sits .ink-ended{ display:flex; flex-direction:column; gap:5px; margin-top:2px; }
+
+/* the measures as one panel */
+.al.adb .adb-bars{ gap:11px; padding:12px 13px 10px; border:1px solid rgba(139,115,85,.22); border-radius:12px; background:rgba(107,83,57,.045); }
+.al.adb .adb-bars .ink-row{ grid-template-columns:38% 1fr; }
+.al.adb .adb-bars .ink-lab{ font-family:'Cormorant Garamond',Georgia,serif; font-size:17px; font-weight:500; color:var(--ink); }
+.al.adb .adb-bars .ink-row.style{ grid-template-columns:1fr; padding-top:12px; border-top:1px solid rgba(139,115,85,.2); }
+.al.adb .ink-ended{ display:flex; flex-direction:column; gap:4px; }
+
+/* a way home from another day */
+.al.adb{ position:relative; }
+.al.adb .adb-today{ appearance:none; border:0; background:none; padding:0; position:absolute; right:18px; top:52px; display:inline-flex; align-items:center; gap:5px; font-family:'EB Garamond',Georgia,serif; font-size:12.5px; color:var(--bronze); cursor:pointer; }
+.al.adb .adb-today svg{ width:12px; height:12px; }
+
+/* the two reading pages are paper pages (UI-A2, shared/paperPage.css): words on the ground, no card */
+.al.adb{ --inkLight:#857D72; --inkSoft:#4A433B; --silkDeep:#ECE2C9; }   /* the paper page's colours, which the Almanac's scope does not carry */
+.al.adb.adb-page{ gap:6px; }
+.al.adb .paper{ gap:11px; padding:6px 6px 12px; }
+.al.adb .paper .paper-h{ margin-top:-4px; text-wrap:balance; }
+.al.adb .paper > .al-lift{ margin:6px 0 2px; }
+.al.adb .adb-flow{ display:block; }
+.al.adb .adb-flow > * + *{ margin-top:10px; }
+.al.adb .adb-flow > .paper-strip{ width:34%; margin:0 -12px 4px 12px; }
+.al.adb .adb-flow > .paper-clear{ display:block; margin:0; }
+/* the pieces the Almanac lends bring their own card. On paper the card goes and the words stay */
+.al.adb .paper .al-card{ background:none; border:0; border-radius:0; padding:0; }
+.al.adb .paper .al-use{ border:0; background:none; border-radius:0; padding:0; margin-top:14px; gap:3px; }
+.al.adb .paper .al-use .al-use-t{ font-family:'Cormorant Garamond',Georgia,serif; font-size:19px; font-weight:600; line-height:1.3; color:var(--ink); }
+.al.adb .paper .al-lock{ gap:10px; } .al.adb .paper .al-lock > .al-t{ font-size:16.5px; line-height:1.55; color:var(--inks); }
+.al.adb .paper .al-behind{ display:flex; flex-direction:column; gap:4px; }
+.al.adb .paper .al-list{ margin-top:-4px; } .al.adb .paper .al-li{ font-size:15px; padding:9px 0; }
+.al.adb .paper .al-sc.now .al-dot{ box-shadow:0 0 0 2px #ece2c9, 0 0 0 3.5px var(--ink); }
+.al.adb .paper .paper-data .al-also{ border-top-color:color-mix(in srgb, var(--inkLight) 26%, transparent); }
+/* the Advisor's workings are groups of marks: each keeps one quiet panel */
+.al.adb .paper .al-card.al-work{ border-radius:16px; padding:14px 16px; background:color-mix(in srgb, var(--silkDeep) 34%, transparent); border:1px solid color-mix(in srgb, var(--inkLight) 18%, transparent); }
+/* page 2: the five marks in one panel, then each measure in words with a hairline between */
+.al.adb .paper-data > .adb-bars{ border:0; background:none; padding:0; }
+.al.adb .adb-measures{ display:flex; flex-direction:column; }
+.al.adb .adb-m{ display:flex; flex-direction:column; gap:4px; padding:12px 0 13px; }
+.al.adb .adb-m + .adb-m{ border-top:1px solid color-mix(in srgb, var(--inkLight) 30%, transparent); }
+.al.adb .adb-mhead{ display:flex; align-items:baseline; justify-content:space-between; gap:10px; }
+.al.adb .adb-mhead > .paper-h2{ margin:0; }
+.al.adb .adb-mhead > small{ font-family:Cinzel,Georgia,serif; font-size:9.5px; letter-spacing:1.6px; text-transform:uppercase; color:var(--inkLight); white-space:nowrap; }
+.al.adb .adb-pair > b{ font-weight:600; color:var(--ink); }
+.al.adb .adb-with{ margin:2px 0 0; display:flex; align-items:center; gap:6px; font-size:13px; color:var(--inkl); }
+.al.adb .adb-with svg{ width:12px; height:12px; }
+.al.adb .adb-why{ display:flex; flex-direction:column; gap:12px; padding-top:6px; }
+.al.adb .adb-whyrow > b{ font-family:'Cormorant Garamond',Georgia,serif; font-weight:600; font-size:18px; color:var(--ink); }
+.al.adb .adb-whyrow ul{ margin:3px 0 0; padding:0 0 0 16px; }
+.al.adb .adb-whyrow li{ font-size:14.5px; line-height:1.5; color:var(--inks); }
+
+/* a short phone: both tiles still stand above the tab bar */
+@media (max-height: 700px){
+  .al.adb.adb-cat{ gap:8px; }
+  .al.adb .adb-tile{ padding:11px 13px 12px; gap:8px; }
+  .al.adb .adb-thead{ font-size:24px; } .al.adb .adb-thead.sm{ display:none; }
+  .al.adb .adb-tline{ display:none; }
+  .al.adb.adb-cat .al-hero{ padding:10px 12px; } .al.adb.adb-cat .al-hero h1{ font-size:20px; }
+  .dp2 .al.adb.adb-cat .al-words{ margin-top:6px; } .dp2 .al.adb.adb-cat .al-words > span{ font-size:13.5px; padding:4px 8px 5px; }
+  .al.adb .adb-bars{ gap:8px; padding:9px 12px 8px; }
+  .al.adb .adb-bars .ink-lab{ font-size:16px; }
+  .al.adb .adb-bars .ink-row.style{ padding-top:9px; }
+}

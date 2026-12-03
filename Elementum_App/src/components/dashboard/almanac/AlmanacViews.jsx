@@ -22,6 +22,8 @@ import { isoDay, ELEMENTS, KIND, periodOf } from '../../../engine/almanac/index.
 import { hexOf } from '../../../engine/almanac/heluo.js';
 import { STEM_ELEM } from '../../../engine/index.js';
 import { yearPlan, resolveYear } from './yearResolve.js';
+import AlmanacYearB2 from './AlmanacYearB2.jsx';
+import AlmanacDayB1 from './AlmanacDayB1.jsx';
 import './almanac.css';
 import { V5_LIVE } from '../../../liveFlags.js';
 import { LeafReader, ContinueCard } from '../../journey/V5Reader.jsx';
@@ -427,7 +429,11 @@ function MonthFlow({ m, tier, onOpenCodex }) {
     </Leaves>
   );
 }
-export function AlmanacDay({ onBack, onOpenCodex }) {
+// AD (owner 2026-12-03, dev only): the Day page as a catalogue of two tiles, each opening a page of reading
+// (AlmanacDayB1.jsx). It takes the Almanac's own pieces as a kit, so nothing is drawn twice.
+const DAY_KIT = { Use, Sprite, T, Dot, Sign, Meter, Ribbon, Lock, Back, useModel, Hero, Advice, TopAreas, Behind, Workings, fmt, atNoon, isSeeker, WDL };
+export function AlmanacDay(props) { return DP2 ? <AlmanacDayB1 {...props} kit={DAY_KIT} /> : <AlmanacDayOld {...props} />; }
+function AlmanacDayOld({ onBack, onOpenCodex }) {
   const { tier } = useChart(); const [date, setDate] = React.useState(() => isoDay(new Date()));
   const m = useModel('day', date); if (!m) return <main className="al"><Back label="Almanac · Day" onBack={onBack} /></main>;
   const t = atNoon(date); const seeker = isSeeker(tier); const adv = tier === 'advisor';
@@ -562,7 +568,10 @@ function AlmanacYearB1({ onBack, onOpenCodex }) {
     </main>
   );
 }
-export function AlmanacYear(props) { return DP2 ? <AlmanacYearB1 {...props} /> : <AlmanacYearOld {...props} />; }
+// YC (owner 2026-12-03, dev only): the Year page as a catalogue of three tiles (AlmanacYearB2.jsx). It takes the Almanac's
+// pieces as a kit, so the two files do not import each other. A year whose words are not written falls back to the page before.
+const YEAR_KIT = { Use, Sprite, Dot, Back, Leaves, Words, Meter, YearArt, Hexagram, YearSwitch, Lock, Ribbon, useModel, Fallback: AlmanacYearB1, YEAR_ANIMAL, HEX_LINES, fmt, DOMI, CUE };
+export function AlmanacYear(props) { return DP2 ? <AlmanacYearB2 {...props} kit={YEAR_KIT} /> : <AlmanacYearOld {...props} />; }
 function AlmanacYearOld({ onBack }) {
   const { tier } = useChart(); const m = useModel('year', isoDay(new Date()));
   if (!m) return <main className="al"><Back label="Almanac · Year" onBack={onBack} /></main>;

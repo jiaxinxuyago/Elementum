@@ -14,8 +14,10 @@
 import { useState } from 'react';
 import { FEEDS, TAMES, CYCLE_IMAGE_LINES } from '../../content/cycles.js';
 import { ArtTodo, SectionArt } from './inkArt.jsx';
-import { ThreadEnds } from '../shared/InkMarks.jsx';
+import { ThreadEnds, useInkDefs } from '../shared/InkMarks.jsx';
+import { DP2 } from '../../designPass.js';
 import './energy.css';
+import '../shared/paperPage.css';
 
 const EL_NAME = { metal: 'Metal', wood: 'Wood', fire: 'Fire', earth: 'Earth', water: 'Water' };
 const HAN = { metal: '金', wood: '木', fire: '火', earth: '土', water: '水' };
@@ -158,6 +160,141 @@ export function Relay({ from, to, Use, InkDot }) {
       <span className="ej-eqside"><InkDot el={from} size={40} Use={Use} />{EL_NAME[from]}<small>stores</small></span>
       <span className="ej-eqlaw shapes"><span className="ej-eqhan">{law}</span><span className="ej-eqln" /><span>{word}{image ? ` · ${image}` : ''}</span></span>
       <span className="ej-eqside"><InkDot el={to} size={40} Use={Use} />{EL_NAME[to]}<small>builds</small></span>
+    </div>
+  );
+}
+
+// ── the relation as a mark, not an equation (EP3, owner 2026-12-03, dev only) ──
+// "Now it shows up like a mathematic equation, let's art it up like a symbol or imagery that can better shows the
+// relations". Two signs and one stroke of the brush between them. The reader's own energy is drawn as their stem
+// sign, so the mark reads as this energy and you. Feeding is a stroke that swells and pours into the one it feeds.
+// Shaping is a straight stroke that meets the one it shapes with a cut. The classical character sits over the stroke.
+// The reader's own energy stands alone in its ring.
+// EP3 variants (owner 2026-12-03: "give me variants of the formula equation design"), lettered as the ruling
+// is put to the owner, recommended first. A is the bleed and the cut: no line at all, the giver's colour runs
+// into the one it feeds, the shaper takes a clean crescent out of the one it shapes. B is the seal: one vermilion
+// chop reading the classical two characters (生我 feeds you, 我生 you feed, 克我 shapes you, 我克 you shape). C is
+// the stroke between two signs. D stands the two signs one over the other: what feeds rises from beneath, what
+// shapes presses from above. The dev build picks one with
+// localStorage 'elm.dev.rm'. The losers are deleted once the owner rules.
+const RM_PICK = (() => { try { return (DP2 && typeof localStorage !== 'undefined' && localStorage.getItem('elm.dev.rm')) || 'A'; } catch { return 'A'; } })();
+const INK = '#2f2a24';
+export function RelationMark({ a, b, verb, coreEl, sealSrc, size = 'md', Use, InkDot, core = false, el = null, variant = RM_PICK }) {
+  useInkDefs();
+  const n = size === 'sm' ? 30 : size === 'lg' ? 56 : 44;
+  if (!core && variant !== 'C') {
+    const feeds = verb === 'feeds';
+    const zh = feeds ? '生' : '克';
+    const said = a === coreEl ? `You ${feeds ? 'feed' : 'shape'} ${EL_NAME[b]}` : `${EL_NAME[a]} ${feeds ? 'feeds' : 'shapes'} ${b === coreEl ? 'you' : EL_NAME[b]}`;
+    const sign = (x, k) => (x === coreEl
+      ? <span className="rm-sign you" style={{ width: k, height: k }}><img src={sealSrc} alt="" style={{ width: k + 8, height: k + 8 }} /></span>
+      : <span className="rm-sign" style={{ width: k, height: k }}><InkDot el={x} size={k} Use={Use} /></span>);
+    if (variant === 'A') {
+      const k = size === 'sm' ? 30 : size === 'lg' ? 64 : 46;
+      const ov = Math.round(k * 0.3); const gap = Math.round(k * 0.34);
+      const cut = `radial-gradient(circle ${k / 2 + 2}px at ${ov - k / 2}px 50%, transparent 97%, #000 100%)`;
+      return (
+        <span className={`rm rmB rm-${size} ${feeds ? 'feeds' : 'shapes'}`} role="img" aria-label={said}>
+          <span className="rmB-pair" style={{ height: k }}>
+            {feeds ? <i className="rmB-bleed" style={{ left: k * 0.3, width: k * 1.55 + gap, height: k * 0.7, background: `radial-gradient(ellipse 100% 60% at 0% 50%, var(--${a}Deep) 0%, color-mix(in srgb, var(--${a}Deep) 50%, transparent) 50%, transparent 100%)` }} /> : null}
+            <span className="rmB-a">{sign(a, k)}</span>
+            <span className="rmB-b" style={feeds ? { marginLeft: gap } : { marginLeft: -ov, WebkitMaskImage: cut, maskImage: cut }}>{sign(b, k)}</span>
+          </span>
+          <span className="rm-cap"><b aria-hidden="true">{zh}</b><em>{said}</em></span>
+        </span>
+      );
+    }
+    if (variant === 'B') {
+      const k = size === 'sm' ? 28 : size === 'lg' ? 52 : 40;
+      const other = a === coreEl ? b : a;
+      const chars = a === coreEl ? ['我', zh] : [zh, '我'];
+      return (
+        <span className={`rm rmC rm-${size}`} role="img" aria-label={said}>
+          {sign(other, k)}
+          <svg className="rmC-seal" viewBox="0 0 24 42" style={{ height: k + 4 }} aria-hidden="true">
+            <rect x="1.5" y="1.5" width="21" height="39" rx="3" fill="#a8402e" filter="url(#ink-rough)" />
+            <text x="12" y="17.5" textAnchor="middle">{chars[0]}</text><text x="12" y="34.5" textAnchor="middle">{chars[1]}</text>
+          </svg>
+          <span className="rm-cap col"><em>{said}</em></span>
+        </span>
+      );
+    }
+    // D: one sign over the other
+    const k = size === 'sm' ? 22 : size === 'lg' ? 46 : 30;
+    const up = feeds ? b : a; const down = feeds ? a : b;
+    return (
+      <span className={`rm rmD rm-${size} ${feeds ? 'feeds' : 'shapes'}`} role="img" aria-label={said}>
+        <span className="rmD-col">
+          {sign(up, k)}
+          <svg viewBox="0 0 22 16" style={{ height: size === 'sm' ? 11 : size === 'lg' ? 18 : 14 }} aria-hidden="true">
+            {feeds
+              ? <path d="M11,0.5 C12.2,5 13.6,10 15.5,15.5 L6.5,15.5 C8.4,10 9.8,5 11,0.5 Z" fill={INK} opacity=".8" filter="url(#ink-rough)" />
+              : <g filter="url(#ink-rough)"><path d="M7.5,0.5 L14.5,0.5 L11.6,13 L10.4,13 Z" fill={INK} opacity=".82" /><path d="M3,14.2 L19,14.2" stroke={INK} strokeWidth="2.2" strokeLinecap="round" opacity=".82" fill="none" /></g>}
+          </svg>
+          {sign(down, k)}
+        </span>
+        <span className="rm-cap col"><b aria-hidden="true">{zh}</b><em>{said}</em></span>
+      </span>
+    );
+  }
+  const node = (x) => (x === coreEl
+    ? <span className="rm-node you"><img src={sealSrc} alt="" style={{ width: n + 8, height: n + 8 }} /><small>you</small></span>
+    : <span className="rm-node"><InkDot el={x} size={n} Use={Use} /><small>{EL_NAME[x]}</small></span>);
+  if (core) return (
+    <span className={`rm rm-${size} core`} role="img" aria-label={`${EL_NAME[el] || 'This energy'} is your own energy`}>
+      <span className="rm-node you"><img src={sealSrc} alt="" style={{ width: n + 12, height: n + 12 }} /></span>
+      <span className="rm-own"><b>主</b><em>your own energy</em></span>
+    </span>
+  );
+  const feeds = verb === 'feeds';
+  return (
+    <span className={`rm rm-${size} ${feeds ? 'feeds' : 'shapes'}`} role="img" aria-label={`${EL_NAME[a]} ${feeds ? 'feeds' : 'shapes'} ${EL_NAME[b]}`}>
+      {node(a)}
+      <span className="rm-link">
+        <b aria-hidden="true">{feeds ? '生' : '克'}</b>
+        <svg viewBox="0 0 78 22" preserveAspectRatio="none" aria-hidden="true">
+          {feeds
+            ? <path d="M2,13 C18,5 40,3 58,9 C66,12 72,13 76,14 C70,17 62,18 55,16 C40,11 20,12 4,17 C3,16 2,15 2,13 Z" fill="#2f2a24" opacity=".8" filter="url(#ink-rough)" />
+            : <g filter="url(#ink-rough)"><path d="M2,7.5 L62,10 L72,11 L62,12 L2,14.5 C1,12.5 1,9.5 2,7.5 Z" fill="#2f2a24" opacity=".82" /><path d="M70,2.5 L74,19.5" stroke="#2f2a24" strokeWidth="2.4" strokeLinecap="round" opacity=".82" fill="none" /></g>}
+        </svg>
+        <em>{feeds ? 'feeds' : 'shapes'}</em>
+      </span>
+      {node(b)}
+    </span>
+  );
+}
+
+// ── the two tiles of an energy page (EP1, owner 2026-12-03, dev only) ──
+// "there should be only 2 tiles on one single page": the energy (its painting, an overview, the relation mark)
+// and the function (what it is for you, three keywords, the measures). Each opens its own page.
+const tileKey = (fn) => (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); fn(); } };
+export function EnergyTile({ s, r, strip, nature, sealSrc, coreEl, Use, InkDot, onOpen }) {
+  return (
+    <div role="button" tabIndex={0} className={`cardstock ej-tile ej-tile-energy${strip ? ' painted' : ''}`} onClick={onOpen} onKeyDown={tileKey(onOpen)} aria-label={`${s.elName}. Read its nature and its tie to you`}>
+      {strip ? <SectionArt src={strip} shape="strip" className="ej-tstrip" /> : null}
+      <span className="ej-tbody">
+        <span className="ej-ey">{r.isCore ? 'Your core' : 'Your energies'} · {r.presence}% of you</span>
+        <span className="ej-tname"><InkDot el={s.el} size={38} Use={Use} label={`${s.elName}, ${r.presence} percent`} /><b>{s.elName}<span className="ej-han">{HAN[s.el]}</span></b></span>
+        {r.head ? <span className="ej-thead">{r.head}</span> : null}
+        {nature ? <span className="ej-tover">{nature}</span> : null}
+        <span className="ej-tmarkrow">
+          {r.isCore || !s.mech ? <RelationMark core el={s.el} sealSrc={sealSrc} Use={Use} InkDot={InkDot} /> : <RelationMark a={s.mech.a} b={s.mech.b} verb={s.mech.verb} coreEl={coreEl} sealSrc={sealSrc} Use={Use} InkDot={InkDot} />}
+          <span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span>
+        </span>
+      </span>
+    </div>
+  );
+}
+export function FunctionTile({ s, m, MetricBars, Use, onOpen }) {
+  const r = m.byEl[s.el];
+  const rows = s.fnReading?.ledger || [];
+  const words = (rows.length ? rows.map((row) => row.word) : (r.adj || [])).slice(0, 3);
+  return (
+    <div role="button" tabIndex={0} className="cardstock ej-tile ej-tile-fn" onClick={onOpen} onKeyDown={tileKey(onOpen)} aria-label={`${s.elName} is your ${s.fnLabel}. Read what it means in you`}>
+      <span className="ej-trow"><span className="ej-ey"><Use id={`fn-${s.fnKey}`} className="ej-tfnico" />The function</span><span className="readcirc" aria-hidden="true"><Use id="ico-arrow-r" /></span></span>
+      <b className="ej-tfn">{s.elName} is your {s.fnLabel}.</b>
+      {words.length ? <span className="ej-twords">{words.map((w) => <i key={w}>{w}</i>)}</span> : null}
+      {MetricBars && s.fnReading?.metrics ? <MetricBars m={s.fnReading.metrics} /> : null}
     </div>
   );
 }

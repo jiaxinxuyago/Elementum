@@ -1,5 +1,6 @@
 import { DP2 } from '../../designPass.js';
 import { BrushLevel, ThreadEnds } from '../shared/InkMarks.jsx';
+import { FUNCTION_METRICS } from '../../content/metrics.js';
 // THE FUNCTION METRICS (owner 2026-10-14; REA_19): three bars between the
 // definition and the chips, computed by the engine (functionMetrics.js), the
 // labels from the station. A trait bar fills its level in segments; the
@@ -44,6 +45,31 @@ export default function MetricBars({ m }) {
           </div>
         );
       })}
+    </div>
+  );
+}
+
+// EP2 (owner 2026-12-03, dev only): the measures read one at a time on the function's own page. Each carries the
+// station's ask line (the measure said in one question) and where the reader stands. The written line for each
+// level is with the content side (the seventy-five drafts retired in the station on 2026-10-15).
+const capFirst = (t) => (t ? t.charAt(0).toUpperCase() + t.slice(1) : t);
+export function MeasureDeep({ mt, fnLabel }) {
+  if (!mt?.bars?.length) return null;
+  const spec = FUNCTION_METRICS[mt.functionLabel]?.bars || [];
+  const ask = (key) => spec.find((b) => b.key === key)?.ask || '';
+  return (
+    <div className="ej-mdeep">
+      <span className="laylab">HOW YOUR {String(fnLabel || mt.functionLabel || '').toUpperCase()} MEASURES</span>
+      {mt.bars.map((b) => (
+        <div key={b.key} className="ej-mrow">
+          <span className="ej-mhead">
+            <b>{b.kind === 'style' ? b.ends.join(' or ') : b.label}</b>
+            <small>{b.kind === 'style' ? (b.level < 3 ? `Leans ${b.ends[0]}` : b.level > 3 ? `Leans ${b.ends[1]}` : 'Between the two') : `${b.level} of 5`}</small>
+          </span>
+          {ask(b.key) ? <span className="ej-mask">{capFirst(ask(b.key))}</span> : null}
+          {b.kind === 'style' ? <ThreadEnds at={b.level} ends={b.ends} /> : <BrushLevel level={b.level} tone={mt.pole === 'friction' ? 'down' : 'ink'} />}
+        </div>
+      ))}
     </div>
   );
 }

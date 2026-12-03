@@ -26,13 +26,14 @@ import { useUpgrade } from '../dashboard/UpgradeModal.jsx';
 import { TIER_PRICES } from '../../infra/pricing.js';
 import { STEM_CARD_DATA } from '../../content/index.js';
 import { downloadCardPng, shareCard, copyText } from '../../lib/cardExport.js';
-import MetricBars from './MetricBars.jsx';
+import MetricBars, { MeasureDeep } from './MetricBars.jsx';
+import RunSequence from './RunSequence.jsx';
 
 import { APP_URL, APP_HOST } from '../../infra/index.js';
 import { DM_READING } from '../../content/reading/index.js';
 import { buildJourneyModel, buildElementScreen, buildGlossary, FAMILY_FN, coreElOf, buildMergedModel } from './journeyData.js';
 import { leaveThen } from '../../lib/motion.js';
-import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs } from './MergedViews.jsx';
+import { MergedBeats, WheelArrows, EnergySheet, RunPage, FirstReading, TypeCircle, DayMasterPage, EnergyRungs, energyNature } from './MergedViews.jsx';
 import { DP1, DP2, SectionArt, dmArt, dmStage, energyHero, stripArt, useArtSrc } from './inkArt.jsx';
 import { LadderReading, Taichi } from './LadderViews.jsx';
 import { LADDER, STEM_LADDER } from '../../content/ladder.js';
@@ -52,7 +53,7 @@ import { K2_FUNCTIONS } from '../../content/k2.js';
 import { JOURNEY_DEFS } from './journeyDefs.js';
 import './journey.css';
 import { DEPTH_LIVE, V5_LIVE, EJ_LIVE, SC_LIVE, TYPE_LIVE, RS_LIVE } from '../../liveFlags.js';
-import { EnergyLadder, EnergyMeasure, NameRung, DomainMap, ArtSlot, PERSONA_ART, Equation } from './EnergyJourney.jsx';
+import { EnergyLadder, EnergyMeasure, EnergyTile, FunctionTile, RelationMark, PAIR_ART, NameRung, DomainMap, ArtSlot, PERSONA_ART } from './EnergyJourney.jsx';
 import { WheelMotion, WheelFocus, wheelSeat } from './WheelMotion.jsx';
 import { AlbumHub, LeafReader, Balance, EnergyPager, AcrossChart, useSwipe, markRead, SECTION_ART, InkDot } from './V5Views.jsx';
 import { elementArt } from '../../styles/backgrounds.js';
@@ -986,10 +987,18 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               <div className="plateimg a-plate-rice" /><div className="eltint" />
               <button className="backrow" aria-label="Back to Your reading" onClick={() => goScreen('catalogue')}>
                 <span className="bico"><Use id="ico-chev-l" /></span>
-                <span className="bl el-back">YOUR READING · HOW YOU RUN</span>
+                <span className="bl el-back">{DP2 && m.archetype ? `YOUR READING · ${m.archetype.toUpperCase()}` : 'YOUR READING · HOW YOU RUN'}</span>
               </button>
               <div className="scrollwrap"><div className="padv2">
-                {V5_LIVE ? (
+                {V5_LIVE && DP2 ? (
+                  /* DMR (owner 2026-12-03, dev only): six pages in three pairs. The Day Master and its core, how the reader
+                     runs and how to treat it, what to grow and what to release. The five energies are read on their own pages. */
+                  <LeafReader id="run" title="How am I running?" route="section:run" Use={Use} units=".dmr-page"
+                    next={depth ? { label: 'Your domains', title: v5Next.domains, art: SECTION_ART.domains, onGo: () => openDepth('domains', null, 'catalogue') } : null}>
+                    <RunSequence m={m} g={merged} nature={runNature} sealSrc={sealSrc} condIcon={condIcon} fnNoun={fnNoun} Use={Use} InkDot={InkDot}
+                      onEnergy={(el) => goElement(el)} onBlueprint={depth ? () => openDepth('blueprint', null, 'run') : null} />
+                  </LeafReader>
+                ) : V5_LIVE ? (
                   <LeafReader id="run" title="How am I running?" route="section:run" Use={Use}
                     units=".mg-runhead, .mg-cr > .mg-sec, .mg-bpdoor"
                     next={depth ? { label: 'Your domains', title: v5Next.domains, art: SECTION_ART.domains, onGo: () => openDepth('domains', null, 'catalogue') } : null}>
@@ -1015,7 +1024,14 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               </button>
               <div className="scrollwrap"><div className="padv2">
                 {V5_LIVE && v5Order.length ? <EnergyPager order={v5Order} el={elScreen.el} names={v5Names} onGo={(el) => { goElement(el); requestAnimationFrame(() => { const sw = stageRef.current?.querySelector('.jscreen[data-screen="element"] .scrollwrap'); if (sw) sw.scrollTop = 0; }); }} Use={Use} /> : null}
-                {EJ_LIVE ? (
+                {EJ_LIVE && DP2 ? (
+                  <>
+                    {/* EP1 (owner 2026-12-03): "there should be only 2 tiles on one single page". The energy, then its function. */}
+                    <EnergyTile s={elScreen} r={{ ...m.byEl[elScreen.el], head: merged?.rows[elScreen.el]?.head }} strip={stripPage.painted ? stripPage.src : null}
+                      nature={merged ? energyNature(m.stem, m.core.name, merged.rows[elScreen.el]) : ''} sealSrc={sealSrc} coreEl={m.core.el} Use={Use} InkDot={InkDot} onOpen={() => openSec('mech')} />
+                    <FunctionTile s={elScreen} m={m} MetricBars={MetricBars} Use={Use} onOpen={() => openSec('fn')} />
+                  </>
+                ) : EJ_LIVE ? (
                   <>
                     {/* THE ENERGY JOURNEY (owner rulings 2026-10-22, DES_15 EJ1 C, EJ2–EJ8 A):
                         the page as a ladder. ① THE NAME, open: the plate as a band, the
@@ -1109,7 +1125,8 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                   </button>
                 ) : null}
                 </>)}
-                {V5_LIVE ? <AcrossChart name={elScreen.elName} L={depth?.chapters} today={v5Today} Use={Use} onChapters={() => openDepth('chapters', null, 'element')} onToday={onOpenToday} /> : null}
+                {/* EP1: two tiles and nothing under them. Under the switch this card closes the energy's own page. */}
+                {V5_LIVE && !(EJ_LIVE && DP2) ? <AcrossChart name={elScreen.elName} L={depth?.chapters} today={v5Today} Use={Use} onChapters={() => openDepth('chapters', null, 'element')} onToday={onOpenToday} /> : null}
               </div></div>
             </div>
           )}
@@ -1120,9 +1137,23 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
               <div className="plateimg a-plate-rice" /><div className="eltint" />
               <button className="backrow" aria-label={`Back to ${elScreen.name}`} onClick={() => goScreen('element')}>
                 <span className="bico"><Use id="ico-chev-l" /></span>
-                <span className="bl el-back">{elScreen.name} · {elSec === 'mech' ? 'THE MECHANISM' : elSec === 'fn' ? 'THE FUNCTION' : 'THE DOMAINS'}</span>
+                <span className="bl el-back">{elScreen.name} · {elSec === 'mech' ? (DP2 ? 'THE ENERGY' : 'THE MECHANISM') : elSec === 'fn' ? 'THE FUNCTION' : 'THE DOMAINS'}</span>
               </button>
-              <div className="scrollwrap"><div className="padv2">
+              <div className="scrollwrap"><div className={`padv2${DP2 ? ' paper ej-paper' : ''}`}>
+                {DP2 && elSec === 'mech' ? (
+                  <>
+                    {/* UI-A2 (owner 2026-12-03): a reading page is writing on paper. The painting opens the page and melts into the ground. */}
+                    <div className="ej-natcard">
+                      {!m.byEl[elScreen.el].isCore
+                        ? <ArtSlot src={PAIR_ART(m.stemId, elScreen.el)} className="paper-art" alt={`${elScreen.mech?.eq || elScreen.elName}, painted`} fallback={stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null} />
+                        : stripPage.painted ? <img className="paper-art tall" src={stripPage.src} alt="" /> : null}
+                      <span className="paper-ey">{elScreen.name} AND YOU</span>
+                      <h2 className="paper-h">{merged?.rows[elScreen.el]?.head || elScreen.elName}</h2>
+                      {m.byEl[elScreen.el].isCore || !elScreen.mech ? <RelationMark core el={elScreen.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} /> : <RelationMark a={elScreen.mech.a} b={elScreen.mech.b} verb={elScreen.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="lg" Use={Use} InkDot={InkDot} />}
+                    </div>
+                    {merged ? <EnergyRungs pick={[0, 2, 3, 4]} stem={m.stem} coreEl={m.core.name} row={merged.rows[elScreen.el]} Use={Use} /> : null}
+                  </>
+                ) : null}
                 {elSec === 'mech' && elScreen.mech && (
                   <div className="cardstock el-mech">
                     <span className="laylab">THE MECHANISM</span>
@@ -1140,6 +1171,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                     )}
                   </div>
                 )}
+                {DP2 && elSec === 'mech' && V5_LIVE ? <AcrossChart name={elScreen.elName} L={depth?.chapters} today={v5Today} Use={Use} onChapters={() => openDepth('chapters', null, 'element')} onToday={onOpenToday} /> : null}
                 {elSec === 'fn' && elScreen.fnReading && (
                   <div className="cardstock el-fncard">
                     <span className="laylab">THE FUNCTION</span>
@@ -1160,10 +1192,17 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                       /* owner 2026-11-30: the function page's painting is the reader's Day Master meeting this
                          energy (the stem's scroll strip), as a vertical strip beside the text. Live on both
                          sites (owner DP-REL2 A, 2026-11-30): the generic round function painting is retired. */
+                      DP2 ? (
+                        <div className="ej-fnpaper">
+                          <img className="paper-strip" src={stripArt(dmStem, elScreen.el)} alt="" />
+                          <p className="paper-p">{elScreen.fnReading.define}</p>
+                        </div>
+                      ) : (
                       <div className={`ej-fnrow${DP1 ? ' strip' : ''}`}>
                         <p className="body2 el-fnbody">{elScreen.fnReading.define}</p>
                         <SectionArt src={stripArt(dmStem, elScreen.el)} shape="strip" />
                       </div>
+                      )
                     ) : <p className="body2 el-fnbody" style={{ margin: '8px 0 0' }}>{elScreen.fnReading.define}</p>}
                     {/* THE CHARACTER (owner 2026-10-14, the eyebrow rulings):
                         the page is three moves under three eyebrows, THE
@@ -1230,6 +1269,16 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
                         element page, backlogged as a pending teaser
                         (backlog/2026-10-14_verdict-pending-teaser.md). */}
                     {(() => { const r = m.byEl[elScreen.el]; const pole = (r.role === 'friction' || r.coreExcess) ? 'friction' : 'catalyst'; const rows = elScreen.fnReading.ledger || []; const chips = rows.length ? rows.map((row) => ({ word: row.word, text: row.text })) : (r.adj || []).map((a) => ({ word: a, text: '' }));
+                      if (DP2 && chips.length) return (
+                        <>
+                          <div className="ej-kwlist">{chips.map((c) => (
+                            <div key={c.word} className={`ej-kw${pole === 'friction' ? ' down' : ''}`}><b>{c.word}</b>{c.text ? <p className="body2">{c.text}</p> : null}</div>
+                          ))}</div>
+                          {/* EP2 (owner 2026-12-03: "a deeper-dive explanation of the metrics"): each measure on its own, with the one
+                              line that says what it measures (the station's ask line) and where the reader stands on it. */}
+                          <MeasureDeep mt={elScreen.fnReading.metrics} fnLabel={elScreen.fnLabel} />
+                        </>
+                      );
                       return chips.length ? (
                         <div className="el-kwblock">
                           <span className="wd-adj el-fnadj el-kwrow">{chips.map((c) => (
@@ -1598,7 +1647,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
       {MERGE_V1 && merged && sheetEl && screen === 'catalogue' && (
         <EnergySheet row={merged.rows[sheetEl]} first={merged.first === sheetEl} Use={Use} DOM={DOM} cover={EJ_LIVE}
           focus={DP2 ? <WheelFocus {...wheelProps} focus={sheetEl} fromRef={wheelRef} /> : null}
-          relation={DP2 && !merged.rows[sheetEl].isCore ? <Equation s={buildElementScreen(m, sheetEl)} m={m} Use={Use} InkDot={InkDot} mini condition={m.condition} /> : null}
+          relation={DP2 ? (() => { const es = buildElementScreen(m, sheetEl); return merged.rows[sheetEl].isCore || !es.mech ? <RelationMark core el={sheetEl} sealSrc={sealSrc} size="sm" Use={Use} InkDot={InkDot} /> : <RelationMark a={es.mech.a} b={es.mech.b} verb={es.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="sm" Use={Use} InkDot={InkDot} />; })() : null}
           art={V5_LIVE ? heroSheet.src : IS_DEV_TOOLS} artTodo={heroSheet.painted || stripSheet.painted ? null : energyHero(sheetEl, dmStem)} strip={stripSheet.painted ? stripSheet.src : null}
           onClose={() => setSheetEl(null)}
           onRead={() => goElement(sheetEl)}

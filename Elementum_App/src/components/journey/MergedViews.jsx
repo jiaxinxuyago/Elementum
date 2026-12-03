@@ -228,9 +228,22 @@ const pillOf = (row, it) => (row.pole === 'friction' ? { cls: 'fric', icon: 'ar-
 
 // THE ENERGY PAGE on the ladder's five rungs (owner 2026-11-29, row 6 of the remaining content): the same ruled
 // rows as the Day Master page's energy card (nature, function, in you, you might notice, try this), under the cover.
-export function EnergyRungs({ stem, coreEl, row, Use }) {
+/** The one-sentence nature of an energy for this reader (the first rung). */
+export const energyNature = (stem, coreEl, row) => (row ? (row.isCore ? (STEM_LADDER[stem] || {}).self_nature : LADDER.nature_pair[coreEl]?.[row.name]) : '') || '';
+// `pick` (EP1, owner 2026-12-03): the rungs to show, by index 0 to 4. All five when it is not given.
+export function EnergyRungs({ stem, coreEl, row, Use, pick = null }) {
   if (!row) return null;
   const sl = STEM_LADDER[stem] || {};
+  if (pick) {
+    const rungs = [
+      <span key="0" className="dmp-fd dmp-r1"><LdLead text={row.isCore ? sl.self_nature : LADDER.nature_pair[coreEl]?.[row.name]} /></span>,
+      <span key="1" className="dmp-fd"><LdLead text={LADDER.function_plain[row.fn]} /></span>,
+      <span key="2" className="dmp-fd"><span className="dmp-flab">In you</span>{ldRow(stem, 'in_you', row.fn, row.volume)}</span>,
+      <span key="3" className="dmp-fd"><span className="dmp-flab">You might notice</span>{ldCap(ldRow(stem, 'notice', row.fn, LADDER_NOTICE_BAND[row.volume]))}</span>,
+      <span key="4" className="dmp-fd dmp-try"><Pill row={row} it Use={Use} />{ladderTry(row.fn, row.pole, row.volume)}</span>,
+    ];
+    return <div className="cardstock dmp-sec dmp-ladder ej-rungs">{pick.map((i) => rungs[i])}</div>;
+  }
   return (
     <div className="cardstock dmp-sec dmp-ladder ej-rungs">
       <span className="dmp-fd dmp-r1"><LdLead text={row.isCore ? sl.self_nature : LADDER.nature_pair[coreEl]?.[row.name]} /></span>

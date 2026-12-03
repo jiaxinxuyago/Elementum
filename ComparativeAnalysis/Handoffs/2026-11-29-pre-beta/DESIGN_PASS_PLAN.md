@@ -605,7 +605,7 @@ Four streams, all behind the dev-only switch, each in its own files so they can 
 
 The owner's words: "the AI consuktant's name 'The Guide' is similar to our Guidance Hub, change either one so they don't conflict".
 
-- **GD15.** The consultant is renamed, since its name lives only behind the dev-only switch and the hub's name is on the live site. Built as **A, the Sage** ("Ask the Sage"). Other options for the owner: B, Your Reader. C, keep the Guide and rename the hub.
+- **GD15.** The consultant is renamed, since its name lives only behind the dev-only switch and the hub's name is on the live site. Built as **A, your Mentor** ("Ask your Mentor"). Other options for the owner: B, the Elder. C, keep the Guide and rename the hub. (The Sage was tried first and dropped the same hour: it is the persona of 正印 in the reading.)
 
 ### Owner's direction, 2026-12-03 (UI-A, the rule of thumb for hubs and reading pages)
 
@@ -615,3 +615,32 @@ The owner's words: "Here is an overall feedback on the UI design aesthetics: 1. 
 - **UI-A2, reading pages.** A page that leads to the next carries no tiles and no boxes. The words lie on the background like writing on paper and the painting blends into it. A box is kept only for a group of data marks.
 - **UI-A3, the order of work.** Mock it first. If the owner likes it, it goes into the design library and the documents and becomes the rule for every reading page and every hub.
 - Built as the mock: the Day Master sequence, the two day reading pages, the three year reading pages and the two energy reading pages take the paper treatment in this round. The Blueprint, the domains, the chapters, the stars and compatibility wait for the owner's yes.
+
+### Built, 2026-12-03 (all behind the dev-only switch)
+
+**The paper page (UI-A2).** One shared vocabulary in `Elementum_App/src/components/shared/paperPage.css`: `.paper` the page with no card, `.paper-ey`, `.paper-h`, `.paper-h2`, `.paper-lead`, `.paper-p`, `.paper-rule`, `.paper-art` a painting that opens the page and fades at straight edges, `.paper-strip` a painting down one side, and `.paper-data`, the only box, for a group of data marks. A painting is never cut round. This is the mock the owner asked for. It is not yet in the design library or the documents (UI-A3).
+
+**EP, the energy pages.**
+- The page is two tiles and nothing under them (`EnergyTile`, `FunctionTile` in `EnergyJourney.jsx`). On a 390x844 phone the second tile ends at 707 and the tab bar starts at 768. On 390x667 it ends at 643 against 591, so it runs 52 px under the bar.
+- The energy's own page (paper): its painting, the relation mark, its nature, in you, you might notice, the try line, the mechanism, and the across-your-chart card as the one data box.
+- The function's page (paper): the definition beside the strip, the three keywords written out, then `MeasureDeep` (`journey/MetricBars.jsx`): each measure with the station's ask line and where the reader stands.
+- The relation mark in four variants, lettered as the ruling is put (EP3): A the bleed and the cut, B the seal, C the stroke, D one over the other. The dev build picks one with `localStorage 'elm.dev.rm'`. Default A. The three not chosen are deleted after the ruling.
+
+**DMR, the Day Master sequence** (`journey/RunSequence.jsx`, `runSequence.css`, one branch in `JourneyStage.jsx`). Six paper pages in three pairs: what the Day Master is, its core energy and character, how you are running, what it means and how to treat it, what to grow, what to release. The balance that listed all five energies is removed. The working out sits behind the Codex link. A Balanced chart reads what it holds most and least. Fill at 844 for the reference chart: 527, 516, 483, 693, 551, 532 against a page of about 535, so page 4 runs about 1.3 pages.
+
+**AD, the Almanac day** (`almanac/AlmanacDayB1.jsx`, `almanacDayB1.css`, `engine/dayMetrics.js` as a draft). A catalogue of the header and two tiles, each opening a paper page. Day measures: Drive, Mood, Stamina, Closeness as levels and Instinct to Intellect as a thread, each read from the day pillar and the whole chart. Over 60 days no measure sits on one level more than 47 percent of the time (reference chart) or 43 percent (chart B). The second tile ends at 734 (reference) and 759 (chart B) against a tab bar at 768. The keyword chips are pale wash chips with ink text on day, month and year.
+
+**GD15.** The consultant reads "your Mentor" under the switch.
+
+### Content asks from this round (for the coordinator)
+
+1. **Function measures, a line per level.** Fifteen measures (five functions by three bars), by pole and band. The seventy-five drafts retired to the station's `__ore` on 2026-10-15 are the starting point. Today the function page shows only the ask line.
+2. **Day measures, a line per band.** Five measures by three bands, fifteen units, or thirty if split by grow and release. Today Drive shows the day's energy line past its first sentence, Stamina, Closeness and the thread borrow the Health, Love and Mind lines when the day has one, and Mood shows its mark alone.
+3. **The stem's face through each energy** (`energy_faces` in the Day Master pools, one phrase and two sentences per stem, function and pole). Empty for 庚, so pages 5 and 6 of the Day Master sequence fall back to the pool faces.
+4. **A line for a catalyst the chart does not hold.** The grow page lists an energy at 0 percent with no line of its own.
+
+### Owner's direction, 2026-12-03 (MAP, the App Map again)
+
+The owner's words: "continue with the energy pages artifact and Almanac pages". Then: "After addressing the feedbacks above, I need a new artifact of the App Map showcasing each feature's user journey in detail. The energy reading journey must include all the reading pages, same as the day master reading page, and each Almanac pages and domain, life chapter, start and blueprint pages".
+
+- **MAP1.** A new App Map artifact, each feature as its journey in detail: the energy reading with every reading page, the Day Master reading with every page, each Almanac page, and the domain, Life Chapter, Stars and Blueprint pages.

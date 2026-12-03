@@ -40,6 +40,8 @@ function ensureDefs() {
   document.body.appendChild(svg);
 }
 const useInk = () => { useEffect(() => { ensureDefs(); }, []); };
+/** For a drawing elsewhere that uses the same brush edge (filter ids ink-rough, ink-rough2, ink-soft). */
+export const useInkDefs = useInk;
 
 // one even line of ink: a soft round head, a steady body, and a tail that thins only over its last stretch.
 // Owner, 2026-12-02: "the ink-stroke on the bar should be more subtle than looking like a swift stroke from a big brush".
