@@ -1223,3 +1223,22 @@ The brief is amended.
 
 https://claude.ai/artifact/HPU1UGBPPwsF8KzDAhkEh7 (Version 1). The direction passes review: in place, the brush icons sit with the brush bars, and the pen frame matches the type. Nine drawings do not, and are in a third round now: Social (a spinner), Intimacy and Underfueled (faces), Stamina (a stick), Action ("!!"), Trust (a "T"), Growth between two people (a slingshot), the Today tab (a document), the compatibility tab (drawn too small). The reading icons also sit smaller than the frame and are being scaled up.
 In the third round: Body, Intimacy and Social become one family built on 人 (one, two leaning together, three as 众 is written). Trust is swapped from a knot to an anchor, since the knot failed twice.
+
+### Owner feedback on the second icon drawings, 2026-12-03
+
+Owner, verbatim:
+"Collection one: Excellent direction, can you do another variation with simpler design?
+Collection two: since these icons are mostly functional, I would prefer the original version we had before which looks more slick and pragmatic than this
+Generate the design artifact again based on my feedback"
+
+Recorded as.
+- **ICR-6, ruled B by the owner: the frame icons stay as they are in the build today.** The pen drawings are dropped. The tab bar and interface icons are not redrawn.
+- **Collection one: the brush direction is approved (ICR-5 direction A).** A second, simpler variation is drawn beside the current one, and the owner picks.
+- The page is rebuilt to show both variations of collection one, and the frame icons as kept.
+
+The simpler variation, as briefed (the director's definition of "simpler", to be corrected by the owner):
+1. The fewest strokes that still read at 16 px: one stroke where one will do, two at most. A dot only where the dot is the idea.
+2. The same press and flick, gentler (about three to one, not four), no dry-brush hairs, a lighter grain.
+3. Open forms kept: they are the signature of the set.
+4. One wash plane kept, smaller and only under the main mass.
+5. No inner detail that does not carry the meaning.
