@@ -644,3 +644,18 @@ The owner's words: "Here is an overall feedback on the UI design aesthetics: 1. 
 The owner's words: "continue with the energy pages artifact and Almanac pages". Then: "After addressing the feedbacks above, I need a new artifact of the App Map showcasing each feature's user journey in detail. The energy reading journey must include all the reading pages, same as the day master reading page, and each Almanac pages and domain, life chapter, start and blueprint pages".
 
 - **MAP1.** A new App Map artifact, each feature as its journey in detail: the energy reading with every reading page, the Day Master reading with every page, each Almanac page, and the domain, Life Chapter, Stars and Blueprint pages.
+
+### Delivered, 2026-12-03
+
+- Pushed as `ecc3159`. Both deploy runs succeeded (Deploy elementum-dev, Deploy elementum.life). Everything in this round sits behind the dev-only switch, and the older design was checked to render with the switch off (energy page, Day Master reading, day, year).
+- The round's page for the owner: https://claude.ai/artifact/52WJBv4Bi73d7yNQhpMT6C (the relation mark in four variants, the five energy pages and their two reading pages, the Day Master sequence, the day, the year, eight rulings, a plain not-done list).
+- Rulings put to the owner: UI-A, EP3, DMR5, AD4, AD5, YC4, YC5, GD15.
+- The App Map the owner asked for (MAP1): https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J. Seventeen journeys in tap order, 125 screens: first run, the revelation, the reading tab, the Day Master reading (six pages), the energy reading for all five energies (tiles, the energy's own page, the function page), the Almanac hub, day, month and year, the Guidance hub, the domains, the Life Chapters, the Stars, the Blueprint, the Mentor and the Codex, compatibility, profile. Under each: what changed this round and what is not done.
+- Not rebuilt in this round and said so on the map: the Almanac hub and month, the domains, the Life Chapters, the Stars, the Blueprint, compatibility, profile. They wait on the owner's yes to the paper rule (UI-A).
+
+### For the year-reading session (from the YC build)
+
+- The six bars on the year tile are Career, Wealth, Love, Family, Health, Mind. Growth and Social left the tile and still read on the measures page when the year has words for them.
+- The owner wrote "Finance". The app says "Wealth". Your block title is "Money". Ruling YC4 is with the owner.
+- The lived year's ten world parts still carry present-tense subtitles.
+- Every unit `resolveYear` returns has one home: the energy page (`mantra`, `feel`, `makeup`, `react.*`, `closing`, `teaseAdvisor`, `world`, `own`), the zodiac page (`lunar`, `animal`, `seasons`, `star.*`, `meet.*`, `turns`, the month ribbon, the decade), the measures page (the six bars, `domain.*`, `land.*`, `teaseSeeker`).
