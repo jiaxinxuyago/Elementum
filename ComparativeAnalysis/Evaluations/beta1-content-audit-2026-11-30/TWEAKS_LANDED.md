@@ -365,3 +365,92 @@ Open, for the owner or the content side:
 Not verified: no re-score yet and no independent reading of the landed pages; no screen was opened in a browser (the pages render through the unchanged `ChaptersViews.jsx` and the Almanac screens, which print whatever unit the resolver returns).
 
 Reverse by: restore a unit from `__ore.retired` (search "the Life Chapters rewrite batch"), remove the 70 new keys (listed in `batch-new-keys.json`), then rerun the generator and the twins. With the new keys gone the resolver reads the lines it read before, and the two P-3 golden cases for 2012-04-12 go back to "no landing".
+
+## Domains batch
+
+Landed 2026-12-03 by the coordinator's landing session, under the owner's rulings of 2026-12-01 (AD-ALL A: DOM-1 to DOM-6, R4-16; CS-ALL A: P-1, P-4; AU-5 as already ruled; `RULINGS.md`) after the audit closed on 2026-12-03. This is the rewrite batch for the MAJOR and MINOR findings of Domains, the Energy Blueprint and the seat readings, not a TWEAK set. The rows are not listed here: `domains/batch.json` holds the writer's 545 rows on existing keys, `domains/batch-new-keys.json` the 39 new lines, `domains/batch-coordinator-rows.json` the 7 rows written at landing, and `domains/batch-landed.json` the set exactly as it stands in the station (551 replaced units and 39 new keys, each with old, new and note). `domains/BATCH_REPORT.md` is the writer's report.
+
+| | Rows |
+|---|---|
+| `batch.json`, landed | 545 of 545 |
+| `batch.json`, dropped | 0 |
+| A batch row whose text changed at landing | 1 (DOM-506, `zhengyin_hour_branch · domain_readings.Mind`, CO-07) |
+| Units outside the batch, rewritten because a gate rule the rulings require caught them | 6 (CO-01 to CO-06, below) |
+| Units replaced in the station | 551: 484 seat fields in the 70 `POSITION` files, 35 decade lines in the 10 `GOD` files, 28 units of `TEMPLATED/tpl_depth.json`, 4 of `TEMPLATED/tpl_domains.json` |
+| New keys | 39 of 39, all in `tpl_depth.json` (494 units before, 533 now): 19 read by the resolver (DOM-6), 20 kept in the station and not read yet (DOM-5) |
+| Seat strings replaced whole in `src/content/positions.js` | 288 |
+
+Rows per ruling (a row often carries two, so the counts overlap):
+
+| Ruling | Rows on existing keys | New keys |
+|---|---|---|
+| P-1 | 35 (31 from the writer, 4 coordinator) | |
+| P-4 | 301 | |
+| DOM-1 | 38 (36, and 2 coordinator) | |
+| DOM-2 | 18 | |
+| DOM-3 | 43 (42, and 1 coordinator) | |
+| DOM-5 | | 20 (18 `season_job.<job>.<state>`, `season_need.none`, `bridge.season_breaker`) |
+| DOM-6 | | 19 (`bond.<kind>.<gates>.lived_past`) |
+| R4-16 | 1 (`SEASON xin.zi · reading`) | |
+| AU-5 (D-003) | 28 | |
+| MINOR | 98 | |
+
+The coordinator's decisions on the writer's open points:
+- **`season_job.loosens.hidden`, the owner's sample, keeps its ", and you" close.** The gate wrapper reads the 18 job lines as one family across the three states (`need.job`), so the one-in-eight close cap allows two of 18; counted state by state a family of six allows none. The reading is written out in `tools/qa-domains-gate.mjs`. The character-keyed need lines keep their own families and caps.
+- **S-012 stays held** (`shishen_year_stem · turn_catalyst`); not touched.
+- **`TEMPLATED tpl_depth · seat.heavy_decade` stays as approved** (D-005's shared sentence is not in the batch).
+- **`STRUCTURE zhengcai_ge · status.strained.peers` drops its three slots** as written. The resolver's `fill` replaces only the slots a text holds, so nothing is left unfilled; read on a chart (born 1966-09-05): "Friends and equals stand close to what you earn, and they keep drawing on it. You hold most of it, though every loan and shared bill takes its piece."
+
+The seven coordinator rows, each caught by a rule added below. None is an owner sample line.
+
+| id | Ruling | Unit | Was | Now |
+|---|---|---|---|---|
+| CO-01 | P-1 | `POSITION zhengguan_day_branch · domain_climb.Family.lived_past` | "… you built a life at home on set routines and arrangements that held. When others forgot, you kept the household's promises, …" | "… you built your days on set routines and arrangements that held. When others forgot, you kept the promises made at home, …" (mirrors the writer's DOM-026 for the "so far" beat) |
+| CO-02 | P-1 | `GOD bijian · decade_lines.Family.helping.ahead` | "You live in a household that runs on shared effort, with each person carrying a fair part of the load." | "You share the effort with your family, and each person carries a fair part of the load." |
+| CO-03 | P-1 | `GOD piancai · decade_lines.Family.helping.lived` | "You opened your household outward through travel, …" | "You opened your family life outward through travel, …" |
+| CO-04 | P-1 | `GOD zhengcai · decade_lines.Family.helping.lived` | "… and the household ran smoothly because of it." | "… and things at home ran smoothly because of it." |
+| CO-05 | DOM-1 | `POSITION shishen_hour_stem · turn_catalyst` | "Finish one beautiful thing this year and give it to someone you love." | "… this month …" (the sixth Hour turn line on "this year"; the writer moved five) |
+| CO-06 | DOM-3 | `POSITION shishen_month_stem · domain_readings.Career` | closed on "You do well where you make something whole, a design, a lesson or an event people enjoy." | closes on "You pick the jobs where you make something whole, a design, a lesson or an event people enjoy." |
+| CO-07 | DOM-1 | `POSITION zhengyin_hour_branch · domain_readings.Mind` (the writer's DOM-506, MINOR S-039) | "You keep your mind clear the way a gardener keeps a garden green, … Your clear thinking in later years comes from that upkeep." | "You keep your mind clear into later life the way a gardener keeps a garden green, … Your clear thinking comes from that upkeep." |
+
+How: `domains/batch_land.py --write` asserted that every row's old text was the live text at its key (all 551, and each seat string in `positions.js`), confirmed that each of the 82 station files re-serialises byte for byte before the change (indent and key order kept), replaced each unit in place, sorted the 39 new keys into `tpl_depth.json` (its units are kept sorted by key), moved the 551 old texts to `candidates.__ore.retired_2026-12-03_beta1_batch`, keyed by field path as the 2026-12-01 area is, and added one `$provenance` row per field in the 2026-12-01 shape (field, adopted_from, date, ruling "… the Domains rewrite batch, ruling <codes> (<row id>)"). It also replaced the 288 seat strings in `positions.js` whole. Then `build-domains-content.mjs`, `build-depth-content.mjs` and `build-template-twins.mjs`.
+
+Gate rules added (stricter only; the one reading that allows more is the `need.job` family above). The live station before the batch failed them on 193 points in the Domains gate and 210 in the seat gate; the landed station passes both.
+- **Seat gate (`tools/qa-seat-gate.mjs`).**
+  - DOM-1, Hour seats: a field with an era word (later life, later years, Late Chapter, with age …), younger people, juniors, elders or retiring must carry an era phrase and "you" in its first sentence; "once you get there" and "by then" are refused; an Hour turn line names nothing longer than a month ("this year", "each year", "yearly"). "The people after you" is not counted as age-bound, because the owner's sample for `zhengcai_hour_stem · domain_readings.Family` uses it with no era. Live: 32.
+  - DOM-2, Hour seats: "affairs", "arrangement(s)", "set aside for", "learn only later", "go where you direct", "papers". Live: 8.
+  - DOM-3: the best-when shape ("you … best / well / longest / strongest / sharpest … when, with, where, on …"; a past fact and a worst-when are not the shape) at most once per card, and never as the last sentence of a domain paragraph. Live: 16 cards, 17 closes.
+  - P-1, Day seats outside the Love paragraph: no household, "your home is" or "with a partner" stated as fact; a sentence that opens on the condition ("If you share …", "In a shared …", "With a partner …") may name them, and "a household bill" and "with a partner who …" are not statements of fact. Live: 14.
+  - P-4: no sentence of a seat reading opens on Because or Since (live: 59); of the shadow and the two turn lines of a card, at most one opens on When, Whenever, If or Once (live: 64 cards).
+- **Domains gate (`tools/domains-gate/gate.mjs`, wrapper `tools/qa-domains-gate.mjs`).**
+  - P-4: no sentence of a How you are recognition opens on Because or Since. Live: 160 of 160.
+  - P-1: the same three statements in a Day-seat beat outside Love that is read now or as lived (recognition, lived, lived_past), in a Family decade line and in a Family year line. Live: 16.
+  - DOM-2 on Hour-seat beats and the Hour gap rows. Live: 2.
+  - AU-5 (D-003): the first clause of a decade line has the reader as its subject; ", and you" no longer stands in for it in the first sentence. Live: 15.
+  - DOM-6: the wrapper's bond pattern takes `.lived_past`; a past bond line is held to the simple past (R13); a bond's three versions never count as a shared run, nor do a past line and a coming line that no reader's age can put on one page.
+  - DOM-5: the wrapper walks the 18 job lines (kind `season_need`, family `need.job`) and the two riders.
+- Not put in a gate: the per-page counts of BATCH_REPORT ("because" twice, "and you" twice, "You" opening over 40% of sentences), which read built pages, not station units. The wrapper still does not walk the 120 season readings; over them the core gate would fail today on three word budgets and on the close cap (BATCH_REPORT), none of it touched by this batch.
+
+Code and engine:
+1. **DOM-6, done.** One condition in `Elementum_App/src/components/reading/depthResolve.js` beside the bond-line key choice: when the reader's age is past the end of the bond's later gate (34 for the Month Gate, 47 for the Day Gate) and `<bond key>.lived_past` is written, read it; otherwise the line read before. Regression cases in `tools/qa-depth-golden.mjs` ("DOM-6": aged 76, 46 and 36, and the count of written past versions). Before and after as text, one chart, in `domains/resolver/` (`bp_dump.mjs`, `dom6-1950-11-18.*.txt`; born 1950-11-18 03:00, aged 76). Three of its five bond lines change:
+   - Before: "Your first family stays tied to your working life, with a trade or a contact or a loyalty from home going into every job you hold." After: "In your Rising Chapter, you kept your first family tied to your working life, taking a trade or a contact or a loyalty from home into every job you held."
+   - Before: "You have heard old house rules from your childhood in your own voice with a partner, and rewritten them one at a time as they came back." After: "In your Home Chapter, you heard old house rules from your childhood in your own voice with someone close, and rewrote them one at a time as they came back."
+   - Before: "In your Home Chapter, you have changed jobs or moved house whenever your work and your home pulled too hard on the same hours." After: "In your Home Chapter, you changed jobs or moved house whenever your work and your home pulled too hard on the same hours."
+   - The two Hour Gate bonds keep their lines (the Hour Gate is never left, and no past version is written for them).
+2. **R4-16, done.** `research/qiongtong-tiaohou.json`, 辛 born in 子: `primary` `["壬","丙"]` became `["丙","壬"]`, with an `owner_ruling` note on the cell and one line in `qiongtong-tiaohou.md`; `src/engine/depth/seasonTable.js` rebuilt (that one cell is the whole diff). No existing depth golden case moved (none of the golden charts is 辛 born in 子), so none was refreshed; one case was added ("R4-16 1982-12-14": the needs in order 丙, 壬, 戊, 甲). Before and after in `domains/resolver/r416-1982-12-14.*.txt` (壬戌 壬子 辛未 癸巳): the label "十一月辛 asks 壬丙戊甲" became "asks 丙壬戊甲", "first need · 壬, the Virtuoso" and "second need · 丙, the Magistrate" swapped places, and the reading "The month's first need is Water in full flow to keep you clean and moving, and its second the sun's Fire, …" became "The month's first need is the sun's Fire to thaw you, and its second is running Water to keep you clean and moving, …".
+3. **DOM-5, not done in the engine or the resolver.** The 20 lines are in the station and gated, and no page reads them: the resolver still prints `GOD <god> · season_need.<state>`. The season table does not imply a job per stem. It holds, for each of the 120 cells, the stems asked for (405 primary and secondary entries, and the gated ones) and a quote, and no field says what a stem does there. The stem alone does not settle it: 庚 is asked of 丁 born in 寅 to split the Wood ("非庚不能噼甲", cuts) and of 壬 born in 午 as the water's source ("无庚不能发水"); 丁 is asked of 壬 born in 申 to help Earth hold Metal back ("佐戊制庚"); 丙 is asked in summer cells (己 born in 午) where "warms" would be wrong; 辛 is asked of 癸 born in 巳 as a source. Some of these jobs are none of the six written. What the table would need: a `job` on each asked stem of each cell (and on the conditional stems of `qiongtong-conditions.json`), set from the cell's own text by someone who reads it, and a rule for a stem whose job is none of the six (more jobs written, or the character-keyed line kept for it). The two riders need resolver reads and a place on the page (`season_need.none` when every asked stem is absent; `bridge.season_breaker` needs the breaker mapped to a character), and the screen that would show them is with the design session, so they were left with the 18. X-020 and X-021 fix the two character-keyed lines that keep printing.
+
+Gates, all run with the landed set and the code in place: `qa-domains-gate.mjs --au` PASS, 1177 units (1138 before; the 19 past bond lines and the 20 DOM-5 lines are new to it). `qa-seat-gate.mjs` PASS, 650 seat units. `export-reading-templates.mjs --check` in sync across 253 files. `voice-audit.mjs` clean (71 registry rows). `npm run check` exit 0 (`qa-depth-golden` with the new cases, `domains.js` and `depth.js` in sync, 533 depth units). `qa-reading-coverage.mjs --n 1200` PASS, 0 failing lines on every section (Domains Blueprint 0 of 24,104). `npm run build` exit 0.
+
+Re-score pages: `domains/rescore/` (`domains/` 241 pages and `blueprint/` 161 pages from `pages.mjs`; `seats/pages.json`, `groups/`, `sample.json`, `sample-lead.json` from `rescore/build.mjs`, a copy of `domains/build.mjs` with the same sample rule). The first audit's `domains/domains`, `blueprint`, `seats`, `groups` and `audit` are untouched. Sample D (31 pages) and sample S (30) hold the same pages as the first audit, by id and title. Sample B holds 31 pages by the same rule (the 12 lowest of 2026-11-29 matched by birth, then spread), but the assembler picks its births by a cover of the units, and with 19 new keys 6 of its 161 births changed and the ids shifted: 22 of the 31 sample births are the same as before. No retired text is on a rebuilt page. All 19 past bond lines are on rebuilt Blueprint pages, 12 of them in sample B.
+
+Open, for the owner or the content side:
+- **DOM-5 is half done**: 20 lines written and kept, no engine table, no read (above). The 30 character-keyed need lines stay live.
+- **22 landed units are on no re-score page**: the 20 DOM-5 lines, and two decade lines (`GOD jiecai · decade_lines.Social.heavy.lived`, `GOD zhengyin · decade_lines.Health.heavy.lived`).
+- **The per-page costs BATCH_REPORT names stand**: "You" opens more sentences and "In later …" opens more Hour-card fields than before. A re-audit will see both. The smaller P-4 frames ("By your teens", "The cost is …", "keep" on Blueprint pages) are not in this batch.
+- **The four P-1 coordinator rows are lines the audit did not list** (three Family decade lines and one past beat). They are small word changes inside the ruling, but nobody but the landing session has read them.
+- BATCH_REPORT "Left out, and why" stands (B-028, B-007's family-keyed notes, the engine and composer findings, DOM-B4 and DOM-B7).
+
+Not verified: no re-score yet and no independent reading of the landed pages; no screen was opened in a browser (the Blueprint, Domains and seat screens print whatever unit the resolver returns, and no `.jsx` file was edited). The DOM-3 and DOM-1 gate rules are word patterns: they pass the landed station and fail the live one where the audit found the breach, but a sentence of the shape in other words would pass them.
+
+Reverse by: restore a unit from `candidates.__ore.retired_2026-12-03_beta1_batch` in its station file (the `$provenance` row names the batch row), put the same text back in `positions.js` for a seat field, remove the 39 new keys (listed in `batch-new-keys.json`), rerun the two generators and the twins. With the `.lived_past` keys gone the resolver reads the lines it read before. R4-16: put `["壬","丙"]` back in the research table and rerun `build-season-table.mjs`.
