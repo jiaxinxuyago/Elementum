@@ -1289,3 +1289,23 @@ The 38 reading icons, variation B, are in the app everywhere behind the design s
 
 https://claude.ai/artifact/2DEuC6VHKX4KPxa3GAQT9J (Version 5). 18 journeys plus the motion section, 232 screens, every one captured again tonight from the build. The hubs, the Day Master reading, the domains, Life Chapters, Stars, the Blueprint, the reading tab, the sheet and the five energies were captured from `9da6224` (the icon sweep and the ruled clean-up). The Almanac and compatibility were captured from `dda9903`, which differs from it only in code those screens do not draw. The top block says what changed since version 4: the reading icons redrawn everywhere from one home, the previous drawings kept in an obsolete folder, the frame icons kept, the iconography page showing only the icons in use, the scroll strip for every Day Master, the pills and the ring deleted.
 Still open on the page: ENG1-LIVE. Waited on: the name of the BaZi reader (MMR-2) and the owner's word on release. Not done, carried with numbers: at 667 tall, the compatibility reveal scrolls 148 px, the energy page 124 px, the year catalogue 113 px. The three year sign paintings (ASR-3). Stamina and Action reading only from 24 px up, Intimacy blurring at 16 px.
+
+### Owner direction, 2026-12-03, night: the function icons wherever a function is introduced (FNI1)
+
+Owner, verbatim: "Try to make the Function icons presented whenever and wherever the energy function is introduced on energy pages and day master pages, and make them larger so they are recognizable and memorable"
+
+#### The design director's brief
+
+**The rule.** On the energy pages and the Day Master pages, a function's name never appears in a heading, an eyebrow, a label or a list without its icon. In running prose it does not carry one, because icons in sentences would break the reading. So the five icons become the functions' faces: the reader meets Order's square every time Order is named.
+
+**Three sizes, one placement each.**
+- **Emblem, about 44 px:** where a function is introduced on a surface, once per surface. The function tile's head, the first page of the function's reading, the page "Why Fire is your Order" in the energy's own reading, and the Day Master pages where a function is introduced.
+- **Mark, about 26 px:** in lists of energies, each row with its function: the energy sheet, the Day Master pages' energies to grow and to release.
+- **Inline, about 18 px:** in the eyebrows and labels of the later pages of a function's reading, so the thread of the icon runs through every page.
+The emblem sizes are tried at 40, 44 and 48 on the real pages and the clearest is kept.
+
+**What stays as it is.** The wheel: its design is locked by the owner, so its nodes keep their words and get no icon. First run and the revelation, which the owner passed. Ink only, as the collection's rule says: the pole (grow or release) is carried by the pill, never by the icon's colour.
+
+**Fit.** No reading page may start to scroll at 844. On the two-tile energy page and the tiles, the emblem goes into space already there, and no tile grows taller by more than 6 px. Short phones (667) must not get worse than the numbers on the App Map.
+
+**Proof.** A census of the running build lists every place on the energy and Day Master pages where a function is named in a heading, eyebrow, label or list, before and after. After, every one of them must carry the icon at its size.
