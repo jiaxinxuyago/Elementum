@@ -1670,7 +1670,7 @@ export default function JourneyStage({ reveal = false, openCore = false, openEl 
           behind an energy page or a domain reading and is there on back */}
       {MERGE_V1 && merged && sheetEl && screen === 'catalogue' && (
         <EnergySheet row={merged.rows[sheetEl]} first={merged.first === sheetEl} Use={Use} DOM={DOM} cover={EJ_LIVE}
-          focus={DP2 ? <WheelFocus {...wheelProps} focus={sheetEl} fromRef={wheelRef} /> : null}
+          focus={DP2 ? <WheelFocus {...wheelProps} focus={sheetEl} fromRef={wheelRef} onSeal={() => document.querySelector('.jny .mg-sheetwrap .mg-scrim')?.click()} onDot={(el) => { if (el === sheetEl) document.querySelector('.jny .mg-sheetwrap .mg-scrim')?.click(); else setSheetEl(el); }} /> : null}
           relation={DP2 ? (() => { const es = buildElementScreen(m, sheetEl); return merged.rows[sheetEl].isCore || !es.mech ? <RelationMark core el={sheetEl} sealSrc={sealSrc} size="sm" Use={Use} InkDot={InkDot} /> : <RelationMark a={es.mech.a} b={es.mech.b} verb={es.mech.verb} coreEl={m.core.el} sealSrc={sealSrc} size="sm" Use={Use} InkDot={InkDot} />; })() : null}
           art={V5_LIVE ? heroSheet.src : IS_DEV_TOOLS} artTodo={heroSheet.painted || stripSheet.painted ? null : energyHero(sheetEl, dmStem)} strip={stripSheet.painted ? stripSheet.src : null}
           onClose={() => setSheetEl(null)}

@@ -32,7 +32,12 @@
 .jny .wheel.wm.mg-do .node .mg-rv{ margin-top:23px; }
 /* the wheel risen above the sheet */
 .jny .wm-focusbox{ position:absolute; inset:0; pointer-events:none; z-index:1; }
-.jny .wm-rise{ position:absolute; left:0; top:0; width:320px; height:320px; transform-origin:50% 0; pointer-events:auto; }
+.jny .wm-rise{ position:absolute; left:0; top:0; width:320px; height:320px; transform-origin:50% 0; pointer-events:none; }
+/* FLOW1 (owner 2026-12-03): "you cannot tap the outside to tap out". The raised wheel covered the scrim and took every
+   tap. Now only its energies and the seal take a tap. Anywhere else above the sheet reaches the scrim and closes it. */
+.jny .wm-rise .wheel button{ pointer-events:auto; }
+.jny .mg-sheetwrap.wm-on .mg-grab{ position:relative; cursor:pointer; }
+.jny .mg-sheetwrap.wm-on .mg-grab::before{ content:''; position:absolute; inset:-14px -60px; }
 .jny .wm-rise .wheel{ margin:0; }
 .jny .mg-sheetwrap.wm-on .mg-scrim{ background:linear-gradient(180deg, #efe6d2 0%, #ecdfc4 100%); animation:wmScrim .38s ease both; }
 @keyframes wmScrim{ from{ opacity:0; } to{ opacity:1; } }

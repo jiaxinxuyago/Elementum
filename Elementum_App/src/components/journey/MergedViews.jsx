@@ -374,7 +374,8 @@ export function EnergySheet({ row, first, Use, DOM, art = false, artTodo = null,
       <div className="mg-scrim" onClick={close} />
       {focus}
       <div className="mg-sheet">
-        <span className="mg-grab" />
+        {/* FLOW1: with the wheel raised, the handle closes the sheet too */}
+        {focus ? <span className="mg-grab" role="button" tabIndex={0} aria-label="Close" onClick={close} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ' || e.key === 'Escape') close(e); }} /> : <span className="mg-grab" />}
         <div className="mg-shhead">
           <span className={`mg-echip e-${row.el}`}><Use id={`el-${row.el}`} /></span>
           <span className="mg-rt"><b>{row.head}</b><small>{row.name} is your {row.fn}{row.isCore ? ' · yourself' : ''}</small></span>
